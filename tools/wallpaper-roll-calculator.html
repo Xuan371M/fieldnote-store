@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallpaper Roll Calculator — Free Estimate Tool | Fieldnote</title>
+<meta name="description" content="Free wallpaper roll calculator: enter room dimensions or wall area, roll width and length, pattern repeat and waste % to estimate usable drops per roll and rolls needed.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/wallpaper-roll-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Wallpaper Roll Calculator — Free Estimate Tool | Fieldnote">
+<meta property="og:description" content="Free wallpaper roll calculator: enter room dimensions or wall area, roll width and length, pattern repeat and waste % to estimate usable drops per roll and rolls needed.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/wallpaper-roll-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wallpaper Roll Calculator — Free Estimate Tool | Fieldnote">
+<meta name="twitter:description" content="Free wallpaper roll calculator: enter room dimensions or wall area, roll width and length, pattern repeat and waste % to estimate usable drops per roll and rolls needed.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:6px;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:auto}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[type="radio"]{width:18px;height:18px;accent-color:var(--teal-dark);flex:0 0 auto;margin-top:2px}
+.radio-row{display:grid;gap:8px;margin-bottom:14px}
+.radio-field{display:flex;gap:10px;align-items:flex-start;min-width:0}
+.radio-field label{font-size:14px;font-weight:700;cursor:pointer}
+.radio-field .hint{display:block;font-weight:400}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note ul{margin:4px 0 0 18px;display:grid;gap:3px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{background:#F1EDE5;border-radius:5px;padding:1px 5px;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--muted);margin-top:10px;min-height:20px}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,.cta-grid,.skip-link{display:none!important}
+  .tool-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{border:1px solid #999;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Wallpaper Roll Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Wallpaper estimator · No sign-up</div>
+      <h1>Wallpaper Roll Calculator</h1>
+      <p class="lede">Estimate how many wallpaper rolls you need from room dimensions or total wall area, roll width and length, pattern repeat and a waste allowance. See usable drops per roll, repeat adjustments and a plain-language breakdown before you buy.</p>
+      <p class="hero-note">Works for straight repeats, half-drop repeats and no-repeat papers. Runs entirely in your browser and works offline — nothing is uploaded or saved.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your wall and paper</h2>
+          <p class="panel-sub">Results update as you type. All measurements are in feet and inches.</p>
+
+          <div class="field">
+            <span class="field-label" id="mode-label">How are you measuring the wall?</span>
+            <div class="radio-row" role="radiogroup" aria-labelledby="mode-label">
+              <div class="radio-field">
+                <input type="radio" id="mode-dimensions" name="mode" value="dimensions" checked>
+                <label for="mode-dimensions">Room dimensions<span class="hint">Length and width of the room, minus openings such as doors and windows.</span></label>
+              </div>
+              <div class="radio-field">
+                <input type="radio" id="mode-area" name="mode" value="area">
+                <label for="mode-area">Total wall area<span class="hint">The total square footage of wall you plan to cover.</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div id="dimension-fields">
+            <div class="input-row">
+              <div class="field">
+                <label for="room-length">Room length (ft)</label>
+                <input id="room-length" type="number" inputmode="decimal" step="0.1" min="0" value="12" placeholder="12">
+              </div>
+              <div class="field">
+                <label for="room-width">Room width (ft)</label>
+                <input id="room-width" type="number" inputmode="decimal" step="0.1" min="0" value="10" placeholder="10">
+              </div>
+            </div>
+            <div class="field">
+              <label for="openings-width">Openings to subtract (ft of wall width)</label>
+              <input id="openings-width" type="number" inputmode="decimal" step="0.1" min="0" value="3" placeholder="0">
+              <span class="hint">Total width of doors, windows or other openings you are not papering. Enter 0 to paper the full perimeter.</span>
+            </div>
+          </div>
+
+          <div id="area-fields" hidden>
+            <div class="field">
+              <label for="wall-area">Total wall area (sq ft)</label>
+              <input id="wall-area" type="number" inputmode="decimal" step="1" min="0" value="200" placeholder="200">
+              <span class="hint">Width is derived from area ÷ wall height, so enter the wall height below too.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="wall-height">Wall height (ft)</label>
+            <input id="wall-height" type="number" inputmode="decimal" step="0.1" min="0" value="8" placeholder="8">
+          </div>
+
+          <div class="form-subhead">Wallpaper roll</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="roll-width">Roll width (in)</label>
+              <input id="roll-width" type="number" inputmode="decimal" step="0.1" min="0" value="20.5" placeholder="20.5">
+              <span class="hint">Common US double rolls are 20.5 in or 21 in wide.</span>
+            </div>
+            <div class="field">
+              <label for="roll-length">Roll length (ft)</label>
+              <input id="roll-length" type="number" inputmode="decimal" step="0.1" min="0" value="33" placeholder="33">
+              <span class="hint">Common double rolls are 33 ft long (16.5 ft for single rolls).</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Pattern and waste</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="repeat">Pattern repeat (in)</label>
+              <input id="repeat" type="number" inputmode="decimal" step="0.1" min="0" value="24" placeholder="24">
+              <span class="hint">Enter 0 for a paper with no matching repeat.</span>
+            </div>
+            <div class="field">
+              <label for="match-type">Match type</label>
+              <select id="match-type">
+                <option value="straight" selected>Straight match</option>
+                <option value="half-drop">Half-drop match</option>
+                <option value="none">No repeat / random match</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="waste-pct">Waste allowance (%)</label>
+            <input id="waste-pct" type="number" inputmode="decimal" step="1" min="0" value="10" placeholder="10">
+            <span class="hint">Extra drops for trimming, matching and mistakes. 10% is a common starting point.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate rolls</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 12 × 10 ft room with an 8 ft ceiling.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warn-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Rolls needed</div>
+              <div class="v" id="out-rolls">—</div>
+              <div class="s" id="out-rolls-sub">Includes waste allowance</div>
+            </div>
+            <div class="stat">
+              <div class="k">Usable drops per roll</div>
+              <div class="v" id="out-drops-per-roll">—</div>
+              <div class="s" id="out-drops-per-roll-sub">Cut from one roll</div>
+            </div>
+            <div class="stat">
+              <div class="k">Drops (strips) needed</div>
+              <div class="v" id="out-strips">—</div>
+              <div class="s" id="out-strips-sub">Width to cover ÷ roll width</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cut length per drop</div>
+              <div class="v" id="out-drop-length">—</div>
+              <div class="s" id="out-drop-length-sub">Wall height + repeat adjustment</div>
+            </div>
+          </div>
+
+          <div class="note" id="repeat-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Wallpaper estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td id="bd-width-label">Wall width to cover</td><td class="num" id="bd-width">—</td></tr>
+                <tr><td>Wall area to cover</td><td class="num" id="bd-area">—</td></tr>
+                <tr><td>Drops (strips) needed</td><td class="num" id="bd-strips">—</td></tr>
+                <tr><td>Wall height</td><td class="num" id="bd-height">—</td></tr>
+                <tr><td>Pattern repeat adjustment per drop</td><td class="num" id="bd-adjust">—</td></tr>
+                <tr class="sub"><td>Cut length per drop</td><td class="num" id="bd-drop-length">—</td></tr>
+                <tr><td>Usable drops per roll</td><td class="num" id="bd-drops-per-roll">—</td></tr>
+                <tr><td>Drops with waste allowance</td><td class="num" id="bd-drops-waste">—</td></tr>
+                <tr><td>Rolls without waste</td><td class="num" id="bd-rolls-no-waste">—</td></tr>
+                <tr class="total"><td>Rolls needed (with waste)</td><td class="num" id="bd-rolls">—</td></tr>
+                <tr><td>Spare drops left over</td><td class="num" id="bd-spare-drops">—</td></tr>
+                <tr><td>Spare paper length left over</td><td class="num" id="bd-spare-length">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <p class="status-line" id="copy-status" role="status"></p>
+          <p class="hint" style="margin-top:6px">Estimates assume standard rectangular walls and full-height drops. Always check the roll label and buy one extra roll for dye-lot matching or future repairs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the wallpaper math works</h2><span>Assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1 — Measure the wall width</h3>
+          <p>In room mode, perimeter = 2 × (room length + room width), then subtract the width of doors and windows you are not covering. Convert feet to inches by multiplying by 12. In area mode, wall width = total wall area ÷ wall height (both in feet), then convert to inches.</p>
+          <p>Drops needed = ceiling(wall width in inches ÷ roll width in inches). Always round up, because you cannot buy part of a strip.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2 — Cut each drop to the repeat</h3>
+          <p><strong>No repeat:</strong> cut length = wall height. <strong>Straight match:</strong> cut length = ceiling(wall height ÷ repeat) × repeat. <strong>Half-drop match:</strong> adjacent drops are offset by half a repeat, so cut length = ceiling((wall height + repeat ÷ 2) ÷ repeat) × repeat.</p>
+          <p>Example: an 8 ft (96 in) wall with a 24 in straight repeat cuts to 96 in exactly (4 repeats). With a 24 in half-drop repeat it cuts to 120 in (5 repeats) — an extra 24 in per drop.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3 — Usable drops per roll and waste</h3>
+          <p>Usable drops per roll = floor(roll length in inches ÷ cut length per drop). Drops with waste = ceiling(drops needed × (1 + waste % ÷ 100)). Rolls needed = ceiling(drops with waste ÷ usable drops per roll).</p>
+          <p>If the roll is shorter than one cut length, the tool stops and asks for a longer roll or a shorter wall height rather than returning a misleading number.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — Room dimensions</h3>
+          <p>Room 12 ft × 10 ft, 8 ft ceiling, 3 ft of openings. Perimeter = 44 ft; covered width = 41 ft = 492 in. With a 20.5 in wide roll: 492 ÷ 20.5 = 24 drops. A 24 in straight repeat gives a 96 in cut per drop. A 33 ft (396 in) roll gives floor(396 ÷ 96) = 4 usable drops per roll. With 10% waste: ceiling(24 × 1.10) = 27 drops, so ceiling(27 ÷ 4) = <strong>7 rolls</strong> (6 rolls without waste).</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — Wall area and half-drop repeat</h3>
+          <p>Total wall area 200 sq ft, 8 ft ceiling. Wall width = 200 ÷ 8 = 25 ft = 300 in. With a 20.5 in roll: ceiling(300 ÷ 20.5) = 15 drops. A 24 in half-drop repeat gives a 120 in cut per drop. A 33 ft (396 in) roll gives floor(396 ÷ 120) = 3 usable drops per roll. With 0% waste: ceiling(15 ÷ 3) = <strong>5 rolls</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check before buying</h3>
+          <ul>
+            <li>Walls are rectangular and drops run floor to ceiling.</li>
+            <li>Openings are deducted as wall width, not area.</li>
+            <li>Pattern repeat and match type come from the roll label or wallpaper spec sheet.</li>
+            <li>Waste % is applied to the number of drops, not to roll length.</li>
+            <li>Buy one extra roll when possible so future repairs match the same dye lot.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Planning a room refresh?</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Record paint colors, wallpaper rolls, fixtures, appliances and warranty dates room by room so the next refresh or repair is a quick lookup instead of a guessing game.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free printable · No email required</div>
+          <h3>Home Maintenance Checklist</h3>
+          <p>A room-by-room seasonal maintenance checklist to pair with your decorating plan. Print it, tick things off, and keep the home running smoothly.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/home-maintenance-checklist.html">Get the free checklist</a>
+            <a class="btn ghost small" href="../blog/home-inventory-checklist-guide.html">Read the home inventory guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-tool">
+(function (root) {
+  "use strict";
+  function toNumber(value) {
+    if (value === null || value === undefined) return NaN;
+    if (typeof value === "string" && value.trim() === "") return NaN;
+    var n = Number(value);
+    return isFinite(n) ? n : NaN;
+  }
+  function ceilSafe(x) { return Math.ceil(x - 1e-9); }
+  function floorSafe(x) { return Math.floor(x + 1e-9); }
+  function round2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+
+  function calcTool(inputs) {
+    var src = inputs || {};
+    var mode = src.mode === "area" ? "area" : "dimensions";
+    var matchTypeRaw = src.matchType === "half-drop" || src.matchType === "none" ? src.matchType : "straight";
+    var errors = [];
+    var notes = [];
+
+    var wallHeight = toNumber(src.wallHeight);
+    var rollWidth = toNumber(src.rollWidth);
+    var rollLength = toNumber(src.rollLength);
+    var repeat = toNumber(src.repeat);
+    var wastePct = toNumber(src.wastePct);
+
+    if (isNaN(wallHeight) || wallHeight <= 0) errors.push("Enter a wall height greater than 0 ft.");
+    if (isNaN(rollWidth) || rollWidth <= 0) errors.push("Enter a roll width greater than 0 in.");
+    if (isNaN(rollLength) || rollLength <= 0) errors.push("Enter a roll length greater than 0 ft.");
+    if (isNaN(repeat) || repeat < 0) errors.push("Enter a pattern repeat of 0 in or more (use 0 for no repeat).");
+    if (isNaN(wastePct) || wastePct < 0) errors.push("Enter a waste allowance of 0% or more.");
+
+    var perimeterFt = null;
+    var wallWidthFt = null;
+    var wallWidthIn = null;
+    var wallAreaSqFt = null;
+
+    if (mode === "dimensions") {
+      var roomLength = toNumber(src.roomLength);
+      var roomWidth = toNumber(src.roomWidth);
+      var openingsWidth = src.openingsWidth === undefined || src.openingsWidth === null || src.openingsWidth === "" ? 0 : toNumber(src.openingsWidth);
+      if (isNaN(roomLength) || roomLength <= 0) errors.push("Enter a room length greater than 0 ft.");
+      if (isNaN(roomWidth) || roomWidth <= 0) errors.push("Enter a room width greater than 0 ft.");
+      if (isNaN(openingsWidth) || openingsWidth < 0) errors.push("Enter openings as 0 ft or more.");
+      if (!isNaN(roomLength) && roomLength > 0 && !isNaN(roomWidth) && roomWidth > 0) {
+        perimeterFt = 2 * (roomLength + roomWidth);
+        if (!isNaN(openingsWidth) && openingsWidth >= 0) {
+          if (openingsWidth >= perimeterFt) {
+            errors.push("Openings (" + openingsWidth + " ft) must be less than the room perimeter (" + round2(perimeterFt) + " ft).");
+          } else {
+            wallWidthFt = perimeterFt - openingsWidth;
+          }
+        }
+      }
+    } else {
+      var wallArea = toNumber(src.wallArea);
+      if (isNaN(wallArea) || wallArea <= 0) errors.push("Enter a total wall area greater than 0 sq ft.");
+      if (!isNaN(wallArea) && wallArea > 0 && !isNaN(wallHeight) && wallHeight > 0) {
+        wallAreaSqFt = wallArea;
+        wallWidthFt = wallArea / wallHeight;
+      }
+    }
+
+    if (!isNaN(wallHeight) && wallHeight > 0 && wallWidthFt !== null) {
+      wallWidthIn = wallWidthFt * 12;
+      if (wallAreaSqFt === null) wallAreaSqFt = wallWidthFt * wallHeight;
+    }
+
+    var effectiveMatch = matchTypeRaw;
+    if (matchTypeRaw !== "none" && !isNaN(repeat) && repeat === 0) {
+      effectiveMatch = "none";
+      notes.push("Pattern repeat is 0 in, so the drops are cut with no match allowance.");
+    }
+    if (matchTypeRaw === "none" && !isNaN(repeat) && repeat > 0) {
+      notes.push("Match type is set to no repeat, so the " + repeat + " in repeat is ignored. Choose straight or half-drop match to use it.");
+    }
+
+    var dropHeightIn = !isNaN(wallHeight) && wallHeight > 0 ? wallHeight * 12 : null;
+    var dropLengthIn = null;
+    var repeatAdjustmentIn = null;
+    if (dropHeightIn !== null && !isNaN(repeat) && repeat >= 0) {
+      if (effectiveMatch === "straight" && repeat > 0) {
+        dropLengthIn = ceilSafe(dropHeightIn / repeat) * repeat;
+        repeatAdjustmentIn = dropLengthIn - dropHeightIn;
+        notes.push("Straight match: each drop is cut to " + round2(dropLengthIn) + " in (" + ceilSafe(dropHeightIn / repeat) + " × " + repeat + " in repeat), which adds " + round2(repeatAdjustmentIn) + " in per drop over the " + round2(dropHeightIn) + " in wall height.");
+      } else if (effectiveMatch === "half-drop" && repeat > 0) {
+        dropLengthIn = ceilSafe((dropHeightIn + repeat / 2) / repeat) * repeat;
+        repeatAdjustmentIn = dropLengthIn - dropHeightIn;
+        notes.push("Half-drop match: each drop is cut to " + round2(dropLengthIn) + " in to cover the " + repeat + " in repeat and its " + round2(repeat / 2) + " in half-drop offset, which adds " + round2(repeatAdjustmentIn) + " in per drop over the " + round2(dropHeightIn) + " in wall height.");
+      } else {
+        dropLengthIn = dropHeightIn;
+        repeatAdjustmentIn = 0;
+      }
+    }
+
+    var rollLengthIn = !isNaN(rollLength) && rollLength > 0 ? rollLength * 12 : null;
+    var stripsNeeded = null;
+    var dropsPerRoll = null;
+    var rollsWithoutWaste = null;
+    var dropsWithWaste = null;
+    var wasteDrops = null;
+    var rollsNeeded = null;
+    var spareDrops = null;
+    var spareLengthIn = null;
+
+    if (wallWidthIn !== null && !isNaN(rollWidth) && rollWidth > 0) {
+      stripsNeeded = ceilSafe(wallWidthIn / rollWidth);
+    }
+    if (rollLengthIn !== null && dropLengthIn !== null && dropLengthIn > 0) {
+      dropsPerRoll = floorSafe(rollLengthIn / dropLengthIn);
+      if (dropsPerRoll < 1) {
+        errors.push("The roll length (" + round2(rollLengthIn) + " in) is shorter than one cut drop (" + round2(dropLengthIn) + " in). Choose a longer roll or check the wall height and repeat.");
+      }
+    }
+
+    if (errors.length === 0 && stripsNeeded !== null && dropsPerRoll !== null && dropsPerRoll > 0) {
+      rollsWithoutWaste = ceilSafe(stripsNeeded / dropsPerRoll);
+      dropsWithWaste = ceilSafe(stripsNeeded * (1 + wastePct / 100));
+      wasteDrops = dropsWithWaste - stripsNeeded;
+      rollsNeeded = ceilSafe(dropsWithWaste / dropsPerRoll);
+      spareDrops = rollsNeeded * dropsPerRoll - dropsWithWaste;
+      spareLengthIn = rollsNeeded * rollLengthIn - dropsWithWaste * dropLengthIn;
+      if (wasteDrops === 0 && wastePct > 0) {
+        notes.push("The waste allowance did not add an extra drop at this size; rounding up to whole rolls still gives you some spare paper.");
+      }
+      if (spareDrops === 0) {
+        notes.push("The rolls cover the drops with no spare drop left over; the remaining length shown is offcut from the last roll.");
+      }
+    }
+
+    var ok = errors.length === 0;
+    return {
+      ok: ok,
+      errors: errors,
+      notes: notes,
+      mode: mode,
+      matchType: effectiveMatch,
+      wallWidthIn: wallWidthIn === null ? null : round2(wallWidthIn),
+      wallWidthFt: wallWidthFt === null ? null : round2(wallWidthFt),
+      wallAreaSqFt: wallAreaSqFt === null ? null : round2(wallAreaSqFt),
+      perimeterFt: perimeterFt === null ? null : round2(perimeterFt),
+      wallHeightIn: dropHeightIn === null ? null : round2(dropHeightIn),
+      dropLengthIn: dropLengthIn === null ? null : round2(dropLengthIn),
+      repeatAdjustmentIn: repeatAdjustmentIn === null ? null : round2(repeatAdjustmentIn),
+      rollWidthIn: !isNaN(rollWidth) && rollWidth > 0 ? round2(rollWidth) : null,
+      rollLengthIn: rollLengthIn === null ? null : round2(rollLengthIn),
+      stripsNeeded: stripsNeeded,
+      dropsPerRoll: dropsPerRoll,
+      rollsWithoutWaste: rollsWithoutWaste,
+      dropsWithWaste: dropsWithWaste,
+      wasteDrops: wasteDrops,
+      rollsNeeded: rollsNeeded,
+      spareDrops: spareDrops,
+      spareLengthIn: spareLengthIn === null ? null : round2(spareLengthIn),
+      spareLengthFt: spareLengthIn === null ? null : round2(spareLengthIn / 12)
+    };
+  }
+
+  root.calcTool = calcTool;
+  if (typeof module !== "undefined" && module.exports) module.exports = { calcTool: calcTool };
+})(typeof window !== "undefined" ? window : (typeof globalThis !== "undefined" ? globalThis : this));
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var modeRadios = Array.prototype.slice.call(document.querySelectorAll('input[name="mode"]'));
+  var fields = {
+    roomLength: $("room-length"), roomWidth: $("room-width"), openingsWidth: $("openings-width"),
+    wallArea: $("wall-area"), wallHeight: $("wall-height"), rollWidth: $("roll-width"),
+    rollLength: $("roll-length"), repeat: $("repeat"), matchType: $("match-type"), wastePct: $("waste-pct")
+  };
+  var lastResult = null;
+
+  function trimNum(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    if (Math.abs(x - Math.round(x)) < 1e-9) return String(Math.round(x));
+    return String(Math.round(x * 100) / 100);
+  }
+  function ftIn(inches) {
+    if (inches === null || inches === undefined || !isFinite(inches)) return "—";
+    var totalIn = Math.round(inches * 100) / 100;
+    var ft = Math.floor(totalIn / 12);
+    var rem = Math.round((totalIn - ft * 12) * 100) / 100;
+    if (ft === 0) return trimNum(rem) + " in";
+    if (rem === 0) return ft + " ft";
+    return ft + " ft " + trimNum(rem) + " in";
+  }
+  function sqft(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return trimNum(x) + " sq ft";
+  }
+  function selectedMode() {
+    for (var i = 0; i < modeRadios.length; i++) if (modeRadios[i].checked) return modeRadios[i].value;
+    return "dimensions";
+  }
+  function syncMode() {
+    var mode = selectedMode();
+    $("dimension-fields").hidden = mode !== "dimensions";
+    $("area-fields").hidden = mode !== "area";
+  }
+  function readInputs() {
+    return {
+      mode: selectedMode(),
+      roomLength: fields.roomLength.value,
+      roomWidth: fields.roomWidth.value,
+      openingsWidth: fields.openingsWidth.value,
+      wallArea: fields.wallArea.value,
+      wallHeight: fields.wallHeight.value,
+      rollWidth: fields.rollWidth.value,
+      rollLength: fields.rollLength.value,
+      repeat: fields.repeat.value,
+      matchType: fields.matchType.value,
+      wastePct: fields.wastePct.value
+    };
+  }
+  function showMessages(el, messages, heading) {
+    el.textContent = "";
+    if (!messages || messages.length === 0) { el.hidden = true; return; }
+    if (heading) {
+      var p = document.createElement("p");
+      var strong = document.createElement("strong");
+      strong.textContent = heading;
+      p.appendChild(strong);
+      el.appendChild(p);
+    }
+    if (messages.length === 1) {
+      var single = document.createElement("p");
+      single.textContent = messages[0];
+      el.appendChild(single);
+    } else {
+      var ul = document.createElement("ul");
+      messages.forEach(function (text) {
+        var li = document.createElement("li");
+        li.textContent = text;
+        ul.appendChild(li);
+      });
+      el.appendChild(ul);
+    }
+    el.hidden = false;
+  }
+  function setStat(id, value) { $(id).textContent = value; }
+
+  function render() {
+    var inputs = readInputs();
+    var r = window.calcTool(inputs);
+    lastResult = r;
+    var errEl = $("result-message"), warnEl = $("warn-note"), repeatEl = $("repeat-note");
+    showMessages(errEl, r.errors, "Check these inputs");
+
+    if (!r.ok) {
+      ["out-rolls","out-drops-per-roll","out-strips","out-drop-length"].forEach(function (id) { setStat(id, "—"); });
+      $("out-rolls-sub").textContent = "Fix the highlighted inputs to see an estimate";
+      $("out-drops-per-roll-sub").textContent = "Cut from one roll";
+      $("out-strips-sub").textContent = "Width to cover ÷ roll width";
+      $("out-drop-length-sub").textContent = "Wall height + repeat adjustment";
+      ["bd-width","bd-area","bd-strips","bd-height","bd-adjust","bd-drop-length","bd-drops-per-roll","bd-drops-waste","bd-rolls-no-waste","bd-rolls","bd-spare-drops","bd-spare-length"].forEach(function (id) { setStat(id, "—"); });
+      $("bd-width-label").textContent = r.mode === "area" ? "Wall width (from area)" : "Wall width to cover";
+      warnEl.hidden = true;
+      repeatEl.hidden = true;
+      $("results-sub").textContent = "Enter valid measurements to calculate rolls.";
+      $("copy-status").textContent = "";
+      return;
+    }
+
+    var mode = r.mode;
+    var dims = inputs;
+    $("results-sub").textContent = mode === "dimensions"
+      ? "For a " + trimNum(Number(dims.roomLength)) + " × " + trimNum(Number(dims.roomWidth)) + " ft room with a " + trimNum(Number(dims.wallHeight)) + " ft ceiling" + (Number(dims.openingsWidth) > 0 ? " and " + trimNum(Number(dims.openingsWidth)) + " ft of openings" : "") + "."
+      : "For " + sqft(Number(dims.wallArea)) + " of wall with a " + trimNum(Number(dims.wallHeight)) + " ft ceiling.";
+
+    setStat("out-rolls", r.rollsNeeded + (r.rollsNeeded === 1 ? " roll" : " rolls"));
+    $("out-rolls-sub").textContent = r.rollsWithoutWaste + (r.rollsWithoutWaste === 1 ? " roll" : " rolls") + " without waste · " + trimNum(Number(dims.wastePct)) + "% waste added";
+    setStat("out-drops-per-roll", String(r.dropsPerRoll));
+    $("out-drops-per-roll-sub").textContent = "Floor(" + ftIn(r.rollLengthIn) + " ÷ " + trimNum(r.dropLengthIn) + " in cut)";
+    setStat("out-strips", String(r.stripsNeeded));
+    $("out-strips-sub").textContent = "Ceiling(" + trimNum(r.wallWidthIn) + " in ÷ " + trimNum(r.rollWidthIn) + " in roll)";
+    setStat("out-drop-length", trimNum(r.dropLengthIn) + " in");
+    $("out-drop-length-sub").textContent = r.repeatAdjustmentIn > 0
+      ? "Wall height " + trimNum(r.wallHeightIn) + " in + " + trimNum(r.repeatAdjustmentIn) + " in repeat adjustment"
+      : "Matches the " + trimNum(r.wallHeightIn) + " in wall height";
+
+    $("bd-width-label").textContent = mode === "area" ? "Wall width (from area)" : "Wall width to cover";
+    setStat("bd-width", trimNum(r.wallWidthIn) + " in (" + ftIn(r.wallWidthIn) + ")");
+    setStat("bd-area", sqft(r.wallAreaSqFt));
+    setStat("bd-strips", String(r.stripsNeeded));
+    setStat("bd-height", ftIn(r.wallHeightIn));
+    setStat("bd-adjust", "+" + trimNum(r.repeatAdjustmentIn) + " in per drop");
+    setStat("bd-drop-length", trimNum(r.dropLengthIn) + " in");
+    setStat("bd-drops-per-roll", String(r.dropsPerRoll));
+    setStat("bd-drops-waste", String(r.dropsWithWaste) + " drops (+" + r.wasteDrops + " waste)");
+    setStat("bd-rolls-no-waste", String(r.rollsWithoutWaste));
+    setStat("bd-rolls", String(r.rollsNeeded));
+    setStat("bd-spare-drops", String(r.spareDrops));
+    setStat("bd-spare-length", ftIn(r.spareLengthIn));
+
+    if (r.notes.length > 0) {
+      showMessages(repeatEl, r.notes, "Repeat adjustment notes");
+    } else {
+      repeatEl.hidden = true;
+    }
+
+    var warnings = [];
+    if (r.spareDrops === 0 && r.rollsNeeded !== null) {
+      warnings.push("No spare full drop is left over after the waste allowance. Consider one extra roll if you want a margin for mistakes or future repairs.");
+    }
+    if (Number(dims.wastePct) === 0) {
+      warnings.push("Waste allowance is 0%. Most wallpaper projects use 10% or more for trimming and matching.");
+    }
+    if (Number(dims.repeat) > 0 && r.matchType !== "none" && r.matchType !== "straight" && r.matchType !== "half-drop") {
+      warnings.push("Unknown match type; straight match was used.");
+    }
+    showMessages(warnEl, warnings, "Worth checking");
+    $("copy-status").textContent = "";
+  }
+
+  function summaryText() {
+    var r = lastResult;
+    if (!r || !r.ok) return "";
+    var lines = [];
+    lines.push("Wallpaper roll estimate — Fieldnote");
+    lines.push($("results-sub").textContent);
+    lines.push("Rolls needed: " + r.rollsNeeded + " (" + r.rollsWithoutWaste + " without waste)");
+    lines.push("Usable drops per roll: " + r.dropsPerRoll);
+    lines.push("Drops (strips) needed: " + r.stripsNeeded + " (+" + r.wasteDrops + " waste = " + r.dropsWithWaste + ")");
+    lines.push("Cut length per drop: " + trimNum(r.dropLengthIn) + " in (wall height " + trimNum(r.wallHeightIn) + " in + " + trimNum(r.repeatAdjustmentIn) + " in repeat adjustment)");
+    lines.push("Wall width to cover: " + trimNum(r.wallWidthIn) + " in; wall area: " + trimNum(r.wallAreaSqFt) + " sq ft");
+    lines.push("Roll: " + trimNum(r.rollWidthIn) + " in × " + ftIn(r.rollLengthIn) + "; match: " + r.matchType);
+    lines.push("Spare: " + r.spareDrops + " drop(s), " + ftIn(r.spareLengthIn));
+    if (r.notes.length) lines.push("Notes: " + r.notes.join(" "));
+    return lines.join("\n");
+  }
+
+  function copyResult() {
+    var text = summaryText();
+    var status = $("copy-status");
+    if (!text) { status.textContent = "Fix the input errors first, then copy the estimate."; return; }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var copied = false;
+      try { copied = document.execCommand("copy"); } catch (e) { copied = false; }
+      document.body.removeChild(ta);
+      status.textContent = copied ? "Estimate copied to the clipboard." : "Could not copy automatically. Select the estimate text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        status.textContent = "Estimate copied to the clipboard.";
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  modeRadios.forEach(function (radio) { radio.addEventListener("change", function () { syncMode(); render(); }); });
+  Object.keys(fields).forEach(function (key) {
+    fields[key].addEventListener("input", render);
+    fields[key].addEventListener("change", render);
+  });
+  $("calc-btn").addEventListener("click", render);
+  $("reset-btn").addEventListener("click", function () {
+    $("mode-dimensions").checked = true;
+    fields.roomLength.value = "12";
+    fields.roomWidth.value = "10";
+    fields.openingsWidth.value = "3";
+    fields.wallArea.value = "200";
+    fields.wallHeight.value = "8";
+    fields.rollWidth.value = "20.5";
+    fields.rollLength.value = "33";
+    fields.repeat.value = "24";
+    fields.matchType.value = "straight";
+    fields.wastePct.value = "10";
+    syncMode();
+    render();
+  });
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  syncMode();
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capacitor AdMob + In-App Purchase Starter — Digital Download | Fieldnote</title>
+<meta name="description" content="A Capacitor 8 app starter with AdMob banner ads and one-time in-app purchase boilerplate already wired: native Android and iOS projects, Google test ads by default, a billing facade, paywall UI, entitlement helpers and 66 passing tests.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/capacitor-admob-iap-starter.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Capacitor AdMob + In-App Purchase Starter — Digital Download | Fieldnote">
+<meta property="og:description" content="A Capacitor 8 app starter with AdMob banner ads and one-time in-app purchase boilerplate already wired: native Android and iOS projects, Google test ads by default, a billing facade, paywall UI, entitlement helpers and 66 passing tests.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/capacitor-admob-iap-starter.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/capacitor-admob-iap-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Capacitor AdMob + In-App Purchase Starter — Digital Download | Fieldnote">
+<meta name="twitter:description" content="A Capacitor 8 app starter with AdMob banner ads and one-time in-app purchase boilerplate already wired: native Android and iOS projects, Google test ads by default, a billing facade, paywall UI, entitlement helpers and 66 passing tests.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Capacitor AdMob + In-App Purchase Starter","description":"A Capacitor 8 app starter with AdMob banner ads and one-time in-app purchase boilerplate already wired: native Android and iOS projects, Google test ads by default, a billing facade, paywall UI, entitlement helpers and 66 passing tests.","image":"https://xuan371m.github.io/fieldnote-store/covers/capacitor-admob-iap-starter.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/capacitor-admob-iap-starter.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/capacitor-admob-iap-starter.html","price":"59.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are real AdMob IDs or secrets included?","acceptedAnswer":{"@type":"Answer","text":"No. Only Google's public test IDs are wired (test banner units in code, test app IDs in `AndroidManifest.xml` and `Info.plist`), and testing mode is on by default. Your production app IDs and banner units are placeholders you fill in before release."}},{"@type":"Question","name":"Does the in-app purchase work on the web preview?","acceptedAnswer":{"@type":"Answer","text":"On the web there is no native store, so the demo resolves `'granted'` and unlocks Pro locally so you can test both states in a browser. On Android and iOS the real billing plugin is used. If you want a web build that stays locked, the IAP guide shows the one-line change."}},{"@type":"Question","name":"Is this a subscription?","acceptedAnswer":{"@type":"Answer","text":"No — it is a non-consumable one-time purchase (\"Pro\") that removes ads and unlocks unlimited bookmarks. The facade is small enough to adapt to subscriptions or other products."}},{"@type":"Question","name":"Do I need a billing SDK account?","acceptedAnswer":{"@type":"Answer","text":"No. Billing goes through the open-source `capacitor-plugin-cdv-purchase` plugin, already installed and registered in both native projects. You only need App Store Connect / Play Console products when you are ready to test real purchases."}},{"@type":"Question","name":"Are the native Android and iOS projects included, or do I have to run `cap add`?","acceptedAnswer":{"@type":"Answer","text":"Both native projects are included, already scrubbed to `com.example.starter` with generic icons, splash screens and both plugins configured. `npx cap sync android` and `npx cap sync ios` were verified on this release."}},{"@type":"Question","name":"Were the native Gradle and Xcode builds verified?","acceptedAnswer":{"@type":"Answer","text":"The web build, lint, 66 tests and `cap sync` for both platforms ran clean on Node 26.13.1. The native Gradle/Xcode compile steps need the Android SDK and Xcode, which were not available in the build environment; the README, `codemagic.yaml` and `docs/RELEASE-CHECKLIST.md` give the exact commands and store steps."}},{"@type":"Question","name":"Can I use it in client apps and paid store releases?","acceptedAnswer":{"@type":"Answer","text":"Yes. The license covers unlimited personal and commercial apps for one buyer, including apps you publish on the App Store and Google Play. You may not resell or redistribute the source as a starter kit or template."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Capacitor AdMob + In-App Purchase Starter</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Digital download · instant download</div>
+        <h1>Capacitor AdMob + In-App Purchase Starter</h1>
+        <p class="lede">A Capacitor 8 app starter with AdMob banner ads and one-time in-app purchase boilerplate already wired: native Android and iOS projects, Google test ads by default, a billing facade, paywall UI, entitlement helpers and 66 passing tests.</p>
+        <ul class="checks">
+          <li>Complete React 19 + TypeScript 6 + Capacitor 8 starter with 66 passing Vitest tests across 11 files</li>
+          <li>AdMob banner module: lazy import, web-safe no-op, serialized show/remove queue, initialize-once, tab-bar offset, error swallowing</li>
+          <li>Google test ads by default (test banner units + testing-mode initialization); production units resolved from `VITE_ADMOB_*` env vars</li>
+          <li>One-time in-app purchase boilerplate with `capacitor-plugin-cdv-purchase`: register non-consumable, finish transactions, initialize, order, check ownership, restore</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$59<small>one-time · one .zip download</small></div>
+          <button class="btn" data-product="capacitor-admob-iap-starter" disabled data-checkout-url="https://buy.stripe.com/3cI8wQ3R74R7fVWao83ZK1U">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/capacitor-admob-iap-starter.png" alt="Capacitor AdMob + In-App Purchase Starter cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>React + Capacitor developers shipping ad-supported Android and iOS apps with a one-time &quot;remove ads / unlock Pro&quot; purchase, indie developers who want a tested starting point instead of wiring two native plugins from scratch, and teams standardising how ads and entitlements are structured across apps.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>Complete source starter (.zip) · React 19 + TypeScript 6 + Capacitor 8 · Android + iOS projects included · 66 Vitest tests · 4 docs</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>AdMob banner module</h3>
+          <p>lazy plugin import, web-safe no-op, serialized show/remove queue, initialize-once in testing mode, automatic bottom margin measured from `.tab-bar`, per-platform ad unit resolution, configurable test vs production units</p>
+        </div>
+        <div class="card">
+          <h3>In-app purchase module</h3>
+          <p>`capacitor-plugin-cdv-purchase` facade for a non-consumable Pro product, `requestPlus()` and `restorePlus()` returning `&#39;granted&#39; | &#39;unavailable&#39; | &#39;failed&#39;`, injectable `BillingFacade` for tests or other providers, transaction finishing on `approved`</p>
+        </div>
+        <div class="card">
+          <h3>Entitlements</h3>
+          <p>pure helpers: `adsEnabled`, `adsRemoved`, `canAddBookmark(count, unlocked)` with a free cap of 3, `freeSlotsLeft`</p>
+        </div>
+        <div class="card">
+          <h3>State hooks</h3>
+          <p>`useUnlock` (persisted Pro flag with injectable storage, only persists on granted) and `useBookmarks` (free cap, URL normalisation, corrupt-storage sanitising, add/remove/clear)</p>
+        </div>
+        <div class="card">
+          <h3>UI components</h3>
+          <p>`AdSlot` (placeholder frame + Remove ads link, drives the native banner lifecycle) and `UpgradeCard` (benefits list, Unlock Pro, Restore purchase, busy states, result messages, Pro-active state)</p>
+        </div>
+        <div class="card">
+          <h3>Demo app (Bookmarks)</h3>
+          <p>add/remove bookmarks, free counter, cap card with Go Pro, Pro badge, two-tab layout with a tab bar, settings screen with test-ads note, product ID and reset-demo control</p>
+        </div>
+        <div class="card">
+          <h3>Android project</h3>
+          <p>scrubbed to `com.example.starter`, AdMob test `APPLICATION_ID` in `AndroidManifest.xml` with a replace-before-release comment, generic launcher icons, adaptive icon foregrounds and splash screens, Gradle wrapper, Capacitor 8 plugin wiring</p>
+        </div>
+        <div class="card">
+          <h3>iOS project</h3>
+          <p>scrubbed to `com.example.starter`, AdMob test `GADApplicationIdentifier` and `SKAdNetworkItems` in `Info.plist`, generic app icon and splash, SPM `Package.swift` including both plugins</p>
+        </div>
+        <div class="card">
+          <h3>CI recipe</h3>
+          <p>`codemagic.yaml` with Android debug APK and iOS simulator workflows (generic names, unsigned)</p>
+        </div>
+        <div class="card">
+          <h3>Config placeholders</h3>
+          <p>`.env.example` for app name, product ID, test-ads toggle and production banner unit IDs</p>
+        </div>
+        <div class="card">
+          <h3>Documentation</h3>
+          <p>`README.md`, `docs/ADMOB.md` (test vs production, banner lifecycle, consent/UMP notes, swapping networks), `docs/IAP.md` (store setup for App Store Connect and Play Console, facade internals, restore flow, testing, other providers) and `docs/RELEASE-CHECKLIST.md`</p>
+        </div>
+        <div class="card">
+          <h3>License and attribution</h3>
+          <p>commercial single-buyer license plus attribution and dependency notes</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Adding ads and an in-app purchase to a Capacitor app means touching a lot of small, easy-to-get-wrong pieces: plugin registration in two native projects, AdMob app IDs and test units, a banner that must sit above your tab bar, a non-consumable product that initializes and restores correctly, and UI states for granted, failed and unavailable purchases. This starter gives you all of it in one clean, readable codebase you own.</p>
+<p>It ships a working demo app, <strong>Bookmarks</strong>, that exercises the whole loop: free users can save three bookmarks and see an ad slot; Pro is a one-time unlock that removes the banner and lifts the cap. The browser preview works with no SDKs (the ad slot shows a placeholder and Pro unlocks locally for testing), while the included Android and iOS projects run the real AdMob and StoreKit 2 / Google Play Billing plugins with Google&#39;s official test ad units, so development is safe by default.</p>
+<h3>How it works</h3>
+<p><code>AdSlot</code> renders when <code>adsEnabled(unlocked)</code> is true and calls <code>showBannerAd()</code>; on unmount or when Pro activates it calls <code>removeBannerAd()</code>. On a device the module lazily imports <code>@capacitor-community/admob</code>, initializes once with <code>{ initializeForTesting }</code>, and shows a bottom-centered banner with the tab-bar height as margin. On the web it is a no-op.</p>
+<p><code>useUnlock()</code> exposes <code>unlockPlus()</code> and <code>restorePurchase()</code>, which call <code>requestPlus()</code> / <code>restorePlus()</code>. Those resolve your injected facade, the native <code>capacitor-plugin-cdv-purchase</code> facade when the plugin is available, or <code>null</code> on the web (where the demo resolves <code>&#39;granted&#39;</code> so you can click through both states). The native facade registers the non-consumable product (<code>starter_pro</code> by default), initializes the store for the current platform, opens the product&#39;s offer and confirms ownership. Results map to plain-language messages in <code>UpgradeCard</code>.</p>
+<p>Everything is configurable without touching code: app name, product ID, test-ads toggle and production banner IDs live in <code>.env</code>; app IDs and display names live in the clearly marked native placeholders.</p>
+<h3>Good for</h3>
+<p>React + Capacitor developers shipping ad-supported Android and iOS apps with a one-time &quot;remove ads / unlock Pro&quot; purchase, indie developers who want a tested starting point instead of wiring two native plugins from scratch, and teams standardising how ads and entitlements are structured across apps.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Are real AdMob IDs or secrets included?</h3>
+          <p>No. Only Google&#39;s public test IDs are wired (test banner units in code, test app IDs in `AndroidManifest.xml` and `Info.plist`), and testing mode is on by default. Your production app IDs and banner units are placeholders you fill in before release.</p>
+        </div>
+        <div class="qa">
+          <h3>Does the in-app purchase work on the web preview?</h3>
+          <p>On the web there is no native store, so the demo resolves `&#39;granted&#39;` and unlocks Pro locally so you can test both states in a browser. On Android and iOS the real billing plugin is used. If you want a web build that stays locked, the IAP guide shows the one-line change.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this a subscription?</h3>
+          <p>No — it is a non-consumable one-time purchase (&quot;Pro&quot;) that removes ads and unlocks unlimited bookmarks. The facade is small enough to adapt to subscriptions or other products.</p>
+        </div>
+        <div class="qa">
+          <h3>Do I need a billing SDK account?</h3>
+          <p>No. Billing goes through the open-source `capacitor-plugin-cdv-purchase` plugin, already installed and registered in both native projects. You only need App Store Connect / Play Console products when you are ready to test real purchases.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the native Android and iOS projects included, or do I have to run `cap add`?</h3>
+          <p>Both native projects are included, already scrubbed to `com.example.starter` with generic icons, splash screens and both plugins configured. `npx cap sync android` and `npx cap sync ios` were verified on this release.</p>
+        </div>
+        <div class="qa">
+          <h3>Were the native Gradle and Xcode builds verified?</h3>
+          <p>The web build, lint, 66 tests and `cap sync` for both platforms ran clean on Node 26.13.1. The native Gradle/Xcode compile steps need the Android SDK and Xcode, which were not available in the build environment; the README, `codemagic.yaml` and `docs/RELEASE-CHECKLIST.md` give the exact commands and store steps.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it in client apps and paid store releases?</h3>
+          <p>Yes. The license covers unlimited personal and commercial apps for one buyer, including apps you publish on the App Store and Google Play. You may not resell or redistribute the source as a starter kit or template.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/home-inventory-tracker.html">
+          <img src="../covers/home-inventory-tracker.png" alt="Home Inventory &amp; Warranty Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Home Inventory &amp; Warranty Tracker</h3>
+            <p>Know what you own, what it cost and exactly when each warranty runs out — a formula-driven Excel workbook with an insurance-ready dashboard.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/obsidian-life-os-vault.html">
+          <img src="../covers/obsidian-life-os-vault.png" alt="Obsidian Life OS Vault cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Obsidian Life OS Vault</h3>
+            <p>A calm, plain-text system for running your days, weeks, projects and goals in Obsidian. 21 files, 6 templates, zero plugins required.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/adhd-daily-planner.html">
+          <img src="../covers/adhd-daily-planner.png" alt="ADHD-Friendly Daily Planner cover" loading="lazy">
+          <div class="rc-body">
+            <h3>ADHD-Friendly Daily Planner</h3>
+            <p>A calm, low-clutter daily page with brain dump, top 3 priorities, time blocks, habit anchors, medication and water tracking — 14 printable pages made for ADHD brains.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

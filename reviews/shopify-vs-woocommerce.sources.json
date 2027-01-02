@@ -1,0 +1,506 @@
+{
+  "page": "store/site/reviews/shopify-vs-woocommerce.html",
+  "slug": "shopify-vs-woocommerce",
+  "title": "Shopify vs WooCommerce for Small Stores",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Comparison of Shopify and WooCommerce for small stores on total cost of ownership, setup and maintenance effort, themes and customization, payments and checkout, and verdict by technical comfort. Standard US list prices in USD, excluding promotional trials, domains, taxes and optional apps unless stated. Opinions are framed as Fieldnote assessment based on the cited facts. No paid placements, customer reviews, star ratings or testimonials are used.",
+  "affiliate_disclosure": "Affiliate disclosure is shown at the top of the page before the H1: 'This page contains affiliate links. If you sign up or buy through them, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Shopify or WooCommerce, and our assessment is based on the official pricing and documentation cited on this page, checked December 31, 2026.'",
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:shopify:https://www.shopify.com/}}",
+      "program": "shopify",
+      "destination": "https://www.shopify.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Shopify)",
+        "verdict CTA row (Start with Shopify)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:woocommerce:https://woocommerce.com/}}",
+      "program": "woocommerce",
+      "destination": "https://woocommerce.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Explore WooCommerce)",
+        "verdict CTA row (Download WooCommerce)"
+      ]
+    }
+  ],
+  "notes": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing/documentation pages are plain citation links with rel='nofollow noopener' and are not affiliate links.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Shopify Pricing",
+      "url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Shopify Help Center — Adding, previewing, and buying themes",
+      "url": "https://help.shopify.com/en/manual/online-store/themes/adding-themes",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S3",
+      "name": "Shopify Theme Store",
+      "url": "https://themes.shopify.com/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor marketplace"
+    },
+    {
+      "id": "S4",
+      "name": "Shopify Help Center — Payments",
+      "url": "https://help.shopify.com/en/manual/payments",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S5",
+      "name": "WooCommerce Pricing",
+      "url": "https://woocommerce.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S6",
+      "name": "WooCommerce Subscriptions",
+      "url": "https://woocommerce.com/products/woocommerce-subscriptions/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S7",
+      "name": "WooCommerce Themes — Official WooCommerce Marketplace",
+      "url": "https://woocommerce.com/product-category/themes/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor marketplace"
+    },
+    {
+      "id": "S8",
+      "name": "WooPayments",
+      "url": "https://woocommerce.com/payments/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S9",
+      "name": "WooPayments: Fees Documentation",
+      "url": "https://woocommerce.com/document/woocommerce-payments/fees/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S10",
+      "name": "WooCommerce store editing documentation",
+      "url": "https://woocommerce.com/document/woocommerce-blocks/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S11",
+      "name": "WordPress.org Plugin Directory — WooCommerce",
+      "url": "https://wordpress.org/plugins/woocommerce/",
+      "checked_date": "2026-12-31",
+      "type": "official plugin directory listing"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "topic": "Shopify plan prices",
+      "claim": "Shopify lists Basic at $39/month billed monthly or $29/month billed yearly, Grow at $105/month monthly or $79/month yearly, Advanced at $399/month monthly or $299/month yearly, and Plus starting at $2,300/month.",
+      "source_id": "S1",
+      "quote": "Pay monthly $39 USD/mo $105 USD/mo $399 USD/mo Starts at $2,300 USD/mo Pay yearly $29 USD/mo $79 USD/mo $299 USD/mo",
+      "page_mentions": [
+        "Basic $29/mo billed yearly or $39/mo billed monthly",
+        "Grow $79/mo yearly or $105/mo monthly",
+        "Advanced $299/mo yearly or $399/mo monthly",
+        "Plus from $2,300/mo"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C02",
+      "topic": "Shopify introductory offer",
+      "claim": "Shopify advertises a 3-day free trial followed by $1/month for three months on its pricing page.",
+      "source_id": "S1",
+      "quote": "Try 3 days free, then $1/month for 3 months.",
+      "page_mentions": [
+        "3-day free trial followed by $1/month for three months"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C03",
+      "topic": "Shopify hosting included",
+      "claim": "Shopify plans include unlimited web hosting, custom domain support and a free SSL certificate; Shopify's FAQ states stores do not need to buy separate hosting and get unlimited bandwidth with no bandwidth fees.",
+      "source_id": "S1",
+      "quote": "Unlimited web hosting Custom domain name Free SSL certificate ... Shopify includes secure commerce hosting with your Shopify plan, so you don't need to buy separate hosting. Shopify also includes unlimited bandwidth (no bandwidth fees) and provides a free TLS/SSL certificate for domains you add to Shopify.",
+      "page_mentions": [
+        "unlimited web hosting, custom domain support and a free SSL certificate",
+        "stores do not need to buy separate hosting and get unlimited bandwidth with no bandwidth fees"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C04",
+      "topic": "Shopify card processing rates",
+      "claim": "Shopify Payments online standard card rates are 2.9% + 30¢ on Basic, 2.7% + 30¢ on Grow, 2.5% + 30¢ on Advanced and 2.25% + 30¢ on Plus; online international rates add 1% and Basic in-person card rate is 2.6% + 10¢.",
+      "source_id": "S1",
+      "quote": "Card rates from 2.9% + 30¢ USD ... Card rates from 2.7% + 30¢ USD ... Card rates from 2.5% + 30¢ USD ... Card rates from 2.25% + 30¢ USD ... Online standard card rates 2.9% + 30¢ 2.7% + 30¢ 2.5% + 30¢ 2.25% + 30¢ ... Online international rates + 1% + 1% + 1% + 1% ... In-person card rates 2.6% + 10¢ 2.5% + 10¢ 2.4% + 10¢ 2.3% + 10¢",
+      "page_mentions": [
+        "2.9% + 30¢ on Basic, 2.7% + 30¢ on Grow, 2.5% + 30¢ on Advanced, 2.25% + 30¢ on Plus",
+        "online international rates adding 1%",
+        "in-person card rates from 2.6% + 10¢ on Basic"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C05",
+      "topic": "Shopify third-party transaction fees",
+      "claim": "Shopify charges third-party transaction fees of 2% on Basic, 1% on Grow, 0.6% on Advanced and 0.2% on Plus when a merchant uses a third-party payment provider instead of Shopify Payments.",
+      "source_id": "S1",
+      "quote": "Third-party transaction fees 2% 1% 0.6% 0.2% ... Third-party transaction fees may apply when you use a third-party payment provider (instead of Shopify Payments). The rate depends on your plan.",
+      "page_mentions": [
+        "2% on Basic, 1% on Grow, 0.6% on Advanced, 0.2% on Plus when using a provider other than Shopify Payments",
+        "Shopify charges an extra 2% on Basic, 1% on Grow, 0.6% on Advanced or 0.2% on Plus"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C06",
+      "topic": "Shopify checkout customization by plan",
+      "claim": "Shopify lists checkout customization as Limited on Basic, Grow and Advanced and Full on Plus.",
+      "source_id": "S1",
+      "quote": "Checkout customization Limited Limited Limited Full",
+      "page_mentions": [
+        "Limited on Basic, Grow and Advanced; Full on Plus",
+        "Checkout customization is listed as Limited on Basic, Grow and Advanced and Full on Plus"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C07",
+      "topic": "Shopify tax calculations",
+      "claim": "Shopify plan features include automated sales tax calculations.",
+      "source_id": "S1",
+      "quote": "Automated sales tax calculations",
+      "page_mentions": [
+        "automated sales tax calculations"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C08",
+      "topic": "Shopify apps",
+      "claim": "Shopify plans can integrate with thousands of apps.",
+      "source_id": "S1",
+      "quote": "Integrate with 1000s of apps",
+      "page_mentions": [
+        "Shopify App Store"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C09",
+      "topic": "Shopify theme types and licensing",
+      "claim": "Shopify stores can add free themes developed by Shopify or try and buy paid themes from the Shopify Theme Store created by third-party theme developers; paid themes are licensed only to the store where purchased and paid theme transactions are final sale.",
+      "source_id": "S2",
+      "quote": "You can add a free theme from your Shopify admin. ... You can try a paid theme from the Shopify Theme Store. ... You can preview any theme and customize it using the theme editor. ... When you buy a theme from the Shopify Theme Store, that theme is licensed only to the store that you originally bought it for. ... Paid themes are created by third-party theme developers. ... When purchasing a third-party theme from the Shopify Theme Store, these transactions are considered final sale. ... If you need advanced customizations, but don't have experience developing websites with HTML, CSS, and JavaScript, then consider hiring a Shopify Partner.",
+      "page_mentions": [
+        "free themes developed by Shopify",
+        "paid themes from the Shopify Theme Store, which are created by third-party theme developers",
+        "licensed only to the store where you bought them",
+        "paid theme transactions are final sale",
+        "Themes can be previewed and customized in Shopify's theme editor",
+        "Shopify suggests hiring a Shopify Partner for advanced customizations"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/online-store/themes/adding-themes",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Adding, previewing, and buying themes"
+    },
+    {
+      "id": "C10",
+      "topic": "Shopify theme limits by plan",
+      "claim": "Stores on Basic, Grow and Advanced can add up to 20 themes; stores on Shopify Plus can add up to 100 themes.",
+      "source_id": "S2",
+      "quote": "Stores and organizations on the Basic, Grow, and Advanced plans can add up to 20 themes. ... Stores and organizations on the Shopify Plus plan can add up to 100 themes.",
+      "page_mentions": [
+        "up to 20 themes on Basic, Grow and Advanced and up to 100 on Plus",
+        "up to 20 themes on Basic, Grow and Advanced, and up to 100 on Plus"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/online-store/themes/adding-themes",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Adding, previewing, and buying themes"
+    },
+    {
+      "id": "C11",
+      "topic": "Shopify Theme Store pricing",
+      "claim": "The Shopify Theme Store includes a free-themes filter alongside paid theme listings; prices visible on the storefront at check time ranged from $150 to $500, including Luxe at $500, Enterprise at $420 and Nuxio at $340.",
+      "source_id": "S3",
+      "quote": "Free themes ... Luxe $500 100% Enterprise $420 90% Nuxio $340 100% ... observed listed prices on themes.shopify.com included $150, $220, $280, $320, $340, $380, $400, $420 and $500.",
+      "page_mentions": [
+        "free-theme filter sat alongside paid listings with visible prices from $150 to $500",
+        "Luxe at $500, Enterprise at $420 and Nuxio at $340"
+      ],
+      "source_url": "https://themes.shopify.com/",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Theme Store"
+    },
+    {
+      "id": "C12",
+      "topic": "Shopify payment providers",
+      "claim": "Shopify merchants can use Shopify Payments, a third-party payment provider, or both together; Shopify's help center lists over 100 other credit card providers and mentions Shop Pay and accelerated checkouts.",
+      "source_id": "S4",
+      "quote": "you can use Shopify Payments, a third-party provider, or both together. ... Choose from over 100 other credit card providers, alone or alongside Shopify Payments. ... you can activate Shop Pay to allow customers to save their shipping and payment information to help them check out faster. ... Some other payment providers, such as Paypal, Amazon Pay, Apple Pay, and Google Pay, also offer accelerated checkout buttons",
+      "page_mentions": [
+        "over 100 other credit card providers alone or alongside Shopify Payments",
+        "can activate Shop Pay and accelerated checkouts"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/payments",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Payments"
+    },
+    {
+      "id": "C13",
+      "topic": "WooCommerce core is free",
+      "claim": "WooCommerce is the free, open-source ecommerce platform for WordPress; its core platform is free with no monthly subscription and no revenue share.",
+      "source_id": "S5",
+      "quote": "WooCommerce is the free, Open Source ecommerce platform for WordPress. ... Core platform: WooCommerce Free, with no monthly subscription. ... 0 % revenue share",
+      "page_mentions": [
+        "WooCommerce is a free, open-source plugin you run on WordPress hosting",
+        "Core platform is free with no monthly subscription and no revenue share"
+      ],
+      "source_url": "https://woocommerce.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce Pricing"
+    },
+    {
+      "id": "C14",
+      "topic": "WooCommerce hosting cost range",
+      "claim": "WooCommerce's pricing page estimates hosting at $25–$350/month for most stores, scaling with traffic and performance needs.",
+      "source_id": "S5",
+      "quote": "Hosting: Choose your provider $25 – $350/month for most stores, but scales with traffic and performance needs.",
+      "page_mentions": [
+        "$25–$350/month for most stores",
+        "$25 to $350 per month for most stores according to WooCommerce"
+      ],
+      "source_url": "https://woocommerce.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce Pricing"
+    },
+    {
+      "id": "C15",
+      "topic": "WooCommerce extension prices",
+      "claim": "WooCommerce lists extensions at $29–$299/year per extension.",
+      "source_id": "S5",
+      "quote": "Extensions: Add à la carte $29 – $299/year per extension to enhance your store.",
+      "page_mentions": [
+        "$29–$299/year each",
+        "$29–$299/year per extension"
+      ],
+      "source_url": "https://woocommerce.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce Pricing"
+    },
+    {
+      "id": "C16",
+      "topic": "WooCommerce third-party payment fee",
+      "claim": "WooCommerce's pricing comparison lists no additional fee for using a third-party payment solution.",
+      "source_id": "S5",
+      "quote": "Additional fee for using third-party payment solution None 2% per transaction 0.6% per transaction 0.2% per transaction 2% per transaction None None None None",
+      "page_mentions": [
+        "None listed for using a third-party payment solution",
+        "WooCommerce lists no additional fee for using a third-party payment solution",
+        "WooCommerce lists no platform fee, no revenue share and no additional fee for using a third-party payment solution"
+      ],
+      "source_url": "https://woocommerce.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce Pricing"
+    },
+    {
+      "id": "C17",
+      "topic": "WooCommerce payment freedom",
+      "claim": "WooCommerce says merchants can use any gateway or BNPL provider without penalty, run multiple gateways and negotiate processor rates directly as volume grows, and customize checkout without forced upgrades.",
+      "source_id": "S5",
+      "quote": "Use any gateway or BNPL provider without penalty. Run multiple gateways to maximize conversion. Negotiate processor rates directly as volume grows. Customize your checkout without forced upgrades.",
+      "page_mentions": [
+        "use any gateway or BNPL provider without penalty, run multiple gateways and negotiate processor rates directly as volume grows",
+        "customize checkout without forced upgrades"
+      ],
+      "source_url": "https://woocommerce.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce Pricing"
+    },
+    {
+      "id": "C18",
+      "topic": "WooCommerce Subscriptions price and terms",
+      "claim": "WooCommerce Subscriptions is a paid annual extension at $279 for a 1-year plan with a 30-day money-back guarantee and integrates with over 25 payment gateways for automatic recurring payments.",
+      "source_id": "S6",
+      "quote": "1-year plan $279 ... It's a paid annual extension with a 30-day money-back guarantee. ... integrates with over 25 payment gateways for automatic recurring payments",
+      "page_mentions": [
+        "$279 for a 1-year plan",
+        "paid annual extension at $279 for a 1-year plan",
+        "integrates with over 25 payment gateways for automatic recurring payments"
+      ],
+      "source_url": "https://woocommerce.com/products/woocommerce-subscriptions/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce Subscriptions"
+    },
+    {
+      "id": "C19",
+      "topic": "WooCommerce theme marketplace",
+      "claim": "WooCommerce's official theme marketplace listed 136 themes at check time; theme listings on the first page showed prices of $49, $59, $69 and $79 per year.",
+      "source_id": "S7",
+      "quote": "136 themes ... Price $49 annually ... Price $59 annually ... Price $69 annually ... Price $79 annually",
+      "page_mentions": [
+        "136 themes",
+        "$49, $59, $69 and $79 per year",
+        "$49–$79/year"
+      ],
+      "source_url": "https://woocommerce.com/product-category/themes/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce Themes — Official WooCommerce Marketplace"
+    },
+    {
+      "id": "C20",
+      "topic": "WooPayments pricing model",
+      "claim": "WooCommerce says WooPayments can be installed at no cost on a pay-as-you-go basis with no setup costs or monthly fees for online payments.",
+      "source_id": "S8",
+      "quote": "Download and install WooPayments at no cost: pay as you go, without setup costs or monthly fees.",
+      "page_mentions": [
+        "install it at no cost and pay as you go without setup costs or monthly fees",
+        "WooPayments says it has no setup fees or monthly fees for online payments"
+      ],
+      "source_url": "https://woocommerce.com/payments/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooPayments"
+    },
+    {
+      "id": "C21",
+      "topic": "WooPayments fee rates",
+      "claim": "WooPayments' fees documentation states no setup fees or monthly fees for online payments and lists US card rate 2.90% + $0.30, in-person rate 2.70% + $0.10, international payment fee +1.50%, currency conversion fee +1.00% and dispute fee $15.00.",
+      "source_id": "S9",
+      "quote": "WooPayments uses a pay-as-you-go pricing model. In other words, there are no setup fees, monthly fees for online payments, or other hidden charges. ... Cards 2.90% + $0.30 +1.50% +1.00% $15.00 ... In-person 2.70% + $0.10 +1.00% +1.00% $15.00",
+      "page_mentions": [
+        "2.90% + $0.30",
+        "2.70% + $0.10",
+        "international payment fee of +1.50%, a currency conversion fee of +1.00% and a $15.00 dispute fee"
+      ],
+      "source_url": "https://woocommerce.com/document/woocommerce-payments/fees/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooPayments: Fees Documentation"
+    },
+    {
+      "id": "C22",
+      "topic": "WooCommerce checkout customization",
+      "claim": "WooCommerce's store editing guide covers using blocks, block themes and full-site editing, including cart and checkout blocks and customizing the checkout page.",
+      "source_id": "S10",
+      "quote": "Welcome to our guide to customizing your WooCommerce store using blocks, block themes, and full-site editing. ... Use cart and checkout blocks for a conversion-optimized checkout experience. ... Customizing the Checkout Page",
+      "page_mentions": [
+        "cart and checkout blocks and documents how to customize the checkout page",
+        "WooCommerce's store editing documentation covers customizing the shop page, product catalog and single product templates with blocks and the Site Editor",
+        "you can also use WordPress block themes",
+        "WordPress block themes are also an option",
+        "WooCommerce also works with block themes and the site editor"
+      ],
+      "source_url": "https://woocommerce.com/document/woocommerce-blocks/",
+      "checked_date": "2026-12-31",
+      "source_name": "WooCommerce store editing documentation"
+    },
+    {
+      "id": "C23",
+      "topic": "WooCommerce plugin requirements and install base",
+      "claim": "The WordPress.org WooCommerce plugin listing showed version 11.4.2, 7+ million active installations, and requirements of WordPress 7.1 or higher and PHP 7.4 or higher; the listing notes the plugin is free with additional paid commercial upgrades or support.",
+      "source_id": "S11",
+      "quote": "Version 11.4.2 ... Active installations 7+ million ... WordPress version 7.1 or higher ... PHP version 7.4 or higher ... This plugin is free but offers additional paid commercial upgrades or support.",
+      "page_mentions": [
+        "version 11.4.2 at check time, with 7+ million active installations",
+        "requirements of WordPress 7.1 or higher and PHP 7.4 or higher"
+      ],
+      "source_url": "https://wordpress.org/plugins/woocommerce/",
+      "checked_date": "2026-12-31",
+      "source_name": "WordPress.org Plugin Directory — WooCommerce"
+    },
+    {
+      "id": "C27",
+      "topic": "WooCommerce data ownership",
+      "claim": "WordPress.org's WooCommerce listing states that the open-source license means store owners retain full ownership of their store's content and data.",
+      "source_id": "S11",
+      "quote": "The freedom of open-source means you retain full ownership of your store’s content and data forever.",
+      "page_mentions": [
+        "WordPress.org notes you retain ownership of your store's content and data"
+      ],
+      "source_url": "https://wordpress.org/plugins/woocommerce/",
+      "checked_date": "2026-12-31",
+      "source_name": "WordPress.org Plugin Directory — WooCommerce"
+    },
+    {
+      "id": "C24",
+      "topic": "Worked example 1 arithmetic",
+      "claim": "Illustrative arithmetic for $2,000/month in online sales (100 orders/month at $20 average order, 1,200 orders and $24,000/year): Shopify Basic yearly $348 + 2.9% x $24,000 ($696) + $0.30 x 1,200 ($360) = about $1,404/year; WooCommerce with $25/month hosting ($300) + WooPayments 2.90% x $24,000 ($696) + $0.30 x 1,200 ($360) = about $1,356/year; with $50/month hosting the WooCommerce total is about $1,656/year.",
+      "source_id": "S1",
+      "quote": "Shopify Basic yearly billing $29 USD/mo ($348/year) and card rate 2.9% + 30¢ USD; WooPayments US card rate 2.90% + $0.30 and hosting $25 – $350/month (sources S1, S5, S9); arithmetic performed by Fieldnote with stated assumptions.",
+      "page_mentions": [
+        "$1,404/year",
+        "$1,356/year",
+        "$1,656/year"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C25",
+      "topic": "Worked example 2 arithmetic",
+      "claim": "Illustrative arithmetic for $10,000/month in online sales (500 orders/month at $20 average order, 6,000 orders and $120,000/year): Shopify Basic about $5,628/year, Grow about $5,988/year, Advanced about $8,388/year; WooCommerce with $25/month hosting about $5,580/year and with $350/month hosting about $9,480/year; at $25,000/month Basic and Grow both total about $13,548/year.",
+      "source_id": "S1",
+      "quote": "Shopify plan prices and card rates from S1 (Basic $29/mo yearly, 2.9% + 30¢; Grow $79/mo yearly, 2.7% + 30¢; Advanced $299/mo yearly, 2.5% + 30¢); WooCommerce hosting range $25 – $350/month from S5; WooPayments US card rate 2.90% + $0.30 from S9; arithmetic performed by Fieldnote with stated assumptions.",
+      "page_mentions": [
+        "$5,628/year",
+        "$5,580/year",
+        "$9,480/year",
+        "$5,988/year",
+        "$8,388/year",
+        "$13,548/year"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C26",
+      "topic": "Third-party payment fee illustration",
+      "claim": "Illustrative arithmetic: Shopify's 2% third-party transaction fee on Basic applied to $24,000 in annual sales equals $480/year.",
+      "source_id": "S1",
+      "quote": "Third-party transaction fees 2% 1% 0.6% 0.2% (arithmetic: 2% x $24,000 = $480)",
+      "page_mentions": [
+        "$480/year on Basic"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    }
+  ]
+}

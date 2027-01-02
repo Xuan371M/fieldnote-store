@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Menu Margin Calculator — Plate Cost &amp; Menu Price | Fieldnote</title>
+<meta name="description" content="Free restaurant menu margin calculator: enter plate cost and a target food cost percent to get a suggested menu price, profit per plate and gross margin. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/restaurant-menu-margin-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Restaurant Menu Margin Calculator — Plate Cost &amp; Menu Price | Fieldnote">
+<meta property="og:description" content="Free restaurant menu margin calculator: enter plate cost and a target food cost percent to get a suggested menu price, profit per plate and gross margin. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/restaurant-menu-margin-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Restaurant Menu Margin Calculator — Plate Cost &amp; Menu Price | Fieldnote">
+<meta name="twitter:description" content="Free restaurant menu margin calculator: enter plate cost and a target food cost percent to get a suggested menu price, profit per plate and gross margin. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Restaurant Menu Margin Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Menu pricing calculator · No sign-up</div>
+      <h1>Restaurant Menu Margin Calculator</h1>
+      <p class="lede">Enter your plate cost and a target food cost percent to get a suggested menu price, the profit left per plate and your gross margin — then compare it with the price you charge today.</p>
+      <p class="hero-note">Plate cost is what one serving of food costs you: ingredients, garnish, cooking oil and any takeout packaging. The calculator prices the plate against your target food cost percent. Everything runs in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your menu item</h2>
+          <p class="panel-sub">Enter the plate cost and your target food cost. The current menu price is optional — add it to see how today's price compares.</p>
+
+          <div class="input-row">
+            <div class="field" id="field-plate-cost">
+              <label class="field-label" for="plateCost">Plate cost ($)</label>
+              <input id="plateCost" type="number" inputmode="decimal" step="0.01" min="0.01" value="6.40" placeholder="6.40">
+              <span class="hint">Food and packaging cost for one serving.</span>
+            </div>
+            <div class="field" id="field-target-food-cost">
+              <label class="field-label" for="targetFoodCostPct">Target food cost (%)</label>
+              <input id="targetFoodCostPct" type="number" inputmode="decimal" step="0.1" min="0.1" max="99.9" value="30" placeholder="30">
+              <span class="hint">Share of the menu price the plate cost should be. Enter 30 for 30%.</span>
+            </div>
+          </div>
+
+          <div class="field" id="field-menu-price">
+            <label class="field-label" for="menuPrice">Current menu price ($) <span style="font-weight:600;color:var(--muted)">— optional</span></label>
+            <input id="menuPrice" type="number" inputmode="decimal" step="0.01" min="0.01" value="18.00" placeholder="18.00">
+            <span class="hint">What the dish sells for today. Leave blank to see only the suggested price.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="entree">Dinner entrée: $6.40 plate, 30% target, $18.00 price</button>
+              <button type="button" class="preset-btn" data-preset="cafe">Café lunch: $3.15 plate, 32% target, $9.50 price</button>
+              <button type="button" class="preset-btn" data-preset="special">Low-margin special: $4.50 plate, 45% target, $10.00 price</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The menu price breakdown</h2>
+          <p class="panel-sub" id="results-sub">A $6.40 plate cost at a 30.00% target food cost.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Suggested menu price</div>
+              <div class="v" id="out-suggested">—</div>
+              <div class="s" id="out-suggested-sub">Plate cost ÷ target food cost %</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit per plate</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">Suggested price minus plate cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Gross margin</div>
+              <div class="v" id="out-margin">—</div>
+              <div class="s" id="out-margin-sub">100% minus target food cost %</div>
+            </div>
+            <div class="stat">
+              <div class="k">Current food cost</div>
+              <div class="v" id="out-current-food-cost">—</div>
+              <div class="s" id="out-current-food-cost-sub">Plate cost ÷ current menu price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit at current price</div>
+              <div class="v" id="out-current-profit">—</div>
+              <div class="s" id="out-current-profit-sub">Current price minus plate cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Price per $1 of plate cost</div>
+              <div class="v" id="out-multiplier">—</div>
+              <div class="s" id="out-multiplier-sub">Suggested price ÷ plate cost</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Plate cost, suggested menu price and current price comparison</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Plate cost per serving</td><td class="num" id="bd-plate-cost">—</td></tr>
+                <tr><td>Target food cost %</td><td class="num" id="bd-target-food-cost">—</td></tr>
+                <tr class="total"><td>Suggested menu price (plate cost ÷ target food cost %)</td><td class="num" id="bd-suggested">—</td></tr>
+                <tr><td>Profit per plate at suggested price</td><td class="num" id="bd-profit">—</td></tr>
+                <tr><td>Gross margin at suggested price</td><td class="num" id="bd-margin">—</td></tr>
+                <tr><td>Price per $1.00 of plate cost</td><td class="num" id="bd-multiplier">—</td></tr>
+                <tr><td>Current menu price</td><td class="num" id="bd-menu-price">—</td></tr>
+                <tr><td>Current food cost %</td><td class="num" id="bd-current-food-cost">—</td></tr>
+                <tr><td>Profit per plate at current price</td><td class="num" id="bd-current-profit">—</td></tr>
+                <tr><td>Current price vs suggested price</td><td class="num" id="bd-price-gap">—</td></tr>
+                <tr><td>Max plate cost at current price for target</td><td class="num" id="bd-max-plate-cost">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are per-plate planning estimates based on the numbers you enter. Labor, rent, utilities, card fees, discounts, taxes and food waste outside the plate cost are not included. Round the suggested price to a practical menu price and confirm it against your own sales mix.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the menu margin calculator works</h2><span>Two numbers set the price</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Start with the plate cost</h3>
+          <p>The plate cost is everything that goes on one plate: the ingredients in the recipe, plus the oil, garnish, condiments and any takeout container or lid. Divide a supplier pack's cost by how many servings it yields, and add a small allowance for trim and waste. <code>Plate cost = sum of ingredient costs per serving + packaging</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Set a target food cost percent</h3>
+          <p>Food cost percent is the share of the menu price that goes to the plate. A 30% target means 30 cents of every sales dollar pays for food, leaving 70 cents for labor, rent, utilities, card fees and profit. <code>Target food cost % = plate cost ÷ menu price × 100</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Solve for the suggested menu price</h3>
+          <p>Rearrange the formula and the price falls out of the plate cost and your target: <code>Suggested menu price = plate cost ÷ (target food cost % ÷ 100)</code>. The profit per plate at that price is <code>price − plate cost</code>, and the gross margin is <code>100% − target food cost %</code>. Gross margin is before labor, rent and other operating costs — it is not take-home profit.</p>
+        </div>
+        <div class="card">
+          <h3>Check the price you charge today</h3>
+          <p>Add the current menu price to see the food cost you are actually running: <code>current food cost % = plate cost ÷ current menu price × 100</code>. If that number is above your target, the suggested price shows what the dish needs to hit it. The calculator also shows the highest plate cost the current price can carry at your target.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three menu items you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: dinner entrée ($6.40 plate, 30% target)</h3>
+          <ul>
+            <li>Suggested price: $6.40 ÷ 0.30 = <strong>$21.33</strong></li>
+            <li>Profit per plate: $21.33 − $6.40 = <strong>$14.93</strong></li>
+            <li>Gross margin: 100% − 30% = <strong>70.00%</strong></li>
+            <li>At an $18.00 menu price, food cost is $6.40 ÷ $18.00 = <strong>35.56%</strong> — above the 30% target, so the price is $3.33 short of the suggested $21.33.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: café lunch ($3.15 plate, 32% target)</h3>
+          <ul>
+            <li>Suggested price: $3.15 ÷ 0.32 = <strong>$9.84</strong></li>
+            <li>Profit per plate: $9.84 − $3.15 = <strong>$6.69</strong></li>
+            <li>Gross margin: 100% − 32% = <strong>68.00%</strong></li>
+            <li>At a $9.50 menu price, food cost is 33.16% — just $0.34 below the suggested price.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: low-margin special ($4.50 plate, 45% target)</h3>
+          <ul>
+            <li>Suggested price: $4.50 ÷ 0.45 = <strong>$10.00</strong></li>
+            <li>Profit per plate: $10.00 − $4.50 = <strong>$5.50</strong></li>
+            <li>Gross margin: 100% − 45% = <strong>55.00%</strong></li>
+            <li>At a $10.00 menu price, food cost is exactly 45.00% — right on target.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What to include in plate cost</h3>
+          <ul>
+            <li><strong>Ingredients:</strong> the portion actually served, priced from your supplier invoices.</li>
+            <li><strong>Oil, garnish and sides:</strong> fries, bread, sauces, herbs and the dip that leaves the kitchen with the plate.</li>
+            <li><strong>Packaging:</strong> containers, lids, bags and cutlery for takeout or delivery orders.</li>
+            <li><strong>Waste allowance:</strong> trim, spoilage and dropped plates — add a few percent if you do not track it separately.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your menu costs and books organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, cost of goods, fees and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step once your plate costs and menu prices are sorted.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    return sign + "$" + Math.abs(v).toFixed(2);
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function numOf(field, label, required) {
+    var raw = src[field];
+    var s = raw === null || raw === undefined ? "" : String(raw).trim();
+    if (s === "") {
+      if (required) errors.push(label + " is required.");
+      return null;
+    }
+    var n = Number(s);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var plateCost = numOf("plateCost", "Plate cost", true);
+  var targetFoodCostPct = numOf("targetFoodCostPct", "Target food cost %", true);
+  var menuPrice = numOf("menuPrice", "Current menu price", false);
+
+  if (plateCost !== null) {
+    if (plateCost < 0) errors.push("Plate cost cannot be negative.");
+    else if (plateCost === 0) errors.push("Plate cost must be greater than 0.");
+    else if (plateCost > 1000000000) errors.push("Plate cost must be $1,000,000,000 or less.");
+  }
+  if (targetFoodCostPct !== null) {
+    if (targetFoodCostPct <= 0) errors.push("Target food cost % must be greater than 0%.");
+    else if (targetFoodCostPct >= 100) errors.push("Target food cost % must be less than 100%.");
+  }
+  if (menuPrice !== null) {
+    if (menuPrice < 0) errors.push("Current menu price cannot be negative.");
+    else if (menuPrice === 0) errors.push("Current menu price must be greater than 0.");
+    else if (menuPrice > 1000000000) errors.push("Current menu price must be $1,000,000,000 or less.");
+  }
+
+  if (errors.length > 0 || plateCost === null || targetFoodCostPct === null) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var suggestedMenuPrice = plateCost / (targetFoodCostPct / 100);
+  var profitPerPlate = suggestedMenuPrice - plateCost;
+  var grossMarginPct = 100 - targetFoodCostPct;
+  var pricePerDollarOfPlateCost = suggestedMenuPrice / plateCost;
+
+  var hasMenuPrice = menuPrice !== null;
+  var currentFoodCostPct = hasMenuPrice ? (plateCost / menuPrice) * 100 : null;
+  var currentProfitPerPlate = hasMenuPrice ? menuPrice - plateCost : null;
+  var currentMarginPct = hasMenuPrice ? ((menuPrice - plateCost) / menuPrice) * 100 : null;
+  var priceGap = hasMenuPrice ? menuPrice - suggestedMenuPrice : null;
+  var maxPlateCostAtCurrentPrice = hasMenuPrice ? menuPrice * (targetFoodCostPct / 100) : null;
+  var priceStatus = null;
+  if (hasMenuPrice) {
+    if (Math.abs(priceGap) < 0.005) priceStatus = "at";
+    else if (priceGap < 0) priceStatus = "below";
+    else priceStatus = "above";
+  }
+
+  var checkList = [suggestedMenuPrice, profitPerPlate, grossMarginPct, pricePerDollarOfPlateCost];
+  if (hasMenuPrice) checkList.push(currentFoodCostPct, currentProfitPerPlate, currentMarginPct, priceGap, maxPlateCostAtCurrentPrice);
+  for (var i = 0; i < checkList.length; i++) {
+    if (!isFinite(checkList[i])) {
+      return { ok: false, errors: ["These values do not produce a finite result. Check the inputs and try again."], warnings: warnings, values: null };
+    }
+  }
+
+  if (hasMenuPrice) {
+    if (currentProfitPerPlate < -0.005) {
+      warnings.push("Current menu price is below the plate cost: you lose " + fmtMoney(Math.abs(currentProfitPerPlate)) + " per plate before labor and overhead.");
+    }
+    if (priceGap < -0.005) {
+      warnings.push("Current menu price is " + fmtMoney(Math.abs(priceGap)) + " below the suggested price — food cost is " + fmtPct(currentFoodCostPct) + " of the menu price, above your " + fmtPct(targetFoodCostPct) + " target.");
+    } else if (priceGap > 0.005) {
+      warnings.push("Current menu price is " + fmtMoney(priceGap) + " above the suggested price — food cost is " + fmtPct(currentFoodCostPct) + " of the menu price, below your " + fmtPct(targetFoodCostPct) + " target.");
+    } else {
+      warnings.push("Current menu price matches the suggested price, so food cost is right on your " + fmtPct(targetFoodCostPct) + " target.");
+    }
+  }
+
+  var explanation = "At a " + fmtMoney(plateCost) + " plate cost and a " + fmtPct(targetFoodCostPct) + " target food cost, the suggested menu price is " + fmtMoney(suggestedMenuPrice) + ". That leaves " + fmtMoney(profitPerPlate) + " per plate before labor, rent and other operating costs — a " + fmtPct(grossMarginPct) + " gross margin.";
+  if (hasMenuPrice) {
+    if (priceStatus === "below") {
+      explanation += " Your current " + fmtMoney(menuPrice) + " price runs food cost at " + fmtPct(currentFoodCostPct) + ", so raising the price by " + fmtMoney(Math.abs(priceGap)) + " brings it to your target.";
+    } else if (priceStatus === "above") {
+      explanation += " Your current " + fmtMoney(menuPrice) + " price runs food cost at " + fmtPct(currentFoodCostPct) + ", which is below your target — you have " + fmtMoney(priceGap) + " of room per plate.";
+    } else {
+      explanation += " Your current " + fmtMoney(menuPrice) + " price matches the suggested price and runs food cost right at " + fmtPct(currentFoodCostPct) + ".";
+    }
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      plateCost: plateCost,
+      targetFoodCostPct: targetFoodCostPct,
+      suggestedMenuPrice: suggestedMenuPrice,
+      profitPerPlate: profitPerPlate,
+      grossMarginPct: grossMarginPct,
+      pricePerDollarOfPlateCost: pricePerDollarOfPlateCost,
+      hasMenuPrice: hasMenuPrice,
+      menuPrice: hasMenuPrice ? menuPrice : null,
+      currentFoodCostPct: currentFoodCostPct,
+      currentProfitPerPlate: currentProfitPerPlate,
+      currentMarginPct: currentMarginPct,
+      priceGap: priceGap,
+      maxPlateCostAtCurrentPrice: maxPlateCostAtCurrentPrice,
+      priceStatus: priceStatus,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["plateCost", "targetFoodCostPct", "menuPrice"];
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    entree: { plateCost: "6.40", targetFoodCostPct: "30", menuPrice: "18.00" },
+    cafe: { plateCost: "3.15", targetFoodCostPct: "32", menuPrice: "9.50" },
+    special: { plateCost: "4.50", targetFoodCostPct: "45", menuPrice: "10.00" }
+  };
+  var DEFAULT_PRESET = PRESETS.entree;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function signedUsd(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return (v > 0 ? "+" : v < 0 ? "-" : "") + usd.format(Math.abs(v));
+  }
+  function setField(field, value) { $(field).value = value; }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) {
+      setField(field, typeof preset[field] === "string" ? preset[field] : "");
+    });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = p && FIELDS.every(function (field) { return (p[field] || "") === (preset[field] || ""); });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = ["out-suggested", "out-suggested-sub", "out-profit", "out-profit-sub", "out-margin", "out-margin-sub", "out-current-food-cost", "out-current-food-cost-sub", "out-current-profit", "out-current-profit-sub", "out-multiplier", "out-multiplier-sub", "bd-plate-cost", "bd-target-food-cost", "bd-suggested", "bd-profit", "bd-margin", "bd-multiplier", "bd-menu-price", "bd-current-food-cost", "bd-current-profit", "bd-price-gap", "bd-max-plate-cost"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-suggested-sub").textContent = "Plate cost ÷ target food cost %";
+    $("out-profit-sub").textContent = "Suggested price minus plate cost";
+    $("out-margin-sub").textContent = "100% minus target food cost %";
+    $("out-current-food-cost-sub").textContent = "Plate cost ÷ current menu price";
+    $("out-current-profit-sub").textContent = "Current price minus plate cost";
+    $("out-multiplier-sub").textContent = "Suggested price ÷ plate cost";
+    guidanceEl.textContent = "Fix the inputs above to see the suggested menu price and margin.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(field).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter a valid plate cost and target food cost % to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "Solved from a " + fmtUsd(v.plateCost) + " plate cost and a " + fmtPct(v.targetFoodCostPct) + " target food cost.";
+
+    $("out-suggested").textContent = fmtUsd(v.suggestedMenuPrice);
+    $("out-suggested-sub").textContent = fmtUsd(v.plateCost) + " ÷ " + fmtPct(v.targetFoodCostPct) + " target";
+    $("out-profit").textContent = fmtUsd(v.profitPerPlate);
+    $("out-profit-sub").textContent = fmtUsd(v.suggestedMenuPrice) + " price − " + fmtUsd(v.plateCost) + " plate cost";
+    $("out-margin").textContent = fmtPct(v.grossMarginPct);
+    $("out-margin-sub").textContent = "100% − " + fmtPct(v.targetFoodCostPct) + " food cost";
+    $("out-multiplier").textContent = fmtUsd(v.pricePerDollarOfPlateCost);
+    $("out-multiplier-sub").textContent = fmtUsd(v.suggestedMenuPrice) + " ÷ " + fmtUsd(v.plateCost) + " plate cost";
+
+    $("bd-plate-cost").textContent = fmtUsd(v.plateCost);
+    $("bd-target-food-cost").textContent = fmtPct(v.targetFoodCostPct);
+    $("bd-suggested").textContent = fmtUsd(v.suggestedMenuPrice);
+    $("bd-profit").textContent = fmtUsd(v.profitPerPlate);
+    $("bd-margin").textContent = fmtPct(v.grossMarginPct);
+    $("bd-multiplier").textContent = fmtUsd(v.pricePerDollarOfPlateCost);
+
+    if (v.hasMenuPrice) {
+      $("out-current-food-cost").textContent = fmtPct(v.currentFoodCostPct);
+      $("out-current-food-cost-sub").textContent = fmtUsd(v.plateCost) + " ÷ " + fmtUsd(v.menuPrice) + " price";
+      $("out-current-profit").textContent = fmtUsd(v.currentProfitPerPlate);
+      $("out-current-profit-sub").textContent = fmtUsd(v.menuPrice) + " price − " + fmtUsd(v.plateCost) + " plate cost";
+      $("bd-menu-price").textContent = fmtUsd(v.menuPrice);
+      $("bd-current-food-cost").textContent = fmtPct(v.currentFoodCostPct);
+      $("bd-current-profit").textContent = fmtUsd(v.currentProfitPerPlate);
+      $("bd-price-gap").textContent = signedUsd(v.priceGap) + (v.priceStatus === "at" ? " (on target)" : v.priceStatus === "below" ? " (below suggested)" : " (above suggested)");
+      $("bd-max-plate-cost").textContent = fmtUsd(v.maxPlateCostAtCurrentPrice);
+    } else {
+      $("out-current-food-cost").textContent = "—";
+      $("out-current-food-cost-sub").textContent = "Add a current menu price to compare";
+      $("out-current-profit").textContent = "—";
+      $("out-current-profit-sub").textContent = "Add a current menu price to compare";
+      $("bd-menu-price").textContent = "Not entered";
+      $("bd-current-food-cost").textContent = "—";
+      $("bd-current-profit").textContent = "—";
+      $("bd-price-gap").textContent = "—";
+      $("bd-max-plate-cost").textContent = "—";
+    }
+
+    guidanceEl.textContent = v.explanation + " Gross margin is before labor, rent, utilities and other operating costs.";
+
+    var lines = [
+      "Restaurant menu margin estimate",
+      "Plate cost: " + fmtUsd(v.plateCost),
+      "Target food cost: " + fmtPct(v.targetFoodCostPct),
+      "Suggested menu price: " + fmtUsd(v.suggestedMenuPrice),
+      "Profit per plate at suggested price: " + fmtUsd(v.profitPerPlate),
+      "Gross margin at suggested price: " + fmtPct(v.grossMarginPct),
+      "Price per $1.00 of plate cost: " + fmtUsd(v.pricePerDollarOfPlateCost)
+    ];
+    if (v.hasMenuPrice) {
+      lines.push("Current menu price: " + fmtUsd(v.menuPrice));
+      lines.push("Current food cost: " + fmtPct(v.currentFoodCostPct));
+      lines.push("Profit per plate at current price: " + fmtUsd(v.currentProfitPerPlate));
+      lines.push("Current price vs suggested: " + signedUsd(v.priceGap));
+    }
+    lines.push("Planning estimate only — labor, rent, fees and taxes are not included.");
+    lastSummary = lines.join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(field).addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

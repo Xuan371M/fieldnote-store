@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board Foot Calculator — Lumber Board Feet &amp; Cost</title>
+<meta name="description" content="Free board foot calculator: enter thickness, width, length, quantity and price per board foot to get board feet per piece, total board feet, total cost and a common nominal lumber size reference. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/lumber-board-foot-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Board Foot Calculator — Lumber Board Feet &amp; Cost">
+<meta property="og:description" content="Free board foot calculator: enter thickness, width, length, quantity and price per board foot to get board feet per piece, total board feet, total cost and a common nominal lumber size reference. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/lumber-board-foot-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Board Foot Calculator — Lumber Board Feet &amp; Cost">
+<meta name="twitter:description" content="Free board foot calculator: enter thickness, width, length, quantity and price per board foot to get board feet per piece, total board feet, total cost and a common nominal lumber size reference. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[type="number"]:disabled{background:#F1EDE5;color:var(--muted);cursor:not-allowed}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:7px 14px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.preset-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Board Foot Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Board foot calculator · No sign-up</div>
+      <h1>Board Foot Calculator</h1>
+      <p class="lede">Work out board feet and lumber cost before you order. Enter thickness and width in inches, length in feet, quantity and price per board foot to get board feet per piece, total board feet, cost per piece and total cost — with a common nominal size reference and a worked example.</p>
+      <p class="hero-note">Estimates only: board feet measure nominal lumber volume, not the actual surfaced dimensions, waste, kerf or delivery charges. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your lumber</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Board dimensions</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="thickness">Thickness (in)</label>
+              <input id="thickness" type="number" inputmode="decimal" step="0.25" min="0" value="2" placeholder="2">
+              <span class="hint">Use the nominal thickness: 1 for 1× stock, 2 for 2× stock, 1.5 for a 2×4 surfaced thickness, 0.75 for 3/4 in board.</span>
+            </div>
+            <div class="field">
+              <label for="width">Width (in)</label>
+              <input id="width" type="number" inputmode="decimal" step="0.25" min="0" value="4" placeholder="4">
+              <span class="hint">Use the nominal width: 4 for a 2×4, 6 for a 2×6, 12 for a 2×12.</span>
+            </div>
+          </div>
+          <div class="form-subhead">Length, quantity and price</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="length">Length (ft)</label>
+              <input id="length" type="number" inputmode="decimal" step="1" min="0" value="8" placeholder="8">
+              <span class="hint">Board length in feet. For inches, divide by 12 first (e.g. 30 in = 2.5 ft).</span>
+            </div>
+            <div class="field">
+              <label for="quantity">Quantity (pieces)</label>
+              <input id="quantity" type="number" inputmode="numeric" step="1" min="1" value="10" placeholder="10">
+              <span class="hint">Whole pieces. Enter 1 for a single board.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="price">Price per board foot ($)</label>
+            <input id="price" type="number" inputmode="decimal" step="0.05" min="0" value="4.50" placeholder="4.50">
+            <div class="preset-row" style="margin-top:6px" role="group" aria-label="Price presets">
+              <button type="button" class="preset-btn" data-price="3.00" aria-pressed="false">$3.00</button>
+              <button type="button" class="preset-btn" data-price="4.50" aria-pressed="true">$4.50</button>
+              <button type="button" class="preset-btn" data-price="6.00" aria-pressed="false">$6.00</button>
+              <button type="button" class="preset-btn" data-price="8.50" aria-pressed="false">$8.50</button>
+            </div>
+            <span class="hint">Enter 0 if the lumber is free or you only want board feet. Ask your supplier whether they price by board foot or by linear foot.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your estimate</h2>
+          <p class="panel-sub" id="results-sub">For 10 pieces of 2 × 4 × 8 ft at $4.50 per board foot.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat">
+              <div class="k">Board feet per piece</div>
+              <div class="v" id="out-per-piece">—</div>
+              <div class="s" id="out-per-piece-sub">board feet</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total board feet</div>
+              <div class="v" id="out-total-bf">—</div>
+              <div class="s" id="out-total-bf-sub">board feet</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost per piece</div>
+              <div class="v" id="out-cost-piece">—</div>
+              <div class="s" id="out-cost-piece-sub">at your price per board foot</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Total cost</div>
+              <div class="v" id="out-total-cost">—</div>
+              <div class="s" id="out-total-cost-sub">for all pieces</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Board foot calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Nominal size entered</td><td class="num" id="bd-size">—</td></tr>
+                <tr><td>Formula</td><td class="num" id="bd-formula">—</td></tr>
+                <tr><td>Board feet per piece</td><td class="num" id="bd-per-piece">—</td></tr>
+                <tr><td>Quantity</td><td class="num" id="bd-qty">—</td></tr>
+                <tr><td>Total board feet</td><td class="num" id="bd-total-bf">—</td></tr>
+                <tr><td>Price per board foot</td><td class="num" id="bd-price">—</td></tr>
+                <tr><td>Cost per piece</td><td class="num" id="bd-cost-piece">—</td></tr>
+                <tr class="total"><td>Total cost</td><td class="num" id="bd-total-cost">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="worked-note" hidden></div>
+          <p class="hint" style="margin-top:10px">Board feet are a volume measure based on nominal dimensions (thickness × width × length ÷ 12). Actual surfaced sizes are smaller, and saw kerf, defects and waste can mean ordering extra. Check the price basis with your yard before ordering.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="sizes-heading">
+      <div class="sec-head"><h2 id="sizes-heading">Common nominal size reference</h2><span>Board feet per single piece</span></div>
+      <div class="panel">
+        <div class="table-scroll">
+          <table class="data" id="nominal-table">
+            <caption class="visually-hidden">Board feet per piece for common nominal lumber sizes</caption>
+            <thead>
+              <tr>
+                <th scope="col">Nominal size</th>
+                <th scope="col" class="num">8 ft</th>
+                <th scope="col" class="num">10 ft</th>
+                <th scope="col" class="num">12 ft</th>
+                <th scope="col" class="num">16 ft</th>
+                <th scope="col">Typical use</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1 × 4</td><td class="num">2.67</td><td class="num">3.33</td><td class="num">4.00</td><td class="num">5.33</td><td>Trim, shelving, furring</td></tr>
+              <tr><td>1 × 6</td><td class="num">4.00</td><td class="num">5.00</td><td class="num">6.00</td><td class="num">8.00</td><td>Fence boards, shelving, trim</td></tr>
+              <tr><td>1 × 8</td><td class="num">5.33</td><td class="num">6.67</td><td class="num">8.00</td><td class="num">10.67</td><td>Shelving, fascia, panel trim</td></tr>
+              <tr><td>2 × 4</td><td class="num">5.33</td><td class="num">6.67</td><td class="num">8.00</td><td class="num">10.67</td><td>Framing, studs, workbenches</td></tr>
+              <tr><td>2 × 6</td><td class="num">8.00</td><td class="num">10.00</td><td class="num">12.00</td><td class="num">16.00</td><td>Deck joists, rafters, benches</td></tr>
+              <tr><td>2 × 8</td><td class="num">10.67</td><td class="num">13.33</td><td class="num">16.00</td><td class="num">21.33</td><td>Headers, beams, floor joists</td></tr>
+              <tr><td>2 × 10</td><td class="num">13.33</td><td class="num">16.67</td><td class="num">20.00</td><td class="num">26.67</td><td>Floor joists, built-up beams</td></tr>
+              <tr><td>2 × 12</td><td class="num">16.00</td><td class="num">20.00</td><td class="num">24.00</td><td class="num">32.00</td><td>Long spans, stair stringers</td></tr>
+              <tr><td>4 × 4</td><td class="num">10.67</td><td class="num">13.33</td><td class="num">16.00</td><td class="num">21.33</td><td>Posts, pergolas, raised beds</td></tr>
+              <tr><td>6 × 6</td><td class="num">24.00</td><td class="num">30.00</td><td class="num">36.00</td><td class="num">48.00</td><td>Heavy posts, timber framing</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:10px">Board feet per piece = nominal thickness (in) × nominal width (in) × length (ft) ÷ 12. Multiply by the number of pieces for total board feet. Values are rounded to two decimals.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the board foot math works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The board foot formula</h3>
+          <p><strong>Board feet per piece = thickness (in) × width (in) × length (ft) ÷ 12.</strong></p>
+          <p>One board foot is 144 cubic inches: a 12 in × 12 in × 1 in block, or any piece with the same volume. Because thickness and width are in inches and length is in feet, dividing the product by 12 converts cubic inches to board feet.</p>
+          <p><strong>Total board feet = board feet per piece × quantity.</strong> <strong>Total cost = total board feet × price per board foot.</strong></p>
+        </div>
+        <div class="card">
+          <h3>Nominal vs actual dimensions</h3>
+          <p>Lumber is sold by its <em>nominal</em> size — the name on the tag, such as 2 × 4 — while the surfaced board is smaller (a typical kiln-dried 2 × 4 measures about 1.5 in × 3.5 in). Board feet are calculated from the nominal size, which is why this calculator asks for nominal thickness and width.</p>
+          <p>Rough-sawn hardwood is usually sold by actual dimensions, so enter those directly. If your supplier prices by linear foot, divide the price per piece by its board feet to compare.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>No allowance for saw kerf, end trim, defects or waste — add a waste percentage to your order separately if your project needs it.</li>
+            <li>Lengths must be in feet; convert inches by dividing by 12.</li>
+            <li>Price is per board foot, not per piece or per linear foot.</li>
+            <li>Taxes, delivery and minimum order charges are not included.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — ten 2 × 4 × 8 ft boards</h3>
+          <p>At $4.50 per board foot:</p>
+          <ul>
+            <li>Per piece: 2 × 4 × 8 ÷ 12 = 64 ÷ 12 = <strong>5.33 board feet</strong></li>
+            <li>Total: 5.33 × 10 = <strong>53.33 board feet</strong></li>
+            <li>Cost per piece: 5.333 × $4.50 = <strong>$24.00</strong></li>
+            <li>Total cost: 53.333 × $4.50 = <strong>$240.00</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — four 1 × 6 × 10 ft boards</h3>
+          <p>At $6.25 per board foot:</p>
+          <ul>
+            <li>Per piece: 1 × 6 × 10 ÷ 12 = 60 ÷ 12 = <strong>5.00 board feet</strong></li>
+            <li>Total: 5.00 × 4 = <strong>20.00 board feet</strong></li>
+            <li>Cost per piece: 5 × $6.25 = <strong>$31.25</strong></li>
+            <li>Total cost: 20 × $6.25 = <strong>$125.00</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 3 — a single 4 × 4 × 12 ft post</h3>
+          <p>At $3.20 per board foot:</p>
+          <ul>
+            <li>Per piece: 4 × 4 × 12 ÷ 12 = 192 ÷ 12 = <strong>16.00 board feet</strong></li>
+            <li>Total for 3 posts: 16 × 3 = <strong>48.00 board feet</strong></li>
+            <li>Total cost: 48 × $3.20 = <strong>$153.60</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep the project paperwork as tidy as the workshop</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Keep receipts, purchase dates and warranty dates for your tools, appliances and project gear in one formula-driven Excel workbook — handy when a warranty claim or insurance list comes up.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote free tools</div>
+          <h3>More project calculators</h3>
+          <p>Planning the rest of the build? Browse the other free Fieldnote calculators and printables, or see every workbook in the storefront.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var MAX_THICKNESS = 12;
+  var MAX_WIDTH = 48;
+  var MAX_LENGTH = 100;
+  var MAX_QUANTITY = 10000;
+  var MAX_PRICE = 10000;
+
+  function parseNumber(raw, label, allowZero) {
+    if (raw === null || raw === undefined) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be a number.");
+      return null;
+    }
+    if (value < 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      return null;
+    }
+    if (!allowZero && value === 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be greater than 0.");
+      return null;
+    }
+    return value;
+  }
+
+  var thickness = parseNumber(inputs.thickness, "thickness in inches", false);
+  var width = parseNumber(inputs.width, "width in inches", false);
+  var length = parseNumber(inputs.length, "length in feet", false);
+  var quantity = parseNumber(inputs.quantity, "quantity of pieces", false);
+  var price = parseNumber(inputs.price, "price per board foot", true);
+
+  if (thickness !== null && thickness > MAX_THICKNESS) {
+    errors.push("Thickness must be " + MAX_THICKNESS + " inches or less.");
+  }
+  if (width !== null && width > MAX_WIDTH) {
+    errors.push("Width must be " + MAX_WIDTH + " inches or less.");
+  }
+  if (length !== null && length > MAX_LENGTH) {
+    errors.push("Length must be " + MAX_LENGTH + " feet or less.");
+  }
+  if (quantity !== null) {
+    if (Math.floor(quantity) !== quantity) {
+      errors.push("Quantity must be a whole number of pieces.");
+    } else if (quantity > MAX_QUANTITY) {
+      errors.push("Quantity must be " + MAX_QUANTITY + " pieces or fewer.");
+    }
+  }
+  if (price !== null && price > MAX_PRICE) {
+    errors.push("Price per board foot must be $" + MAX_PRICE + " or less.");
+  }
+
+  if (errors.length) {
+    return {
+      ok: false,
+      errors: errors,
+      thicknessIn: null,
+      widthIn: null,
+      lengthFt: null,
+      quantity: null,
+      pricePerBoardFoot: null,
+      bfPerPiece: null,
+      totalBf: null,
+      costPerPiece: null,
+      totalCost: null
+    };
+  }
+
+  var bfPerPiece = (thickness * width * length) / 12;
+  var totalBf = bfPerPiece * quantity;
+  var costPerPiece = bfPerPiece * price;
+  var totalCost = totalBf * price;
+
+  return {
+    ok: true,
+    errors: [],
+    thicknessIn: thickness,
+    widthIn: width,
+    lengthFt: length,
+    quantity: quantity,
+    pricePerBoardFoot: price,
+    bfPerPiece: bfPerPiece,
+    totalBf: totalBf,
+    costPerPiece: costPerPiece,
+    totalCost: totalCost
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function fmtNum(x, digits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+  function fmtTrim(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var r = Math.round(x * 100) / 100;
+    return String(r);
+  }
+  function fmtMoney(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return "$" + Number(x).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  var pricePresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-price]"));
+  var thicknessEl = $("thickness"), widthEl = $("width"), lengthEl = $("length"), quantityEl = $("quantity"), priceEl = $("price");
+  var msgEl = $("result-message"), workedNote = $("worked-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function setPressed(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+  function setBlankResults() {
+    ["out-per-piece", "out-total-bf", "out-cost-piece", "out-total-cost", "bd-size", "bd-formula", "bd-per-piece", "bd-qty", "bd-total-bf", "bd-price", "bd-cost-piece", "bd-total-cost"].forEach(function (id) {
+      $(id).textContent = "—";
+    });
+    $("out-per-piece-sub").textContent = "board feet";
+    $("out-total-bf-sub").textContent = "board feet";
+    $("out-cost-piece-sub").textContent = "at your price per board foot";
+    $("out-total-cost-sub").textContent = "for all pieces";
+    workedNote.hidden = true;
+  }
+
+  function calculate() {
+    var inputs = {
+      thickness: thicknessEl.value,
+      width: widthEl.value,
+      length: lengthEl.value,
+      quantity: quantityEl.value,
+      price: priceEl.value
+    };
+
+    var priceVal = parseFloat(priceEl.value);
+    setPressed(pricePresets, "data-price", isFinite(priceVal) ? priceVal : -1);
+
+    var result = calcTool(inputs);
+    lastResult = result;
+
+    if (!result.ok) {
+      showErrors(result.errors);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your estimate.";
+      return;
+    }
+    showErrors([]);
+
+    var r = result;
+    $("out-per-piece").textContent = fmtNum(r.bfPerPiece, 2);
+    $("out-per-piece-sub").textContent = "board feet (" + fmtTrim(r.thicknessIn) + " × " + fmtTrim(r.widthIn) + " × " + fmtTrim(r.lengthFt) + " ÷ 12)";
+    $("out-total-bf").textContent = fmtNum(r.totalBf, 2);
+    $("out-total-bf-sub").textContent = "board feet (" + fmtNum(r.bfPerPiece, 2) + " × " + r.quantity + " pieces)";
+    $("out-cost-piece").textContent = fmtMoney(r.costPerPiece);
+    $("out-cost-piece-sub").textContent = fmtNum(r.bfPerPiece, 2) + " bf × " + fmtMoney(r.pricePerBoardFoot) + " per bf";
+    $("out-total-cost").textContent = fmtMoney(r.totalCost);
+    $("out-total-cost-sub").textContent = fmtNum(r.totalBf, 2) + " bf × " + fmtMoney(r.pricePerBoardFoot) + " per bf";
+
+    $("results-sub").textContent = "For " + r.quantity + (r.quantity === 1 ? " piece" : " pieces") + " of " + fmtTrim(r.thicknessIn) + " × " + fmtTrim(r.widthIn) + " × " + fmtTrim(r.lengthFt) + " ft at " + fmtMoney(r.pricePerBoardFoot) + " per board foot.";
+
+    $("bd-size").textContent = fmtTrim(r.thicknessIn) + " in × " + fmtTrim(r.widthIn) + " in × " + fmtTrim(r.lengthFt) + " ft";
+    $("bd-formula").textContent = fmtTrim(r.thicknessIn) + " × " + fmtTrim(r.widthIn) + " × " + fmtTrim(r.lengthFt) + " ÷ 12";
+    $("bd-per-piece").textContent = fmtNum(r.bfPerPiece, 4) + " bf";
+    $("bd-qty").textContent = String(r.quantity);
+    $("bd-total-bf").textContent = fmtNum(r.totalBf, 4) + " bf";
+    $("bd-price").textContent = fmtMoney(r.pricePerBoardFoot) + " / bf";
+    $("bd-cost-piece").textContent = fmtMoney(r.costPerPiece);
+    $("bd-total-cost").textContent = fmtMoney(r.totalCost);
+
+    var step = [];
+    step.push("Per piece: " + fmtTrim(r.thicknessIn) + " in × " + fmtTrim(r.widthIn) + " in × " + fmtTrim(r.lengthFt) + " ft = " + fmtTrim(r.thicknessIn * r.widthIn * r.lengthFt) + " ÷ 12 = " + fmtNum(r.bfPerPiece, 4) + " board feet.");
+    step.push("Total: " + fmtNum(r.bfPerPiece, 4) + " bf × " + r.quantity + (r.quantity === 1 ? " piece" : " pieces") + " = " + fmtNum(r.totalBf, 4) + " board feet.");
+    if (r.pricePerBoardFoot === 0) {
+      step.push("Cost: price per board foot is $0.00, so cost per piece and total cost are $0.00.");
+    } else {
+      step.push("Cost per piece: " + fmtNum(r.bfPerPiece, 4) + " bf × " + fmtMoney(r.pricePerBoardFoot) + " = " + fmtMoney(r.costPerPiece) + ".");
+      step.push("Total cost: " + fmtNum(r.totalBf, 4) + " bf × " + fmtMoney(r.pricePerBoardFoot) + " = " + fmtMoney(r.totalCost) + ".");
+    }
+    workedNote.textContent = "";
+    var wp = document.createElement("p");
+    var ws = document.createElement("strong");
+    ws.textContent = "Worked calculation: ";
+    wp.appendChild(ws);
+    wp.appendChild(document.createTextNode(step.join(" ")));
+    workedNote.appendChild(wp);
+    workedNote.hidden = false;
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Board Foot Calculator — enter valid lumber dimensions to calculate board feet and cost.";
+    } else {
+      var r = lastResult;
+      text = [
+        "Board Foot Calculator",
+        "Size: " + fmtTrim(r.thicknessIn) + " in × " + fmtTrim(r.widthIn) + " in × " + fmtTrim(r.lengthFt) + " ft",
+        "Quantity: " + r.quantity + (r.quantity === 1 ? " piece" : " pieces"),
+        "Board feet per piece: " + fmtNum(r.bfPerPiece, 4) + " bf",
+        "Total board feet: " + fmtNum(r.totalBf, 4) + " bf",
+        "Price per board foot: " + fmtMoney(r.pricePerBoardFoot),
+        "Cost per piece: " + fmtMoney(r.costPerPiece),
+        "Total cost: " + fmtMoney(r.totalCost)
+      ].join("\n");
+    }
+    function done(ok) {
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  pricePresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      priceEl.value = btn.getAttribute("data-price");
+      calculate();
+    });
+  });
+  [thicknessEl, widthEl, lengthEl, quantityEl, priceEl].forEach(function (el) { el.addEventListener("input", calculate); });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    thicknessEl.value = "2";
+    widthEl.value = "4";
+    lengthEl.value = "8";
+    quantityEl.value = "10";
+    priceEl.value = "4.50";
+    copyNote.hidden = true;
+    calculate();
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

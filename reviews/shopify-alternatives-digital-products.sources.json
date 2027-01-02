@@ -1,0 +1,832 @@
+{
+ "page": "store/site/reviews/shopify-alternatives-digital-products.html",
+ "slug": "shopify-alternatives-digital-products",
+ "title": "Shopify Alternatives for Digital Products: Fees, File Delivery and Storefronts Compared",
+ "checked_date": "2026-12-31",
+ "currency": "USD",
+ "region": "United States",
+ "methodology": "Comparison of Gumroad, Payhip, Lemon Squeezy, Shopify and Sellfy for selling digital products, covering fees per sale, digital file delivery and limits, storefront and checkout options, email and marketing tools, and a best pick by catalog size. Prices and limits are the vendors' own published figures from the official pricing and documentation pages listed in sources, checked on 2026-12-31. Worked examples are arithmetic illustrations from those published rates, not benchmarks, income claims or guarantees. Pros, cons and verdict are Fieldnote editorial assessments based on the cited facts; no customer reviews, star ratings, testimonials, paid placements or user counts are used.",
+ "affiliate_disclosure": "Affiliate disclosure is shown at the top of the page before the H1: 'This page contains affiliate links. If you sign up or buy through them, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Gumroad, Payhip, Lemon Squeezy, Shopify or Sellfy, and our assessment is based on the official pricing and documentation cited on this page, checked December 31, 2026.'",
+ "affiliate_links": [
+  {
+   "token": "{{AFFILIATE:gumroad:https://gumroad.com/}}",
+   "program": "gumroad",
+   "destination": "https://gumroad.com/",
+   "rel": "sponsored nofollow",
+   "placements": [
+    "intro CTA row (Visit Gumroad)",
+    "verdict CTA row (Start on Gumroad)"
+   ]
+  },
+  {
+   "token": "{{AFFILIATE:payhip:https://payhip.com/}}",
+   "program": "payhip",
+   "destination": "https://payhip.com/",
+   "rel": "sponsored nofollow",
+   "placements": [
+    "intro CTA row (Visit Payhip)",
+    "verdict CTA row (Start on Payhip)"
+   ]
+  },
+  {
+   "token": "{{AFFILIATE:lemonsqueezy:https://www.lemonsqueezy.com/}}",
+   "program": "lemonsqueezy",
+   "destination": "https://www.lemonsqueezy.com/",
+   "rel": "sponsored nofollow",
+   "placements": [
+    "intro CTA row (Visit Lemon Squeezy)"
+   ]
+  },
+  {
+   "token": "{{AFFILIATE:shopify:https://www.shopify.com/}}",
+   "program": "shopify",
+   "destination": "https://www.shopify.com/",
+   "rel": "sponsored nofollow",
+   "placements": [
+    "intro CTA row (Visit Shopify)",
+    "verdict CTA row (Explore Shopify)"
+   ]
+  },
+  {
+   "token": "{{AFFILIATE:sellfy:https://sellfy.com/}}",
+   "program": "sellfy",
+   "destination": "https://sellfy.com/",
+   "rel": "sponsored nofollow",
+   "placements": [
+    "intro CTA row (Visit Sellfy)",
+    "verdict CTA row (Try Sellfy)"
+   ]
+  }
+ ],
+ "notes": "Tokens are documented placeholder tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Links to official pricing/documentation pages are plain citation links with rel='nofollow noopener' and are not affiliate links. Lemon Squeezy is winding down per its official migration documentation (new sign-ups closed November 16, 2026; transactions stop March 31, 2027) and is included for comparison and migration planning only.",
+ "sources": [
+  {
+   "id": "S1",
+   "name": "Gumroad Pricing",
+   "url": "https://gumroad.com/pricing",
+   "checked_date": "2026-12-31",
+   "type": "official vendor pricing page"
+  },
+  {
+   "id": "S2",
+   "name": "Gumroad Help — File size limits",
+   "url": "https://gumroad.com/help/article/289-file-size-limits-on-gumroad",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S3",
+   "name": "Gumroad Help — Send automated emails with Workflows",
+   "url": "https://gumroad.com/help/article/131-using-workflows-to-send-automated-updates",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S4",
+   "name": "Payhip Pricing",
+   "url": "https://payhip.com/pricing",
+   "checked_date": "2026-12-31",
+   "type": "official vendor pricing page"
+  },
+  {
+   "id": "S5",
+   "name": "Payhip — Sell Digital Products & Downloads For Free",
+   "url": "https://payhip.com/features/sell-digital-downloads",
+   "checked_date": "2026-12-31",
+   "type": "official vendor product page"
+  },
+  {
+   "id": "S6",
+   "name": "Payhip Help — Add Digital Products",
+   "url": "https://help.payhip.com/article/59-adding-a-digital-product",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S7",
+   "name": "Payhip — Email marketing software integrations",
+   "url": "https://payhip.com/features/email-marketing",
+   "checked_date": "2026-12-31",
+   "type": "official vendor product page"
+  },
+  {
+   "id": "S8",
+   "name": "Lemon Squeezy Pricing",
+   "url": "https://www.lemonsqueezy.com/pricing",
+   "checked_date": "2026-12-31",
+   "type": "official vendor pricing page"
+  },
+  {
+   "id": "S9",
+   "name": "Lemon Squeezy Docs — Adding Products",
+   "url": "https://docs.lemonsqueezy.com/help/products/adding-products",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S10",
+   "name": "Lemon Squeezy Docs — Migration: Lemon Squeezy is winding down",
+   "url": "https://docs.lemonsqueezy.com/migration",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S11",
+   "name": "Shopify Pricing",
+   "url": "https://www.shopify.com/pricing",
+   "checked_date": "2026-12-31",
+   "type": "official vendor pricing page"
+  },
+  {
+   "id": "S12",
+   "name": "Shopify Help Center — Digital products",
+   "url": "https://help.shopify.com/en/manual/products/digital-service-product",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S13",
+   "name": "Shopify Help Center — Digital Products app",
+   "url": "https://help.shopify.com/en/manual/products/digital-service-product/digital-downloads",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S14",
+   "name": "Shopify Help Center — Selling services or digital products",
+   "url": "https://help.shopify.com/en/manual/products/digital-service-product/selling-services-or-digital-products",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  },
+  {
+   "id": "S15",
+   "name": "Sellfy Pricing",
+   "url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "type": "official vendor pricing page"
+  },
+  {
+   "id": "S16",
+   "name": "Sellfy — Sell Digital Products Online",
+   "url": "https://sellfy.com/sell-downloads/",
+   "checked_date": "2026-12-31",
+   "type": "official vendor product page"
+  },
+  {
+   "id": "S17",
+   "name": "Sellfy — Email marketing",
+   "url": "https://sellfy.com/features/email-marketing/",
+   "checked_date": "2026-12-31",
+   "type": "official vendor product page"
+  },
+  {
+   "id": "S18",
+   "name": "Sellfy Docs — Selling digital products",
+   "url": "https://docs.sellfy.com/article/207-selling-digital-products",
+   "checked_date": "2026-12-31",
+   "type": "official vendor documentation"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C01",
+   "topic": "Gumroad direct-sale fee",
+   "claim": "Gumroad charges 10% + $0.50 per transaction for all sales through your profile or direct links to your customers.",
+   "source_id": "S1",
+   "quote": "10% + $0.50 Per transaction for all sales through your profile or direct links to your customers.",
+   "page_mentions": [
+    "10% + $0.50 for sales through your profile or direct links",
+    "10% + $0.50 direct"
+   ],
+   "source_url": "https://gumroad.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Gumroad Pricing"
+  },
+  {
+   "id": "C02",
+   "topic": "Gumroad Discover fee",
+   "claim": "Gumroad charges 30% per transaction when new customers find and buy from you through its Discover marketplace.",
+   "source_id": "S1",
+   "quote": "30% Per transaction when new customers find and buy from you through our discover marketplace.",
+   "page_mentions": [
+    "30% when new customers buy through the Discover marketplace",
+    "30% per transaction",
+    "30% fee on Discover sales"
+   ],
+   "source_url": "https://gumroad.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Gumroad Pricing"
+  },
+  {
+   "id": "C03",
+   "topic": "Gumroad monthly fee",
+   "claim": "Gumroad has no monthly fee and deducts its fees as a percentage of each sale.",
+   "source_id": "S1",
+   "quote": "Unlike other platforms, Gumroad doesn't charge you a monthly fee. Instead, our fees are deducted as a small percentage of every sale, so we only make money when you do.",
+   "page_mentions": [
+    "No monthly fee",
+    "no monthly fee"
+   ],
+   "source_url": "https://gumroad.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Gumroad Pricing"
+  },
+  {
+   "id": "C04",
+   "topic": "Gumroad merchant of record and taxes",
+   "claim": "Gumroad has been a merchant of record since January 1, 2025 and says it handles sales tax collection and remittance worldwide.",
+   "source_id": "S1",
+   "quote": "Since January 1, 2025, Gumroad handles ALL your tax obligations. Yes, you read that right – we manage sales tax collection and remittance worldwide.",
+   "page_mentions": [
+    "merchant of record since January 1, 2025",
+    "handles sales tax collection and remittance worldwide"
+   ],
+   "source_url": "https://gumroad.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Gumroad Pricing"
+  },
+  {
+   "id": "C05",
+   "topic": "Gumroad file size limits",
+   "claim": "Gumroad products priced higher than $1 have a 20 GB limit per single file and can include as many files as you want; free products have a 250 MB limit. The Download all button appears only when total content is under 500 MB.",
+   "source_id": "S2",
+   "quote": "Free products have a file size limit of 250 MB. Products priced higher than $1 have a file size limit of 20 GB. ... the largest single file that you can upload to a product is 20 GB in size. ... Remember, you can add as many files as you want to each product. ... We only show the \"Download all\" button if the total content size of your product is less than 500MB.",
+   "page_mentions": [
+    "up to 20 GB per single file, with as many files as you want per product",
+    "Free products: 250 MB limit",
+    "a \"Download all\" button appears when total content is under 500 MB"
+   ],
+   "source_url": "https://gumroad.com/help/article/289-file-size-limits-on-gumroad",
+   "checked_date": "2026-12-31",
+   "source_name": "Gumroad Help — File size limits"
+  },
+  {
+   "id": "C06",
+   "topic": "Gumroad Workflows triggers and email restriction",
+   "claim": "Gumroad Workflows send scheduled emails triggered by purchase, new subscriber, member cancellation, new affiliate or abandoned cart. Emails cannot be sent until you have earned $100 after fees and received a payout, and they are sent from your name at a @gumroad.com address (custom sender is not supported).",
+   "source_id": "S3",
+   "quote": "Name your workflow and choose a trigger to activate it: Purchase ... New subscriber ... Member cancels ... New affiliate ... Abandoned cart. ... Note: You cannot send emails until you've earned $100 after fees and received a payout. ... The emails will be addressed from you ... but with a @gumroad.com email. Unfortunately, it is not possible to use a custom email here as of now.",
+   "page_mentions": [
+    "Workflows: scheduled emails triggered by purchase, new subscriber, membership cancellation, new affiliate or abandoned cart",
+    "You cannot send emails until you have earned $100 after fees and received a payout",
+    "emails are sent from your name at a @gumroad.com address (custom sender not supported)"
+   ],
+   "source_url": "https://gumroad.com/help/article/131-using-workflows-to-send-automated-updates",
+   "checked_date": "2026-12-31",
+   "source_name": "Gumroad Help — Send automated emails with Workflows"
+  },
+  {
+   "id": "C07",
+   "topic": "Gumroad abandoned cart workflow",
+   "claim": "Gumroad's abandoned cart workflow sends a default email 24 hours after cart abandonment.",
+   "source_id": "S3",
+   "quote": "you get a default template email for Abandoned cart workflows that goes out 24 hours after cart abandonment.",
+   "page_mentions": [
+    "Abandoned-cart workflow sends a default email 24 hours after cart abandonment"
+   ],
+   "source_url": "https://gumroad.com/help/article/131-using-workflows-to-send-automated-updates",
+   "checked_date": "2026-12-31",
+   "source_name": "Gumroad Help — Send automated emails with Workflows"
+  },
+  {
+   "id": "C08",
+   "topic": "Payhip plans and fees",
+   "claim": "Payhip's Free Forever plan is $0/mo with a 5% transaction fee, Plus is $29/mo with a 2% transaction fee, and Pro is $99/mo with no transaction fee; all plans include all features, unlimited products and unlimited revenue.",
+   "source_id": "S4",
+   "quote": "Free Forever $0/mo +5% transaction fee - All features - Unlimited products - Unlimited revenue ... Plus $29/mo +2% transaction fee ... Pro $99/mo No transaction fee ... Why do all plans have the same features? ... no feature-gating here! ... all features ... unlimited products, unlimited revenue",
+   "page_mentions": [
+    "Free Forever $0/mo",
+    "Plus $29/mo",
+    "Pro $99/mo",
+    "Free: +5%; Plus: +2%; Pro: no transaction fee",
+    "all plans include all features, unlimited products and unlimited revenue"
+   ],
+   "source_url": "https://payhip.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip Pricing"
+  },
+  {
+   "id": "C09",
+   "topic": "Payhip payment processor fees",
+   "claim": "PayPal and Stripe still charge their standard rates on all Payhip plans.",
+   "source_id": "S4",
+   "quote": "Do I need to pay PayPal/Stripe fees? Yes, PayPal and Stripe will still charge at their standard rates once they complete a transaction. This applies for all plans.",
+   "page_mentions": [
+    "PayPal and Stripe still charge their standard rates on all plans",
+    "PayPal or Stripe processing rates are extra"
+   ],
+   "source_url": "https://payhip.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip Pricing"
+  },
+  {
+   "id": "C10",
+   "topic": "Payhip tax collection",
+   "claim": "Payhip automatically collects, reports and remits digital EU/UK VAT as well as US/Canadian sales tax on your behalf, and lets you set up other taxes.",
+   "source_id": "S4",
+   "quote": "Payhip automatically collects, reports and remits digital EU/UK VAT as well as US/Canadian sales tax on your behalf. You can also set up any other taxes with Payhip and we report these to you.",
+   "page_mentions": [
+    "Payhip says it automatically collects, reports and remits digital EU/UK VAT as well as US/Canadian sales tax on your behalf",
+    "it collects and remits EU/UK VAT and US/Canadian sales tax, and lets you configure other taxes"
+   ],
+   "source_url": "https://payhip.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip Pricing"
+  },
+  {
+   "id": "C11",
+   "topic": "Payhip payment methods and payouts",
+   "claim": "Payhip customers can pay with PayPal or card, and Payhip says it deposits sales to you immediately after a transaction is completed.",
+   "source_id": "S4",
+   "quote": "How can my customers pay? Customers can pay with their PayPal account or their card. ... When do I get paid? We will deposit your sales to you immediately after a transaction has been completed.",
+   "page_mentions": [
+    "Customers can pay with PayPal or card, and Payhip says it deposits sales to you immediately after a transaction is completed"
+   ],
+   "source_url": "https://payhip.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip Pricing"
+  },
+  {
+   "id": "C12",
+   "topic": "Payhip file limits",
+   "claim": "Payhip allows each uploaded file to be up to 5 GB and has no storage or bandwidth limits.",
+   "source_id": "S5",
+   "quote": "No, we have no storage or bandwidth limits. We only have a 5GB per file limit.",
+   "page_mentions": [
+    "Up to 5 GB per file; no storage or bandwidth limits",
+    "5 GB per file with no storage or bandwidth limit"
+   ],
+   "source_url": "https://payhip.com/features/sell-digital-downloads",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip — Sell Digital Products & Downloads For Free"
+  },
+  {
+   "id": "C13",
+   "topic": "Payhip upload documentation",
+   "claim": "Payhip's help documentation says each file uploaded to a digital product can be up to 5GB in size.",
+   "source_id": "S6",
+   "quote": "Each file can be up to 5GB in size.",
+   "page_mentions": [
+    "Up to 5 GB per file"
+   ],
+   "source_url": "https://help.payhip.com/article/59-adding-a-digital-product",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip Help — Add Digital Products"
+  },
+  {
+   "id": "C14",
+   "topic": "Payhip download limits and protection",
+   "claim": "Payhip limits downloads by default so customers can download each file 3 times, and offers PDF stamping and software license key generation.",
+   "source_id": "S5",
+   "quote": "Limit downloads Closely guard the number of download attempts, by default customers can only download each file 3 times. ... PDF stamping ... Software licenses ... We can handle the generation, storage and issuing of keys",
+   "page_mentions": [
+    "Download attempts are limited by default to 3 per file; optional PDF stamping with buyer details and software license key generation",
+    "download limits, PDF stamping and software license key generation"
+   ],
+   "source_url": "https://payhip.com/features/sell-digital-downloads",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip — Sell Digital Products & Downloads For Free"
+  },
+  {
+   "id": "C15",
+   "topic": "Payhip storefront and custom domain",
+   "claim": "Payhip provides a unique store URL, lets you add a custom domain for free, and lets you embed checkout and shopping cart on your website.",
+   "source_id": "S5",
+   "quote": "You can use Payhip as your website to sell digital downloads. You get a unique store URL ... In addition, you can add a custom domain to Payhip for free! ... Embed checkout & shopping cart Drop the checkout and cart directly into your website",
+   "page_mentions": [
+    "Payhip gives you a unique store URL, and its digital downloads page says you can add a custom domain to Payhip for free",
+    "embed the checkout and shopping cart in your own website",
+    "free custom domain"
+   ],
+   "source_url": "https://payhip.com/features/sell-digital-downloads",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip — Sell Digital Products & Downloads For Free"
+  },
+  {
+   "id": "C16",
+   "topic": "Payhip marketing features",
+   "claim": "Payhip includes an affiliate system, coupons, pay-what-you-want pricing and referral discounts.",
+   "source_id": "S5",
+   "quote": "Affiliate system ... Offer coupons ... Pay-what-you-want pricing ... Referral discounts",
+   "page_mentions": [
+    "Affiliate system, coupons, pay-what-you-want pricing, referral discounts"
+   ],
+   "source_url": "https://payhip.com/features/sell-digital-downloads",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip — Sell Digital Products & Downloads For Free"
+  },
+  {
+   "id": "C17",
+   "topic": "Payhip email marketing and integrations",
+   "claim": "Payhip offers email updates to existing customers and mailing-list capture, with direct integrations for AWeber, Campaign Monitor, ConvertKit, Drip, Elastic Email, Email Octopus, GetResponse, MadMimi, MailChimp and SendFox, and Zapier for other providers.",
+   "source_id": "S7",
+   "quote": "If you don't have your own mailing list provider, then our email updates system will come in handy. Send updates to your customers ... We have direct integrations with AWeber, Campaign Monitor, ConvertKit, Drip, Elastic Email, Email Octopus, GetResponse, MadMimi, MailChimp and SendFox. For all other email providers, you can use our Zapier integration.",
+   "page_mentions": [
+    "Email updates to existing customers and mailing-list capture",
+    "Direct integrations with AWeber, Campaign Monitor, ConvertKit, Drip, Elastic Email, Email Octopus, GetResponse, MadMimi, MailChimp and SendFox; other providers via Zapier"
+   ],
+   "source_url": "https://payhip.com/features/email-marketing",
+   "checked_date": "2026-12-31",
+   "source_name": "Payhip — Email marketing software integrations"
+  },
+  {
+   "id": "C18",
+   "topic": "Lemon Squeezy fee",
+   "claim": "Lemon Squeezy costs $0/mo and charges 5% + $0.50 per transaction.",
+   "source_id": "S8",
+   "quote": "5% + 50¢ ... There are no monthly charges for ecommerce features ... per transaction ... $0/mo",
+   "page_mentions": [
+    "$0/mo",
+    "5% + $0.50 per transaction",
+    "$0/mo with 5% + $0.50"
+   ],
+   "source_url": "https://www.lemonsqueezy.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Lemon Squeezy Pricing"
+  },
+  {
+   "id": "C19",
+   "topic": "Lemon Squeezy merchant of record",
+   "claim": "Lemon Squeezy is a merchant of record that takes on tax collection and calculation liability and is registered to file and pay taxes on the seller's behalf.",
+   "source_id": "S8",
+   "quote": "Lemon Squeezy is your merchant of record. We take on tax collection and calculation liability across all jurisdictions ... As your merchant of record, we're also registered to file and pay taxes on your behalf.",
+   "page_mentions": [
+    "merchant of record",
+    "merchant-of-record tax filing"
+   ],
+   "source_url": "https://www.lemonsqueezy.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Lemon Squeezy Pricing"
+  },
+  {
+   "id": "C20",
+   "topic": "Lemon Squeezy payment methods and currencies",
+   "claim": "Lemon Squeezy includes 16 payment methods including PayPal and supports up to 95 currencies.",
+   "source_id": "S8",
+   "quote": "Out of the box, you will have 16 different payment methods, including PayPal. ... support for up 95 different currencies.",
+   "page_mentions": [
+    "16 payment methods including PayPal",
+    "support for up to 95 currencies",
+    "16 payment methods and up to 95 currencies"
+   ],
+   "source_url": "https://www.lemonsqueezy.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Lemon Squeezy Pricing"
+  },
+  {
+   "id": "C21",
+   "topic": "Lemon Squeezy email marketing tier",
+   "claim": "Lemon Squeezy's email marketing features are free for up to 500 subscribers, with monthly or annual charges based on total subscribers above that.",
+   "source_id": "S8",
+   "quote": "Monthly or annual charges for email marketing features are based on the total number of subscribers you have and are free for up to 500 subscribers.",
+   "page_mentions": [
+    "Email marketing included free for up to 500 subscribers",
+    "email marketing free to 500 subscribers",
+    "free email marketing tier stops at 500 subscribers"
+   ],
+   "source_url": "https://www.lemonsqueezy.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Lemon Squeezy Pricing"
+  },
+  {
+   "id": "C22",
+   "topic": "Lemon Squeezy file limits",
+   "claim": "Lemon Squeezy allows an unlimited number of files up to 5 GB in total per product; updating files makes the new version available to existing customers, while deleting files makes them unavailable to past buyers.",
+   "source_id": "S9",
+   "quote": "Lemon Squeezy allows you to add an unlimited number of files (up to 5GB in total) to each product. ... If you update the files for a product all customers who have already purchased that product can only download the new files. ... Deleting files will make them unavailable for any customers who have purchased the product in the past.",
+   "page_mentions": [
+    "Unlimited number of files, up to 5 GB in total per product",
+    "Updating files makes the new version available to existing customers; deleting files removes access for past buyers"
+   ],
+   "source_url": "https://docs.lemonsqueezy.com/help/products/adding-products",
+   "checked_date": "2026-12-31",
+   "source_name": "Lemon Squeezy Docs — Adding Products"
+  },
+  {
+   "id": "C23",
+   "topic": "Lemon Squeezy shutdown",
+   "claim": "Lemon Squeezy stopped accepting new users and new store sign-ups on November 16, 2026, will stop processing transactions (including subscription renewals) on March 31, 2027, and recommends migrating to Stripe's Managed Payments where eligible; Managed Payments does not include storefronts or digital fulfillment.",
+   "source_id": "S10",
+   "quote": "Lemon Squeezy is winding down and will stop processing transactions on March 31, 2027. ... November 16, 2026 | Lemon Squeezy stops accepting new users and new store sign-ups ... March 31, 2027 | Lemon Squeezy stops processing transactions, including subscription renewals ... Storefronts: Not included. ... Digital fulfillment: Not included. Managed Payments doesn't deliver files, links, or license keys.",
+   "page_mentions": [
+    "stopped accepting new users and new store sign-ups on November 16, 2026",
+    "will stop processing transactions on March 31, 2027",
+    "stops processing transactions, including subscription renewals, on March 31, 2027",
+    "Managed Payments does not include storefronts or digital fulfillment",
+    "new users and new store sign-ups stopped on November 16, 2026"
+   ],
+   "source_url": "https://docs.lemonsqueezy.com/migration",
+   "checked_date": "2026-12-31",
+   "source_name": "Lemon Squeezy Docs — Migration: Lemon Squeezy is winding down"
+  },
+  {
+   "id": "C24",
+   "topic": "Lemon Squeezy migration timing",
+   "claim": "Lemon Squeezy recommends starting migration no later than mid-January 2027.",
+   "source_id": "S10",
+   "quote": "Mid-January 2027 | Recommended latest date to start your migration",
+   "page_mentions": [
+    "plan the move before mid-January 2027",
+    "starting by mid-January 2027"
+   ],
+   "source_url": "https://docs.lemonsqueezy.com/migration",
+   "checked_date": "2026-12-31",
+   "source_name": "Lemon Squeezy Docs — Migration: Lemon Squeezy is winding down"
+  },
+  {
+   "id": "C25",
+   "topic": "Shopify plan prices",
+   "claim": "Shopify lists Basic at $29/mo billed yearly or $39/mo monthly, Grow at $89/mo yearly or $105/mo monthly, Advanced at $359/mo yearly or $399/mo monthly, and Plus starting at $2,300 USD/mo.",
+   "source_id": "S11",
+   "quote": "Basic $29/mo $39/mo ... Grow $89/mo $105/mo ... Advanced $359/mo $399/mo ... Starts at $2,300 USD/mo",
+   "page_mentions": [
+    "Basic $29/mo billed yearly ($39 monthly)",
+    "Grow $89/mo yearly ($105 monthly)",
+    "Advanced $359/mo yearly ($399 monthly)",
+    "Plus starts at $2,300 USD/mo",
+    "Basic $29/mo billed yearly or $39 monthly, Grow $89/mo yearly or $105 monthly, Advanced $359/mo yearly or $399 monthly, Plus from $2,300/mo"
+   ],
+   "source_url": "https://www.shopify.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Pricing"
+  },
+  {
+   "id": "C26",
+   "topic": "Shopify trial offer",
+   "claim": "Shopify advertises a 3-day free trial followed by $1/month for three months.",
+   "source_id": "S11",
+   "quote": "Try 3 days free, then $1/month for 3 months.",
+   "page_mentions": [
+    "3-day free trial followed by $1/month for three months"
+   ],
+   "source_url": "https://www.shopify.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Pricing"
+  },
+  {
+   "id": "C27",
+   "topic": "Shopify card rates and third-party fees",
+   "claim": "Shopify card rates are from 2.9% + 30¢ on Basic, 2.7% + 30¢ on Grow and 2.5% + 30¢ on Advanced; third-party transaction fees are 2% on Basic and 1% on Grow.",
+   "source_id": "S11",
+   "quote": "Card rates from 2.9% + 30¢ USD ... Card rates from 2.7% + 30¢ USD ... Card rates from 2.5% + 30¢ USD ... Third-party transaction fees Basic: 2% Grow: 1%",
+   "page_mentions": [
+    "2.9% + 30¢ (Basic), 2.7% + 30¢ (Grow), 2.5% + 30¢ (Advanced)",
+    "third-party transaction fees of 2% on Basic and 1% on Grow",
+    "Basic is 2.9% + 30 cents with Shopify Payments",
+    "2% or 1% third-party transaction fee if not using Shopify Payments"
+   ],
+   "source_url": "https://www.shopify.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Pricing"
+  },
+  {
+   "id": "C28",
+   "topic": "Shopify digital product fees",
+   "claim": "Shopify says there are no additional fees for selling digital products on your online store.",
+   "source_id": "S12",
+   "quote": "There are no additional fees for selling digital products on your online store.",
+   "page_mentions": [
+    "no additional fees for selling digital products",
+    "no additional fee for digital products",
+    "no extra fee for digital products"
+   ],
+   "source_url": "https://help.shopify.com/en/manual/products/digital-service-product",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Help Center — Digital products"
+  },
+  {
+   "id": "C29",
+   "topic": "Shopify requires an app for digital delivery",
+   "claim": "Shopify says that to provide a download link for a digital product you must use an app from the Shopify App Store, and that its own Digital Products app is free.",
+   "source_id": "S14",
+   "quote": "To provide a download link to your customers for a digital product, you must use an app from the Shopify App Store. For example, the Shopify Digital Products app is a free and simple app that you can use.",
+   "page_mentions": [
+    "Requires an app from the Shopify App Store; the free Digital Products app delivers files or links after purchase",
+    "to provide a download link for a digital product you must use an app from the Shopify App Store; its own Digital Products app is free",
+    "digital delivery requires an app"
+   ],
+   "source_url": "https://help.shopify.com/en/manual/products/digital-service-product/selling-services-or-digital-products",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Help Center — Selling services or digital products"
+  },
+  {
+   "id": "C30",
+   "topic": "Shopify Digital Products app limits",
+   "claim": "Shopify's Digital Products app allows up to 50 files per variant with a combined size of up to 5 GB, files added from the product page in Shopify admin can be up to 500 MB each, there is no bandwidth limit for downloads, and digital products are sent automatically with no access limit by default.",
+   "source_id": "S13",
+   "quote": "By default, digital products are sent automatically and have no access limit. ... Each variant can have up to 50 files, with a combined size of up to 5 GB. If you add a file from the product page in your Shopify admin instead of in the Digital Products app, then each file can be up to 500 MB. ... There is no bandwidth limit for downloads.",
+   "page_mentions": [
+    "up to 50 files per variant, combined size up to 5 GB; files added from the product page in Shopify admin can be up to 500 MB each",
+    "No bandwidth limit for downloads; digital products are sent automatically with no access limit by default",
+    "50 files with a combined size of up to 5 GB per variant",
+    "5 GB combined per variant"
+   ],
+   "source_url": "https://help.shopify.com/en/manual/products/digital-service-product/digital-downloads",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Help Center — Digital Products app"
+  },
+  {
+   "id": "C31",
+   "topic": "Shopify Digital Products app access limits",
+   "claim": "Shopify's Digital Products app lets you limit how many times a customer can open or download an asset.",
+   "source_id": "S13",
+   "quote": "Access limits You can limit the number of times each customer can open or download an asset.",
+   "page_mentions": [
+    "lets you cap how many times a customer can open or download an asset"
+   ],
+   "source_url": "https://help.shopify.com/en/manual/products/digital-service-product/digital-downloads",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Help Center — Digital Products app"
+  },
+  {
+   "id": "C32",
+   "topic": "Shopify email marketing and marketing features",
+   "claim": "Shopify's plan comparison lists unlimited contacts, email campaigns, marketing automations and abandoned checkout recovery, and describes checkout as fully customizable on Plus.",
+   "source_id": "S11",
+   "quote": "Unlimited contacts ... Create email campaigns ... Create marketing automations ... Abandoned checkout recovery ... Plus ... Fully customizable checkout",
+   "page_mentions": [
+    "Email campaigns and marketing automations with unlimited contacts",
+    "abandoned checkout recovery",
+    "fully customizable on the Plus plan",
+    "unlimited contacts and marketing automations"
+   ],
+   "source_url": "https://www.shopify.com/pricing",
+   "checked_date": "2026-12-31",
+   "source_name": "Shopify Pricing"
+  },
+  {
+   "id": "C33",
+   "topic": "Sellfy plans and transaction fees",
+   "claim": "Sellfy charges 0% transaction fees and offers Starter at $29/mo monthly or $22/mo billed yearly (up to $10,000 in sales per year), Business at $79/mo monthly or $59/mo yearly (up to $50,000), and Premium at $159/mo monthly or $119/mo yearly (up to $200,000).",
+   "source_id": "S15",
+   "quote": "Starter $29 $22 /mo ... Up to $10,000 in sales per year ... Business $79 $59 /mo ... Up to $50,000 in sales per year ... Premium $159 $119 /mo ... Up to $200,000 in sales per year ... Transaction fees 0% 0% 0% ... Monthly billing costs $29 for Starter, $79 for Business and $159 for Premium.",
+   "page_mentions": [
+    "Starter $22/mo yearly ($29 monthly)",
+    "Business $59/mo yearly ($79 monthly)",
+    "Premium $119/mo yearly ($159 monthly)",
+    "0% transaction fee on every plan",
+    "Starter $22/mo billed yearly ($29 monthly) up to $10,000 in sales per year, Business $59/mo yearly ($79 monthly) up to $50,000, and Premium $119/mo yearly ($159 monthly) up to $200,000"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  },
+  {
+   "id": "C34",
+   "topic": "Sellfy overage fee",
+   "claim": "If a Sellfy store exceeds its plan's annual sales limit, Sellfy may charge a 2% overage fee on sales above the limit until the account upgrades.",
+   "source_id": "S15",
+   "quote": "If you go over, Sellfy may charge 2% on the sales above the limit until you upgrade. ... we may start to charge a 2% overage fee for the amount of revenue that has gone over the subscription plan limits.",
+   "page_mentions": [
+    "2% overage on sales above the plan's annual cap until you upgrade",
+    "may charge a 2% overage fee until you upgrade",
+    "with 2% overage"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  },
+  {
+   "id": "C35",
+   "topic": "Sellfy processing fees and payouts",
+   "claim": "Sellfy says card processing is charged by Stripe or PayPal at their usual rates and goes to them, and payouts go straight to your own Stripe or PayPal account with no holding period.",
+   "source_id": "S15",
+   "quote": "Card processing is charged by Stripe or PayPal at their usual rates, as on any platform, and goes to them, not to Sellfy. ... Payouts go straight to your own Stripe or PayPal account, with no holding period.",
+   "page_mentions": [
+    "Stripe or PayPal processing at their usual rates",
+    "Card processing goes to Stripe or PayPal at their usual rates, payouts go straight to your Stripe or PayPal account with no holding period",
+    "Stripe or PayPal processing fees are extra"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  },
+  {
+   "id": "C36",
+   "topic": "Sellfy trial and guarantee",
+   "claim": "Sellfy offers a 14-day free trial and a 30-day money-back guarantee.",
+   "source_id": "S15",
+   "quote": "Start your 14-day free trial ... If you decide it's not working for you, get a full refund within 30 days from your upgrade.",
+   "page_mentions": [
+    "14-day free trial and 30-day money-back guarantee",
+    "14-day free trial"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  },
+  {
+   "id": "C37",
+   "topic": "Sellfy file limits",
+   "claim": "Sellfy allows up to 50 files per product with no overall storage limit and per-file limits of 10 GB on Starter, 15 GB on Business and 20 GB on Premium.",
+   "source_id": "S16",
+   "quote": "No overall storage limit ... up to 50 files per product. Each file can be up to 10GB on Starter, 15GB on Business and 20GB on Premium.",
+   "page_mentions": [
+    "Up to 50 files per product; no overall storage limit; each file up to 10 GB on Starter, 15 GB on Business and 20 GB on Premium",
+    "10 GB (Starter), 15 GB (Business) or 20 GB (Premium) per file, up to 50 files per product",
+    "10–20 GB per file"
+   ],
+   "source_url": "https://sellfy.com/sell-downloads/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy — Sell Digital Products Online"
+  },
+  {
+   "id": "C38",
+   "topic": "Sellfy large-file recommendation",
+   "claim": "Sellfy's help documentation recommends keeping individual files below 5 GB so customers in regions with slower internet can download them.",
+   "source_id": "S18",
+   "quote": "We recommend that you keep the individual file size below 5GB to ensure that your customers are able to download your products. Due to differences in internet availability across regions, some customers may not be able to save large product files",
+   "page_mentions": [
+    "Sellfy recommends keeping individual files below 5 GB so customers in regions with slower internet can still download them"
+   ],
+   "source_url": "https://docs.sellfy.com/article/207-selling-digital-products",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Docs — Selling digital products"
+  },
+  {
+   "id": "C39",
+   "topic": "Sellfy automated delivery",
+   "claim": "Sellfy emails a unique download link after purchase with instant access to stream or download files.",
+   "source_id": "S16",
+   "quote": "Once your customers complete their purchase a unique download link is emailed to them with instant access to stream or download their files.",
+   "page_mentions": [
+    "Automated delivery: after purchase a unique download link is emailed with instant access to stream or download files"
+   ],
+   "source_url": "https://sellfy.com/sell-downloads/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy — Sell Digital Products Online"
+  },
+  {
+   "id": "C40",
+   "topic": "Sellfy storefront customization and embedding",
+   "claim": "Sellfy includes a store editor, store themes, custom code and your own domain on all plans, lets you embed buy-now buttons or product widgets on your site, and includes remove-branding and product/design migration on Business and Premium.",
+   "source_id": "S15",
+   "quote": "Store editor Included ... Store themes Included ... Apply custom code Included ... Connect your own domain Included ... Remove \"Sellfy\" branding Not included / Included / Included ... Product and design migration ... You can embed the \"buy now\" buttons, product widgets or the full Sellfy store anywhere on your site.",
+   "page_mentions": [
+    "store editor, themes, custom code and your own domain on all plans",
+    "embed Sellfy \"buy now\" buttons or product widgets on your own site",
+    "storefront with custom domain, themes and custom code on all plans"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  },
+  {
+   "id": "C41",
+   "topic": "Sellfy email credits and marketing features",
+   "claim": "Sellfy includes email marketing on every plan with monthly email credits of 2,000 on Starter, 10,000 on Business and 50,000 on Premium; upselling, cart abandonment and affiliate program are included on Business and Premium.",
+   "source_id": "S15",
+   "quote": "Free Email marketing credits 2,000 / 10,000 / 50,000 ... Product upselling Not included / Included / Included ... Cart abandonment Not included / Included / Included ... Affiliate program Not included / Included / Included",
+   "page_mentions": [
+    "monthly email credits: 2,000 (Starter), 10,000 (Business), 50,000 (Premium)",
+    "Upselling, cart abandonment, affiliate program and custom fields on Business and Premium",
+    "upselling, cart abandonment and affiliate tools require Business or Premium",
+    "built-in email marketing credits"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  },
+  {
+   "id": "C42",
+   "topic": "Sellfy email marketing features",
+   "claim": "Sellfy's email marketing lets you collect subscribers at checkout, build segments, use templates, schedule sends, and see delivered, opened and clicked results; every campaign includes an unsubscribe link.",
+   "source_id": "S17",
+   "quote": "Collect subscribers at checkout ... Build a segment by the customer type, product type, newsletter subscribers, etc. ... Pick one of the email templates ... Choose a send time in your store time zone ... see how many emails were delivered, opened, and clicked ... Every campaign includes an unsubscribe link.",
+   "page_mentions": [
+    "Built-in email marketing on every plan with monthly email credits"
+   ],
+   "source_url": "https://sellfy.com/features/email-marketing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy — Email marketing"
+  },
+  {
+   "id": "C43",
+   "topic": "Sellfy's own cost-share example",
+   "claim": "Sellfy's pricing page shows a Business plan at $59/mo billed yearly on $2,000 monthly sales as a cost of 3.0% of sales.",
+   "source_id": "S15",
+   "quote": "| $2,000 | Business | $59/mo | 0% | 3.0% |",
+   "page_mentions": [
+    "Sellfy's own pricing table shows $59/mo on $2,000 monthly sales as 3.0% of sales"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  },
+  {
+   "id": "C44",
+   "topic": "Sellfy plan limits",
+   "claim": "Sellfy's annual sales limits are $10,000 on Starter, $50,000 on Business and $200,000 on Premium.",
+   "source_id": "S15",
+   "quote": "Yearly sales limits are $10,000 on Starter, $50,000 on Business and $200,000 on Premium.",
+   "page_mentions": [
+    "Starter $22/mo billed yearly ($29 monthly) up to $10,000 in sales per year, Business $59/mo yearly ($79 monthly) up to $50,000, and Premium $119/mo yearly ($159 monthly) up to $200,000",
+    "annual sales caps ($10k Starter, $50k Business, $200k Premium)",
+    "up to $10,000 in sales per year"
+   ],
+   "source_url": "https://sellfy.com/pricing/",
+   "checked_date": "2026-12-31",
+   "source_name": "Sellfy Pricing"
+  }
+ ]
+}

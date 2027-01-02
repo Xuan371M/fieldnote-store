@@ -1,0 +1,770 @@
+{
+  "page": "store/site/reviews/figma-alternatives.html",
+  "primary_keyword": "figma alternatives",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan, feature, platform, export and file-format claims were checked against the providers' official pricing, product, documentation and announcement pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices are shown in USD as displayed on the providers' pages; taxes are excluded and plans, prices and limits change frequently. Re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on the providers' own official pages are included, each with its source URL, checked date, recorded value and exact quoted wording. No accounts were created and no products were tested hands-on. Pros, cons, best-alternative-by-use-case framing and the verdict are Fieldnote editorial assessment based on the cited facts, not lab tests, user surveys, star ratings, testimonials, customer counts or vendor endorsements.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate accounts are connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. Prices and features were checked against the providers' official pages on December 31, 2026; always confirm current pricing on the provider's site before buying. This is general information, not legal, tax or accounting advice.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:penpot:pricing}}",
+      "program": "Penpot",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five alternative links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:affinity:get-affinity}}",
+      "program": "Affinity",
+      "destination": "get-affinity",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five alternative links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:sketch:pricing}}",
+      "program": "Sketch",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five alternative links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:lunacy:pricing}}",
+      "program": "Lunacy",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five alternative links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:framer:pricing}}",
+      "program": "Framer",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five alternative links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commission amounts are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing, product, documentation and announcement pages are plain citation links with rel=\"nofollow noopener\" and are not affiliate links.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Figma — Plans & Pricing",
+      "url": "https://www.figma.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Penpot — Pricing",
+      "url": "https://penpot.app/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S3",
+      "name": "Penpot — Home",
+      "url": "https://penpot.app/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S4",
+      "name": "Penpot — GitHub repository",
+      "url": "https://github.com/penpot/penpot",
+      "checked_date": "2026-12-31",
+      "type": "official open-source repository"
+    },
+    {
+      "id": "S5",
+      "name": "Affinity — Get Affinity",
+      "url": "https://www.affinity.studio/get-affinity",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product and download page"
+    },
+    {
+      "id": "S6",
+      "name": "Canva Newsroom — Introducing the all-new Affinity",
+      "url": "https://www.canva.com/newsroom/news/all-new-affinity/",
+      "checked_date": "2026-12-31",
+      "type": "official company announcement"
+    },
+    {
+      "id": "S7",
+      "name": "Sketch — Pricing",
+      "url": "https://www.sketch.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S8",
+      "name": "Sketch — Home (Design, Prototype, Collaborate)",
+      "url": "https://www.sketch.com/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S9",
+      "name": "Lunacy — Pricing (Icons8)",
+      "url": "https://icons8.com/lunacy-pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S10",
+      "name": "Lunacy Documentation — About Lunacy",
+      "url": "https://lunacy.docs.icons8.com/about/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S11",
+      "name": "Lunacy Documentation — Plans and pricing",
+      "url": "https://lunacy.docs.icons8.com/subscriptions/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S12",
+      "name": "Lunacy Documentation — Export",
+      "url": "https://lunacy.docs.icons8.com/export/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S13",
+      "name": "Lunacy Documentation — Prototyping",
+      "url": "https://lunacy.docs.icons8.com/prototyping/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S14",
+      "name": "Framer — Pricing",
+      "url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S15",
+      "name": "Framer — Home",
+      "url": "https://www.framer.com/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    }
+  ],
+  "claims": [
+    {
+      "id": "figma-starter-free",
+      "provider": "Figma",
+      "claim": "Starter plan price and included limits",
+      "value": "Free; unlimited drafts, UI kits and templates, 150 AI credits/day up to 500 AI credits/mo",
+      "quote": "Free limited access to Figma products ... Unlimited drafts ... UI kits and templates ... 150 AI credits/day, up to 500 AI credits/mo",
+      "source_url": "https://www.figma.com/pricing/",
+      "source_id": "S1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "figma-pro-full-seat",
+      "provider": "Figma",
+      "claim": "Professional Full seat price",
+      "value": "$16/mo, plus 3,000 AI credits/mo",
+      "quote": "Full seat $16/mo + 3,000 AI credits/mo",
+      "source_url": "https://www.figma.com/pricing/",
+      "source_id": "S1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "figma-pro-dev-collab",
+      "provider": "Figma",
+      "claim": "Professional Dev and Collab seat prices",
+      "value": "Dev seat $12/mo; Collab seat $3/mo",
+      "quote": "Dev seat $12/mo + 500 AI credits/mo ... Collab seat $3/mo + 500 AI credits/mo",
+      "source_url": "https://www.figma.com/pricing/",
+      "source_id": "S1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "figma-pro-features",
+      "provider": "Figma",
+      "claim": "What the Professional plan includes",
+      "value": "Unlimited files and projects, team-wide design libraries, Advanced Dev Mode inspection and MCP Server",
+      "quote": "Unlimited files and projects ... Team-wide design libraries ... Advanced Dev Mode inspection and MCP Server",
+      "source_url": "https://www.figma.com/pricing/",
+      "source_id": "S1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "figma-pro-positioning",
+      "provider": "Figma",
+      "claim": "Who Figma says Professional is for",
+      "value": "A professional working solo or with others; unlimited files and projects for a single team; advanced prototyping tools and easier dev handoff",
+      "quote": "Are a professional working solo or with others ... Need unlimited files and projects for a single team ... Want advanced prototyping tools and easier dev handoff",
+      "source_url": "https://www.figma.com/pricing/",
+      "source_id": "S1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "figma-paid-viewers",
+      "provider": "Figma",
+      "claim": "Viewing and commenting on paid plans",
+      "value": "People can view and comment on files without purchasing extra seats",
+      "quote": "If you're on a paid plan, you can let others view and comment on your files without purchasing extra seats.",
+      "source_url": "https://www.figma.com/pricing/",
+      "source_id": "S1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-free",
+      "provider": "Penpot",
+      "claim": "Professional plan price",
+      "value": "$0/user/month; free and fully featured, no limits, no missing tools",
+      "quote": "Professional $0 user/month Free and fully featured. No limits, no missing tools. Design and collaborate like a pro.",
+      "source_url": "https://penpot.app/pricing",
+      "source_id": "S2",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-unlimited",
+      "provider": "Penpot",
+      "claim": "Unlimited plan price",
+      "value": "$7/editor/month, capped at $175 per month",
+      "quote": "$7 editor/month Capped at $175 per month, no matter your team size.",
+      "source_url": "https://penpot.app/pricing",
+      "source_id": "S2",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-enterprise",
+      "provider": "Penpot",
+      "claim": "Enterprise and Private Server prices",
+      "value": "Enterprise $25/member/month; Private Server $50k/year",
+      "quote": "Enterprise $25 member/month ... Private Server $50k year",
+      "source_url": "https://penpot.app/pricing",
+      "source_id": "S2",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-open-source",
+      "provider": "Penpot",
+      "claim": "Licensing and ownership",
+      "value": "Open source; no vendor lock-in; you own your designs and code",
+      "quote": "Open Source No vendor lock-in. You own your designs and code.",
+      "source_url": "https://penpot.app/pricing",
+      "source_id": "S2",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-ui",
+      "provider": "Penpot",
+      "claim": "UI design capabilities",
+      "value": "Wireframes, interactive prototypes, and CSS Grid and Flex layouts",
+      "quote": "Design responsive and rules-based interfaces with wireframes, interactive prototypes, and CSS Grid and Flex layouts.",
+      "source_url": "https://penpot.app/",
+      "source_id": "S3",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-code",
+      "provider": "Penpot",
+      "claim": "Code inspection and open standards",
+      "value": "CSS, HTML, SVG and JSON plus Penpot's open file format",
+      "quote": "Enjoy open standards like CSS, HTML, SVG and JSON as well as Penpot's open file format.",
+      "source_url": "https://penpot.app/",
+      "source_id": "S3",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-selfhost",
+      "provider": "Penpot",
+      "claim": "Hosting and deployment",
+      "value": "SaaS or deploy anywhere (self-host)",
+      "quote": "Penpot is the only design & prototype platform that is deployment agnostic. You can use it in our SAAS or deploy it anywhere.",
+      "source_url": "https://github.com/penpot/penpot",
+      "source_id": "S4",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-inspect",
+      "provider": "Penpot",
+      "claim": "Inspect mode",
+      "value": "Inspect tab gives instant access to SVG, CSS and HTML code",
+      "quote": "The inspect tab gives instant access to SVG, CSS and HTML code.",
+      "source_url": "https://github.com/penpot/penpot",
+      "source_id": "S4",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-mcp",
+      "provider": "Penpot",
+      "claim": "MCP server",
+      "value": "Open MCP Server available",
+      "quote": "Try our open MCP Server ... Any agent can design in Penpot.",
+      "source_url": "https://penpot.app/",
+      "source_id": "S3",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "penpot-design-system",
+      "provider": "Penpot",
+      "claim": "Design system features",
+      "value": "Native Design Tokens, Components, and Variants",
+      "quote": "native Design Tokens, Components, and Variants for scalable, reusable, and consistent UI across projects and platforms",
+      "source_url": "https://github.com/penpot/penpot",
+      "source_id": "S4",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-free",
+      "provider": "Affinity",
+      "claim": "Price",
+      "value": "Free for everyone with a free Canva account; every tool in the Pixel, Vector, and Layout studios with no restrictions or payment needed",
+      "quote": "Yes! Individuals can use every tool in the Pixel, Vector, and Layout studios (and Sketch for iPad), plus all of the customization and export features, as much as they want, with no restrictions or payment needed.",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-account",
+      "provider": "Affinity",
+      "claim": "Account requirement",
+      "value": "Requires a Canva account; no premium Canva plan needed for core tools",
+      "quote": "Yes. Affinity is now brought to you by Canva, and your Canva account gives you access to Affinity and other Canva products and features. ... No. You can access all of Affinity's vector, layout, and pixel tools for free with just a free Canva account.",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-platforms",
+      "provider": "Affinity",
+      "claim": "Supported platforms",
+      "value": "Windows, macOS, and iPadOS",
+      "quote": "Affinity is currently available on Windows, macOS, and iPadOS.",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-import",
+      "provider": "Affinity",
+      "claim": "Import formats",
+      "value": "PSD, AI, PDF, SVG, IDML and more with high fidelity",
+      "quote": "Import PSD, AI, PDF, SVG, IDML and more with high fidelity",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-export",
+      "provider": "Affinity",
+      "claim": "Export options",
+      "value": "One-click presets or custom slice-based output; quick export direct to Canva; pixel-perfect export",
+      "quote": "Export with one-click presets or custom slice-based output ... Quick export direct to Canva ... Pixel-perfect export Full control over how your work leaves the app, whether it's by object, slice, or doc.",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-print",
+      "provider": "Affinity",
+      "claim": "Print-ready output",
+      "value": "CMYK, spot colors, preflight, and bleed support",
+      "quote": "Print-ready output: CMYK, spot colors, preflight, and bleed support",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-vector",
+      "provider": "Affinity",
+      "claim": "Vector tools",
+      "value": "Pen, node, and pencil tools; live shape editing, booleans, and shape builder; flexible gradients; trace pixel images",
+      "quote": "Precision drawing with pen, node, and pencil tools ... Live shape editing, booleans, and shape builder ... Flexible gradients with full control ... Trace pixel images",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-layout",
+      "provider": "Affinity",
+      "claim": "Layout tools",
+      "value": "Linked text frames with autoflow and live text wrapping; smart master pages; data merge from CSV",
+      "quote": "Linked text frames with autoflow and live text wrapping ... Smart master pages with overrides and reusable layouts ... Data merge from .csv with tokens, image merge, and conditional logic",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-ai",
+      "provider": "Affinity",
+      "claim": "AI features",
+      "value": "Canva AI tools inside Affinity require a Canva premium plan",
+      "quote": "If you'd like to unlock Canva AI tools within Affinity, however, you will need a premium Canva plan.",
+      "source_url": "https://www.affinity.studio/get-affinity",
+      "source_id": "S5",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affinity-allinone",
+      "provider": "Affinity",
+      "claim": "Product scope",
+      "value": "All-new Affinity combines photo editing, vector design, and page layout in one app; free forever",
+      "quote": "a fully reimagined professional design app that combines photo editing, vector design, and page layout tools in one fast, responsive platform, now completely free for everyone.",
+      "source_url": "https://www.canva.com/newsroom/news/all-new-affinity/",
+      "source_id": "S6",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-trial",
+      "provider": "Sketch",
+      "claim": "Free trial",
+      "value": "30-day free trial, no credit card needed",
+      "quote": "Start using Sketch for free for 30 days — no credit card needed. Pick a subscription or one-time license when your trial is up.",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-standard",
+      "provider": "Sketch",
+      "claim": "Standard plan price",
+      "value": "$12 per Editor per month, billed yearly",
+      "quote": "$12 Monthly / per Editor, billed yearly",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-professional",
+      "provider": "Sketch",
+      "claim": "Professional plan price",
+      "value": "$24 per Editor per month, billed yearly",
+      "quote": "$24 Monthly / per Editor, billed yearly",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-enterprise",
+      "provider": "Sketch",
+      "claim": "Enterprise plan price",
+      "value": "$44 per Editor per month, billed yearly",
+      "quote": "$44 Monthly / per Editor, billed yearly",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-mac-license",
+      "provider": "Sketch",
+      "claim": "Mac-only license",
+      "value": "$120 per seat, includes one year of updates; Mac app included, web app and iOS app not included",
+      "quote": "$120 Per seat, includes one year of updates ... Mac app included Web app not included iOS app not included",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-no-free-plan",
+      "provider": "Sketch",
+      "claim": "Free plan availability",
+      "value": "No free plan beyond free viewers and education workspaces",
+      "quote": "Why is there no free plan? ... Beyond free Viewers, and besides our Education offer, we have no plans to offer an entirely free plan.",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-viewers",
+      "provider": "Sketch",
+      "claim": "Free viewers and developer handoff",
+      "value": "Unlimited free viewers can browse, comment on and inspect documents in the web app; free developer handoff",
+      "quote": "Unlimited free viewers Viewers can browse, comment on and inspect documents in the web app ... Free developer handoff",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-mcp",
+      "provider": "Sketch",
+      "claim": "MCP server",
+      "value": "Free MCP server for Claude, Codex, Cursor or any MCP client, with no AI credits or add-ons",
+      "quote": "Free MCP server Connect Claude, Codex, Cursor or any MCP client to your designs. No AI credits or add-ons.",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-prototype",
+      "provider": "Sketch",
+      "claim": "Prototyping features",
+      "value": "Smart Animate, overlays for modals and alerts, hover/press/drag/swipe interactions, horizontal and vertical scroll areas, and testing in any web browser, iPhone or iPad",
+      "quote": "Smart Animate ... Create modals, alerts, panels and menus in moments with overlays ... You can hover, press, drag and swipe here, too ... Create horizontal, vertical, or multi-directional scroll areas ... Take your prototypes for a test run on any web browser, iPhone or iPad.",
+      "source_url": "https://www.sketch.com/",
+      "source_id": "S8",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-mac-req",
+      "provider": "Sketch",
+      "claim": "macOS requirement",
+      "value": "Requires macOS Sequoia (15.0.0) or newer",
+      "quote": "Requires macOS Sequoia (15.0.0) or newer",
+      "source_url": "https://www.sketch.com/",
+      "source_id": "S8",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-native",
+      "provider": "Sketch",
+      "claim": "Apps included",
+      "value": "Native Mac app, web app on any browser, and iPhone & iPad app",
+      "quote": "Native Mac app Design and prototype — offline or in real time with your team. Web app on any browser ... iPhone & iPad app",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-npo",
+      "provider": "Sketch",
+      "claim": "Non-profit discount",
+      "value": "50% discount for qualifying non-profits on a yearly Standard subscription or a Mac-only license",
+      "quote": "If your non-profit organization qualifies, you can enjoy a 50% discount on either a yearly Standard subscription or a Mac-only license purchase.",
+      "source_url": "https://www.sketch.com/pricing/",
+      "source_id": "S7",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sketch-handoff-ai",
+      "provider": "Sketch",
+      "claim": "AI design-to-code handoff",
+      "value": "Point an AI client at a frame and build it out in code with 1:1 visual fidelity",
+      "quote": "Point your AI client at a frame and build it out in code, with 1:1 visual fidelity.",
+      "source_url": "https://www.sketch.com/",
+      "source_id": "S8",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-free",
+      "provider": "Lunacy",
+      "claim": "Price for the core app",
+      "value": "Free for personal and commercial use",
+      "quote": "Lunacy is completely free, both for personal and commercial use.",
+      "source_url": "https://lunacy.docs.icons8.com/subscriptions/",
+      "source_id": "S11",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-plans",
+      "provider": "Lunacy",
+      "claim": "Plans shown on the pricing page",
+      "value": "Free $0; Pro $11.99 per user/month billed yearly; Enterprise custom price",
+      "quote": "Free $0 ... Pro $11.99 per user/month billed yearly ... Enterprise Custom price",
+      "source_url": "https://icons8.com/lunacy-pricing",
+      "source_id": "S9",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-free-limits",
+      "provider": "Lunacy",
+      "claim": "Free plan limits",
+      "value": "Limited to 10 cloud docs, 30-day version history, 30-day storage for deleted docs, Icons8 link required, no AI tools",
+      "quote": "Limited to 10 cloud docs ... 30-day version history ... 30-day storage for deleted docs ... Linking to Icons8 is required ... No AI tools",
+      "source_url": "https://icons8.com/lunacy-pricing",
+      "source_id": "S9",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-platforms",
+      "provider": "Lunacy",
+      "claim": "Supported platforms",
+      "value": "Windows, macOS, and Linux; browser or offline desktop app",
+      "quote": "Lunacy runs on Windows, macOS, and Linux, ensuring compatibility across different operating systems. ... Open Lunacy in your browser or download the desktop app to work offline.",
+      "source_url": "https://lunacy.docs.icons8.com/about/",
+      "source_id": "S10",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-files",
+      "provider": "Lunacy",
+      "claim": "File format compatibility",
+      "value": "Default .free format; opens, edits and saves .sketch documents; opens local .fig copies",
+      "quote": "The default file format in Lunacy is .free. Open, edit, and save `.sketch` documents, including Sketch 2025 files with stack layouts. To bring in a Figma design, open a local `.fig` copy.",
+      "source_url": "https://lunacy.docs.icons8.com/about/",
+      "source_id": "S10",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-export",
+      "provider": "Lunacy",
+      "claim": "Export formats",
+      "value": "PNG, JPG, ICO, WEBP, TIFF, BMP, SVG, and PDF; multiple files in different formats and sizes in one export operation",
+      "quote": "Raster PNG, JPG, ICO, WEBP, TIFF, BMP | Vector SVG, PDF ... With a single export operation, you can get multiple files of different formats and sizes.",
+      "source_url": "https://lunacy.docs.icons8.com/export/",
+      "source_id": "S12",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-prototyping",
+      "provider": "Lunacy",
+      "claim": "Prototyping features",
+      "value": "Hotspots, triggers, actions, overlays, Smart Animate, and shareable prototype links in cloud documents",
+      "quote": "Prototypes make your design interactive ... Hotspot ... Connection ... Destination ... Smart Animate ... Share prototype link",
+      "source_url": "https://lunacy.docs.icons8.com/prototyping/",
+      "source_id": "S13",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-ai",
+      "provider": "Lunacy",
+      "claim": "AI tools",
+      "value": "AI Chat, background remover, image upscaler, avatar tool, and text generator",
+      "quote": "AI Chat ... Background remover ... Image upscaler ... Avatar tool ... Text generator",
+      "source_url": "https://lunacy.docs.icons8.com/about/",
+      "source_id": "S10",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-cloud",
+      "provider": "Lunacy",
+      "claim": "Cloud and team add-ons",
+      "value": "Personal cloud plan $4.99/month; Professional team plan adds members at $4.99/user/month",
+      "quote": "priced at $4.99 per month ... $4.99 per user/month",
+      "source_url": "https://lunacy.docs.icons8.com/subscriptions/",
+      "source_id": "S11",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-graphics",
+      "provider": "Lunacy",
+      "claim": "Graphics subscription",
+      "value": "$9.99/month unlocks the full graphics set without attribution and the AI image upscaler",
+      "quote": "Unlock the full set graphics subscription in Lunacy for $9.99/month ... any graphics subscription unlocks our AI-powered Image Upscaler",
+      "source_url": "https://lunacy.docs.icons8.com/subscriptions/",
+      "source_id": "S11",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-local",
+      "provider": "Lunacy",
+      "claim": "Local documents",
+      "value": "Local files stay on your device unless you share them",
+      "quote": "Local files stay on your device unless you share them or use a feature that sends data to an external service.",
+      "source_url": "https://lunacy.docs.icons8.com/about/",
+      "source_id": "S10",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lunacy-learn",
+      "provider": "Lunacy",
+      "claim": "Interface familiarity",
+      "value": "Interface and basic features are similar to Sketch or Figma",
+      "quote": "If you have experience with Sketch or Figma, you'll feel right at home in Lunacy. The interface and basic features are pretty similar.",
+      "source_url": "https://lunacy.docs.icons8.com/about/",
+      "source_id": "S10",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-free",
+      "provider": "Framer",
+      "claim": "Free plan price and limits",
+      "value": "$0; free Framer domain, 500 AI credits/month, 5 GB bandwidth, 1 automation",
+      "quote": "Free $0 ... Free Framer domain ... 500 AI credits / month ... 5 GB bandwidth ... 1 automation",
+      "source_url": "https://www.framer.com/pricing/",
+      "source_id": "S14",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-basic",
+      "provider": "Framer",
+      "claim": "Basic plan price and limits",
+      "value": "$10 per month; free custom domain, 1,000 AI credits/month, 2 CMS collections, 50 GB bandwidth, 3 automations, built-in SEO",
+      "quote": "Basic ... $10 ... per month ... Free custom domain ... 1,000 AI credits / month ... 2 CMS collections ... 50 GB bandwidth ... 3 automations ... Built-in SEO",
+      "source_url": "https://www.framer.com/pricing/",
+      "source_id": "S14",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-pro",
+      "provider": "Framer",
+      "claim": "Pro plan price and limits",
+      "value": "$30 per month; 3,000 AI credits/month, 10 CMS collections, 100 GB bandwidth, 10 automations, site redirects, staging environment, branching with previews",
+      "quote": "Pro ... $30 ... per month ... 3,000 AI credits / month ... 10 CMS collections ... 100 GB bandwidth ... 10 automations ... Site redirects ... Staging environment ... Branching with previews",
+      "source_url": "https://www.framer.com/pricing/",
+      "source_id": "S14",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-editors",
+      "provider": "Framer",
+      "claim": "Additional editor price",
+      "value": "$20 per editor per month",
+      "quote": "Additional editors are $20 / month",
+      "source_url": "https://www.framer.com/pricing/",
+      "source_id": "S14",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-free-faq",
+      "provider": "Framer",
+      "claim": "Free plan details",
+      "value": "10 CMS collections, 1,000 pages, 5 MB file uploads, one free locale; custom domain requires a paid plan; workspaces without a subscription support up to three editors",
+      "quote": "Projects on the Free plan include access to 10 CMS collections, 1,000 pages, 5 MB file uploads, and one free locale to try. ... To connect a custom domain, you'll need to upgrade to a paid plan. Workspaces without a subscription also support collaboration with up to three editors.",
+      "source_url": "https://www.framer.com/pricing/",
+      "source_id": "S14",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-noncommercial",
+      "provider": "Framer",
+      "claim": "Who each plan is for",
+      "value": "Free plan ideal for non-commercial use; Basic plan for students, freelancers, and small studios",
+      "quote": "Our Free plan is ideal for non-commercial use. The Basic plan caters to students, freelancers, and small studios.",
+      "source_url": "https://www.framer.com/pricing/",
+      "source_id": "S14",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-publish",
+      "provider": "Framer",
+      "claim": "Publishing and built-ins",
+      "value": "Publish complete sites instantly with hosting, CMS, analytics, SEO, and AEO built in",
+      "quote": "Publish complete sites instantly Hosting, CMS, analytics, SEO, and AEO are already there, so you can go live without a separate build process.",
+      "source_url": "https://www.framer.com/",
+      "source_id": "S15",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-agent",
+      "provider": "Framer",
+      "claim": "Design agent",
+      "value": "Agent builds layouts, sections, and advanced components in seconds; everything stays editable on the canvas",
+      "quote": "Describe what you need, and the design agent builds layouts, sections, and advanced components in seconds. ... Everything stays editable.",
+      "source_url": "https://www.framer.com/",
+      "source_id": "S15",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "framer-mcp",
+      "provider": "Framer",
+      "claim": "MCP integration",
+      "value": "Connect Claude, Codex, Cursor or another MCP-compatible agent to update copy, import CMS content, and work on your site",
+      "quote": "Connect Claude, Codex and Cursor or another MCP-compatible agent to Framer. Update copy, import CMS content, and work on your site from the tools you already use.",
+      "source_url": "https://www.framer.com/",
+      "source_id": "S15",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

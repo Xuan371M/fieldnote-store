@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounting Firm Hourly Rate Calculator — Salary, Overhead &amp; Margin | Fieldnote</title>
+<meta name="description" content="Free accounting firm hourly rate calculator: enter salaries, overhead, billable hours, fee earners and target profit margin to get the hourly rate your firm needs, the monthly revenue target and a comparison with your current rate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/accounting-firm-hourly-rate-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Accounting Firm Hourly Rate Calculator — Salary, Overhead &amp; Margin | Fieldnote">
+<meta property="og:description" content="Free accounting firm hourly rate calculator: enter salaries, overhead, billable hours, fee earners and target profit margin to get the hourly rate your firm needs, the monthly revenue target and a comparison with your current rate. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/accounting-firm-hourly-rate-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accounting Firm Hourly Rate Calculator — Salary, Overhead &amp; Margin | Fieldnote">
+<meta name="twitter:description" content="Free accounting firm hourly rate calculator: enter salaries, overhead, billable hours, fee earners and target profit margin to get the hourly rate your firm needs, the monthly revenue target and a comparison with your current rate. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Accounting Firm Hourly Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Accounting firm pricing · No sign-up</div>
+      <h1>Accounting Firm Hourly Rate Calculator</h1>
+      <p class="lede">Work out the hourly rate your accounting firm needs to cover salaries and overhead and still hit its profit margin. Enter payroll, overhead, the billable hours target, the number of fee earners and your margin to get the required hourly rate, monthly revenue target, utilization check and a comparison with your current rate.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the numbers you type — they are not financial, tax or legal advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your firm's numbers</h2>
+          <p class="panel-sub">Fill in the values below. The breakdown updates as you type.</p>
+
+          <div class="sub-head">Salary and overhead</div>
+          <div class="input-row">
+            <div class="field" id="field-salary">
+              <label for="annual-salary">Annual salaries &amp; payroll ($)</label>
+              <input id="annual-salary" type="number" inputmode="decimal" step="0.01" min="0" value="185000" placeholder="185000">
+              <span class="hint">Owner pay plus staff wages, payroll taxes and benefits the firm pays in a year.</span>
+            </div>
+            <div class="field" id="field-overhead">
+              <label for="annual-overhead">Annual overhead ($)</label>
+              <input id="annual-overhead" type="number" inputmode="decimal" step="0.01" min="0" value="65000" placeholder="65000">
+              <span class="hint">Rent, software, insurance, marketing, admin, professional dues, continuing education and equipment.</span>
+            </div>
+          </div>
+
+          <div class="sub-head">Billable hours target</div>
+          <div class="input-row">
+            <div class="field" id="field-hours">
+              <label for="billable-hours">Billable hours per year (firm-wide)</label>
+              <input id="billable-hours" type="number" inputmode="numeric" step="1" min="1" value="2800" placeholder="2800">
+              <span class="hint">Total hours the firm can realistically invoice across all fee earners — not total working hours.</span>
+            </div>
+            <div class="field" id="field-earners">
+              <label for="fee-earners">Fee earners (billable staff)</label>
+              <input id="fee-earners" type="number" inputmode="numeric" step="1" min="1" max="1000" value="2" placeholder="2">
+              <span class="hint">People who bill hours, including owner(s). Used to check hours per person against a 2,080-hour year.</span>
+            </div>
+          </div>
+
+          <div class="sub-head">Profit margin</div>
+          <div class="field" id="field-margin">
+            <label for="profit-margin">Target profit margin (%)</label>
+            <input id="profit-margin" type="number" inputmode="decimal" step="0.1" min="0" max="99" value="20" placeholder="20">
+            <span class="hint">Profit as a share of revenue, after salaries and overhead. 20% margin equals a 25% markup on cost.</span>
+          </div>
+
+          <div class="sub-head">Compare with your current rate (optional)</div>
+          <div class="field" id="field-current">
+            <label for="current-rate">Current hourly rate ($)</label>
+            <input id="current-rate" type="number" inputmode="decimal" step="0.01" min="0" value="150" placeholder="150">
+            <span class="hint">Leave blank to skip the comparison. Used only to show how your current rate compares with the rate you need.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="small" aria-pressed="true">Small firm: $185k payroll, $65k overhead, 2,800 hours, 2 earners, 20% margin</button>
+              <button type="button" class="preset-btn" data-preset="solo" aria-pressed="false">Solo CPA: $120k payroll, $30k overhead, 1,400 hours, 1 earner, 25% margin</button>
+              <button type="button" class="preset-btn" data-preset="growing" aria-pressed="false">Growing firm: $420k payroll, $110k overhead, 5,200 hours, 3 earners, 25% margin</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate hourly rate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your required hourly rate</h2>
+          <p class="panel-sub" id="results-sub">A $185,000.00 payroll, $65,000.00 overhead, 2,800 billable hours, 2 fee earners and a 20.00% profit margin.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Required hourly rate</div>
+              <div class="v" id="out-hourly-rate">—</div>
+              <div class="s" id="out-hourly-rate-sub">Revenue needed ÷ billable hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost per billable hour</div>
+              <div class="v" id="out-cost-hour">—</div>
+              <div class="s" id="out-cost-hour-sub">Salaries + overhead ÷ billable hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit per billable hour</div>
+              <div class="v" id="out-profit-hour">—</div>
+              <div class="s" id="out-profit-hour-sub">Required rate − cost per hour</div>
+            </div>
+            <div class="stat">
+              <div class="k">Required annual revenue</div>
+              <div class="v" id="out-revenue">—</div>
+              <div class="s" id="out-revenue-sub">Cost base ÷ (1 − profit margin)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Monthly revenue target</div>
+              <div class="v" id="out-monthly-revenue">—</div>
+              <div class="s" id="out-monthly-revenue-sub">Annual revenue ÷ 12</div>
+            </div>
+            <div class="stat">
+              <div class="k">Billable hours per fee earner</div>
+              <div class="v" id="out-hours-earner">—</div>
+              <div class="s" id="out-hours-earner-sub">Billable hours ÷ fee earners</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Accounting firm hourly rate calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Total salaries &amp; payroll</td><td class="num" id="bd-salary">—</td></tr>
+                <tr><td>Annual overhead</td><td class="num" id="bd-overhead">—</td></tr>
+                <tr class="sub"><td>Total cost base (salaries + overhead)</td><td class="num" id="bd-cost-base">—</td></tr>
+                <tr><td>Target profit margin (share of revenue)</td><td class="num" id="bd-margin">—</td></tr>
+                <tr><td>Profit dollars needed</td><td class="num" id="bd-profit-dollars">—</td></tr>
+                <tr class="total"><td>Required annual revenue (cost base ÷ (1 − margin))</td><td class="num" id="bd-revenue">—</td></tr>
+                <tr><td>Billable hours target (firm-wide)</td><td class="num" id="bd-hours">—</td></tr>
+                <tr><td>Cost per billable hour</td><td class="num" id="bd-cost-hour">—</td></tr>
+                <tr class="total"><td>Required hourly rate</td><td class="num" id="bd-hourly-rate">—</td></tr>
+                <tr><td>Profit per billable hour</td><td class="num" id="bd-profit-hour">—</td></tr>
+                <tr><td>Markup on cost (profit ÷ cost base)</td><td class="num" id="bd-markup">—</td></tr>
+                <tr><td>Monthly revenue target</td><td class="num" id="bd-monthly-revenue">—</td></tr>
+                <tr><td>Fee earners (billable staff)</td><td class="num" id="bd-earners">—</td></tr>
+                <tr><td>Billable hours per fee earner</td><td class="num" id="bd-hours-earner">—</td></tr>
+                <tr><td>Utilization of a 2,080-hour year</td><td class="num" id="bd-utilization">—</td></tr>
+                <tr><td>Your current hourly rate</td><td class="num" id="bd-current">—</td></tr>
+                <tr><td>Difference: current rate − required rate</td><td class="num" id="bd-diff">—</td></tr>
+                <tr><td>Current rate vs. required rate</td><td class="num" id="bd-diff-pct">—</td></tr>
+                <tr><td>Revenue at your current rate</td><td class="num" id="bd-implied-revenue">—</td></tr>
+                <tr><td>Profit at your current rate (revenue − cost base)</td><td class="num" id="bd-implied-profit">—</td></tr>
+                <tr><td>Profit margin at your current rate</td><td class="num" id="bd-implied-margin">—</td></tr>
+                <tr class="total"><td>Profit gap vs. target profit at your current rate</td><td class="num" id="bd-gap">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are planning estimates based on the numbers you enter. They are not financial, tax or legal advice — confirm your payroll costs, overhead, billable hours and margin with your own records and a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the accounting firm hourly rate calculator works</h2><span>From cost base to billable hour</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Cover salaries and overhead</h3>
+          <p>Start with everything the firm must pay before it earns a profit: <code>Cost base = annual salaries &amp; payroll + annual overhead</code>. At $185,000 in payroll and $65,000 in overhead, the cost base is $250,000. Include owner pay, payroll taxes and benefits in salaries, and rent, software, insurance, marketing and admin in overhead.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Gross up for profit margin</h3>
+          <p>Profit margin is a share of revenue, not a markup on cost: <code>Required revenue = cost base ÷ (1 − profit margin %)</code>. At a 20% margin, $250,000 ÷ 0.80 = $312,500 of revenue, which leaves $62,500 of profit. That same 20% margin equals a 25% markup on the $250,000 cost base — mixing the two up is the most common pricing mistake.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Turn revenue into an hourly rate</h3>
+          <p>Divide the revenue you need by the hours you can actually invoice: <code>Required hourly rate = required revenue ÷ billable hours</code>. At $312,500 across 2,800 billable hours, the firm needs $111.61 per billable hour — $89.29 of cost and $22.32 of profit per hour. The calculator also shows the monthly revenue target ($26,041.67) and billable hours per fee earner (1,400 across 2 fee earners, 67.31% of a 2,080-hour year).</p>
+        </div>
+        <div class="card">
+          <h3>Step 4: Compare with your current rate</h3>
+          <p>If you enter the firm's current hourly rate, the calculator shows the difference from the rate you need and the profit that rate would actually produce: <code>Profit = current rate × billable hours − cost base</code>. At $150 an hour across 2,800 hours, revenue is $420,000, profit is $170,000 (a 40.48% margin) and the firm is $107,500 above its $62,500 profit target.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:18px">
+        <h2>Assumptions to check</h2>
+        <p class="panel-sub">What the math includes, and what it deliberately leaves out.</p>
+        <ul style="margin:6px 0 0 18px;display:grid;gap:6px;color:var(--muted);font-size:14px;line-height:1.55">
+          <li><strong>Margin is on revenue, not cost.</strong> A 20% profit margin is revenue × 20% = profit, which is a 25% markup on cost. If you think in markups, convert first or your rate will come out low.</li>
+          <li><strong>Salaries include everything payroll costs.</strong> Owner draw or salary, staff wages, employer payroll taxes, benefits and any contractor pay that behaves like fixed staff cost. Bonus or profit share should be planned separately.</li>
+          <li><strong>Overhead is the fixed cost of running the firm.</strong> Rent, utilities, software, insurance, marketing, admin staff, professional dues, continuing education and equipment. Direct client costs such as filing fees or travel should be billed to clients or added to the cost base deliberately.</li>
+          <li><strong>Billable hours are hours you can invoice.</strong> Admin, training, business development, holidays, sick days and write-offs are not billable. The calculator checks hours per fee earner against a 2,080-hour year (40 hours × 52 weeks) and warns above 85% utilization, because nobody bills every working hour.</li>
+          <li><strong>Current-rate comparison is a straight-line estimate.</strong> It assumes every billable hour is billed and collected at the current rate. Realization rates, discounts, write-offs and mix of services will change actual profit.</li>
+          <li><strong>Estimates only — not financial, tax or legal advice.</strong> Use the output as a starting point and check it against your own books, market rates and a qualified professional.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three firms you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: small firm</h3>
+          <ul>
+            <li>$185,000 payroll, $65,000 overhead, 2,800 billable hours, 2 fee earners, 20% profit margin, current rate $150/hour.</li>
+            <li>Cost base $250,000; required revenue $250,000 ÷ 0.80 = <strong>$312,500.00</strong> ($62,500.00 profit).</li>
+            <li>Required rate $312,500 ÷ 2,800 = <strong>$111.61/hour</strong> ($89.29 cost + $22.32 profit per hour); markup 25.00%; monthly revenue target $26,041.67.</li>
+            <li>Per fee earner: 1,400 billable hours (67.31% of 2,080). At $150/hour: +$38.39 above the required rate, $420,000 revenue, $170,000 profit (40.48% margin), $107,500.00 above target profit.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: solo CPA</h3>
+          <ul>
+            <li>$120,000 payroll, $30,000 overhead, 1,400 billable hours, 1 fee earner, 25% profit margin, current rate $175/hour.</li>
+            <li>Cost base $150,000; required revenue $150,000 ÷ 0.75 = <strong>$200,000.00</strong> ($50,000.00 profit).</li>
+            <li>Required rate $200,000 ÷ 1,400 = <strong>$142.86/hour</strong> ($107.14 cost + $35.71 profit per hour); markup 33.33%; monthly revenue target $16,666.67.</li>
+            <li>At $175/hour: +$32.14 above the required rate (+22.50%), $245,000 revenue, $95,000 profit (38.78% margin), $45,000.00 above target profit.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: growing firm</h3>
+          <ul>
+            <li>$420,000 payroll, $110,000 overhead, 5,200 billable hours, 3 fee earners, 25% profit margin, current rate $165/hour.</li>
+            <li>Cost base $530,000; required revenue $530,000 ÷ 0.75 = <strong>$706,666.67</strong> ($176,666.67 profit).</li>
+            <li>Required rate $706,666.67 ÷ 5,200 = <strong>$135.90/hour</strong> ($101.92 cost + $33.97 profit per hour); markup 33.33%; monthly revenue target $58,888.89.</li>
+            <li>Per fee earner: 1,733.33 billable hours (83.33% of 2,080). At $165/hour: +$29.10 above the required rate (+21.42%), $858,000 revenue, $328,000 profit (38.23% margin), $151,333.33 above target profit.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, breakdown and current-rate comparison update together. For a solo consultant's day-rate view, try the <a href="consulting-day-rate-calculator.html">consulting day rate calculator</a>, and to separate margin from markup on any price, use the <a href="markup-margin-calculator.html">markup vs. margin calculator</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Put your hourly rate to work</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Turn firm revenue and client work into clean books: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard — a practical next step once you know the hourly rate your firm needs.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Pairs with: <a href="../products/freelance-income-tax-tracker.html">Freelance Income &amp; Tax Tracker</a> · <a href="../blog/consulting-day-rate-guide.html">Consulting day rate guide</a> · <a href="../blog/freelance-rate-pricing-guide.html">Freelance rate &amp; pricing guide</a></p>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">More free Fieldnote tools</div>
+          <h3>Keep your numbers honest</h3>
+          <p>Check your break-even revenue with the <a href="break-even-calculator.html">break-even calculator</a>, convert salary to an hourly equivalent with the <a href="salary-to-hourly-calculator.html">salary to hourly calculator</a>, estimate tax set-asides with the <a href="freelance-tax-estimator.html">freelance tax estimator</a>, or browse the <a href="../free/index.html">free printables</a> and the full <a href="../index.html">Fieldnote storefront</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var HOURS_PER_FTE_YEAR = 2080;
+  var MONTHS_PER_YEAR = 12;
+  var HIGH_UTILIZATION_PCT = 85;
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      if (opts.optional) return null;
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var annualSalary = readNumber("annualSalary", {
+    min: 0, max: 1e9,
+    requiredMessage: "Annual salaries & payroll is required.",
+    numberMessage: "Annual salaries & payroll must be a number.",
+    minMessage: "Annual salaries & payroll cannot be negative."
+  });
+  var annualOverhead = readNumber("annualOverhead", {
+    min: 0, max: 1e9,
+    requiredMessage: "Annual overhead is required.",
+    numberMessage: "Annual overhead must be a number.",
+    minMessage: "Annual overhead cannot be negative."
+  });
+  var billableHours = readNumber("billableHours", {
+    min: 0, max: 1e6,
+    requiredMessage: "Billable hours target is required.",
+    numberMessage: "Billable hours must be a number.",
+    minMessage: "Billable hours cannot be negative."
+  });
+  if (billableHours === 0) errors.push("Billable hours must be at least 1 — dividing revenue by zero billable hours has no meaning.");
+  var feeEarners = readNumber("feeEarners", {
+    min: 0, max: 1000,
+    requiredMessage: "Number of fee earners is required.",
+    numberMessage: "Fee earners must be a number.",
+    minMessage: "Fee earners cannot be negative.",
+    maxMessage: "Fee earners cannot be more than 1,000."
+  });
+  if (feeEarners !== null && feeEarners < 1) errors.push("Fee earners must be at least 1 — enter the number of people who bill hours.");
+  var profitMarginPct = readNumber("profitMarginPct", {
+    min: 0, max: 99,
+    requiredMessage: "Target profit margin is required.",
+    numberMessage: "Profit margin must be a number.",
+    minMessage: "Profit margin cannot be negative.",
+    maxMessage: "Profit margin must be less than 100% — at 100% no revenue can cover salaries and overhead."
+  });
+  var currentRate = readNumber("currentRate", {
+    min: 0, max: 1e5, optional: true,
+    numberMessage: "Current hourly rate must be a number.",
+    minMessage: "Current hourly rate cannot be negative.",
+    maxMessage: "Current hourly rate is unrealistically high."
+  });
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      warnings: warnings,
+      values: null,
+      explanation: "Fix the inputs above to calculate your required hourly rate."
+    };
+  }
+
+  var costBase = annualSalary + annualOverhead;
+  var margin = profitMarginPct / 100;
+  var requiredRevenue = costBase / (1 - margin);
+  var profitDollars = requiredRevenue - costBase;
+  var requiredHourlyRate = requiredRevenue / billableHours;
+  var costPerHour = costBase / billableHours;
+  var profitPerHour = requiredHourlyRate - costPerHour;
+  var markupOnCostPct = costBase > 0 ? (profitDollars / costBase) * 100 : 0;
+  var monthlyRevenue = requiredRevenue / MONTHS_PER_YEAR;
+  var billableHoursPerEarner = billableHours / feeEarners;
+  var utilizationPct = (billableHoursPerEarner / HOURS_PER_FTE_YEAR) * 100;
+
+  if (billableHoursPerEarner > HOURS_PER_FTE_YEAR + 1e-9) {
+    warnings.push(
+      "Billable hours per fee earner (" + fmtNum(billableHoursPerEarner) +
+      ") exceed 2,080 — a full-time working year. Lower the billable hours target or add fee earners."
+    );
+  } else if (utilizationPct > HIGH_UTILIZATION_PCT) {
+    warnings.push(
+      "Billable hours per fee earner are " + fmtPct(utilizationPct) +
+      " of a 2,080-hour year — high utilization leaves little room for admin, training, holidays and sick days."
+    );
+  }
+  if (profitMarginPct === 0) {
+    warnings.push("Profit margin is 0%, so the hourly rate covers salaries and overhead only — no profit is built in.");
+  }
+  if (annualSalary === 0 && annualOverhead === 0) {
+    warnings.push("Salaries and overhead are both $0, so the required hourly rate is $0.00. Enter payroll and overhead to get a useful rate.");
+  }
+
+  var comparison = null;
+  if (currentRate !== null) {
+    var difference = currentRate - requiredHourlyRate;
+    var percentDifference = requiredHourlyRate > 0 ? (difference / requiredHourlyRate) * 100 : (difference === 0 ? 0 : null);
+    var impliedRevenue = currentRate * billableHours;
+    var impliedProfit = impliedRevenue - costBase;
+    var impliedMarginPct = impliedRevenue > 0 ? (impliedProfit / impliedRevenue) * 100 : null;
+    var impliedGap = impliedProfit - profitDollars;
+    var direction = difference < -1e-9 ? "below" : difference > 1e-9 ? "above" : "equal";
+    comparison = {
+      currentRate: currentRate,
+      difference: difference,
+      percentDifference: percentDifference,
+      direction: direction,
+      impliedRevenue: impliedRevenue,
+      impliedProfit: impliedProfit,
+      impliedMarginPct: impliedMarginPct,
+      impliedGap: impliedGap,
+      meetsTarget: impliedProfit >= profitDollars - 0.005
+    };
+  }
+
+  var explanation = "With " + fmtMoney(annualSalary) + " in salaries and " + fmtMoney(annualOverhead) +
+    " in overhead, the firm must cover " + fmtMoney(costBase) + ". To keep a " + fmtPct(profitMarginPct) +
+    " profit margin you need " + fmtMoney(requiredRevenue) + " of revenue — " + fmtMoney(requiredHourlyRate) +
+    " per billable hour across " + fmtNum(billableHours) + " billable hours (" + fmtMoney(costPerHour) +
+    " cost + " + fmtMoney(profitPerHour) + " profit per hour).";
+  if (comparison) {
+    if (comparison.direction === "equal") {
+      explanation += " Your current rate of " + fmtMoney(currentRate) + " matches the required hourly rate.";
+    } else if (comparison.direction === "below") {
+      explanation += " Your current rate of " + fmtMoney(currentRate) + " is " + fmtMoney(Math.abs(comparison.difference)) +
+        " below the required rate (" + (comparison.percentDifference === null ? "n/a" : fmtPct(Math.abs(comparison.percentDifference))) +
+        "). At that rate you would earn " + fmtMoney(comparison.impliedProfit) + " in profit (" +
+        (comparison.impliedMarginPct === null ? "n/a" : fmtPct(comparison.impliedMarginPct)) + " margin) — " +
+        fmtMoney(Math.abs(comparison.impliedGap)) + " short of your target profit.";
+    } else {
+      explanation += " Your current rate of " + fmtMoney(currentRate) + " is " + fmtMoney(comparison.difference) +
+        " above the required rate (" + (comparison.percentDifference === null ? "n/a" : fmtPct(comparison.percentDifference)) +
+        "). At that rate you would earn " + fmtMoney(comparison.impliedProfit) + " in profit (" +
+        (comparison.impliedMarginPct === null ? "n/a" : fmtPct(comparison.impliedMarginPct)) + " margin) — " +
+        fmtMoney(comparison.impliedGap) + " above your target profit.";
+    }
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      annualSalary: annualSalary,
+      annualOverhead: annualOverhead,
+      billableHours: billableHours,
+      feeEarners: feeEarners,
+      profitMarginPct: profitMarginPct,
+      currentRate: currentRate,
+      costBase: costBase,
+      requiredRevenue: requiredRevenue,
+      profitDollars: profitDollars,
+      requiredHourlyRate: requiredHourlyRate,
+      costPerHour: costPerHour,
+      profitPerHour: profitPerHour,
+      markupOnCostPct: markupOnCostPct,
+      monthlyRevenue: monthlyRevenue,
+      billableHoursPerEarner: billableHoursPerEarner,
+      utilizationPct: utilizationPct,
+      hoursPerFteYear: HOURS_PER_FTE_YEAR,
+      comparison: comparison
+    },
+    explanation: explanation
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["annualSalary", "annualOverhead", "billableHours", "feeEarners", "profitMarginPct", "currentRate"];
+  var FIELD_IDS = {
+    annualSalary: "annual-salary",
+    annualOverhead: "annual-overhead",
+    billableHours: "billable-hours",
+    feeEarners: "fee-earners",
+    profitMarginPct: "profit-margin",
+    currentRate: "current-rate"
+  };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    small: { annualSalary: "185000", annualOverhead: "65000", billableHours: "2800", feeEarners: "2", profitMarginPct: "20", currentRate: "150" },
+    solo: { annualSalary: "120000", annualOverhead: "30000", billableHours: "1400", feeEarners: "1", profitMarginPct: "25", currentRate: "175" },
+    growing: { annualSalary: "420000", annualOverhead: "110000", billableHours: "5200", feeEarners: "3", profitMarginPct: "25", currentRate: "165" }
+  };
+  var DEFAULT_PRESET = PRESETS.small;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtSignedUsd(x) {
+    if (Math.abs(x) < 0.005) return "$0.00";
+    return (x > 0 ? "+" : "-") + "$" + usd.format(Math.abs(x)).slice(1);
+  }
+  function fmtSignedPct(x) {
+    if (Math.abs(x) < 0.005) return "0.00%";
+    return (x > 0 ? "+" : "-") + pct.format(Math.abs(x)) + "%";
+  }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-hourly-rate", "out-hourly-rate-sub", "out-cost-hour", "out-cost-hour-sub",
+    "out-profit-hour", "out-profit-hour-sub", "out-revenue", "out-revenue-sub",
+    "out-monthly-revenue", "out-monthly-revenue-sub", "out-hours-earner", "out-hours-earner-sub",
+    "bd-salary", "bd-overhead", "bd-cost-base", "bd-margin", "bd-profit-dollars", "bd-revenue",
+    "bd-hours", "bd-cost-hour", "bd-hourly-rate", "bd-profit-hour", "bd-markup", "bd-monthly-revenue",
+    "bd-earners", "bd-hours-earner", "bd-utilization", "bd-current", "bd-diff", "bd-diff-pct",
+    "bd-implied-revenue", "bd-implied-profit", "bd-implied-margin", "bd-gap"
+  ];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-hourly-rate-sub").textContent = "Revenue needed ÷ billable hours";
+    $("out-cost-hour-sub").textContent = "Salaries + overhead ÷ billable hours";
+    $("out-profit-hour-sub").textContent = "Required rate − cost per hour";
+    $("out-revenue-sub").textContent = "Cost base ÷ (1 − profit margin)";
+    $("out-monthly-revenue-sub").textContent = "Annual revenue ÷ 12";
+    $("out-hours-earner-sub").textContent = "Billable hours ÷ fee earners";
+    guidanceEl.textContent = "Fix the inputs above to see the hourly rate breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var res = window.calcTool(inputs);
+    showMessages(res.errors, res.warnings);
+    if (!res.ok) {
+      clearOutputs();
+      lastSummary = "";
+      $("results-sub").textContent = "Enter valid numbers to calculate your required hourly rate.";
+      return;
+    }
+    var v = res.values;
+    var cmp = v.comparison;
+
+    $("out-hourly-rate").textContent = fmtUsd(v.requiredHourlyRate);
+    $("out-hourly-rate-sub").textContent = "Across " + fmtNum(v.billableHours) + " billable hours";
+    $("out-cost-hour").textContent = fmtUsd(v.costPerHour);
+    $("out-cost-hour-sub").textContent = "Salaries + overhead ÷ billable hours";
+    $("out-profit-hour").textContent = fmtUsd(v.profitPerHour);
+    $("out-profit-hour-sub").textContent = "Required rate − cost per hour";
+    $("out-revenue").textContent = fmtUsd(v.requiredRevenue);
+    $("out-revenue-sub").textContent = fmtUsd(v.annualSalary) + " salaries + " + fmtUsd(v.annualOverhead) + " overhead + " + fmtPct(v.profitMarginPct) + " margin";
+    $("out-monthly-revenue").textContent = fmtUsd(v.monthlyRevenue);
+    $("out-monthly-revenue-sub").textContent = "Annual revenue ÷ 12";
+    $("out-hours-earner").textContent = fmtNum(v.billableHoursPerEarner);
+    $("out-hours-earner-sub").textContent = fmtNum(v.billableHours) + " billable hours ÷ " + fmtNum(v.feeEarners) + " fee earner" + (v.feeEarners === 1 ? "" : "s");
+
+    $("bd-salary").textContent = fmtUsd(v.annualSalary);
+    $("bd-overhead").textContent = fmtUsd(v.annualOverhead);
+    $("bd-cost-base").textContent = fmtUsd(v.costBase);
+    $("bd-margin").textContent = fmtPct(v.profitMarginPct);
+    $("bd-profit-dollars").textContent = fmtUsd(v.profitDollars);
+    $("bd-revenue").textContent = fmtUsd(v.requiredRevenue);
+    $("bd-hours").textContent = fmtNum(v.billableHours);
+    $("bd-cost-hour").textContent = fmtUsd(v.costPerHour);
+    $("bd-hourly-rate").textContent = fmtUsd(v.requiredHourlyRate);
+    $("bd-profit-hour").textContent = fmtUsd(v.profitPerHour);
+    $("bd-markup").textContent = fmtPct(v.markupOnCostPct);
+    $("bd-monthly-revenue").textContent = fmtUsd(v.monthlyRevenue);
+    $("bd-earners").textContent = fmtNum(v.feeEarners);
+    $("bd-hours-earner").textContent = fmtNum(v.billableHoursPerEarner);
+    $("bd-utilization").textContent = fmtPct(v.utilizationPct) + " of " + fmtNum(v.hoursPerFteYear) + " hours";
+
+    var diffEl = $("bd-diff"), diffPctEl = $("bd-diff-pct"), gapEl = $("bd-gap");
+    diffEl.className = "num"; diffPctEl.className = "num"; gapEl.className = "num";
+    if (cmp) {
+      $("bd-current").textContent = fmtUsd(cmp.currentRate);
+      diffEl.textContent = fmtSignedUsd(cmp.difference);
+      diffPctEl.textContent = cmp.percentDifference === null ? "n/a" : fmtSignedPct(cmp.percentDifference);
+      $("bd-implied-revenue").textContent = fmtUsd(cmp.impliedRevenue);
+      $("bd-implied-profit").textContent = fmtUsd(cmp.impliedProfit);
+      $("bd-implied-margin").textContent = cmp.impliedMarginPct === null ? "n/a" : fmtPct(cmp.impliedMarginPct);
+      gapEl.textContent = fmtSignedUsd(cmp.impliedGap);
+      if (cmp.difference < -1e-9) { diffEl.className = "num neg"; diffPctEl.className = "num neg"; }
+      else if (cmp.difference > 1e-9) { diffEl.className = "num pos"; diffPctEl.className = "num pos"; }
+      if (cmp.impliedGap < -0.005) gapEl.className = "num neg";
+      else if (cmp.impliedGap > 0.005) gapEl.className = "num pos";
+    } else {
+      $("bd-current").textContent = "Not entered";
+      diffEl.textContent = "—";
+      diffPctEl.textContent = "—";
+      $("bd-implied-revenue").textContent = "—";
+      $("bd-implied-profit").textContent = "—";
+      $("bd-implied-margin").textContent = "—";
+      gapEl.textContent = "—";
+    }
+
+    guidanceEl.textContent = res.explanation;
+    $("results-sub").textContent = "A " + fmtUsd(v.annualSalary) + " payroll, " + fmtUsd(v.annualOverhead) +
+      " overhead, " + fmtNum(v.billableHours) + " billable hours, " + fmtNum(v.feeEarners) + " fee earner" +
+      (v.feeEarners === 1 ? "" : "s") + " and a " + fmtPct(v.profitMarginPct) + " profit margin.";
+
+    var lines = [];
+    lines.push("Accounting Firm Hourly Rate Calculator — result");
+    lines.push("Total salaries & payroll: " + fmtUsd(v.annualSalary));
+    lines.push("Annual overhead: " + fmtUsd(v.annualOverhead));
+    lines.push("Total cost base: " + fmtUsd(v.costBase));
+    lines.push("Target profit margin: " + fmtPct(v.profitMarginPct) + " (" + fmtUsd(v.profitDollars) + " profit)");
+    lines.push("Required annual revenue: " + fmtUsd(v.requiredRevenue));
+    lines.push("Billable hours target: " + fmtNum(v.billableHours) + " across " + fmtNum(v.feeEarners) + " fee earner" + (v.feeEarners === 1 ? "" : "s"));
+    lines.push("Cost per billable hour: " + fmtUsd(v.costPerHour));
+    lines.push("Required hourly rate: " + fmtUsd(v.requiredHourlyRate));
+    lines.push("Profit per billable hour: " + fmtUsd(v.profitPerHour));
+    lines.push("Markup on cost: " + fmtPct(v.markupOnCostPct));
+    lines.push("Monthly revenue target: " + fmtUsd(v.monthlyRevenue));
+    lines.push("Billable hours per fee earner: " + fmtNum(v.billableHoursPerEarner) + " (" + fmtPct(v.utilizationPct) + " of a 2,080-hour year)");
+    if (cmp) {
+      lines.push("Current hourly rate: " + fmtUsd(cmp.currentRate) + " (" + fmtSignedUsd(cmp.difference) + " vs required, " + (cmp.percentDifference === null ? "n/a" : fmtSignedPct(cmp.percentDifference)) + ")");
+      lines.push("Profit at current rate: " + fmtUsd(cmp.impliedProfit) + " (" + (cmp.impliedMarginPct === null ? "n/a" : fmtPct(cmp.impliedMarginPct)) + " margin, " + fmtSignedUsd(cmp.impliedGap) + " vs target profit)");
+    }
+    lines.push(res.explanation);
+    lastSummary = lines.join("\n");
+  }
+
+  function copySummary() {
+    if (!lastSummary) {
+      copyStatus.textContent = "Nothing to copy yet — fix the inputs first.";
+      return;
+    }
+    var done = function () { copyStatus.textContent = "Result copied to clipboard."; };
+    var fail = function () {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = lastSummary;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        copyStatus.textContent = ok ? "Result copied to clipboard." : "Copy not available in this browser — select the breakdown to copy.";
+      } catch (e) {
+        copyStatus.textContent = "Copy not available in this browser — select the breakdown to copy.";
+      }
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastSummary).then(done, fail);
+      } else {
+        fail();
+      }
+    } catch (e) {
+      fail();
+    }
+  }
+
+  FIELDS.forEach(function (field) {
+    var el = $(FIELD_IDS[field]);
+    el.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+    el.addEventListener("change", calculate);
+  });
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var preset = PRESETS[btn.getAttribute("data-preset")];
+      if (preset) applyPreset(preset);
+      calculate();
+    });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("copy-btn").addEventListener("click", copySummary);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

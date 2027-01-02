@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Brewer Batch &amp; Cost Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Track every home brew from recipe to bottle: batch recipes, ingredient costs, gravity readings, bottling log and the true cost per litre and per bottle in one live workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/home-brewer-batch-cost-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Home Brewer Batch &amp; Cost Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Track every home brew from recipe to bottle: batch recipes, ingredient costs, gravity readings, bottling log and the true cost per litre and per bottle in one live workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/home-brewer-batch-cost-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/home-brewer-batch-cost-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home Brewer Batch &amp; Cost Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Track every home brew from recipe to bottle: batch recipes, ingredient costs, gravity readings, bottling log and the true cost per litre and per bottle in one live workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Home Brewer Batch & Cost Tracker","description":"Track every home brew from recipe to bottle: batch recipes, ingredient costs, gravity readings, bottling log and the true cost per litre and per bottle in one live workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/home-brewer-batch-cost-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/home-brewer-batch-cost-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/home-brewer-batch-cost-tracker.html","price":"13.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What files do I get?","acceptedAnswer":{"@type":"Answer","text":"One Excel workbook (`Home-Brewer-Batch-Cost-Tracker.xlsx`) with seven sheets: Read me, Batch recipes, Ingredient costs, Gravity log, Bottling tracker, Cost per bottle and Lists. No macros, no add-ins and no external links."}},{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook uses standard functions (IF, SUMIF, INDEX/MATCH, LOOKUP, COUNTIF, AVERAGEIF, ROUND, MAX) and opens in Excel, Apple Numbers and LibreOffice; it also imports into Google Sheets. Dropdowns and formatting display best in Excel and LibreOffice."}},{"@type":"Question","name":"How is the cost per bottle calculated?","acceptedAnswer":{"@type":"Answer","text":"Cost per bottle sums every Ingredient costs line tagged with that Batch ID — including packaging lines such as bottle caps — then divides by the containers packaged (for cost per container), by the packaged volume in litres (for cost per litre) or by the packaged volume in half-litres (for cost per 500 ml pour). Batches with no bottling row show blank per-unit costs."}},{"@type":"Question","name":"Why do I enter package size and amount used in the same unit?","acceptedAnswer":{"@type":"Answer","text":"The Cost used formula multiplies package cost ÷ package size × amount used, so the units cancel only when they match. Enter both in kg, both in g, both in ml, both in L or both as each — the Unit dropdown is there to remind you what the row uses."}},{"@type":"Question","name":"How does temperature correction work?","acceptedAnswer":{"@type":"Answer","text":"The Gravity log adds 0.00026 SG per °C above 20 °C (and subtracts below 20 °C) to the hydrometer reading, rounded to four decimals. It is a linear approximation for a hydrometer calibrated at 20 °C and is typically within about ±0.001 SG around room temperature; use your hydrometer's own correction table if you need exact values."}},{"@type":"Question","name":"How are ABV and attenuation calculated?","acceptedAnswer":{"@type":"Answer","text":"ABV so far % = (Batch OG − Corrected SG) × 131.25, where Batch OG is the batch's Measured OG if entered, otherwise its Target OG. Attenuation % appears on Final readings only and equals (Batch OG − Corrected SG) ÷ (Batch OG − 1) × 100. Both are standard homebrew approximations, not lab measurements."}},{"@type":"Question","name":"Can I track a batch split across bottles and a keg?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add one Bottling tracker row per packaging run with the same Batch ID — for example 30 × 500 ml bottles and one 5 L mini keg. Containers packaged, volume packaged and the per-unit costs on Cost per bottle include every row for that batch."}},{"@type":"Question","name":"Can I add more than 20 batches or 60 ingredient lines?","acceptedAnswer":{"@type":"Answer","text":"The workbook has formulas in place for 20 batches (rows 6–25), 60 ingredient lines (rows 6–65), 60 gravity readings (rows 6–65) and 20 bottling runs (rows 6–25). To add more, copy the last row of formulas down on each sheet and extend the Batch ID range on the dropdowns."}},{"@type":"Question","name":"Is this accounting or brewing advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning and record-keeping template for home brewers. Confirm brewing safety, labelling, alcohol and tax requirements with qualified professionals, and treat all sample rows and prices as fictional illustrations."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Home Brewer Batch &amp; Cost Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Home Brewer Batch &amp; Cost Tracker</h1>
+        <p class="lede">Track every home brew from recipe to bottle: batch recipes, ingredient costs, gravity readings, bottling log and the true cost per litre and per bottle in one live workbook.</p>
+        <ul class="checks">
+          <li>7-sheet Excel workbook with live formulas and no macros: Read me, Batch recipes, Ingredient costs, Gravity log, Bottling tracker, Cost per bottle and Lists</li>
+          <li>Batch recipes for 20 batches with target ABV, final gravity lookup, ABV now %, ingredient cost and containers packaged calculated automatically</li>
+          <li>Ingredient costs for 60 lines with package size × amount used costing, category and unit dropdowns, and a KPI strip for total spend, line items and average line cost</li>
+          <li>Gravity log for 60 readings with temperature-corrected SG, batch OG lookup, ABV so far % and attenuation % on Final readings</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$13<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="home-brewer-batch-cost-tracker" disabled data-checkout-url="https://buy.stripe.com/aFa6oI3R7fvL112fIs3ZK3C">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/home-brewer-batch-cost-tracker.png" alt="Home Brewer Batch &amp; Cost Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Home brewers brewing extract, partial-mash and all-grain batches in 5–25 litre kettles, small nano-brewery pilots, brew-club members who split batches, and anyone who wants recipes, ingredient spend, gravity readings, bottling records and cost per bottle in one Excel workbook instead of a folder of notes and receipts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>7 sheets · live formulas, dropdowns, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Read me</h3>
+          <p>what the workbook does, a six-step quick start, sheet guide, colour legend, formula notes, assumptions and limits, worked sample numbers and a not-professional-advice note</p>
+        </div>
+        <div class="card">
+          <h3>Batch recipes</h3>
+          <p>17 columns for 20 batches: Batch ID, recipe name, style, brew date, batch size (L), target OG, target FG, target ABV % (formula), measured OG, final gravity (lookup formula), ABV now % (formula), boil time, yeast, status, ingredient cost (formula), containers packaged (formula) and notes</p>
+        </div>
+        <div class="card">
+          <h3>Ingredient costs</h3>
+          <p>11 columns for 60 lines with Batch ID, category and unit dropdowns; Cost used ($) formula; KPI strip for total spend, line items, average per line, largest line and batches with costs</p>
+        </div>
+        <div class="card">
+          <h3>Gravity log</h3>
+          <p>10 columns for 60 readings: date, Batch ID, reading type, hydrometer reading, sample temperature, corrected SG (formula), batch OG (formula), ABV so far % (formula), attenuation % (formula, Final readings only) and notes</p>
+        </div>
+        <div class="card">
+          <h3>Bottling tracker</h3>
+          <p>11 columns for 20 packaging runs with package type and status dropdowns; volume packaged (L) and ready date formulas; KPI strip for containers, litres, priming sugar and ready/conditioning batches</p>
+        </div>
+        <div class="card">
+          <h3>Cost per bottle</h3>
+          <p>one row per batch with recipe name, style, brew date, batch size, total batch cost, containers packaged, volume packaged, cost per litre, cost per container, cost per 500 ml pour and batch status, plus a totals row and six KPI cards</p>
+        </div>
+        <div class="card">
+          <h3>Lists</h3>
+          <p>editable dropdown options for batch status, ingredient category, unit, reading type, package type, bottling status and beer style</p>
+        </div>
+        <div class="card">
+          <h3>22 fictional sample ingredient lines, 4 batches, 9 gravity readings and 3 bottling runs</h3>
+          <p>all labelled &quot;(sample)&quot; so you can check the formulas before clearing them</p>
+        </div>
+        <div class="card">
+          <h3>22 data-validation ranges</h3>
+          <p>covering 860 cells: dropdowns plus numeric checks on batch size, gravities, temperatures, package sizes, costs and counts</p>
+        </div>
+        <div class="card">
+          <h3>No macros, no add-ins, no external links</h3>
+          <p>standard functions (IF, SUMIF, INDEX/MATCH, LOOKUP, COUNTIF, AVERAGEIF, ROUND, MAX) that work in Excel, Apple Numbers and LibreOffice</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A home brew can taste great and still be a mystery on paper: what did that batch really cost, which reading was taken warm, how much priming sugar went into 38 bottles, and what does a 500 ml pour actually cost you? By the time the receipts and notes are sorted out, the next brew day is already here.</p>
+<p>This workbook keeps the whole brew cycle in one Excel file with live formulas that talk to each other by Batch ID. Start on <strong>Batch recipes</strong> — up to 20 batches with recipe name, style, brew date, batch size, target OG and FG, measured OG, boil time, yeast, status and notes. Target ABV %, final gravity (pulled from the latest Final reading in Gravity log), ABV now %, ingredient cost (summed from Ingredient costs) and containers packaged (summed from Bottling tracker) calculate automatically.</p>
+<p>On <strong>Ingredient costs</strong>, log up to 60 lines: date, Batch ID, ingredient, category, supplier, package size, unit, package cost and amount used. Cost used is calculated as package cost ÷ package size × amount used, so a 5 kg sack of malt used at 4.2 kg charges the batch exactly what it consumed. A KPI strip shows total spend, line items, average per line, largest line and how many batches carry costs.</p>
+<p>On <strong>Gravity log</strong>, record up to 60 hydrometer readings with the sample temperature and reading type (OG, Gravity check or Final). The sheet corrects each reading for temperature, pulls the batch&#39;s OG (measured if entered, otherwise the target), and calculates ABV so far % and — on Final readings — apparent attenuation %.</p>
+<p>On <strong>Bottling tracker</strong>, log up to 20 packaging runs: bottling date, Batch ID, package type, container size in ml, containers packaged, priming sugar in grams, conditioning days and status. Volume packaged and the ready date (bottling date + conditioning days) calculate for you, with a KPI strip for total containers, litres packaged, priming sugar and how many batches are ready or conditioning.</p>
+<p><strong>Cost per bottle</strong> brings it together. One row per batch fills in automatically from Batch recipes and shows total batch cost, containers packaged, volume packaged, cost per litre, cost per container and cost per 500 ml pour, plus a totals row. Batches that are still fermenting show their cost so far with blank per-unit figures until they are packaged.</p>
+<h3>How it works</h3>
+<ol><li>Open the workbook in Excel, Apple Numbers or LibreOffice (or import it into Google Sheets). No macros, add-ins or accounts are needed.</li><li>On <strong>Batch recipes</strong>, enter each batch and its target OG/FG. On brew day fill in Measured OG; the Final gravity, ABV now % and cost columns fill in as the other sheets get data.</li><li>On <strong>Ingredient costs</strong>, add one line per ingredient or packaging item. Pick the Batch ID, category and unit from the dropdowns; use the same unit for package size and amount used.</li><li>On <strong>Gravity log</strong>, record each hydrometer reading with its sample temperature and reading type. Corrected SG, Batch OG, ABV so far % and attenuation % calculate automatically.</li><li>On <strong>Bottling tracker</strong>, record each packaging run: container size, containers packaged, priming sugar and conditioning days. Volume and ready date calculate automatically.</li><li>Read <strong>Cost per bottle</strong> for the real cost per litre, per container and per 500 ml pour. Clear the fictional &quot;(sample)&quot; rows (yellow input cells) and start entering your own — formulas are pre-filled for 20 batches, 60 ingredient lines, 60 gravity readings and 20 bottling runs.</li></ol>
+<h3>Worked sample data (fictional)</h3>
+<p>The workbook ships with four fictional batches — Hazy Pale Ale, Dry Irish Stout, Belgian Wit and American IPA — and 22 ingredient lines labelled &quot;(sample)&quot;. Total ingredient spend is $108.48 across 22 lines (average $4.93 per line, largest line $12.96). Hazy Pale Ale costs $26.84 for 20 litres → $1.34 per litre and $0.67 per 500 ml bottle; Dry Irish Stout $25.14 for 19 litres → $1.32 per litre and $0.66 per bottle; Belgian Wit $23.96 for 20 litres → $1.20 per litre and $0.60 per bottle; American IPA $32.54 so far and still Fermenting, so its per-litre and per-bottle costs stay blank until it is packaged. The bottling log shows 118 containers, 59.00 L packaged, 236 g priming sugar, two batches Ready and one Conditioning (ready 2027-01-06). On the gravity log, the Hazy Pale Ale final reading of 1.0105 at 22 °C corrects to 1.0110 → 5.38% ABV and 78.8% attenuation; the Dry Irish Stout final reading of 1.010 at 19 °C corrects to 1.0097 → 4.50% ABV and 78.0% attenuation; the Belgian Wit final reading of 1.012 at 23 °C corrects to 1.0128 → 4.62% ABV and 73.3% attenuation. Replace the sample rows with your own data.</p>
+<h3>Good for</h3>
+<p>Home brewers brewing extract, partial-mash and all-grain batches in 5–25 litre kettles, small nano-brewery pilots, brew-club members who split batches, and anyone who wants recipes, ingredient spend, gravity readings, bottling records and cost per bottle in one Excel workbook instead of a folder of notes and receipts.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping template and general information, not accounting, tax, legal or brewing-science advice. Gravity temperature correction is a linear approximation around 20 °C (±0.001 SG) — use your hydrometer&#39;s own table for exact values. ABV and attenuation are standard homebrew estimates, not lab measurements. Rates, prices and sample rows are fictional illustrations — replace them with your own and confirm brewing safety, labelling, alcohol and tax requirements with qualified professionals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>What files do I get?</h3>
+          <p>One Excel workbook (`Home-Brewer-Batch-Cost-Tracker.xlsx`) with seven sheets: Read me, Batch recipes, Ingredient costs, Gravity log, Bottling tracker, Cost per bottle and Lists. No macros, no add-ins and no external links.</p>
+        </div>
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook uses standard functions (IF, SUMIF, INDEX/MATCH, LOOKUP, COUNTIF, AVERAGEIF, ROUND, MAX) and opens in Excel, Apple Numbers and LibreOffice; it also imports into Google Sheets. Dropdowns and formatting display best in Excel and LibreOffice.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the cost per bottle calculated?</h3>
+          <p>Cost per bottle sums every Ingredient costs line tagged with that Batch ID — including packaging lines such as bottle caps — then divides by the containers packaged (for cost per container), by the packaged volume in litres (for cost per litre) or by the packaged volume in half-litres (for cost per 500 ml pour). Batches with no bottling row show blank per-unit costs.</p>
+        </div>
+        <div class="qa">
+          <h3>Why do I enter package size and amount used in the same unit?</h3>
+          <p>The Cost used formula multiplies package cost ÷ package size × amount used, so the units cancel only when they match. Enter both in kg, both in g, both in ml, both in L or both as each — the Unit dropdown is there to remind you what the row uses.</p>
+        </div>
+        <div class="qa">
+          <h3>How does temperature correction work?</h3>
+          <p>The Gravity log adds 0.00026 SG per °C above 20 °C (and subtracts below 20 °C) to the hydrometer reading, rounded to four decimals. It is a linear approximation for a hydrometer calibrated at 20 °C and is typically within about ±0.001 SG around room temperature; use your hydrometer&#39;s own correction table if you need exact values.</p>
+        </div>
+        <div class="qa">
+          <h3>How are ABV and attenuation calculated?</h3>
+          <p>ABV so far % = (Batch OG − Corrected SG) × 131.25, where Batch OG is the batch&#39;s Measured OG if entered, otherwise its Target OG. Attenuation % appears on Final readings only and equals (Batch OG − Corrected SG) ÷ (Batch OG − 1) × 100. Both are standard homebrew approximations, not lab measurements.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I track a batch split across bottles and a keg?</h3>
+          <p>Yes. Add one Bottling tracker row per packaging run with the same Batch ID — for example 30 × 500 ml bottles and one 5 L mini keg. Containers packaged, volume packaged and the per-unit costs on Cost per bottle include every row for that batch.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I add more than 20 batches or 60 ingredient lines?</h3>
+          <p>The workbook has formulas in place for 20 batches (rows 6–25), 60 ingredient lines (rows 6–65), 60 gravity readings (rows 6–65) and 20 bottling runs (rows 6–25). To add more, copy the last row of formulas down on each sheet and extend the Batch ID range on the dropdowns.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or brewing advice?</h3>
+          <p>No. It is a planning and record-keeping template for home brewers. Confirm brewing safety, labelling, alcohol and tax requirements with qualified professionals, and treat all sample rows and prices as fictional illustrations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

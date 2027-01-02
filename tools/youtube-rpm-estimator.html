@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube RPM Revenue Estimator — Ad + Sponsorship Income Range | Fieldnote</title>
+<meta name="description" content="Free YouTube RPM revenue estimator: enter monthly views, RPM low and high, sponsorship fee and sponsors per month to see your estimated ad revenue range, sponsorship income, total and effective RPM. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/youtube-rpm-estimator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="YouTube RPM Revenue Estimator — Ad + Sponsorship Income Range | Fieldnote">
+<meta property="og:description" content="Estimate YouTube ad revenue and sponsorship income from monthly views and RPM, with a scenario table and effective RPM.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/youtube-rpm-estimator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="YouTube RPM Revenue Estimator | Fieldnote">
+<meta name="twitter:description" content="Estimate YouTube ad revenue and sponsorship income from monthly views and RPM, with a scenario table and effective RPM.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px;overflow-wrap:anywhere}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data caption{text-align:left;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:700;padding:0 0 6px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data td:first-child,table.data th:first-child{white-space:nowrap}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:5px;padding:1px 5px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--teal-dark);font-weight:600;min-height:1.4em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  h1{font-size:29px}
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:22px}
+  .stat .v{overflow-wrap:anywhere}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.crumbs,.tool-inputs,.btn-row,.explain,.cta,.site-footer,.skip-link,.status-line{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .tool-grid{display:block}
+  .panel{border:none;padding:0}
+  .note{break-inside:avoid}
+  .table-scroll{overflow:visible}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>YouTube RPM Revenue Estimator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · YouTube revenue estimator · No sign-up</div>
+      <h1>YouTube RPM Revenue Estimator</h1>
+      <p class="lede">Turn your monthly views, RPM range and sponsorship income into a realistic ad revenue range, a total monthly revenue range and your effective RPM — including the sponsorships ad RPM leaves out.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline. Nothing is uploaded, stored or shared.</p>
+    </section>
+
+    <section aria-label="YouTube RPM estimator">
+      <div class="tool-grid">
+        <div class="panel tool-inputs">
+          <h2>Your numbers</h2>
+          <p class="panel-sub">Use your own YouTube Studio RPM and sponsor deal terms. All fields except sponsorships are required.</p>
+
+          <div class="form-subhead">Views and ad revenue</div>
+          <div class="field">
+            <label for="views">Monthly views</label>
+            <input id="views" type="number" inputmode="numeric" min="0" step="1" value="100000" placeholder="100000" aria-describedby="views-hint">
+            <span class="hint" id="views-hint">Total views across your channel or the videos you want to estimate, in the last 30 days.</span>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="rpm-low">RPM low ($ per 1,000 views)</label>
+              <input id="rpm-low" type="number" inputmode="decimal" min="0" step="0.01" value="2.00" placeholder="2.00">
+              <span class="hint">Conservative month.</span>
+            </div>
+            <div class="field">
+              <label for="rpm-high">RPM high ($ per 1,000 views)</label>
+              <input id="rpm-high" type="number" inputmode="decimal" min="0" step="0.01" value="4.00" placeholder="4.00">
+              <span class="hint">Strong month.</span>
+            </div>
+          </div>
+          <span class="hint">RPM is what you keep per 1,000 views after YouTube's share — not the advertiser CPM. Find it in YouTube Studio under Analytics &gt; Revenue.</span>
+
+          <div class="form-subhead">Sponsorships</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="sponsor-fee">Sponsorship fee per deal ($)</label>
+              <input id="sponsor-fee" type="number" inputmode="decimal" min="0" step="1" value="500" placeholder="0">
+              <span class="hint">Flat fee you charge per sponsored video or placement. Leave 0 if none.</span>
+            </div>
+            <div class="field">
+              <label for="sponsors-per-month">Sponsors per month</label>
+              <input id="sponsors-per-month" type="number" inputmode="numeric" min="0" step="1" value="2" placeholder="0">
+              <span class="hint">Deals booked in a typical month. Leave 0 if none.</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate revenue</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Estimated monthly revenue</h2>
+          <p class="panel-sub" id="results-sub">For 100,000 monthly views, a $2.00–$4.00 RPM and 2 sponsors at $500 per month.</p>
+
+          <div class="note error" id="result-message" role="alert" hidden></div>
+          <div class="note" id="warning-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Estimated ad revenue range</div>
+              <div class="v" id="out-ad-range">$200.00 – $400.00</div>
+              <div class="s" id="out-ad-sub">Views ÷ 1,000 × RPM low to high</div>
+            </div>
+            <div class="stat">
+              <div class="k">Sponsorship revenue</div>
+              <div class="v" id="out-sponsor">$1,000.00</div>
+              <div class="s" id="out-sponsor-sub">$500.00 per deal × 2 sponsors</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total revenue range</div>
+              <div class="v" id="out-total-range">$1,200.00 – $1,400.00</div>
+              <div class="s" id="out-total-sub">Midpoint $1,300.00 per month</div>
+            </div>
+            <div class="stat">
+              <div class="k">Effective RPM</div>
+              <div class="v" id="out-eff-rpm">$12.00 – $14.00</div>
+              <div class="s" id="out-eff-sub">Total revenue ÷ views × 1,000; midpoint $13.00</div>
+            </div>
+          </div>
+
+          <div class="note" id="mix-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption>Result breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Monthly views</td><td class="num" id="bd-views">100,000</td></tr>
+                <tr><td>RPM low</td><td class="num" id="bd-rpm-low">$2.00</td></tr>
+                <tr><td>RPM high</td><td class="num" id="bd-rpm-high">$4.00</td></tr>
+                <tr class="sub"><td>Ad revenue at low RPM</td><td class="num" id="bd-ad-low">$200.00</td></tr>
+                <tr class="sub"><td>Ad revenue at high RPM</td><td class="num" id="bd-ad-high">$400.00</td></tr>
+                <tr><td>Sponsorship fee per deal</td><td class="num" id="bd-fee">$500.00</td></tr>
+                <tr><td>Sponsors per month</td><td class="num" id="bd-sponsors">2</td></tr>
+                <tr class="sub"><td>Sponsorship revenue</td><td class="num" id="bd-sponsor">$1,000.00</td></tr>
+                <tr><td>Total at low RPM</td><td class="num" id="bd-total-low">$1,200.00</td></tr>
+                <tr><td>Total at high RPM</td><td class="num" id="bd-total-high">$1,400.00</td></tr>
+                <tr class="total"><td>Total at midpoint</td><td class="num" id="bd-total-mid">$1,300.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="scenario-table">
+              <caption>Scenario table</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Scenario</th>
+                  <th scope="col" class="num">RPM used</th>
+                  <th scope="col" class="num">Ad revenue</th>
+                  <th scope="col" class="num">Sponsors</th>
+                  <th scope="col" class="num">Total</th>
+                  <th scope="col" class="num">Effective RPM</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Conservative (RPM low)</td><td class="num" id="sc-low-rpm">$2.00</td><td class="num" id="sc-low-ad">$200.00</td><td class="num" id="sc-low-spon">$1,000.00</td><td class="num" id="sc-low-total">$1,200.00</td><td class="num" id="sc-low-eff">$12.00</td></tr>
+                <tr><td>Midpoint (average RPM)</td><td class="num" id="sc-mid-rpm">$3.00</td><td class="num" id="sc-mid-ad">$300.00</td><td class="num" id="sc-mid-spon">$1,000.00</td><td class="num" id="sc-mid-total">$1,300.00</td><td class="num" id="sc-mid-eff">$13.00</td></tr>
+                <tr><td>Optimistic (RPM high)</td><td class="num" id="sc-high-rpm">$4.00</td><td class="num" id="sc-high-ad">$400.00</td><td class="num" id="sc-high-spon">$1,000.00</td><td class="num" id="sc-high-total">$1,400.00</td><td class="num" id="sc-high-eff">$14.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note warn" id="caveat-note">
+            <strong>RPM varies — treat this as a planning range, not a prediction.</strong> YouTube RPM swings with niche, audience country, season, video length, ad formats, viewer device and advertiser demand. A single month can land far outside your range. Re-check your real RPM in YouTube Studio every month, and remember sponsorships depend on deals you actually close and deliver.
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print / save PDF</button>
+            <span class="status-line" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explain" aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the YouTube RPM estimate works</h2><span>Formulas, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formulas</h3>
+          <ul>
+            <li><strong>Ad revenue</strong> = monthly views ÷ 1,000 × RPM. At low RPM this is your conservative ad figure; at high RPM it is your optimistic one.</li>
+            <li><strong>Sponsorship revenue</strong> = sponsorship fee per deal × sponsors per month.</li>
+            <li><strong>Total revenue</strong> = ad revenue + sponsorship revenue. The low and high totals pair the low and high ad figures with the same sponsorship income.</li>
+            <li><strong>Effective RPM</strong> = total revenue ÷ monthly views × 1,000. It blends ad money and sponsorships into one rate per 1,000 views.</li>
+            <li><strong>Scenario table</strong> = the same math at RPM low (conservative), the midpoint average of RPM low and high, and RPM high (optimistic).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>RPM is your estimate of what you keep per 1,000 views after YouTube's share. It is not an advertiser CPM and it is not a guarantee.</li>
+            <li>Each sponsorship is a flat fee paid in the same month, with no agency cut, trade, or tax withheld. Affiliate income, merch, memberships and channel memberships are not included.</li>
+            <li>If monthly views is 0, ad revenue is $0 and effective RPM is shown as $0.00 because the rate is undefined without views.</li>
+            <li>Results are estimates for planning only, not financial or tax advice. Round your own numbers before making commitments.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1: mid-size channel with sponsors</h3>
+          <p>100,000 monthly views, RPM $2.00–$4.00, two sponsors at $500 each.</p>
+          <p>Ad revenue: 100,000 ÷ 1,000 = 100 thousand-view units. 100 × $2.00 = <strong>$200.00</strong> low; 100 × $4.00 = <strong>$400.00</strong> high. Sponsorship: $500 × 2 = <strong>$1,000.00</strong>. Total: <strong>$1,200.00–$1,400.00</strong>, midpoint <strong>$1,300.00</strong>. Effective RPM: $1,200 ÷ 100,000 × 1,000 = <strong>$12.00</strong> low, $1,400 ÷ 100,000 × 1,000 = <strong>$14.00</strong> high, midpoint <strong>$13.00</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2: smaller channel, one sponsor</h3>
+          <p>25,000 monthly views, RPM $1.50–$2.50, one sponsor at $300.</p>
+          <p>Ad revenue: 25 × $1.50 = <strong>$37.50</strong> low; 25 × $2.50 = <strong>$62.50</strong> high. Sponsorship: $300 × 1 = <strong>$300.00</strong>. Total: <strong>$337.50–$362.50</strong>, midpoint <strong>$350.00</strong>. Effective RPM: $337.50 ÷ 25,000 × 1,000 = <strong>$13.50</strong> low, $362.50 ÷ 25,000 × 1,000 = <strong>$14.50</strong> high, midpoint <strong>$14.00</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Plan your channel content and sponsor pitches</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote pack · $12</div>
+          <h3>Social Media Template Pack</h3>
+          <p>20 editable SVG templates for Instagram, LinkedIn, X, YouTube, Pinterest and link cards — change the text and colors in Figma, Illustrator or Inkscape. Use them for sponsor media kits, thumbnails and announcement posts without starting from a blank canvas.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · 20 SVG templates</small></div>
+            <a class="btn small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote shelf · $79</div>
+          <h3>Everything Bundle</h3>
+          <p>All twelve Fieldnote tools in one download: six Excel workbooks, three printable PDF packs, four editable Word templates, an Obsidian vault, the social media templates and 72 SVG icons — $57 less than buying them separately.</p>
+          <div class="buy-row">
+            <div class="price">$79<small>one-time · 12 products</small></div>
+            <a class="btn ghost small" href="../products/bundle.html">See the bundle</a>
+            <a class="btn ghost small" href="../index.html">Browse the storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var errorFields = [];
+
+  function parseField(raw, field, label, required) {
+    var text = (raw === null || raw === undefined) ? "" : String(raw).trim();
+    if (text === "") {
+      if (required) {
+        errors.push(label + " is required — enter a number.");
+        errorFields.push(field);
+      }
+      return 0;
+    }
+    if (!/^[+-]?(\d+(\.\d*)?|\.\d+)$/.test(text)) {
+      errors.push(label + " must be a number without commas or symbols (for example 2500 or 2.50).");
+      errorFields.push(field);
+      return 0;
+    }
+    var n = Number(text);
+    if (!isFinite(n)) {
+      errors.push(label + " is too large to calculate — use a smaller number.");
+      errorFields.push(field);
+      return 0;
+    }
+    if (n < 0) {
+      errors.push(label + " cannot be negative — enter 0 or more.");
+      errorFields.push(field);
+      return 0;
+    }
+    return n;
+  }
+
+  function round2(x) {
+    return Math.round((x + Number.EPSILON) * 100) / 100;
+  }
+
+  var views = parseField(inputs.views, "views", "Monthly views", true);
+  var rpmLow = parseField(inputs.rpmLow, "rpmLow", "RPM low", true);
+  var rpmHigh = parseField(inputs.rpmHigh, "rpmHigh", "RPM high", true);
+  var sponsorFee = parseField(inputs.sponsorFee, "sponsorFee", "Sponsorship fee", false);
+  var sponsorsPerMonth = parseField(inputs.sponsorsPerMonth, "sponsorsPerMonth", "Sponsors per month", false);
+
+  if (errors.length === 0 && rpmHigh < rpmLow) {
+    errors.push("RPM high ($" + rpmHigh.toFixed(2) + ") must be greater than or equal to RPM low ($" + rpmLow.toFixed(2) + ").");
+    errorFields.push("rpmHigh");
+  }
+
+  var result = {
+    ok: false,
+    errors: errors,
+    errorFields: errorFields,
+    warnings: [],
+    values: {
+      views: views,
+      rpmLow: rpmLow,
+      rpmHigh: rpmHigh,
+      sponsorFee: sponsorFee,
+      sponsorsPerMonth: sponsorsPerMonth
+    },
+    midpointRpm: 0,
+    adLow: 0,
+    adHigh: 0,
+    adMid: 0,
+    sponsorship: 0,
+    totalLow: 0,
+    totalHigh: 0,
+    totalMid: 0,
+    effectiveRpmLow: 0,
+    effectiveRpmHigh: 0,
+    effectiveRpmMid: 0,
+    scenarios: []
+  };
+
+  if (errors.length > 0) return result;
+
+  var viewsK = views / 1000;
+  var midpointRpm = (rpmLow + rpmHigh) / 2;
+  var adLowRaw = viewsK * rpmLow;
+  var adHighRaw = viewsK * rpmHigh;
+  var adMidRaw = viewsK * midpointRpm;
+  var sponsorshipRaw = sponsorFee * sponsorsPerMonth;
+  var totalLowRaw = adLowRaw + sponsorshipRaw;
+  var totalHighRaw = adHighRaw + sponsorshipRaw;
+  var totalMidRaw = adMidRaw + sponsorshipRaw;
+
+  var rawNumbers = [midpointRpm, adLowRaw, adHighRaw, adMidRaw, sponsorshipRaw, totalLowRaw, totalHighRaw, totalMidRaw];
+  var overflow = false;
+  for (var i = 0; i < rawNumbers.length; i++) {
+    if (!isFinite(rawNumbers[i])) overflow = true;
+  }
+  if (overflow) {
+    result.errors.push("These numbers are too large to calculate — reduce monthly views, RPM or the sponsorship fee.");
+    return result;
+  }
+
+  result.ok = true;
+  result.midpointRpm = midpointRpm;
+  result.adLow = round2(adLowRaw);
+  result.adHigh = round2(adHighRaw);
+  result.adMid = round2(adMidRaw);
+  result.sponsorship = round2(sponsorshipRaw);
+  result.totalLow = round2(adLowRaw + sponsorshipRaw);
+  result.totalHigh = round2(adHighRaw + sponsorshipRaw);
+  result.totalMid = round2(adMidRaw + sponsorshipRaw);
+  result.effectiveRpmLow = views > 0 ? round2((totalLowRaw / views) * 1000) : 0;
+  result.effectiveRpmHigh = views > 0 ? round2((totalHighRaw / views) * 1000) : 0;
+  result.effectiveRpmMid = views > 0 ? round2((totalMidRaw / views) * 1000) : 0;
+
+  if (views === 0) {
+    result.warnings.push("Monthly views is 0, so ad revenue is $0.00 and effective RPM is shown as $0.00 — the rate is undefined without views. Sponsorship income still counts.");
+  }
+
+  result.scenarios = [
+    {
+      key: "low",
+      label: "Conservative",
+      rpm: rpmLow,
+      adRevenue: result.adLow,
+      sponsorship: result.sponsorship,
+      total: result.totalLow,
+      effectiveRpm: result.effectiveRpmLow
+    },
+    {
+      key: "mid",
+      label: "Midpoint",
+      rpm: midpointRpm,
+      adRevenue: result.adMid,
+      sponsorship: result.sponsorship,
+      total: result.totalMid,
+      effectiveRpm: result.effectiveRpmMid
+    },
+    {
+      key: "high",
+      label: "Optimistic",
+      rpm: rpmHigh,
+      adRevenue: result.adHigh,
+      sponsorship: result.sponsorship,
+      total: result.totalHigh,
+      effectiveRpm: result.effectiveRpmHigh
+    }
+  ];
+
+  return result;
+}
+window.calcTool = calcTool;
+</script>
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var intFmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  function money(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function moneyRange(lo, hi) { return money(lo) + " – " + money(hi); }
+  function rpmText(x) { return "$" + Number(x).toFixed(2); }
+  function pctText(x) { return (Math.round(x * 10) / 10) + "%"; }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    views: $("views"),
+    rpmLow: $("rpm-low"),
+    rpmHigh: $("rpm-high"),
+    sponsorFee: $("sponsor-fee"),
+    sponsorsPerMonth: $("sponsors-per-month")
+  };
+  var fieldKeys = ["views", "rpmLow", "rpmHigh", "sponsorFee", "sponsorsPerMonth"];
+  var msgEl = $("result-message");
+  var warnEl = $("warning-note");
+  var mixEl = $("mix-note");
+  var copyStatus = $("copy-status");
+  var lastResult = null;
+
+  function readInputs() {
+    return {
+      views: fields.views.value,
+      rpmLow: fields.rpmLow.value,
+      rpmHigh: fields.rpmHigh.value,
+      sponsorFee: fields.sponsorFee.value,
+      sponsorsPerMonth: fields.sponsorsPerMonth.value
+    };
+  }
+
+  function setInvalid(fieldsWithErrors) {
+    fieldKeys.forEach(function (key) {
+      var el = fields[key];
+      if (!el) return;
+      if (fieldsWithErrors.indexOf(key) !== -1) el.setAttribute("aria-invalid", "true");
+      else el.removeAttribute("aria-invalid");
+    });
+  }
+
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+
+  function setDash(ids) {
+    ids.forEach(function (id) { $(id).textContent = "—"; });
+  }
+
+  var valueIds = [
+    "out-ad-range", "out-ad-sub", "out-sponsor", "out-sponsor-sub", "out-total-range", "out-total-sub",
+    "out-eff-rpm", "out-eff-sub", "bd-views", "bd-rpm-low", "bd-rpm-high", "bd-ad-low", "bd-ad-high",
+    "bd-fee", "bd-sponsors", "bd-sponsor", "bd-total-low", "bd-total-high", "bd-total-mid",
+    "sc-low-rpm", "sc-low-ad", "sc-low-spon", "sc-low-total", "sc-low-eff",
+    "sc-mid-rpm", "sc-mid-ad", "sc-mid-spon", "sc-mid-total", "sc-mid-eff",
+    "sc-high-rpm", "sc-high-ad", "sc-high-spon", "sc-high-total", "sc-high-eff"
+  ];
+
+  function render(result) {
+    lastResult = result;
+    setInvalid(result.errorFields || []);
+    showErrors(result.errors || []);
+
+    if (!result.ok) {
+      setDash(valueIds);
+      $("results-sub").textContent = "Fix the highlighted inputs to see your revenue estimate.";
+      warnEl.hidden = true;
+      mixEl.hidden = true;
+      return;
+    }
+
+    var v = result.values;
+    $("out-ad-range").textContent = moneyRange(result.adLow, result.adHigh);
+    $("out-ad-sub").textContent = intFmt.format(v.views) + " views ÷ 1,000 × " + rpmText(v.rpmLow) + "–" + rpmText(v.rpmHigh) + " RPM";
+    $("out-sponsor").textContent = money(result.sponsorship);
+    $("out-sponsor-sub").textContent = v.sponsorsPerMonth > 0
+      ? money(v.sponsorFee) + " per deal × " + intFmt.format(v.sponsorsPerMonth) + (v.sponsorsPerMonth === 1 ? " sponsor" : " sponsors")
+      : "No sponsorships entered";
+    $("out-total-range").textContent = moneyRange(result.totalLow, result.totalHigh);
+    $("out-total-sub").textContent = "Midpoint " + money(result.totalMid) + " per month";
+    $("out-eff-rpm").textContent = moneyRange(result.effectiveRpmLow, result.effectiveRpmHigh);
+    $("out-eff-sub").textContent = v.views > 0
+      ? "Total revenue ÷ views × 1,000; midpoint " + rpmText(result.effectiveRpmMid)
+      : "Needs monthly views above 0";
+
+    $("bd-views").textContent = intFmt.format(v.views);
+    $("bd-rpm-low").textContent = rpmText(v.rpmLow);
+    $("bd-rpm-high").textContent = rpmText(v.rpmHigh);
+    $("bd-ad-low").textContent = money(result.adLow);
+    $("bd-ad-high").textContent = money(result.adHigh);
+    $("bd-fee").textContent = money(v.sponsorFee);
+    $("bd-sponsors").textContent = intFmt.format(v.sponsorsPerMonth);
+    $("bd-sponsor").textContent = money(result.sponsorship);
+    $("bd-total-low").textContent = money(result.totalLow);
+    $("bd-total-high").textContent = money(result.totalHigh);
+    $("bd-total-mid").textContent = money(result.totalMid);
+
+    result.scenarios.forEach(function (s) {
+      $("sc-" + s.key + "-rpm").textContent = rpmText(s.rpm);
+      $("sc-" + s.key + "-ad").textContent = money(s.adRevenue);
+      $("sc-" + s.key + "-spon").textContent = money(s.sponsorship);
+      $("sc-" + s.key + "-total").textContent = money(s.total);
+      $("sc-" + s.key + "-eff").textContent = money(s.effectiveRpm);
+    });
+
+    $("results-sub").textContent = "For " + intFmt.format(v.views) + " monthly views, a " + rpmText(v.rpmLow) + "–" + rpmText(v.rpmHigh) + " RPM" +
+      (v.sponsorsPerMonth > 0 ? " and " + intFmt.format(v.sponsorsPerMonth) + (v.sponsorsPerMonth === 1 ? " sponsor at " : " sponsors at ") + money(v.sponsorFee) + " per month." : " and no sponsorships.");
+
+    if (result.warnings && result.warnings.length) {
+      warnEl.textContent = result.warnings.join(" ");
+      warnEl.hidden = false;
+    } else {
+      warnEl.hidden = true;
+      warnEl.textContent = "";
+    }
+
+    if (result.totalMid > 0) {
+      var sponsorShare = (result.sponsorship / result.totalMid) * 100;
+      var adShare = 100 - sponsorShare;
+      mixEl.textContent = "At the midpoint, ads make up " + pctText(adShare) + " of total revenue and sponsorships make up " + pctText(sponsorShare) + ". Effective RPM includes both, so it is higher than YouTube's ad RPM alone.";
+    } else {
+      mixEl.textContent = "Every value is $0.00 — add monthly views, an RPM above $0 or a sponsorship to see a revenue range.";
+    }
+    mixEl.hidden = false;
+  }
+
+  function calculate() {
+    render(window.calcTool(readInputs()));
+  }
+
+  function summaryText(result) {
+    var v = result.values;
+    var lines = [];
+    lines.push("YouTube RPM Revenue Estimator — Fieldnote");
+    lines.push("Monthly views: " + intFmt.format(v.views));
+    lines.push("RPM range: " + rpmText(v.rpmLow) + " – " + rpmText(v.rpmHigh) + " per 1,000 views");
+    lines.push("Sponsorship: " + money(v.sponsorFee) + " × " + intFmt.format(v.sponsorsPerMonth) + " per month = " + money(result.sponsorship));
+    lines.push("Estimated ad revenue: " + moneyRange(result.adLow, result.adHigh));
+    lines.push("Total revenue: " + moneyRange(result.totalLow, result.totalHigh) + " (midpoint " + money(result.totalMid) + ")");
+    lines.push("Effective RPM: " + moneyRange(result.effectiveRpmLow, result.effectiveRpmHigh) + " (midpoint " + rpmText(result.effectiveRpmMid) + ")");
+    lines.push("");
+    lines.push("Scenario table:");
+    result.scenarios.forEach(function (s) {
+      lines.push("- " + s.label + ": RPM " + rpmText(s.rpm) + ", ads " + money(s.adRevenue) + ", sponsors " + money(s.sponsorship) + ", total " + money(s.total) + ", effective RPM " + money(s.effectiveRpm));
+    });
+    lines.push("");
+    lines.push("RPM varies by niche, season, audience country, ad formats and advertiser demand. Treat this as a planning range, not a prediction.");
+    return lines.join("\n");
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "readonly");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    ta.style.top = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyResult() {
+    if (!lastResult || !lastResult.ok) {
+      copyStatus.textContent = "Fix the inputs first, then copy the result.";
+      return;
+    }
+    var text = summaryText(lastResult);
+    function done(ok) {
+      copyStatus.textContent = ok ? "Result copied to clipboard." : "Copy is blocked in this browser — select the table text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  }
+
+  function resetExample() {
+    fields.views.value = "100000";
+    fields.rpmLow.value = "2.00";
+    fields.rpmHigh.value = "4.00";
+    fields.sponsorFee.value = "500";
+    fields.sponsorsPerMonth.value = "2";
+    copyStatus.textContent = "";
+    calculate();
+  }
+
+  fieldKeys.forEach(function (key) {
+    fields[key].addEventListener("input", function () {
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", resetExample);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storage Unit Facility Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Track storage units, tenants, monthly rent, late fees, occupancy and maintenance for a small self-storage facility in one formula-driven Excel workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/storage-unit-facility-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Storage Unit Facility Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Track storage units, tenants, monthly rent, late fees, occupancy and maintenance for a small self-storage facility in one formula-driven Excel workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/storage-unit-facility-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/storage-unit-facility-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Storage Unit Facility Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Track storage units, tenants, monthly rent, late fees, occupancy and maintenance for a small self-storage facility in one formula-driven Excel workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Storage Unit Facility Tracker","description":"Track storage units, tenants, monthly rent, late fees, occupancy and maintenance for a small self-storage facility in one formula-driven Excel workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/storage-unit-facility-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/storage-unit-facility-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/storage-unit-facility-tracker.html","price":"10.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins, accounts or external links."}},{"@type":"Question","name":"How is occupancy rate calculated?","acceptedAnswer":{"@type":"Answer","text":"Occupancy rate is occupied units divided by total units with a Unit ID on Unit roster. Units marked Maintenance or Reserved count as not occupied. Economic occupancy is a separate figure: occupied rent roll divided by the potential monthly rent of every unit."}},{"@type":"Question","name":"How does the late fee calculation work?","acceptedAnswer":{"@type":"Answer","text":"Set your grace period, flat fee, daily fee and maximum fee on Late fees. A tenant is charged when days late is greater than the grace period. Days late runs from the due date to the payment date when the balance is paid in full, or to the reporting date when a balance remains. The assessed fee is the flat fee plus the daily fee multiplied by chargeable late days, capped at your maximum. Mark Waived? = Yes to charge $0.00 while keeping the assessed amount in the record."}},{"@type":"Question","name":"Why does a tenant show as Overdue instead of Partial?","acceptedAnswer":{"@type":"Answer","text":"A partial payment made before the due date shows Partial. Once the due date passes with any balance still owing, the status becomes Overdue — even if part of the rent was paid. The balance due and days overdue columns show the details."}},{"@type":"Question","name":"Where do I change the date the workbook uses?","acceptedAnswer":{"@type":"Answer","text":"Occupancy summary cell B4 is the master reporting date. Unit roster, Tenant billing, Late fees and Maintenance log all read it. It is a static input, not TODAY(), so the numbers do not change when you reopen the file."}},{"@type":"Question","name":"What is not included?","acceptedAnswer":{"@type":"Answer","text":"Deposits, prepayments, multi-month or prorated invoices, sales tax, utilities, insurance, late-fee compounding across months and accounting entries. This is a single-location tracker for one rent period per copy; use one copy per facility or billing period."}},{"@type":"Question","name":"Can I add more than 30 units or 25 tickets?","acceptedAnswer":{"@type":"Answer","text":"The pre-formatted rows cover 30 units, 30 tenants and 25 tickets. For a larger facility, copy the last formatted row downward and check that the summary ranges include the new rows, or split the facility across copies."}},{"@type":"Question","name":"Can I use it for other rentals?","acceptedAnswer":{"@type":"Answer","text":"Yes — self-storage units, parking spaces, RV or boat storage, and small commercial suites all fit the unit-type and status columns. Rename the unit types and zones on Unit roster if your property uses different labels."}},{"@type":"Question","name":"Is the sample data real?","acceptedAnswer":{"@type":"Answer","text":"No. The 13 units, 10 tenants, 5 maintenance tickets, names, vendors and amounts are fictional sample data, clearly labelled \"(sample)\" or \"Sample data — delete before use\". Clear the sample rows and enter your own records before using the workbook."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Storage Unit Facility Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Storage Unit Facility Tracker</h1>
+        <p class="lede">Track storage units, tenants, monthly rent, late fees, occupancy and maintenance for a small self-storage facility in one formula-driven Excel workbook.</p>
+        <ul class="checks">
+          <li>6 connected sheets: Instructions, Unit roster, Tenant billing, Late fees, Occupancy summary, Maintenance log</li>
+          <li>Up to 30 units with type, size, zone, status, rent, tenant, lease dates, days to lease end and rent per sq ft</li>
+          <li>Up to 30 tenants with automatic balance due, days overdue and Paid / Partial / Overdue / Due billing status</li>
+          <li>Billing summary with total rent billed, collected, outstanding balance, collection rate and account counts</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$10<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="storage-unit-facility-tracker" disabled data-checkout-url="https://buy.stripe.com/fZubJ25Zf4R7aBC8g03ZL3e">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/storage-unit-facility-tracker.png" alt="Storage Unit Facility Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Self-storage facility owners and managers running one small location, mobile-home and RV storage operators, landlords adding a storage building to a rental portfolio, and property managers who want a clean monthly rent roll, late-fee record and maintenance log without buying facility software.</li>
+          <li>Also useful for checking a manager&#39;s numbers or preparing a simple owner report.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, dropdowns, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>quick start, sheet guide, every input and default, how each formula works, a worked example check with expected outputs, assumptions and limits, and a plain-language not-professional-advice note</p>
+        </div>
+        <div class="card">
+          <h3>Unit roster</h3>
+          <p>up to 30 units across 13 columns: unit ID, type, size, zone, status, monthly rent, tenant ID and name, lease start and end, days to lease end, rent per square foot and notes</p>
+        </div>
+        <div class="card">
+          <h3>Tenant billing</h3>
+          <p>up to 30 tenants across 13 columns with automatic balance due, days overdue and billing status, plus a nine-line billing summary</p>
+        </div>
+        <div class="card">
+          <h3>Late fees</h3>
+          <p>four editable settings, a 15-column per-tenant late-fee table with automatic days late, chargeable days, flat fee, daily fee, assessed fee, waiver and fee charged, and a seven-line summary</p>
+        </div>
+        <div class="card">
+          <h3>Occupancy summary</h3>
+          <p>reporting date, 15 facility KPIs, occupancy by unit type (9 types), occupancy by zone (4 zones), status breakdown and formula notes</p>
+        </div>
+        <div class="card">
+          <h3>Maintenance log</h3>
+          <p>up to 25 tickets with automatic unit-type lookup and days open, a seven-line summary, and ticket and cost tables by category (8) and priority (4)</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A small storage facility runs on a hundred small facts: which unit is occupied, who owes for January, who paid three days late, which roll-up door is broken, and how much rent is sitting vacant. When those facts live in a notebook and a group chat, the rent roll is always a guess.</p>
+<p>This workbook puts the whole operation on six connected sheets. Start on <strong>Unit roster</strong> and enter each unit once: type, size, zone, status, monthly rent, tenant and lease dates. The sheet calculates days to lease end and rent per square foot, and the status dropdown (Occupied, Vacant, Maintenance or Reserved) feeds every occupancy figure.</p>
+<p><strong>Tenant billing</strong> is your monthly rent roll. Enter each tenant&#39;s rent due date, amount paid, payment date and payment method; the workbook works out balance due, days overdue and a billing status of Paid, Partial, Overdue or Due. A billing summary shows total rent billed, total collected, outstanding balance, collection rate, how many accounts are paid, partial, overdue or not yet due, and how many tenants are on autopay.</p>
+<p><strong>Late fees</strong> turns your lease&#39;s late-fee rule into arithmetic. Set the grace period, flat fee, daily fee and maximum fee per tenant. The sheet pulls every tenant from Tenant billing, works out days late (measured to the payment date when paid in full, or to the reporting date when a balance remains), chargeable late days after the grace period, the assessed fee, and a Waived? dropdown so you can waive a fee as a courtesy while keeping the assessed amount visible for your records. Summary lines total flat fees, daily fees, fees assessed, fees waived and net fees charged.</p>
+<p><strong>Occupancy summary</strong> is the owner&#39;s dashboard. Set one reporting date and it shows total, occupied, vacant, maintenance and reserved units, occupancy rate, potential monthly rent, occupied rent roll, vacant rent loss, economic occupancy, average rent per occupied unit, average occupied rent per square foot, and how many leases end within 90 days. Below the snapshot are breakdowns by unit type, by zone and by status, each with counts, occupancy rate, potential rent, occupied rent roll, vacant rent loss and average occupied rent.</p>
+<p><strong>Maintenance log</strong> keeps repairs from falling through the cracks. Log up to 25 tickets with date opened, Unit ID (the unit type fills in automatically), category, priority, status, issue, vendor, cost and date resolved. Days open calculates automatically, and the summary shows total tickets, open tickets, resolved or closed tickets, total maintenance cost, average days open, average days to resolve and tickets open more than seven days, plus cost tables by category and priority.</p>
+<h3>How the formulas work</h3>
+<ul><li>Days to lease end = lease end − reporting date when a lease end date is entered, otherwise blank</li><li>Rent per sq ft = ROUND(monthly rent ÷ size in sq ft, 2) when size is greater than 0; Parking units with 0 sq ft stay blank</li><li>Balance due = MAX(0, ROUND(monthly rent − amount paid, 2)); a blank amount paid counts as $0</li><li>Days overdue = reporting date − rent due date when the balance is above $0.005 and the due date has passed, otherwise 0</li><li>Billing status = Paid when balance is $0.00; otherwise Overdue when the due date has passed, Partial when some payment was received, or Due when nothing is due yet</li><li>Days late = days past the due date measured to the payment date when the balance is paid in full, or to the reporting date when a balance remains; early payments give 0</li><li>Chargeable late days = MAX(0, days late − grace period); Late? = Yes when days late is greater than the grace period</li><li>Assessed fee = MIN(flat fee + daily fee × chargeable late days, maximum fee) when Late? = Yes, otherwise $0</li><li>Fee charged = $0 when Waived? = Yes, otherwise the assessed fee</li><li>Occupancy rate = occupied units ÷ total units; economic occupancy = occupied rent roll ÷ potential monthly rent</li><li>Occupied rent roll, vacant rent loss, unit counts and type/zone/status breakdowns use COUNTIF, COUNTIFS, SUMIF and SUMIFS on Unit roster</li><li>Days open = date resolved − date opened when the ticket is Resolved or Closed with a resolved date, otherwise MAX(0, reporting date − date opened)</li></ul>
+<h3>Good for</h3>
+<p>Self-storage facility owners and managers running one small location, mobile-home and RV storage operators, landlords adding a storage building to a rental portfolio, and property managers who want a clean monthly rent roll, late-fee record and maintenance log without buying facility software. Also useful for checking a manager&#39;s numbers or preparing a simple owner report.</p>
+<p><strong>Note:</strong> this workbook is a record-keeping and planning tool and general information, not legal, tax, accounting, property-management or financial advice. Late-fee rules, notices, lease terms and tax treatment vary by jurisdiction — confirm your lease agreements and local law with a qualified professional before charging fees. The 13 units, 10 tenants, 5 tickets, names and amounts are fictional sample data labelled &quot;(sample)&quot; or &quot;Sample data — delete before use&quot; — replace them with your own records. The reporting date on Occupancy summary is a static input rather than TODAY(), so figures stay stable when you reopen the file.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins, accounts or external links.</p>
+        </div>
+        <div class="qa">
+          <h3>How is occupancy rate calculated?</h3>
+          <p>Occupancy rate is occupied units divided by total units with a Unit ID on Unit roster. Units marked Maintenance or Reserved count as not occupied. Economic occupancy is a separate figure: occupied rent roll divided by the potential monthly rent of every unit.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the late fee calculation work?</h3>
+          <p>Set your grace period, flat fee, daily fee and maximum fee on Late fees. A tenant is charged when days late is greater than the grace period. Days late runs from the due date to the payment date when the balance is paid in full, or to the reporting date when a balance remains. The assessed fee is the flat fee plus the daily fee multiplied by chargeable late days, capped at your maximum. Mark Waived? = Yes to charge $0.00 while keeping the assessed amount in the record.</p>
+        </div>
+        <div class="qa">
+          <h3>Why does a tenant show as Overdue instead of Partial?</h3>
+          <p>A partial payment made before the due date shows Partial. Once the due date passes with any balance still owing, the status becomes Overdue — even if part of the rent was paid. The balance due and days overdue columns show the details.</p>
+        </div>
+        <div class="qa">
+          <h3>Where do I change the date the workbook uses?</h3>
+          <p>Occupancy summary cell B4 is the master reporting date. Unit roster, Tenant billing, Late fees and Maintenance log all read it. It is a static input, not TODAY(), so the numbers do not change when you reopen the file.</p>
+        </div>
+        <div class="qa">
+          <h3>What is not included?</h3>
+          <p>Deposits, prepayments, multi-month or prorated invoices, sales tax, utilities, insurance, late-fee compounding across months and accounting entries. This is a single-location tracker for one rent period per copy; use one copy per facility or billing period.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I add more than 30 units or 25 tickets?</h3>
+          <p>The pre-formatted rows cover 30 units, 30 tenants and 25 tickets. For a larger facility, copy the last formatted row downward and check that the summary ranges include the new rows, or split the facility across copies.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it for other rentals?</h3>
+          <p>Yes — self-storage units, parking spaces, RV or boat storage, and small commercial suites all fit the unit-type and status columns. Rename the unit types and zones on Unit roster if your property uses different labels.</p>
+        </div>
+        <div class="qa">
+          <h3>Is the sample data real?</h3>
+          <p>No. The 13 units, 10 tenants, 5 maintenance tickets, names, vendors and amounts are fictional sample data, clearly labelled &quot;(sample)&quot; or &quot;Sample data — delete before use&quot;. Clear the sample rows and enter your own records before using the workbook.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

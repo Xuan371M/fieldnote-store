@@ -1,0 +1,737 @@
+{
+  "page": "store/site/reviews/contra-review.html",
+  "slug": "contra-review",
+  "title": "Contra Review for Freelancers: Fees, Portfolio Tools and Client Payments",
+  "primary_keyword": "contra review freelancers",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "checked_date_note": "All prices, fees, plan features and payout terms were checked against Contra's official pricing page, feature pages and Help Center articles listed in each claim on 2026-12-31 (America/Los_Angeles). The pricing page displayed a 50% OFF HOLIDAY SALE banner that day; promotional prices are recorded separately from regular prices. Prices, plans and fees change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Contra's official pricing, feature and Help Center pages are included; each claim records the source URL, the value used on the page, exact quoted wording or values from the source and the checked date. Processing and payout fees are described as charged by third-party payment processors, not Contra, per Contra's fee article. Where the review performs arithmetic (worked fee examples, Pro break-even points), the rates are cited and the calculation is shown on the page. Pros, cons and the verdict are Fieldnote editorial assessment based on the cited facts. The reviewer did not create a Contra account or test the product hands-on. No star ratings, customer reviews, testimonials or vendor user-count/earnings statistics are used as evidence.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate program is connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Contra, and our assessment is based on the official pricing, feature and help pages cited on this page, checked December 31, 2026.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:contra:home}}",
+      "program": "contra",
+      "destination": "home",
+      "placements": [
+        "intro CTA row (Visit Contra)"
+      ],
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:contra:pricing}}",
+      "program": "contra",
+      "destination": "pricing",
+      "placements": [
+        "intro CTA row (See Contra pricing)",
+        "verdict CTA row (Check current Contra pricing)"
+      ],
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:contra:signup}}",
+      "program": "contra",
+      "destination": "signup",
+      "placements": [
+        "verdict CTA row (Create a Contra profile)"
+      ],
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented placeholder tokens only; no live affiliate IDs, tracking URLs or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Affiliate links carry rel='sponsored nofollow noopener' and data-affiliate='contra'. Source links in the 'Sources checked' list are plain citation links with rel='nofollow noopener' and are not affiliate links.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Contra Pricing",
+      "url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Contra Help: Fees overview",
+      "url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31",
+      "type": "official help center article"
+    },
+    {
+      "id": "S3",
+      "name": "Contra Help: Paid projects",
+      "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "checked_date": "2026-12-31",
+      "type": "official help center article"
+    },
+    {
+      "id": "S4",
+      "name": "Contra Help: Digital products",
+      "url": "https://help.contra.com/en/articles/13604374-digital-products",
+      "checked_date": "2026-12-31",
+      "type": "official help center article"
+    },
+    {
+      "id": "S5",
+      "name": "Contra Help: Payouts",
+      "url": "https://help.contra.com/en/articles/10008642-payouts",
+      "checked_date": "2026-12-31",
+      "type": "official help center article"
+    },
+    {
+      "id": "S6",
+      "name": "Contra Help: How can Independents get paid on Contra?",
+      "url": "https://help.contra.com/en/articles/13754797-how-can-independents-get-paid-on-contra",
+      "checked_date": "2026-12-31",
+      "type": "official help center article"
+    },
+    {
+      "id": "S7",
+      "name": "Contra Help: Invoices",
+      "url": "https://help.contra.com/en/articles/9322851-invoices",
+      "checked_date": "2026-12-31",
+      "type": "official help center article"
+    },
+    {
+      "id": "S8",
+      "name": "Contra Help: Payment links",
+      "url": "https://help.contra.com/en/articles/13655628-payment-links",
+      "checked_date": "2026-12-31",
+      "type": "official help center article"
+    },
+    {
+      "id": "S9",
+      "name": "Contra Payments",
+      "url": "https://contra.com/features/payments",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S10",
+      "name": "Contra Digital Products",
+      "url": "https://contra.com/features/products",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S11",
+      "name": "Contra Contracts",
+      "url": "https://contra.com/features/sign-contracts",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S12",
+      "name": "Contra Discover",
+      "url": "https://contra.com/features/discover",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S13",
+      "name": "Contra Manage Projects",
+      "url": "https://contra.com/features/manage-projects",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S14",
+      "name": "Contra Get Discovered",
+      "url": "https://contra.com/features/get-discovered",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S15",
+      "name": "Contra Find Freelance Jobs",
+      "url": "https://contra.com/features/find-freelance-jobs",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-free-price",
+      "provider": "Contra",
+      "claim": "Contra Free plan monthly price",
+      "value": "Free: $0/month",
+      "quote": "Free | $ 0 / month | $0 / mo",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-pro-price",
+      "provider": "Contra",
+      "claim": "Contra Pro plan price",
+      "value": "Pro: $29/month or $99 for the first year (regular first-year price $199 shown crossed out; holiday sale)",
+      "quote": "Pro | $ 99 ( $199 ) / For the first year | or $29 / month | $99 ( $199 ) / first year | or $29 / mo",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-holiday-banner",
+      "provider": "Contra",
+      "claim": "Promotional banner shown on Contra pricing page on 2026-12-31",
+      "value": "50% OFF HOLIDAY SALE banner displayed above the Pro plan",
+      "quote": "50% OFF HOLIDAY SALE",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-free-client-fees",
+      "provider": "Contra",
+      "claim": "Free plan client payment fees as displayed in pricing table",
+      "value": "Free: $15 or $29 per payment (>$500 client payment fee); Pro: No fees",
+      "quote": "Client payment fees | $15 or $29 per payment >$500 client payment fee | No fees",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-free-digital-fees",
+      "provider": "Contra",
+      "claim": "Digital product fees in pricing table",
+      "value": "Free: Capped 5% (min $3 - max $29); Pro: No fees",
+      "quote": "Digital product fees | Capped 5% (min $3 - max $29) | No fees",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-free-payouts",
+      "provider": "Contra",
+      "claim": "Free plan payout fees in pricing table",
+      "value": "Standard payouts Free; Faster payouts 2% fee; Crypto payouts 2% fee",
+      "quote": "Standard payouts | Free | Free | Faster payouts | 2% fee | Free | Crypto payouts | 2% fee | 1% fee",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-pro-payouts",
+      "provider": "Contra",
+      "claim": "Pro plan payout fees in pricing table",
+      "value": "Standard payouts Free; Faster payouts Free; Crypto payouts 1% fee",
+      "quote": "Standard payouts | Free | Free | Faster payouts | 2% fee | Free | Crypto payouts | 2% fee | 1% fee",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-free-discoverability",
+      "provider": "Contra",
+      "claim": "Free plan discoverability, job feed and support",
+      "value": "Discoverability Standard; Job feed access Limited; Support Standard",
+      "quote": "Discoverability | Standard | Boosted in Discover and jobs | Job feed access | Limited | Full | Support | Standard | Priority suppport 24/7",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-pro-discoverability",
+      "provider": "Contra",
+      "claim": "Pro plan discoverability, job feed and support",
+      "value": "Discoverability Boosted in Discover and jobs; Job feed access Full; Support Priority suppport 24/7",
+      "quote": "Discoverability | Standard | Boosted in Discover and jobs | Job feed access | Limited | Full | Support | Standard | Priority suppport 24/7",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-pro-commission-free",
+      "provider": "Contra",
+      "claim": "Pro plan includes commission-free payments and community access",
+      "value": "Pro: Get paid commission-free; Community access",
+      "quote": "Get paid commission-free | Community access",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-pricing-processing-note",
+      "provider": "Contra",
+      "claim": "Pricing page excludes third-party payment processing fees",
+      "value": "Contra notes pricing does not include payment processing fees charged by third-party providers",
+      "quote": "This does not include payment processing fees charged by third-party providers.",
+      "source_url": "https://contra.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-processing-stripe-note",
+      "provider": "Contra",
+      "claim": "Source and variability of processing fees",
+      "value": "Processing fees are calculated by the payment processing, not charged by Contra; credit card rates are Stripe's base rates and may vary",
+      "quote": "Processing fees are calculated by our payment processing. This is not charged by Contra. | *These are Stripe's base rates. Actual fees may vary due to processor and network-level costs.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-processing-credit",
+      "provider": "Contra",
+      "claim": "Credit card processing fee",
+      "value": "2.9% + 30 cents per successful charge for domestic cards + 0.5% manually entered + 1.5% international + 1% currency conversion; on $1000 clients pay ~$30",
+      "quote": "Credit card | 2.9% + 30¢ per successful charge for domestic cards + 0.5% for manually entered cards + 1.5% for international cards + 1% if currency conversion is required* | On $1000, clients pay a ~$30 fee | All clients with a valid credit or debit card",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-processing-ach",
+      "provider": "Contra",
+      "claim": "ACH processing fee and access",
+      "value": "0.8% capped at $5.00 per successful charge; on $1000 clients pay $5.00; client must request access",
+      "quote": "ACH (Automated clearing house) | 0.8% | capped at | $5.00 | per successful charge | On $1000, clients pay a $5.00 fee | Client must request access to use ACH.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-processing-sepa",
+      "provider": "Contra",
+      "claim": "SEPA processing fee and access",
+      "value": "0.5% + 30 cents capped at $6.00 per successful charge; on $1000 clients pay $6; client must request access",
+      "quote": "SEPA (Single Euro Payments Area) | 0.5% | + 30¢ | capped at | $6.00 | per successful charge | On $1000, clients pay a $6 fee | Client must request access.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-processing-wallet",
+      "provider": "Contra",
+      "claim": "Contra Wallet balance processing fee",
+      "value": "1.5% flat fee; on $1000 clients pay $15; clients must hold an Independent workspace wallet balance",
+      "quote": "Contra Wallet balance | 1.5% flat fee | On $1000, clients pay a $15 fee | Clients must hold an Independent workspace wallet balance.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-processing-crypto",
+      "provider": "Contra",
+      "claim": "Crypto wallet processing fee",
+      "value": "2% flat fee on Free plan, 1% on Pro; on $1000 clients pay $20 on Free or $10 on Pro",
+      "quote": "Crypto wallet | 2% flat fee for free plan, 1% fee for Pro plan. | On $1000, clients pay a $20 fee if the independent is on a Free plan or $10 if the independent is on a Pro plan. | All clients with a funded external crypto wallet.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-platform-fee-cap",
+      "provider": "Contra",
+      "claim": "Platform fee structure and cap",
+      "value": "Platform fees scale with project value, capped at $29/transaction",
+      "quote": "On Contra, platform fees scale as the project value increases, capped at $29/transaction.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-platform-fee-table",
+      "provider": "Contra",
+      "claim": "Platform fee by payment size on Free vs Pro",
+      "value": "$1-$499: $15 Free / $0 Pro; $500+: $29 Free / $0 Pro; Pro waives platform fees",
+      "quote": "Payment size | Free Plan | Pro | $1-$499 | $15 | $0 | $500+ | $29 | $0 | Independents can upgrade to Pro for waived platform fees.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-processor-note",
+      "provider": "Contra",
+      "claim": "Payout processor fees are charged by processors, not Contra",
+      "value": "Processor fees are charged by the payment processor, not Contra, and vary by payout account type, location and destination currency",
+      "quote": "These are fees charged by the payment processor, not Contra - this includes Stripe, Airwallex, PayPal, Payoneer, and Coinbase. Payment processor fees are always passed on to the Independent and are visible at the time of withdrawal. The amount charged varies based on factors such as the payout account type, location, and destination currency.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-us-ach",
+      "provider": "Contra",
+      "claim": "US bank payout fees",
+      "value": "United States (U.S person) USD ACH: USD 0.00; United States (Non U.S person) USD ACH: USD 0.75; Fedwire: USD 15.00",
+      "quote": "United States (U.S person) | USD | ACH | USD 0.00 | United States (Non U.S person) | USD | ACH | USD 0.75 | United States | USD | Fedwire | USD 15.00",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-local-examples",
+      "provider": "Contra",
+      "claim": "Local bank transfer payout fee examples and SWIFT fees",
+      "value": "UK/Australia/New Zealand USD 0.50; Canada EFT USD 1.00; SEPA USD 1.00; Mexico USD 1.25; SWIFT US $15-25+ per payout",
+      "quote": "UK | GBP | Local | USD 0.50 | New Zealand | NZD | Bank Transfer | USD 0.50 | Single Euro Payments Area | EUR | Local | USD 1.00 | Canada | CAD | EFT | USD 1.00 | Mexico | MXN | Local | USD 1.25 | SWIFT is also a supported payout method with fees ranging from US $15–25+ per payout.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-fx-note",
+      "provider": "Contra",
+      "claim": "Funds paid in USD and converted on payout to non-USD accounts",
+      "value": "Funds are always paid in USD; payouts to non-USD accounts are converted by the payment processor",
+      "quote": "On Contra, funds are always paid in USD. This means that anytime an Independent makes a payout to a non-USD account, the payment processor automatically converts the funds from USD to the user's local currency.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-fx-rates",
+      "provider": "Contra",
+      "claim": "Currency conversion fees on payouts",
+      "value": "0.40% for AUD, CAD, EUR, GBP, HKD, JPY, NZD, SGD, USD, CNY, CHF, INR, PHP and MXN; 1.00% for all other currencies",
+      "quote": "AUD | 0.40% | CAD | 0.40% | EUR | 0.40% | GBP | 0.40% | HKD | 0.40% | JPY | 0.40% | NZD | 0.40% | SGD | 0.40% | USD | 0.40% | CNY | 0.40% | CHF | 0.40% | INR | 0.40% | PHP | 0.40% | MXN | 0.40% | All other currencies | 1.00%",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-paypal",
+      "provider": "Contra",
+      "claim": "PayPal payout fee",
+      "value": "PayPal charges 2% when withdrawing from Contra to a linked PayPal account",
+      "quote": "PayPal charges 2% when withdrawing funds from Contra to a linked PayPal account",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-payoneer",
+      "provider": "Contra",
+      "claim": "Payoneer payout fee",
+      "value": "Payoneer charges $3 + 1-2%, and in some countries a flat fee up to $15",
+      "quote": "Payoneer charges a $3 + a 1-2% fee when withdrawing funds from Contra to a linked Payoneer account. In some country locations, Payoneer charges a flat fee up to $15",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-crypto",
+      "provider": "Contra",
+      "claim": "Crypto payout fee",
+      "value": "2% on free plans, 1% on Pro plans",
+      "quote": "Crypto payouts are subject to a 2% payout fee on free plans, or 1% fee on Pro plans.",
+      "source_url": "https://help.contra.com/en/articles/9322934-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-methods",
+      "provider": "Contra",
+      "claim": "Supported payout methods",
+      "value": "Local bank transfer, Debit card (U.S only), PayPal, Payoneer, Crypto",
+      "quote": "Contra supports global payouts → see the full list here | Local bank transfer | Debit card (U.S only) | PayPal | Payoneer | Crypto",
+      "source_url": "https://help.contra.com/en/articles/10008642-payouts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-standard-hold",
+      "provider": "Contra",
+      "claim": "Standard payout safety-clearance period",
+      "value": "Standard payouts have a 4-day safety-clearance period in addition to the provider timeline",
+      "quote": "Standard payouts are subject to a 4-day safety-clearance period in addition to the provider timeline.",
+      "source_url": "https://help.contra.com/en/articles/10008642-payouts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-timelines",
+      "provider": "Contra",
+      "claim": "Payout arrival timelines for faster and standard payouts",
+      "value": "Faster: debit card within 1 hour, PayPal within 30 minutes, Payoneer within 30 minutes, bank via Airwallex 0-3 business days, bank via Stripe 2-5 business days; Standard: debit card 4 business days, PayPal 4 business days, Payoneer 4 business days, Airwallex 4-7 business days, Stripe 6-9 business days",
+      "quote": "Debit card (US only) | Arrives within 1 hour | Arrives in 4 business days | Payoneer | Arrives within 30 minutes | Arrives in 4 business days | PayPal | Arrives within 30 minutes | Arrives in 4 business days | Bank account - Airwallex | Arrives in 0-3 business days | Arrives in 4-7 business days | Bank account - Stripe | Arrives in 2-5 business days | Arrives in 6-9 business days",
+      "source_url": "https://help.contra.com/en/articles/10008642-payouts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-settlement-times",
+      "provider": "Contra",
+      "claim": "ACH and SEPA settlement times",
+      "value": "ACH 3-5 business days; SEPA 7-10 business days",
+      "quote": "For ACH, funds take 3-5 business days to settle and SEPA takes 7-10 business days.",
+      "source_url": "https://help.contra.com/en/articles/10008642-payouts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payout-holds",
+      "provider": "Contra",
+      "claim": "Payout holds for fraud review",
+      "value": "Some payouts may be temporarily placed on hold for review; most reviews completed in less than 24 hours",
+      "quote": "some payouts may be temporarily placed on hold for review | We strive to complete all reviews in less than 24 hours, but some may take a bit longer.",
+      "source_url": "https://help.contra.com/en/articles/10008642-payouts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-dp-mor",
+      "provider": "Contra",
+      "claim": "Contra acts as merchant of record for digital product sales",
+      "value": "Contra is merchant of record: processes payments, collects and remits applicable taxes, handles disputes and chargebacks",
+      "quote": "For all digital product sales, Contra act as the merchant of record and is responsible for: | Processing payments | Collecting and remitting applicable taxes | Handling disputes and chargebacks",
+      "source_url": "https://help.contra.com/en/articles/13604374-digital-products",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-dp-fees",
+      "provider": "Contra",
+      "claim": "Digital product fees on Non-Pro and Pro",
+      "value": "Non-Pro: 5% (min fee $3, max fee $29); Pro: $0, plus processing fees; product fees always covered by the seller",
+      "quote": "Product fees are always covered by the seller. | Non-Pro | Pro | 5% (min fee: $3 with a max fee: $29) | $0 | + | processing fees",
+      "source_url": "https://help.contra.com/en/articles/13604374-digital-products",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-dp-refund",
+      "provider": "Contra",
+      "claim": "Digital product refund policy",
+      "value": "Refund policies are set by the seller at product creation; refunds are issued case by case",
+      "quote": "Refund policies are set by the seller at the time of the digital product's creation. | Refunds for digital products are issued on a case-by-case basis, and might only be possible if the buyer and the seller both agree that a refund is appropriate.",
+      "source_url": "https://help.contra.com/en/articles/13604374-digital-products",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-dp-delivery",
+      "provider": "Contra",
+      "claim": "Digital product delivery",
+      "value": "Delivered directly through Contra with an email link for future access",
+      "quote": "Digital products are delivered to the buyer directly through Contra. | Buyers are also sent an email with a link to their product for future access.",
+      "source_url": "https://help.contra.com/en/articles/13604374-digital-products",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-projects-types",
+      "provider": "Contra",
+      "claim": "Project payment structures",
+      "value": "One-Time Fixed (Escrow), One-Time Hourly (Escrow), Milestones (Escrow), Fixed Invoice Billing, Hourly Invoice Billing",
+      "quote": "Choosing the right project type | One-Time Fixed (Escrow) | One-Time Hourly (Escrow) | Milestones (Escrow) | Fixed Invoice Billing | Hourly Invoice Billing",
+      "source_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-projects-contracts",
+      "provider": "Contra",
+      "claim": "Contract options",
+      "value": "Contra contract template, locally-compliant contracts, custom PDF contract",
+      "quote": "Contra offers three contract options: | Contra contract template (default) → Best for standard freelance projects | Locally-compliant contracts → Best for international or region-specific project work | Custom PDF contract → Best if you have your own contract with your own terms",
+      "source_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-projects-esign",
+      "provider": "Contra",
+      "claim": "Contract pre-population and e-signatures",
+      "value": "Template and locally compliant contracts are pre-populated and capture e-signatures; custom PDFs get payment terms and e-signatures appended",
+      "quote": "For Contra contract templates and locally compliant contracts, we pre-populate agreements with the project details entered during creation and capture e-signatures. | For custom contracts, clients or Independents can upload their own PDF, and Contra will append the specific payment terms and e-signatures to the contract.",
+      "source_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-projects-fee-choice",
+      "provider": "Contra",
+      "claim": "Choice of who covers fees",
+      "value": "Freelancer can choose whether to cover processing and platform fees during project setup",
+      "quote": "Fees can be covered by the Independent or the client - a freelancer can choose whether they want to cover Processing & Platform fees during project setup.",
+      "source_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-projects-escrow",
+      "provider": "Contra",
+      "claim": "Escrow definition",
+      "value": "Funds held until the independent submits the deliverable and the client approves it, then released",
+      "quote": "Escrow means that the funds are held securely until the independent submits the deliverable and the client approves it. Once the client approves the deliverable, the funds get released to the independent.",
+      "source_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-getpaid-methods",
+      "provider": "Contra",
+      "claim": "Ways independents get paid: invoices, payment links, projects",
+      "value": "One-off invoices with guest checkout and credit card/ACH/SEPA; payment links with one-time or subscription options; projects with built-in contracts, escrow/milestones/invoice billing and dispute assistance",
+      "quote": "One off invoices | Bill clients for completed or ongoing work | Guest checkout supported, client do not need to sign up or sign in to pay | Credit card, ACH, and SEPA supported | Payment links | Shareable checkout links with one-time or subscription payment options | Guest checkout supported, client do not need to sign up or sign in to pay | Credit card, ACH, and SEPA supported | Projects | Structured client engagements with built in contracts (standard and localized contracts) | Supports escrow, milestones, or invoice billing projects | Includes dispute assistance powered by Contra | Credit card, ACH, and SEPA supported",
+      "source_url": "https://help.contra.com/en/articles/13754797-how-can-independents-get-paid-on-contra",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-getpaid-digital-methods",
+      "provider": "Contra",
+      "claim": "Digital product payment methods",
+      "value": "Credit card, Apple Pay, Google Pay and CashApp supported",
+      "quote": "Digital products | Sell templates, AI workflows, AI prompt, subscription, or any product you offer digitally | Contra acts as the merchant of record. We handle tax calculation, collection, and remittance | Credit card, Apple pay, Google pay, and CashApp supported",
+      "source_url": "https://help.contra.com/en/articles/13754797-how-can-independents-get-paid-on-contra",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-invoice-statuses",
+      "provider": "Contra",
+      "claim": "Invoice statuses",
+      "value": "Unpaid, Unpaid processing, Past due, Paid, Refunded",
+      "quote": "Unpaid | Unpaid processing | Past due | Paid | Refunded",
+      "source_url": "https://help.contra.com/en/articles/9322851-invoices",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-invoice-fees",
+      "provider": "Contra",
+      "claim": "Platform fees on invoices",
+      "value": "Platform fees scale with project value capped at $29/transaction; processing fees also applied",
+      "quote": "On Contra, platform fees scale as the project value increases, capped at $29/transaction. | Processing fees are also applied.",
+      "source_url": "https://help.contra.com/en/articles/9322851-invoices",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payment-links",
+      "provider": "Contra",
+      "claim": "Payment links definition and behavior",
+      "value": "Shareable checkout link that creates an invoice when paid; one-time or subscription options",
+      "quote": "A payment link is a shareable checkout link that lets clients complete a payment without creating a project or a one off invoice. | With each payment link an invoice is generated upon payment. | One-time payment links | Subscription payment links",
+      "source_url": "https://help.contra.com/en/articles/13655628-payment-links",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-payment-link-subscription-cancel",
+      "provider": "Contra",
+      "claim": "Failed subscription payment cancellation",
+      "value": "A subscription with no retried payment for 30 days is automatically cancelled",
+      "quote": "If a subscription remains without a retried payment for 30 days, we will automatically cancel the subscription.",
+      "source_url": "https://help.contra.com/en/articles/13655628-payment-links",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-guest-checkout",
+      "provider": "Contra",
+      "claim": "Guest checkout",
+      "value": "Every payment on Contra supports guest checkout; clients never need to log in or sign up to pay",
+      "quote": "Every payment on Contra supports guest checkout. Clients never need to log in or sign up to pay you.",
+      "source_url": "https://contra.com/features/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-payment-methods",
+      "provider": "Contra",
+      "claim": "Client and payout payment methods",
+      "value": "Clients pay by credit card, US bank account (ACH) or EU bank account (SEPA); creatives payout by local bank transfer, debit card, crypto, PayPal, Payoneer",
+      "quote": "Clients can pay with → Credit card, US bank account (ACH), or EU bank account (SEPA) | Creatives can payout with → Local bank transfer, Debit card, Crypto, PayPal, Payoneer.",
+      "source_url": "https://contra.com/features/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-mor",
+      "provider": "Contra",
+      "claim": "Merchant of Record",
+      "value": "Contra handles tax collection and filing as Merchant of Record",
+      "quote": "Contra handles all things taxes so you can keep building your business. As the Merchant of Record, we take care of collecting and filing taxes for you.",
+      "source_url": "https://contra.com/features/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-contracts-builtin",
+      "provider": "Contra",
+      "claim": "Contracts with built-in payments",
+      "value": "Create professional contracts with milestones, retainers or one-time payments and generate compliant agreements",
+      "quote": "Create professional contracts and get paid automatically. Choose milestones, retainers, or one-time payments and generate compliant agreements in seconds.",
+      "source_url": "https://contra.com/features/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-sell-digital",
+      "provider": "Contra",
+      "claim": "Sell digital products from profile or checkout link",
+      "value": "Create and sell digital products from your profile or share your checkout link anywhere",
+      "quote": "Create and sell digital products from your profile or share your checkout link anywhere.",
+      "source_url": "https://contra.com/features/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-products-commission",
+      "provider": "Contra",
+      "claim": "Commission on digital product sales",
+      "value": "Contra does not charge a commission on digital product sales; only payment processing fees apply",
+      "quote": "Does Contra take a commission on digital product sales? | No. Contra does not charge a commission on digital product sales. You keep more of what you earn, with only low payment processing fees applied.",
+      "source_url": "https://contra.com/features/products",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-products-no-storefront",
+      "provider": "Contra",
+      "claim": "No storefront required",
+      "value": "No storefront required; sell from profile or shared product links",
+      "quote": "Do I need a storefront to sell products on Contra? | No storefront is required. You can sell digital products directly from your Contra profile or by sharing product links anywhere online.",
+      "source_url": "https://contra.com/features/products",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-pro-features",
+      "provider": "Contra",
+      "claim": "What Contra Pro adds (FAQ wording)",
+      "value": "Free covers profile, payments, proposals and commission-free payments; Pro adds portfolio customizations, branding tools and advanced analytics",
+      "quote": "Contractors can create a profile, set up payments, send proposals, receive commission-free payments, find work, and more for free. To access premium features like portfolio customizations, branding tools, and advanced analytics, upgrade to Contra Pro for $29/month.",
+      "source_url": "https://contra.com/features/sign-contracts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-pro-price-faq",
+      "provider": "Contra",
+      "claim": "Contra Pro price in FAQ",
+      "value": "Contra Pro $29/month",
+      "quote": "upgrade to Contra Pro for $29/month.",
+      "source_url": "https://contra.com/features/sign-contracts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-first-contractor-free",
+      "provider": "Contra",
+      "claim": "Client-side contract fee: first contractor free, then $19",
+      "value": "First contractor free indefinitely; from the second contractor onward $19 per contract for one-time services or $19 per month per contractor for ongoing projects",
+      "quote": "Work with your first contractor for free indefinitely, regardless of the number of projects. From the second contractor onward, pay $19 per contract for one-time services or $19 per month per contractor for ongoing projects.",
+      "source_url": "https://contra.com/features/sign-contracts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-client-fee-29",
+      "provider": "Contra",
+      "claim": "Client-side contract fee listed as $29",
+      "value": "Companies and individuals hiring pay a $29 contract fee, $29 per contract for a one-time project, or $29 per month per contractor for ongoing projects",
+      "quote": "Companies, teams, and individuals looking to hire can browse contractors and post jobs for free. To start a project, we currently charge a $29 contract fee, $29 per contract for a one-time project, or $29 per month per contractor for ongoing projects.",
+      "source_url": "https://contra.com/features/sign-contracts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-discover-search",
+      "provider": "Contra",
+      "claim": "Discover search",
+      "value": "Browse contractors in Discover and search by skill, location and more",
+      "quote": "Browse contractors on Contra in Discover here. You can search by skill, location, and more.",
+      "source_url": "https://contra.com/features/discover",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-jobs-post",
+      "provider": "Contra",
+      "claim": "Posting public and private jobs",
+      "value": "Post a public job to the job feed or a private job to contractors you already know",
+      "quote": "Post a public job to our job feed to get applications from vetted contractors who have the skills you're looking for. | Post a private job to send to contractors you already know to see if they want to apply.",
+      "source_url": "https://contra.com/features/discover",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-expert-network",
+      "provider": "Contra",
+      "claim": "Expert Network curated lists",
+      "value": "Curated lists of verified experts in platforms such as Framer, Relume, Spline and Rive",
+      "quote": "Use curated lists to hire top experts | Hire verified experts in top platforms like Framer, Relume, Spline, Rive and more using Contra's Expert Network lists.",
+      "source_url": "https://contra.com/features/discover",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-getdiscovered-portfolio",
+      "provider": "Contra",
+      "claim": "How Contra helps freelancers get discovered",
+      "value": "Launch your profile or portfolio showing work and services to get featured in Discover, where clients browse for freelancers",
+      "quote": "Launch your profile (or portfolio) showing off your work and services to get featured in Discover, where our clients browse for the right freelancers for their job.",
+      "source_url": "https://contra.com/features/get-discovered",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-portfolio-ai",
+      "provider": "Contra",
+      "claim": "Customizable portfolio with AI-powered tools",
+      "value": "Customizable portfolio that can be launched in minutes with Contra's AI-powered tools built for freelancers",
+      "quote": "Stand out from the crowd by launching a customizable portfolio (which you can launch in minutes with Contra's AI-powered tools built for freelancers).",
+      "source_url": "https://contra.com/features/get-discovered",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-recommendations",
+      "provider": "Contra",
+      "claim": "Client recommendations",
+      "value": "Request recommendations from past clients to boost credibility",
+      "quote": "Request recommendations from past Clients to boost your credibility.",
+      "source_url": "https://contra.com/features/get-discovered",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c-feat-find-jobs-pro",
+      "provider": "Contra",
+      "claim": "Job feed access requires Contra Pro",
+      "value": "Unlock access to all jobs when you upgrade to Contra Pro",
+      "quote": "Discover and apply to flexible opportunities for highly skilled independent creatives on Contra. Unlock access to all jobs when you upgrade to Contra Pro.",
+      "source_url": "https://contra.com/features/find-freelance-jobs",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

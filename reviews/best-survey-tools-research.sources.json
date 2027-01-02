@@ -1,0 +1,757 @@
+{
+  "page": "store/site/reviews/best-survey-tools-research.html",
+  "slug": "best-survey-tools-research",
+  "title": "Best Survey Tools for Customer Research: 5 Tools Compared on Logic, Analysis and Pricing",
+  "primary_keyword": "best survey tools for customer research",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Source-verified comparison of survey tools for customer research (Typeform, Tally, SurveyMonkey, Qualtrics and Google Forms), based only on the vendors' official pricing, product and help pages checked on 2026-12-31. Prices are the standard displayed US-dollar amounts on each vendor's pricing page on the checked date; taxes, regional pricing and promotions are excluded unless the page itself displayed them. Prices shown behind monthly/yearly billing toggles (Typeform monthly view, Tally monthly/yearly view, SurveyMonkey individual plans view) were read from the pages rendered in headless Chrome with the relevant toggle selected. Pros, cons and verdicts are Fieldnote editorial assessment based on the cited facts. The reviewer did not create accounts, send test surveys or test the tools hands-on. No star ratings, customer reviews, testimonials or independent user counts are used; vendor panel claims (SurveyMonkey 335M+ people in 130+ countries and 200+ targeting options; Qualtrics 200+ global markets) are attributed to the vendor.",
+  "checked_date_note": "All pricing, response limit, question type, logic, analysis and panel claims were checked against the official pages listed in sources on 2026-12-31 (America/Los_Angeles). Pages were fetched with curl and rendered in headless Chrome for pages whose prices change with billing toggles or client-side rendering (Typeform pricing, Tally pricing, SurveyMonkey pricing and individual plans, Google Workspace pricing). Prices, limits and features change frequently; re-verify before publishing or purchasing.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate programs are connected). If you buy through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with any of the survey tools compared here, and our assessment is based on the official pricing and feature pages cited on this page, checked December 31, 2026.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:typeform:https://www.typeform.com/}}",
+      "program": "typeform",
+      "program_name": "Typeform",
+      "destination": "https://www.typeform.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Typeform)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:tally:https://tally.so/}}",
+      "program": "tally",
+      "program_name": "Tally",
+      "destination": "https://tally.so/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Tally)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:surveymonkey:https://www.surveymonkey.com/}}",
+      "program": "surveymonkey",
+      "program_name": "SurveyMonkey",
+      "destination": "https://www.surveymonkey.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit SurveyMonkey)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:qualtrics:https://www.qualtrics.com/}}",
+      "program": "qualtrics",
+      "program_name": "Qualtrics",
+      "destination": "https://www.qualtrics.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Qualtrics)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:google-forms:https://workspace.google.com/products/forms/}}",
+      "program": "google-forms",
+      "program_name": "Google Forms",
+      "destination": "https://workspace.google.com/products/forms/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Google Forms)"
+      ]
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pages in the Sources checked list are plain citation links with rel='nofollow noopener' and are not affiliate links. No discount codes or coupons are included.",
+  "claims": [
+    {
+      "id": "typeform-free-plan",
+      "provider": "Typeform",
+      "claim": "Free plan features and response limit",
+      "value": "Unlimited forms; 10 responses per month across all forms combined; templates with own images and colors; logic including branching, scores and calculations; custom endings; embedding; response exports; basic reports; integrations; API access; Typeform AI",
+      "quote": "It includes unlimited forms, 10 responses per month across all your forms combined, templates with your own images and colors, logic (including branching, scores, and calculations), custom endings, embedding, response exports, basic reports, integrations, API access, and Typeform AI for building forms.",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-basic-price",
+      "provider": "Typeform",
+      "claim": "Basic plan price",
+      "value": "$39 USD/month billed monthly; $28 USD/month billed yearly ($468 total per year)",
+      "quote": "Basic ... 39 USD / mo 468 USD total / yr 28 USD / mo Save 132 USD / yr",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-basic-limits",
+      "provider": "Typeform",
+      "claim": "Basic plan users and response limits",
+      "value": "1 seat; 100 responses/month included; maximum monthly response limit 750",
+      "quote": "Includes: 100 responses/mo included 1 user ... Seats 1 ... Monthly response base 100 ... Maximum monthly response limit 750",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-basic-features",
+      "provider": "Typeform",
+      "claim": "Basic plan features",
+      "value": "Unlimited typeforms, unlimited questions per form, AI-powered form creation, conditional logic, webhooks & integrations",
+      "quote": "Unlimited typeforms AI-powered form creation Conditional logic Webhooks & integrations ... Questions per form Unlimited",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-plus-price",
+      "provider": "Typeform",
+      "claim": "Plus plan price",
+      "value": "$79 USD/month billed monthly; $56 USD/month billed yearly ($948 total per year)",
+      "quote": "Plus ... 79 USD / mo 948 USD total / yr 56 USD / mo Save 276 USD / yr",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-plus-limits",
+      "provider": "Typeform",
+      "claim": "Plus plan users and response limits",
+      "value": "3 seats; 1,000 responses/month included; maximum monthly response limit 2,500",
+      "quote": "Includes: 1,000 responses/mo included 3 users ... Seats 3 ... Monthly response base 1,000 ... Maximum monthly response limit 2,500",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-plus-features",
+      "provider": "Typeform",
+      "claim": "Plus plan branding and domain features",
+      "value": "Remove Typeform branding; custom subdomain",
+      "quote": "Everything in Basic Remove Typeform branding Custom subdomain",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-business-price",
+      "provider": "Typeform",
+      "claim": "Business plan price",
+      "value": "$129 USD/month billed monthly; $91 USD/month billed yearly ($1,548 total per year)",
+      "quote": "Business ... 129 USD / mo 1,548 USD total / yr 91 USD / mo Save 456 USD / yr",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-business-limits",
+      "provider": "Typeform",
+      "claim": "Business plan users and response limits",
+      "value": "5 seats; 10,000 responses/month included; maximum monthly response limit 50,000",
+      "quote": "Includes: 10,000 responses/mo included 5 users ... Seats 5 ... Monthly response base 10,000 ... Maximum monthly response limit 50,000",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-business-features",
+      "provider": "Typeform",
+      "claim": "Business plan analysis and support features",
+      "value": "Drop-off rates; conversion tracking; priority support and live chat",
+      "quote": "Everything in Plus Drop-off rates Conversion tracking Priority support and live chat",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-growth-price",
+      "provider": "Typeform",
+      "claim": "Growth Flow plan price",
+      "value": "$379 USD/month billed monthly; $266 USD/month billed yearly ($4,548 total per year)",
+      "quote": "Growth Flow ... 379 USD / mo 4,548 USD total / yr 266 USD / mo Save 1356 USD / yr",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-growth-features",
+      "provider": "Typeform",
+      "claim": "Growth Flow plan features",
+      "value": "10,000 responses/month included; 5 users; 1,500 enriched responses/month; Smart Insights; Contacts & Automations add-on included for free; multi-language forms; Salesforce integration; email and text (SMS) follow-ups",
+      "quote": "Includes: 10,000 responses/mo included 5 users Features you'll love: Enrich 1,500 responses /mo Smart Insights Contacts & Automations add-on included for free Multi-language forms Salesforce integration Email and text (SMS) follow-ups",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-enterprise",
+      "provider": "Typeform",
+      "claim": "Enterprise plan terms",
+      "value": "Contact sales; 6+ users, SSO, dedicated support; custom responses and seats; SSO, HIPAA, GDPR compliance and US or EU data center",
+      "quote": "Enterprise 6+ users, SSO, dedicated support Contact sales ... Custom responses & seats ... SSO, HIPAA, GDPR compliance, and your choice of US or EU data center.",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-annual-saving",
+      "provider": "Typeform",
+      "claim": "Yearly billing discount",
+      "value": "Save up to 30% with annual billing",
+      "quote": "Do you offer discounts if I pay yearly instead of monthly? Yes, you can save up to 30% with annual billing.",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-question-types",
+      "provider": "Typeform",
+      "claim": "Available question types",
+      "value": "Contact Info, Email, Phone Number, Address, Website; Multiple Choice, Dropdown, Picture Choice, Yes/No, Legal, Checkbox; NPS, Opinion Scale, Rating, Ranking, Matrix, Slider; Long Text, Short Text, Video and Audio, Clarify with AI, FAQ with AI; Payment, Number, File Upload, Google Drive, Date, Scheduler, Signature",
+      "quote": "You build your form out of questions. Here are all the different question types that you can use to create your form. ... Multiple Choice ... Dropdown ... Picture Choice ... Yes/No ... Legal ... Checkbox ... NPS ... Opinion Scale ... Rating ... Ranking ... Matrix ... Slider ... Long Text ... Short Text ... Video and Audio ... Clarify with AI ... FAQ with AI ... Payment ... Number ... File Upload ... Google Drive ... Date ... Scheduler ... Signature",
+      "source_url": "https://help.typeform.com/hc/en-us/articles/360051789692-Question-types",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-logic-features",
+      "provider": "Typeform",
+      "claim": "Logic and scoring features",
+      "value": "Conditional logic; branching; multiple endings per form; recall information; scores and calculations; outcome quiz; hidden fields; custom variables; close forms on submit; file uploads; reCAPTCHA; signature question; accept payments",
+      "quote": "Multiple endings per form Add logic to your forms Recall information Add scores and calculations to your forms Create an outcome quiz Add custom variables ... Signature Question ... Accept payments",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-analysis-features",
+      "provider": "Typeform",
+      "claim": "Reporting and analysis features",
+      "value": "Download responses; view form performance metrics; visualize performance over time; question drop-off analysis; Smart Insights; conversion tracking; drop-off rates",
+      "quote": "Download responses View form performance metrics Visualize performance over time Question Drop-off Analysis Receive performance optimization tips Smart Insights ... Drop-off rates Conversion tracking",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "typeform-research-flow",
+      "provider": "Typeform",
+      "claim": "Research Flow panel and research features",
+      "value": "Built-in panel access to recruit and screen participants; moderated and unmoderated video research; automatic transcription and tagging; AI-powered analysis and insight generation; highlight reels and shareable reports; contact sales",
+      "quote": "Recruit and screen participants with built-in panel access ... Moderated and unmoderated video research ... Automatic transcription and tagging ... AI-powered analysis and insight generation ... Highlight reels and shareable reports ... Contact sales",
+      "source_url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-free-plan",
+      "provider": "Tally",
+      "claim": "Free plan pricing and features",
+      "value": "Unlimited forms and unlimited submissions completely free within fair usage guidelines; collect payments, signatures, file uploads, custom Thank You page, self email notifications, redirect on completion, conditional logic & calculations, prevent duplicate submissions, password protect forms, close forms on limit or date, answer piping, 45+ languages & RTL support, Google Sheets/Notion/Airtable/Zapier/Make integrations, webhooks",
+      "quote": "Tally gives you unlimited forms and submissions, completely free, as long as you stay within our fair usage guidelines. Unlimited forms Unlimited submissions Collect payments Collect signatures Collect file uploads Custom `Thank You` page Self email notifications Redirect on completion Conditional logic & calculations Prevent duplicate submissions Password protect forms Close forms on limit or date Answer piping 45+ languages & RTL support Google Sheets integration Notion integration Airtable integration Zapier integration Make integration Webhooks",
+      "source_url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-free-faq",
+      "provider": "Tally",
+      "claim": "Free plan FAQ",
+      "value": "Unlimited forms and submissions for free within fair use guidelines; conditional logic, signatures, calculations, integrations included for free without limits",
+      "quote": "Yes! Born out of frustration with expensive form builders, Tally offers unlimited forms and submissions for free within our fair use guidelines. Advanced features like conditional logic, signatures, calculations, integrations, and many more — all for free and without limits.",
+      "source_url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-survey-question-types",
+      "provider": "Tally",
+      "claim": "Survey and quiz question types",
+      "value": "Ratings, NPS, matrix and ranking questions; conditional logic; calculations to score answers",
+      "quote": "Yes, for free and with unlimited responses. Build surveys with ratings, NPS, matrix and ranking questions, and follow up with conditional logic. For quizzes, use calculations to score answers, show a score or a personality result at the end, and email results to respondents",
+      "source_url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-input-types",
+      "provider": "Tally",
+      "claim": "Input types and free file upload limit",
+      "value": "Contact info, payments, signatures, rate & rank, file uploads (10MB), date & time; Pro removes the 10 MB per file limit",
+      "quote": "Rate & rank Capture opinions using visually simple ratings, scales, and rankings. ... File uploads (10MB) Collect images, PDFs, video and audio files. ... Unlimited uploads. Remove the 10 MB per file size limit when using the File Upload block.",
+      "source_url": "https://tally.so/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-features-logic",
+      "provider": "Tally",
+      "claim": "Free logic and form features",
+      "value": "Conditional logic; calculator and formulas; hidden fields; answer piping; pre-populate fields; randomize answers; reCAPTCHA; close forms on date/limit; prevent duplicate submissions; password protect; 50+ languages; 100 templates; embed and popup",
+      "quote": "Conditional logic Build dynamic forms that adapt based on inputs or external data. Calculator and formulas Use variables to create dynamic content and calculate formulas. Hidden fields ... Answer piping ... Pre-populate fields ... Randomize answers ... reCAPTCHA ... Close forms On a scheduled date, set a response limit or custom close message. Prevent duplicate submissions ... Password protect forms ... 50+ languages ... choose from 100 templates ... Embed ... Popup",
+      "source_url": "https://tally.so/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-pro-price",
+      "provider": "Tally",
+      "claim": "Pro plan price",
+      "value": "$29 per month billed monthly; $24 per month billed yearly (2 months off)",
+      "quote": "Pay monthly ... Pro $29 per month ... Pay yearly 2 months off ... Pro $24 per month",
+      "source_url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-pro-features",
+      "provider": "Tally",
+      "claim": "Pro plan features",
+      "value": "Remove Tally branding; custom domains; invite unlimited team members; partial submissions; advanced customization; custom CSS; email notifications; custom email domains; customize link preview; workspaces & folders; unlimited uploads; form visit analytics; drop-off analytics; multilingual forms; version history 30 days; Google Analytics and Meta Pixel integrations",
+      "quote": "Remove Tally branding ... Custom domains ... Collaboration. Invite unlimited team members to shared workspaces. Partial submissions ... Advanced customization ... Custom CSS ... Email notifications ... Custom email domains ... Customize link preview ... Workspaces & folders ... Unlimited uploads. Remove the 10 MB per file size limit when using the File Upload block. Form visit analytics. Extended historical data for key metrics, such as visits, visit duration, and traffic sources. Drop-off analytics ... Multilingual forms ... Version history. Restore your form to a previous version up to 30 days ago. Premium integrations. Analyze traffic sources with Google Analytics and optimize ad campaigns with Meta Pixel.",
+      "source_url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-business-price",
+      "provider": "Tally",
+      "claim": "Business plan price",
+      "value": "$89 per month billed monthly; $74 per month billed yearly",
+      "quote": "Pay monthly ... Business $89 per month ... Pay yearly 2 months off ... Business $74 per month",
+      "source_url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-business-features",
+      "provider": "Tally",
+      "claim": "Business plan features",
+      "value": "Everything in Pro; control data retention (automatically delete submissions after a set period); verify respondents' emails; version history 90 days",
+      "quote": "Everything in Pro. Plus the following features tailored for organizations with advanced needs. Control data retention. Automatically delete form submissions after a set period to comply with privacy frameworks. Verify emails. Confirm respondents' email addresses ... Version history. Restore your form to a previous version up to 90 days ago.",
+      "source_url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tally-no-panel",
+      "provider": "Tally",
+      "claim": "Respondent panel availability",
+      "value": "No built-in respondent panel listed on the pricing or features pages; forms are shared by embed, popup, link and integrations",
+      "quote": "Embed Seamlessly embed your forms into your website or Notion. Popup Create an eye-catching popup ...",
+      "source_url": "https://tally.so/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-basic",
+      "provider": "SurveyMonkey",
+      "claim": "Basic (free) individual plan",
+      "value": "Free; 1 user; unlimited surveys; 10 questions per survey; limited responses per survey; some question types; Build with AI; publish via web link; share to social media; add to websites; Zapier integration",
+      "quote": "Basic For simple surveys, forms, and quizzes. Free Sign up 1 user Unlimited surveys 10 questions per survey Limited responses per survey** Included in Basic Some question types Build with AI Publish via web link Share to social media Add to websites Zapier integration",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-standard",
+      "provider": "SurveyMonkey",
+      "claim": "Standard individual plan price and features",
+      "value": "$149 per month billed monthly; 1 user; unlimited surveys; unlimited questions; 1,000 responses per month; more question types; custom design; skip logic; email invitations; data exports; 200+ integrations",
+      "quote": "Standard Monthly More features and flexibility with monthly payments. $149 / month Billed monthly Sign up 1 user Unlimited surveys Unlimited questions 1,000 responses per month * Everything in Basic More question types Custom design Skip logic Email invitations Data exports 200+ integrations",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-advantage",
+      "provider": "SurveyMonkey",
+      "claim": "Advantage Annual individual plan price and features",
+      "value": "$39 per month, $468 billed annually; 1 user; unlimited surveys; unlimited questions; 15,000 responses per year; premium themes; more logic features; accept payments; statistical significance; multi-survey analysis; programs for always-on insights; analyze with AI; thematic analysis",
+      "quote": "Advantage Annual Get actionable insights with robust tools. $39 / month $468 billed annually Sign up 1 user Unlimited surveys Unlimited questions 15,000 responses per year * Everything in Standard Premium themes More logic features Accept payments Statistical significance Multi-survey analysis Programs for always-on insights Analyze with AI Thematic Analysis",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-premier",
+      "provider": "SurveyMonkey",
+      "claim": "Premier Annual individual plan price and features",
+      "value": "$139 per month, $1,668 billed annually; 1 user; unlimited surveys; unlimited questions; 40,000 responses per year; white label branding; survey completion redirect; advanced logic; block randomization; multilingual surveys; crosstabs; phone support",
+      "quote": "Premier Annual Unlock deeper, richer data analysis. $139 / month $1,668 billed annually Sign up 1 user Unlimited surveys Unlimited questions 40,000 responses per year * Everything in Advantage White label branding Survey completion redirect Advanced logic Block randomization Multilingual surveys Crosstabs Phone support",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-team-plans",
+      "provider": "SurveyMonkey",
+      "claim": "Team plan prices on the team pricing page",
+      "value": "Team Advantage $30 per user per month starting at 3 users billed annually; Team Premier $92 per user per month starting at 3 users billed annually",
+      "quote": "Team Advantage ... $30/ user / month Starting at 3 users, billed annually ... Team Premier ... $92/ user / month Starting at 3 users, billed annually",
+      "source_url": "https://www.surveymonkey.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-team-plans-individual-view",
+      "provider": "SurveyMonkey",
+      "claim": "Team plan prices displayed on the individual plans view",
+      "value": "Team Advantage $27 per user per month including 3 users billed annually; Team Premier $50 per user per month including 3 users billed annually",
+      "quote": "Team Advantage ... Monthly Annually (Save 46%) $27/ user / month Includes 3 users, billed annually ... Team Premier ... $50/ user / month Includes 3 users, billed annually",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-overage",
+      "provider": "SurveyMonkey",
+      "claim": "Additional response charge and Audience note",
+      "value": "$0.15 per additional response; SurveyMonkey Audience responses sold separately",
+      "quote": "*$0.15 per additional response. SurveyMonkey Audience responses sold separately",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-response-faq",
+      "provider": "SurveyMonkey",
+      "claim": "How response limits work",
+      "value": "Basic lets you view a limited number of responses per survey; the exact limit is visible when you sign up or log in; paid plans count response limits across all surveys and users; $0.15 per additional response",
+      "quote": "Basic lets you view a limited number of responses per survey, even if you collect more. Your response limit is visible when you sign up or log in to a Basic account. On paid plans, response limits are counted across all surveys and users. If you exceed your response limit on a paid plan, you'll be charged $0.15 for each additional response.",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-question-types",
+      "provider": "SurveyMonkey",
+      "claim": "Available question types",
+      "value": "Multiple choice, checkboxes, dropdown, matrix of dropdown menus, image choice, star rating, slider, ranking, matrix/rating scale and more",
+      "quote": "Multiple choice ... Checkboxes ... Dropdown ... Matrix of dropdown menus ... Image choice ... Star rating ... Slider ... Ranking ... Matrix/Rating Scale",
+      "source_url": "https://help.surveymonkey.com/en/surveymonkey/create/question-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-logic",
+      "provider": "SurveyMonkey",
+      "claim": "Logic features",
+      "value": "Page skip logic, question skip logic, disqualification logic, advanced branching with multiple conditions, same-page logic, randomization of pages/questions/blocks, carry forward responses, quotas, custom variables, question and answer piping and advanced piping",
+      "quote": "Skip logic options: - Page skip logic ... - Question skip logic ... - Disqualification logic ... Advanced branching Apply logic based on multiple conditions ... Same-page logic ... Randomization ... Page randomization - Question randomization - Block randomization Carry forward responses ... Quotas ... Custom variables ... Question and answer piping ... Advanced piping",
+      "source_url": "https://help.surveymonkey.com/en/surveymonkey/create/logic-options/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-audience-pricing",
+      "provider": "SurveyMonkey",
+      "claim": "SurveyMonkey Audience starting price",
+      "value": "Free account; feedback starting at $1 USD per response",
+      "quote": "Create a free account and get fast feedback starting at $1 USD per response.",
+      "source_url": "https://www.surveymonkey.com/product/features/audience-panel/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-audience-panel",
+      "provider": "SurveyMonkey",
+      "claim": "SurveyMonkey Audience panel size and targeting (vendor claim)",
+      "value": "SurveyMonkey describes an audience of more than 335M+ people in over 130 countries, over 200 targeting options, census balancing and custom screening questions",
+      "quote": "Quickly tap into feedback from an audience of more than 335M+ people in over 130 countries, with over 200 targeting options: Fine-tune targeting with census balancing and custom screening questions for more niche insights",
+      "source_url": "https://www.surveymonkey.com/product/features/audience-panel/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-audience-project-features",
+      "provider": "SurveyMonkey",
+      "claim": "Features included in Audience projects",
+      "value": "Unlimited surveys, 50 questions per survey, unlimited responses, data exports (CSV, PDF, PPT, XLS), skip logic, question and answer piping, file upload, A/B test text and images, hide SurveyMonkey footer, multilingual surveys",
+      "quote": "Unlimited number of surveys 50 questions per survey Unlimited responses ... Data exports (CSV, PDF, PPT, XLS) ... Skip logic Question & answer piping File upload A/B test text and images Hide SurveyMonkey footer Multilingual surveys",
+      "source_url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-analysis-crosstabs",
+      "provider": "SurveyMonkey",
+      "claim": "Crosstab reports",
+      "value": "Crosstab reports compare multiple questions and answer choices in a data table; listed as a paid feature",
+      "quote": "Crosstab reports let you compare multiple questions and answer choices in a data table. A crosstab displays how many times an answer choice was selected, the percentage of responses, and the total number of responses per answer choice. ... Crosstabs Paid feature",
+      "source_url": "https://help.surveymonkey.com/en/surveymonkey/analyze/crosstabs/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-analysis-filters",
+      "provider": "SurveyMonkey",
+      "claim": "Filtering survey results",
+      "value": "Filter rules break down survey results and focus on specific parts of the data",
+      "quote": "Filter rules allow you to break down your survey results and focus on specific parts of your data. For example, you can filter by question and answer to view respondents who answered a question a certain way.",
+      "source_url": "https://help.surveymonkey.com/en/surveymonkey/analyze/filter-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "surveymonkey-analysis-multi",
+      "provider": "SurveyMonkey",
+      "claim": "Multi-survey analysis",
+      "value": "Analyze multiple surveys in one place and track results over time; available on Advantage Annual plans and higher",
+      "quote": "Analyze multiple surveys in one place and track results from one or more surveys over time. ... Paid Feature: Multi-survey analysis is available on Advantage Annual plans and higher.",
+      "source_url": "https://help.surveymonkey.com/en/surveymonkey/analyze/multi-survey-analysis/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "qualtrics-pricing-model",
+      "provider": "Qualtrics",
+      "claim": "Pricing model and quote requirement",
+      "value": "Request Pricing for products; pay for planned usage; AI and technology included for an unlimited number of users; pricing based on forecastable metrics",
+      "quote": "One category-defining platform for experience management—powered by leading AI and packaged to suit your program's needs. ... Request Pricing ... You get the best XM software, for everyone. Within every product, our leading AI and technology is included—for an unlimited number of users. You only pay for what you plan to use. Our competitive pricing is based on metrics you know and can forecast and account for accurately.",
+      "source_url": "https://www.qualtrics.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "qualtrics-interaction-metric",
+      "provider": "Qualtrics",
+      "claim": "Pricing metric definition",
+      "value": "Pricing metric is Interactions; an interaction is defined as a data record collected or/and processed by Qualtrics to deliver XM insights and drive optimal actions",
+      "quote": "An interaction is defined as a data record collected or/and processed by Qualtrics to deliver XM insights and drive optimal actions. There are different interaction types consumed under different products.",
+      "source_url": "https://www.qualtrics.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "qualtrics-survey-features",
+      "provider": "Qualtrics",
+      "claim": "Survey platform builder, logic and distribution",
+      "value": "Drag-and-drop builder; pre-built templates; advanced logic, branching and integrations with Marketo and Zendesk; distribution via survey link, CRM integrations, email, social, website, QR code, SMS and offline surveys",
+      "quote": "Drag-and-drop simplicity for even the most advanced surveys Build sophisticated surveys with ease using our drag-and-drop interface and pre-built templates. Advanced logic, branching, and seamless integrations with tools like Marketo and Zendesk make gathering insights easy – from web to mobile, apps to chatbots. ... From a simple survey link you can paste anywhere, to advanced integrations with your CRM, to email, social, website, QR code, SMS and offline surveys, we'll help you reach your target respondents, no matter where they are.",
+      "source_url": "https://www.qualtrics.com/survey-platform/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "qualtrics-analysis",
+      "provider": "Qualtrics",
+      "claim": "Analytics and AI analysis features",
+      "value": "Best-in-class analytics powered by AI; AI analytics automate complex statistical analyses; natural language search across research; Conjoint and MaxDiff run automatically; AI agents design studies",
+      "quote": "Uplevel every part of your research practice with best-in-class analytics powered by AI. ... AI analytics automate complex statistical analyses and surface strategic patterns Natural language search finds relevant insights across all your research—past and present ... Advanced techniques like Conjoint and MaxDiff run automatically. ... AI agents design studies automatically.",
+      "source_url": "https://www.qualtrics.com/research-services/online-sample/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "qualtrics-panels",
+      "provider": "Qualtrics",
+      "claim": "Panel and recruitment options",
+      "value": "Access 200+ global markets through traditional panels or synthetic respondents; build and manage your own customer research panels with recruitment workflows, panelist management, rewards and engagement tracking; synthetic respondents for early-stage testing with human panel validation recommended for high-stakes decisions",
+      "quote": "Access 200+ global markets through traditional panels or research-grade synthetic respondents trained on millions of rows of anonymized and validated survey responses ... build and manage your own customer research panels directly in the platform. We handle recruitment workflows, panelist management, rewards, and engagement tracking ... For high-stakes decisions, we recommend combining synthetic testing with human panel validation",
+      "source_url": "https://www.qualtrics.com/research-services/online-sample/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "qualtrics-no-free-tier",
+      "provider": "Qualtrics",
+      "claim": "Free tier availability on pricing page",
+      "value": "No free tier is listed on the pricing page checked; product cards use Request Pricing",
+      "quote": "Request Pricing ... Request pricing",
+      "source_url": "https://www.qualtrics.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-forms-product",
+      "provider": "Google Forms",
+      "claim": "Product capabilities and sharing",
+      "value": "Create forms and surveys; multiple question types with drag-and-drop; share via email, social media or embed on a website; automated charts in real time; export raw data into Google Sheets; custom flows and quizzes; premade templates",
+      "quote": "Select from multiple question types, organize them with a drag-and-drop interface, quickly customize each to fit your needs, and then easily share your form via email, social media, or embed it on a website. ... View automated charts based on respondents' answers in real-time. ... Export the raw data into Google Sheets for deeper analysis. ... Create custom flows and quizzes ... Choose from premade templates",
+      "source_url": "https://www.google.com/forms/about/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-forms-question-types",
+      "provider": "Google Forms",
+      "claim": "Question types",
+      "value": "Short answer, Paragraph, Multiple choice, Checkboxes, Dropdown, File upload, Linear scale, Rating, Multiple choice grid, Checkbox grid, Date, Time",
+      "quote": "Types of questions Short answer ... Paragraph ... Multiple choice ... Checkboxes ... Dropdown ... File upload ... Linear scale ... Rating ... Multiple choice grid ... Checkbox grid ... Date ... Time",
+      "source_url": "https://support.google.com/docs/answer/7322334?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-forms-branching",
+      "provider": "Google Forms",
+      "claim": "Section branching",
+      "value": "Based on a responder's answers, you can send them to a certain section of the form for multiple choice, checkboxes and dropdown questions",
+      "quote": "Based on a responder's answers, you can send them to a certain section of the form. Learn how to show questions based on answers.",
+      "source_url": "https://support.google.com/docs/answer/7322334?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-forms-file-upload",
+      "provider": "Google Forms",
+      "claim": "File upload requirements and storage",
+      "value": "Respondents must sign in to a Google Account; uploaded files are stored in a new folder on Google Drive; owner can specify file types, maximum number of files and maximum file size",
+      "quote": "To answer this question, responders need to sign in to a Google Account. For the form owner, uploaded files are stored in a new folder on Google Drive. ... Specify which file types responders can upload. Set up the maximum number of files responders can upload. Choose the maximum file size responders can upload.",
+      "source_url": "https://support.google.com/docs/answer/7322334?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-forms-help",
+      "provider": "Google Forms",
+      "claim": "Creating surveys and analyzing responses",
+      "value": "Create online surveys, quizzes and forms, send them to others and analyze responses in real time",
+      "quote": "You can use Google Forms to create online surveys, quizzes, and forms, send them to others to fill out and then analyze their responses in real time.",
+      "source_url": "https://support.google.com/docs/answer/6281888?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-workspace-pricing",
+      "provider": "Google Workspace",
+      "claim": "Workspace plan prices on the annual billing view",
+      "value": "Starter $7, Standard $14, Plus $22 per user per month on the annual billing view; 50% off for 3 months promotion displayed for new customers; annual billing saves 16% with a 1-year commitment; all plans billed monthly",
+      "quote": "Annual (Save 16% with 1 year commitment) Starter 50% off for 3 months ... $3.50 $7** / user per month ... Standard 50% off for 3 months ... $7 $14** / user per month ... Plus 50% off for 3 months ... $11 $22** / user per month ... All plans billed monthly All prices $USD ... Get up to 50% off your first 3 months of Google Workspace.",
+      "source_url": "https://workspace.google.com/pricing.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-forms-no-panel-or-cap",
+      "provider": "Google Forms",
+      "claim": "Respondent panel and response cap disclosure",
+      "value": "No built-in respondent panel or fixed per-form response cap is listed on the Google Forms product page; sharing is via email, social media or website embed",
+      "quote": "share your form via email, social media, or embed it on a website",
+      "source_url": "https://www.google.com/forms/about/",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "best-survey-tools-research.sources.json",
+      "target": "store/site/reviews/best-survey-tools-research.sources.json",
+      "context": "companion sources file linked in intro and methodology"
+    },
+    {
+      "href": "../blog/literature-review-matrix-guide.html",
+      "target": "store/site/blog/literature-review-matrix-guide.html",
+      "context": "research organization section"
+    },
+    {
+      "href": "../products/obsidian-life-os-vault.html",
+      "target": "store/site/products/obsidian-life-os-vault.html",
+      "context": "research organization section and CTA card"
+    },
+    {
+      "href": "../products/small-business-bookkeeping-starter.html",
+      "target": "store/site/products/small-business-bookkeeping-starter.html",
+      "context": "research organization section and CTA card related links"
+    },
+    {
+      "href": "../products/bundle.html",
+      "target": "store/site/products/bundle.html",
+      "context": "CTA card related links"
+    },
+    {
+      "href": "../blog/index.html",
+      "target": "store/site/blog/index.html",
+      "context": "research organization section, nav, breadcrumb and footer"
+    },
+    {
+      "href": "../index.html",
+      "target": "store/site/index.html",
+      "context": "breadcrumb, nav, research organization section and footer"
+    },
+    {
+      "href": "../free/index.html",
+      "target": "store/site/free/index.html",
+      "context": "nav and footer"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Typeform pricing",
+      "url": "https://www.typeform.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Typeform help — Question types",
+      "url": "https://help.typeform.com/hc/en-us/articles/360051789692-Question-types",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S3",
+      "name": "Tally pricing",
+      "url": "https://tally.so/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S4",
+      "name": "Tally features",
+      "url": "https://tally.so/features",
+      "checked_date": "2026-12-31",
+      "type": "official vendor features page"
+    },
+    {
+      "id": "S5",
+      "name": "SurveyMonkey pricing (team plans)",
+      "url": "https://www.surveymonkey.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S6",
+      "name": "SurveyMonkey individual plans",
+      "url": "https://www.surveymonkey.com/pricing/individual/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S7",
+      "name": "SurveyMonkey help — Question types",
+      "url": "https://help.surveymonkey.com/en/surveymonkey/create/question-types/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S8",
+      "name": "SurveyMonkey help — Logic features",
+      "url": "https://help.surveymonkey.com/en/surveymonkey/create/logic-options/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S9",
+      "name": "SurveyMonkey Audience",
+      "url": "https://www.surveymonkey.com/product/features/audience-panel/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S10",
+      "name": "SurveyMonkey help — Crosstab reports",
+      "url": "https://help.surveymonkey.com/en/surveymonkey/analyze/crosstabs/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S11",
+      "name": "SurveyMonkey help — Filtering survey results",
+      "url": "https://help.surveymonkey.com/en/surveymonkey/analyze/filter-rules/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S12",
+      "name": "SurveyMonkey help — Analyze multiple surveys together",
+      "url": "https://help.surveymonkey.com/en/surveymonkey/analyze/multi-survey-analysis/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S13",
+      "name": "Qualtrics pricing",
+      "url": "https://www.qualtrics.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S14",
+      "name": "Qualtrics survey platform",
+      "url": "https://www.qualtrics.com/survey-platform/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S15",
+      "name": "Qualtrics market and audience research",
+      "url": "https://www.qualtrics.com/research-services/online-sample/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S16",
+      "name": "Google Forms product page",
+      "url": "https://www.google.com/forms/about/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S17",
+      "name": "Google Forms help — Choose a type of question",
+      "url": "https://support.google.com/docs/answer/7322334?hl=en",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S18",
+      "name": "Google Forms help — How to use Google Forms",
+      "url": "https://support.google.com/docs/answer/6281888?hl=en",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help center"
+    },
+    {
+      "id": "S19",
+      "name": "Google Workspace pricing",
+      "url": "https://workspace.google.com/pricing.html",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    }
+  ]
+}

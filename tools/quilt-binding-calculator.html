@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quilt Binding Calculator — Free Quilting Tool | Fieldnote</title>
+<meta name="description" content="Free quilt binding calculator: enter quilt width and length, binding strip width, seam allowance and fabric width to get the perimeter, total binding length, number of WOF strips, yardage to buy and a bias binding estimate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/quilt-binding-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Quilt Binding Calculator — Free Quilting Tool | Fieldnote">
+<meta property="og:description" content="Free quilt binding calculator: enter quilt width and length, binding strip width, seam allowance and fabric width to get the perimeter, total binding length, number of WOF strips, yardage to buy and a bias binding estimate. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/quilt-binding-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quilt Binding Calculator — Free Quilting Tool | Fieldnote">
+<meta name="twitter:description" content="Free quilt binding calculator: enter quilt width and length, binding strip width, seam allowance and fabric width to get the perimeter, total binding length, number of WOF strips, yardage to buy and a bias binding estimate. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:7px 13px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-size:13px;background:#F1EDE5;padding:1px 5px;border-radius:5px;color:var(--ink)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Quilt Binding Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Quilting calculator · No sign-up</div>
+      <h1>Quilt Binding Calculator</h1>
+      <p class="lede">Work out how much binding a quilt needs: enter the quilt width and length, binding strip width, seam allowance and fabric width to see the perimeter, total binding length, how many width-of-fabric (WOF) strips to cut, yardage to buy and a bias binding estimate.</p>
+      <p class="hero-note">Binding length = quilt perimeter + a corner allowance for each of the four mitered corners + a join allowance for every diagonal seam that joins two strips. The calculator rounds the yardage up to the nearest 1/8 yard and adds a bias-binding estimate using the continuous bias method. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your quilt &amp; binding</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Quilt size</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="quilt-width">Quilt width (inches)</label>
+              <input id="quilt-width" type="number" inputmode="decimal" step="0.5" min="1" max="400" value="60" placeholder="60">
+            </div>
+            <div class="field">
+              <label for="quilt-length">Quilt length (inches)</label>
+              <input id="quilt-length" type="number" inputmode="decimal" step="0.5" min="1" max="400" value="80" placeholder="80">
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label" id="size-presets-label">Quilt size presets</span>
+            <div class="preset-row" role="group" aria-labelledby="size-presets-label">
+              <button type="button" class="preset-btn size-preset-btn" data-w="36" data-l="48" aria-pressed="false">Baby 36 × 48</button>
+              <button type="button" class="preset-btn size-preset-btn" data-w="50" data-l="65" aria-pressed="false">Throw 50 × 65</button>
+              <button type="button" class="preset-btn size-preset-btn" data-w="70" data-l="90" aria-pressed="false">Twin 70 × 90</button>
+              <button type="button" class="preset-btn size-preset-btn" data-w="90" data-l="108" aria-pressed="false">Queen 90 × 108</button>
+              <button type="button" class="preset-btn size-preset-btn" data-w="108" data-l="108" aria-pressed="false">King 108 × 108</button>
+            </div>
+          </div>
+          <p class="hint" style="margin-top:8px">Enter the finished quilt width and length in inches, edge to edge — the size you want the binding to go around. Measure the quilt after quilting, because quilting can shrink it slightly.</p>
+
+          <div class="form-subhead">Binding &amp; fabric</div>
+          <div class="field">
+            <label for="binding-width">Binding strip width (inches, cut width)</label>
+            <input id="binding-width" type="number" inputmode="decimal" step="0.125" min="1" max="6" value="2.5" placeholder="2.5">
+            <span class="hint">The cut width of one binding strip before folding. 2.25–2.5 in is typical for double-fold quilt binding; check your pattern or tutorial for the width you prefer.</span>
+          </div>
+          <div class="field">
+            <label for="seam-allowance">Seam allowance (inches)</label>
+            <input id="seam-allowance" type="number" inputmode="decimal" step="0.05" min="0" max="1" value="0.25" placeholder="0.25">
+            <span class="hint">The seam allowance used to join strips and turn corners. 1/4 in is the standard quilting seam.</span>
+          </div>
+          <div class="field">
+            <label for="fabric-width">Fabric width (inches, selvedge to selvedge)</label>
+            <input id="fabric-width" type="number" inputmode="decimal" step="0.5" min="6" max="120" value="44" placeholder="44">
+            <span class="hint">Typical quilting cotton is 44/45 in wide; the calculator reserves 1 in for the selvedges (0.5 in each side).</span>
+          </div>
+          <div class="field">
+            <span class="field-label" id="wof-presets-label">Fabric width presets</span>
+            <div class="preset-row" role="group" aria-labelledby="wof-presets-label">
+              <button type="button" class="preset-btn wof-preset-btn" data-wof="44" aria-pressed="true">44/45 in quilting cotton</button>
+              <button type="button" class="preset-btn wof-preset-btn" data-wof="60" aria-pressed="false">60 in wide cotton</button>
+              <button type="button" class="preset-btn wof-preset-btn" data-wof="108" aria-pressed="false">108 in wide backing</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate binding</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset worked example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your binding estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 60 × 80 in quilt with 2.5 in binding strips, a 0.25 in seam allowance and 44 in wide fabric.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Total binding length</div>
+              <div class="v" id="out-total">—</div>
+              <div class="s" id="out-total-sub">Perimeter + corners + joins</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">WOF strips needed</div>
+              <div class="v" id="out-strips">—</div>
+              <div class="s" id="out-strips-sub">Across the usable fabric width</div>
+            </div>
+            <div class="stat">
+              <div class="k">Yardage to buy</div>
+              <div class="v" id="out-buy">—</div>
+              <div class="s" id="out-buy-sub">Rounded up to the nearest 1/8 yd</div>
+            </div>
+            <div class="stat">
+              <div class="k">Quilt perimeter</div>
+              <div class="v" id="out-perimeter">—</div>
+              <div class="s" id="out-perimeter-sub">2 × (width + length)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Corner + join allowance</div>
+              <div class="v" id="out-allowance">—</div>
+              <div class="s" id="out-allowance-sub">4 corners + diagonal strip joins</div>
+            </div>
+            <div class="stat">
+              <div class="k">Bias binding square</div>
+              <div class="v" id="out-bias">—</div>
+              <div class="s" id="out-bias-sub">Continuous bias method estimate</div>
+            </div>
+          </div>
+
+          <div class="note" id="strip-note"></div>
+          <div class="note" id="bias-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Quilt binding estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Quilt width</td><td class="num" id="bd-width">—</td></tr>
+                <tr><td>Quilt length</td><td class="num" id="bd-length">—</td></tr>
+                <tr class="sub"><td>Quilt perimeter</td><td class="num" id="bd-perimeter">—</td></tr>
+                <tr><td>Corner allowance (4 × (strip width ÷ 2 + seam allowance))</td><td class="num" id="bd-corner">—</td></tr>
+                <tr class="sub"><td>Base binding length (before joins)</td><td class="num" id="bd-base">—</td></tr>
+                <tr><td>Fabric width (selvedge to selvedge)</td><td class="num" id="bd-fabric-width">—</td></tr>
+                <tr><td>Usable width per WOF strip (after 1 in selvedge allowance)</td><td class="num" id="bd-usable">—</td></tr>
+                <tr><td>Binding strip width (cut)</td><td class="num" id="bd-strip-width">—</td></tr>
+                <tr><td>Seam allowance</td><td class="num" id="bd-seam">—</td></tr>
+                <tr class="sub"><td>WOF strips needed</td><td class="num" id="bd-strips">—</td></tr>
+                <tr><td>Joins between strips (strips − 1)</td><td class="num" id="bd-joins">—</td></tr>
+                <tr><td>Join allowance (joins × strip width)</td><td class="num" id="bd-join-allowance">—</td></tr>
+                <tr class="total"><td>Total binding length</td><td class="num" id="bd-total">—</td></tr>
+                <tr><td>Strip capacity (strips × usable width)</td><td class="num" id="bd-capacity">—</td></tr>
+                <tr><td>Last strip used</td><td class="num" id="bd-last-used">—</td></tr>
+                <tr><td>Last strip left over</td><td class="num" id="bd-last-left">—</td></tr>
+                <tr><td>Yardage needed (strips × strip width ÷ 36)</td><td class="num" id="bd-yardage">—</td></tr>
+                <tr class="total"><td>Buy (rounded up to 1/8 yd)</td><td class="num" id="bd-buy">—</td></tr>
+                <tr><td>Bias square side (continuous bias method)</td><td class="num" id="bd-bias-side">—</td></tr>
+                <tr><td>Bias fabric to buy (square side ÷ 36, rounded up to 1/8 yd)</td><td class="num" id="bd-bias-buy">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates, not a guarantee. Real yardage varies with how you measure the quilt, the width you cut your strips, seam allowances, how you turn corners and whether you piece leftover strips. Cut and test on a practice piece if you are unsure, and buy a little extra if your fabric has a directional print or you plan to fussy-cut the binding.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the quilt binding calculator works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>First find the quilt perimeter: <code>perimeter = 2 × (width + length)</code>. Next add a corner allowance for the four mitered corners: <code>corner allowance = 4 × (strip width ÷ 2 + seam allowance)</code>. That gives the base binding length: <code>base length = perimeter + corner allowance</code>.</p>
+          <p>Reserve 1 inch for the selvedges: <code>usable width = fabric width − 1</code>. The number of WOF strips is <code>ceil(total length ÷ usable width)</code>. Each join between two strips uses one strip width of length in a 45° diagonal seam, so <code>join allowance = (strips − 1) × strip width</code> and <code>total binding length = base length + join allowance</code>. If the joins push the total past the capacity of the strips you started with, the calculator adds a strip and recalculates.</p>
+          <p>Yardage is the area of the strips: <code>strips × strip width ÷ 36</code>, rounded up to the nearest 1/8 yard to buy. The bias estimate uses the continuous bias method: <code>square side = ceil(sqrt(total binding length × strip width))</code>, and the fabric to buy is that side divided by 36, rounded up to the nearest 1/8 yard.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1: 60 × 80 in lap quilt</h3>
+          <p><strong>Quilt 60 × 80 in, binding strips 2.5 in wide, 0.25 in seam allowance, 44 in wide fabric.</strong></p>
+          <ul>
+            <li>Perimeter = 2 × (60 + 80) = 280 in.</li>
+            <li>Corner allowance = 4 × (1.25 + 0.25) = 6 in; base length = 280 + 6 = 286 in.</li>
+            <li>Usable width = 44 − 1 = 43 in; strips = ⌈286 ÷ 43⌉ = 7.</li>
+            <li>Joins = 6; join allowance = 6 × 2.5 = 15 in; total binding length = 286 + 15 = 301 in.</li>
+            <li>Strip capacity = 7 × 43 = 301 in — an exact fit, with no leftover on the last strip.</li>
+            <li>Yardage needed = 7 × 2.5 ÷ 36 = 0.486 yd → buy 0.5 yd (nearest 1/8 yd up).</li>
+            <li>Bias estimate: √(301 × 2.5) = 27.4 in → cut a 28 × 28 in square (about 0.875 yd of 44 in fabric).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2: 36 × 48 in baby quilt</h3>
+          <p><strong>Quilt 36 × 48 in, binding strips 2.25 in wide, 0.25 in seam allowance, 44 in wide fabric.</strong></p>
+          <ul>
+            <li>Perimeter = 2 × (36 + 48) = 168 in.</li>
+            <li>Corner allowance = 4 × (1.125 + 0.25) = 5.5 in; base length = 173.5 in.</li>
+            <li>Usable width = 43 in; strips = ⌈173.5 ÷ 43⌉ = 5.</li>
+            <li>Joins = 4; join allowance = 4 × 2.25 = 9 in; total binding length = 182.5 in.</li>
+            <li>Strip capacity = 5 × 43 = 215 in; the last strip needs 10.5 in and leaves 32.5 in over.</li>
+            <li>Yardage needed = 5 × 2.25 ÷ 36 = 0.3125 yd → buy 0.375 yd (3/8 yd).</li>
+            <li>Bias estimate: √(182.5 × 2.25) = 20.3 in → cut a 21 × 21 in square (about 0.625 yd).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Straight grain vs bias binding</h3>
+          <ul>
+            <li><strong>Straight grain (WOF) strips</strong> are cut across the fabric width, selvedge to selvedge, and joined end to end at 45°. They have little stretch, are quick to cut and use the least fabric — the right default for quilts with straight edges.</li>
+            <li><strong>Bias strips</strong> are cut at a 45° angle to the grain. The weave gives them stretch, so they ease around curved or scalloped edges without puckering, and they wear well on baby quilts, placemats and other edges that get heavy handling.</li>
+            <li>The continuous bias method turns a square of fabric into one long bias strip: the square's area divided by the strip width gives the approximate strip length. A larger square or a rectangle of fabric gives more binding; if the square is wider than your usable fabric width, piece the bias strips or choose straight grain for straight edges.</li>
+            <li>Bias cutting leaves triangular offcuts at the corners, so buy the rounded-up amount and test the fold on a scrap first.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Quilt width and length are the finished, bound-edge measurements after quilting; measure the quilt rather than the pattern's nominal size.</li>
+            <li>Strips are cut across the width of fabric (WOF) and the tool reserves 1 inch total for the selvedges. If your selvedges are wider, or you have already trimmed them, adjust the fabric width you enter.</li>
+            <li>Each corner allowance assumes a folded, mitered corner with a strip width ÷ 2 fold plus one seam allowance. Each join assumes a 45° diagonal seam that consumes one strip width of length.</li>
+            <li>Binding is cut from a single fabric with no directional print matching and no pieced leftovers. Fussy cutting, directional prints and matching motifs need extra fabric.</li>
+            <li>Thread, quilting supplies and any extra fabric for pieced backings are not included.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Edge cases and validation</h3>
+          <ul>
+            <li><strong>Zero seam allowance:</strong> valid, but joins and corners assume no seam allowance; the tool warns when seam allowance is 0.</li>
+            <li><strong>Exact strip fit:</strong> when the total binding length lands exactly on a multiple of the usable width, the last strip is used in full and the leftover is 0.</li>
+            <li><strong>Joins adding a strip:</strong> if the join allowance pushes the total past the strips' capacity, the calculator adds a strip and recalculates the joins until the count is stable.</li>
+            <li><strong>Strip wider than the fabric:</strong> rejected with a clear message when the binding strip is wider than the usable fabric width.</li>
+            <li><strong>Blank, negative, zero or non-numeric inputs:</strong> rejected with a message instead of returning NaN or Infinity.</li>
+            <li><strong>Rounding:</strong> lengths are shown to two decimals; yardage to buy rounds up to the nearest 1/8 yard (0.125 yd).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your quilting stash and projects organized</h2><span>Fieldnote tools</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote product</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Know what you own, what it cost and when each warranty runs out. A formula-driven Excel workbook with room-by-room totals — useful for cataloguing fabric, machines, tools and appliances alike.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free Fieldnote resources</div>
+          <h3>More free tools &amp; cheat sheets</h3>
+          <p>Try the <a href="fabric-yardage-calculator.html">fabric yardage calculator</a> to plan fabric for your next quilt, read the <a href="../blog/quilting-cutting-plan-guide.html">quilting cutting plan guide</a> for block math and cutting diagrams, or browse the <a href="../free/index.html">free Fieldnote resources</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free resources</a>
+            <a class="btn ghost small" href="../index.html">Storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+(function () {
+  function isBlank(v) {
+    return v === undefined || v === null || (typeof v === "string" && v.trim() === "");
+  }
+  function parseNumber(v) {
+    if (typeof v === "number") return Number.isFinite(v) ? v : NaN;
+    if (typeof v === "string") {
+      var t = v.trim();
+      if (t === "") return NaN;
+      var n = Number(t);
+      return Number.isFinite(n) ? n : NaN;
+    }
+    return NaN;
+  }
+  function round(n, places) {
+    var f = Math.pow(10, places);
+    return Math.round((n + Number.EPSILON) * f) / f;
+  }
+
+  var SELVEDGE_ALLOWANCE = 1;
+
+  function calcTool(inputs) {
+    inputs = inputs || {};
+    var errors = [];
+    var warnings = [];
+
+    function readField(key, label, min, max, required) {
+      var raw = inputs[key];
+      if (isBlank(raw)) {
+        if (required) errors.push(label + " is required.");
+        return null;
+      }
+      var n = parseNumber(raw);
+      if (!Number.isFinite(n)) {
+        errors.push(label + " must be a number.");
+        return null;
+      }
+      if (n < 0) {
+        errors.push(label + " cannot be negative.");
+        return null;
+      }
+      if (n < min) {
+        errors.push(label + " must be at least " + min + ".");
+        return null;
+      }
+      if (n > max) {
+        errors.push(label + " must be " + max + " or less.");
+        return null;
+      }
+      return n;
+    }
+
+    var quiltWidth = readField("quiltWidth", "Quilt width", 1, 400, true);
+    var quiltLength = readField("quiltLength", "Quilt length", 1, 400, true);
+    var bindingWidth = readField("bindingWidth", "Binding strip width", 1, 6, true);
+    var seamAllowance = readField("seamAllowance", "Seam allowance", 0, 1, true);
+    var fabricWidth = readField("fabricWidth", "Fabric width", 6, 120, true);
+
+    if (errors.length > 0) {
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+
+    var usableWidth = fabricWidth - SELVEDGE_ALLOWANCE;
+    if (!(usableWidth > 0)) {
+      errors.push("Fabric width is too narrow after the 1 in selvedge allowance.");
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+    if (bindingWidth > usableWidth) {
+      errors.push("Binding strip width (" + bindingWidth + " in) is wider than the " + round(usableWidth, 2) + " in usable fabric width. Use wider fabric or a narrower strip.");
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+
+    var perimeter = 2 * (quiltWidth + quiltLength);
+    var cornerAllowance = 4 * (bindingWidth / 2 + seamAllowance);
+    var baseLength = perimeter + cornerAllowance;
+
+    var strips = Math.ceil((baseLength - 1e-9) / usableWidth);
+    if (strips < 1) strips = 1;
+    var joins = 0;
+    var joinAllowance = 0;
+    var totalLength = baseLength;
+    var guard = 0;
+    while (true) {
+      joins = Math.max(0, strips - 1);
+      joinAllowance = joins * bindingWidth;
+      totalLength = baseLength + joinAllowance;
+      var needed = Math.ceil((totalLength - 1e-9) / usableWidth);
+      if (needed <= strips) break;
+      strips = needed;
+      if (++guard > 1000) break;
+    }
+
+    var stripCapacity = strips * usableWidth;
+    var lastStripUsed = totalLength - (strips - 1) * usableWidth;
+    var lastStripLeftover = stripCapacity - totalLength;
+    var yardageNeeded = (strips * bindingWidth) / 36;
+    var yardsToBuy = Math.ceil((yardageNeeded - 1e-9) * 8) / 8;
+    if (yardsToBuy < 0.125) yardsToBuy = 0.125;
+
+    var biasSquareIn = Math.ceil(Math.sqrt(totalLength * bindingWidth) - 1e-9);
+    if (biasSquareIn < 1) biasSquareIn = 1;
+    var biasFitsWidth = biasSquareIn <= usableWidth;
+    var biasYardsNeeded = biasSquareIn / 36;
+    var biasYardsToBuy = Math.ceil((biasYardsNeeded - 1e-9) * 8) / 8;
+    if (biasYardsToBuy < 0.125) biasYardsToBuy = 0.125;
+
+    var stripNote = "Cut " + strips + " strip(s) " + round(usableWidth, 2) + " in long across the " + fabricWidth + " in wide fabric (usable width after the 1 in selvedge allowance). Join the strips end to end with diagonal seams: each join uses about " + round(bindingWidth, 2) + " in of length, so " + joins + " join(s) add " + round(joinAllowance, 2) + " in. The last strip needs " + round(lastStripUsed, 2) + " in and leaves " + round(lastStripLeftover, 2) + " in over.";
+
+    var biasNote;
+    if (biasFitsWidth) {
+      biasNote = "Straight grain vs bias: the strips and yardage above are straight-grain WOF strips, the fastest choice for quilts with straight edges. Bias binding (cut at 45°) stretches around curved or scalloped edges and wears well on baby quilts and heavily handled edges; the continuous bias method needs a square about " + biasSquareIn + " × " + biasSquareIn + " in (about " + biasYardsToBuy + " yd of " + fabricWidth + " in fabric).";
+    } else {
+      biasNote = "Straight grain vs bias: the strips and yardage above are straight-grain WOF strips, the fastest choice for quilts with straight edges. Bias binding (cut at 45°) stretches around curved or scalloped edges and wears well on baby quilts and heavily handled edges; the continuous bias method needs a square about " + biasSquareIn + " × " + biasSquareIn + " in, which is wider than the " + round(usableWidth, 2) + " in usable fabric width — piece the bias strips from a larger rectangle of fabric, or use straight-grain strips for straight edges.";
+    }
+
+    if (seamAllowance === 0) {
+      warnings.push("Seam allowance is 0: joins and corners assume no seam allowance. Most binding uses a 1/4 in seam allowance.");
+    }
+    if (bindingWidth < 2) {
+      warnings.push("Binding strip width is under 2 in. Double-fold quilt binding is usually cut 2.25–2.5 in wide; check your pattern before cutting.");
+    }
+    if (bindingWidth > 4) {
+      warnings.push("Binding strip width is over 4 in. That is wider than typical quilt binding; check that you did not mean a narrower strip.");
+    }
+    if (!biasFitsWidth) {
+      warnings.push("The bias binding square (" + biasSquareIn + " in) is wider than the " + round(usableWidth, 2) + " in usable fabric width. Piece the bias strips from a larger piece of fabric or use straight-grain strips.");
+    }
+    if (yardsToBuy >= 5) {
+      warnings.push("This estimate needs " + yardsToBuy + " yd of binding fabric. Double-check the quilt size, strip width and fabric width before buying.");
+    }
+
+    var allowanceTotal = cornerAllowance + joinAllowance;
+
+    var values = {
+      quiltWidth: quiltWidth,
+      quiltLength: quiltLength,
+      bindingWidth: bindingWidth,
+      seamAllowance: seamAllowance,
+      fabricWidth: fabricWidth,
+      selvedgeAllowance: SELVEDGE_ALLOWANCE,
+      usableWidth: usableWidth,
+      perimeter: perimeter,
+      cornerAllowance: cornerAllowance,
+      baseLength: baseLength,
+      strips: strips,
+      joins: joins,
+      joinAllowance: joinAllowance,
+      allowanceTotal: allowanceTotal,
+      totalLength: totalLength,
+      stripCapacity: stripCapacity,
+      lastStripUsed: lastStripUsed,
+      lastStripLeftover: lastStripLeftover,
+      yardageNeeded: yardageNeeded,
+      yardsToBuy: yardsToBuy,
+      biasSquareIn: biasSquareIn,
+      biasFitsWidth: biasFitsWidth,
+      biasYardsNeeded: biasYardsNeeded,
+      biasYardsToBuy: biasYardsToBuy,
+      stripNote: stripNote,
+      biasNote: biasNote
+    };
+
+    var summary = [
+      "Quilt binding estimate",
+      "Quilt: " + quiltWidth + " × " + quiltLength + " in (perimeter " + round(perimeter, 2) + " in)",
+      "Binding strip: " + round(bindingWidth, 3) + " in cut width, " + round(seamAllowance, 3) + " in seam allowance",
+      "Fabric: " + fabricWidth + " in wide (" + round(usableWidth, 2) + " in usable after 1 in selvedge allowance)",
+      "Corner allowance: " + round(cornerAllowance, 2) + " in; join allowance: " + round(joinAllowance, 2) + " in (" + joins + " join(s))",
+      "Total binding length: " + round(totalLength, 2) + " in",
+      "WOF strips: " + strips + " (strip capacity " + round(stripCapacity, 2) + " in)",
+      "Last strip: " + round(lastStripUsed, 2) + " in used, " + round(lastStripLeftover, 2) + " in left over",
+      "Yardage needed: " + round(yardageNeeded, 3) + " yd",
+      "Buy (rounded up to 1/8 yd): " + round(yardsToBuy, 3) + " yd",
+      "Bias binding estimate: " + biasSquareIn + " × " + biasSquareIn + " in square (buy " + round(biasYardsToBuy, 3) + " yd)",
+      "Strip note: " + stripNote,
+      "Bias note: " + biasNote,
+      "Estimate only — measure your quilt and test your seam allowance before cutting."
+    ].join("\n");
+
+    return { ok: true, errors: errors, warnings: warnings, values: values, summary: summary };
+  }
+
+  if (typeof window !== "undefined") {
+    window.calcTool = calcTool;
+  }
+})();
+</script>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var widthEl = $("quilt-width"), lengthEl = $("quilt-length");
+  var bindingEl = $("binding-width"), seamEl = $("seam-allowance"), fabricEl = $("fabric-width");
+  var copyStatus = $("copy-status");
+  var lastSummary = "";
+  var lastResult = null;
+
+  var DEFAULTS = {
+    quiltWidth: "60",
+    quiltLength: "80",
+    bindingWidth: "2.5",
+    seamAllowance: "0.25",
+    fabricWidth: "44"
+  };
+
+  function fmt(n, places) {
+    if (!Number.isFinite(n)) return "—";
+    return n.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: places });
+  }
+  function esc(s) {
+    return String(s).replace(/[<>&]/g, function (c) { return { "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]; });
+  }
+
+  function syncSizePresets() {
+    var w = parseFloat(widthEl.value), l = parseFloat(lengthEl.value);
+    document.querySelectorAll(".size-preset-btn").forEach(function (btn) {
+      var match = parseFloat(btn.getAttribute("data-w")) === w && parseFloat(btn.getAttribute("data-l")) === l;
+      btn.setAttribute("aria-pressed", match ? "true" : "false");
+    });
+  }
+  function syncWofPresets() {
+    var w = parseFloat(fabricEl.value);
+    document.querySelectorAll(".wof-preset-btn").forEach(function (btn) {
+      var match = parseFloat(btn.getAttribute("data-wof")) === w;
+      btn.setAttribute("aria-pressed", match ? "true" : "false");
+    });
+  }
+
+  function readInputs() {
+    return {
+      quiltWidth: widthEl.value,
+      quiltLength: lengthEl.value,
+      bindingWidth: bindingEl.value,
+      seamAllowance: seamEl.value,
+      fabricWidth: fabricEl.value
+    };
+  }
+
+  function clearOutputs() {
+    ["out-total", "out-strips", "out-buy", "out-perimeter", "out-allowance", "out-bias"].forEach(function (id) { $(id).textContent = "—"; });
+    ["out-total-sub", "out-strips-sub", "out-buy-sub", "out-perimeter-sub", "out-allowance-sub", "out-bias-sub"].forEach(function (id) { $(id).textContent = "—"; });
+    ["bd-width", "bd-length", "bd-perimeter", "bd-corner", "bd-base", "bd-fabric-width", "bd-usable", "bd-strip-width", "bd-seam", "bd-strips", "bd-joins", "bd-join-allowance", "bd-total", "bd-capacity", "bd-last-used", "bd-last-left", "bd-yardage", "bd-buy", "bd-bias-side", "bd-bias-buy"].forEach(function (id) { $(id).textContent = "—"; });
+  }
+
+  function calculate() {
+    var result = window.calcTool(readInputs());
+    lastResult = result;
+    var msgEl = $("result-message");
+    var warnEl = $("warning-message");
+    var v = result.values;
+
+    if (!result.ok) {
+      msgEl.hidden = false;
+      msgEl.innerHTML = "<strong>Check your inputs:</strong> " + result.errors.map(function (e) { return "<span>" + esc(e) + "</span>"; }).join(" ");
+      warnEl.hidden = true;
+      $("results-sub").textContent = "Fix the highlighted inputs to see a binding estimate.";
+      $("strip-note").textContent = "Enter valid quilt, strip, seam allowance and fabric width values to see how the strips lay out.";
+      $("bias-note").textContent = "Straight grain vs bias notes appear here once the inputs are valid.";
+      clearOutputs();
+      lastSummary = "";
+      return;
+    }
+
+    msgEl.hidden = true;
+    if (result.warnings.length) {
+      warnEl.hidden = false;
+      warnEl.innerHTML = "<strong>Worth a look:</strong> " + result.warnings.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ");
+    } else {
+      warnEl.hidden = true;
+    }
+
+    $("results-sub").textContent = "For a " + fmt(v.quiltWidth, 2) + " × " + fmt(v.quiltLength, 2) + " in quilt with " + fmt(v.bindingWidth, 3) + " in binding strips, a " + fmt(v.seamAllowance, 3) + " in seam allowance and " + fmt(v.fabricWidth, 2) + " in wide fabric.";
+
+    $("out-total").textContent = fmt(v.totalLength, 2) + " in";
+    $("out-total-sub").textContent = "Perimeter " + fmt(v.perimeter, 2) + " in + allowance " + fmt(v.allowanceTotal, 2) + " in";
+    $("out-strips").textContent = String(v.strips);
+    $("out-strips-sub").textContent = "Each " + fmt(v.usableWidth, 2) + " in usable; " + v.joins + " join(s)";
+    $("out-buy").textContent = fmt(v.yardsToBuy, 3) + " yd";
+    $("out-buy-sub").textContent = "Yardage needed " + fmt(v.yardageNeeded, 3) + " yd, rounded up to 1/8 yd";
+    $("out-perimeter").textContent = fmt(v.perimeter, 2) + " in";
+    $("out-perimeter-sub").textContent = "2 × (" + fmt(v.quiltWidth, 2) + " + " + fmt(v.quiltLength, 2) + ") in";
+    $("out-allowance").textContent = fmt(v.allowanceTotal, 2) + " in";
+    $("out-allowance-sub").textContent = "Corners " + fmt(v.cornerAllowance, 2) + " in + joins " + fmt(v.joinAllowance, 2) + " in";
+    $("out-bias").textContent = v.biasSquareIn + " in square";
+    $("out-bias-sub").textContent = "Continuous bias estimate: about " + fmt(v.biasYardsToBuy, 3) + " yd";
+
+    $("strip-note").textContent = v.stripNote;
+    $("bias-note").textContent = v.biasNote;
+
+    $("bd-width").textContent = fmt(v.quiltWidth, 2) + " in";
+    $("bd-length").textContent = fmt(v.quiltLength, 2) + " in";
+    $("bd-perimeter").textContent = fmt(v.perimeter, 2) + " in";
+    $("bd-corner").textContent = fmt(v.cornerAllowance, 2) + " in";
+    $("bd-base").textContent = fmt(v.baseLength, 2) + " in";
+    $("bd-fabric-width").textContent = fmt(v.fabricWidth, 2) + " in";
+    $("bd-usable").textContent = fmt(v.usableWidth, 2) + " in";
+    $("bd-strip-width").textContent = fmt(v.bindingWidth, 3) + " in";
+    $("bd-seam").textContent = fmt(v.seamAllowance, 3) + " in";
+    $("bd-strips").textContent = String(v.strips);
+    $("bd-joins").textContent = String(v.joins);
+    $("bd-join-allowance").textContent = fmt(v.joinAllowance, 2) + " in";
+    $("bd-total").textContent = fmt(v.totalLength, 2) + " in";
+    $("bd-capacity").textContent = fmt(v.stripCapacity, 2) + " in";
+    $("bd-last-used").textContent = fmt(v.lastStripUsed, 2) + " in";
+    $("bd-last-left").textContent = fmt(v.lastStripLeftover, 2) + " in";
+    $("bd-yardage").textContent = fmt(v.yardageNeeded, 3) + " yd";
+    $("bd-buy").textContent = fmt(v.yardsToBuy, 3) + " yd";
+    $("bd-bias-side").textContent = v.biasSquareIn + " × " + v.biasSquareIn + " in";
+    $("bd-bias-buy").textContent = fmt(v.biasYardsToBuy, 3) + " yd";
+
+    lastSummary = result.summary;
+  }
+
+  document.querySelectorAll(".size-preset-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      widthEl.value = btn.getAttribute("data-w");
+      lengthEl.value = btn.getAttribute("data-l");
+      syncSizePresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+  document.querySelectorAll(".wof-preset-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      fabricEl.value = btn.getAttribute("data-wof");
+      syncWofPresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  [widthEl, lengthEl, bindingEl, seamEl, fabricEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      if (el === widthEl || el === lengthEl) syncSizePresets();
+      if (el === fabricEl) syncWofPresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("reset-btn").addEventListener("click", function () {
+    widthEl.value = DEFAULTS.quiltWidth;
+    lengthEl.value = DEFAULTS.quiltLength;
+    bindingEl.value = DEFAULTS.bindingWidth;
+    seamEl.value = DEFAULTS.seamAllowance;
+    fabricEl.value = DEFAULTS.fabricWidth;
+    syncSizePresets();
+    syncWofPresets();
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    function fail() {
+      copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+    }
+    function fallbackCopy() {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      if (ok) done(); else fail();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  });
+
+  syncSizePresets();
+  syncWofPresets();
+  calculate();
+})();
+</script>
+</body>
+</html>

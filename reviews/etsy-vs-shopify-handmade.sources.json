@@ -1,0 +1,863 @@
+{
+  "page": "store/site/reviews/etsy-vs-shopify-handmade.html",
+  "slug": "etsy-vs-shopify-handmade",
+  "title": "Etsy vs Shopify Handmade Sellers: Fees, Traffic and Brand Control",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Comparison of Etsy and Shopify for handmade sellers covering listing and transaction fees, payment processing, Offsite Ads, built-in marketplace traffic versus self-driven marketing, storefront and domain control, customer data and marketing consent, shipping labels, and a verdict by growth stage. Prices and limits are the vendors' own published figures from the official Etsy and Shopify help, policy and pricing pages listed in sources, checked on 2026-12-31. Worked examples are arithmetic illustrations from those published rates, not benchmarks, income claims or guarantees. Pros, cons and verdict are Fieldnote editorial assessments based on the cited facts; no customer reviews, star ratings, testimonials, user counts or paid placements are used.",
+  "affiliate_disclosure": "Affiliate disclosure is shown at the top of the page before the H1: 'This page contains affiliate links. If you sign up or buy through them, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Etsy or Shopify, and our assessment is based on the official pricing and documentation cited on this page, checked December 31, 2026.'",
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:etsy:https://www.etsy.com/}}",
+      "program": "etsy",
+      "destination": "https://www.etsy.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Etsy)",
+        "verdict CTA row (Start on Etsy)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:shopify:https://www.shopify.com/}}",
+      "program": "shopify",
+      "destination": "https://www.shopify.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Shopify)",
+        "verdict CTA row (Explore Shopify)"
+      ]
+    }
+  ],
+  "notes": "Tokens are documented placeholder tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Links to official pricing, help and policy pages are plain citation links with rel='nofollow noopener' and are not affiliate links. Worked examples are arithmetic from the published rates recorded in claims C01-C38 and worked_examples W1. All figures were checked on 2026-12-31 and may change.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?",
+      "url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S2",
+      "name": "Etsy Help — What are Payment Processing Fees for Selling on Etsy?",
+      "url": "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S3",
+      "name": "Etsy Help — How Etsy's Offsite Ads Work",
+      "url": "https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S4",
+      "name": "Etsy — Off-Platform Transactions Policy",
+      "url": "https://www.etsy.com/legal/policy/off-platform-transactions-policy/1254654515806",
+      "checked_date": "2026-12-31",
+      "type": "official policy page"
+    },
+    {
+      "id": "S5",
+      "name": "Etsy Seller Handbook — How to Write On-Point Privacy Policies",
+      "url": "https://www.etsy.com/seller-handbook/article/how-to-write-on-point-privacy-policies/59160674124",
+      "checked_date": "2026-12-31",
+      "type": "official seller handbook article"
+    },
+    {
+      "id": "S6",
+      "name": "Etsy Help — How to Purchase Shipping Labels on Etsy",
+      "url": "https://help.etsy.com/hc/en-us/articles/360001967188",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S7",
+      "name": "Etsy — Seller Policy",
+      "url": "https://www.etsy.com/legal/sellers",
+      "checked_date": "2026-12-31",
+      "type": "official policy page"
+    },
+    {
+      "id": "S8",
+      "name": "Shopify Pricing",
+      "url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S9",
+      "name": "Shopify Help Center — Fees and billing for Shopify pricing plans",
+      "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/pricing-overview",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S10",
+      "name": "Shopify Help Center — Third-party transaction fees on Shopify bills",
+      "url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S11",
+      "name": "Shopify Help Center — Adding a domain to Shopify",
+      "url": "https://help.shopify.com/en/manual/domains/add-a-domain",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S12",
+      "name": "Shopify Help Center — Shipping labels in Shopify",
+      "url": "https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    },
+    {
+      "id": "S13",
+      "name": "Shopify Help Center — Calculating shipping label rates",
+      "url": "https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels/calculating-rates",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "topic": "Etsy listing fee",
+      "claim": "Etsy charges $0.20 per listing, and a listing expires after 4 months.",
+      "source_id": "S1",
+      "quote": "$0.20 per listing. ... A listing expires after 4 months.",
+      "page_mentions": [
+        "$0.20 per listing",
+        "a listing expires after 4 months"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C02",
+      "topic": "Etsy multi-quantity listing fee",
+      "claim": "Etsy charges $0.20 per each additional quantity sold on a multi-quantity listing.",
+      "source_id": "S1",
+      "quote": "$0.20 per each additional quantity.",
+      "page_mentions": [
+        "$0.20 per each additional quantity"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C03",
+      "topic": "Etsy transaction fee",
+      "claim": "Etsy's transaction fee is 6.5% of the total order amount and applies to shipping and gift wrapping.",
+      "source_id": "S1",
+      "quote": "6.5% of the total order amount in your designated listing currency. This fee applies to shipping and gift wrapping (if you charge your customers for those).",
+      "page_mentions": [
+        "6.5% transaction fee on the total order amount",
+        "including shipping and gift wrapping"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C04",
+      "topic": "Etsy US payment processing fee",
+      "claim": "Etsy Payments processing for a US bank account is 3% + 0.25 USD per order, taken from the item's total sale price including shipping and applicable sales tax.",
+      "source_id": "S2",
+      "quote": "United States | 3% + 0.25 USD ... The fees are taken from the item's total sale price, including its shipping fees, and any applicable sales tax.",
+      "page_mentions": [
+        "3% + $0.25 per Etsy Payments order",
+        "taken from the item's total sale price including shipping and applicable sales tax"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are Payment Processing Fees for Selling on Etsy?"
+    },
+    {
+      "id": "C05",
+      "topic": "Etsy payment processing fees by country",
+      "claim": "Etsy Payments processing is 4% + 0.20 GBP in the UK, 4% + 0.30 EUR in Germany, France, Italy and Spain, 3% + 0.25 CAD in Canada for domestic or US orders, and 3% + 0.25 AUD in Australia for domestic orders.",
+      "source_id": "S2",
+      "quote": "United Kingdom | 4% + 0.20 GBP ... Germany | 4% + 0.30 EUR ... Canada (domestic orders or orders from the US) | 3% + 0.25 CAD ... Australia (domestic orders) | 3% + 0.25 AUD",
+      "page_mentions": [
+        "4% + 0.20 GBP",
+        "4% + 0.30 EUR",
+        "3% + 0.25 CAD",
+        "3% + 0.25 AUD"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are Payment Processing Fees for Selling on Etsy?"
+    },
+    {
+      "id": "C06",
+      "topic": "Etsy processing fee refunds",
+      "claim": "If a seller refunds an Etsy Payments sale, the processing fee is credited proportionally and applied to the refund amount.",
+      "source_id": "S2",
+      "quote": "If you issue a refund for a sale made through Etsy Payments, your payment processing fee will be credited proportionally and applied to the refund amount.",
+      "page_mentions": [
+        "credited proportionally"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are Payment Processing Fees for Selling on Etsy?"
+    },
+    {
+      "id": "C07",
+      "topic": "Etsy Offsite Ads fee rates",
+      "claim": "Etsy charges a 15% Offsite Ads fee for orders attributed to an Offsite Ad when the shop has always made less than $10,000 USD in any consecutive 365-day period, and a 12% fee when the shop has made $10,000 USD or more.",
+      "source_id": "S3",
+      "quote": "Your shop has always made less than $10,000 USD in any consecutive 365 day period | Charged a 15% fee for orders attributed to an Offsite Ad ... Your shop has made $10,000 USD or more in any consecutive 365 day period | Charged a discounted 12% fee for orders attributed to an Offsite Ad",
+      "page_mentions": [
+        "15% on attributed orders",
+        "12% at or above $10,000",
+        "15% for shops that have always made less than $10,000 USD"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — How Etsy's Offsite Ads Work"
+    },
+    {
+      "id": "C08",
+      "topic": "Etsy Offsite Ads fee cap",
+      "claim": "The Offsite Ads fee for any individual order never exceeds $100 USD.",
+      "source_id": "S3",
+      "quote": "The Offsite Ads fee for any individual order will never exceed $100 USD, regardless of the order total.",
+      "page_mentions": [
+        "never exceeds $100 for an individual order",
+        "capped at $100 per order"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — How Etsy's Offsite Ads Work"
+    },
+    {
+      "id": "C09",
+      "topic": "Etsy Offsite Ads enrollment, opt-out and attribution",
+      "claim": "Sellers are automatically enrolled in Offsite Ads; shops that have never made $10,000 USD or more in any consecutive 365-day period can opt out, while shops that reach $10,000 USD or more are required to participate for the lifetime of the shop. Orders are attributed when a buyer clicks an ad and purchases within 30 days, and the fee is only charged when a click results in a purchase.",
+      "source_id": "S3",
+      "quote": "All sellers are automatically enrolled in Offsite Ads. ... If your shop has never made $10,000 USD or more in any consecutive 365-day period, you can opt out of Offsite Ads. ... required to participate for the lifetime of your shop ... Orders are attributed to Offsite Ads when a buyer clicks on an ad and completes a purchase from your shop within 30 days. ... You're only charged an Offsite Ads fee when a click results in a purchase, there's no fee if the buyer doesn't buy anything.",
+      "page_mentions": [
+        "automatically enrolled",
+        "opt out of Offsite Ads",
+        "required to participate for the lifetime of the shop",
+        "within 30 days",
+        "only charged when a click results in a purchase"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — How Etsy's Offsite Ads Work"
+    },
+    {
+      "id": "C10",
+      "topic": "Etsy shop set-up fee",
+      "claim": "Etsy charges a one-time, non-refundable set-up fee for opening a shop, and the cost varies by location.",
+      "source_id": "S1",
+      "quote": "You will be charged a one-time, non-refundable fee for opening your shop. ... Cost varies by location.",
+      "page_mentions": [
+        "one-time, non-refundable set-up fee",
+        "varies by location"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C11",
+      "topic": "Etsy currency conversion fee",
+      "claim": "A 2.5% fee is assessed when currency conversion is required on Etsy.",
+      "source_id": "S1",
+      "quote": "A 2.5% fee is assessed when currency conversion is required.",
+      "page_mentions": [
+        "2.5% fee is assessed when currency conversion is required"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C12",
+      "topic": "Etsy Regulatory Operating fee",
+      "claim": "Etsy charges a Regulatory Operating fee to sellers in the UK, France, Italy, India, Spain, Türkiye, Vietnam and Canada, charged as a percentage of the order total including item price, shipping and gift wrap (excluding tax collected by Etsy).",
+      "source_id": "S1",
+      "quote": "For sellers in the UK, France, Italy, India, Spain, Türkiye, Vietnam, and Canada ... Percentage is charged on your order total, which includes item price, shipping, and gift wrap (excludes tax collected by Etsy).",
+      "page_mentions": [
+        "Regulatory Operating fee",
+        "UK, France, Italy, India, Spain, Türkiye, Vietnam and Canada"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C13",
+      "topic": "Etsy Shipping Labels availability, carriers and discounts",
+      "claim": "Etsy offers shipping labels for sellers in Canada, the UK and the US with carriers including Canada Post, Chit Chats, FedEx, Global Postal Shipping, UPS, USPS, Royal Mail and Evri, with access to some postage discounts and refunds for unused labels.",
+      "source_id": "S6",
+      "quote": "We offer labels for the following carriers: Canada Post, Chit Chats, FedEx, Global Postal Shipping, UPS®, USPS, Royal Mail, Evri ... We offer shipping labels for sellers in Canada, the UK, and the US. ... access to some postage discounts, and you can easily request refunds for unused labels.",
+      "page_mentions": [
+        "Canada, the UK and the US",
+        "Canada Post, Chit Chats, FedEx, Global Postal Shipping, UPS, USPS, Royal Mail and Evri",
+        "postage discounts",
+        "refunds for unused labels"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/360001967188",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — How to Purchase Shipping Labels on Etsy"
+    },
+    {
+      "id": "C14",
+      "topic": "Etsy shipping label temporary EU suspension",
+      "claim": "As of July 1, 2026, Canada Post and USPS shipping labels are temporarily unavailable for certain EU destinations due to a new EU handling fee affecting some carriers.",
+      "source_id": "S6",
+      "quote": "As of July 1, 2026, Canada Post and USPS shipping labels are temporarily unavailable for certain EU destinations due to a new EU handling fee affecting some carriers.",
+      "page_mentions": [
+        "July 1, 2026",
+        "temporarily unavailable for certain EU destinations"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/360001967188",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — How to Purchase Shipping Labels on Etsy"
+    },
+    {
+      "id": "C15",
+      "topic": "Etsy Off-Platform Transactions Policy",
+      "claim": "Etsy does not allow instructing a member to pay for or purchase an item outside Etsy's checkout system, requesting or sharing contact information for the purpose of completing a transaction off Etsy, offering off-platform discounts or other incentives to shop off Etsy, or using QR codes to direct members off Etsy.",
+      "source_id": "S4",
+      "quote": "We don't allow instructing a member to pay for or purchase an item outside of Etsy's checkout system. ... We don't allow requesting or sharing contact information (e.g., a phone number, email address, or social media handle) for the purpose of completing a transaction off Etsy. ... We don't allow offering off-platform discounts, free items, cheaper shipping, or other financial incentives that encourage members to purchase off Etsy. ... We don't allow using a QR code to direct members off Etsy.",
+      "page_mentions": [
+        "pay for or purchase an item outside Etsy's checkout system",
+        "sharing contact information",
+        "incentives to shop off Etsy",
+        "QR codes"
+      ],
+      "source_url": "https://www.etsy.com/legal/policy/off-platform-transactions-policy/1254654515806",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy — Off-Platform Transactions Policy"
+    },
+    {
+      "id": "C16",
+      "topic": "Etsy buyer email consent and Etsy Convos",
+      "claim": "Etsy's Seller Handbook says that even if a seller gets a buyer's email address through Etsy to fulfill the transaction, the seller must get the buyer's express consent before sending marketing messages, and that sending unsolicited advertising or promotions through Etsy Convos is not allowed under Etsy's policies.",
+      "source_id": "S5",
+      "quote": "Even if you get a buyer's email address through Etsy to help fulfill the transaction, you're required to get the buyer's express consent before sending them marketing messages. ... sending unsolicited advertising or promotions through Etsy Convos is not allowed under Etsy's policies.",
+      "page_mentions": [
+        "express consent before sending them marketing messages",
+        "sending unsolicited advertising or promotions through Etsy Convos is not allowed"
+      ],
+      "source_url": "https://www.etsy.com/seller-handbook/article/how-to-write-on-point-privacy-policies/59160674124",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Seller Handbook — How to Write On-Point Privacy Policies"
+    },
+    {
+      "id": "C17",
+      "topic": "Etsy marketplace description",
+      "claim": "Etsy describes itself as a unique marketplace where buyers come to purchase items they might not find anywhere else.",
+      "source_id": "S7",
+      "quote": "Etsy is a unique marketplace. Buyers come here to purchase items that they might not find anywhere else, or to spark their own creativity.",
+      "page_mentions": [
+        "Etsy is a unique marketplace. Buyers come here to purchase items"
+      ],
+      "source_url": "https://www.etsy.com/legal/sellers",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy — Seller Policy"
+    },
+    {
+      "id": "C18",
+      "topic": "Etsy Ads and optional subscriptions",
+      "claim": "Etsy Ads fees vary, and optional paid services and subscriptions such as Etsy Plus are charged separately.",
+      "source_id": "S1",
+      "quote": "Fees for ads vary. ... subscriptions like Etsy Plus, are deducted from your Current balance when they're charged.",
+      "page_mentions": [
+        "Etsy Ads fees vary",
+        "subscriptions like Etsy Plus"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C19",
+      "topic": "Etsy Square manual sale fee",
+      "claim": "When selling in person with Square for items not synced from Etsy shop inventory, Etsy charges a $0.20 USD fee per transaction, and Square charges additional processing fees.",
+      "source_id": "S1",
+      "quote": "When you sell items in-person using Square that are not synced from your Etsy shop inventory, there is a $0.20 USD fee per transaction. ... Square will charge additional processing fees that vary by the type of sale.",
+      "page_mentions": [
+        "$0.20 USD fee per transaction",
+        "Square's processing fees"
+      ],
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+      "checked_date": "2026-12-31",
+      "source_name": "Etsy Help — What are the Fees and Taxes for Selling on Etsy?"
+    },
+    {
+      "id": "C20",
+      "topic": "Shopify Basic plan price",
+      "claim": "Shopify Basic costs $39 USD per month billed monthly or $29 USD per month billed yearly.",
+      "source_id": "S8",
+      "quote": "Pay monthly $39 USD/mo ... Pay yearly $29 USD/mo",
+      "page_mentions": [
+        "Basic $39/mo monthly or $29/mo billed yearly",
+        "$39 per month billed monthly, or $29 per month billed yearly"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C21",
+      "topic": "Shopify Grow, Advanced and Plus plan prices",
+      "claim": "Shopify Grow costs $105 USD per month billed monthly or $89 USD per month billed yearly; Advanced costs $399 USD per month or $359 USD per month billed yearly; Plus starts at $2,300 USD per month.",
+      "source_id": "S8",
+      "quote": "Pay monthly $105 USD/mo ... Pay yearly $89 USD/mo ... Pay monthly $399 USD/mo ... Pay yearly $359 USD/mo ... Starts at $2,300 USD/mo",
+      "page_mentions": [
+        "Grow $105/mo monthly or $89/mo yearly",
+        "Advanced $399/mo monthly or $359/mo yearly",
+        "Plus starts at $2,300/mo"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C22",
+      "topic": "Shopify card rates by plan",
+      "claim": "Shopify Payments card rates start at 2.9% + 30¢ USD on Basic, 2.7% + 30¢ USD on Grow, 2.5% + 30¢ USD on Advanced and 2.25% + 30¢ USD on Plus.",
+      "source_id": "S8",
+      "quote": "Card rates from 2.9% + 30¢ USD (Basic) ... Card rates from 2.7% + 30¢ USD (Grow) ... Card rates from 2.5% + 30¢ USD (Advanced) ... Card rates from 2.25% + 30¢ USD (Plus)",
+      "page_mentions": [
+        "2.9% + 30¢",
+        "2.7% + 30¢",
+        "2.5% + 30¢",
+        "2.25% + 30¢"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C23",
+      "topic": "Shopify third-party transaction fee rates",
+      "claim": "Shopify's third-party transaction fee is 2% on Basic, 1% on Grow, 0.6% on Advanced and 0.2% on Plus.",
+      "source_id": "S8",
+      "quote": "Third-party transaction fees: 2% (Basic), 1% (Grow), 0.6% (Advanced), 0.2% (Plus)",
+      "page_mentions": [
+        "2% (Basic), 1% (Grow), 0.6% (Advanced) or 0.2% (Plus)",
+        "2% on Basic",
+        "1% on Grow",
+        "0.6% on Advanced",
+        "0.2% on Plus"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C24",
+      "topic": "Shopify third-party transaction fee formula",
+      "claim": "Shopify calculates third-party transaction fees as [(cost of products - discounts) + tax + shipping charges] x rate.",
+      "source_id": "S10",
+      "quote": "[(cost of products - discounts) + tax + shipping charges] x rate",
+      "page_mentions": [
+        "[(cost of products - discounts) + tax + shipping charges] x rate"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Third-party transaction fees on Shopify bills"
+    },
+    {
+      "id": "C25",
+      "topic": "Shopify Payments exempt from third-party fees",
+      "claim": "When Shopify Payments is used, Shopify does not charge third-party transaction fees on orders processed through Shopify Payments, Shop Pay, Shop Pay Installments or manual payment methods.",
+      "source_id": "S10",
+      "quote": "When you use Shopify Payments, you aren't charged third-party transaction fees for orders that are processed using the following payment methods: Shopify Payments, Shop Pay, Shop Pay Installments, Manual payment methods such as cash, cash on delivery (COD), and bank transfers.",
+      "page_mentions": [
+        "without additional third-party transaction fees",
+        "Shop Pay Installments",
+        "manual payment methods"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Third-party transaction fees on Shopify bills"
+    },
+    {
+      "id": "C26",
+      "topic": "PayPal Express exemption with Shopify Payments",
+      "claim": "If Shopify Payments is active, PayPal Express Checkout transactions are exempt from third-party transaction fees.",
+      "source_id": "S10",
+      "quote": "If Shopify Payments is active in your store, then PayPal Express Checkout transactions are exempt from third-party transaction fees.",
+      "page_mentions": [
+        "PayPal Express Checkout transactions are also exempt from third-party transaction fees"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Third-party transaction fees on Shopify bills"
+    },
+    {
+      "id": "C27",
+      "topic": "Shopify store credit and gift card fee",
+      "claim": "For Shopify stores created on or after May 12, 2025, orders that include store credit or gift cards as a payment method are charged third-party transaction fees on the amount paid with store credit or gift cards.",
+      "source_id": "S10",
+      "quote": "For Shopify stores created on or after May 12, 2025, orders that include store credit or gift cards as a payment method are charged third-party transaction fees on the amount paid for using store credit or gift cards.",
+      "page_mentions": [
+        "May 12, 2025",
+        "store credit or gift cards"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Third-party transaction fees on Shopify bills"
+    },
+    {
+      "id": "C28",
+      "topic": "Shopify trial offer",
+      "claim": "Shopify currently advertises a trial of 3 days free, then $1/month for 3 months.",
+      "source_id": "S8",
+      "quote": "Try 3 days free, then $1/month for 3 months.",
+      "page_mentions": [
+        "3 days free, then $1/month for 3 months"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C29",
+      "topic": "Shopify setup fees",
+      "claim": "Shopify states there are no setup fees on any of its plans.",
+      "source_id": "S8",
+      "quote": "There are no setup fees on any of our plans.",
+      "page_mentions": [
+        "no setup fees on any of its plans"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C30",
+      "topic": "Shopify POS Pro add-on",
+      "claim": "Shopify POS Pro is an add-on priced at +$89/mo per location.",
+      "source_id": "S8",
+      "quote": "POS Pro Add on +$89/mo ... POS Pro: $89/mo per location",
+      "page_mentions": [
+        "POS Pro",
+        "+$89/mo per location"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C31",
+      "topic": "Shopify marketing and SEO tools",
+      "claim": "Shopify's pricing page lists built-in SEO features, tracking marketing across channels, and selling on social and marketplaces as included features.",
+      "source_id": "S8",
+      "quote": "Built-in SEO features ... Track marketing across channels ... Sell on social and marketplaces",
+      "page_mentions": [
+        "built-in SEO features",
+        "tracking marketing across channels",
+        "selling on social and marketplaces"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C32",
+      "topic": "Shopify themes, products, customer profiles and reports",
+      "claim": "Shopify plans include themes and templates, unlimited products, customer profiles, and 200+ real-time reports plus custom analytics.",
+      "source_id": "S8",
+      "quote": "Themes and templates: Included ... Sell unlimited products: Included ... Customer profiles: Simple ... 200+ real-time reports, plus custom analytics: Included",
+      "page_mentions": [
+        "themes and templates",
+        "unlimited products",
+        "customer profiles",
+        "200+ real-time reports"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C33",
+      "topic": "Shopify staff accounts by plan",
+      "claim": "Shopify Grow includes up to 5 staff accounts and Advanced includes up to 15 staff accounts; Basic is positioned for solo entrepreneurs.",
+      "source_id": "S8",
+      "quote": "Basic: For solo entrepreneurs ... Grow: Up to 5 staff accounts ... Advanced: Up to 15 staff accounts",
+      "page_mentions": [
+        "up to 5 on Grow, up to 15 on Advanced",
+        "For solo entrepreneurs"
+      ],
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Pricing"
+    },
+    {
+      "id": "C34",
+      "topic": "Shopify custom domains",
+      "claim": "Shopify stores get a myshopify.com URL by default; merchants can add a custom domain, with up to 20 domains or subdomains and a free TLS certificate created automatically.",
+      "source_id": "S11",
+      "quote": "By default, your online store was given a myshopify.com URL when you signed up for Shopify. ... You can add up to 20 domains or subdomains to your Shopify store, in addition to your .myshopify.com URL. ... When you add a domain to Shopify using any method, a new TLS certificate is automatically created for free.",
+      "page_mentions": [
+        "myshopify.com URL",
+        "up to 20 domains or subdomains",
+        "free TLS certificate"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/domains/add-a-domain",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Adding a domain to Shopify"
+    },
+    {
+      "id": "C35",
+      "topic": "Shopify Shipping labels and discounts",
+      "claim": "Shopify lets merchants buy, print and manage discounted shipping labels from supported carriers directly in the admin; discounts vary based on the Shopify plan and on package type, weight, destination, origin, location and carrier.",
+      "source_id": "S12",
+      "quote": "You can buy, print, and manage discounted shipping labels from Shopify supported carriers directly in your Shopify admin. ... Discounts for shipping labels vary based on your Shopify plan. ... Discounts for shipping rates from Shopify supported carriers can vary based on the package type, weight, destination, and origin. The discount amount that you can get depends on your location, Shopify subscription plan, and carrier.",
+      "page_mentions": [
+        "buy, print and manage discounted shipping labels",
+        "vary based on your Shopify plan",
+        "package type, weight, destination, origin, location and carrier"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Shipping labels in Shopify"
+    },
+    {
+      "id": "C36",
+      "topic": "Shopify Payments integration",
+      "claim": "Shopify Payments is Shopify's own payment provider and integrates directly with checkout; eligible businesses pay the credit card rate without additional third-party transaction fees.",
+      "source_id": "S9",
+      "quote": "Shopify has its own payment provider, Shopify Payments, which integrates directly with your checkout. ... If your business is eligible for Shopify Payments, then you have the following advantages: You only pay the credit card rate without additional third-party transaction fees.",
+      "page_mentions": [
+        "integrates directly with checkout",
+        "without additional third-party transaction fees"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/pricing-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Fees and billing for Shopify pricing plans"
+    },
+    {
+      "id": "C37",
+      "topic": "Shopify annual billing discount",
+      "claim": "Shopify says annual billing charges the full year upfront and presents a lower effective monthly rate.",
+      "source_id": "S9",
+      "quote": "Annual billing charges the full year upfront and presents a lower effective monthly rate.",
+      "page_mentions": [
+        "annual fee paid upfront at a lower effective monthly rate",
+        "lower effective monthly rate"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/pricing-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Fees and billing for Shopify pricing plans"
+    },
+    {
+      "id": "C38",
+      "topic": "Shopify third-party payment provider fees",
+      "claim": "If Shopify Payments is not used, Shopify charges third-party transaction fees that vary by plan, and the third-party provider charges its own credit card rates separately.",
+      "source_id": "S9",
+      "quote": "If Shopify Payments isn't available in your country, or if you prefer not to use it, then you can activate one of the third-party payment providers that integrates with Shopify. In this case, Shopify charges third-party transaction fees which vary depending on the plan that you choose. Your third-party payment provider charges you their credit card rates themselves, separately.",
+      "page_mentions": [
+        "provider charges its own credit card rates separately"
+      ],
+      "source_url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/pricing-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Shopify Help Center — Fees and billing for Shopify pricing plans"
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "W1",
+      "title": "Sample $68 order: $60 handmade mug + $8 shipping, US seller, no sales tax, one unit",
+      "assumptions": [
+        "US-based seller using Etsy Payments or Shopify Payments in USD",
+        "One unit sold from a single listing; a new $0.20 Etsy listing fee is included",
+        "No sales tax on this illustrative order; Etsy processing fees include applicable sales tax when charged",
+        "Etsy Offsite Ads is shown separately because it applies only to orders attributed to an Offsite Ad",
+        "Shopify subscription is a fixed monthly cost shown separately from per-order card fees; apps, premium themes and domain purchases are excluded"
+      ],
+      "calculations": [
+        {
+          "platform": "Etsy",
+          "line": "Listing fee",
+          "formula": "flat $0.20 per listing",
+          "amount": 0.2,
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Transaction fee 6.5% of $68",
+          "formula": "68 * 0.065",
+          "amount": 4.42,
+          "source_ids": [
+            "S1"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Payment processing 3% + $0.25",
+          "formula": "68 * 0.03 + 0.25",
+          "amount": 2.29,
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Total fees without Offsite Ads",
+          "formula": "0.20 + 4.42 + 2.29",
+          "amount": 6.91,
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Net before product cost, no Offsite Ads",
+          "formula": "68 - 6.91",
+          "amount": 61.09,
+          "source_ids": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Offsite Ads 15% if attributed (shop under $10,000)",
+          "formula": "68 * 0.15",
+          "amount": 10.2,
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Total fees with 15% Offsite Ads",
+          "formula": "6.91 + 10.20",
+          "amount": 17.11,
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Net with 15% Offsite Ads",
+          "formula": "68 - 17.11",
+          "amount": 50.89,
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Offsite Ads 12% if attributed (shop at/above $10,000)",
+          "formula": "68 * 0.12",
+          "amount": 8.16,
+          "source_ids": [
+            "S3"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Total fees with 12% Offsite Ads",
+          "formula": "6.91 + 8.16",
+          "amount": 15.07,
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "platform": "Etsy",
+          "line": "Net with 12% Offsite Ads",
+          "formula": "68 - 15.07",
+          "amount": 52.93,
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "platform": "Shopify",
+          "line": "Basic card fee 2.9% + $0.30 with Shopify Payments",
+          "formula": "68 * 0.029 + 0.30",
+          "amount": 2.27,
+          "source_ids": [
+            "S8",
+            "S9"
+          ]
+        },
+        {
+          "platform": "Shopify",
+          "line": "Net before product cost and plan fee",
+          "formula": "68 - 2.27",
+          "amount": 65.73,
+          "source_ids": [
+            "S8",
+            "S9"
+          ]
+        },
+        {
+          "platform": "Shopify",
+          "line": "Basic plan monthly price",
+          "formula": "fixed monthly subscription",
+          "amount": 39.0,
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "platform": "Shopify",
+          "line": "Basic plan yearly equivalent monthly price",
+          "formula": "fixed annual billing equivalent",
+          "amount": 29.0,
+          "source_ids": [
+            "S8"
+          ]
+        },
+        {
+          "platform": "Shopify",
+          "line": "Third-party transaction fee on Basic if not using Shopify Payments",
+          "formula": "68 * 0.02",
+          "amount": 1.36,
+          "source_ids": [
+            "S8",
+            "S10"
+          ]
+        }
+      ],
+      "breakeven_orders_per_month": [
+        {
+          "scenario": "Basic monthly $39 vs Etsy without Offsite Ads ($6.91 - $2.27 = $4.64 saved per order)",
+          "formula": "39 / 4.64",
+          "result": "8.41 -> about 9 orders/month"
+        },
+        {
+          "scenario": "Basic yearly $29/mo vs Etsy without Offsite Ads",
+          "formula": "29 / 4.64",
+          "result": "6.25 -> about 7 orders/month"
+        },
+        {
+          "scenario": "Basic monthly $39 vs Etsy with 15% Offsite Ads on every order ($17.11 - $2.27 = $14.84 saved per order)",
+          "formula": "39 / 14.84",
+          "result": "2.63 -> about 3 orders/month"
+        }
+      ],
+      "notes": "Arithmetic illustrations from published rates checked 2026-12-31. Not benchmarks, income claims or guarantees; actual fees depend on order size, tax, shipping, plan, payment provider and whether an order is attributed to Offsite Ads."
+    }
+  ]
+}

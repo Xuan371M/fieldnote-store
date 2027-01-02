@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print-on-Demand Profit Calculator — Free Margin Tool | Fieldnote</title>
+<meta name="description" content="Free print-on-demand profit calculator: enter base cost, shipping, marketplace fee and ad cost per sale to see profit per unit, margin, break-even price and a 3-price comparison.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/print-on-demand-profit-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Print-on-Demand Profit Calculator — Free Margin Tool | Fieldnote">
+<meta property="og:description" content="Free print-on-demand profit calculator: enter base cost, shipping, marketplace fee and ad cost per sale to see profit per unit, margin, break-even price and a 3-price comparison.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/print-on-demand-profit-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Print-on-Demand Profit Calculator — Free Margin Tool | Fieldnote">
+<meta name="twitter:description" content="Free print-on-demand profit calculator: enter base cost, shipping, marketplace fee and ad cost per sale to see profit per unit, margin, break-even price and a 3-price comparison.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary .s strong{color:#fff}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.current td{background:var(--teal-soft);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr);row-gap:0}
+  .input-row .field:last-child,.input-row-3 .field:last-child{margin-bottom:14px}
+  .stat .v{font-size:24px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Print-on-Demand Profit Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Print-on-demand seller calculator · No sign-up</div>
+      <h1>Print-on-Demand Profit Calculator</h1>
+      <p class="lede">Enter your base cost, shipping cost, retail price, marketplace fee and ad cost per sale to see profit per unit, margin, the break-even retail price and how three price points compare — before you upload another design.</p>
+      <p class="hero-note">Works for print-on-demand shops on any marketplace. The fee percentage and every cost are editable so you can model your own supplier and channel. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your product and price</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="base-cost">Base cost ($)</label>
+              <input id="base-cost" type="number" inputmode="decimal" step="0.01" min="0" value="8.50" placeholder="8.50">
+              <span class="hint">What the print provider charges you per unit, before shipping.</span>
+            </div>
+            <div class="field">
+              <label for="shipping-cost">Shipping cost ($)</label>
+              <input id="shipping-cost" type="number" inputmode="decimal" step="0.01" min="0" value="4.99" placeholder="4.99">
+              <span class="hint">Shipping you pay per order. Enter 0 if the buyer pays shipping or it is included in the base cost.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="retail-price">Retail price ($)</label>
+              <input id="retail-price" type="number" inputmode="decimal" step="0.01" min="0.01" value="24.99" placeholder="24.99">
+              <span class="hint">The list price the customer pays for the item, before tax and marketplace shipping charges.</span>
+            </div>
+            <div class="field">
+              <label for="fee-percent">Marketplace fee (%)</label>
+              <input id="fee-percent" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="15" placeholder="15">
+              <span class="hint">Total selling fee as a percentage of the retail price: marketplace commission plus payment processing.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="ad-cost">Ad cost per sale ($)</label>
+            <input id="ad-cost" type="number" inputmode="decimal" step="0.01" min="0" value="2.00" placeholder="2.00">
+            <span class="hint">Advertising spend divided by the number of sales it produces. Enter 0 if you do not run ads.</span>
+          </div>
+
+          <div class="field" style="margin-top:14px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="tshirt" aria-pressed="true">T-shirt · $24.99</button>
+              <button type="button" class="preset-btn" data-preset="mug">Mug · $18.50</button>
+              <button type="button" class="preset-btn" data-preset="loss">Loss check</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate profit</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The profit breakdown</h2>
+          <p class="panel-sub" id="results-sub">For a $24.99 retail price with an $8.50 base cost, $4.99 shipping, 15% marketplace fee and $2.00 ad cost.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Profit per unit</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">After base cost, shipping, fees and ads</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit margin</div>
+              <div class="v" id="out-margin">—</div>
+              <div class="s" id="out-margin-sub">Profit per unit ÷ retail price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even retail price</div>
+              <div class="v" id="out-breakeven">—</div>
+              <div class="s" id="out-breakeven-sub">Lowest price with $0 profit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Marketplace fee</div>
+              <div class="v" id="out-fee">—</div>
+              <div class="s" id="out-fee-sub">Percentage of retail price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total cost per unit</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">Base + shipping + ad + fee</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost before fees</div>
+              <div class="v" id="out-fixed">—</div>
+              <div class="s">Base cost + shipping + ad cost</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Print-on-demand per-unit profit breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Retail price</td><td class="num" id="bd-price">—</td></tr>
+                <tr><td>Base cost</td><td class="num" id="bd-base">—</td></tr>
+                <tr><td>Shipping cost</td><td class="num" id="bd-shipping">—</td></tr>
+                <tr><td>Ad cost per sale</td><td class="num" id="bd-ad">—</td></tr>
+                <tr><td>Marketplace fee <span id="bd-fee-rate"></span></td><td class="num" id="bd-fee">—</td></tr>
+                <tr class="sub"><td>Total cost per unit</td><td class="num" id="bd-total-cost">—</td></tr>
+                <tr class="total"><td>Profit per unit</td><td class="num" id="bd-profit">—</td></tr>
+                <tr><td>Profit margin (profit ÷ retail price)</td><td class="num" id="bd-margin">—</td></tr>
+                <tr><td>Break-even retail price</td><td class="num" id="bd-breakeven">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="form-subhead">Compare three price points</div>
+          <div class="table-scroll">
+            <table class="data" id="compare-table">
+              <caption class="visually-hidden">Profit at three retail price points</caption>
+              <thead>
+                <tr><th scope="col">Price point</th><th scope="col" class="num">Retail</th><th scope="col" class="num">Fee</th><th scope="col" class="num">Profit</th><th scope="col" class="num">Margin</th></tr>
+              </thead>
+              <tbody id="compare-body">
+                <tr><td colspan="5">Enter valid inputs to compare price points.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note warn" id="assumptions-note">
+            <strong>Assumptions:</strong> the marketplace fee is charged as a percentage of the retail price only. Shipping, ad cost, returns, refunds, taxes, design time, samples and subscription fees are not modeled unless you enter them. Figures are estimates for planning, not a guarantee of profit.
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the print-on-demand profit calculator works</h2><span>Simple, transparent formulas</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Profit per unit and margin</h3>
+          <p><strong>Marketplace fee = retail price × fee % ÷ 100.</strong> <strong>Total cost per unit = base cost + shipping cost + ad cost per sale + marketplace fee.</strong> <strong>Profit per unit = retail price − total cost per unit.</strong> <strong>Profit margin = profit per unit ÷ retail price</strong>, shown as a percentage. A negative profit means every sale loses money at that price.</p>
+        </div>
+        <div class="card">
+          <h3>Break-even retail price</h3>
+          <p>The break-even price is the lowest retail price where profit reaches $0 with the same base cost, shipping cost and ad cost. Because the marketplace fee scales with price, break-even is <strong>(base cost + shipping cost + ad cost) ÷ (1 − fee % ÷ 100)</strong>. If the fee is 100%, no price can cover the costs and the calculator shows "Not reachable".</p>
+        </div>
+        <div class="card">
+          <h3>The three price points</h3>
+          <p>The comparison table tests your current retail price against a value price (10% lower, rounded to cents) and a premium price (10% higher, rounded to cents). The fee is recalculated at each price, so you can see how a small price change moves both fee and profit. The row matching your current price is highlighted.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>The fee percentage is your total selling cost: marketplace commission plus payment processing. Check your marketplace's current fee schedule.</li>
+            <li>Shipping cost is what you pay per order. If the buyer pays shipping and it never touches your costs, enter 0.</li>
+            <li>Ad cost per sale is total ad spend divided by attributed sales — not cost per click.</li>
+            <li>Not included: returns and refunds, reshipping, taxes you remit, design time, samples, monthly subscriptions or currency conversion.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two products you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: T-shirt at $24.99</h3>
+          <p>Base cost $8.50, shipping $4.99, retail price $24.99, marketplace fee 15% and ad cost $2.00 per sale.</p>
+          <ul>
+            <li>Marketplace fee: 15% × $24.99 = <strong>$3.7485</strong></li>
+            <li>Cost before fees: $8.50 + $4.99 + $2.00 = <strong>$15.49</strong></li>
+            <li>Total cost per unit: $15.49 + $3.7485 = <strong>$19.2385</strong></li>
+            <li>Profit per unit: $24.99 − $19.2385 = <strong>$5.7515</strong> (shown as $5.75)</li>
+            <li>Profit margin: $5.7515 ÷ $24.99 = <strong>23.0%</strong></li>
+            <li>Break-even price: $15.49 ÷ (1 − 0.15) = <strong>$18.2235</strong> (shown as $18.22)</li>
+            <li>Price points: $22.49 makes about $3.63 (16.1%); $27.49 makes about $7.88 (28.7%)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: Mug at $18.50</h3>
+          <p>Base cost $5.25, shipping $4.50, retail price $18.50, marketplace fee 15% and ad cost $1.50 per sale.</p>
+          <ul>
+            <li>Marketplace fee: 15% × $18.50 = <strong>$2.775</strong></li>
+            <li>Cost before fees: $5.25 + $4.50 + $1.50 = <strong>$11.25</strong></li>
+            <li>Total cost per unit: $11.25 + $2.775 = <strong>$14.025</strong></li>
+            <li>Profit per unit: $18.50 − $14.025 = <strong>$4.475</strong> (shown as $4.48)</li>
+            <li>Profit margin: $4.475 ÷ $18.50 = <strong>24.2%</strong></li>
+            <li>Break-even price: $11.25 ÷ 0.85 = <strong>$13.2353</strong> (shown as $13.24)</li>
+            <li>Price points: $16.65 makes about $2.90 (17.4%); $20.35 makes about $6.05 (29.7%)</li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your print-on-demand numbers organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, platform fees, production costs and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step if you are selling print-on-demand products and want one place for every sale.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function parseNumber(value, label, required) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      if (required) {
+        errors.push(label + " is required.");
+        return null;
+      }
+      return 0;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var baseCost = parseNumber(src.baseCost, "Base cost", true);
+  var shippingCost = parseNumber(src.shippingCost, "Shipping cost", false);
+  var retailPrice = parseNumber(src.retailPrice, "Retail price", true);
+  var feePercent = parseNumber(src.feePercent, "Marketplace fee %", true);
+  var adCost = parseNumber(src.adCost, "Ad cost per sale", false);
+
+  if (baseCost !== null) {
+    if (baseCost < 0) errors.push("Base cost cannot be negative.");
+    else if (baseCost > 1000000) errors.push("Base cost must be $1,000,000 or less.");
+  }
+  if (shippingCost !== null) {
+    if (shippingCost < 0) errors.push("Shipping cost cannot be negative.");
+    else if (shippingCost > 1000000) errors.push("Shipping cost must be $1,000,000 or less.");
+  }
+  if (retailPrice !== null) {
+    if (retailPrice <= 0) errors.push("Retail price must be greater than 0.");
+    else if (retailPrice > 1000000) errors.push("Retail price must be $1,000,000 or less.");
+  }
+  if (feePercent !== null) {
+    if (feePercent < 0) errors.push("Marketplace fee % cannot be negative.");
+    else if (feePercent > 100) errors.push("Marketplace fee % must be between 0 and 100.");
+  }
+  if (adCost !== null) {
+    if (adCost < 0) errors.push("Ad cost per sale cannot be negative.");
+    else if (adCost > 1000000) errors.push("Ad cost per sale must be $1,000,000 or less.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var feeRate = feePercent / 100;
+  var costBeforeFees = baseCost + shippingCost + adCost;
+
+  function pricePoint(label, price) {
+    var fee = price * feeRate;
+    var totalCost = costBeforeFees + fee;
+    var profit = price - totalCost;
+    return {
+      label: label,
+      price: price,
+      fee: fee,
+      totalCost: totalCost,
+      profit: profit,
+      margin: profit / price
+    };
+  }
+
+  var lowPrice = Math.max(0.01, Math.round(retailPrice * 0.9 * 100) / 100);
+  var highPrice = Math.max(0.01, Math.round(retailPrice * 1.1 * 100) / 100);
+  var pricePoints = [
+    pricePoint("Value (−10%)", lowPrice),
+    pricePoint("Current", retailPrice),
+    pricePoint("Premium (+10%)", highPrice)
+  ];
+
+  var marketplaceFee = retailPrice * feeRate;
+  var totalCost = costBeforeFees + marketplaceFee;
+  var profitPerUnit = retailPrice - totalCost;
+  var margin = profitPerUnit / retailPrice;
+  var breakEvenPrice = feeRate < 1 ? costBeforeFees / (1 - feeRate) : null;
+
+  if (profitPerUnit < 0) {
+    if (breakEvenPrice === null) {
+      warnings.push("This price loses money, and with a 100% marketplace fee there is no break-even retail price at these costs.");
+    } else {
+      warnings.push("This price loses money after costs and fees. At these settings the break-even retail price is $" + breakEvenPrice.toFixed(2) + ".");
+    }
+  } else if (profitPerUnit === 0) {
+    warnings.push("This price exactly breaks even: profit per unit is $0.00.");
+  }
+
+  var guidance;
+  if (profitPerUnit < 0) {
+    guidance = "Each sale at $" + retailPrice.toFixed(2) + " loses $" + Math.abs(profitPerUnit).toFixed(2) + " after $" + totalCost.toFixed(2) + " of costs — a " + (margin * 100).toFixed(1) + "% margin.";
+    if (breakEvenPrice !== null) {
+      guidance += " You need a retail price of at least $" + breakEvenPrice.toFixed(2) + " to break even.";
+    } else {
+      guidance += " A 100% marketplace fee leaves no break-even price.";
+    }
+  } else {
+    guidance = "Each sale at $" + retailPrice.toFixed(2) + " brings in $" + profitPerUnit.toFixed(2) + " after $" + totalCost.toFixed(2) + " of costs — a " + (margin * 100).toFixed(1) + "% margin.";
+    if (breakEvenPrice !== null) {
+      guidance += " You cover all costs at a retail price of $" + breakEvenPrice.toFixed(2) + ".";
+    }
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      baseCost: baseCost,
+      shippingCost: shippingCost,
+      adCost: adCost,
+      retailPrice: retailPrice,
+      feePercent: feePercent,
+      feeRate: feeRate,
+      costBeforeFees: costBeforeFees,
+      marketplaceFee: marketplaceFee,
+      totalCost: totalCost,
+      profitPerUnit: profitPerUnit,
+      margin: margin,
+      breakEvenPrice: breakEvenPrice,
+      pricePoints: pricePoints,
+      guidance: guidance
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  var $ = function (id) { return document.getElementById(id); };
+
+  var baseEl = $("base-cost"), shippingEl = $("shipping-cost"), retailEl = $("retail-price");
+  var feeEl = $("fee-percent"), adEl = $("ad-cost");
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    tshirt: { base: "8.50", shipping: "4.99", retail: "24.99", fee: "15", ad: "2.00" },
+    mug: { base: "5.25", shipping: "4.50", retail: "18.50", fee: "15", ad: "1.50" },
+    loss: { base: "15", shipping: "5", retail: "20", fee: "20", ad: "3" }
+  };
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(x * 100) + "%"; }
+  function signedUsd(x) { return (x < 0 ? "-" : "") + usd.format(Math.abs(x) < 0.005 ? 0 : Math.abs(x)); }
+
+  function applyPreset(name) {
+    var p = PRESETS[name];
+    if (!p) return;
+    baseEl.value = p.base;
+    shippingEl.value = p.shipping;
+    retailEl.value = p.retail;
+    feeEl.value = p.fee;
+    adEl.value = p.ad;
+    presets.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === name ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = ["out-profit", "out-profit-sub", "out-margin", "out-margin-sub", "out-breakeven", "out-breakeven-sub", "out-fee", "out-fee-sub", "out-cost", "out-cost-sub", "out-fixed", "bd-price", "bd-base", "bd-shipping", "bd-ad", "bd-fee", "bd-fee-rate", "bd-total-cost", "bd-profit", "bd-margin", "bd-breakeven"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-profit-sub").textContent = "After base cost, shipping, fees and ads";
+    $("out-margin-sub").textContent = "Profit per unit ÷ retail price";
+    $("out-breakeven-sub").textContent = "Lowest price with $0 profit";
+    $("out-fee-sub").textContent = "Percentage of retail price";
+    $("out-cost-sub").textContent = "Base + shipping + ad + fee";
+    $("compare-body").innerHTML = '<tr><td colspan="5">Enter valid inputs to compare price points.</td></tr>';
+    guidanceEl.textContent = "Fix the inputs above to see profit, margin and the break-even price.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var result = window.calcTool({
+      baseCost: baseEl.value,
+      shippingCost: shippingEl.value,
+      retailPrice: retailEl.value,
+      feePercent: feeEl.value,
+      adCost: adEl.value
+    });
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid product and price details to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    var isLoss = v.profitPerUnit < 0;
+
+    $("results-sub").textContent = "For a " + fmtUsd(v.retailPrice) + " retail price with a " + fmtUsd(v.baseCost) + " base cost, " + fmtUsd(v.shippingCost) + " shipping, " + v.feePercent + "% marketplace fee and " + fmtUsd(v.adCost) + " ad cost per sale.";
+
+    $("out-profit").textContent = signedUsd(v.profitPerUnit);
+    $("out-profit-sub").textContent = isLoss ? "Loss per unit after base cost, shipping, fees and ads" : "After base cost, shipping, fees and ads";
+    $("out-margin").textContent = fmtPct(v.margin);
+    $("out-margin-sub").textContent = signedUsd(v.profitPerUnit) + " ÷ " + fmtUsd(v.retailPrice) + " retail price";
+    $("out-breakeven").textContent = v.breakEvenPrice === null ? "Not reachable" : fmtUsd(v.breakEvenPrice);
+    $("out-breakeven-sub").textContent = v.breakEvenPrice === null ? "A 100% fee leaves no break-even point" : "Lowest price with $0 profit";
+    $("out-fee").textContent = fmtUsd(v.marketplaceFee);
+    $("out-fee-sub").textContent = fmtPct(v.feeRate) + " of retail price";
+    $("out-cost").textContent = fmtUsd(v.totalCost);
+    $("out-cost-sub").textContent = "Base + shipping + ad + fee";
+    $("out-fixed").textContent = fmtUsd(v.costBeforeFees);
+    guidanceEl.textContent = v.guidance;
+
+    $("bd-price").textContent = fmtUsd(v.retailPrice);
+    $("bd-base").textContent = fmtUsd(v.baseCost);
+    $("bd-shipping").textContent = fmtUsd(v.shippingCost);
+    $("bd-ad").textContent = fmtUsd(v.adCost);
+    $("bd-fee-rate").textContent = "— " + v.feePercent + "% of retail";
+    $("bd-fee").textContent = fmtUsd(v.marketplaceFee);
+    $("bd-total-cost").textContent = fmtUsd(v.totalCost);
+    $("bd-profit").textContent = signedUsd(v.profitPerUnit);
+    $("bd-margin").textContent = fmtPct(v.margin);
+    $("bd-breakeven").textContent = v.breakEvenPrice === null ? "Not reachable" : fmtUsd(v.breakEvenPrice);
+
+    var body = $("compare-body");
+    body.innerHTML = "";
+    v.pricePoints.forEach(function (pt) {
+      var tr = document.createElement("tr");
+      if (pt.label === "Current") tr.className = "current";
+      var cells = [
+        [pt.label, ""],
+        [fmtUsd(pt.price), "num"],
+        [fmtUsd(pt.fee), "num"],
+        [signedUsd(pt.profit), "num"],
+        [fmtPct(pt.margin), "num"]
+      ];
+      cells.forEach(function (cell) {
+        var td = document.createElement("td");
+        td.textContent = cell[0];
+        if (cell[1]) td.className = cell[1];
+        tr.appendChild(td);
+      });
+      body.appendChild(tr);
+    });
+
+    var lines = [
+      "Print-on-demand profit estimate",
+      "Retail price: " + fmtUsd(v.retailPrice),
+      "Base cost: " + fmtUsd(v.baseCost),
+      "Shipping cost: " + fmtUsd(v.shippingCost),
+      "Ad cost per sale: " + fmtUsd(v.adCost),
+      "Marketplace fee (" + v.feePercent + "%): " + fmtUsd(v.marketplaceFee),
+      "Total cost per unit: " + fmtUsd(v.totalCost),
+      "Profit per unit: " + signedUsd(v.profitPerUnit),
+      "Profit margin: " + fmtPct(v.margin),
+      "Break-even retail price: " + (v.breakEvenPrice === null ? "not reachable" : fmtUsd(v.breakEvenPrice)),
+      "Price points: " + v.pricePoints.map(function (pt) {
+        return pt.label + " at " + fmtUsd(pt.price) + " → " + signedUsd(pt.profit) + " (" + fmtPct(pt.margin) + ")";
+      }).join("; "),
+      "Estimate only — confirm current marketplace fees and your supplier costs."
+    ];
+    lastSummary = lines.join("\n");
+  }
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPreset(btn.getAttribute("data-preset"));
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  [baseEl, shippingEl, retailEl, feeEl, adEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset("tshirt");
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset("tshirt");
+  calculate();
+})();
+</script>
+</body>
+</html>

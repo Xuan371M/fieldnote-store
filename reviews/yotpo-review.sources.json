@@ -1,0 +1,1246 @@
+{
+  "page": "store/site/reviews/yotpo-review.html",
+  "slug": "yotpo-review",
+  "title": "Yotpo Review: Pricing, Reviews & UGC Features, Limits and Fit for Growing Stores",
+  "primary_keyword": "yotpo review",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States (USD pricing as displayed on yotpo.com)",
+  "methodology": "Source-verified review of Yotpo Reviews & UGC for growing ecommerce stores, based only on Yotpo's official pricing pages, product pages, support (help center) articles and developer documentation listed in sources, checked on 2026-12-31. The Reviews & UGC pricing page was rendered in headless Chrome and the monthly order volume slider was set to 50, 51, 100, 101, 250, 251, 500, 501, 1,000, 1,001, 2,000, 3,000, 5,000, 5,001, 6,000, 10,000 and 80,000 orders; displayed card prices were cross-checked against the page's pricing manifest JSON. Prices are monthly subscription prices in USD as displayed, exclusive of taxes. Feature, help-center and API descriptions are quoted from Yotpo's pages. Pros, cons and verdict are Fieldnote editorial assessment based on the cited facts. The reviewer did not create an account, install the app or test Yotpo hands-on. Vendor marketing claims (for example 35K+ brands, 660M+ live reviews, 800+ stores moderated, up to 20x more reviews on retailer sites and 4% higher net retention) are attributed to Yotpo and marked as vendor claims; no star ratings, customer reviews, testimonials or independent performance statistics are used.",
+  "checked_date_note": "All pricing, plan-limit, feature, help-center and API claims were checked on 2026-12-31 (America/Los_Angeles) against the official URLs recorded on each claim. The Reviews & UGC pricing page was read at multiple monthly order volume slider positions and its rendered card prices were cross-checked against the page's pricing manifest JSON. The Loyalty & Referrals, Bundle and Discover pricing pages were also rendered in headless Chrome. Help-center articles and developer docs were read on the checked date. Promotions, prices, plan limits and features change frequently; re-verify before publishing or purchasing.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until an affiliate program is connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Yotpo, and our assessment is based on the official pricing, product, support and developer pages cited on this page, checked December 31, 2026.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:yotpo:https://www.yotpo.com/}}",
+      "program": "yotpo",
+      "destination": "https://www.yotpo.com/",
+      "status": "placeholder — affiliate program/tracking link not connected",
+      "placements": [
+        "intro CTA row (Visit Yotpo)",
+        "verdict CTA row (Visit Yotpo)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:yotpo:https://www.yotpo.com/pricing/reviews/}}",
+      "program": "yotpo",
+      "destination": "https://www.yotpo.com/pricing/reviews/",
+      "status": "placeholder — affiliate program/tracking link not connected",
+      "placements": [
+        "intro CTA row (See Yotpo Reviews pricing)",
+        "verdict CTA row (Check current Yotpo Reviews pricing)"
+      ]
+    }
+  ],
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:yotpo:https://www.yotpo.com/}}",
+      "program": "yotpo",
+      "program_name": "Yotpo",
+      "destination": "https://www.yotpo.com/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "intro CTA row (Visit Yotpo)",
+        "verdict CTA row (Visit Yotpo)"
+      ],
+      "status": "placeholder — affiliate program/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:yotpo:https://www.yotpo.com/pricing/reviews/}}",
+      "program": "yotpo",
+      "program_name": "Yotpo Reviews & UGC",
+      "destination": "https://www.yotpo.com/pricing/reviews/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "intro CTA row (See Yotpo Reviews pricing)",
+        "verdict CTA row (Check current Yotpo Reviews pricing)"
+      ],
+      "status": "placeholder — affiliate program/tracking link not connected"
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official Yotpo pages in the body and Sources and checked dates section are plain citation links with rel='nofollow noopener' and are not affiliate links.",
+  "internal_links": [
+    "yotpo-review.sources.json",
+    "../products/social-media-template-pack.html",
+    "../blog/social-media-content-calendar-guide.html",
+    "../tools/engagement-rate-calculator.html",
+    "../blog/affiliate-marketing-beginner-guide.html",
+    "../products/bundle.html"
+  ],
+  "page_cta": {
+    "product": "social-media-template-pack",
+    "product_name": "Social Media Template Pack",
+    "price": 12,
+    "product_page": "../products/social-media-template-pack.html",
+    "cover": "../covers/social-media-template-pack.png",
+    "placement": "CTA card after the article body"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.yotpo.com/pricing/reviews/",
+      "title": "Yotpo Reviews & UGC Pricing",
+      "checked_date": "2026-12-31",
+      "used_for": "Reviews & UGC plans, tier prices by monthly order volume (rendered in headless Chrome at 50–80,000 orders and read from the page's pricing manifest JSON), plan feature summary, platform, billing and order-limit FAQ"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.yotpo.com/pricing/",
+      "title": "Yotpo Pricing overview",
+      "checked_date": "2026-12-31",
+      "used_for": "Product lineup (Reviews & UGC, Loyalty & Referrals, Discover, bundle) and pricing FAQ"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.yotpo.com/pricing/loyalty/",
+      "title": "Yotpo Loyalty & Referrals Pricing",
+      "checked_date": "2026-12-31",
+      "used_for": "Loyalty & Referrals Free plan and Pro pricing"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.yotpo.com/pricing/bundle/",
+      "title": "Yotpo Bundle Pricing",
+      "checked_date": "2026-12-31",
+      "used_for": "Reviews + Loyalty bundle Pro pricing and FAQ"
+    },
+    {
+      "id": "S5",
+      "url": "https://www.yotpo.com/pricing/discover/",
+      "title": "Yotpo Discover Pricing",
+      "checked_date": "2026-12-31",
+      "used_for": "Discover Growing brands price and custom-quote tiers"
+    },
+    {
+      "id": "S6",
+      "url": "https://www.yotpo.com/platform/reviews/",
+      "title": "Yotpo Reviews platform page",
+      "checked_date": "2026-12-31",
+      "used_for": "Capabilities overview, AI discoverability positioning, 6 on-brand widgets, syndication channels, vendor counts"
+    },
+    {
+      "id": "S7",
+      "url": "https://www.yotpo.com/platform/reviews/collection/",
+      "title": "Yotpo Review collection",
+      "checked_date": "2026-12-31",
+      "used_for": "Smart Prompts, custom questions, in-mail forms, visual reviews, multi-product requests, Google seller ratings, ESP integrations"
+    },
+    {
+      "id": "S8",
+      "url": "https://www.yotpo.com/platform/reviews/display/",
+      "title": "Yotpo Onsite display",
+      "checked_date": "2026-12-31",
+      "used_for": "AI summaries, AI filters and search, widget customization, authenticity badges, speed and trust signals"
+    },
+    {
+      "id": "S9",
+      "url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "title": "Yotpo Review management (moderation)",
+      "checked_date": "2026-12-31",
+      "used_for": "Moderation workspace, AI moderation (sentiment, auto-publish, profanity and spam), expert moderation, CRM workflows, FTC-aligned compliance"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.yotpo.com/platform/reviews/syndication/",
+      "title": "Yotpo Review syndication",
+      "checked_date": "2026-12-31",
+      "used_for": "Retail, social, search and review-network syndication; vendor marketing claims"
+    },
+    {
+      "id": "S11",
+      "url": "https://support.yotpo.com/docs/free-growth-plans-faq",
+      "title": "Yotpo Support: Free & Starter Plans FAQ",
+      "checked_date": "2026-12-31",
+      "used_for": "Free and Starter review request allowances, outgoing email caps, Kickstart Credits, over-limit behavior, manual site review requests"
+    },
+    {
+      "id": "S12",
+      "url": "https://support.yotpo.com/docs/extending-your-monthly-order-limit-with-reviews-booster",
+      "title": "Yotpo Support: Extending your monthly order limit with Reviews Booster",
+      "checked_date": "2026-12-31",
+      "used_for": "Reviews Booster eligibility, per-additional-order pricing example, spending cap, billing behavior"
+    },
+    {
+      "id": "S13",
+      "url": "https://support.yotpo.com/docs/creating-a-review-request",
+      "title": "Yotpo Support: Creating a Review Request",
+      "checked_date": "2026-12-31",
+      "used_for": "Default 14-day send timing, 6-month order limit, Shopify delivery-based timing, test email limit, email customization availability, follow-ups"
+    },
+    {
+      "id": "S14",
+      "url": "https://support.yotpo.com/docs/kickstart-credits-faq",
+      "title": "Yotpo Support: Kickstart Credits FAQ",
+      "checked_date": "2026-12-31",
+      "used_for": "Kickstart Credit rules, annual plan exclusion, retroactive order windows, site review exclusion"
+    },
+    {
+      "id": "S15",
+      "url": "https://docs.yotpo.com/docs/reviews-guidelines-and-conventions",
+      "title": "Yotpo API Guidelines & Conventions",
+      "checked_date": "2026-12-31",
+      "used_for": "API authentication, pagination limits, rate limiting, 429 handling, data freshness"
+    },
+    {
+      "id": "S16",
+      "url": "https://docs.yotpo.com/reference/retrieve-all-reviews",
+      "title": "Yotpo API: Retrieve all reviews",
+      "checked_date": "2026-12-31",
+      "used_for": "Retrieve all reviews rate limit, page size recommendation and data delay"
+    },
+    {
+      "id": "S17",
+      "url": "https://docs.yotpo.com/reference/create-review",
+      "title": "Yotpo API: Create review",
+      "checked_date": "2026-12-31",
+      "used_for": "Create review rate limit"
+    },
+    {
+      "id": "S18",
+      "url": "https://www.yotpo.com/integrations/shopify/",
+      "title": "Yotpo Shopify integration",
+      "checked_date": "2026-12-31",
+      "used_for": "One-click Shopify install, order-based review requests, galleries and tracking"
+    },
+    {
+      "id": "S19",
+      "url": "https://www.yotpo.com/integrations/",
+      "title": "Yotpo Integrations directory",
+      "checked_date": "2026-12-31",
+      "used_for": "Featured integrations (Attentive, Omnisend, Gorgias, Klaviyo Customer Hub) and integration catalogue"
+    }
+  ],
+  "claims": [
+    {
+      "id": "yotpo-five-plans",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Number of Reviews & UGC plans",
+      "value": "Five plans: Free, Starter, Pro, Premium and Enterprise",
+      "quote": "Yotpo Reviews & UGC has five plans. Free is $0/month and is available up to 50 orders per month.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-free-price",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Free plan price and order allowance",
+      "value": "$0/month up to 50 orders per month",
+      "quote": "Free is $0/month and is available up to 50 orders per month.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-range",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Starter plan price range",
+      "value": "From $15/month up to $129/month at 1,000 orders",
+      "quote": "Starter starts at $15/month and scales with your monthly order volume, up to $129/month at 1,000 orders.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-range",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro plan starting price",
+      "value": "From $119/month, scaling with monthly order volume",
+      "quote": "Pro starts at $119/month and scales up based on your monthly order volume.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-premium-enterprise-quote",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Premium and Enterprise pricing model",
+      "value": "Custom-quoted",
+      "quote": "Premium and enterprise are custom-quoted based on your business needs – contact sales for pricing.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-50",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Starter tier 0–50 orders",
+      "value": "$15/month, Up to 50 orders per month",
+      "quote": "{\"min_orders\":0,\"max_orders\":50,\"price\":15,\"disabled\":false,\"volume_label\":\"Up to 50 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-100",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Starter tier 51–100 orders",
+      "value": "$24/month, Up to 100 orders per month",
+      "quote": "{\"min_orders\":51,\"max_orders\":100,\"price\":24,\"disabled\":false,\"volume_label\":\"Up to 100 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-250",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Starter tier 101–250 orders",
+      "value": "$59/month, Up to 250 orders per month",
+      "quote": "{\"min_orders\":101,\"max_orders\":250,\"price\":59,\"disabled\":false,\"volume_label\":\"Up to 250 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-500",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Starter tier 251–500 orders",
+      "value": "$89/month, Up to 500 orders per month",
+      "quote": "{\"min_orders\":251,\"max_orders\":500,\"price\":89,\"disabled\":false,\"volume_label\":\"Up to 500 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-1000",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Starter tier 501–1,000 orders",
+      "value": "$129/month, Up to 1,000 orders per month",
+      "quote": "{\"min_orders\":501,\"max_orders\":1000,\"price\":129,\"disabled\":false,\"volume_label\":\"Up to 1,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-cap",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Starter tier above 1,000 orders (disabled)",
+      "value": "$129/month, Up to 1,000 orders per month — card disabled above 1,000 orders",
+      "quote": "{\"min_orders\":1001,\"max_orders\":null,\"price\":129,\"disabled\":true,\"volume_label\":\"Up to 1,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-250",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier 0–250 orders",
+      "value": "$119/month, Up to 250 orders per month",
+      "quote": "{\"min_orders\":0,\"max_orders\":250,\"price\":119,\"disabled\":false,\"volume_label\":\"Up to 250 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-500",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier 251–500 orders",
+      "value": "$169/month, Up to 500 orders per month",
+      "quote": "{\"min_orders\":251,\"max_orders\":500,\"price\":169,\"disabled\":false,\"volume_label\":\"Up to 500 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-1000",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier 501–1,000 orders",
+      "value": "$269/month, Up to 1,000 orders per month",
+      "quote": "{\"min_orders\":501,\"max_orders\":1000,\"price\":269,\"disabled\":false,\"volume_label\":\"Up to 1,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-2000",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier 1,001–2,000 orders",
+      "value": "$299/month, Up to 2,000 orders per month",
+      "quote": "{\"min_orders\":1001,\"max_orders\":2000,\"price\":299,\"disabled\":false,\"volume_label\":\"Up to 2,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-3000",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier 2,001–3,000 orders",
+      "value": "$329/month, Up to 3,000 orders per month",
+      "quote": "{\"min_orders\":2001,\"max_orders\":3000,\"price\":329,\"disabled\":false,\"volume_label\":\"Up to 3,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-5000",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier 3,001–5,000 orders",
+      "value": "$379/month, Up to 5,000 orders per month",
+      "quote": "{\"min_orders\":3001,\"max_orders\":5000,\"price\":379,\"disabled\":false,\"volume_label\":\"Up to 5,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-top",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier 5,001–5,999 orders",
+      "value": "$429/month, Up to 7,000 orders per month",
+      "quote": "{\"min_orders\":5001,\"max_orders\":5999,\"price\":429,\"disabled\":false,\"volume_label\":\"Up to 7,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-cap",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Pro tier above 5,999 orders (disabled)",
+      "value": "$429/month, Up to 7,000 orders per month — card disabled above 5,999 orders",
+      "quote": "{\"min_orders\":6000,\"max_orders\":null,\"price\":429,\"disabled\":true,\"volume_label\":\"Up to 7,000 orders per month\"}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-recommended-ranges",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Recommended badge order ranges",
+      "value": "Starter 0–500 orders; Pro 501–5,000; Premium 5,001–5,999; Enterprise 6,000+",
+      "quote": "Starter recommended 0–500: {\"label\":\"Recommended\",\"min_orders\":0,\"max_orders\":500} | Pro recommended 501–5,000: {\"label\":\"Recommended\",\"min_orders\":501,\"max_orders\":5000} | Premium recommended 5,001–5,999: {\"label\":\"Recommended\",\"min_orders\":5001,\"max_orders\":5999} | Enterprise recommended 6,000+: {\"label\":\"Recommended\",\"min_orders\":6000,\"max_orders\":null}",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-free-includes",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "What the Free plan includes",
+      "value": "Automatic review requests, reviews widget with star ratings, moderation tools, SEO page, analytics dashboard, email support, 200 bonus review credits in first month",
+      "quote": "Free covers the essentials: automatic review requests, a reviews widget with star ratings, moderation tools, an SEO page, an analytics dashboard, and email support, plus 200 bonus review credits in your first month.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-includes",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "What Starter adds",
+      "value": "Photo and video reviews, manual review requests, remove Yotpo branding, Google Rich Snippets, reviews carousel, live chat support",
+      "quote": "Starter adds photo and video reviews, manual review requests, the option to remove Yotpo branding, Google Rich Snippets for search results, a reviews carousel, and live chat support.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-pro-includes",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "What Pro adds",
+      "value": "AI review summaries and smart sorting, seller ratings, Community Q&A, custom questions, multi-user access, Google Shopping Ads syndication, Klaviyo and Gorgias integrations, 24/7 support",
+      "quote": "Pro adds AI-powered review summaries and smart sorting, seller ratings, Community Q&A, custom questions in review requests, multi-user account access, syndication to Google Shopping Ads, integrations with tools like Klaviyo and Gorgias, and 24/7 support.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-premium-includes",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "What Premium adds",
+      "value": "AI review highlights and smart filters, custom CSS editor, multi-store management, API and webhook access, AI insights dashboard, dedicated onboarding manager and customer success strategist",
+      "quote": "Premium adds AI-powered review highlights and smart filters, a custom CSS editor for full design control, multi-store management, API and webhook access, an AI insights dashboard, and a dedicated onboarding manager and customer success strategist.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-enterprise-includes",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "What Enterprise adds",
+      "value": "Multi-market and multi-brand scaling, dedicated security and compliance, project management, priority access to professional services",
+      "quote": "Enterprise builds on Premium with support for scaling across multiple markets and brands, dedicated security and compliance, project management, and priority access to Yotpo’s professional services team.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-billing-terms",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Contract terms",
+      "value": "Month-to-month plans and annual contracts available",
+      "quote": "We have plans designed for every kind of business including flexible month-to-month plans for those just getting started as well as annual contracts for brands looking for extra service and support.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-platforms-faq",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Supported ecommerce platforms",
+      "value": "Shopify, Shopify Plus, Salesforce Commerce Cloud, Adobe Commerce (Magento), BigCommerce, WooCommerce, plus API integration; non-Shopify platforms may require additional implementation and maintenance fees",
+      "quote": "Yotpo integrates with all the top ecommerce platforms, including Shopify, Shopify Plus, Salesforce Commerce Cloud, Adobe Commerce (Formerly Magento), BigCommerce, and WooCommerce. It also supports API integration. Please note that non-shopify platforms may require additional implementation and maintenance fees.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-multi-domain",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Multiple domains support",
+      "value": "Supported on a customized plan; additional fees may apply",
+      "quote": "Yes, Yotpo supports multiple domains. Talk to us and we can set up a customized plan. Additional fees may apply.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-order-limit-faq",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "What happens at the order limit",
+      "value": "Pro brands can enable Reviews Booster for an additional fee or upgrade and pay the prorated difference",
+      "quote": "Brands on our Pro plan may either activate the reviews booster to automatically allow additional review requests to be sent as the order limit is exceeded for an additional fee or upgrade to a plan with more orders paying for only the prorated difference in the fee for the upgraded package.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-kickstart",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Kick-start Credits by plan",
+      "value": "Free 200, Starter 200, Pro 200, Premium Unlimited",
+      "quote": "Kick-start Credits 200 200 200 Unlimited",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-visual-ugc",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Visual UGC availability",
+      "value": "Pro: Add-on for annual plan; Premium: Included",
+      "quote": "Visual UGC: Pro — Add-on for annual plan; Premium — Included",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-galleries",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Social Media Galleries availability",
+      "value": "Pro: Photos; Premium: Photos + Videos",
+      "quote": "Social Media Galleries: Pro — Photos; Premium — Photos + Videos",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-integrations",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Klaviyo and Gorgias integration availability",
+      "value": "Pro and Premium: Included",
+      "quote": "Klaviyo Integration: Pro — Included; Premium — Included. Gorgias Integration: Pro — Included; Premium — Included.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-api-webhooks",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "API and webhooks availability",
+      "value": "Premium: Included",
+      "quote": "Integrate via API & Webhooks: Premium — Included",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-advanced-integrations",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Help desk integrations and integration network availability",
+      "value": "Premium: Included",
+      "quote": "Help Desk Integrations: Premium — Included. Access to an Integration Network: Premium — Included.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-support",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Support by plan",
+      "value": "Email support Starter+; Live chat AI chatbot on Free, Starter and Pro and Included on Premium; 24/7 technical support Pro+; onboarding manager and customer success management on Premium",
+      "quote": "Email Support: Starter — Included; Pro — Included; Premium — Included. Live Chat Support: Free, Starter, Pro — AI chatbot; Premium — Included. 24/7 Technical Support: Pro — Included; Premium — Included. Customer onboarding manager: Premium — Included. Customer Success Management: Premium — Included.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-multiuser",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Multi-user and multi-store management availability",
+      "value": "Premium: Included",
+      "quote": "Multi-User Management: Premium — Included. Multi-Store Management: Premium — Included.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-analytics",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Analytics features by plan",
+      "value": "Reporting templates Pro+; AI Insights Premium; Reviews Atlas Premium (Talk to us)",
+      "quote": "Reporting Templates: Pro — Included; Premium — Included. AI Insights: Premium — Included. Reviews Atlas: Premium — Talk to us.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-syndication",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Syndication features by plan",
+      "value": "Google Shopping Ads Starter+; Facebook, Instagram and TikTok social syndication Pro+; retail syndication and retail partners syndication (BV & PR) Premium add-ons",
+      "quote": "Share to Google Shopping Ads: Starter — Included; Pro — Included; Premium — Included. Social syndication – Facebook, Instagram, and TikTok: Pro — Included; Premium — Included. Retail syndication: Premium — Add-on. Retail partners syndication with BV & PR: Premium — Add-on.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-moderation-addons",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Moderation add-ons and AI comments",
+      "value": "AI-assisted Comments Premium (Talk to us); Live Moderation Premium add-on",
+      "quote": "AI-assisted Comments: Premium — Talk to us. Live Moderation: Premium — Add-on.",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-table-sampling",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Product Sampling availability",
+      "value": "Pro and Premium: Add-on (pricing cards also list Product Sampling as an add-on on Pro, Premium and Enterprise)",
+      "quote": "Sampling: Send free products in exchange for reviews — Pro: Add-on; Premium: Add-on. Pricing cards on Pro, Premium and Enterprise: Product Sampling: get more reviews (add-on).",
+      "source_url": "https://www.yotpo.com/pricing/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-free-requests",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Free plan review request allowance",
+      "value": "Up to 50 orders a month and up to 500 outgoing emails",
+      "quote": "Free Plan customers can send automatic review request emails for up to 50 orders a month, with up to 500 outgoing emails (including follow-up emails and multiple product purchases).",
+      "source_url": "https://support.yotpo.com/docs/free-growth-plans-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-free-kickstart-credits",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Free and Starter Kickstart Credits",
+      "value": "200 Kickstart Credits during the first month",
+      "quote": "Additionally, when first signing up, customers enjoy 200 Kickstart Credits that allow them to send an additional 200 review requests during the first month of Using Yotpo.",
+      "source_url": "https://support.yotpo.com/docs/free-growth-plans-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-starter-requests",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Starter plan review request allowance",
+      "value": "Starter 100 allows 100 automatic review request emails per month; each Starter plan allows up to 2,000 outgoing emails",
+      "quote": "Starter 100 allows for 100 automatic review request emails per month, Starter 200 allow for 200 Automatic Review Requests per month etc. Each Starter plan allows for up to 2,000 outgoing emails (including follow-up emails and multiple product purchases).",
+      "source_url": "https://support.yotpo.com/docs/free-growth-plans-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-manual-site-requests",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Manual site review requests",
+      "value": "Included in all Starter plans",
+      "quote": "In addition, all Starter Plans include the manual site review request feature that allows them to send out targeted site review requests to quickly establish a sterling reputation for their business.",
+      "source_url": "https://support.yotpo.com/docs/free-growth-plans-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-exceed-cap",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "What happens when the monthly order limit is exceeded",
+      "value": "Review request emails are capped for the month",
+      "quote": "If you exceed your order limit for the month, your review request emails will be capped.",
+      "source_url": "https://support.yotpo.com/docs/free-growth-plans-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-booster-eligible",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Reviews Booster eligibility",
+      "value": "Starter and Pro plans",
+      "quote": "You can enable Reviews Booster on Starter and Pro plans.",
+      "source_url": "https://support.yotpo.com/docs/extending-your-monthly-order-limit-with-reviews-booster",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-booster-example",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Reviews Booster pricing example",
+      "value": "Starter 50 plan $15/month plus $0.20 per additional order (10 extra orders = $2)",
+      "quote": "Our Starter 50 plan gives you 50 monthly orders with a monthly subscription fee of $15. Let’s say you choose to allow a maximum of 25 additional orders per month. Of these 25 additional orders, you use 10. In this case, you’ll pay $15 for the subscription plan + $2 (10*$0.20) for the additional orders.",
+      "source_url": "https://support.yotpo.com/docs/extending-your-monthly-order-limit-with-reviews-booster",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-booster-cap",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Reviews Booster spending cap",
+      "value": "Cap on additional orders available",
+      "quote": "You can cap your additional orders to make sure you stay in control of your spending, and you won’t be charged for any additional orders you don’t use.",
+      "source_url": "https://support.yotpo.com/docs/extending-your-monthly-order-limit-with-reviews-booster",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-request-default-14",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Default review request timing",
+      "value": "14 days after the order is processed",
+      "quote": "By default, we will send review request emails 14 days after the order is processed.",
+      "source_url": "https://support.yotpo.com/docs/creating-a-review-request",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-request-6-months",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Automatic request age limit",
+      "value": "Orders older than 6 months cannot receive automatic review requests",
+      "quote": "It is not possible to send automatic review requests for orders that are older than 6 months.",
+      "source_url": "https://support.yotpo.com/docs/creating-a-review-request",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-delivery-timing",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Delivery-based review request timing",
+      "value": "Shopify Starter+ users can schedule requests based on delivery date instead of purchase date",
+      "quote": "For Shopify users on the Starter plan and above, you can schedule review request emails based on the delivery date instead of the purchase date.",
+      "source_url": "https://support.yotpo.com/docs/creating-a-review-request",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-test-emails",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Test email allowance",
+      "value": "Up to 10 test emails per day per account",
+      "quote": "Each account can send up to 10 test emails per day.",
+      "source_url": "https://support.yotpo.com/docs/creating-a-review-request",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-customize-email",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Email customization availability",
+      "value": "Customize Email only on Starter, Pro, Premium and Enterprise",
+      "quote": "The “Customize Email” option is only available for Starter, Pro, Premium, and Enterprise Plans.",
+      "source_url": "https://support.yotpo.com/docs/creating-a-review-request",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-kickstart-200",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Kickstart Credits amount",
+      "value": "200 kickstart credits during the first month on free or monthly plans",
+      "quote": "If you're on a free or monthly Yotpo plan, you'll receive 200 kickstart credits during your first month - in addition to the monthly order amount included in your plan!",
+      "source_url": "https://support.yotpo.com/docs/kickstart-credits-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-kickstart-no-annual",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Kickstart Credits on annual plans",
+      "value": "Not issued for annual plans",
+      "quote": "Kickstart credits are not issued for annual plans as these plans do not impose limits on orders.",
+      "source_url": "https://support.yotpo.com/docs/kickstart-credits-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-kickstart-windows",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Retroactive order pull window",
+      "value": "Shopify and BigCommerce 150 days; Adobe Commerce and WooCommerce 90 days",
+      "quote": "Shopify and Bigcommerce stores: Orders from the past 150 days are pulled retroactively ... Adobe Commerce and WooCommerce stores: Orders from the past 90 days are pulled retroactively",
+      "source_url": "https://support.yotpo.com/docs/kickstart-credits-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-kickstart-not-site",
+      "provider": "Yotpo",
+      "topic": "Limits",
+      "claim": "Kickstart Credits and site reviews",
+      "value": "Cannot be applied to site review requests",
+      "quote": "As Kickstart Credits are product review requests which are synced with past orders, it is not possible to apply Kickstart Credits towards site review requests.",
+      "source_url": "https://support.yotpo.com/docs/kickstart-credits-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-platform-overview",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Reviews platform positioning",
+      "value": "Collection, syndication and UGC platform",
+      "quote": "From fast, compliant collection to omnichannel syndication, Yotpo delivers authentic reviews and UGC that build trust, power AI recommendations, and drive conversions everywhere you sell.",
+      "source_url": "https://www.yotpo.com/platform/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-six-widgets",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Onsite display widgets",
+      "value": "AI-powered sorting, summaries and 6 on-brand widgets",
+      "quote": "Conversion-oriented onsite display surfaces the most persuasive reviews and UGC with AI-powered sorting, summaries, and 6 on-brand widgets.",
+      "source_url": "https://www.yotpo.com/platform/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-syndication-channels",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Syndication channels",
+      "value": "Google, Meta, TikTok Shop, the Shop app and major retail partners",
+      "quote": "Maximize visibility with review syndication across Google, Meta, TikTok Shop, the Shop app, and major retail partners.",
+      "source_url": "https://www.yotpo.com/platform/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-vendor-counts",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Vendor marketing counts",
+      "value": "35K+ brands and 660M+ live reviews (vendor claims on Yotpo's page, not independently verified)",
+      "quote": "35K+ brands across the globe 660M+ live reviews collected",
+      "source_url": "https://www.yotpo.com/platform/reviews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-smart-prompts",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Smart Prompts",
+      "value": "AI suggests review topics",
+      "quote": "Smart Prompts AI identifies the topics shoppers care about and guides reviewers to cover them, driving conversions on each PDP.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-custom-questions",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Custom questions",
+      "value": "Tailored questions per product and customer",
+      "quote": "Custom questions Tailor questions to the product and customer so every review delivers relevant, decision-driving content.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-inmail",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "In-mail review forms",
+      "value": "Customers can submit reviews from their inbox",
+      "quote": "In-mail forms Let customers submit reviews directly from their inbox with no extra clicks or drop-off.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-visual",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Visual reviews",
+      "value": "Customers can share photos and videos",
+      "quote": "Visual reviews Make it easy for customers to share photos and videos that build trust and showcase real product experiences.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-multi-product",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Multi-product review requests",
+      "value": "Review every item in an order in one email flow",
+      "quote": "Single flow, multiple reviews Let customers review every item in their order through one streamlined email experience.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-google-seller",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Google seller ratings",
+      "value": "Collect site and service feedback alongside product reviews",
+      "quote": "Google seller ratings Collect site and service feedback alongside product reviews to help power your Google Seller Ratings.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-bundles",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Reviews on bundles and sets",
+      "value": "Requests on bundle purchases can be used on bundle and item PDPs",
+      "quote": "Reviews on bundles & sets Send review requests on bundle purchases to be used on both the bundle and individual items PDPs.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-collection-esp",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Email and SMS integrations",
+      "value": "Klaviyo, Attentive, Postscript and more",
+      "quote": "ESP orchestration Integrate with Klaviyo, Attentive, Postscript, and more to keep messaging seamless and avoid duplicative sends.",
+      "source_url": "https://www.yotpo.com/platform/reviews/collection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-display-ai-summaries",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "AI summaries",
+      "value": "Summarise reviews into concise, topic-focused summaries",
+      "quote": "Synthesize large volumes of reviews into concise summaries that highlight what shoppers care about most.",
+      "source_url": "https://www.yotpo.com/platform/reviews/display/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-display-ai-filters",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "AI filters and search",
+      "value": "AI ranking and attribute filtering",
+      "quote": "AI ranking shows the relevant and impactful reviews first so shoppers find answers fast and buy with confidence.",
+      "source_url": "https://www.yotpo.com/platform/reviews/display/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-display-widgets",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Widget layouts",
+      "value": "Multiple out-of-the-box layouts, customizable with zero coding",
+      "quote": "Display reviews with multiple out-of-the-box layouts, all fully customizable with zero coding required.",
+      "source_url": "https://www.yotpo.com/platform/reviews/display/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-display-css",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "CSS editor and APIs",
+      "value": "Custom styling and bespoke displays via APIs",
+      "quote": "Go deeper with custom styling or build fully bespoke displays with flexible APIs.",
+      "source_url": "https://www.yotpo.com/platform/reviews/display/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-display-badges",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Authenticity badges",
+      "value": "Verified buyer, sampling and incentivized badges",
+      "quote": "Display verified buyers, sampling, and incentivized badges, signals shoppers trust.",
+      "source_url": "https://www.yotpo.com/platform/reviews/display/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-sentiment",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Smart sentiment analysis",
+      "value": "AI scores every review 1–100% for sentiment",
+      "quote": "Smart sentiment analysis AI scores every review from 1-100% for sentiment so you can publish with confidence and act fast.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-autopublish",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Auto-publish by sentiment",
+      "value": "Publish reviews meeting sentiment and star rating thresholds",
+      "quote": "Auto-publish by sentiment Automatically publish reviews that meet your sentiment and star rating thresholds.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-profanity",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Profanity and spam detection",
+      "value": "Flags profanity, fake content and irrelevant submissions",
+      "quote": "Profanity & spam detection Automatically flag and filter reviews containing profanity, fake content, or irrelevant submissions.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-templates",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Response templates",
+      "value": "Ready-to-use responses",
+      "quote": "Ready-to-use responses reduce repetitive work, helping teams reply quickly while maintaining brand voice.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-bulk",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Bulk actions",
+      "value": "Publish, hide and escalate across large volumes",
+      "quote": "Bulk actions Apply publish, hide, and escalate actions across large review volumes in one step.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-service",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Expert moderation service",
+      "value": "Yotpo says its moderators manage reviews and UGC for 800+ stores (vendor claim)",
+      "quote": "800+ stores managed Our experienced moderators manage reviews and UGC for top brands across 800+ stores.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-gorgias",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Moderate from CRM tools",
+      "value": "Gorgias and other CRM tools",
+      "quote": "Moderate from your CRM Manage and escalate reviews directly from Gorgias and other CRM tools without switching platforms.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-moderation-ftc",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "FTC-aligned compliance workflows",
+      "value": "Built-in compliance tools for authentic reviews",
+      "quote": "FTC-aligned workflows Built-in compliance tools ensure only authentic, transparent reviews get published at any scale.",
+      "source_url": "https://www.yotpo.com/platform/reviews/moderation/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-syndication-retailers",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Retail syndication destinations",
+      "value": "Target, Macy's, Bloomingdale's and top retailers",
+      "quote": "Syndicate to Target, Macy's, Bloomingdale's, and top retailers to reach shoppers at the high-intent moments.",
+      "source_url": "https://www.yotpo.com/platform/reviews/syndication/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-syndication-social",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Social commerce syndication",
+      "value": "TikTok Shop, Facebook and Instagram",
+      "quote": "TikTok Shop Syndicate reviews directly to TikTok Shop to drive conversions where social discovery happens. ... Meta Power your Facebook and Instagram commerce strategy with syndication that builds trust at the point of purchase.",
+      "source_url": "https://www.yotpo.com/platform/reviews/syndication/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-syndication-google",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Google and search syndication",
+      "value": "Google partnership including Gemini and Bing, plus the Shop app",
+      "quote": "Google direct sync Increase search visibility through our official partnership with Google, including Gemini and Bing.",
+      "source_url": "https://www.yotpo.com/platform/reviews/syndication/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-syndication-networks",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Review network syndication",
+      "value": "Bazaarvoice and PowerReviews networks",
+      "quote": "Bazaarvoice network Access Bazaarvoice’s retailer network to extend your reach across hundreds of additional retail destinations. ... PowerReviews network Tap into the PowerReviews network for broader syndication coverage across key retail partners.",
+      "source_url": "https://www.yotpo.com/platform/reviews/syndication/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-syndication-marketing-claims",
+      "provider": "Yotpo",
+      "topic": "Features",
+      "claim": "Syndication performance claims",
+      "value": "Vendor marketing claims: up to 20x more reviews on retailer sites within 30 days; 4% higher net retention (not independently verified)",
+      "quote": "Syndication drives up to 20x more reviews on retailer sites within 30 days compared to organic collection. ... Brands using two or more Yotpo integrations see 4% higher net retention.",
+      "source_url": "https://www.yotpo.com/platform/reviews/syndication/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-shopify-install",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Shopify installation",
+      "value": "One-click install from Shopify",
+      "quote": "Yotpo is plug-and-play with Shopify, which means you can install Yotpo onto your Shopify store with simply one click.",
+      "source_url": "https://www.yotpo.com/integrations/shopify/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-shopify-review-requests",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Shopify review request trigger",
+      "value": "Yotpo pulls orders to trigger automated post-purchase review requests",
+      "quote": "Yotpo pulls orders to trigger automated post purchase review requests at the right time for the right product to help you collect as many reviews as possible.",
+      "source_url": "https://www.yotpo.com/integrations/shopify/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-integrations-featured",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Featured integrations",
+      "value": "Attentive, Omnisend, Gorgias and Klaviyo Customer Hub are featured",
+      "quote": "Featured integrations: Attentive (Reviews & UGC), Omnisend (Reviews & UGC), Gorgias (Reviews & UGC), Klaviyo Customer Hub (Loyalty & Referrals).",
+      "source_url": "https://www.yotpo.com/integrations/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-ratelimit-retrieve",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Retrieve all reviews API rate limit",
+      "value": "5,000 requests/minute per app key",
+      "quote": "Requests for this endpoint are limited to 5,000 requests/minute, per app key.",
+      "source_url": "https://docs.yotpo.com/reference/retrieve-all-reviews",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-page-size",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Retrieve all reviews page size",
+      "value": "Up to 100 reviews per page recommended; default 10",
+      "quote": "We recommend querying up to 100 reviews per request. The default is 10.",
+      "source_url": "https://docs.yotpo.com/reference/retrieve-all-reviews",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-delay-1h",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Retrieve all reviews data delay",
+      "value": "1 hour",
+      "quote": "Data is retrieved with a delay of 1 hour.",
+      "source_url": "https://docs.yotpo.com/reference/retrieve-all-reviews",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-ratelimit-create",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Create review API rate limit",
+      "value": "5,000 requests/minute per app key",
+      "quote": "Requests for this endpoint are limited to 5,000 requests/minute, per app key.",
+      "source_url": "https://docs.yotpo.com/reference/create-review",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-pagination",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "API pagination limits",
+      "value": "Retrieve all reviews max 100 per page; v1 storefront widgets default 10 max 150; V3 storefront default 5 max 150 (bottomline scores max 10)",
+      "quote": "Retrieve all reviews returns at most 100 reviews per page ... v1 storefront widget endpoints | page, per_page | Default 10, maximum 150 ... V3 storefront endpoints | page, perPage | Default 5, maximum 150. Retrieve bottomline scores: maximum 10, and both parameters are required",
+      "source_url": "https://docs.yotpo.com/docs/reviews-guidelines-and-conventions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-freshness",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Storefront data freshness",
+      "value": "Product review data can lag up to 3 hours; new reviews pass through moderation settings first",
+      "quote": "Storefront data is not real-time. For example, Retrieve reviews for a product returns data with a delay of up to 3 hours, and new reviews also pass through your moderation settings before they appear.",
+      "source_url": "https://docs.yotpo.com/docs/reviews-guidelines-and-conventions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-ratelimit-general",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "Rate limit behavior",
+      "value": "429 Too Many Requests when limits are exceeded; limits vary by endpoint and account tier; read the headers",
+      "quote": "If you exceed the allowed limit, you'll receive a 429 Too Many Requests error. ... Rate limit values vary between endpoints and may change based on your account tier or usage patterns. Read the headers instead of hard-coding a limit.",
+      "source_url": "https://docs.yotpo.com/docs/reviews-guidelines-and-conventions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-api-auth",
+      "provider": "Yotpo",
+      "topic": "Integrations",
+      "claim": "API authentication",
+      "value": "Storefront reads need no token (store ID in path); most merchant endpoints use an X-Yotpo-Token header",
+      "quote": "Storefront reads on api-cdn.yotpo.com (v1 widget endpoints, V3 storefront endpoints, bottom lines) | None. Your store ID in the path identifies the store. ... Most merchant endpoints on api.yotpo.com | Access token in the X-Yotpo-Token header",
+      "source_url": "https://docs.yotpo.com/docs/reviews-guidelines-and-conventions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-product-lineup",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Yotpo core products",
+      "value": "Reviews & UGC, Loyalty & Referrals, Discover (AI visibility), plus a reviews + loyalty bundle",
+      "quote": "Yotpo has three core products — Reviews & UGC, Loyalty & Referrals, and Discover (AI visibility) – plus a bundle that combines reviews and loyalty.",
+      "source_url": "https://www.yotpo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-loyalty-pricing",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Loyalty & Referrals pricing",
+      "value": "Free $0/month; Pro from $199/month including first 500 monthly orders, then $0.20 per order from 501–1,000, $0.10 then $0.05 at higher volumes; Premium and Enterprise custom",
+      "quote": "Yotpo Loyalty & referrals has a free plan at $0/month to get started. The Pro plan starts at $199/month and includes your first 500 monthly orders; above that, a small per-order rate applies as you grow (for example, $0.20 per order from 501–1,000, dropping to $0.10 and then $0.05 at higher volumes). Premium and enterprise are custom-quoted.",
+      "source_url": "https://www.yotpo.com/pricing/loyalty/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-bundle-pricing",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Reviews + Loyalty bundle pricing",
+      "value": "Starts at $199/month on Pro; $368/month in the 100–599 order range; Premium and Enterprise custom",
+      "quote": "The bundle starts at $199/month on the Pro plan and scales with your store’s monthly order volume (for example, $368/month in the 100–599 order range, rising from there). Premium and enterprise cover higher-volume brands with custom, discounted pricing.",
+      "source_url": "https://www.yotpo.com/pricing/bundle/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "yotpo-discover-pricing",
+      "provider": "Yotpo",
+      "topic": "Pricing",
+      "claim": "Discover pricing",
+      "value": "Growing brands $249/month; Enterprise brands and Agencies custom-priced",
+      "quote": "Yotpo Discover pricing Custom plans to help you track and win visibility across ChatGPT, Gemini, and other AI engines. ... Growing brands Recommended STARTING AT $249 / month",
+      "source_url": "https://www.yotpo.com/pricing/discover/",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "quote_note": "Quotes are exact excerpts from the rendered official pages, the page's pricing manifest JSON, the help-center articles or the developer documentation as captured on 2026-12-31. Manifest tier quotes are the compact JSON objects from the pricing page's own manifest script (for example {\"min_orders\":0,\"max_orders\":50,\"price\":15,\"disabled\":false,\"volume_label\":\"Up to 50 orders per month\"}). Where two fragments are joined, they are separated by ' ... '. Feature-table claims summarise rows of the rendered 'Feature Breakdown' table on the Reviews & UGC pricing page; the quoted wording preserves the row label and its Included / Add-on / Talk to us value.",
+  "notes": "All claims carry checked_date 2026-12-31 and an https source_url from yotpo.com, support.yotpo.com or docs.yotpo.com. The top Pro band's displayed volume label reads 'Up to 7,000 orders per month' while its manifest range is 5,001–5,999 orders and the card is disabled at 6,000 orders; the review reports this as displayed. Yotpo's pricing FAQ says Reviews & UGC has a limited free plan up to 50 monthly orders, while the pricing slider's manifest shows Starter at $15/month for 0–50 orders and no $0 tier; the review reports both statements as published."
+}

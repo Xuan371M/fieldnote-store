@@ -1,0 +1,636 @@
+{
+  "page": "store/site/reviews/cloudflare-review.html",
+  "primary_keyword": "cloudflare review",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, DDoS, WAF, rate limiting, SSL, CDN and caching features were checked against Cloudflare's official pricing and developer documentation pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans and limits change frequently; re-verify before publishing or buying.",
+  "methodology": "Only claims appearing on Cloudflare's official pricing pages (cloudflare.com/plans, /plans/pro, /plans/business, /plans/free, /plans/enterprise/externa), partner page, product pages and developer documentation (developers.cloudflare.com) are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or table row from the source. Annual totals or savings in the page are arithmetic on the displayed prices and are labelled as such. Vendor network descriptions ('335+ cities', '340 data centers') are quoted as vendor statements, not independent measurements. Pros, cons and verdicts are editorial assessments based on these cited facts, not independent lab tests, user surveys, star ratings or testimonials.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until an approved partner or referral account is connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file. Cloudflare's official site promotes the PowerUP partner program (https://www.cloudflare.com/partners/power-up-program/) rather than a public self-serve affiliate program, and no public commission scheme was found on Cloudflare's official pages on 2026-12-31; the tokens remain placeholders until an approved partner or referral link exists.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:cloudflare:free-plan}}",
+      "program": "Cloudflare",
+      "destination": "free-plan",
+      "status": "placeholder — no public self-serve affiliate program found on Cloudflare's official pages on 2026-12-31; official route is the Cloudflare PowerUP partner program (https://www.cloudflare.com/partners/power-up-program/); token retained pending an approved partner/referral link"
+    },
+    {
+      "token": "{{AFFILIATE:cloudflare:pricing}}",
+      "program": "Cloudflare",
+      "destination": "pricing",
+      "status": "placeholder — no public self-serve affiliate program found on Cloudflare's official pages on 2026-12-31; official route is the Cloudflare PowerUP partner program (https://www.cloudflare.com/partners/power-up-program/); token retained pending an approved partner/referral link"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cf-free-price",
+      "provider": "Cloudflare",
+      "claim": "Free plan price",
+      "value": "$0/month",
+      "quote": "Free ... $0 /month ... For personal or hobby projects that aren't business-critical.",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-pro-price",
+      "provider": "Cloudflare",
+      "claim": "Pro plan price (annual and monthly billing)",
+      "value": "$20/mo billed annually, or $25/mo billed monthly",
+      "quote": "Pro ... $20 /mo billed annually, or $25/mo billed monthly",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-business-price",
+      "provider": "Cloudflare",
+      "claim": "Business plan price (annual and monthly billing)",
+      "value": "$200/mo billed annually, or $250/mo billed monthly",
+      "quote": "Business ... $200 /mo billed annually, or $250/mo billed monthly",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-contract-price",
+      "provider": "Cloudflare",
+      "claim": "Contract (Enterprise) plan price",
+      "value": "Custom pricing, billed annually",
+      "quote": "Contract ... For mission-critical applications that are core to your business. ... Custom ... Billed annually",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-pro-monthly-selector",
+      "provider": "Cloudflare",
+      "claim": "Pro plan monthly price in the Pro plan selector",
+      "value": "$25/month, no additional usage charges",
+      "quote": "Pro ... $25/month No additional usage charges",
+      "source_url": "https://www.cloudflare.com/plans/pro/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-business-monthly-selector",
+      "provider": "Cloudflare",
+      "claim": "Business plan monthly price in the Business plan selector",
+      "value": "$250/month, add-ons billed monthly",
+      "quote": "Business ... $250/month Add-ons billed monthly",
+      "source_url": "https://www.cloudflare.com/plans/business/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-plan-core-included",
+      "provider": "Cloudflare",
+      "claim": "Core features listed across Free, Pro, Business and Contract",
+      "value": "Fast DNS, unmetered DDoS protection, CDN, Universal SSL certificate, Free Managed Ruleset and WAF listed for all four plan columns",
+      "quote": "Fast, Easy-to-use DNS | Free Pro Business Contract; Unmetered DDoS Protection | Free Pro Business Contract; CDN | Free Pro Business Contract; Universal SSL Certificate | Free Pro Business Contract; Free Managed Ruleset | Free Pro Business Contract; Web Application Firewall (WAF) | Free Pro Business Contract",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-uptime-sla",
+      "provider": "Cloudflare",
+      "claim": "Uptime SLA by plan",
+      "value": "Business 100%, Contract 100%; not listed for Free or Pro",
+      "quote": "Uptime SLA — Free — Pro Business 100% Contract 100%",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-uptime-credits",
+      "provider": "Cloudflare",
+      "claim": "Uptime service credits by plan",
+      "value": "Business 1x; Contract 10x (Standard) and 25x (Premium)",
+      "quote": "Uptime Service Credits — Business 1x Contract 10x (Standard); 25x (Premium)",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-pci-compliance",
+      "provider": "Cloudflare",
+      "claim": "PCI DSS 4.0 compliance by plan",
+      "value": "Listed for Business and Contract only",
+      "quote": "PCI DSS 4.0 Compliance — Free — Pro — Business Contract",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-image-opt-plans",
+      "provider": "Cloudflare",
+      "claim": "Lossless image optimization availability by plan",
+      "value": "Listed for Pro, Business and Contract, not Free",
+      "quote": "Lossless Image Optimization — Free — Pro Business Contract",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-free-dns-1111",
+      "provider": "Cloudflare",
+      "claim": "1.1.1.1 DNS resolver highlighted on the Free plan page",
+      "value": "1.1.1.1 DNS resolver described as private and fast",
+      "quote": "The world's fastest DNS resolver — Leverage the most private and the world's fastest DNS resolver: 1.1.1.1",
+      "source_url": "https://www.cloudflare.com/plans/free/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-free-plan-ssl",
+      "provider": "Cloudflare",
+      "claim": "Free SSL certificate highlighted on the Free plan page",
+      "value": "Free SSL certificate described on the Free plan page",
+      "quote": "Free SSL certificate — Secure the transfer of data between you and your website visitors instantly, with a free shared SSL certificate from Cloudflare.",
+      "source_url": "https://www.cloudflare.com/plans/free/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-free-340-datacenters",
+      "provider": "Cloudflare",
+      "claim": "Cloudflare network size on the Free plan page (vendor description)",
+      "value": "340 data centers worldwide (vendor description)",
+      "quote": "Accelerate your website with our 340 data centers worldwide.",
+      "source_url": "https://www.cloudflare.com/plans/free/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-pro-features",
+      "provider": "Cloudflare",
+      "claim": "Features listed on the Pro plan page",
+      "value": "Polish lossless/lossy image optimization, Mirage mobile image delivery, Enhanced HTTP/2 Prioritization, CDN caching analytics, WordPress Automatic Platform Optimization plugin and Automatic Signed Exchange prefetch",
+      "quote": "Lossless and Lossy Image Optimization ... Polish ... Accelerated Image Delivery for Mobile ... Mirage ... Prioritized Loading of Key Site Assets ... Enhanced HTTP/2 Prioritization ... Analyze and Improve CDN Caching ... WordPress Plugin ... Automatic Platform Optimization (APO) ... Content Prefetch for Google Search ... Automatic Signed Exchange",
+      "source_url": "https://www.cloudflare.com/plans/pro/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-pro-addons",
+      "provider": "Cloudflare",
+      "claim": "Pro bundle and add-on pricing",
+      "value": "Pro + Argo $30/month plus $0.10/GB; Pro + Load Balancing $30/month plus $0.50 per additional 500,000 requests; both $35/month plus usage",
+      "quote": "Pro + Argo ... $30/month + Usage + Argo Usage ($0.10 per gigabyte); Pro + Load Balancing ... $30/month + Usage + Load Balancing Usage ($0.50 per additional 500,000 requests); Pro + Argo + Load Balancing ... $35/month + Usage + Argo Usage ($0.10 per gigabyte) + Load Balancing Usage ($0.50 per additional 500,000 requests)",
+      "source_url": "https://www.cloudflare.com/plans/pro/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-business-features",
+      "provider": "Cloudflare",
+      "claim": "Features listed on the Business plan page",
+      "value": "Up to 5 custom rate limiting rules, up to 100 custom rules, Super Bot Fight Mode with 7-day basic analytics, Security Analytics, WAF Attack Score Lite, PCI and SOC 2 Type II compliance, 100% uptime guarantee (SLA), chat and ticket support",
+      "quote": "rate limit specific IPs by deploying up to 5 custom rate limiting rules ... Create up to 100 of your own custom rules ... Super Bot Fight Mode ... basic analytics for the last 7 days ... Security Analytics ... WAF Attack Score Lite ... PCI and SOC 2 Type II compliance ... 100% uptime guarantee (SLA) ... Chat and ticket support",
+      "source_url": "https://www.cloudflare.com/plans/business/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-business-addons",
+      "provider": "Cloudflare",
+      "claim": "Add-on pricing listed on the Business plan page",
+      "value": "Smart Shield + Argo from $5/month; Load Balancing from $5/month; Stream from $5/month; Advanced Certificate Manager from $10/month; Client-Side Security $0.099 per 1k requests; Registrar from $7.85",
+      "quote": "Smart Shield + Argo Smart Routing ... Starting at $5 per month ... Load Balancing ... Starting at $5 per month ... Stream ... Starting at $5 per month ... Advanced Certificate Manager ... Starting at $10 per month ... Client-Side Security ... $0.099 per 1k requests ... Cloudflare Registrar ... Starting at $7.85",
+      "source_url": "https://www.cloudflare.com/plans/business/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-enterprise-externa",
+      "provider": "Cloudflare",
+      "claim": "Enterprise Externa packages",
+      "value": "Essentials, Advantage and Premier packages backed by a 100% uptime guarantee and 24/7 support",
+      "quote": "Protect your public-facing systems with Externa packages. These plans provide enterprise-grade reliability and security, backed by a 100% uptime guarantee and 24/7 support.",
+      "source_url": "https://www.cloudflare.com/plans/enterprise/externa/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-partial-cname",
+      "provider": "Cloudflare",
+      "claim": "Partial (CNAME) DNS setup availability",
+      "value": "Requires a Business or Enterprise plan",
+      "quote": "This feature requires a Business or Enterprise Plan. The Business and Enterprise plans allow you to still leverage our network with a partial (CNAME) setup while maintaining your current DNS provider.",
+      "source_url": "https://www.cloudflare.com/plans/pro/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-all-plans",
+      "provider": "Cloudflare",
+      "claim": "DDoS protection availability",
+      "value": "Available on all plans",
+      "quote": "Available on all plans",
+      "source_url": "https://developers.cloudflare.com/ddos-protection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-unmetered",
+      "provider": "Cloudflare",
+      "claim": "Unmetered DDoS protection by plan",
+      "value": "Listed for Free, Pro, Business and Contract",
+      "quote": "Unmetered DDoS Protection — Free Pro Business Contract",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-layers",
+      "provider": "Cloudflare",
+      "claim": "Standard DDoS protection across layers 3-7 by plan",
+      "value": "Yes on Free, Pro, Business, Enterprise and Enterprise with Advanced DDoS Protection add-on",
+      "quote": "Standard, unmetered DDoS protection (layers 3-7) | Yes | Yes | Yes | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/ddos-protection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-managed-customization",
+      "provider": "Cloudflare",
+      "claim": "Managed DDoS rules customization by plan",
+      "value": "Yes on Free, Pro and Business; Enterprise with Log action; expression fields and multi-rule support with the Advanced DDoS Protection add-on",
+      "quote": "Managed rules customization | Yes | Yes | Yes | Yes, with Log action | Expression fields & multi-rule support",
+      "source_url": "https://developers.cloudflare.com/ddos-protection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-adaptive",
+      "provider": "Cloudflare",
+      "claim": "Adaptive DDoS protection by plan",
+      "value": "Only error adaptive rules on Free, Pro, Business and standard Enterprise; all adaptive rules only with the Advanced DDoS Protection add-on",
+      "quote": "Adaptive DDoS protection | Only error adaptive rules | Only error adaptive rules | Only error adaptive rules | Only error adaptive rules | All adaptive rules",
+      "source_url": "https://developers.cloudflare.com/ddos-protection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-traffic-signals",
+      "provider": "Cloudflare",
+      "claim": "Traffic profiling signals for adaptive DDoS protection by plan",
+      "value": "Error rates only on Free and Pro; error rates and historical trends on Business and Enterprise",
+      "quote": "Traffic profiling signals for adaptive DDoS protection | Error rates only | Error rates only | Error rates & historical trends | Error rates & historical trends | Error rates & historical trends, client country, user agent, query string, ML-scores",
+      "source_url": "https://developers.cloudflare.com/ddos-protection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-ruleset-overrides",
+      "provider": "Cloudflare",
+      "claim": "Number of DDoS ruleset overrides allowed by plan",
+      "value": "1 on Free, Pro, Business and standard Enterprise; 10 with the Advanced DDoS Protection add-on",
+      "quote": "Number of ruleset overrides allowed | 1 | 1 | 1 | 1 | 10",
+      "source_url": "https://developers.cloudflare.com/ddos-protection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos-proactive-fp",
+      "provider": "Cloudflare",
+      "claim": "Proactive false positive detection for new DDoS rules by plan",
+      "value": "No on Free, Pro and Business; Yes on Enterprise and Enterprise with Advanced DDoS Protection add-on",
+      "quote": "Proactive false positive detection for new rules | No | No | No | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/ddos-protection/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-cdn-cities",
+      "provider": "Cloudflare",
+      "claim": "CDN network coverage (vendor description)",
+      "value": "Data centers in over 335+ cities worldwide (vendor description)",
+      "quote": "Cloudflare's CDN caches your static and dynamic content in data centers in over 335+ cities worldwide, serving it directly from the edge to accelerate content delivery and absorb traffic from your origin servers.",
+      "source_url": "https://www.cloudflare.com/application-services/products/cdn/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-cdn-reverse-proxy",
+      "provider": "Cloudflare",
+      "claim": "How Cloudflare CDN is set up",
+      "value": "Works as a reverse proxy; switching DNS routes traffic through Cloudflare",
+      "quote": "Unlike traditional CDNs that require changing URLs, Cloudflare works as a reverse proxy. Just by switching your DNS, your site is faster.",
+      "source_url": "https://www.cloudflare.com/application-services/products/cdn/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-cache-rules",
+      "provider": "Cloudflare",
+      "claim": "Cache Rules availability by plan",
+      "value": "10 rules on Free, 25 on Pro, 50 on Business, 300 on Enterprise",
+      "quote": "Availability | Yes | Yes | Yes | Yes; Number of rules | 10 | 25 | 50 | 300",
+      "source_url": "https://developers.cloudflare.com/cache/how-to/cache-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-cache-key-purge",
+      "provider": "Cloudflare",
+      "claim": "Custom cache keys and single-file purge limitation",
+      "value": "Custom cache keys that include headers, cookies or other request properties prevent dashboard single-file purge; use API purge by URL, host, prefix or tag instead",
+      "quote": "Custom cache keys that include headers, cookies, or other request properties will prevent dashboard single-file purge from working, because the dashboard cannot send those values in a purge request.",
+      "source_url": "https://developers.cloudflare.com/cache/how-to/cache-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-universal-ssl",
+      "provider": "Cloudflare",
+      "claim": "Universal SSL certificate issuance and plan availability",
+      "value": "Free, unshared, publicly trusted SSL certificates issued and renewed to all domains added to and activated on Cloudflare; available on all plans",
+      "quote": "By default, Cloudflare issues — and renews — free, unshared, publicly trusted SSL certificates to all domains added to and activated on Cloudflare. ... Availability | Yes | Yes | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-universal-ssl-coverage",
+      "provider": "Cloudflare",
+      "claim": "Universal SSL hostname coverage",
+      "value": "Full setup covers root domain and first-level subdomains; partial (CNAME) setup each proxied subdomain receives its own certificate regardless of depth",
+      "quote": "On a full setup, Universal SSL certificates cover your root domain (for example, example.com) and first-level subdomains (for example, www.example.com). On a partial (CNAME) setup, each proxied subdomain receives its own certificate regardless of depth.",
+      "source_url": "https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-universal-ssl-dv",
+      "provider": "Cloudflare",
+      "claim": "Universal SSL validation level",
+      "value": "Domain Validated (DV)",
+      "quote": "Universal certificates are Domain Validated (DV), which means the certificate authority verifies domain ownership but does not validate organization identity.",
+      "source_url": "https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-universal-ssl-limits",
+      "provider": "Cloudflare",
+      "claim": "Coverage beyond first-level subdomains on a full setup",
+      "value": "Use Total TLS or advanced certificates",
+      "quote": "For full setup zones that need coverage beyond first-level subdomains, use Total TLS or advanced certificates.",
+      "source_url": "https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-all-plans",
+      "provider": "Cloudflare",
+      "claim": "Cloudflare WAF availability",
+      "value": "Available on all plans",
+      "quote": "Get automatic protection from vulnerabilities and the flexibility to create custom rules. Available on all plans",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-managed-free",
+      "provider": "Cloudflare",
+      "claim": "Managed ruleset availability by plan",
+      "value": "Free Managed Ruleset on all plans; Cloudflare Managed Ruleset and OWASP Core Ruleset on Pro, Business and Enterprise; Cloudflare Sensitive Data Detection on Enterprise only",
+      "quote": "Free Managed Ruleset | Yes | Yes | Yes | Yes; Cloudflare Managed Ruleset | No | Yes | Yes | Yes; Cloudflare OWASP Core Ruleset | No | Yes | Yes | Yes; Cloudflare Sensitive Data Detection | No | No | No | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/managed-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-custom-rules",
+      "provider": "Cloudflare",
+      "claim": "Number of custom WAF rules by plan",
+      "value": "5 Free, 20 Pro, 100 Business, 1,000 Enterprise",
+      "quote": "Number of rules | 5 | 20 | 100 | 1,000",
+      "source_url": "https://developers.cloudflare.com/waf/custom-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-regex",
+      "provider": "Cloudflare",
+      "claim": "Regex support in custom WAF rules by plan",
+      "value": "No Free, No Pro, Yes Business, Yes Enterprise",
+      "quote": "Regex support | No | No | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/custom-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-actions",
+      "provider": "Cloudflare",
+      "claim": "Supported custom rule actions by plan",
+      "value": "All except Log on Free, Pro and Business; all actions on Enterprise",
+      "quote": "Supported actions | All except Log | All except Log | All except Log | All",
+      "source_url": "https://developers.cloudflare.com/waf/custom-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-rulesets",
+      "provider": "Cloudflare",
+      "claim": "Custom rulesets by plan",
+      "value": "Zone custom rulesets: 1 Free, 2 Pro, 5 Business, 10 Enterprise; account-level custom rulesets Enterprise only",
+      "quote": "Number of custom rulesets (zone) | 1 | 2 | 5 | 10; Account-level custom rulesets | No | No | No | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/custom-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-account-level",
+      "provider": "Cloudflare",
+      "claim": "Account-level WAF configuration and custom rulesets",
+      "value": "Account-level WAF configuration and account-level custom rulesets are Enterprise only",
+      "quote": "Account-level configuration — Enterprise-only ... Account-level WAF configuration | No | No | No | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-response-rules",
+      "provider": "Cloudflare",
+      "claim": "Response custom rules included per plan",
+      "value": "Every plan includes three response custom rules",
+      "quote": "Apply default protections and custom rules to HTTP responses. Every plan includes three response custom rules.",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-attack-score",
+      "provider": "Cloudflare",
+      "claim": "WAF Attack Score availability by plan",
+      "value": "No Free, No Pro, Yes (one field) Business, Yes Enterprise",
+      "quote": "Attack score | No | No | Yes (one field) | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-leaked-creds",
+      "provider": "Cloudflare",
+      "claim": "Leaked credentials detection by plan",
+      "value": "Yes (one field) on Free; Yes on Pro, Business and Enterprise",
+      "quote": "Leaked credentials detection | Yes (one field) | Yes | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-malicious-uploads",
+      "provider": "Cloudflare",
+      "claim": "Malicious uploads detection by plan",
+      "value": "No on Free, Pro and Business; paid add-on on Enterprise",
+      "quote": "Malicious uploads detection | No | No | No | Paid add-on",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-payload-logging",
+      "provider": "Cloudflare",
+      "claim": "Payload logging by plan",
+      "value": "No on Free, Pro and Business; Yes on Enterprise",
+      "quote": "Payload logging | No | No | No | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-security-events",
+      "provider": "Cloudflare",
+      "claim": "Security Events by plan",
+      "value": "Sampled logs only on Free; Yes on Pro, Business and Enterprise",
+      "quote": "Security Events | Yes (sampled logs only) | Yes | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-security-analytics",
+      "provider": "Cloudflare",
+      "claim": "Security Analytics availability by plan",
+      "value": "Zone-level Security Analytics available on all plans; account-level Security Analytics on Business and Enterprise only",
+      "quote": "Security Analytics (zone) | Yes | Yes | Yes | Yes; Security Analytics (account) | No | No | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-security-alerts",
+      "provider": "Cloudflare",
+      "claim": "Security Events alerts by plan",
+      "value": "No on Free and Pro; Yes on Business and Enterprise",
+      "quote": "Security Events alerts | No | No | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-basic-tools",
+      "provider": "Cloudflare",
+      "claim": "Basic WAF tools available on all plans",
+      "value": "Email Address Obfuscation, Hotlink Protection, Replace insecure JS libraries, IP Access rules, User Agent Blocking and Zone Lockdown available on all plans",
+      "quote": "Email Address Obfuscation | Yes | Yes | Yes | Yes; Hotlink Protection | Yes | Yes | Yes | Yes; Replace insecure JS libraries | Yes | Yes | Yes | Yes; IP Access rules | Yes | Yes | Yes | Yes; User Agent Blocking | Yes | Yes | Yes | Yes; Zone Lockdown | Yes | Yes | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-managed-body-size",
+      "provider": "Cloudflare",
+      "claim": "Maximum request body size inspected by managed rules",
+      "value": "1 MB on Free, 128 KB on Enterprise; other paid plans lower by default — contact account team or support to increase",
+      "quote": "For Enterprise customers, the maximum body size is 128 KB. For other paid plans, the limit is lower by default — contact your account team or Cloudflare Support to increase the limit. For users in the Free plan, the limit is 1 MB.",
+      "source_url": "https://developers.cloudflare.com/waf/managed-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-waf-execution-order",
+      "provider": "Cloudflare",
+      "claim": "Execution order of WAF Managed Rules",
+      "value": "Managed Rules run after HTTP DDoS Attack Protection, Custom Rules and Rate Limiting Rules; a terminal action in an earlier phase prevents Managed Rules from evaluating the request",
+      "quote": "WAF Managed Rules run in the http_request_firewall_managed phase, which executes after: HTTP DDoS Attack Protection (ddos_l7 phase), Custom Rules (http_request_firewall_custom phase), Rate Limiting Rules (http_ratelimit phase). This means a rule with a terminal action (such as Block or Managed Challenge) in any of these earlier phases prevents Managed Rules from evaluating that request.",
+      "source_url": "https://developers.cloudflare.com/waf/managed-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-rate-limit-counts",
+      "provider": "Cloudflare",
+      "claim": "Number of rate limiting rules by plan",
+      "value": "1 Free, 2 Pro, 5 Business, 100 Enterprise with app security, 100 Enterprise with Advanced Rate Limiting",
+      "quote": "Number of rules | 1 | 2 | 5 | 100 | 100",
+      "source_url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-rate-limit-free-window",
+      "provider": "Cloudflare",
+      "claim": "Free plan rate limiting limits",
+      "value": "IP-only counting, counting period 10 s, mitigation timeout 10 s, 1 rule",
+      "quote": "Counting characteristics | IP ... Counting periods | 10 s ... Mitigation timeout periods | 10 s ... Number of rules | 1",
+      "source_url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-rate-limit-pro-window",
+      "provider": "Cloudflare",
+      "claim": "Pro plan rate limiting limits",
+      "value": "IP-only counting, counting periods up to 1 min, mitigation timeouts up to 1 h, 2 rules",
+      "quote": "Counting characteristics | IP | IP ... Counting periods | ... All supported values up to 1 min ... Mitigation timeout periods | ... All supported values up to 1 h ... Number of rules | 1 | 2",
+      "source_url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-rate-limit-business-window",
+      "provider": "Cloudflare",
+      "claim": "Business plan rate limiting limits",
+      "value": "IP with NAT support counting, counting periods up to 10 min, mitigation timeouts up to 1 day, custom counting expression, cache exclusion",
+      "quote": "Cache exclusion | No | No | Yes | Yes | Yes; Counting characteristics | IP | IP | IP, IP with NAT support ... Custom counting expression | No | No | Yes | Yes | Yes; Counting periods | ... up to 10 min ... Mitigation timeout periods | ... up to 1 day",
+      "source_url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-rate-limit-cache-exclusion",
+      "provider": "Cloudflare",
+      "claim": "Rate limiting cache exclusion by plan",
+      "value": "No on Free and Pro; Yes on Business and Enterprise",
+      "quote": "Cache exclusion | No | No | Yes | Yes | Yes",
+      "source_url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-rate-limit-delay",
+      "provider": "Cloudflare",
+      "claim": "Rate limiting counter update delay",
+      "value": "Delay of up to a few seconds between detecting a request and updating rate counters; excess requests could still reach the origin before mitigation",
+      "quote": "There may be a delay of up to a few seconds between detecting a request and updating rate counters. Due to this delay, excess requests could still reach the origin before Cloudflare enforces a mitigation action such as blocking or challenging.",
+      "source_url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-upload-limit",
+      "provider": "Cloudflare",
+      "claim": "Maximum upload size by plan",
+      "value": "100 MB on Free and Pro, 200 MB on Business, up to 5 GB on Enterprise; requests above the limit receive a 413 error",
+      "quote": "For incoming requests to a domain proxied through Cloudflare, the upload limit depends on the domain's plan. Requests exceeding this limit receive a 413 Request Entity Too Large error. ... Max upload size | 100 MB | 100 MB | 200 MB | Up to 5 GB",
+      "source_url": "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/4xx-client-error/error-413/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-upload-adjust",
+      "provider": "Cloudflare",
+      "claim": "Adjusting Maximum Upload Size",
+      "value": "Adjustable from the zone's Network page; Enterprise customers can self-serve any value up to 5 GB",
+      "quote": "customers can adjust the Maximum Upload Size from the zone's Network page. Enterprise customers can self-serve any value up to 5 GB; uploads larger than 5 GB require additional configuration — contact your account team.",
+      "source_url": "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/4xx-client-error/error-413/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-outbound-limit",
+      "provider": "Cloudflare",
+      "claim": "Outbound HTTP request body limit for Containers and Durable Objects",
+      "value": "100 MiB by default; increasing Maximum Upload Size for the domain does not increase this limit",
+      "quote": "Cloudflare limits each HTTP request body sent to an external service by a Durable Object or through a Container outbound handler to 100 MiB by default. Increasing Maximum Upload Size for your application's domain does not increase this limit.",
+      "source_url": "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/4xx-client-error/error-413/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-workers-free",
+      "provider": "Cloudflare",
+      "claim": "Workers free and paid usage",
+      "value": "Free: 100k requests/day, 10 ms CPU time per request; Paid: $0.30 per million requests, $0.02 per million CPU ms",
+      "quote": "Requests | 100k / day | $0.30 / million requests; CPU Time | 10 ms / request | $0.02 / million CPU ms",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-r2-free",
+      "provider": "Cloudflare",
+      "claim": "R2 free and paid usage",
+      "value": "Free: 10 GB-month storage, 1 million Class A operations, 10 million Class B operations; Paid: $0.0185/GB-month, $4.50/million Class A, $0.36/million Class B",
+      "quote": "Standard Storage | 10 GB-month | $0.0185 / GB-month; Standard Class A operations | 1 million | $4.50 / million requests; Standard Class B operations | 10 million | $0.36 / million requests",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-d1-free",
+      "provider": "Cloudflare",
+      "claim": "D1 free and paid usage",
+      "value": "Free: 5 GB total storage, 5 million rows read/day, 100,000 rows written/day; Paid: $0.75/GB-month, $0.001/million rows read, $1.00/million rows written",
+      "quote": "Storage | 5 GB (total) | $0.75 / GB-month; Rows Read | 5 million / day | $0.001 / million rows; Rows Written | 100,000 / day | $1.00 / million rows",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-kv-free",
+      "provider": "Cloudflare",
+      "claim": "Workers KV free and paid usage",
+      "value": "Free: 1 GB stored, 100,000 reads/day, 1,000 write/delete/list requests/day; Paid: $0.50/GB-month, $0.50/million reads, $5.00/million writes",
+      "quote": "Stored Data | 1 GB | $0.50 / GB-month; Read Requests | 100,000 / day | $0.50 / million requests; Write, Delete, List requests | 1,000 / day | $5.00 / million requests",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-partner-program",
+      "provider": "Cloudflare",
+      "claim": "Official partner and referral route",
+      "value": "Cloudflare's official partner program is PowerUP (resell, manage, distribute, consult tracks); no public self-serve affiliate commission program was found on Cloudflare's official pages on 2026-12-31",
+      "quote": "PowerUP is our award-winning partner program, designed to equip you with the products, tools, training, and resources to grow your business.",
+      "source_url": "https://www.cloudflare.com/partners/power-up-program/",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

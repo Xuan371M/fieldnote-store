@@ -1,0 +1,960 @@
+{
+  "page": "store/site/reviews/best-cloud-storage-small-business.html",
+  "primary_keyword": "best cloud storage small business",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, storage allowances, sharing permissions, admin controls, security features and sync capabilities were checked against the providers' official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on the providers' official pricing, product and help pages are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording from the source. Google Workspace pricing was checked in the Annual (Save 16% with 1 year commitment) view; the page also displayed a limited-time 50% off first 3 months promotion for new customers, and the table uses the standard post-promotion prices. Dropbox plans were checked with the Billed yearly view selected by default. Microsoft 365 prices are the paid-yearly prices displayed on each plan page, with monthly alternatives noted where shown. Box displays two per-user figures per plan; the lower figure is the annual-billing rate and the higher figure is the monthly rate, and the table lists the lower annual figure with the higher figure noted. pCloud Business lists monthly and annual prices; Business Pro also shows a 25% new-account discount from $59.94 to $44.94 per month and from $575.28 to $431.28 per year. Prices exclude tax and enterprise quote-only plans unless noted. Pros, cons, best-pick framing and verdict are editorial assessments based on these cited facts, not hands-on lab benchmarks, user surveys, star ratings or testimonials.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:google-workspace:business-pricing}}",
+      "program": "Google Workspace",
+      "destination": "business-pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:dropbox:plans}}",
+      "program": "Dropbox",
+      "destination": "plans",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:microsoft-365:business-plans}}",
+      "program": "Microsoft 365",
+      "destination": "business-plans",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:box:business-pricing}}",
+      "program": "Box",
+      "destination": "business-pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:pcloud:business}}",
+      "program": "pCloud Business",
+      "destination": "business",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "gw-pricing-view",
+      "provider": "Google Workspace",
+      "claim": "Pricing page billing view and currency",
+      "value": "Checked with the Annual (1-year commitment) view selected; prices are per user/month in USD, exclude tax, and all plans are billed monthly.",
+      "quote": "Annual (Save 16% with 1 year commitment) ... All plans billed monthly All prices $USD",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-starter-price",
+      "provider": "Google Workspace",
+      "claim": "Business Starter price",
+      "value": "Business Starter: $7.00 per user/month standard annual price; $3.50 during the displayed 50%-off first-3-months promotion.",
+      "quote": "Starter 50% off for 3 months help $3.50$7** / user per month",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-standard-price",
+      "provider": "Google Workspace",
+      "claim": "Business Standard price",
+      "value": "Business Standard: $14.00 per user/month standard annual price; $7.00 during the displayed 50%-off first-3-months promotion.",
+      "quote": "Standard 50% off for 3 months help $7$14** / user per month",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-plus-price",
+      "provider": "Google Workspace",
+      "claim": "Business Plus price",
+      "value": "Business Plus: $22.00 per user/month standard annual price; $11.00 during the displayed 50%-off first-3-months promotion.",
+      "quote": "Plus 50% off for 3 months help $11$22** / user per month",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-promo",
+      "provider": "Google Workspace",
+      "claim": "Limited-time promotion",
+      "value": "Limited-time promotion: up to 50% off first 3 months; new Google Workspace customers only.",
+      "quote": "Get up to 50% off your first 3 months of Google Workspace. Offer valid for a limited time. Discount applied at checkout. ... **Offer available to new Google Workspace customers only.",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-starter-storage",
+      "provider": "Google Workspace",
+      "claim": "Business Starter storage",
+      "value": "Business Starter: 30 GB pooled storage per user.",
+      "quote": "30 GB pooled storage per person* ... Business Starter includes 30 GB pooled storage per user",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-standard-storage",
+      "provider": "Google Workspace",
+      "claim": "Business Standard storage",
+      "value": "Business Standard: 2 TB pooled storage per user.",
+      "quote": "2 TB 65x more than Starter* ... Business Standard includes 2 TB",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-plus-storage",
+      "provider": "Google Workspace",
+      "claim": "Business Plus storage",
+      "value": "Business Plus: 5 TB pooled storage per user.",
+      "quote": "5 TB 2.5x more than Standard* ... Business Plus and Enterprise Plus include 5 TB",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-enterprise-storage",
+      "provider": "Google Workspace",
+      "claim": "Enterprise storage",
+      "value": "Enterprise: 5 TB or upgrade for more.",
+      "quote": "5 TB or upgrade for more*",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-pooled",
+      "provider": "Google Workspace",
+      "claim": "Pooled storage",
+      "value": "Storage is pooled across the organization.",
+      "quote": "Google Workspace provides flexible pooled storage per user that is shared across the organization.",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-max-users",
+      "provider": "Google Workspace",
+      "claim": "Plan user limits",
+      "value": "Starter, Standard and Plus can be purchased for a maximum of 300 users; Enterprise has no minimum or maximum user limit.",
+      "quote": "Starter, Standard, and Plus plans can be purchased for a maximum of 300 users. There is no minimum or maximum user limit for Enterprise plans.",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-starter-features",
+      "provider": "Google Workspace",
+      "claim": "Business Starter features",
+      "value": "Starter includes custom business email, Gemini AI assistant in Gmail, 100-participant video meetings, Google Vids, and security and management controls.",
+      "quote": "Starter includes: 30 GB pooled storage per person* Secure custom business email you@your-company.com Gemini AI assistant in Gmail Chat with AI in Gemini, your company data is not used to train models Use Antigravity to code with AI agents, with flexible ways to pay for usage Video meetings, 100 participants Google Vids AI-powered video creator and editor Security and management controls",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-standard-features",
+      "provider": "Google Workspace",
+      "claim": "Business Standard features",
+      "value": "Standard adds 2 TB, custom layouts and mail merge, recording, noise cancellation, 150-participant meetings, appointment booking pages, eSignature with Docs and PDFs, and the Workspace Migrate tool.",
+      "quote": "All of Starter, and: 2 TB 65x more than Starter* Secure custom business email + custom layouts and mail merge Gemini AI assistant in Gmail, Docs, Meet, and more Gemini Notebook AI research and thinking partner with expanded access Video meetings with recording, noise cancellation, 150 participants Appointment booking pages eSignature with Docs and PDFs Google Workspace Migrate tool for data migration",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-plus-features",
+      "provider": "Google Workspace",
+      "claim": "Business Plus features",
+      "value": "Plus adds 5 TB, eDiscovery, 500-participant meetings with attendance tracking, Vault, Secure LDAP, advanced endpoint management, and enhanced security and management controls.",
+      "quote": "All of Standard, and: 5 TB 2.5x more than Standard* Secure custom business email + eDiscovery Video meetings with attendance tracking, 500 participants Vault to retain, archive, and search data Secure LDAP Advanced endpoint management Enhanced security and management controls",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-enterprise-features",
+      "provider": "Google Workspace",
+      "claim": "Enterprise features",
+      "value": "Enterprise adds S/MIME encryption, 1,000-participant in-domain live streaming, DLP, context-aware access, enterprise data regions, Cloud Identity Premium, enterprise endpoint management, and AI classification for Drive.",
+      "quote": "Enterprise All features mentioned, and: 5 TB or upgrade for more* Secure custom business email + S/MIME encryption Video meetings with in-domain live streaming, 1000 participants Data loss prevention (DLP) Context-aware access Enterprise data regions Cloud Identity Premium Enterprise endpoint management AI Classification for Google Drive Assured Controls & AI Classification available add-on Enhanced Support for faster response times for critical issues",
+      "source_url": "https://workspace.google.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-drive-storage",
+      "provider": "Google Drive",
+      "claim": "Drive storage headline",
+      "value": "Drive page headline: up to 5 TB storage per user.",
+      "quote": "AI-powered, secure cloud storage for seamless file sharing and enhanced collaboration. Up to 5TB storage per user.",
+      "source_url": "https://workspace.google.com/products/drive/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-drive-permissions",
+      "provider": "Google Drive",
+      "claim": "Drive sharing permissions",
+      "value": "Customizable edit, comment and view permissions; controls to prevent unwanted actions and set expiration dates.",
+      "quote": "Easily share files with customizable permissions (edit, comment, view). Control access further by preventing unwanted actions and setting expiration dates.",
+      "source_url": "https://workspace.google.com/products/drive/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-drive-shareddrives",
+      "provider": "Google Drive",
+      "claim": "Shared drives availability",
+      "value": "Shared drives are a premium feature available on some Google Workspace Business and Enterprise plans.",
+      "quote": "Shared drives give teams a place to store, access, and manage files together. ... Premium feature This feature is available on some Google Workspace Business and Enterprise plans.",
+      "source_url": "https://workspace.google.com/products/drive/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-drive-security",
+      "provider": "Google Drive",
+      "claim": "Drive zero trust controls",
+      "value": "Zero trust controls include ransomware detection, client-side encryption and Vault as a premium feature on some Business and Enterprise plans.",
+      "quote": "Robust security capabilities including ransomware detection, client-side encryption, and Vault to safeguard sensitive data. ... Premium feature This feature is available on some Google Workspace Business and Enterprise plans.",
+      "source_url": "https://workspace.google.com/products/drive/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-drive-sync",
+      "provider": "Google Drive",
+      "claim": "Drive for desktop",
+      "value": "Drive for desktop is available for Windows and macOS and keeps Drive files up to date.",
+      "quote": "Get the most out of Drive right from your computer. Automatically keep all your Drive files up to date and protected. Available for Windows and macOS.",
+      "source_url": "https://workspace.google.com/products/drive/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-drive-ransomware",
+      "provider": "Google Drive",
+      "claim": "Drive ransomware detection",
+      "value": "Drive for desktop includes AI-powered virus detection with real-time ransomware detection and instant file recovery.",
+      "quote": "With AI-powered virus detection seamlessly integrated into Drive for desktop, customers have real-time ransomware detection, instant file recovery, and enhanced data security.",
+      "source_url": "https://workspace.google.com/products/drive/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-drive-mobile",
+      "provider": "Google Drive",
+      "claim": "Drive mobile scanning",
+      "value": "Drive can scan documents and store searchable PDFs directly from the Drive app for Android or iOS.",
+      "quote": "Scan documents with Drive Quickly scan and store receipts, billing statements and more as searchable PDFs, directly from the Drive app for Android or iOS.",
+      "source_url": "https://workspace.google.com/products/drive/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-roles",
+      "provider": "Google Drive",
+      "claim": "Viewer, Commenter and Editor roles",
+      "value": "Viewer can view but not change, comment or share; Commenter can comment and suggest; Editor can edit, delete, move, add files and by default change permissions and share.",
+      "quote": "Viewer: People can view the file or folder and open all files within a shared folder. They cannot make changes, add comments, or share the item. Commenter: People can make comments and suggestions on files. For shared folders, commenters can view and add comments to individual files inside, but cannot modify folder structure or share items. Editor: People can open, edit, delete, or move any files within the folder, as well as add new files. Editors can also change permissions and share items with others by default.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-folder-inherit",
+      "provider": "Google Drive",
+      "claim": "Folder permission inheritance",
+      "value": "Files and subfolders inherit a shared folder's permissions.",
+      "quote": "When you share a folder, all files and subfolders inside it inherit those same sharing permissions.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-share-limits",
+      "provider": "Google Drive",
+      "claim": "Sharing limits",
+      "value": "A single file can be shared with up to 600 individual email addresses; a Google file can be actively edited on up to 100 open tabs or devices at the same time.",
+      "quote": "You can share a single file with up to 600 individual email addresses. ... A Google file can only be actively edited on up to 100 open tabs or devices at the same time.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-link-access",
+      "provider": "Google Drive",
+      "claim": "Link access options",
+      "value": "Link access can be Restricted, Anyone with the link, or Your Organization (work/school accounts).",
+      "quote": "Restricted: Only people who have been given access can open the file. Anyone with the link: Anyone on the internet who has the link can open the file without signing in to a Google Account. Anyone with the link can view it. ... Your Organization (Work or school accounts only): Anyone in your organization can access the file, based on sharing levels allowed by your administrator.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-expiration",
+      "provider": "Google Drive",
+      "claim": "Expiration dates",
+      "value": "Expiration dates can be set up to one year out; available for work and school accounts, and for folders only with Viewer roles.",
+      "quote": "Add an expiration date ... Select a date within one year. ... This is available for work and school accounts. For folders, this is only available for Viewer roles.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-prevent-download",
+      "provider": "Google Drive",
+      "claim": "Prevent downloading or copying",
+      "value": "Editors, commenters and viewers can be prevented from downloading, copying, printing and accessing files.",
+      "quote": "Uncheck Editors, Commenters and Viewers or both under the People who can download, copy, print, and access option.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-prevent-editor-share",
+      "provider": "Google Drive",
+      "claim": "Prevent editors from sharing",
+      "value": "Editors can be prevented from changing permissions and sharing.",
+      "quote": "Uncheck Allow editors to change permissions and share.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-external-badge",
+      "provider": "Google Drive",
+      "claim": "External alert badge",
+      "value": "Workspace Business, Enterprise and Education accounts may show an External alert badge on files accessible outside the organization; administrators can turn it off.",
+      "quote": "If you use a Google Workspace account (such as a Workspace Business, Enterprise, or Education account), Drive may display an \"External\" alert badge on files accessible to people outside your organization. ... Administrators have the option to turn this off.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-admin-external",
+      "provider": "Google Drive",
+      "claim": "Admin external sharing controls",
+      "value": "Administrators can control whether users can share files and folders with people outside the organization and can turn on an indicator for externally shared files.",
+      "quote": "As an administrator, you can control if users can share files and folders from Google Docs, Sheets, Slides, Sites, My Maps, and shared drives with people outside of your organization. You can also turn on an indicator to show that a shared drive or Drive file is owned by or shared with someone outside of your organization.",
+      "source_url": "https://knowledge.workspace.google.com/admin/drive/manage-external-sharing-for-your-organization",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-admin-allowlist",
+      "provider": "Google Drive",
+      "claim": "Allowlisted domains",
+      "value": "File sharing can be restricted to trusted (allowed) domains.",
+      "quote": "You can allow file sharing with only trusted (allowed) domains.",
+      "source_url": "https://knowledge.workspace.google.com/admin/drive/manage-external-sharing-for-your-organization",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-admin-visitor",
+      "provider": "Google Drive",
+      "claim": "Visitor sharing",
+      "value": "Visitor sharing lets users share files and folders with external users who do not have Google Accounts.",
+      "quote": "You can let users share files and folders with external users who don't have Google Accounts by turning on visitor sharing.",
+      "source_url": "https://knowledge.workspace.google.com/admin/drive/manage-external-sharing-for-your-organization",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gw-admin-ou",
+      "provider": "Google Drive",
+      "claim": "Per-OU or group external sharing",
+      "value": "External sharing can be turned off for the top organizational unit and turned on for selected groups or organizational units.",
+      "quote": "Set up custom sharing for a group or organizational unit ... Turn off external sharing for the top organizational unit ... At the left, click the group or organizational unit you want to allow to share externally. ... Turn on external sharing.",
+      "source_url": "https://knowledge.workspace.google.com/admin/drive/manage-external-sharing-for-your-organization",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-billing",
+      "provider": "Dropbox",
+      "claim": "Billing view",
+      "value": "Plans page offers Billed monthly and Billed yearly; the Billed yearly radio was selected by default when checked, so listed prices are yearly-billed figures.",
+      "quote": "Choose your billing cycle Billed monthly Billed yearly",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-basic",
+      "provider": "Dropbox",
+      "claim": "Basic free plan",
+      "value": "Basic is free with 2 GB to store and share files.",
+      "quote": "Basic Free 2 GB to store and share your files",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-plus",
+      "provider": "Dropbox",
+      "claim": "Plus plan price and features",
+      "value": "Plus: $9.99/month for 1 person, 2 TB storage, 30-day restore, 50 GB transfer, PDF editing and signatures.",
+      "quote": "Plus $9.99 / month For 1 person 2 TB of storage Stay connected across all devices 30 days to restore deleted files Transfer files up to 50 GB Work with your files in AI tools Edit PDFs and get signatures",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-standard",
+      "provider": "Dropbox",
+      "claim": "Standard plan price and features",
+      "value": "Standard: $15/user/month for 1 person or more, starts at 3 TB for the team, 180-day restore, 100 GB transfer, branded files, password-protected files, team folders, team sharing management, groups and roles, admin control.",
+      "quote": "Standard $15 / user / month For 1 person or more Starts at 3 TB for the team Stay connected across all devices 180 days to restore deleted files Transfer files up to 100 GB Work with your files in AI tools Edit PDFs and get signatures Brand your files to share Password protect files Get team folders for organization Manage team sharing Create groups and roles Admin control",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-advanced",
+      "provider": "Dropbox",
+      "claim": "Advanced plan price and features",
+      "value": "Advanced: $24/user/month for 3 people or more, starts at 15 TB for the team, 1-year restore, 100 GB transfer, tiered-admin management, end-to-end encryption, advanced key management, compliance tracking, single sign-on.",
+      "quote": "Advanced $24 / user / month For 3 people or more Starts at 15 TB for the team Stay connected across all devices 1 year to restore deleted files Transfer files up to 100 GB Work with your files in AI tools Edit PDFs and get signatures Brand your files to share Password protect files Get team folders for organization Manage team sharing Create groups and roles Tiered-admin management End-to-end encryption Advanced key management Compliance tracking Single sign-on",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-sync",
+      "provider": "Dropbox",
+      "claim": "Sync, encryption and device features listed",
+      "value": "Dropbox's plans comparison lists best-in-class sync technology, anytime/anywhere access, unlimited devices, 256-bit AES and SSL/TLS encryption, multi-factor authentication and remote device wipe.",
+      "quote": "Best-in-class sync technology Easy and secure sharing Anytime, anywhere access Connect unlimited devices 256-bit AES and SSL/TLS encryption ... Multi-factor authentication ... Remote device wipe",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-roles",
+      "provider": "Dropbox",
+      "claim": "Can edit, Can view and roles",
+      "value": "Shared files and folders have Can edit and Can view permissions and owner, editor and viewer roles.",
+      "quote": "When you share a file or a folder, you can decide what access other people have: Can edit: Any team member you give this permission to can add, edit, delete, share, or download files in that folder. Can view: Any team member you give this permission to can view, download, share, and comment on files in the shared folder, but not add, edit, or delete files. ... Members of a shared file or folder can have one of three roles: owner, editor, or viewer.",
+      "source_url": "https://help.dropbox.com/share/set-file-folder-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-direct-sharing",
+      "provider": "Dropbox",
+      "claim": "Direct sharing download controls",
+      "value": "Downloads cannot be disabled with direct sharing; shared links must be used to set download permissions.",
+      "quote": "Downloads can't be disabled when using direct sharing. To set download permissions, use shared links.",
+      "source_url": "https://help.dropbox.com/share/set-file-folder-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-folder-inherit",
+      "provider": "Dropbox",
+      "claim": "Folder permission inheritance",
+      "value": "Edit or view access on a parent folder applies to all subfolders inside it.",
+      "quote": "Granting edit or view access for a parent folder will allow that access level to all subfolders within that parent folder as well.",
+      "source_url": "https://help.dropbox.com/share/set-file-folder-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-admin-default-links",
+      "provider": "Dropbox",
+      "claim": "Admin default link settings",
+      "value": "Team admins can change default link sharing settings, but team members can still choose who they share a link with.",
+      "quote": "Team admins can change default link sharing settings, but team members can still choose who they want to share the link with.",
+      "source_url": "https://help.dropbox.com/share/set-file-folder-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-prevent-invites",
+      "provider": "Dropbox",
+      "claim": "Restrict folder invitations",
+      "value": "Shared folder owners can restrict who members can invite to team members who can edit or only the owner.",
+      "quote": "If you're the owner of a shared folder, you can prevent members from inviting other people to the folder. ... Select Team members who can edit or Only the owner.",
+      "source_url": "https://help.dropbox.com/share/set-file-folder-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-link-plans",
+      "provider": "Dropbox",
+      "claim": "Plans with link restrictions",
+      "value": "Password protection, expiration dates and disabling downloads are available on Professional, Essentials, Standard, Advanced, Business, Business Plus and Enterprise.",
+      "quote": "The features listed below are only available to customers on Dropbox Professional, Essentials, Standard, Advanced, Business, Business Plus, and Enterprise.",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-link-password",
+      "provider": "Dropbox",
+      "claim": "Password-protected links",
+      "value": "Customers on Professional, Essentials, Standard, Advanced, Business, Business Plus and Enterprise can add a password to a shared link on dropbox.com or the mobile app.",
+      "quote": "Customers on Dropbox Professional, Essentials, Standard, Advanced, Business, Business Plus, and Enterprise can add a password to a shared link on dropbox.com or on the Dropbox mobile app. When someone opens the link, they'll need the password to see its contents.",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-link-expiration",
+      "provider": "Dropbox",
+      "claim": "Link expiration dates",
+      "value": "Customers on Professional, Essentials, Standard, Advanced, Business, Business Plus and Enterprise can set an expiration date; after that date the link is disabled.",
+      "quote": "Customers on Dropbox Professional, Essentials, Standard, Advanced, Business, Business Plus, and Enterprise can create, change, or remove an expiration date for a shared link on dropbox.com or the Dropbox mobile app. People can access the shared link only until the expiration date. After the expiration date, the link is disabled.",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-link-disable-download",
+      "provider": "Dropbox",
+      "claim": "Disable downloads for shared links",
+      "value": "Disabling downloads for a shared link prevents downloading through Dropbox but does not prevent saving content by other methods.",
+      "quote": "Disabling downloads for a shared link prevents people from downloading the contents of a link through Dropbox. This doesn't prevent people from saving the content using other methods.",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-link-audience",
+      "provider": "Dropbox",
+      "claim": "Shared link audiences",
+      "value": "Shared links can be set to Anyone with link or Team members.",
+      "quote": "Next to Who has access, select Anyone with link from the dropdown menu. ... Next to Who has access, select Team members from the dropdown menu.",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "db-link-settings-scope",
+      "provider": "Dropbox",
+      "claim": "Link settings scope",
+      "value": "Link passwords and restrictions apply only to people who access the file through the link; people added directly keep their existing permissions.",
+      "quote": "Link settings, including passwords and other restrictions, apply only to people who access a file or folder through the shared link. Anyone added directly, or who already has access, keeps their existing permissions and isn't affected by link settings.",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-basic-price",
+      "provider": "Microsoft 365",
+      "claim": "Business Basic price",
+      "value": "Business Basic: $7.00 user/month paid yearly; $8.40 user/month with a monthly subscription.",
+      "quote": "Microsoft 365 Business Basic $7.00 user/month, paid yearly (Annual subscription—auto renews) ... Or buy for $8.40 user/month with a monthly subscription",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-basic",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-basic-no-teams",
+      "provider": "Microsoft 365",
+      "claim": "Business Basic no Teams price",
+      "value": "Business Basic (no Teams): $5.40 user/month paid yearly.",
+      "quote": "Microsoft 365 Business Basic (no Teams) $5.40 user/month, paid yearly (Annual subscription—auto renews)",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-basic",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-basic-features",
+      "provider": "Microsoft 365",
+      "claim": "Business Basic features",
+      "value": "Business Basic includes core identity and access management for up to 300 users, web and mobile apps, custom business email, 1 TB cloud storage per user, Teams, 10+ additional apps and secure AI chat.",
+      "quote": "Core identity and access management for up to 300 users Web and mobile versions of Word, Excel, PowerPoint, and Outlook Custom business email (you@yourbusiness.com) 1 TB of cloud storage per user Chat, call, and meet with Microsoft Teams 10+ additional apps (including Bookings, Planner, Forms) Secure AI chat powered by the latest large language models",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-basic",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-basic-security",
+      "provider": "Microsoft 365",
+      "claim": "Business Basic security overview",
+      "value": "Business Basic security overview includes multifactor authentication, spam and email filtering, and malware protection.",
+      "quote": "Help protect your business with multifactor authentication, spam and email filtering, and malware protection.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-basic",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-standard-price",
+      "provider": "Microsoft 365",
+      "claim": "Business Standard price",
+      "value": "Business Standard: $14.00 user/month paid yearly; $16.80 user/month with a monthly subscription.",
+      "quote": "Microsoft 365 Business Standard $14.00 user/month, paid yearly (Annual subscription—auto renews) ... Or buy for $16.80 user/month with a monthly subscription",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-standard",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-standard-no-teams",
+      "provider": "Microsoft 365",
+      "claim": "Business Standard no Teams price",
+      "value": "Business Standard (no Teams): $10.79 user/month paid yearly; $12.95 user/month monthly.",
+      "quote": "Microsoft 365 Business Standard (no Teams) $10.79 user/month, paid yearly (Annual subscription—auto renews) ... Or buy for $12.95 user/month with a monthly subscription",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-standard",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-standard-features",
+      "provider": "Microsoft 365",
+      "claim": "Business Standard features",
+      "value": "Business Standard includes core identity and access management for up to 300 users, desktop/web/mobile apps, custom business email, 1 TB cloud storage per user, Teams webinars, 10+ additional apps and secure AI chat.",
+      "quote": "Core identity and access management for up to 300 users Desktop, web, and mobile versions of Word, Excel, PowerPoint, Outlook, and other apps Custom business email (you@yourbusiness.com) 1 TB of cloud storage per user Chat, call, meet, and host webinars with Microsoft Teams 10+ additional apps (including Microsoft Loop, Clipchamp, Bookings, Planner, Forms) Secure AI chat powered by the latest large language models",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-standard",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-price",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium price",
+      "value": "Business Premium: $22.00 user/month paid yearly; $26.40 user/month with a monthly subscription.",
+      "quote": "Microsoft 365 Business Premium $22.00 user/month, paid yearly (Annual subscription—auto renews) ... Or buy for $26.40 user/month with a monthly subscription",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-no-teams",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium no Teams price",
+      "value": "Business Premium (no Teams): $18.79 user/month paid yearly; $22.55 user/month monthly.",
+      "quote": "Microsoft 365 Business Premium (no Teams) $18.79 user/month, paid yearly (Annual subscription—auto renews) ... Or buy for $22.55 user/month with a monthly subscription",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-features",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium features",
+      "value": "Business Premium includes policy-based identity and access management for up to 300 users, desktop/web/mobile apps, custom business email, 1 TB cloud storage per user, Teams webinars, 10+ additional apps, secure AI chat, and advanced device management, threat protection and information protection.",
+      "quote": "Policy-based identity and access management for up to 300 users Desktop, web, and mobile versions of Word, Excel, PowerPoint, Outlook, and other apps Custom business email (you@yourbusiness.com) 1 TB of cloud storage per user Chat, call, meet, and host webinars with Microsoft Teams 10+ additional apps (including Microsoft Loop, Clipchamp, Bookings, Planner, Forms) Secure AI chat powered by the latest large language models Advanced device management, threat protection to defend against phishing and cyber attacks, and information protection",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-entra",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium Entra ID",
+      "value": "Business Premium includes Microsoft Entra ID capabilities for access to resources and data across on-premises and cloud environments.",
+      "quote": "Safeguard access to resources and data across on-premises and cloud environments with Microsoft Entra ID capabilities.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-intune",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium Intune",
+      "value": "Business Premium includes Intune Plan 1 for device and app administration across platforms.",
+      "quote": "Simplify device and app administration across platforms with Intune Plan 1.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-defender-office",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium Defender for Office 365",
+      "value": "Business Premium includes Microsoft Defender for Office 365 for email phishing, ransomware and other threats.",
+      "quote": "Help protect against email phishing, ransomware, and other threats with Microsoft Defender for Office 365.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-defender-business",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium Defender for Business",
+      "value": "Business Premium includes Microsoft Defender for Business for device protection and vulnerability management.",
+      "quote": "Get enterprise-grade protection and vulnerability management for your devices with Microsoft Defender for Business.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-purview-dlp",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium Purview DLP",
+      "value": "Business Premium includes Microsoft Purview Data Loss Prevention to prevent unauthorized sharing, use or transfer of sensitive data.",
+      "quote": "Help prevent unauthorized sharing, use, or transfer of sensitive data with Microsoft Purview Data Loss Prevention.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-premium-purview-ip",
+      "provider": "Microsoft 365",
+      "claim": "Business Premium Purview Information Protection",
+      "value": "Business Premium includes Microsoft Purview Information Protection to classify, label and protect sensitive data.",
+      "quote": "Classify, label, and protect sensitive and business-critical data with Microsoft Purview Information Protection.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-max-users",
+      "provider": "Microsoft 365",
+      "claim": "Business plan user limit",
+      "value": "Business Basic, Business Standard, Business Premium and Microsoft 365 Apps for business support a maximum of 300 users.",
+      "quote": "Microsoft 365 Business Basic, Business Standard, Business Premium, and Microsoft 365 Apps for business, or versions of these plans, support a maximum of 300 users.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-basic",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-offline-sync",
+      "provider": "Microsoft 365",
+      "claim": "OneDrive offline access and sync",
+      "value": "OneDrive files can be accessed offline and changes sync to OneDrive and across devices when reconnecting.",
+      "quote": "With OneDrive, access your file storage when you're offline. When you make changes while offline, they'll be synced to OneDrive and across the rest of your devices when you reconnect.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-basic",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-roles",
+      "provider": "Microsoft 365",
+      "claim": "OneDrive sharing permissions",
+      "value": "OneDrive sharing offers Can edit, Can review, Can view and Can't download permissions.",
+      "quote": "Can edit lets people view and change the file or folder. In a shared folder, they can also copy, move, rename, share, and delete items they have access to. Can review lets people suggest changes in supported file types, such as Word documents. Can view lets people view the file or folder without making changes. Can't download lets people view the file but not download it.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-audience",
+      "provider": "Microsoft 365",
+      "claim": "OneDrive link audiences",
+      "value": "OneDrive links can be Only people added, People in your organization, or Anyone.",
+      "quote": "Only people added lets people use the link if they already have access, such as through a direct permission, a group, or the folder or site. People in lets people in your organization open the item when they receive the link, including if someone forwards it. Anyone lets anyone who receives the link open the item without signing in. This access includes people outside your organization and anyone they forward it to.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-admin-restrict",
+      "provider": "Microsoft 365",
+      "claim": "Admin restriction on Anyone links",
+      "value": "Administrators can restrict options such as Anyone.",
+      "quote": "Your administrator might also restrict options, such as Anyone.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-extra-links",
+      "provider": "Microsoft 365",
+      "claim": "Expiration and password links",
+      "value": "Expiration dates and passwords apply to supported extra links, not the hero link; available only to Microsoft 365 subscribers, and for OneDrive folders only with Anyone sharing.",
+      "quote": "Expiration dates and passwords apply to supported extra links, not to the hero link. Set expiration date makes a link stop working after the date you choose. Set password requires recipients to enter a password, which you must send them separately. ... Only available to Microsoft 365 subscribers. You can set expiration date for OneDrive folders only to Anyone sharing. ... You can set password for OneDrive folders only to Anyone sharing.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-editor-restrict",
+      "provider": "Microsoft 365",
+      "claim": "Limit editor sharing",
+      "value": "Owners can prevent editors from sharing a file or changing its access and link settings.",
+      "quote": "Owners can prevent editors from sharing a file or changing its access and link settings.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-folder-control",
+      "provider": "Microsoft 365",
+      "claim": "Folder sharing and inheritance control",
+      "value": "Folder sharing permissions apply to files and subfolders inside; owners can block automatic permission updates for an item.",
+      "quote": "When someone shares a folder, the permissions they grant automatically apply to all files and subfolders inside it that they have access to. Owners can turn on a control for an item to block these automatic permission updates.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-external-badge",
+      "provider": "Microsoft 365",
+      "claim": "External badge",
+      "value": "People outside the organization have an External badge.",
+      "quote": "People outside your organization have an External badge.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-highest-permission",
+      "provider": "Microsoft 365",
+      "claim": "Highest permission across sources",
+      "value": "A person keeps the highest permission granted through any source, such as direct access, a group, folder/site, hero link or another link.",
+      "quote": "A person keeps the highest permission they have through any source: direct access, a group, the folder or site, the hero link, or another link.",
+      "source_url": "https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ms-onedrive-anywhere",
+      "provider": "Microsoft 365",
+      "claim": "OneDrive anywhere access",
+      "value": "OneDrive lets users store, edit and share documents and photos from anywhere on all devices.",
+      "quote": "Store, edit, and share documents and photos, from anywhere, on all your devices, with OneDrive.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-billing",
+      "provider": "Box",
+      "claim": "Pricing figures and billing view",
+      "value": "Box displays two per-user figures per plan (for example, $20 and $15 for Business). The lower figure is the annual-billing rate and the higher figure is the monthly rate; we list annual rates and note the monthly figures.",
+      "quote": "Box Plans & Pricing From $5 Per User/Month | Start a Free Trial ... $7$7 $5 per user/month minimum of 3 users ... $20$20 $15 per user/month minimum of 3 users ... $33$33 $25 per user/month minimum of 3 users ... $47$47 $35 per user/month minimum of 3 users ... Switch to Annual billing to view Enterprise Plus pricing $50 per user/month minimum of 3 users",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-starter",
+      "provider": "Box",
+      "claim": "Business Starter price and features",
+      "value": "Business Starter: $5/user/month annual ($7 monthly shown), minimum 3 users and up to 10 users, 100 GB storage, 2 GB file upload, 25 file versions, 10 Box Sign requests per user per month, local business-hours support.",
+      "quote": "Business Starter Secure file collaboration, storage and native e-signatures for up to 10 users 100 GB of storage 2 GB file upload 25 file versions Access to 25 versions of each file 10 Box Sign signature requests per user per month ... Technical Support during local business hours $7$7 $5 per user/month minimum of 3 users",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-business",
+      "provider": "Box",
+      "claim": "Business plan price and features",
+      "value": "Business: $15/user/month annual ($20 monthly shown), minimum 3 users, unlimited storage, 5 GB upload, external collaborators pay per each, Box AI, unlimited e-sign requests, 1,500+ integrations, SOC 1/2/3 compliance support, 50K API calls per month.",
+      "quote": "Business Essentials for team collaboration, with Box AI Unlimited storage 5GB file upload External collaborators (pay per each) Integrated Box AI ... Unlimited e-sign requests ... 1,500+ integrations ... Built-in security and SOC 1/2/3 compliance support 50K API calls per month* $20$20 $15 per user/month minimum of 3 users",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-businessplus",
+      "provider": "Box",
+      "claim": "Business Plus price and features",
+      "value": "Business Plus: $25/user/month annual ($33 monthly shown), minimum 3 users, unlimited storage, 15 GB upload, unlimited external collaborators, Box AI, unlimited e-sign requests, 1,500+ integrations, SOC 1/2/3, advanced admin controls, 50K API calls per month.",
+      "quote": "Business Plus Content management & unlimited collaboration, with Box AI Unlimited storage 15GB file upload Unlimited external collaborators Integrated Box AI ... Unlimited e-sign requests ... 1,500+ integrations ... Built-in security and SOC 1/2/3 compliance support Advanced admin controls 50K API calls per month* $33$33 $25 per user/month minimum of 3 users",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-enterprise",
+      "provider": "Box",
+      "claim": "Enterprise price and features",
+      "value": "Enterprise: $35/user/month annual ($47 monthly shown), minimum 3 users, unlimited storage, 50 GB upload, unlimited external collaborators, Box Hubs, 1K AI units per month, advanced workflows, advanced security with native security classifications, classification-based access policies and threat detection rules and alerts, FedRAMP Moderate, HIPAA, SOC 1/2/3, 100K API calls per month.",
+      "quote": "Enterprise Content management & advanced compliance, with Box AI Unlimited storage 50GB file upload Unlimited external collaborators Integrated Box AI Content portals with Box Hubs 1K AI Units per month ... Unlimited e-sign requests ... 1,500+ integrations ... Advanced workflows Advanced security Includes native security classifications and classification-based access policies as well as threat detection rules and alerts FedRAMP Moderate FedRamp High is available at an additional cost, HIPAA, SOC 1/2/3 compliance support 100K API calls per month* $47$47 $35 per user/month minimum of 3 users",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-enterpriseplus",
+      "provider": "Box",
+      "claim": "Enterprise Plus price and features",
+      "value": "Enterprise Plus: $50/user/month annual billing only, minimum 3 users, unlimited storage, 150 GB upload, unlimited external collaborators, Box Agent, Box Hubs, 2K AI units per month, unlimited e-sign requests, 1,500+ integrations, FedRAMP Moderate, HIPAA, SOC 1/2/3, advanced workflows, advanced security, threat detection rules and alerts, 100K API calls per month, enhanced 24-hour support.",
+      "quote": "Enterprise Plus Advanced content management, security, & Box AI Unlimited storage 150GB file upload Unlimited external collaborators Integrated Box Agent ... Content portals with Box Hubs 2K AI Units per month ... Unlimited e-sign requests ... 1,500+ integrations ... FedRAMP Moderate, HIPAA, SOC 1/2/3 compliance support Advanced workflows Advanced security Includes native security classifications and classification-based access policies as well as threat detection rules and alerts Threat detection rules and alerts 100K API calls per month* Enhanced support 24 hour coverage Switch to Annual billing to view Enterprise Plus pricing $50 per user/month minimum of 3 users",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-all-plans",
+      "provider": "Box",
+      "claim": "Features included on all plans",
+      "value": "All Box plans include secure file sharing, shared folders and links, 2-factor authentication, anytime/anywhere access, built-in Microsoft 365 and Google Workspace integrations, Box Canvas, Box Mobile App collaboration and an integrated desktop experience.",
+      "quote": "All the plans include these features Secure File sharing Shared folders and links 2-factor authentication Added security for your users Anytime, anywhere access Built-in integrations with Microsoft 365 and Google Workspace Box Canvas ... Box Mobile App Collaboration Integrated desktop experience ...",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-min-users",
+      "provider": "Box",
+      "claim": "Minimum users",
+      "value": "Every Box business plan has a minimum of 3 users.",
+      "quote": "Minimum users : 3 : 3 : 3 : 3 : 3",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-2fa",
+      "provider": "Box",
+      "claim": "Two-factor authentication settings by plan",
+      "value": "Box's plan comparison lists two-factor authentication as User opt-in on Business and Business Plus and Organization setting on Enterprise, Enterprise Plus and Enterprise Advanced.",
+      "quote": "Two-factor authentication : User opt-in : User opt-in : Organization setting : Organization setting : Organization setting",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-version-history",
+      "provider": "Box",
+      "claim": "Version history by plan",
+      "value": "Version history is 50 versions on Business and Business Plus, 100 on Enterprise, and unlimited on Enterprise Plus and Enterprise Advanced; Business Starter has 25 versions.",
+      "quote": "Version history : 50 : 50 : 100 : Unlimited : Unlimited",
+      "source_url": "https://www.box.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-drive-platforms",
+      "provider": "Box",
+      "claim": "Box Drive platforms",
+      "value": "Box Drive works across Macs and PCs and supports VDI environments.",
+      "quote": "Work with all your Box files right from your desktop, with cross-platform compatibility across Macs and PCs, as well as support for VDI environments.",
+      "source_url": "https://www.box.com/drive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-drive-space",
+      "provider": "Box",
+      "claim": "Box Drive local disk usage",
+      "value": "Box Drive lets users work with files without using much hard drive space.",
+      "quote": "With all your cloud content accessible from your desktop, it's fast and easy to work with any file without using much hard drive space.",
+      "source_url": "https://www.box.com/drive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-drive-offline",
+      "provider": "Box",
+      "claim": "Box Drive offline access",
+      "value": "Box Drive supports offline viewing and editing, with changes automatically updated when back online.",
+      "quote": "View and edit your files without an internet connection. Any changes made while offline are automatically updated when you're back online.",
+      "source_url": "https://www.box.com/drive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-drive-apps",
+      "provider": "Box",
+      "claim": "Box Drive desktop apps",
+      "value": "Box Drive works with desktop apps including Microsoft Office 365 and Adobe.",
+      "quote": "Box Drive works with all your desktop apps so you can access files from Microsoft Office 365, Adobe, and more, directly from Box Drive.",
+      "source_url": "https://www.box.com/drive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "box-drive-shield",
+      "provider": "Box",
+      "claim": "Box Shield protection",
+      "value": "Box says Box Shield protects against advanced malware attacks (including ransomware), account compromise, data leaks and more.",
+      "quote": "Box Shield protects against advanced malware attacks (including ransomware), account compromise, data leaks, and more.",
+      "source_url": "https://www.box.com/drive",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-business",
+      "provider": "pCloud Business",
+      "claim": "Business price and features",
+      "value": "Business: 3 users / 3 TB storage, 1 TB per user, 3+ users, $29.97/month ($9.99 per user) or $287.64/year ($7.99 per user), with pCloud Encryption, teams and access control, secure file sharing and 180-day file versioning.",
+      "quote": "Business 3 USERS / 3 TB STORAGE 29.97 USD MONTH 9.99 USD PER USER ... 287.64 USD YEAR 7.99 USD PER USER ... pCloud Docs NEW 1 TB storage per user 3+ users pCloud Encryption Teams and access control Secure file sharing 180 days file versioning",
+      "source_url": "https://www.pcloud.com/business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-businesspro",
+      "provider": "pCloud Business",
+      "claim": "Business Pro price and features",
+      "value": "Business Pro: 3 users / 6 TB storage, 2 TB per user, 3+ users, $44.94/month ($14.98 per user) after a 25% discount from $59.94, or $431.28/year ($11.98 per user) after discount from $575.28, with priority support and 180-day versioning.",
+      "quote": "Business Pro 3 USERS / 6 TB STORAGE 59.94 USD 44.94 USD MONTH 14.98 USD PER USER ... 575.28 USD 431.28 USD YEAR 11.98 USD PER USER ... pCloud Docs NEW 2 TB storage per user 3+ users pCloud Encryption Teams and access control Secure file sharing 180 days file versioning Priority support",
+      "source_url": "https://www.pcloud.com/business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-discount",
+      "provider": "pCloud Business",
+      "claim": "Business Pro discount terms",
+      "value": "The 25% discount is only for new pCloud Business Pro accounts and excludes existing accounts, renewals, plan changes, seat additions and reactivations; 30-day free trial, no setup or hidden fees.",
+      "quote": "Final price with 30-day free trial. No setup or hidden fees. The discount is only for new pCloud Business Pro accounts. It excludes existing accounts, renewals, plan changes, seat additions, or reactivations.",
+      "source_url": "https://www.pcloud.com/business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-encryption",
+      "provider": "pCloud Business",
+      "claim": "Encryption and privacy",
+      "value": "Client-side encryption locks files before they leave the device; zero-knowledge privacy and a password lock provide multi-layer protection.",
+      "quote": "Client-side encryption locks your files before they leave your device. ... Zero-knowledge privacy ensures only you have access to your files. ... Multi-layer protection combines advanced encryption with your own password lock.",
+      "source_url": "https://www.pcloud.com/business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-compliance",
+      "provider": "pCloud Business",
+      "claim": "Data center and compliance",
+      "value": "pCloud Business cites an EU data center, GDPR, ISO 27001 and ISO 9001, and Swiss-grade privacy.",
+      "quote": "EU Data Center, GDPR, ISO 27001, ISO 9001 ... Encrypted cloud storage with Swiss-grade privacy. GDPR-compliant and ISO-27001 certified.",
+      "source_url": "https://www.pcloud.com/business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-features",
+      "provider": "pCloud Business",
+      "claim": "Business collaboration features",
+      "value": "Features include client-side encryption, access levels, teams, shared folders, comments, unlimited file size upload, enhanced search, pDocs six-editor suite, activity logs, 180-day file history, pCloud drive without using local HDD space, pCloud mobile, team scaling, storage quota distribution and branded links.",
+      "quote": "Encryption Keep your files private with client-side encryption. Access levels Give the right access to the right people. Teams Organize your employees in teams. Keep them in sync. Shared folders Enjoy smooth workflows with shared folders. Comments Drop comments directly on files and folders. Get approvals faster. Large files Benefit from unlimited file size upload. Enhanced search ... pDocs Create, edit and collaborate in real-time with our suite of six editors. Activity logs View detailed activity logs per user and team. Stay informed. Extended file history Restore previous file versions from up to 180 days in the past. pCloud drive Work on your computer without taking up actual HDD storage. pCloud mobile It's power in your pocket. One app, all features. Team scaling ... Distribute storage Assign custom quotas to users from the overall storage pool. Branding Share personalized links with your logo, cover, and message.",
+      "source_url": "https://www.pcloud.com/business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-trial",
+      "provider": "pCloud Business",
+      "claim": "Trial and guarantee",
+      "value": "pCloud Business offers a 30-day free trial, no setup fees, cancel anytime and a 14-day money-back guarantee.",
+      "quote": "No setup fees Cancel anytime 14 days money-back ... Start 30-day free trial ... Final price with 30-day free trial. No setup or hidden fees.",
+      "source_url": "https://www.pcloud.com/business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-consumer-lifetime",
+      "provider": "pCloud",
+      "claim": "Consumer lifetime prices",
+      "value": "pCloud consumer lifetime plans: Premium 500 GB $219 (list $279), Premium Plus 2 TB $499 (list $709), Ultra 10 TB $1,499 (list $2,799).",
+      "quote": "Premium 500 GB LIFETIME 279 USD 219 USD ... Premium Plus 2 TB LIFETIME 709 USD 499 USD ... Ultra 10 TB LIFETIME 2799 USD 1499 USD ... Prices are final. No setup fees or other hidden charges!",
+      "source_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pc-consumer-security",
+      "provider": "pCloud",
+      "claim": "Consumer security and sync",
+      "value": "pCloud cites Swiss privacy laws, TLS/SSL and 256-bit AES encryption, password-protected links, branded shares, 30-day recovery, offline access and automatic sync across devices.",
+      "quote": "pCloud keeps your files safeguarded by strict Swiss privacy laws and stores them in certified, secure data centres. Our TLS/SSL channel protection and 256-bit AES encryption deliver military-grade security to protect your data. ... Easily share files with password-protected links, collaborate in shared folders, gather files with requests, and impress with branded shares. ... Recover your data from up to 30 days ago. ... Work on files without taking up local storage space. Access your files even when offline and sync them later. Automatically keep your files in sync across all your devices.",
+      "source_url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

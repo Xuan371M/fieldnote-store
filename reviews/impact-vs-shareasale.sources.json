@@ -1,0 +1,465 @@
+{
+  "page": "store/site/reviews/impact-vs-shareasale.html",
+  "primary_keyword": "impact vs shareasale",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, fees, tracking, reporting, program-management and partner-side facts were checked against impact.com's and Awin's official pages and help-center articles listed in each claim on 2026-12-31 (America/Los_Angeles). ShareASale's former standalone site (shareasale.com) now redirects to Awin's 'ShareASale is now part of Awin' page; Awin owned ShareASale since 2017 and merged the platforms in 2025. Impact prices were read from impact.com/pricing in the default USD view. Awin prices were read from the US advertiser pricing page (awin.com/us/pricing/advertisers) in USD. Legacy ShareASale invoice examples come from Awin's help article for former ShareASale advertisers. Prices, plans and features change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on impact.com's official pricing, affiliate-marketing and partner pages, impact.com's help center, Awin's official US pricing and self-service FAQ pages, Awin's ShareASale transition page and Awin's help-center articles are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or feature names from the source. Vendor-published performance and network-size figures (for example Impact's '$100B+' gross transaction volume and 250k+ publishers, Awin's 1M+ partners and '12.6% increase in transactions' with S2S) are recorded as vendor claims and were not independently verified. Worked cost examples and pros, cons and verdict sections are editorial arithmetic and assessment based on the cited facts.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file. ShareASale is now part of Awin, so the ShareASale-side placeholder token targets Awin's pricing page; there is no separate ShareASale sign-up program listed for new merchants.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:impact:pricing}}",
+      "program": "Impact (impact.com)",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:awin:pricing}}",
+      "program": "Awin (ShareASale is now part of Awin)",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "impact-starting-price",
+      "provider": "Impact",
+      "claim": "Entry pricing and self-serve starting point",
+      "value": "Self-serve plans start at $30/mo; Starter costs $30/mo plus 2.5% of revenue",
+      "quote": "Start self-serve from $30/mo, or talk to us about a plan built to scale. ... Starter For brands starting their partnerships channel or spending $300k annually in marketing spend $30/mo 2.5% of Revenue",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-starter-platforms",
+      "provider": "Impact",
+      "claim": "Platforms available for the Starter tier",
+      "value": "Starter is available only for Shopify, WooCommerce, BigCommerce, Adobe Commerce, Squarespace, Ecwid, Shoplazza, nopCommerce and Zoho Commerce",
+      "quote": "Available only for: Shopify, WooCommerce, BigCommerce, Adobe Commerce, Squarespace, Ecwid, Shoplazza, nopCommerce, Zoho Commerce",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-starter-features",
+      "provider": "Impact",
+      "claim": "What the Starter tier includes",
+      "value": "Basic tracking and reporting, Amazon/Walmart/Best Buy integration, partner recommendations, chat support; add-ons are not available on Starter",
+      "quote": "What's included: Basic tracking & reporting; Amazon, Walmart, Best Buy integration; Partner recommendations; Chat support. Available add-ons: Not available for Starter tier",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-essentials-price",
+      "provider": "Impact",
+      "claim": "Essentials tier price and included payout capacity",
+      "value": "$500/mo, includes up to $2,500/mo in partner payouts; aimed at brands driving up to $2m/year in total ecommerce revenue",
+      "quote": "Essentials For brands driving up to $2m/year in total ecommerce revenue $500/mo Includes up to $2,500/mo in partner payouts",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-essentials-features",
+      "provider": "Impact",
+      "claim": "What the Essentials tier includes",
+      "value": "All tracking and reporting, Partner Marketplace, multi-domain programs, dedicated support, Creator (influencer management) and Advocate (customer referral)",
+      "quote": "What's included: A minimum of $2,500/mo in processed partner payouts; All tracking & reporting; Partner Marketplace; Multi-domain programs; Dedicated support; Creator—influencer management; Advocate—customer referral",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-pro-price",
+      "provider": "Impact",
+      "claim": "Pro tier price and included payout capacity",
+      "value": "$2,500/mo, includes up to $14,300/mo in partner payouts; aimed at brands driving $2m–$15m/year in total ecommerce revenue",
+      "quote": "Pro For brands driving $2m–$15m/year in total ecommerce revenue $2,500/mo Includes up to $14,300/mo in partner payouts",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-pro-features",
+      "provider": "Impact",
+      "claim": "What the Pro tier adds over Essentials",
+      "value": "API-based tracking, custom commission rates, Data Lab (analytics), SAML and advanced integrations, dedicated customer success",
+      "quote": "Everything from Essentials, plus: API-based tracking; Custom commission rates; Data Lab (analytics); SAML & advanced integrations; Dedicated customer success",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-enterprise",
+      "provider": "Impact",
+      "claim": "Enterprise tier pricing and features",
+      "value": "Custom pricing for brands driving $15m+/year or multi-channel operations; adds fully custom implementations, white-labeled partner portal, advanced fraud and risk scoring, multi-touch attribution and a dedicated partnership team",
+      "quote": "Enterprise For brands driving $15m+/year or multi-channel operations Custom ... Everything from Pro, plus: Fully custom implementations; White-labeled partner portal; Advanced fraud & risk scoring; Multi-touch attribution; Dedicated partnership team",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-setup-fee",
+      "provider": "Impact",
+      "claim": "Setup and onboarding fee",
+      "value": "Starter has no setup fee; Essentials, Pro and Enterprise setup and onboarding services are available at $250/hour",
+      "quote": "Is there a setup or onboarding fee? Starter tier has no setup fee. For Essentials, Pro, and Enterprise, setup and onboarding services are available at $250/hour.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-contract",
+      "provider": "Impact",
+      "claim": "Contract length",
+      "value": "Impact's pricing FAQ states a 12-month contract is required",
+      "quote": "Why do you require a 12-month contract? Two reasons: (1) We invest in your success, and (2) Our partners want stability. A 12-month partnership signals we're committed to supporting your growth and helps us plan your success trajectory with confidence.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-trial",
+      "provider": "Impact",
+      "claim": "Free trial",
+      "value": "30-day free trial for the Starter tier; Essentials and above are sold through a demo with sales",
+      "quote": "Is there a trial or free tier? We offer a 30-day free trial for Starter tier to test the platform. For Essentials and above, we recommend a demo with our sales team to ensure the tier aligns with your needs before commitment.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-overage",
+      "provider": "Impact",
+      "claim": "Payouts above the included tier capacity",
+      "value": "Additional partner payouts are billed a la carte with no overage fees",
+      "quote": "What if I need to pay my partners more than my tier includes? You can scale your partner payouts without moving to a new tier. Simply pay a la carte based on your current payout volume. No overage fees—you only pay for what you use above your included capacity.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-addons",
+      "provider": "Impact",
+      "claim": "Add-ons available by tier",
+      "value": "Add-ons are available on Essentials, Pro and Enterprise (not Starter); Essentials and Pro can add Creator Premium, Advocate Premium, Optimize, AI Search Visibility and Brand Safety; Enterprise can add Creator Premium, Advocate Premium, AI Search Visibility and Brand Safety",
+      "quote": "What add-ons are available? Add-ons are available on Essentials, Pro, and Enterprise. The Starter tier doesn't include them. Essentials and Pro can add Creator Premium, Advocate Premium, Optimize, AI Search Visibility, and Brand Safety. Enterprise can add Creator Premium, Advocate Premium, AI Search Visibility, and Brand Safety.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-payment-options",
+      "provider": "Impact",
+      "claim": "Payment methods and terms",
+      "value": "ACH for US customers, credit card, bank transfer for international customers; Net 30 available with bank transfer for approved accounts",
+      "quote": "What payment options do you accept? We accept ACH (Direct Debit) for US customers, credit card, and bank transfers for international customers (EMEA & APAC). Net 30 terms available with bank transfer for approved accounts.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-currency",
+      "provider": "Impact",
+      "claim": "Billing currency",
+      "value": "Prices on impact.com/pricing are in USD, including included partner payouts; Canada and Australia are billed in local currencies",
+      "quote": "What currency is impact.com pricing in? Prices on impact.com/pricing are listed in US dollars (USD), including the partner payouts included in each tier. Brands in Canada and Australia are billed in their local currencies.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-tier-logic",
+      "provider": "Impact",
+      "claim": "Why the tier prices jump",
+      "value": "Impact describes each tier as a different business model and scale: Starter to test the channel, Essentials to automate, Pro to optimize at scale, Enterprise fully custom",
+      "quote": "Why does pricing jump so much between tiers? Each tier represents a different business model and scale, not just more features. Starter is designed to test the channel. Essentials is about automating your program. Pro is about optimizing at scale. Enterprise is fully custom.",
+      "source_url": "https://impact.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-network-size",
+      "provider": "Impact",
+      "claim": "Publisher network size and gross transaction volume (vendor claim)",
+      "value": "Impact states 250k+ publishers and $100B+ in gross transaction volume across more than a million active partnerships",
+      "quote": "impact.com is the affiliate marketing platform built to find the right partners, track exactly what's driving revenue, and optimize with confidence—backed by $100B+ in gross transaction volume across more than a million active partnerships. ... Build and manage your affiliate program—with 250k+ publishers across every category, business model, and geography ready to recruit from.",
+      "source_url": "https://impact.com/affiliate-marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-tracking-overview",
+      "provider": "Impact",
+      "claim": "Tracking and attribution capabilities",
+      "value": "Full-funnel, cross-device tracking; server-to-server tracking listed as fully supported; automatic deduplication across channels",
+      "quote": "Full-funnel, cross-device tracking that gives you the whole picture. No more guessing what's driving revenue. ... Automatic deduplication across channels. ... Server-to-server tracking: Fully supported",
+      "source_url": "https://impact.com/affiliate-marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-fraud",
+      "provider": "Impact",
+      "claim": "Fraud and brand-safety tools",
+      "value": "Real-time detection of bot clicks, promo code misuse and brand keyword violations; paid search monitoring and promo code protection listed as fully supported",
+      "quote": "Real-time detection of bot clicks, promo code misuse, and brand keyword violations. ... Real-time fraud detection: Fully supported; Paid search monitoring: Fully supported; Promo code protection: Fully supported",
+      "source_url": "https://impact.com/affiliate-marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-reporting",
+      "provider": "Impact",
+      "claim": "Reporting features listed on the affiliate marketing page",
+      "value": "Real-time performance reports, Data Lab drag-and-drop custom reports, benchmarking against peer brands and an open API for BI tool integration are listed as fully supported",
+      "quote": "Real-time performance reports: Fully supported; Data Lab — drag-and-drop custom reports: Fully supported; Benchmarking against peer brands: Fully supported; Open API for BI tool integration: Fully supported",
+      "source_url": "https://impact.com/affiliate-marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-tracking-links",
+      "provider": "Impact",
+      "claim": "How partner tracking links work",
+      "value": "Partners create unique tracking links from brand assets, products or a landing-page link widget; impact.com records click traffic and conversion data and attributes credit to the partner who shared the link",
+      "quote": "impact.com lets your partners create unique links from the promotional assets or products you provide. When they promote your assets or products to their audience, any link clicks or product purchases from customers can be tracked and attributed to the relevant partner. ... impact.com records any click traffic and conversion data from the tracking link and attributes credit to the partner who shared it.",
+      "source_url": "https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/tracking/tracking-explained/tracking-links-explained-for-brands",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-performance-by-day",
+      "provider": "Impact",
+      "claim": "Performance by Day report",
+      "value": "A report giving tracking data broken down by day, including actions, clicks, revenue and other KPIs",
+      "quote": "The Performance by Day report gives you a wide range of tracking data broken down by day, including actions, clicks, revenue, and other KPIs. Use it to track day-over-day trends, spot performance spikes or dips, and identify the days of the week or specific dates driving the most activity in your program.",
+      "source_url": "https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/multi-program-reports/performance-reports-for-brands/performance-by-day-report",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-manage-reports",
+      "provider": "Impact",
+      "claim": "Report management",
+      "value": "Users can save report views, schedule reports for delivery, pin reports, build custom reports with Data Lab and export reports via API",
+      "quote": "When you open a report and change any view settings, you can save that report view or schedule it to be delivered to you. On the More Reports screen, you can view all your reports, including saved views and scheduled reports, and you can pin specific reports to your left menu bar. ... Select Build Report in the upper-right corner to create a custom report using Data Lab.",
+      "source_url": "https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/multi-program-reports/report-management/manage-reports",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-applications",
+      "provider": "Impact",
+      "claim": "Partner applications and contracts",
+      "value": "Partners can apply from the marketplace; brands can accept, reject or counter with contract terms, set start date and contract length (ongoing or temporary), assign partner groups and add the partner to additional programs",
+      "quote": "Partners can apply to your program from the marketplace, and you can review their applications to learn more about them and decide which ones to accept. Alternatively, you can take the initiative and propose terms to a partner yourself. ... Contract Terms: Review the contract terms to which the partner applied, or send a new proposal. ... Contract Length: Select whether the contract should be Ongoing or Temporary. ... Partner Groups: Type a partner group name to add the partner to a specified group.",
+      "source_url": "https://help.impact.com/brand/what-would-you-like-to-learn-about/platform-features/review-partner-applications/manage-applications-and-send-proposals",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-commissions",
+      "provider": "Impact",
+      "claim": "Commission flexibility",
+      "value": "Flexible commissions at the SKU, category or customer level",
+      "quote": "Contract and Pay: Flexible commissions at the SKU, category, or customer level. Pay for direct results, not just actions. Automate from contract to payment in one flow.",
+      "source_url": "https://impact.com/affiliate-marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "impact-partner-side",
+      "provider": "Impact",
+      "claim": "Publisher and creator tools on the partner side",
+      "value": "Publishers and creators can partner directly with brands in the impact.com marketplace; the Product Marketplace lists 600M+ products; Trackonomics by impact.com supports cross-network analysis; Pressboard supports sponsored content",
+      "quote": "Monetize your content by partnering directly with brands in the impact.com marketplace. ... Analyze your audience, content, and commerce performance across hundreds of networks with Trackonomics by impact.com. ... With access to 600M+ products from a variety of brands, you can discover items your audience loves and compare offers to identify the best payout.",
+      "source_url": "https://impact.com/partners/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sas-now-awin",
+      "provider": "ShareASale / Awin",
+      "claim": "ShareASale's current status",
+      "value": "ShareASale is now part of Awin; Awin owned ShareASale since 2017 and fully merged the platform into Awin in 2025; the standalone ShareASale site is closed and eligible accounts moved to Awin",
+      "quote": "ShareASale is now part of Awin ... Awin has owned ShareASale since 2017, and in 2025, the two finally became one platform. ShareASale's standalone site closed its doors, but eligible advertisers and publishers who completed the upgrade process transitioned to Awin. For successfully upgraded accounts, program information, tracking links, and commission history moved to Awin. ... Awin, which has owned ShareASale since 2017, fully merged the platform into Awin in 2025. ShareASale and Awin operate as one combined platform, with eligible accounts, programs, and relationships moved over to Awin. ShareASale's standalone platform is now closed.",
+      "source_url": "https://www.awin.com/us/getting-started-sas",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sas-site-redirect",
+      "provider": "ShareASale / Awin",
+      "claim": "What happens when you visit shareasale.com",
+      "value": "shareasale.com redirects to Awin's 'ShareASale is now part of Awin' page (https://www.awin.com/us/getting-started-sas)",
+      "quote": "HTTP 200 after redirect: https://www.shareasale.com/ -> https://www.awin.com/us/getting-started-sas?utm_medium=redirect&utm_source=www.shareasale.com",
+      "source_url": "https://www.shareasale.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-network-size",
+      "provider": "Awin",
+      "claim": "Network size and partner count (vendor claim)",
+      "value": "Awin states more than 30,000 businesses, 1M+ approved creators and affiliate partners globally, 30K+ brands and $19B+ in revenue generated through Awin partnerships annually",
+      "quote": "Join more than 30,000 businesses growing with Awin ... $19B+ in revenue generated through Awin partnerships annually; 30K+ trusted brands seeking quality partnerships; 1M+ approved creators and affiliate partners globally; 25+ years of premium partnership match-making",
+      "source_url": "https://www.awin.com/us/getting-started-sas",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-access-price",
+      "provider": "Awin",
+      "claim": "Access plan price and tracking fee",
+      "value": "$99 per month plus 3.5% per transaction tracking fee; example: on a $100 sale with 6% commission, partner gets $6 and Awin gets $3.50; first month free; 3-month minimum term with 14-day cancellation notice",
+      "quote": "Access Ideal for starters $99 per month + 3.5% per transaction (tracking fee) Set your partner commission rate (% of transaction value). You'll also pay Awin's 3.5% tracking fee. Example: On a $100 sale with 6% commission, your partner gets $6 and Awin gets $3.50. ... Only with Access: First month completely free; Low-risk 3-month minimum term",
+      "source_url": "https://www.awin.com/us/pricing/advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-access-features",
+      "provider": "Awin",
+      "claim": "What the Access plan includes",
+      "value": "Access to 1M+ partners, a simple dashboard for easy management and step-by-step guidance for beginners",
+      "quote": "Key features: Access 1M+ trusted partners instantly; Simple dashboard for easy management; Step-by-step guidance for beginners",
+      "source_url": "https://www.awin.com/us/pricing/advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-accelerate-price",
+      "provider": "Awin",
+      "claim": "Accelerate plan price and tracking fee",
+      "value": "From $199 per month plus 30% of publisher commission as the tracking fee; example: on a $100 sale with 6% commission, partner gets $6, Awin gets $1.80 and total cost is $7.80",
+      "quote": "Accelerate Ideal for teams From $199 per month + 30% of publisher commission (tracking fee) Set your partner commission rate (% of transaction value). Awin's tracking fee is then charged as a percentage of the commission you pay, so you only pay us when your partners earn. Example: On a $100 sale with 6% commission, your partner gets $6. With a 30% Awin fee, Awin gets $1.80. Your total cost is $7.80.",
+      "source_url": "https://www.awin.com/us/pricing/advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-accelerate-features",
+      "provider": "Awin",
+      "claim": "What the Accelerate plan adds",
+      "value": "Everything in Access plus choice to self-manage or get expert service, easy-to-use APIs for task automation, enhanced reporting with flexible customization, journey-path and publisher/product/creative reports, industry benchmarks and flexible automated commission rules",
+      "quote": "Everything in Access, plus: Choose to self-manage or get expert service; Easy-to-use APIs for task automation; Enhanced reporting with flexible customization ... Industry benchmarks to compare your performance; Flexible, automated commission rules to reward partners",
+      "source_url": "https://www.awin.com/us/pricing/advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-advanced",
+      "provider": "Awin",
+      "claim": "Advanced plan pricing and features",
+      "value": "Custom pricing; everything in Accelerate plus complete access to all platform features, custom reports, direct competitor benchmarks, branded private networks and unlimited commission rules",
+      "quote": "Advanced Ideal for Enterprises Custom pricing Run data-driven programs with advanced reporting and deeper insights. Everything in Accelerate, plus: Complete access to all platform features; Custom reports built for your specific needs; Direct competitor benchmarks for enhanced analysis; Branded private networks with tailored customization; Unlimited commission rules with full control to reward partners",
+      "source_url": "https://www.awin.com/us/pricing/advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-commission-groups-plans",
+      "provider": "Awin",
+      "claim": "Commission rules by plan on the pricing comparison",
+      "value": "Access: create up to three groups with rules for product ID, product category and new or existing customers; Accelerate: unlimited commission groups with product ID, category, SKU, new or existing customers, coupon code, clicks on website, campaign, publisher, sub partner ID and transaction date; Advanced adds attribution or custom tracking rules",
+      "quote": "Create up to three groups with these rules: Product ID; Product category; New or existing customers. ... Create unlimited commission groups with these rules: Product ID; Product category; Product SKU; New or existing customers; Coupon code; Clicks on website; Campaign; Publisher; Sub partner ID; Transaction date. ... Create unlimited commission groups with these rules: ... Attribution; Or define your own tracking rules",
+      "source_url": "https://www.awin.com/us/pricing/advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-self-service-pricing-mechanics",
+      "provider": "Awin",
+      "claim": "How Awin's platform fee and tracking fee work",
+      "value": "Platform fee starts when the program goes live; Sales Revenue Tracking Fee is a percentage of transaction sales revenue for ecommerce stores; Commission Tracking Fee is a percentage of the publisher's commission for lead-generation models; invoices issued twice a month and must be settled within 14 days; Access minimum term 3 months then 14 days' notice",
+      "quote": "The Monthly Platform Plan Fee begins as soon as your program goes live on Awin ... If you have a traditional eCommerce online store, the Sales Revenue Tracking Fee will be applied to all approved transactions. If your online store does not capture a transaction ... the Commission Tracking Fee will apply. ... Once your program is live, Awin will issue invoices twice a month. ... All your issued invoices must be settled within 14 days of the invoice date. ... the minimum term for the Awin Access plan is 3 months. After this period, you can cancel with 14 days' notice.",
+      "source_url": "https://www.awin.com/us/terms-and-conditions/self-service-faqs",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-cpi",
+      "provider": "Awin",
+      "claim": "Conversion Protection Initiative requirements",
+      "value": "To comply with Awin's Conversion Protection Initiative, advertisers need server-to-server tracking and tracking on a transactional mobile app if applicable; Awin warns of potential surcharges without them",
+      "quote": "To be compliant, advertisers need to: Server-to-server (S2S) tracking; Tracking on a transactional mobile app (if applicable). To avoid potential surcharges, ensure S2S and in-app tracking are implemented where applicable under CPI.",
+      "source_url": "https://www.awin.com/us/terms-and-conditions/self-service-faqs",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-legacy-sas-fees",
+      "provider": "ShareASale / Awin",
+      "claim": "Legacy ShareASale pricing terms shown in Awin's invoice guide for former ShareASale advertisers",
+      "value": "Awin's help article for former ShareASale advertisers uses examples of a $35 Monthly Minimum Spend, a 20% tracking fee rate and a $50 Monthly Platform Fee, and says actual costs have not changed through the transition",
+      "quote": "As your program transitioned from ShareASale to Awin, you'll notice some changes in how platform fees and pricing details are displayed. Don't worry, your actual costs haven't changed. ... Your Monthly Minimum Spend is $35. Your tracking fee rate is 20%. ... Your Platform Fee is $50/month. Your tracking fee rate is 20%.",
+      "source_url": "https://help.awin.com/docs/understanding-awin-invoices-and-pricing-terms-guide-for-shareasale-advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-credit-card-fee",
+      "provider": "Awin",
+      "claim": "Credit card handling fee",
+      "value": "A 2% handling fee applies to each credit card payment, rolling out in stages from December 2026; ACH debit payments are not subject to the fee",
+      "quote": "If you fund your account by credit card, a 2% handling fee applies to each credit card payment. We're rolling out the fee in stages from December 2026. ... ACH debit payments aren't subject to the credit card handling fee. ACH debit is currently available for US bank accounts only.",
+      "source_url": "https://help.awin.com/docs/understanding-awin-invoices-and-pricing-terms-guide-for-shareasale-advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-california-tax",
+      "provider": "Awin",
+      "claim": "California sales tax on Awin fees from 2027",
+      "value": "From 1 January 2027, Awin adds California sales or use tax to some charges sourced to California: Tech Fee and Accelerate lines are taxed, Network Fee is not",
+      "quote": "From 1 January 2027, we'll add California sales or use tax to some charges on your invoice when they're sourced to California. Taxed: the Tech Fee and Accelerate lines. Not taxed: the Network Fee line.",
+      "source_url": "https://help.awin.com/docs/understanding-awin-invoices-and-pricing-terms-guide-for-shareasale-advertisers",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-tracking-standards",
+      "provider": "Awin",
+      "claim": "Awin tracking standards (MasterTag and S2S)",
+      "value": "MasterTag is a container that loads tracking pixels and plugins and must be placed on all pages except payment pages; S2S tracking bypasses cookies and sends conversion data directly from the advertiser's server to Awin's server",
+      "quote": "Awin's tracking standards: MasterTag: A container that loads tracking pixels and plugins to track user interactions and conversions. It must be placed on all pages except payment pages. S2S tracking: Bypasses cookies and sends conversion data directly from the advertiser's server to Awin's server, ensuring reliable tracking even with cookie and privacy restrictions.",
+      "source_url": "https://help.awin.com/docs/understanding-affiliate-tracking",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-hybrid-tracking",
+      "provider": "Awin",
+      "claim": "Hybrid tracking approach",
+      "value": "Awin describes hybrid tracking as combining client-side MasterTag and server-side S2S tracking; the MasterTag unlocks journey and multi-touchpoint reports",
+      "quote": "Hybrid tracking integration combines client-side (also referred to as browser-side) and server-side tracking for a more reliable, comprehensive, and privacy-compliant approach. It focuses on two key areas: Awin MasterTag integration ... Server-to-server (S2S) tracking ... The Awin MasterTag unlocks valuable journey and multi-touchpoint reports, enabling you to make data-driven decisions about your partnerships.",
+      "source_url": "https://help.awin.com/docs/hybrid-tracking",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-s2s",
+      "provider": "Awin",
+      "claim": "Server-to-server tracking options and vendor claim",
+      "value": "S2S sends conversion data directly from the advertiser's server to Awin; setup options include direct integration, Awin's Conversion API and tracking technology partners; Awin states its data shows a 12.6% increase in transactions when using S2S",
+      "quote": "Server-to-server (S2S) tracking ensures reliable and accurate conversion tracking by sending data directly from your server to Awin's, bypassing browser restrictions like ad-blockers and cookie limitations. ... In fact, Awin's data shows a 12.6% increase in transactions when using S2S. ... Direct integration ... Awin's Conversion API ... Use a tracking technology partner",
+      "source_url": "https://help.awin.com/docs/server-to-server-tracking",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-reports-by-plan",
+      "provider": "Awin",
+      "claim": "Reports available by plan",
+      "value": "Access: Publisher, Transactions, Creative, Top Publishers Comparison and Performance Over Time; Accelerate adds Commission Group, Product, Device, Journey Path, Sector Benchmarking, Funnel and Referring URL; Advanced adds Publisher Incrementality, Publisher Crossover, Subsector Benchmarking and Competitor Benchmarking",
+      "quote": "Reports available for Access accounts: Publisher; Transactions; Creative; Top Publishers Comparison; Performance Over Time. Reports available for Accelerate accounts: Publisher; Transactions; Creative; Performance Over Time; Commission Group; Product; Device; Top Publishers Comparison; Journey Path; Sector Benchmarking; Funnel; Referring URL. Reports available for Advanced accounts: ... Publisher Incrementality; Publisher Crossover; Subsector Benchmarking; Competitor Benchmarking; Referring URL.",
+      "source_url": "https://help.awin.com/docs/reports-available-for-your-program",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-publisher-performance-report",
+      "provider": "Awin",
+      "claim": "Publisher Performance report metrics",
+      "value": "KPI summary shows clicks, total transactions, total revenue, total commission and active publishers; the partner table includes ROI, CPA, CPC, clicks, transactions, revenue and commission; the report can be exported",
+      "quote": "At the top of the report, you can see the following headline metrics for your selected filters: Clicks; Total Transactions; Total Revenue; Total Commission; Active Publishers. ... The table includes the following columns: Publisher Name; ROI; CPA; CPC; Clicks; Total Transactions; Total Revenue; Total Commission. ... Exporting the report ... click the Export button in the report.",
+      "source_url": "https://help.awin.com/docs/publisher-performance-report",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-commission-validation",
+      "provider": "Awin",
+      "claim": "Commission validation process",
+      "value": "Advertisers review pending commissions during a program-specific validation period and approve, amend or decline each one; unreviewed commissions auto-approve according to the program's auto-validation settings; approved commissions are added to the partner's next payment cycle",
+      "quote": "Each program has its own validation period. This is the time in which you must review and confirm whether each commission is valid. If a commission isn't reviewed before the period ends, it will be automatically approved in line with your program's auto-validation settings. ... Approve it ... Amend it ... Decline it ... Approved commissions are added to the partner's next payment cycle.",
+      "source_url": "https://help.awin.com/docs/understanding-commission-validation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-commission-groups-help",
+      "provider": "Awin",
+      "claim": "Commission group limits by plan",
+      "value": "Commission Groups vary payouts by criteria such as product category, customer type, device type or other tracking conditions; Access customers can have up to three commission groups including Default, while Accelerate and Advanced customers can create unlimited groups and access more conditions",
+      "quote": "A Commission Group is a feature that lets you set different commission rates based on specific criteria. ... Plan availability: Awin Access customers can have up to three commission groups (including Default). Awin Accelerate and Advanced customers can create an unlimited number of groups and access more conditions.",
+      "source_url": "https://help.awin.com/docs/commission-groups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-partnership-management",
+      "provider": "Awin",
+      "claim": "Partnership management tools",
+      "value": "Awin's Managing partnerships section covers inviting partners, reviewing incoming applications, communicating with partners, identifying partners who interacted with the program, partner profiles, publisher tags (Awin Classic) and ending a partnership",
+      "quote": "This article explains how to invite new partners to your program, review incoming applications, and manage your existing partnerships. ... Communicating with partners ... Partner profiles ... Publisher tags ... Ending a partnership",
+      "source_url": "https://help.awin.com/docs/managing-partnerships",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "awin-pricing-faq-onboarding",
+      "provider": "Awin",
+      "claim": "Self-service onboarding and demo policy",
+      "value": "Awin reviews applications before access; there are no demos but onboarding can share demo videos; Awin may refuse applications; each store needs its own program and advertiser ID",
+      "quote": "We do not offer demos, however, the onboarding team can share demo videos of the platform upon request. ... Awin have the right to refuse applications from any business. ... If you run multiple online stores and want to launch an affiliate program for each, you'll need to submit a separate application form for each store. Each program requires its own unique advertiser ID.",
+      "source_url": "https://www.awin.com/us/terms-and-conditions/self-service-faqs",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

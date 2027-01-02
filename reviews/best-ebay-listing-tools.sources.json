@@ -1,0 +1,986 @@
+{
+  "page": "store/site/reviews/best-ebay-listing-tools.html",
+  "slug": "best-ebay-listing-tools",
+  "title": "Best eBay Listing Tools for Resellers: 5 Tools Compared",
+  "primary_keyword": "best ebay listing tools",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Comparison of five tools relevant to eBay resellers, split into three categories: eBay Seller Hub (the marketplace's native listing and bulk-report tool), cross-listing platforms (Vendoo, Crosslist, List Perfectly), and product research/analytics (ZIK Analytics). Prices are the standard US-dollar list prices displayed on each official page on 2026-12-31, monthly billing unless stated; where a page shows monthly and yearly tabs, both are recorded. Promotional banners and first-month discounts are recorded as such and not used for the comparison table. No star ratings, testimonials, user counts or vendor sales-lift claims are used. Pros, cons, picks and the verdict are editorial assessments based on the cited facts. Annual cost figures in the page table are simple arithmetic from the displayed prices (monthly x 12 or the displayed annual total), excluding tax and eBay selling fees.",
+  "checked_date_note": "All pricing, plan limits, marketplace lists, features and eBay selling fees were checked against the official pages listed in sources on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying. The eBay Seller Hub Reports page was served at https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096 with the page title 'Seller Hub Reports' on the checked date; the URL is recorded exactly as fetched.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate programs are connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with eBay, Vendoo, Crosslist, List Perfectly or ZIK Analytics, and our assessment is based on the official pricing and documentation cited on this page, checked December 31, 2026.'",
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:ebay:https://www.ebay.com/sellercenter}}",
+      "program": "ebay",
+      "program_name": "eBay Seller Hub",
+      "destination": "https://www.ebay.com/sellercenter",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit eBay Seller Hub)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:vendoo:https://vendoo.co/}}",
+      "program": "vendoo",
+      "program_name": "Vendoo",
+      "destination": "https://vendoo.co/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Vendoo)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:crosslist:https://crosslist.com/}}",
+      "program": "crosslist",
+      "program_name": "Crosslist",
+      "destination": "https://crosslist.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Crosslist)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:list-perfectly:https://listperfectly.com/}}",
+      "program": "list-perfectly",
+      "program_name": "List Perfectly",
+      "destination": "https://listperfectly.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit List Perfectly)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:zik-analytics:https://www.zikanalytics.com/}}",
+      "program": "zik-analytics",
+      "program_name": "ZIK Analytics",
+      "destination": "https://www.zikanalytics.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit ZIK Analytics)"
+      ]
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate program rail exists. Source links to official pricing and help pages are plain citation links with rel='nofollow noopener' and are not affiliate links.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "eBay Selling fees",
+      "url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364",
+      "checked_date": "2026-12-31",
+      "type": "official marketplace help page"
+    },
+    {
+      "id": "S2",
+      "name": "eBay Store selling fees",
+      "url": "https://www.ebay.com/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
+      "checked_date": "2026-12-31",
+      "type": "official marketplace help page"
+    },
+    {
+      "id": "S3",
+      "name": "eBay Seller Hub Reports",
+      "url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31",
+      "type": "official marketplace help page (page title: Seller Hub Reports)"
+    },
+    {
+      "id": "S4",
+      "name": "Vendoo Pricing",
+      "url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S5",
+      "name": "Vendoo Home",
+      "url": "https://vendoo.co/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor home page"
+    },
+    {
+      "id": "S6",
+      "name": "Crosslist Pricing & Plans",
+      "url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S7",
+      "name": "Crosslist Home",
+      "url": "https://crosslist.com/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor home page"
+    },
+    {
+      "id": "S8",
+      "name": "List Perfectly Pricing",
+      "url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S9",
+      "name": "List Perfectly Home",
+      "url": "https://listperfectly.com/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor home page"
+    },
+    {
+      "id": "S10",
+      "name": "ZIK Analytics Pricing",
+      "url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ebay-insertion-allowance",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "Monthly zero insertion fee listing allowance",
+      "value": "up to 250 zero insertion fee listings per month",
+      "quote": "Every month, you get up to 250 zero insertion fee listings, or more if you have an eBay Store.",
+      "source_id": "S1",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-insertion-fee",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "Insertion fee after the free allowance",
+      "value": "$0.35 per listing",
+      "quote": "First 250 listings free per month, then $0.35 per listing",
+      "source_id": "S1",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-fvf-most",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "Final value fee for most categories",
+      "value": "13.6% on total amount of sale up to $7,500 per item, plus 2.35% over $7,500",
+      "quote": "13.6% on total amount of the sale up to $7,500 calculated per item 2.35% on the portion of the sale over $7,500",
+      "source_id": "S1",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-per-order-fee",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "Per-order fee on most categories",
+      "value": "$0.30 for orders $10 or less; $0.40 for orders over $10",
+      "quote": "For orders $10.00 or less the per order fee is $0.30, for orders over $10.00 the per order fee is $0.40.",
+      "source_id": "S1",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-photos-free",
+      "provider": "eBay Seller Hub",
+      "topic": "Photos",
+      "claim": "Free photo allowance and listing scheduling",
+      "value": "up to 24 photos with zoom and enlarge, scheduling free",
+      "quote": "Tip You can add up to 24 photos with zoom and enlarge, as well as schedule your listings to start and end at a future date and time, free of charge.",
+      "source_id": "S1",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-fvf-single",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "One final value fee, no separate third-party payment processing fee",
+      "value": "one final value fee when an item sells",
+      "quote": "We charge one final value fee when your item sells, and you don't have to worry about third-party payment processing fees.",
+      "source_id": "S1",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-store-fees",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "eBay Store subscription fees per month (monthly renewal / yearly renewal)",
+      "value": "Starter $7.95/$4.95; Basic $27.95/$21.95; Premium $74.95/$59.95; Anchor $349.95/$299.95; Enterprise $2,999.95 yearly",
+      "quote": "Starter $7.95 $4.95; Basic $27.95 $21.95; Premium $74.95 $59.95; Anchor $349.95 $299.95; Enterprise Not currently available $2,999.95",
+      "source_id": "S2",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-store-insertion",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "Store zero insertion fee allocations and overage rates",
+      "value": "Basic 1,000 all categories at $0.25; Premium 10,000 all categories at $0.10",
+      "quote": "Basic: 250 in select categories/$0.25, 1,000 all categories/$0.25, 10,000 select categories/$0.25. Premium: 500 in select categories/$0.15, 10,000 all categories/$0.10, 50,000 select categories/$0.10",
+      "source_id": "S2",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-store-benefit",
+      "provider": "eBay Seller Hub",
+      "topic": "Fees",
+      "claim": "Store subscribers get more zero insertion fee listings and lower final value fees",
+      "value": "more listings with zero insertion fees and lower final value fees",
+      "quote": "When you have an eBay Store, you get more listings with zero insertion fees and pay lower final value fees, compared to selling without a Store.",
+      "source_id": "S2",
+      "source_url": "https://www.ebay.com/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-reports-bulk",
+      "provider": "eBay Seller Hub",
+      "topic": "Bulk edit",
+      "claim": "Seller Hub Reports bulk listing management",
+      "value": "create, upload, revise, relist and end listings using templates",
+      "quote": "The Reports tab in Seller Hub makes it easier to for high-volume sellers to manage their eBay business in bulk. Using templates, sellers can create and upload files to add, revise, relist, and end listings.",
+      "source_id": "S3",
+      "source_url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-reports-features",
+      "provider": "eBay Seller Hub",
+      "topic": "Bulk edit",
+      "claim": "Seller Hub Reports features",
+      "value": "create listings in bulk; upload, download and schedule reports; identify and fix errors in bulk",
+      "quote": "Create listings in bulk; Upload, download, and schedule reports; Fulfill orders; Mark items as dispatched; Find items that have been paid or posted; Manage feedback; Identify and fix errors in your listings in bulk",
+      "source_id": "S3",
+      "source_url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-reports-filetypes",
+      "provider": "eBay Seller Hub",
+      "topic": "Listing creation",
+      "claim": "Report template file types",
+      "value": ".xlsx or .csv",
+      "quote": "Choose .xlsx file type if you plan to use Excel, otherwise choose .csv file type.",
+      "source_id": "S3",
+      "source_url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-reports-time",
+      "provider": "eBay Seller Hub",
+      "topic": "Bulk edit",
+      "claim": "Upload processing time",
+      "value": "usually less than 15 minutes",
+      "quote": "This usually takes less than 15 minutes, though very large files can take longer.",
+      "source_id": "S3",
+      "source_url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-mip",
+      "provider": "eBay Seller Hub",
+      "topic": "Bulk edit",
+      "claim": "Merchant Integration Platform bulk capacity",
+      "value": "over 50,000 SKUs in under 30 minutes",
+      "quote": "MIP can upload over 50,000 SKUs in under 30 minutes.",
+      "source_id": "S3",
+      "source_url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-reports-access",
+      "provider": "eBay Seller Hub",
+      "topic": "Access",
+      "claim": "Who gets Seller Hub access",
+      "value": "business sellers opted in automatically; private sellers need at least one sale",
+      "quote": "Business sellers are automatically opted in to Seller Hub. Private sellers just need to have made at least one sale to get access.",
+      "source_id": "S3",
+      "source_url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ebay-reports-drafts",
+      "provider": "eBay Seller Hub",
+      "topic": "Listing creation",
+      "claim": "Create Drafts template allows blank image URL column",
+      "value": "image URL column can stay blank and images added later",
+      "quote": "However, if you use the Create Drafts template, you can just leave the image URL column blank. Then add images later when you're converting draft to listings.",
+      "source_id": "S3",
+      "source_url": "https://www.ebay.com/help/selling/selling-tools/ebay-store-subscriptions?id=4096",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-price-starter-monthly",
+      "provider": "Vendoo",
+      "topic": "Pricing",
+      "claim": "Starter plan price billed monthly",
+      "value": "$14.99/month",
+      "quote": "Starter ... $14.99 Per month, billed monthly",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-price-starter-yearly",
+      "provider": "Vendoo",
+      "topic": "Pricing",
+      "claim": "Starter plan price billed yearly",
+      "value": "$12.49/month",
+      "quote": "Starter ... $12.49 Per month, billed yearly",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-price-growth-monthly",
+      "provider": "Vendoo",
+      "topic": "Pricing",
+      "claim": "Growth plan price billed monthly",
+      "value": "$29.99/month",
+      "quote": "Growth ... $29.99 Per month, billed monthly",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-price-growth-yearly",
+      "provider": "Vendoo",
+      "topic": "Pricing",
+      "claim": "Growth plan price billed yearly",
+      "value": "$24.99/month",
+      "quote": "Growth ... $24.99 Per month, billed yearly",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-price-pro-monthly",
+      "provider": "Vendoo",
+      "topic": "Pricing",
+      "claim": "Pro plan price billed monthly",
+      "value": "$59.99/month",
+      "quote": "Pro ... $59.99 Per month, billed monthly",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-price-pro-yearly",
+      "provider": "Vendoo",
+      "topic": "Pricing",
+      "claim": "Pro plan price billed yearly",
+      "value": "$49.99/month",
+      "quote": "Pro ... $49.99 Per month, billed yearly",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-starter-features",
+      "provider": "Vendoo",
+      "topic": "Features",
+      "claim": "Starter plan included features",
+      "value": "Unlimited Items; All Marketplaces; Sale Detection and AutoDelisting; Listing Templates; Importing; Delist & Relist; Analytics; Mobile app iOS and Android",
+      "quote": "Starter: Unlimited Items; All Marketplaces; Sale Detection and AutoDelisting; Listing Templates; Importing; Delist & Relist; Analytics; Mobile app iOS and Android",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-growth-features",
+      "provider": "Vendoo",
+      "topic": "Features",
+      "claim": "Growth plan added features",
+      "value": "AI Listing Enhancement; Bulk Actions up to 240 listings at once; up to 300 PhotoRoom background removals; live support 7 days a week",
+      "quote": "Growth: Everything in Starter, plus: AI Listing Enhancement; Bulk Actions: Manage up to 240 listings at once; Up to 300 PhotoRoom Background Removals; Live Customer Support 7 Days a Week",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-pro-features",
+      "provider": "Vendoo",
+      "topic": "Features",
+      "claim": "Pro plan added features",
+      "value": "Auto Send Offers on 6+ marketplaces; Marketplace Sharing Poshmark, Depop & Grailed; up to 1500 PhotoRoom removals; Listing Videos",
+      "quote": "Pro: Everything in Growth, plus: Auto Send Offers on 6+ marketplaces; Marketplace Sharing: Poshmark, Depop & Grailed.; Up to 1500 PhotoRoom Background Removals; Listing Videos",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-enterprise",
+      "provider": "Vendoo",
+      "topic": "Pricing",
+      "claim": "Enterprise plan positioning",
+      "value": "customized solution for businesses creating over 1,000 new monthly listings",
+      "quote": "A customized solution for businesses creating over 1,000 new monthly listings.",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-trial",
+      "provider": "Vendoo",
+      "topic": "Trial",
+      "claim": "Free trial length",
+      "value": "14 days",
+      "quote": "Resell Smarter, Not Harder. Try Vendoo Free for 14 Days.",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-promo",
+      "provider": "Vendoo",
+      "topic": "Promotion",
+      "claim": "Yearly promo banner displayed on the checked date",
+      "value": "10% off all yearly plans through Dec 31",
+      "quote": "Your head start on 2027: 10% OFF all yearly plans through Dec 31. Ends tonight: 10% OFF all yearly plans.",
+      "source_id": "S4",
+      "source_url": "https://vendoo.co/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-inventory-home",
+      "provider": "Vendoo",
+      "topic": "Inventory",
+      "claim": "Inventory toolkit described on the home page",
+      "value": "listing templates, PhotoRoom background remover, custom labels, spreadsheets, AI Listing Enhancement",
+      "quote": "Get access to listing templates, PhotoRoom background remover, custom labels, easy-to-use spreadsheets, and our new AI Listing Enhancement to create descriptions and finish listings faster.",
+      "source_id": "S5",
+      "source_url": "https://vendoo.co/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-bulk-relist-home",
+      "provider": "Vendoo",
+      "topic": "Bulk edit",
+      "claim": "Bulk delist and relist",
+      "value": "hundreds of items at once across marketplaces",
+      "quote": "Delist and relist hundreds of items at once across marketplaces.",
+      "source_id": "S5",
+      "source_url": "https://vendoo.co/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-auto-delist-home",
+      "provider": "Vendoo",
+      "topic": "Inventory",
+      "claim": "Sale detection and auto delisting description",
+      "value": "removes sold items from all remaining marketplaces to prevent double-selling",
+      "quote": "Vendoo quickly removes sold items from all the remaining marketplaces, to prevent double-selling.",
+      "source_id": "S5",
+      "source_url": "https://vendoo.co/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendoo-marketplaces-home",
+      "provider": "Vendoo",
+      "topic": "Marketplaces",
+      "claim": "Marketplaces cross-listed from the home page",
+      "value": "10+ marketplaces; logos include eBay, Poshmark, Facebook Marketplace, Mercari, Etsy, Depop, Shopify, Whatnot, Grailed, Vestiaire Collective, Sellwild",
+      "quote": "crosslist your inventory across 10+ marketplaces; logo images labeled eBay, Poshmark, Facebook Marketplace, Mercari, Etsy, Depop, Shopify, Whatnot, Grailed, Vestiaire Collective, Sellwild",
+      "source_id": "S5",
+      "source_url": "https://vendoo.co/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-price-bronze",
+      "provider": "Crosslist",
+      "topic": "Pricing",
+      "claim": "Bronze plan price",
+      "value": "$29.99/month",
+      "quote": "Bronze $29.99 per month",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-price-silver",
+      "provider": "Crosslist",
+      "topic": "Pricing",
+      "claim": "Silver plan price",
+      "value": "$34.99/month",
+      "quote": "Silver $34.99 per month",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-price-gold",
+      "provider": "Crosslist",
+      "topic": "Pricing",
+      "claim": "Gold plan price",
+      "value": "$39.99/month",
+      "quote": "Gold $39.99 per month",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-price-diamond",
+      "provider": "Crosslist",
+      "topic": "Pricing",
+      "claim": "Diamond plan price",
+      "value": "$44.99/month",
+      "quote": "Diamond $44.99 per month",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-bronze-limit",
+      "provider": "Crosslist",
+      "topic": "Plan limits",
+      "claim": "Bronze monthly new-listing allowance",
+      "value": "200 new listings per month, list without limits after",
+      "quote": "Add 200 new listings to your inventory every month. Once added, list without limits.",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-silver-limit",
+      "provider": "Crosslist",
+      "topic": "Plan limits",
+      "claim": "Silver monthly new-listing allowance",
+      "value": "500 new listings per month, list without limits after",
+      "quote": "Add 500 new listings to your inventory every month. Once added, list without limits.",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-gold-limit",
+      "provider": "Crosslist",
+      "topic": "Plan limits",
+      "claim": "Gold monthly new-listing allowance",
+      "value": "1,000 new listings per month, list without limits after",
+      "quote": "Add 1000 new listings to your inventory every month. Once added, list without limits.",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-diamond-limit",
+      "provider": "Crosslist",
+      "topic": "Plan limits",
+      "claim": "Diamond monthly new-listing allowance",
+      "value": "unlimited new listings per month",
+      "quote": "Add unlimited new listings to your inventory every month. Once added, list without limits.",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-images",
+      "provider": "Crosslist",
+      "topic": "Photos",
+      "claim": "Images per listing on all plans",
+      "value": "24 images per listing",
+      "quote": "24 images per listing",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-bronze-credits",
+      "provider": "Crosslist",
+      "topic": "AI",
+      "claim": "Bronze monthly AI credits",
+      "value": "200 AI credits per month",
+      "quote": "Get 200 AI credits per month that you can use to: Create listings with AI; Edit photos with AI",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-diamond-credits",
+      "provider": "Crosslist",
+      "topic": "AI",
+      "claim": "Diamond monthly AI credits",
+      "value": "2,000 AI credits per month",
+      "quote": "Get 2000 AI credits per month that you can use to: Edit photos with AI",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-gold-features",
+      "provider": "Crosslist",
+      "topic": "Features",
+      "claim": "Features listed on Gold and Diamond plan cards",
+      "value": "CSV import and export; Autodelisting; Sales analytics",
+      "quote": "Gold: CSV import and export; Autodelisting; Sales analytics. Diamond: CSV import and export; Autodelisting; Sales analytics",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-ai-addon",
+      "provider": "Crosslist",
+      "topic": "Pricing",
+      "claim": "Optional AI add-on price",
+      "value": "+$4.99/month",
+      "quote": "+$4.99/month",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-billing",
+      "provider": "Crosslist",
+      "topic": "Pricing",
+      "claim": "Billing term tabs and discounts",
+      "value": "Quarterly 10% off; Yearly two months free",
+      "quote": "Monthly; Quarterly -10%; Yearly 2 months free",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-trial",
+      "provider": "Crosslist",
+      "topic": "Trial",
+      "claim": "Trial and money-back guarantee terms",
+      "value": "30 free marketplace posts or 3 days, whichever comes first; 3-day money-back guarantee",
+      "quote": "Sign up now and get 30 free marketplace posts with our 3-day money-back guarantee*. Enjoy 3 days of Crosslist or 30 free marketplace posts, whichever comes first.",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-all-plans",
+      "provider": "Crosslist",
+      "topic": "Features",
+      "claim": "Features included on all Crosslist plans",
+      "value": "cross-listing 11+ marketplaces; one universal form; autoposting; delist & relist; mobile app; background remover; photo editor; shipping profiles; listing templates; price adjustments; bulk actions; sales detection; one unified dashboard; auto-map categories; hi-res photo hosting; US/UK/Canada/Australia",
+      "quote": "All Crosslist plans come with: Cross listing (Transfer your listings between 11+ marketplaces in just a few clicks); One universal form (Create your listing once, then publish to all major marketplaces); Autoposting; Delist & relist; Mobile app; Background remover; Photo editor; Shipping profiles; Listing templates; Price adjustments; Bulk actions (Bulk edit listings ... Push edits to your listings across multiple marketplaces in one click); Sales detection (Detect sold items automatically across all marketplaces); One unified dashboard; Auto-map categories; Hi-res photo hosting; Global presence (Works in the United States, United Kingdom, Canada, and Australia)",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-ai-credits",
+      "provider": "Crosslist",
+      "topic": "AI",
+      "claim": "AI add-on credit consumption",
+      "value": "1 credit per AI listing request; 2 credits per AI photo edit; 1 credit per 10 images for bulk AI creation; studio-quality product photos included in AI generation",
+      "quote": "Create listings with AI ... Consumes 1 credit per request; Edit photos with AI ... Consumes 2 credits per request; Bulk create with AI ... Consumes 1 credit per 10 images; Use AI to generate studio-quality product photos from scratch ... Consumes 2 credits per request ... Included in AI generation",
+      "source_id": "S6",
+      "source_url": "https://crosslist.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-marketplaces-home",
+      "provider": "Crosslist",
+      "topic": "Marketplaces",
+      "claim": "Supported marketplaces named in the FAQ",
+      "value": "12+ marketplaces: eBay, Poshmark, Mercari, Depop, Etsy, Facebook Marketplace, Grailed, Whatnot, Shopify, WooCommerce, OfferUp, TikTok Shop",
+      "quote": "Crosslist currently supports 12+ marketplaces across multiple regions. You can cross list products from and to eBay, Poshmark, Mercari, Depop, Etsy, Facebook Marketplace, Grailed, Whatnot, Shopify, WooCommerce, OfferUp, and TikTok Shop.",
+      "source_id": "S7",
+      "source_url": "https://crosslist.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-price-range-home",
+      "provider": "Crosslist",
+      "topic": "Pricing",
+      "claim": "Price range stated in the FAQ",
+      "value": "$29.99 to $44.99 per month",
+      "quote": "Crosslist pricing starts at $29.99 per month and goes up to $44.99 per month, depending on the features you need.",
+      "source_id": "S7",
+      "source_url": "https://crosslist.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-autodelist-home",
+      "provider": "Crosslist",
+      "topic": "Inventory",
+      "claim": "Autodelisting behavior described in the FAQ",
+      "value": "removes sold item from other marketplaces automatically",
+      "quote": "When an item sells, autodelisting removes it from your other marketplaces automatically, so you never oversell.",
+      "source_id": "S7",
+      "source_url": "https://crosslist.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "crosslist-apps-home",
+      "provider": "Crosslist",
+      "topic": "Features",
+      "claim": "Mobile apps described in the FAQ",
+      "value": "iOS and Android apps to list, edit and manage inventory",
+      "quote": "with our iOS and Android apps, you can list, edit, and manage your inventory from anywhere.",
+      "source_id": "S7",
+      "source_url": "https://crosslist.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-price-simple",
+      "provider": "List Perfectly",
+      "topic": "Pricing",
+      "claim": "Simple plan price",
+      "value": "$29/month",
+      "quote": "Simple $29/month",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-price-business",
+      "provider": "List Perfectly",
+      "topic": "Pricing",
+      "claim": "Business plan price",
+      "value": "$49/month",
+      "quote": "Business Plan $49/month",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-price-pro",
+      "provider": "List Perfectly",
+      "topic": "Pricing",
+      "claim": "Pro plan price",
+      "value": "$69/month",
+      "quote": "Pro Plan $69/month",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-price-proplus",
+      "provider": "List Perfectly",
+      "topic": "Pricing",
+      "claim": "Pro Plus plan price",
+      "value": "$99+/month",
+      "quote": "Pro Plus Plan $99+/month",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-simple-features",
+      "provider": "List Perfectly",
+      "topic": "Features",
+      "claim": "Simple plan features and omissions",
+      "value": "Crosslisting unlimited; Listings unlimited; Mobile Access; Listing Party; Background Removals 25/mo; Templates unlimited; AI Generated Listings 25/mo; Barcode scans 25/mo; no Single Click Import, Bulk Import, Bulk Edit or Draft Listings; cross-listing fields limited to Title, Description and Price",
+      "quote": "Simple: Crosslisting (Unlimited) yes; Listings (Unlimited) yes; Mobile Access yes; Listing Party yes; Background Removals 25/mo; Templates (Unlimited) yes; Listing Assistant – AI Generated Listings 25/mo; Listing Assistant - Barcode scans 25/mo; Custom Footers per Marketplace yes; Single Click Import no; Bulk Import no; Bulk Edit no; Draft Listings no; Crosslisting: Title yes, Description yes, Price yes, Brand no, Color no, Size no, Quantity no, SKU no",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-business-features",
+      "provider": "List Perfectly",
+      "topic": "Features",
+      "claim": "Business plan features",
+      "value": "Background Removals 50/mo; AI Generated Listings 50/mo; Barcode scans 50/mo; Single Click Import; Bulk Import; Bulk Edit; Draft Listings; multi-account; bulk crossposting; bulk relist; link existing listings; update titles/descriptions/prices; import existing listings; sales analytics; CSV download; brand through condition fields; no End Listing, Mark Sold, Auto Delist or Delist/Relist",
+      "quote": "Business Plan: Background Removals 50/mo; Listing Assistant – AI Generated Listings 50/mo; Listing Assistant - Barcode scans 50/mo; Single Click Import yes; Bulk Import yes; Bulk Edit yes; Draft Listings yes; Brand yes ... Condition yes; Multi-Account yes; Bulk Crossposting yes; Bulk Relist yes; Link Existing Listings yes; Update Titles / Descriptions / Prices yes; Import Existing Listings yes; Sales Analytics yes; CSV Download yes; End Listing no; Mark Sold no; Auto Delist no; Delist / Relist no",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-pro-features",
+      "provider": "List Perfectly",
+      "topic": "Features",
+      "claim": "Pro plan features",
+      "value": "Background Removals 1,500/mo; AI Generated Listings 200/mo; Barcode scans 100/mo; Pro Description Builder; Title & Keyword Generator; unlimited Draft Listings; Poshmark Tools; Bulk Crossposting; Shopify Integration; Custom Titles per Marketplace; End Listing; Mark Sold; Delist/Relist; Inventory Labels; Auto Image Optimizer; Self-hosted Images; Sales Analytics; CSV Download; Poshmark Sharing; Poshmark Delisting; Shipping Weight and Dimensions; no Auto Delist",
+      "quote": "Pro Plan: Background Removals 1,500/mo; Listing Assistant – AI Generated Listings 200/mo; Listing Assistant - Barcode scans 100/mo; Pro Description Builder yes; Title & Keyword Generator yes; Draft Listings (Unlimited) yes; Poshmark Tools yes; Bulk Crossposting yes; Shopify Integration yes; Custom Titles per Marketplace yes; Shipping Weight yes; Shipping Dimensions yes; End Listing yes; Mark Sold yes; Delist / Relist yes; Inventory Labels yes; Auto Image Optimizer yes; Self-hosted Images yes; Sales Analytics yes; CSV Download yes; Poshmark Sharing yes; Poshmark Delisting yes; Auto Delist no",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-proplus-features",
+      "provider": "List Perfectly",
+      "topic": "Features",
+      "claim": "Pro Plus plan features",
+      "value": "Background Removals 3,000+/mo; AI Generated Listings 1,000+/mo; Barcode scans 1,000+/mo; Custom AI Prompt Templates; Auto Delist; Sub Accounts; Stale Listings; PhotoRoom higher quotas",
+      "quote": "Pro Plus Plan: Background Removals 3,000+/mo; Listing Assistant – AI Generated Listings 1,000+/mo; Listing Assistant - Barcode scans 1,000+/mo; Custom AI Prompt Templates yes; Auto Delist yes; Sub Accounts yes; Stale Listings yes; PhotoRoom (Higher Quotas) yes",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-all-inclusive",
+      "provider": "List Perfectly",
+      "topic": "Pricing",
+      "claim": "Pricing positioning",
+      "value": "all-inclusive pricing, zero add-ons",
+      "quote": "All-Inclusive Pricing. Zero Add-Ons. Zero Surprises.",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-guarantee",
+      "provider": "List Perfectly",
+      "topic": "Guarantee",
+      "claim": "Money-back guarantee badge",
+      "value": "100 free listings money-back guarantee",
+      "quote": "100 Free Listings Money Back Guarantee",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-image-hosting",
+      "provider": "List Perfectly",
+      "topic": "Photos",
+      "claim": "Image hosting limit per listing",
+      "value": "up to 30 images per listing",
+      "quote": "Image Hosting (Up to 30 images per listing)",
+      "source_id": "S8",
+      "source_url": "https://listperfectly.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-home-ai",
+      "provider": "List Perfectly",
+      "topic": "Listing creation",
+      "claim": "Listing Assistant capabilities",
+      "value": "creates a listing from photos including titles, descriptions, keywords/tags and item specifics",
+      "quote": "AI-powered Listing Assistant creates a listing from just a few photos! Creates titles, descriptions, keywords/tags, and item specifics",
+      "source_id": "S9",
+      "source_url": "https://listperfectly.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-home-bulk",
+      "provider": "List Perfectly",
+      "topic": "Bulk edit",
+      "claim": "Bulk actions summary",
+      "value": "bulk import, crosslist, delist, relist, mark sold and more",
+      "quote": "Bulk Actions: Bulk Import, Crosslist, Delist, Relist, Mark Sold and more.",
+      "source_id": "S9",
+      "source_url": "https://listperfectly.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-home-auto-delist",
+      "provider": "List Perfectly",
+      "topic": "Inventory",
+      "claim": "Sales detection and delist summary",
+      "value": "sales detection, notification, and delist from all marketplaces",
+      "quote": "Auto Sales Detection & Delist: Sales detection, notification, and delist from all marketplaces.",
+      "source_id": "S9",
+      "source_url": "https://listperfectly.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "lp-home-security",
+      "provider": "List Perfectly",
+      "topic": "Security",
+      "claim": "Security statement",
+      "value": "will never ask for passwords or access to marketplace accounts",
+      "quote": "With List Perfectly your security is our goal. We will never ask for passwords or access to your marketplace accounts.",
+      "source_id": "S9",
+      "source_url": "https://listperfectly.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-pro-yearly",
+      "provider": "ZIK Analytics",
+      "topic": "Pricing",
+      "claim": "PRO plan price billed annually",
+      "value": "$33.25/month billed annually ($399/year; regular $39.90/month; save $79.80)",
+      "quote": "PRO $33.25/month ~~$39.90~~ $399 billed annually Save $79.80 Every Year",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-pro-monthly",
+      "provider": "ZIK Analytics",
+      "topic": "Pricing",
+      "claim": "PRO plan monthly tab displayed price",
+      "value": "$19.90 first month (50% off), regular $39.90",
+      "quote": "PRO 50% Off $19.90 1st month ~~$39.90~~",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-proplus-yearly",
+      "provider": "ZIK Analytics",
+      "topic": "Pricing",
+      "claim": "PRO+ plan price billed annually",
+      "value": "$49.92/month billed annually ($599/year; regular $59.90/month; save $119.80)",
+      "quote": "PRO+ $49.92/month ~~$59.90~~ $599 billed annually Save $119.80 Every Year",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-proplus-monthly",
+      "provider": "ZIK Analytics",
+      "topic": "Pricing",
+      "claim": "PRO+ plan monthly tab displayed price",
+      "value": "$29.90 first month (50% off), regular $59.90",
+      "quote": "PRO+ 50% Off $29.90 1st month ~~$59.90~~",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-trial",
+      "provider": "ZIK Analytics",
+      "topic": "Trial",
+      "claim": "Trial offer headline",
+      "value": "$1 trial, cancel anytime",
+      "quote": "$1 trial, cancel anytime",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-trial-faq",
+      "provider": "ZIK Analytics",
+      "topic": "Trial",
+      "claim": "Trial terms in FAQ",
+      "value": "7 days of access to the chosen plan for $1 for eligible new customers",
+      "quote": "Eligible new customers get 7 days of access to the plan they choose for $1. Cancel before the trial ends to avoid the first subscription charge.",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-pro-features",
+      "provider": "ZIK Analytics",
+      "topic": "Features",
+      "claim": "PRO plan features",
+      "value": "Chrome extension full access; unlimited competitor/product/category research; Product Explorer 20/month; Bulk Scanner; Turbo Scanner; Autopilot; 500 Best Selling Items; Dropshipping Product Finder; Title Builder; Market Insights; listing integrations AutoDS, SuperDS, Hustle Got Real",
+      "quote": "Chrome Extension New! Full Access!; Competitor Research Unlimited!; Product Research Unlimited!; Category Research Unlimited!; Product Explorer 20/month; Bulk Scanner Advanced Tool!; Turbo Scanner Advanced Tool!; Autopilot Advanced Tool!; 500 Best Selling Items Advanced Tool!; Dropshipping Product Finder Amazon, Walmart, AliExpress & more; Title Builder; Market Insights; Listing Integrations AutoDS, SuperDS, Hustle Got Real",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-proplus-features",
+      "provider": "ZIK Analytics",
+      "topic": "Features",
+      "claim": "PRO+ plan feature limits",
+      "value": "Product Explorer 100/month; unlimited Bulk Scanner; Turbo Scanner 10/month; Autopilot 10/month; unlimited 500 Best Selling Items",
+      "quote": "Product Explorer 100/month; Bulk Scanner Advanced Tool! Unlimited!; Turbo Scanner Advanced Tool! 10/month; Autopilot Advanced Tool! 10/month; 500 Best Selling Items Advanced Tool! Unlimited!",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "zik-refund",
+      "provider": "ZIK Analytics",
+      "topic": "Refund",
+      "claim": "Refund window on first payment",
+      "value": "within 72 hours of the first monthly or annual payment, once per customer",
+      "quote": "You can request a refund within 72 hours of your first monthly or annual ZIK Analytics payment, with or without a trial. This offer applies once per customer.",
+      "source_id": "S10",
+      "source_url": "https://www.zikanalytics.com/pricing",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

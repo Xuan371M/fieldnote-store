@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indie Game Production Plan: Milestones for a Solo Dev</title>
+<meta name="description" content="Build an indie game production plan for solo development: define a vertical slice, set milestones, track assets and scope, schedule playtests and prep launch.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/indie-game-production-plan.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Indie Game Production Plan: Milestones for a Solo Dev">
+<meta property="og:description" content="Build an indie game production plan for solo development: define a vertical slice, set milestones, track assets and scope, schedule playtests and prep launch.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/indie-game-production-plan.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/board-game-design-playtest-guide.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Indie Game Production Plan: Milestones for a Solo Dev">
+<meta name="twitter:description" content="Build an indie game production plan for solo development: define a vertical slice, set milestones, track assets and scope, schedule playtests and prep launch.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.article-body .table-wrap { overflow-x: auto; margin: 6px 0 20px; }
+.article-body .table-wrap table { margin: 0; min-width: 560px; }
+.article-body .checklist { list-style: none; margin-left: 0; }
+.article-body .checklist li { position: relative; padding-left: 24px; }
+.article-body .checklist li::before { content: ""; position: absolute; left: 0; top: 8px; width: 9px; height: 9px; border: 1.5px solid var(--teal); border-radius: 2px; }
+@media (max-width: 600px) { .article-body table { display: block; overflow-x: auto; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Indie Game Production Plan: Milestones for a Solo Dev","description":"Build an indie game production plan for solo development: define a vertical slice, set milestones, track assets and scope, schedule playtests and prep launch.","image":"https://xuan371m.github.io/fieldnote-store/covers/board-game-design-playtest-guide.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/indie-game-production-plan.html"},"about":"Indie game production plan"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an indie game production plan?","acceptedAnswer":{"@type":"Answer","text":"An indie game production plan is a written schedule that turns a game idea into a small set of milestones with exit criteria. It defines the vertical slice you will build first, lists the assets and features required for each milestone, sets a playtest cadence and ends with a launch checklist. The point is not to predict every hour perfectly; it is to make scope visible so you can cut or reorder work before it delays the game."}},{"@type":"Question","name":"How long should a vertical slice take for a solo developer?","acceptedAnswer":{"@type":"Answer","text":"There is no universal answer, because it depends on your engine experience, art approach and genre. A practical way to plan is to time-box the slice to a small number of weeks, define the minimum that proves the core loop, and treat the estimate as illustrative until you have tracked real hours. If the slice is still not playable at the time-box, cut features or simplify the art bar rather than extending the slice indefinitely."}},{"@type":"Question","name":"When should a solo developer start playtesting and a wishlist page?","acceptedAnswer":{"@type":"Answer","text":"Start small playtests as soon as the core loop is playable with placeholder art, then widen the circle at each milestone. A public store page can go up once you have a name, capsule art, screenshots and a clear pitch; on Steam, a publicly visible store page is what lets players add the game to their wishlist, and Steam notifies wishlisters when the game releases or goes on discount (Steamworks Wishlists documentation, checked December 31, 2026)."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>Indie Game Production Plan</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">game development</div>
+      <h1>Indie Game Production Plan: Milestones for a Solo Dev</h1>
+      <p class="dek">A practical, milestone-based indie game production plan for solo developers — from defining a vertical slice and tracking assets to scheduling playtests and preparing a launch checklist and wishlist page.</p>
+      <p class="byline">By Fieldnote · Last updated December 31, 2026 · 11 min read</p>
+      <div class="article-body">
+<p>An <strong>indie game production plan</strong> is the bridge between a game idea and a finished build. It turns "I want to make this game" into a short list of milestones, each with a clear exit criterion, the assets it needs and the playtest that tells you whether it is working. Without a plan, a solo project tends to expand quietly: one more enemy, one more biome, one more menu, until the finish line moves further away every month. With a plan, scope becomes visible enough to cut on purpose.</p>
+<p>This guide walks through a five-part production plan for a solo developer: define the vertical slice, break the work into milestones, track assets and scope, set a playtest schedule, and prepare a launch checklist with wishlist groundwork. The examples and hour estimates below are illustrative planning numbers, not benchmarks or promises. Every genre, engine and schedule is different, so treat the tables as templates to adapt and confirm platform rules on the official documentation linked in this article.</p>
+
+<h2>Define the vertical slice</h2>
+<p>A vertical slice is a small, finished-looking piece of your game that contains every layer of the final experience — core loop, art, audio, UI, controls, save/load and a little content — at final quality. It is not a prototype with one polished room and grey boxes everywhere else. It is the proof that your core loop is fun and that your production pipeline can produce the quality bar you want at a pace you can sustain.</p>
+<h3>What the slice must prove</h3>
+<p>Write down the three or four questions the slice has to answer before you build it. For a typical small game, those questions look like this:</p>
+<ul>
+<li><strong>Is the core verb fun on its own?</strong> The player's main action — jumping, shooting, solving, farming, building, navigating — should be enjoyable with placeholder sounds and simple targets.</li>
+<li><strong>Does the loop close?</strong> A player should be able to start a run or session, make meaningful choices, reach a win or fail state, and start again without confusion.</li>
+<li><strong>Can I hit the art bar at a repeatable pace?</strong> One environment, one character or prop set and one UI screen at final quality tell you how long a finished asset really takes.</li>
+<li><strong>Is the scope honest?</strong> Time the slice from blank project to playable build. That number is the anchor for every later estimate.</li>
+</ul>
+<h3>A scope test for the slice</h3>
+<p>Use a simple one-page table to define what is in and out of the slice. The point of writing exclusions down is to stop them from sneaking in during production.</p>
+<div class="table-wrap">
+<table>
+<tr><th>Slice area</th><th>Included in the slice</th><th>Explicitly deferred</th></tr>
+<tr><td>Core loop</td><td>One complete level or run with win and fail states</td><td>Extra biomes, bosses, difficulty modes</td></tr>
+<tr><td>Player</td><td>Final movement, one primary ability, basic feedback (sound, particles)</td><td>Unlock tree, cosmetics, extra weapons</td></tr>
+<tr><td>Art</td><td>One environment set, one character, final UI style for the HUD and one menu</td><td>Full enemy roster, cutscenes, alternate skins</td></tr>
+<tr><td>Systems</td><td>Save/load, settings (volume, resolution or equivalent), input remapping if required</td><td>Leaderboards, achievements, cloud saves, localization</td></tr>
+<tr><td>Audio</td><td>One music loop and a small set of final-quality effects</td><td>Full soundtrack, voice-over, adaptive music layers</td></tr>
+<tr><td>Build</td><td>A shareable build on your target platform(s) with a 5–10 minute session</td><td>Store integration, achievements, platform extras</td></tr>
+</table>
+</div>
+<p>A common mistake is making the slice too large. If you cannot describe the slice in one page, cut it in half. A finished ten-minute slice teaches you more than an unfinished hour-long demo. Keep the slice in its own branch or milestone folder so you can return to it for store screenshots and trailers later.</p>
+
+<h2>Break work into milestones</h2>
+<p>Milestones are checkpoints with a definition of done. For a solo developer, four to six milestones are usually enough; more than that turns planning into paperwork. Each milestone should end with something playable or shareable, and its exit criteria should be testable by someone who is not you.</p>
+<h3>A five-milestone solo production plan</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Milestone</th><th>Goal</th><th>Exit criteria</th><th>What you can show</th></tr>
+<tr><td>0 · Prototype</td><td>Find the fun with placeholder art</td><td>Core verb is playable for 5 minutes and you want to replay it</td><td>Private gameplay clip for close feedback</td></tr>
+<tr><td>1 · Vertical slice</td><td>Prove the quality bar and pipeline</td><td>Final-quality 10–15 minute slice with save/load and menu</td><td>GIFs, screenshots, first store page draft</td></tr>
+<tr><td>2 · Content complete</td><td>Build all planned levels, systems and assets at a rough-to-final pass</td><td>Every feature and level exists; no placeholders in the critical path</td><td>Closed beta build for wider playtests</td></tr>
+<tr><td>3 · Feature freeze and polish</td><td>Fix bugs, tune balance, finish audio and UI</td><td>No new features; open bugs under your agreed threshold; final localization text locked</td><td>Public demo or release candidate</td></tr>
+<tr><td>4 · Launch and stabilize</td><td>Ship, support players, patch</td><td>Store page live, build approved, launch-day checklist complete, hotfix plan ready</td><td>Released game and launch patch notes</td></tr>
+</table>
+</div>
+<h3>Sizing milestones for one person</h3>
+<p>Solo estimates go wrong when they assume full-time, uninterrupted focus every day. A more honest method is to estimate in focused hours, then subtract a buffer for admin, marketing, breaks, illness and scope you have not discovered yet. The worked example below is illustrative only — replace the hours with your own slice timing.</p>
+<div class="table-wrap">
+<table>
+<tr><th>Phase</th><th>Illustrative focused hours</th><th>Calendar weeks at 25 focused hours/week</th><th>Buffer (20%)</th></tr>
+<tr><td>Prototype</td><td>60</td><td>2.4</td><td>+12 h</td></tr>
+<tr><td>Vertical slice</td><td>150</td><td>6.0</td><td>+30 h</td></tr>
+<tr><td>Content complete</td><td>350</td><td>14.0</td><td>+70 h</td></tr>
+<tr><td>Polish and beta</td><td>175</td><td>7.0</td><td>+35 h</td></tr>
+<tr><td>Launch and first patch</td><td>60</td><td>2.4</td><td>+12 h</td></tr>
+<tr><th>Total</th><th>795</th><th>31.8 weeks</th><th>+159 h</th></tr>
+</table>
+</div>
+<p>Two habits keep a milestone plan useful. First, review the plan every Friday for fifteen minutes: compare planned hours with tracked hours, update the next week's tasks and write one sentence about what changed. Second, keep a "cut list" beside the plan — features, levels or polish items you have already decided to drop first if a milestone runs long. Deciding what to cut while calm is much easier than deciding it at 2 a.m. the week before a demo deadline.</p>
+
+<h2>Asset and scope tracking</h2>
+<p>Assets are where solo projects quietly lose weeks. A single character can mean concept, model or sprite, rig, animations, textures, sound effects, UI portraits and integration; if those pieces live in different folders with no shared list, something will be missing at the worst moment. Keep one asset tracker — a spreadsheet or a simple table — that lists every asset, its milestone, its status and its source.</p>
+<h3>One asset list, four columns that matter</h3>
+<div class="table-wrap">
+<table>
+<tr><th>Asset</th><th>Needed by</th><th>Status</th><th>Source / notes</th></tr>
+<tr><td>Player character sprite sheet</td><td>Vertical slice</td><td>Final</td><td>Original art · 12 animations</td></tr>
+<tr><td>HUD (health, score, pause)</td><td>Vertical slice</td><td>Final</td><td>Original UI · one 9-slice panel</td></tr>
+<tr><td>Level 1 tileset</td><td>Vertical slice</td><td>In progress</td><td>Original art · 40 tiles</td></tr>
+<tr><td>Main theme loop (60–90 s)</td><td>Content complete</td><td>Not started</td><td>Original or licensed with written terms</td></tr>
+<tr><td>Store capsule and screenshots</td><td>Store page launch</td><td>Planned</td><td>From slice captures · final text needed</td></tr>
+</table>
+</div>
+<p>Label every asset with one status: <em>not started</em>, <em>in progress</em>, <em>review</em>, <em>final</em> or <em>cut</em>. "Final" should mean it is in the build and looks right in context, not merely that the file exists. If you use third-party assets, record the license, source link, attribution requirement and date downloaded in the same row; this prevents a last-minute scramble before launch. Original assets should note the source file location and export settings so you can regenerate them when the art style shifts.</p>
+<h3>Change control when you are the whole team</h3>
+<p>Scope creep is not only a client problem. As a solo developer, new ideas arrive while you are in the shower, in the middle of a task and while watching a trailer for someone else's game. Give those ideas a place to land that is not the current milestone: a parking-lot list with a one-line pitch and the milestone it would affect. At each milestone review, promote or discard items deliberately. A simple rule helps: if a new feature goes into the current milestone, something of similar size comes out.</p>
+<p>Time tracking is the other half of scope tracking. Log hours against the same milestone names you use in the plan, plus a separate category for marketing and admin. At the end of each week, compare the actual split with the plan. If marketing is taking a quarter of your time and it was not in the plan, the schedule needs to change or the marketing work needs a tighter limit. The same discipline used to keep freelance projects profitable applies here — our <a href="../blog/freelance-scope-creep-guide.html">guide to spotting and preventing scope creep</a> has a change-order process you can adapt to your own project's parking lot.</p>
+
+<h2>Playtest schedule</h2>
+<p>Playtests are not a single event before launch. They are a schedule of small sessions that test different questions at different stages. Early sessions answer "is this fun?", middle sessions answer "is this understandable and fair?", and later sessions answer "can a new player learn this without me in the room?". Put the dates in your plan before you need them, and invite people a week ahead so you are not tempted to skip them.</p>
+<h3>A sample playtest cadence</h3>
+<div class="table-wrap">
+<table>
+<tr><th>When</th><th>Test type</th><th>Who</th><th>Question to answer</th><th>What you record</th></tr>
+<tr><td>End of prototype</td><td>Smoke test</td><td>2–3 friends or peers</td><td>Is the core action fun? Do they understand the goal?</td><td>Short clip, first-reaction notes, confusion points</td></tr>
+<tr><td>Mid vertical slice</td><td>Guided playtest</td><td>3–5 testers new to the project</td><td>Does the loop read clearly? Where do they get stuck?</td><td>Screen recording, time-to-complete, friction list</td></tr>
+<tr><td>Content complete</td><td>Unmoderated session</td><td>5–8 testers, mix of familiar and new</td><td>Can they finish a level without hints? Is difficulty fair?</td><td>Completion times, deaths or retries, post-session form</td></tr>
+<tr><td>Before public demo</td><td>Blind test</td><td>Testers who have never seen the game</td><td>Can a new player set up, learn and play from the build alone?</td><td>Setup issues, tutorial gaps, crash or blocker log</td></tr>
+<tr><td>Release candidate</td><td>Fresh-eyes check</td><td>2–3 testers on target hardware</td><td>Any blocker, save issue or obvious typo before launch?</td><td>Final bug list, platform and controller checks</td></tr>
+</table>
+</div>
+<h3>How to run a useful 30-minute session</h3>
+<ol>
+<li><strong>State the purpose.</strong> Tell the tester you are testing the game, not them, and ask them to think aloud while they play.</li>
+<li><strong>Say as little as possible.</strong> Resist explaining the controls unless they are truly stuck for a minute; note what you had to explain, because that is a tutorial gap.</li>
+<li><strong>Observe before interpreting.</strong> Write what happened — "opened the menu twice, then walked into the wall" — before writing why you think it happened.</li>
+<li><strong>Ask open questions at the end.</strong> "What did you expect to happen there?" and "How would you describe the goal to a friend?" get better feedback than "Did you like it?".</li>
+<li><strong>Triage the notes within a day.</strong> Sort each item into fix now, test again next session, parking lot or discard, and add the keepers to your asset or milestone list.</li>
+</ol>
+<p>If you cannot run in-person sessions, record gameplay and ask testers to narrate. A simple screen recorder is enough; our comparison of <a href="../reviews/best-screen-recorders.html">screen recorders for tutorials and feedback</a> covers free and paid options with checked pricing. Always ask permission before recording and keep tester names or contact details out of public devlogs.</p>
+
+<h2>Launch checklist and wishlist prep</h2>
+<p>Launch work starts months before release, not the week of. The goal is to have your store page, demo, trailer, press materials and community channels ready in a sensible order so that interest can build while you finish the game. On Steam, a publicly visible store page is what allows players to add your game to their wishlist, and Steam sends wishlist notifications when the game releases or goes on discount (Steamworks <a href="https://partner.steamgames.com/doc/marketing/wishlist" rel="noopener">Wishlists documentation</a>, checked December 31, 2026). That makes the store page an early production deliverable, not a post-launch afterthought.</p>
+<h3>Store page and wishlist groundwork</h3>
+<ul>
+<li><strong>Name, capsule and short description:</strong> make the first screenshot and the one-sentence pitch explain the game without jargon. Test the pitch on someone who has never heard of the project.</li>
+<li><strong>Screenshots and a short trailer:</strong> capture from the vertical slice at final quality; show gameplay first, logo last, and keep the trailer short enough to hold attention.</li>
+<li><strong>Coming Soon page:</strong> publish when the page accurately represents the game you will ship; Steamworks recommends putting up a Coming Soon page as soon as you are ready so players can wishlist and be notified at launch.</li>
+<li><strong>Demo plan:</strong> decide whether a public demo fits your game and schedule. Steam Next Fest runs three times a year (February, June and October); a title may participate in only one edition and needs a public base-game store page plus a publicly playable demo by the event's start (Steamworks <a href="https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest" rel="noopener">Steam Next Fest documentation</a>, checked December 31, 2026).</li>
+<li><strong>Press kit:</strong> logo, screenshots, trailer link, fact sheet, credits and contact email in one folder or page, with clear permission for press to use the assets.</li>
+</ul>
+<h3>A launch checklist by countdown</h3>
+<div class="table-wrap">
+<table>
+<tr><th>When</th><th>Tasks</th><th>Done means</th></tr>
+<tr><td>12–10 weeks out</td><td>Finalize name and capsule, draft store page, capture screenshots and trailer footage, open wishlist page</td><td>Store page is public or in review; wishlist link works</td></tr>
+<tr><td>8–6 weeks out</td><td>Build demo or beta branch, run blind playtests, prepare press kit, set up community channel and devlog cadence</td><td>Demo build tested on target hardware; press kit complete</td></tr>
+<tr><td>4 weeks out</td><td>Lock release date, finalize price and launch discount plan, prepare launch trailer, schedule posts and outreach</td><td>Release date set; all store assets uploaded</td></tr>
+<tr><td>2 weeks out</td><td>Release candidate QA, save-file and controller checks, bug triage freeze, prepare day-one patch notes and FAQ</td><td>No open blocker bugs; build submitted or ready to submit</td></tr>
+<tr><td>Launch week</td><td>Publish build, announce on your channels, answer questions, monitor crash reports and reviews, ship hotfixes if needed</td><td>Game is live; launch post published; support inbox monitored</td></tr>
+<tr><td>Launch + 1–4 weeks</td><td>Collect feedback, patch the top issues, thank players and testers, update the store page with post-launch news</td><td>First patch shipped; post-launch plan reviewed</td></tr>
+</table>
+</div>
+<p>If you plan to spend money on launch advertising, decide the budget and the metric you will watch before you spend anything. The free Fieldnote <a href="../tools/roas-calculator.html">ROAS and break-even ROAS calculator</a> shows how ad spend, revenue and gross margin translate into a profit-or-loss verdict, and our <a href="../blog/saas-mrr-arr-guide.html">guide to MRR, ARR and churn</a> explains the recurring-revenue math if your game has a subscription or live-service component. Keep the assumptions conservative and label them as planning estimates.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>What is an indie game production plan?</h3>
+<p>An indie game production plan is a written schedule that turns a game idea into a small set of milestones with exit criteria. It defines the vertical slice you will build first, lists the assets and features required for each milestone, sets a playtest cadence and ends with a launch checklist. The point is not to predict every hour perfectly; it is to make scope visible so you can cut or reorder work before it delays the game.</p>
+<h3>How long should a vertical slice take for a solo developer?</h3>
+<p>There is no universal answer, because it depends on your engine experience, art approach and genre. A practical way to plan is to time-box the slice to a small number of weeks, define the minimum that proves the core loop, and treat the estimate as illustrative until you have tracked real hours. If the slice is still not playable at the time-box, cut features or simplify the art bar rather than extending the slice indefinitely.</p>
+<h3>When should a solo developer start playtesting and a wishlist page?</h3>
+<p>Start small playtests as soon as the core loop is playable with placeholder art, then widen the circle at each milestone. A public store page can go up once you have a name, capsule art, screenshots and a clear pitch; on Steam, a publicly visible store page is what lets players add the game to their wishlist, and Steam notifies wishlisters when the game releases or goes on discount (Steamworks Wishlists documentation, checked December 31, 2026).</p>
+<p><em>This article is general information, not legal, financial, tax or business advice. Platform policies, fees and features change; confirm current details on the official platform documentation before making decisions. Hour estimates and schedules are illustrative planning examples, not guarantees of outcome.</em></p>
+      </div>
+      <div class="cta-card">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzODAiIGhlaWdodD0iMjM4IiB2aWV3Qm94PSIwIDAgMzgwIDIzOCI+CjxyZWN0IHdpZHRoPSIzODAiIGhlaWdodD0iMjM4IiBmaWxsPSIjRjdGNEVGIi8+CjxyZWN0IHg9IjE4IiB5PSIxOCIgd2lkdGg9IjM0NCIgaGVpZ2h0PSIyMDIiIHJ4PSIxOCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjRTdFMkQ4Ii8+Cjx0ZXh0IHg9IjM4IiB5PSI1MiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBsZXR0ZXItc3BhY2luZz0iMi40IiBmaWxsPSIjMEY3NjZFIj5GSUVMRE5PVEUgwrcgRlJFRSBUT09MPC90ZXh0Pgo8dGV4dCB4PSIzOCIgeT0iMTA0IiBmb250LWZhbWlseT0iR2VvcmdpYSwgc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRjI5MzciPlJPQVM8L3RleHQ+Cjx0ZXh0IHg9IjM4IiB5PSIxMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzRCNTU2MyI+QnJlYWstZXZlbiBjYWxjdWxhdG9yPC90ZXh0Pgo8cmVjdCB4PSIzOCIgeT0iMTUyIiB3aWR0aD0iMTMyIiBoZWlnaHQ9IjE0IiByeD0iNyIgZmlsbD0iI0NDRkJGMSIvPgo8cmVjdCB4PSIzOCIgeT0iMTc0IiB3aWR0aD0iOTYiIGhlaWdodD0iMTQiIHJ4PSI3IiBmaWxsPSIjRTBFN0ZGIi8+CjxyZWN0IHg9IjM4IiB5PSIxOTYiIHdpZHRoPSI2MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI0U1RTdFQiIvPgo8Zz4KPHJlY3QgeD0iMjM2IiB5PSIxMjAiIHdpZHRoPSIyMCIgaGVpZ2h0PSI2MiIgcng9IjQiIGZpbGw9IiMwRjc2NkUiLz4KPHJlY3QgeD0iMjY2IiB5PSI5NCIgd2lkdGg9IjIwIiBoZWlnaHQ9Ijg4IiByeD0iNCIgZmlsbD0iIzE0QjhBNiIvPgo8cmVjdCB4PSIyOTYiIHk9IjcwIiB3aWR0aD0iMjAiIGhlaWdodD0iMTEyIiByeD0iNCIgZmlsbD0iIzQzMzhDQSIvPgo8bGluZSB4MT0iMjI2IiB5MT0iMTg2IiB4Mj0iMzMyIiB5Mj0iMTg2IiBzdHJva2U9IiMxRjI5MzciIHN0cm9rZS13aWR0aD0iMiIvPgo8L2c+Cjwvc3ZnPg==" alt="Fieldnote free ROAS and break-even ROAS calculator graphic">
+        <div>
+          <div class="eyebrow">Fieldnote free tool</div>
+          <h2>ROAS &amp; Break-Even ROAS Calculator</h2>
+          <p>Planning launch ads for your game? Enter ad spend, revenue and gross margin to see your ROAS, the break-even ROAS you need and whether the spend returned a profit — free, no signup.</p>
+          <div class="buy-row">
+            <a class="btn small" href="../tools/roas-calculator.html">Open the calculator</a>
+          </div>
+          <p class="buy-note">Also read: <a href="../blog/saas-mrr-arr-guide.html">SaaS MRR &amp; ARR guide</a> · <a href="../blog/freelance-scope-creep-guide.html">Freelance scope creep guide</a> · <a href="../reviews/best-screen-recorders.html">Best screen recorders for tutorials</a></p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,644 @@
+{
+  "page": "store/site/reviews/canva-pro-review.html",
+  "slug": "canva-pro-review",
+  "primary_keyword": "canva pro review",
+  "checked_date": "2026-12-31",
+  "disclosure": "Visible affiliate disclosure at the top of the article body, before the eyebrow, H1 and first paragraph: Fieldnote does not have a live Canva affiliate link yet; links marked as affiliate use documented placeholder tokens and are not active affiliate links; if a Canva affiliate program is approved and connected later, Fieldnote may earn a commission at no extra cost to the reader, and that never changes the assessment. Every pricing and feature claim is recorded in canva-pro-review.sources.json.",
+  "methodology": "Comparison criteria: pricing and team seats; Brand Kits and templates; scheduling and Content Planner; export and resize tools. Every factual claim below was read from a Canva-owned pricing page, Learn guide or Help Center article on the checked date (2026-12-31) and is quoted with its source URL. Recommendations in the verdict are Fieldnote's assessment of those cited facts; no lab benchmarks, user surveys, star ratings, testimonials or user counts are used.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:canva:pricing}}",
+      "program": "canva",
+      "destination": "pricing",
+      "purpose": "Canva pricing page link in the Pricing and team seats section",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:canva:signup}}",
+      "program": "canva",
+      "destination": "signup",
+      "purpose": "Canva sign-up/trial link in the Verdict section",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    }
+  ],
+  "affiliate_token_rules": "All outbound commercial links use only the placeholder tokens listed above with rel=\"sponsored nofollow\". No live affiliate URLs, tracking IDs or commission figures appear in the page. The integration pass replaces each token with the approved tracking link for the matching program.",
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Canva",
+      "title": "Canva Pricing: Compare Free, Pro, Business and Enterprise plans",
+      "url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S02",
+      "publisher": "Canva",
+      "title": "Canva Enterprise vs Business vs Pro: what's the difference? (Canva Learn, updated October 2026)",
+      "url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S03",
+      "publisher": "Canva Help Center",
+      "title": "Set up Brand Kits",
+      "url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S04",
+      "publisher": "Canva Help Center",
+      "title": "Design with Brand Kits and Brand Templates",
+      "url": "https://www.canva.com/help/using-brand-templates/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S05",
+      "publisher": "Canva Help Center",
+      "title": "Publish designs as Brand Templates",
+      "url": "https://www.canva.com/help/publish-team-template/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S06",
+      "publisher": "Canva Help Center",
+      "title": "Schedule social media posts with Canva Content Planner",
+      "url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S07",
+      "publisher": "Canva Help Center",
+      "title": "Connect to Instagram to schedule posts",
+      "url": "https://www.canva.com/help/scheduling-posts-on-instagram/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S08",
+      "publisher": "Canva Help Center",
+      "title": "Share on social media and messaging apps",
+      "url": "https://www.canva.com/help/share-on-socials-and-messaging/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S09",
+      "publisher": "Canva Help Center",
+      "title": "Resize designs and size limits",
+      "url": "https://www.canva.com/help/resize/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S10",
+      "publisher": "Canva Help Center",
+      "title": "Download or save designs to your device",
+      "url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S11",
+      "publisher": "Canva Help Center",
+      "title": "Create a team",
+      "url": "https://www.canva.com/help/create-teams/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S12",
+      "publisher": "Canva Help Center",
+      "title": "Pay for seats when you invite people to your team",
+      "url": "https://www.canva.com/help/billing-for-new-members/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S13",
+      "publisher": "Canva Help Center",
+      "title": "Learn how pricing and billing work for Canva Business",
+      "url": "https://www.canva.com/help/canva-business-billing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S14",
+      "publisher": "Canva Help Center",
+      "title": "About Canva Business",
+      "url": "https://www.canva.com/help/about-canva-business/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S15",
+      "publisher": "Canva Help Center",
+      "title": "Change design approval settings",
+      "url": "https://www.canva.com/help/design-approval/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S16",
+      "publisher": "Canva Help Center",
+      "title": "Add or remove people in a team or class",
+      "url": "https://www.canva.com/help/manage-members/",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Free is listed at US$0 per month for one person.",
+      "quote": "US$0 /month for one person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C002",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Free includes 1.6M+ templates, 4.7M+ photos/videos/graphics/audio, 1 Brand Kit limited to 3 colors, 5GB cloud storage and a limited AI allowance.",
+      "quote": "1.6M+ templates to start fast ... 4.7M+ photos, videos, graphics, and audio ... 1 Brand Kit (3 colors only) ... 5GB of cloud storage ... Limited AI allowance",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C003",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Pro is listed at US$18 per month for one person on the monthly pricing card.",
+      "quote": "US$18 /month for one person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C004",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Pro includes 3.6M+ templates (including premium), 141M+ premium photos/videos/graphics/audio, 5 Brand Kits, social content scheduling, 100GB storage and a high AI allowance.",
+      "quote": "3.6M+ templates (including premium) ... 141M+ premium photos, videos, graphics, and audio ... 5 Brand Kits ... Social content scheduling ... 100GB of cloud storage ... High AI allowance",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C005",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Business is listed at US$25 per person per month on the monthly pricing card.",
+      "quote": "US$25 /month per person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C006",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Business includes collaboration and team admin tools, 100 Brand Kits and approvals, 500GB of cloud storage and a higher AI allowance.",
+      "quote": "Collaboration and team admin tools ... 100 Brand Kits and approvals ... 500GB of cloud storage ... Higher AI allowance",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C007",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Enterprise is custom-priced through sales and includes 1000 Brand Kits with tiered approvals, SSO and SCIM provisioning, and audit logs.",
+      "quote": "1000 Brand Kits with tiered approvals and multi-team management ... SSO and SCIM provisioning ... Audit logs ... Let's talk",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C008",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva's pricing page notes prices exclude applicable tax and that each plan includes everything in the previous plan.",
+      "quote": "Prices exclude applicable tax. ... Each plan includes everything in the previous plans - plus more.",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C009",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Pro costs US$12 per person per month billed yearly (US$144 per year) or US$18 month-to-month, and only one person can hold a Canva Pro subscription.",
+      "quote": "This subscription incurs a flat monthly fee of US$12/month per person billed yearly (US$144/year), or US$18 month-to-month. ... Only one person can hold a Canva Pro subscription.",
+      "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C010",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Business costs US$20.83 per person per month billed yearly (US$250 per year) or US$25 month-to-month.",
+      "quote": "US$20.83/month per person billed yearly (US$250/year), or US$25 month-to-month.",
+      "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C011",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Pro and Canva Business can be tried free with a 30-day trial.",
+      "quote": "You can try Canva Pro for free with a 30-day trial. ... You can try Canva Business for free with a 30-day trial.",
+      "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C012",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "The pricing page's yearly billing view advertises savings from 16%.",
+      "quote": "Monthly / Yearly / Save from 16%",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C013",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "A Canva Business subscription allows one team per account and up to 100 seats purchased online; teams over 100 contact sales.",
+      "quote": "A Canva Business subscription allows you to create one team per account. ... Canva Business allows you to purchase up to 100 seats online; for teams over 100 people, please contact our sales team. ... A seat is one person on your Canva Business plan.",
+      "source_url": "https://www.canva.com/help/create-teams/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C014",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Each new team member uses one paid seat on the subscription, and someone taking an empty seat gets the AI allowance left on that seat.",
+      "quote": "Each new team member uses one paid seat on your subscription. If someone takes an empty seat, they get the AI allowance left on that seat.",
+      "source_url": "https://www.canva.com/help/manage-members/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C015",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Seats are billed in the next billing cycle even if an invite has not been accepted, and removing a team member or canceling an invite does not remove a seat, which may stay billable until removed.",
+      "quote": "Seats are billed in the next billing cycle, even if an invite hasn't been accepted yet. ... Removing a team member or canceling an invite doesn't remove a seat. The seat may become empty, but it can still be billable until you remove it.",
+      "source_url": "https://www.canva.com/help/canva-business-billing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C016",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Seats can only be purchased in a web browser, and plans managed through the Apple App Store or Google Play cannot add seats when inviting people.",
+      "quote": "You can only purchase seats on a web browser right now. ... If your plan is managed through the Apple App Store or Google Play, you can't add seats when you invite people right now.",
+      "source_url": "https://www.canva.com/help/billing-for-new-members/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C017",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Teams is no longer available for new sign-ups or upgrades; existing Canva Teams subscribers keep their current pricing and features unless they cancel or switch.",
+      "quote": "While Canva Teams is no longer available for new sign-ups or upgrades, nothing is changing for existing Canva Teams subscribers unless they choose to cancel or switch plans. ... Keep your current pricing (including when adding new members) ... Keep all the same features in your plan",
+      "source_url": "https://www.canva.com/help/about-canva-business/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C018",
+      "product": "canva",
+      "section": "Pricing and team seats",
+      "claim": "Canva Business on mobile is available for solo users only; creating a team and inviting members requires subscribing through the web.",
+      "quote": "Canva Business is available for solo use on mobile. To create a team, invite members, and use team features, subscribe through the web.",
+      "source_url": "https://www.canva.com/help/about-canva-business/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C019",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Brand Kits store logos, colors, fonts and other brand assets in one place, and team members can use anything set up in the Brand Kit inside the editor.",
+      "quote": "Brand Kits lets you upload and organize your team or organization's official logos, colors, fonts, and assets in one place. ... Team members can use anything you set up in the Brand Kit to create designs from inside the editor.",
+      "source_url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C020",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Brand Kit limits per team are up to 1,000 Brand Kits depending on subscription and up to 2,000 brand assets per asset category in a Brand Kit.",
+      "quote": "Limits per team: Up to 1,000 Brand Kits, depending on your subscription. Up to 2,000 brand assets per asset category in a Brand Kit",
+      "source_url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C021",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Personal Brand Kits are private to the creator, do not count toward the team's Brand Kit limit, and each user can create one personal Brand Kit when an admin enables them.",
+      "quote": "Personal Brand Kits: Admins can enable personal Brand Kits in Settings > Permissions > Brand. When enabled, team members can create a private Brand Kit that isn't visible to admins or brand designers. ... Personal Brand Kits don't count toward your team's 1,000 Brand Kit limit. ... You can create one personal Brand Kit.",
+      "source_url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C022",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Admins and brand designers (or organization admins and brand designers in Enterprise) can create and manage multiple Brand Kits.",
+      "quote": "People with the admin or brand designer role in Canva Pro, Canva Teams, Canva Business, or Canva for Education can create multiple Brand Kits. ... In Canva Enterprise, organization admins and organization brand designers can create and edit multiple Brand Kits for the whole organization.",
+      "source_url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C023",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Brand Designers and Admins can publish designs as Brand Templates, and Brand Templates are owned by the brand rather than an individual.",
+      "quote": "If you're a Brand Designer or admin, you can publish your designs as Brand Templates. ... Brand Templates are owned by the brand (not an individual).",
+      "source_url": "https://www.canva.com/help/publish-team-template/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C024",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Brand Templates are designed for internal team use; to share externally, Canva recommends creating a design from the template and sharing that design as view-only.",
+      "quote": "Brand Templates are designed for internal team use. If you need to share something externally, create a design from the Brand Template and share that design as view-only.",
+      "source_url": "https://www.canva.com/help/publish-team-template/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C025",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Brand Template edits are saved as a draft while team members continue using the last published version until an admin or brand designer republishes.",
+      "quote": "Canva saves the changes as a draft. ... Team members continue using the last published version. ... When ready, an admin or brand designer republishes the Brand Template so changes go live.",
+      "source_url": "https://www.canva.com/help/publish-team-template/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C026",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Locks can protect brand-critical elements such as logos, brand colors and layout structure in Brand Templates.",
+      "quote": "Locks help protect brand-critical elements from accidental changes by teammates and help preserve key elements when Canva AI generates designs from templates. Consider locking: Brand logos ... Brand colors in key areas ... Legal disclaimers or required text ... Layout structures",
+      "source_url": "https://www.canva.com/help/publish-team-template/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C027",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Every team Brand Kit includes a fixed Brand Templates section that displays Brand Templates added to that Brand Kit.",
+      "quote": "Every Brand Kit (except for personal Brand Kits) includes a fixed Brand Templates section. This section displays all Brand Templates added to that Brand Kit.",
+      "source_url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C028",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Design approvals require review before publishing; when approval is required, members cannot publish or download designs until the dedicated design approver has received the approval.",
+      "quote": "Design approvals help keep your team's or organization's designs on-brand by requiring review before publishing. ... If approval is required, members won't be able to publish or download designs until the dedicated design approver has received the approval.",
+      "source_url": "https://www.canva.com/help/design-approval/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C029",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Design approval features vary by subscription: Canva Teams supports individual reviewers only, while Canva Enterprise supports multiple approvers, group reviewers and more advanced approval features.",
+      "quote": "Features vary by subscription. Canva Teams supports individual reviewers only. Canva Enterprise supports multiple approvers, group reviewers and more advanced approval features.",
+      "source_url": "https://www.canva.com/help/design-approval/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C030",
+      "product": "canva",
+      "section": "Brand kits and templates",
+      "claim": "Canva Business includes approval workflows and up to 100 Brand Kits.",
+      "quote": "approval workflows ... up to 100 Brand Kits ... Power your brand: Up to 100 Brand Kits with locked templates and permissions",
+      "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C031",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Scheduling posts with Canva's Content Planner is available to Canva Pro, Canva Business, Canva Education and Canva for Nonprofits administrators and brand designers.",
+      "quote": "Plan availability: Scheduling posts is available to Canva Pro, Canva Business, Canva Education, and Canva for Nonprofits administrators and brand designers.",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C032",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Content Planner can schedule posts to Facebook Pages, Instagram Business accounts, X, LinkedIn, Pinterest, YouTube and TikTok.",
+      "quote": "You can schedule posts to the following platforms, with more on the way: Facebook Pages ... Instagram Business Account ... X (formerly Twitter) ... LinkedIn ... Pinterest ... Youtube ... Tiktok",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C033",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Scheduling Instagram posts requires an Instagram Business account, not a Creator account or personal profile.",
+      "quote": "To schedule Instagram posts, you'll need an Instagram Business account (not a Creator account). ... Instagram Creator accounts and personal profiles don't support direct scheduling through Canva.",
+      "source_url": "https://www.canva.com/help/scheduling-posts-on-instagram/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C034",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Scheduling posts to Instagram must be done from a desktop browser.",
+      "quote": "Instagram scheduling: Scheduling posts to Instagram must be done from a desktop browser.",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C035",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "On mobile, users can view Content Planner but need to schedule posts directly from the editor.",
+      "quote": "Mobile availability: On mobile devices, you can view Content Planner, but you will need to schedule posts directly from the editor.",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C036",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Publishing to Content Planner is not available in multi-design documents yet; the workaround is copying the page into a new single-design document.",
+      "quote": "Multi-design documents: Publishing to Content Planner is not available in multi-design documents yet. To work around this, copy the page into a new, single-design document.",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C037",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "The updated Content Planner lets you schedule the same design across multiple posts or individual pages on different dates without making a copy, while the classic Content Planner allows one scheduled post per design at a time.",
+      "quote": "Updated Content Planner: You can schedule the same design across multiple posts, or schedule individual pages to publish on different dates. You do not need to make a copy of your design. ... Classic Content Planner: Each design can only be scheduled to one social media post at a time.",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C038",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Canva lists an Instagram daily posting limit of up to 25 scheduled posts per Instagram Business account in a rolling 24-hour period, and a hashtag limit of up to 20 hashtags per scheduled caption.",
+      "quote": "Daily posting limit: Up to 25 scheduled posts per Instagram Business account in a rolling 24-hour period. ... Hashtag limit: Up to 20 hashtags per scheduled caption.",
+      "source_url": "https://www.canva.com/help/scheduling-posts-on-instagram/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C039",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Canva lists Instagram single photo dimensions of 1080 × 1080 px square, 1080 × 566 px landscape and 1080 × 1350 px portrait with an 8 MB maximum image file size, and MP4 videos of 3 to 60 seconds with a 100 MB maximum file size.",
+      "quote": "Single photos — Square: 1080 × 1080 px — Landscape: 1080 × 566 px — Portrait: 1080 × 1350 px — Maximum image file size: 8 MB ... Single MP4 videos — Video duration: 3 seconds minimum to 60 seconds maximum — Maximum video file size: 100 MB",
+      "source_url": "https://www.canva.com/help/scheduling-posts-on-instagram/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C040",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Instagram Stories, Reels and carousel posts can be scheduled from Canva.",
+      "quote": "Can I schedule Instagram Stories and Reels? Yes. You can schedule Instagram Stories and Reels from Canva. ... Can I schedule carousels or multi-image posts? Yes. You can schedule carousel (multi-image) posts from Canva.",
+      "source_url": "https://www.canva.com/help/scheduling-posts-on-instagram/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C041",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "On Canva Pro, Business and Enterprise, each user can connect up to 80 social media accounts per team; Free users can link one account at a time per platform.",
+      "quote": "Canva Pro, Canva Business, and Enterprise: Each user can connect up to 80 social media accounts per team. ... Free users: You can link one account at a time per platform.",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C042",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "Channel team access can be set to not shared, can view or can post.",
+      "quote": "Choose a permission: Not shared: Only you can see and use this channel. Can view: Team members can view posts scheduled to this channel. Can post: Team members can schedule and publish posts to this channel.",
+      "source_url": "https://www.canva.com/help/content-planner/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C043",
+      "product": "canva",
+      "section": "Scheduling and content planner",
+      "claim": "YouTube and TikTok Ads do not support scheduled publishing from Canva Calendar.",
+      "quote": "Scheduling is only available for some social platforms. YouTube and TikTok Ads don't support scheduled publishing from Canva Calendar.",
+      "source_url": "https://www.canva.com/help/share-on-socials-and-messaging/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C044",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Canva lists JPG/PNG export limits of 1,000,000 KB maximum file size, 40 × 40 px minimum dimensions, 8000 × 3125 px maximum dimensions, and designs with up to 350 pages.",
+      "quote": "JPG/PNG export limitations — Max file size (JPG/PNG): 1,000,000 KB — Minimum dimensions: 40 × 40 px — Max dimensions: 8000 × 3125 px — Designs can have up to 350 pages",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C045",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "The Limit size option is available only for single-page JPG/PNG and WebP downloads, and if Canva cannot hit the requested size exactly it exports as small as possible within system constraints.",
+      "quote": "Limit size is only available for single-page downloads. ... If Canva can't achieve the requested size exactly, it will export the file as small as possible within system constraints.",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C046",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Bulk download supports PDF, JPG, PNG, WebP, MP4 and GIF, up to five folders at a time and up to 200 designs at once (or 25 designs for MP4/GIF), with one file type per download and a single ZIP output.",
+      "quote": "Bulk download supports PDF, JPG, PNG, WebP MP4, and GIF. ... You can download up to five folders at a time. You can download up to 200 designs at once, or up to 25 designs when exporting as MP4 or GIF. Only one file type is supported per download ... The download will be a single ZIP file",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C047",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "More download options are available to Canva Pro, Canva Teams, Canva Business, Canva Education and Canva for Nonprofits users, including downloading a CMYK PDF; otherwise designs can be downloaded as many times as needed, with some options limited to paid plans.",
+      "quote": "More download options are available to Canva Pro, Canva Teams, Canva Business, Canva Education, and Canva for Nonprofits users, including downloading a CMYK PDF. ... Otherwise, you can download your design as many times as needed. ... Some download options are limited only to Pro, Teams, Business, Education, or Nonprofit plans.",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C048",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Magic Resize is available on Pro, Business, Enterprise, Education, Higher education, Nonprofits and Teams plans, not Free.",
+      "quote": "Plan type: Pro, Business, Enterprise, Education, Higher education, Nonprofits, Teams",
+      "source_url": "https://www.canva.com/help/resize/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C049",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Each use of Magic Resize counts against the monthly AI usage limit.",
+      "quote": "Each use of Magic Resize counts against your monthly AI usage limit.",
+      "source_url": "https://www.canva.com/help/resize/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C050",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Magic Resize lets you choose multiple sizes, enter custom dimensions in px, in, mm or cm, and copy and resize the design.",
+      "quote": "For common design sizes, pick from the suggestions. ... You can choose multiple sizes. To use your own measurements, select Custom size. To change the measurement unit, select Units, then choose px, in, mm, or cm. ... Select Copy & resize or Resize this design.",
+      "source_url": "https://www.canva.com/help/resize/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C051",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Resize limits are up to 50 designs at once, up to 5 new sizes per design, and a maximum of 250 total resized outputs per bulk action.",
+      "quote": "You can resize up to 50 designs at once — You can select up to 5 new sizes per design — Maximum of 250 total resized outputs per bulk action",
+      "source_url": "https://www.canva.com/help/resize/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C052",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Resize dimensions must be between 40 × 40 px minimum and 8000 × 3125 px maximum.",
+      "quote": "Minimum dimensions: 40 x 40 px (pixels) — Maximum dimensions: 8000 x 3125 px",
+      "source_url": "https://www.canva.com/help/resize/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C053",
+      "product": "canva",
+      "section": "Export and resize tools",
+      "claim": "Magic Resize is not supported in Canva Docs; Canva suggests using Magic Switch to transform a Doc into a presentation.",
+      "quote": "Magic Resize isn't supported in Canva Docs yet, but you can use Magic Switch to transform your Canva Doc into a presentation.",
+      "source_url": "https://www.canva.com/help/resize/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C054",
+      "product": "canva",
+      "section": "Verdict",
+      "claim": "Canva Pro is for individual creators and solo business owners, and Canva Business is for small teams that need to stay on brand.",
+      "quote": "Canva Pro is for individual creators and solo business owners. ... Canva Business is for small teams that need to stay on brand.",
+      "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C055",
+      "product": "canva",
+      "section": "Verdict",
+      "claim": "Canva Enterprise is aimed at organizations of 100 or more employees with custom pricing quoted per organization.",
+      "quote": "Canva Enterprise is for organizations of 100 or more employees ... Enterprise pricing is custom, based on team size, security needs and integrations, so it's quoted per organization rather than listed.",
+      "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "notes": [
+    "Pricing page fetched on 2026-12-31 displayed monthly pricing cards (Free US$0, Pro US$18/month for one person, Business US$25/month per person) and a Yearly tab advertising 'Save from 16%'. The yearly rates (Pro US$12/month per person billed yearly, US$144/year; Business US$20.83/month per person billed yearly, US$250/year) are taken from Canva's own Learn guide updated October 2026, which also states only one person can hold a Canva Pro subscription.",
+    "The pricing page comparison table's checkmarks were not exposed as text in the fetched page, so plan feature statements rely on the pricing card bullets, the Learn guide, and the relevant Help Center pages that explicitly list plan availability.",
+    "The Content Planner help article lists plan availability as Canva Pro, Canva Business, Canva Education and Canva for Nonprofits administrators and brand designers; the Instagram scheduling article also names Canva Teams. The review uses the Content Planner wording and notes the Instagram article's wording.",
+    "All opinions in the verdict and pros/cons are Fieldnote's assessment of the cited facts, not hands-on lab results, user surveys or testimonials."
+  ]
+}

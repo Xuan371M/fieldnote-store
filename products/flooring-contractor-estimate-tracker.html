@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flooring Contractor Estimate Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A flooring contractor estimating workbook for room measurements, material takeoffs, labor and crews, quote building and job profit — with automatic lookups, waste allowances, markup, tax, deposits and margin tracking in one formula-driven Excel file.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/flooring-contractor-estimate-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Flooring Contractor Estimate Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A flooring contractor estimating workbook for room measurements, material takeoffs, labor and crews, quote building and job profit — with automatic lookups, waste allowances, markup, tax, deposits and margin tracking in one formula-driven Excel file.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/flooring-contractor-estimate-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/flooring-contractor-estimate-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flooring Contractor Estimate Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A flooring contractor estimating workbook for room measurements, material takeoffs, labor and crews, quote building and job profit — with automatic lookups, waste allowances, markup, tax, deposits and margin tracking in one formula-driven Excel file.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Flooring Contractor Estimate Tracker","description":"A flooring contractor estimating workbook for room measurements, material takeoffs, labor and crews, quote building and job profit — with automatic lookups, waste allowances, markup, tax, deposits and margin tracking in one formula-driven Excel file.","image":"https://xuan371m.github.io/fieldnote-store/covers/flooring-contractor-estimate-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/flooring-contractor-estimate-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/flooring-contractor-estimate-tracker.html","price":"14.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Excel to use it?","acceptedAnswer":{"@type":"Answer","text":"It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins."}},{"@type":"Question","name":"How does the material takeoff handle waste and rounding?","acceptedAnswer":{"@type":"Answer","text":"Each material has a waste % override (or the default from Instructions). Area with waste = room area × (1 + waste %). Units needed = ROUNDUP(area with waste ÷ coverage per unit, 0), so a 259 sq ft room with 10% waste and 20 sq ft per box needs 284.90 sq ft ÷ 20 = 14.245, rounded up to 15 boxes."}},{"@type":"Question","name":"Where does the labor cost come from?","acceptedAnswer":{"@type":"Answer","text":"Each crew's hourly cost is crew size × hourly rate per worker × (1 + payroll burden %). Each floor type has an install rate (sq ft per hour) and a prep allowance (hours per 100 sq ft) in the productivity table. Install hours = room area ÷ install rate; prep hours = room area ÷ 100 × prep rate; labor cost = total hours × crew hourly cost."}},{"@type":"Question","name":"How do quote line prices and taxes calculate?","acceptedAnswer":{"@type":"Answer","text":"Each quote line pulls the room's material cost and labor cost, adds them, and applies the markup (35% default or a per-line override). The quote sums its lines, subtracts any discount, adds tax at the default rate (7%) or the quote's override, then calculates the deposit due and balance from the deposit % (40% default or override)."}},{"@type":"Question","name":"How does Job profit decide Above target or Below target?","acceptedAnswer":{"@type":"Answer","text":"Gross profit = quote total − (material + labor + other costs). Gross margin % = gross profit ÷ quote total. The status shows Loss when profit is negative, Above target when margin is at or above the target gross margin % on Instructions (25% by default), and Below target otherwise."}},{"@type":"Question","name":"Can I change prices, tax or markup without editing formulas?","acceptedAnswer":{"@type":"Answer","text":"Yes. Edit the settings on Instructions (tax rate, waste %, markup %, deposit %, valid days, target margin), the material price list on Material estimate, the crew rates and productivity table on Labor & crews, or use the per-row overrides for waste, markup, tax and deposit."}},{"@type":"Question","name":"Is this accounting, tax or construction advice?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook is an estimating, quoting and job-costing aid, not professional accounting, tax, legal or construction advice. Confirm tax rates, contract terms, licensing, insurance and record-keeping rules with a qualified professional in your area."}},{"@type":"Question","name":"Are the example rows real data?","acceptedAnswer":{"@type":"Answer","text":"No. All example customers, rooms, materials, crews, quotes, jobs, amounts and dates are fictional sample data for illustration. Delete them before adding your own."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Flooring Contractor Estimate Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Flooring Contractor Estimate Tracker</h1>
+        <p class="lede">A flooring contractor estimating workbook for room measurements, material takeoffs, labor and crews, quote building and job profit — with automatic lookups, waste allowances, markup, tax, deposits and margin tracking in one formula-driven Excel file.</p>
+        <ul class="checks">
+          <li>6 sheets: Instructions, Room measurements, Material estimate, Labor &amp; crews, Quote builder, Job profit</li>
+          <li>Room takeoff: length × width gives area and perimeter, with totals, average room size, largest room and perimeter</li>
+          <li>Material price list for 20 flooring materials across carpet, hardwood, laminate, LVP, tile and sheet vinyl</li>
+          <li>Room-by-room material takeoff with waste allowance, units rounded up to whole boxes, rolls or square yards, and material cost</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$14<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="flooring-contractor-estimate-tracker" disabled data-checkout-url="https://buy.stripe.com/4gM4gA2N33N38tu1RC3ZK33">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/flooring-contractor-estimate-tracker.png" alt="Flooring Contractor Estimate Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Flooring contractors and installers who quote residential and small commercial jobs, carpet, hardwood, laminate, LVP, tile and sheet vinyl crews, general contractors who self-perform flooring, design-build firms that need a clean customer quote with a deposit and balance, and solo estimators who want room measurements, material takeoffs, crew labor, quotes and job profit in one workbook instead of three spreadsheets and a calculator.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>one-page guide, editable settings (company name, default sales tax rate, material waste %, markup %, deposit %, quote valid days, target gross margin % and as-of date), how every formula works, a self-check with the exact expected values for the sample rows, and a plain-language disclaimer</p>
+        </div>
+        <div class="card">
+          <h3>Room measurements</h3>
+          <p>60 room rows: automatic Room ID, Job ID, room name, floor type, length and width in feet, calculated area and perimeter, notes and measured-by, plus five summary tiles (rooms measured, total area, average room, largest room, total perimeter)</p>
+        </div>
+        <div class="card">
+          <h3>Material estimate</h3>
+          <p>20 material price-list rows (Material ID, material name, floor type, unit, coverage per unit, price per unit, waste override, effective waste %, notes) plus 40 room-takeoff lines (Room ID, looked-up room name, floor type and area, Material ID, looked-up material name, waste %, area with waste, coverage, units needed rounded up, unit price, material cost, notes) and six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Labor &amp; crews</h3>
+          <p>8 crew rate rows (Crew ID, crew name, crew size, hourly rate per worker, payroll burden %, calculated hourly and daily crew cost) plus 40 labor lines (Room ID, looked-up room and floor type, Crew ID, looked-up crew name and hourly cost, room area, install productivity, install hours, prep hours, total hours, labor cost, labor cost per sq ft) plus the 6-floor-type productivity table and six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Quote builder</h3>
+          <p>20 quotes (Quote ID, date, customer, status, line subtotal, discount, taxable amount, tax rate override, effective tax rate, tax, total, deposit % override, deposit due, balance, valid until, notes) plus 60 quote lines (Line ID, Quote ID, Room ID, looked-up room name and floor type, looked-up material and labor cost, cost subtotal, markup override, effective markup %, line price) and six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Job profit</h3>
+          <p>40 jobs: automatic Job ID, Quote ID, looked-up customer and quote total, job status, material and labor cost summed from the quote lines, other costs, total cost, gross profit, gross margin %, Above target / Below target / Loss status and notes, plus six summary tiles</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A flooring estimate is a chain of small calculations that all have to agree: the room&#39;s length times its width, the waste allowance, how many boxes or square yards that means, the crew hours and loaded labor rate, the markup, the discount, the sales tax, the deposit and — after the job — whether the margin actually hit the target. This workbook keeps that whole chain in one connected Excel file so you measure and price a job once, quote it from the same numbers, and see the real profit when the work is done.</p>
+<p>Start on Room measurements and enter each room&#39;s length and width in feet. The Room ID, area and perimeter calculate themselves, and the summary tiles show total area, average room size, largest room and total perimeter. On Material estimate, the top section is your price list of up to 20 flooring materials — floor type, unit (sq ft, sq yd, box, roll or tile), coverage per unit, price per unit and an optional waste override. Below it, the room takeoff pairs each Room ID with a Material ID: the room area, material name, effective waste %, area with waste, units needed (rounded up to whole boxes, rolls or square yards) and material cost fill in, with totals for area with waste, material cost, average cost per square foot and largest line.</p>
+<p>Labor &amp; crews holds up to 8 crews with crew size, hourly rate per worker and payroll burden %, and calculates the loaded hourly and daily crew cost. The labor estimate then takes each Room ID and crew, looks up the room area and the floor type&#39;s install productivity (sq ft per hour and prep hours per 100 sq ft, editable in the productivity table at the bottom of the sheet), and calculates install hours, prep hours, total hours, labor cost and labor cost per square foot.</p>
+<p>Quote builder is where it comes together. Add a quote with its date, customer and status (Draft, Sent, Accepted or Declined), then add one quote line per room. Material cost and labor cost pull automatically from the takeoff and labor sheets for that room, and the line price applies your markup (35% by default, or a per-line override). Each quote then totals its lines, subtracts any discount, adds tax at the default or override rate, and shows the total, deposit due, balance and valid-until date. Job profit tracks each job against its quote: quote total, customer, material and labor cost come from Quote builder, you add other costs such as dumpster, haul-away, permits or subcontractors, and the sheet shows total cost, gross profit, gross margin % and an Above target / Below target / Loss flag against your target margin.</p>
+<h3>How it works</h3>
+<p>Each working sheet starts with fictional example rows shaded in yellow and labelled &quot;(sample)&quot; and &quot;Sample data — delete before use&quot; in the Notes column, so every lookup, total, tax calculation and margin flag is alive on day one. Delete those rows and add your own data; the blank rows below them already contain the formulas, number formats and dropdown validation.</p>
+<p>Dropdowns keep entries consistent across sheets: floor type, unit, quote status, job status, Room IDs on the takeoff, labor and quote-line sheets, Crew IDs on the labor sheet, Material IDs on the takeoff, Quote IDs on the quote lines and Job profit, and Job IDs on Room measurements. Cross-sheet lookups use INDEX/MATCH and SUMIFS wrapped in IFERROR so an unknown ID shows a clear message or blank instead of an error. Every calculated cell is a live formula, not a pasted number. No macros, no external links, no add-ins.</p>
+<h3>Good for</h3>
+<p>Flooring contractors and installers who quote residential and small commercial jobs, carpet, hardwood, laminate, LVP, tile and sheet vinyl crews, general contractors who self-perform flooring, design-build firms that need a clean customer quote with a deposit and balance, and solo estimators who want room measurements, material takeoffs, crew labor, quotes and job profit in one workbook instead of three spreadsheets and a calculator.</p>
+<p><strong>A note on the sample data:</strong> the example company (Summit Flooring Co.), customers, rooms, materials, prices, crews, quotes, jobs and amounts are fictional sample data for illustration only. Material prices, waste percentages, productivity rates and crew rates are editable assumptions — replace them with your own supplier quotes, crew costs and site conditions. This workbook is an estimating, quoting and job-costing aid, not professional accounting, tax, legal or construction advice; confirm tax rates, contract terms, licensing, insurance and record-keeping rules with a qualified professional in your area.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Excel to use it?</h3>
+          <p>It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the material takeoff handle waste and rounding?</h3>
+          <p>Each material has a waste % override (or the default from Instructions). Area with waste = room area × (1 + waste %). Units needed = ROUNDUP(area with waste ÷ coverage per unit, 0), so a 259 sq ft room with 10% waste and 20 sq ft per box needs 284.90 sq ft ÷ 20 = 14.245, rounded up to 15 boxes.</p>
+        </div>
+        <div class="qa">
+          <h3>Where does the labor cost come from?</h3>
+          <p>Each crew&#39;s hourly cost is crew size × hourly rate per worker × (1 + payroll burden %). Each floor type has an install rate (sq ft per hour) and a prep allowance (hours per 100 sq ft) in the productivity table. Install hours = room area ÷ install rate; prep hours = room area ÷ 100 × prep rate; labor cost = total hours × crew hourly cost.</p>
+        </div>
+        <div class="qa">
+          <h3>How do quote line prices and taxes calculate?</h3>
+          <p>Each quote line pulls the room&#39;s material cost and labor cost, adds them, and applies the markup (35% default or a per-line override). The quote sums its lines, subtracts any discount, adds tax at the default rate (7%) or the quote&#39;s override, then calculates the deposit due and balance from the deposit % (40% default or override).</p>
+        </div>
+        <div class="qa">
+          <h3>How does Job profit decide Above target or Below target?</h3>
+          <p>Gross profit = quote total − (material + labor + other costs). Gross margin % = gross profit ÷ quote total. The status shows Loss when profit is negative, Above target when margin is at or above the target gross margin % on Instructions (25% by default), and Below target otherwise.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I change prices, tax or markup without editing formulas?</h3>
+          <p>Yes. Edit the settings on Instructions (tax rate, waste %, markup %, deposit %, valid days, target margin), the material price list on Material estimate, the crew rates and productivity table on Labor &amp; crews, or use the per-row overrides for waste, markup, tax and deposit.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting, tax or construction advice?</h3>
+          <p>No. The workbook is an estimating, quoting and job-costing aid, not professional accounting, tax, legal or construction advice. Confirm tax rates, contract terms, licensing, insurance and record-keeping rules with a qualified professional in your area.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the example rows real data?</h3>
+          <p>No. All example customers, rooms, materials, crews, quotes, jobs, amounts and dates are fictional sample data for illustration. Delete them before adding your own.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

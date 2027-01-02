@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership Retention Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Track every member, MRR and churn, engagement touches, winbacks and cohort retention in one live Excel workbook — with at-risk flags, a 12-month MRR movement log and a sample roster of 49 fictional members to show how every formula works.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/membership-retention-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Membership Retention Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Track every member, MRR and churn, engagement touches, winbacks and cohort retention in one live Excel workbook — with at-risk flags, a 12-month MRR movement log and a sample roster of 49 fictional members to show how every formula works.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/membership-retention-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/membership-retention-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Membership Retention Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Track every member, MRR and churn, engagement touches, winbacks and cohort retention in one live Excel workbook — with at-risk flags, a 12-month MRR movement log and a sample roster of 49 fictional members to show how every formula works.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Membership Retention Tracker","description":"Track every member, MRR and churn, engagement touches, winbacks and cohort retention in one live Excel workbook — with at-risk flags, a 12-month MRR movement log and a sample roster of 49 fictional members to show how every formula works.","image":"https://xuan371m.github.io/fieldnote-store/covers/membership-retention-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/membership-retention-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/membership-retention-tracker.html","price":"15.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts."}},{"@type":"Question","name":"What is the difference between Active MRR on the snapshot and Ending MRR on the movement log?","acceptedAnswer":{"@type":"Answer","text":"Active MRR counts only members with status Active on the roster. Ending MRR on the monthly movement log counts every member still on the books (Active plus Paused), so December ending MRR equals Active MRR plus Paused MRR."}},{"@type":"Question","name":"How is the risk flag calculated?","acceptedAnswer":{"@type":"Answer","text":"An Active member is flagged At risk when days since active is 22 or more, or when their engagement score is 2 or less. Paused, Winback and Cancelled members show their status instead. The flag updates automatically when you change the last active date, score or as-of date."}},{"@type":"Question","name":"How do winbacks work?","acceptedAnswer":{"@type":"Answer","text":"The Winback list looks up each former member's name, plan, rate and cancel date from the Member roster. Enter the cancel reason, winback status, offer and follow-up date. When a member reactivates, set the winback status to Reactivated and change their status to Active on the roster so the snapshot and MRR update."}},{"@type":"Question","name":"Can I use my own plans and prices?","acceptedAnswer":{"@type":"Answer","text":"Yes. Type any plan name in the Plan column and enter the monthly rate directly in the Monthly rate column. The plan names in the sample are only dropdown suggestions."}},{"@type":"Question","name":"Why are expansion, contraction and reactivation zero in the sample?","acceptedAnswer":{"@type":"Answer","text":"The sample roster does not track plan changes, so those movement columns stay at zero to keep the sample consistent with the roster. Enter your own monthly figures in the yellow cells on MRR & churn."}},{"@type":"Question","name":"Is this financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning and record-keeping template. The sample numbers are fictional illustrations, and you should confirm accounting, tax and reporting decisions with a qualified professional."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Membership Retention Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Membership Retention Tracker</h1>
+        <p class="lede">Track every member, MRR and churn, engagement touches, winbacks and cohort retention in one live Excel workbook — with at-risk flags, a 12-month MRR movement log and a sample roster of 49 fictional members to show how every formula works.</p>
+        <ul class="checks">
+          <li>5 connected sheets: Member roster, MRR &amp; churn, Engagement log, Winback list, Cohort notes</li>
+          <li>Live roster snapshot: active members, active MRR, paused MRR, at-risk MRR, ARR run-rate, ARPA, average engagement and tenure</li>
+          <li>Automatic risk flags for Active members with 22+ days since last activity or an engagement score of 2 or less</li>
+          <li>12-month MRR and churn movement table with new, expansion, reactivation, contraction and churned MRR</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$15<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="membership-retention-tracker" disabled data-checkout-url="https://buy.stripe.com/aFa4gA4VbabrcJKbsc3ZL0j">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/membership-retention-tracker.png" alt="Membership Retention Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Membership site owners, subscription box operators, paid community managers, course and cohort creators, gyms and studios, SaaS founders and agencies with retainer clients — anyone who bills members monthly and wants a clear view of MRR, churn, engagement, winbacks and cohort retention without connecting another analytics tool.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>5 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Member roster</h3>
+          <p>49 fictional sample members (labelled Sample) across Starter, Pro, Studio and Team plans, with status (Active, Paused, Cancelled, Winback), monthly rate, join date, cancel date, last active date, engagement score, calculated tenure in months, days since active and an automatic risk flag (Active members with 22+ days since their last activity or a score of 2 or less are flagged At risk). Includes a roster summary by status with member counts, MRR and share of roster.</p>
+        </div>
+        <div class="card">
+          <h3>MRR &amp; churn</h3>
+          <p>live roster snapshot (12 metrics), target monthly gross churn input, and a 12-month movement table (January–December 2026) with starting and ending members, new and churned members, starting and ending MRR, new / expansion / reactivation / contraction / churned MRR, gross churn %, net churn %, net growth %, logo churn % and ARPA. The 2026 summary totals the year, finds your best month by ending MRR and highest churn month, and flags whether average gross churn is on target.</p>
+        </div>
+        <div class="card">
+          <h3>Engagement log</h3>
+          <p>40 fictional sample touchpoints across Email, Call, Webinar, Community, Survey and Support, with member lookup from the roster, channel, touch type, score, follow-up flag and date. A channel summary shows touches, average score, follow-ups and high-intent touches; a member engagement summary gives every roster member a touch count, average score, last touch date, days since last touch, engagement band (Champion, Steady, Needs attention, No contact, Winback, Churned) and a suggested next step.</p>
+        </div>
+        <div class="card">
+          <h3>Winback list</h3>
+          <p>every Cancelled and Winback member with name, plan, rate and cancel date looked up from the roster, plus cancel reason, winback status (Not contacted, Emailed, Replied, Reactivated, Declined), offer, follow-up date, days since cancel, annual value at risk and recovered MRR. The winback summary totals monthly and annual value at risk, reactivated members, recovered MRR, winback rate, reply-or-better rate and open pipeline value.</p>
+        </div>
+        <div class="card">
+          <h3>Cohort notes</h3>
+          <p>retention by join cohort for all 12 months of 2026, with members joined, still active, cancelled plus winback, retention to date, average engagement and notes calculated or looked up from the roster, sample month 1 / 3 / 6 retention check-in inputs, cohort averages, a cohort notes and actions table, and a short retention playbook.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Membership revenue leaks quietly. A member stops logging in, a renewal slips past, a cancelled customer never gets a follow-up — and the first sign is a lower MRR number a month later. The Membership Retention Tracker puts the whole member lifecycle on five connected sheets so you can see who is active, who is drifting away, what churn is costing and which cohorts actually stay.</p>
+<p>Start on the <strong>Member roster</strong> and enter one row per member: plan, monthly rate, join date, status, last active date and a 1–5 engagement score. The workbook calculates tenure, days since active and a risk flag for every row, and the snapshot on <strong>MRR &amp; churn</strong> rolls the roster into active members, active MRR, paused MRR, at-risk MRR, ARR run-rate, ARPA, average engagement, average tenure and active share of the roster. Below that, a 12-month MRR and churn movement table calculates ending members, ending MRR, gross churn, net churn, net growth, logo churn and ARPA month by month, with a summary that compares your average gross churn with a target you set.</p>
+<h3>How it works</h3>
+<ul><li>Yellow cells are inputs; calculated cells are live formulas — no macros, add-ins, external links or accounts.</li><li>The as-of date is a single input cell on the Member roster (cell B3). It drives tenure, days since active, risk flags, engagement recency and winback days, so the workbook never changes silently when you open it on a different day.</li><li>Sample data is fictional and labelled Sample throughout: 49 members, 12 months of MRR movement, 40 engagement touches and 7 winback records. Replace the sample rows with your own data.</li><li>The sample roster and the 12-month movement log reconcile: ending December MRR ($1,198.00) equals Active MRR ($1,180.00) plus Paused MRR ($18.00), and ending December members (42) equals Active plus Paused members.</li><li>Dropdown validation on plan, status, channel, follow-up and winback status; whole-number validation on engagement scores; decimal validation on cohort retention inputs.</li><li>Snapshot, cohort and engagement formulas read roster rows 5–53. Insert new rows above row 53 to extend the ranges automatically.</li></ul>
+<h3>Good for</h3>
+<p>Membership site owners, subscription box operators, paid community managers, course and cohort creators, gyms and studios, SaaS founders and agencies with retainer clients — anyone who bills members monthly and wants a clear view of MRR, churn, engagement, winbacks and cohort retention without connecting another analytics tool.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping template and general information, not accounting, tax or financial advice. The sample numbers are fictional illustrations, not benchmarks or income claims. Confirm your reporting definitions and business decisions with a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts.</p>
+        </div>
+        <div class="qa">
+          <h3>What is the difference between Active MRR on the snapshot and Ending MRR on the movement log?</h3>
+          <p>Active MRR counts only members with status Active on the roster. Ending MRR on the monthly movement log counts every member still on the books (Active plus Paused), so December ending MRR equals Active MRR plus Paused MRR.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the risk flag calculated?</h3>
+          <p>An Active member is flagged At risk when days since active is 22 or more, or when their engagement score is 2 or less. Paused, Winback and Cancelled members show their status instead. The flag updates automatically when you change the last active date, score or as-of date.</p>
+        </div>
+        <div class="qa">
+          <h3>How do winbacks work?</h3>
+          <p>The Winback list looks up each former member&#39;s name, plan, rate and cancel date from the Member roster. Enter the cancel reason, winback status, offer and follow-up date. When a member reactivates, set the winback status to Reactivated and change their status to Active on the roster so the snapshot and MRR update.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use my own plans and prices?</h3>
+          <p>Yes. Type any plan name in the Plan column and enter the monthly rate directly in the Monthly rate column. The plan names in the sample are only dropdown suggestions.</p>
+        </div>
+        <div class="qa">
+          <h3>Why are expansion, contraction and reactivation zero in the sample?</h3>
+          <p>The sample roster does not track plan changes, so those movement columns stay at zero to keep the sample consistent with the roster. Enter your own monthly figures in the yellow cells on MRR &amp; churn.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this financial advice?</h3>
+          <p>No. It is a planning and record-keeping template. The sample numbers are fictional illustrations, and you should confirm accounting, tax and reporting decisions with a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

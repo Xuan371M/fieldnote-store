@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staffing Bill Rate Calculator — Pay Rate, Burden, Margin &amp; Overtime | Fieldnote</title>
+<meta name="description" content="Free staffing bill rate calculator: enter pay rate and burden, target margin and overtime multiplier to get the hourly bill rate, overtime rate, weekly gross profit and blended rate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/staffing-bill-rate-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Staffing Bill Rate Calculator — Pay Rate, Burden, Margin &amp; Overtime | Fieldnote">
+<meta property="og:description" content="Free staffing bill rate calculator: enter pay rate and burden, target margin and overtime multiplier to get the hourly bill rate, overtime rate, weekly gross profit and blended rate. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/staffing-bill-rate-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Staffing Bill Rate Calculator — Pay Rate, Burden, Margin &amp; Overtime | Fieldnote">
+<meta name="twitter:description" content="Free staffing bill rate calculator: enter pay rate and burden, target margin and overtime multiplier to get the hourly bill rate, overtime rate, weekly gross profit and blended rate. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;--good-bg:#E6F6EE;--good:#0B6B43;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:900px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.section-label{font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin:6px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+.section-label:first-of-type{border-top:none;padding-top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note[hidden]{display:none}
+.note ul{margin:6px 0 0 18px;display:grid;gap:3px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600;background:#F8FAFC}
+.sub-head{font-family:"Segoe UI",sans-serif;font-size:14px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:18px 0 2px}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p+p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../tools/index.html">Free tools</a><span>/</span><span>Staffing Bill Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Staffing pricing · No sign-up</div>
+      <h1>Staffing Bill Rate Calculator</h1>
+      <p class="lede">Turn a worker's pay rate and employer burden into the hourly bill rate you need. Enter pay rate and burden, your target margin and an overtime multiplier to see the base bill rate, overtime bill rate, gross profit per hour, weekly gross profit and the blended rate across regular and overtime hours.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the numbers you type — they are not legal, tax, payroll or financial advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your numbers</h2>
+          <p class="panel-sub">Fill in the pay rate, burden, margin and hours. Results update as you type.</p>
+
+          <div class="section-label">Pay rate and burden</div>
+          <div class="input-row">
+            <div class="field" id="field-pay">
+              <label for="pay-rate">Pay rate ($ per hour)</label>
+              <input id="pay-rate" type="number" inputmode="decimal" step="0.01" min="0.01" max="10000" value="25" placeholder="25">
+              <span class="hint">The worker's hourly pay rate before employer costs.</span>
+            </div>
+            <div class="field" id="field-burden">
+              <label for="burden-pct">Burden (%)</label>
+              <input id="burden-pct" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="22" placeholder="22">
+              <span class="hint">Employer costs on top of pay: payroll taxes, insurance, benefits and admin. 0–100%.</span>
+            </div>
+          </div>
+          <p class="hint" id="burdened-preview">Burdened pay rate: $25.00 × 1.22 = $30.50 per hour.</p>
+
+          <div class="section-label">Target margin</div>
+          <div class="field" id="field-margin">
+            <label for="target-margin">Target margin (%)</label>
+            <input id="target-margin" type="number" inputmode="decimal" step="0.1" min="0" max="99.9" value="30" placeholder="30">
+            <span class="hint">The share of the bill rate left after pay and burden. Bill rate = burdened pay ÷ (1 − margin). A 30% margin is a 42.9% markup on burdened pay.</span>
+          </div>
+
+          <div class="section-label">Overtime multiplier</div>
+          <div class="input-row">
+            <div class="field" id="field-multiplier">
+              <label for="overtime-multiplier">Overtime multiplier (×)</label>
+              <input id="overtime-multiplier" type="number" inputmode="decimal" step="0.05" min="1" max="3" value="1.5" placeholder="1.5">
+              <span class="hint">Applied to both the base bill rate and the worker's pay for overtime hours. 1.0–3.0.</span>
+            </div>
+            <div class="field" id="field-ot-hours">
+              <label for="overtime-hours">Overtime hours per week</label>
+              <input id="overtime-hours" type="number" inputmode="decimal" step="0.5" min="0" max="80" value="0" placeholder="0">
+              <span class="hint">Used for the blended bill rate and weekly gross profit. Enter 0 for regular hours only.</span>
+            </div>
+          </div>
+          <div class="field" id="field-reg-hours">
+            <label for="regular-hours">Regular hours per week</label>
+            <input id="regular-hours" type="number" inputmode="decimal" step="0.5" min="0" max="168" value="40" placeholder="40">
+            <span class="hint">Scheduled regular hours per week. Regular plus overtime cannot exceed 168 hours.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="admin" aria-pressed="true">Temp admin: $25 pay, 22% burden, 30% margin, 40 h</button>
+              <button type="button" class="preset-btn" data-preset="tech" aria-pressed="false">Skilled technician: $32 pay, 28% burden, 35% margin, 36 + 8 OT h</button>
+              <button type="button" class="preset-btn" data-preset="contractor" aria-pressed="false">Contractor: $19 pay, no burden, 20% margin, 2.0× OT, 40 + 5 h</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate bill rate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your bill rate</h2>
+          <p class="panel-sub" id="results-sub">Pay $25.00 with 22% burden, a 30% target margin and a 1.5× overtime multiplier.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Base bill rate</div>
+              <div class="v" id="out-base-bill">—</div>
+              <div class="s" id="out-base-bill-sub">Burdened pay ÷ (1 − target margin)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Overtime bill rate</div>
+              <div class="v" id="out-ot-bill">—</div>
+              <div class="s" id="out-ot-bill-sub">Base bill × overtime multiplier</div>
+            </div>
+            <div class="stat">
+              <div class="k">Burdened pay rate</div>
+              <div class="v" id="out-burdened-pay">—</div>
+              <div class="s" id="out-burdened-pay-sub">Pay rate × (1 + burden)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Gross profit per hour</div>
+              <div class="v" id="out-profit-hour">—</div>
+              <div class="s" id="out-profit-hour-sub">Base bill − burdened pay</div>
+            </div>
+            <div class="stat">
+              <div class="k">Blended bill rate</div>
+              <div class="v" id="out-blended-bill">—</div>
+              <div class="s" id="out-blended-bill-sub">Regular + overtime hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Weekly gross profit</div>
+              <div class="v" id="out-weekly-profit">—</div>
+              <div class="s" id="out-weekly-profit-sub">Weekly revenue − weekly cost</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Staffing bill rate calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Pay rate</td><td class="num" id="bd-pay">—</td></tr>
+                <tr><td>Burden</td><td class="num" id="bd-burden">—</td></tr>
+                <tr class="sub"><td>Burdened pay rate</td><td class="num" id="bd-burdened">—</td></tr>
+                <tr><td>Target margin</td><td class="num" id="bd-margin">—</td></tr>
+                <tr class="total"><td>Base bill rate (burdened pay ÷ (1 − margin))</td><td class="num" id="bd-base-bill">—</td></tr>
+                <tr><td>Overtime multiplier</td><td class="num" id="bd-multiplier">—</td></tr>
+                <tr><td>Overtime pay rate (pay × multiplier)</td><td class="num" id="bd-ot-pay">—</td></tr>
+                <tr><td>Overtime burdened cost (burdened pay × multiplier)</td><td class="num" id="bd-ot-cost">—</td></tr>
+                <tr class="total"><td>Overtime bill rate (base bill × multiplier)</td><td class="num" id="bd-ot-bill">—</td></tr>
+                <tr><td>Gross profit per hour</td><td class="num" id="bd-profit-hour">—</td></tr>
+                <tr><td>Markup on burdened pay</td><td class="num" id="bd-markup">—</td></tr>
+                <tr><td>Regular hours per week</td><td class="num" id="bd-reg-hours">—</td></tr>
+                <tr><td>Regular revenue per week</td><td class="num" id="bd-reg-rev">—</td></tr>
+                <tr><td>Overtime hours per week</td><td class="num" id="bd-ot-hours">—</td></tr>
+                <tr><td>Overtime revenue per week</td><td class="num" id="bd-ot-rev">—</td></tr>
+                <tr class="sub"><td>Weekly revenue</td><td class="num" id="bd-week-rev">—</td></tr>
+                <tr><td>Weekly pay + burden cost</td><td class="num" id="bd-week-cost">—</td></tr>
+                <tr class="total"><td>Weekly gross profit</td><td class="num" id="bd-week-profit">—</td></tr>
+                <tr><td>Weekly gross margin</td><td class="num" id="bd-week-margin">—</td></tr>
+                <tr><td>Blended bill rate (weekly revenue ÷ total hours)</td><td class="num" id="bd-blended">—</td></tr>
+                <tr><td>Annual revenue (52 weeks)</td><td class="num" id="bd-annual-rev">—</td></tr>
+                <tr class="total"><td>Annual gross profit (52 weeks)</td><td class="num" id="bd-annual-profit">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy summary</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print / save PDF</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">Margin is the share of the bill rate kept after pay and burden; markup is the percentage added on top of burdened pay. A 30% margin equals a 42.9% markup. Figures are planning estimates, not payroll or tax advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the bill rate is calculated</h2><span>The formulas behind the tool</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Pay rate and burden</h3>
+          <p>Start with the worker's hourly pay rate and add employer burden — payroll taxes, workers' compensation, health insurance, paid time off, recruiting and admin. The burdened pay rate is the true hourly cost of putting that worker on assignment:</p>
+          <p><code>Burdened pay rate = pay rate × (1 + burden %)</code></p>
+          <p>A $25.00 pay rate with a 22% burden costs $30.50 per hour. Burden is not a fee you keep; it is a cost you have to recover in the bill rate.</p>
+        </div>
+        <div class="card">
+          <h3>Target margin and base bill rate</h3>
+          <p>Margin is the share of the bill rate left after pay and burden. Divide the burdened pay rate by one minus the target margin to get the base bill rate:</p>
+          <p><code>Base bill rate = burdened pay rate ÷ (1 − target margin)</code></p>
+          <p>At $30.50 burdened pay and a 30% margin, the bill rate is $30.50 ÷ 0.70 = $43.57. Gross profit per hour is $13.07. Margin and markup are different: this is a 30% margin but a 42.9% markup on burdened pay.</p>
+        </div>
+        <div class="card">
+          <h3>Overtime multiplier</h3>
+          <p>The overtime multiplier scales both sides of the calculation for overtime hours. The worker's overtime pay is pay × multiplier, the burdened overtime cost is burdened pay × multiplier, and the overtime bill rate is base bill × multiplier:</p>
+          <p><code>Overtime bill rate = base bill rate × overtime multiplier</code></p>
+          <p>Because the same multiplier is applied to both bill and cost, the target margin stays the same on overtime hours. Enter overtime hours per week to see the blended bill rate across all scheduled hours.</p>
+        </div>
+        <div class="card">
+          <h3>Weekly and annual figures</h3>
+          <p>Weekly revenue adds regular hours at the base bill rate and overtime hours at the overtime bill rate. Weekly cost adds regular hours at the burdened pay rate and overtime hours at the burdened overtime cost. Weekly gross profit is the difference, and the annual figures multiply by 52 weeks:</p>
+          <p><code>Blended bill rate = weekly revenue ÷ (regular hours + overtime hours)</code></p>
+          <p>Use the weekly and annual numbers to compare a placement against your agency's overhead — office costs, recruiting, software, payroll funding float and bad debt are not inside the target margin unless you put them there.</p>
+        </div>
+        <div class="card">
+          <h3>What this calculator does not include</h3>
+          <ul>
+            <li>Agency overhead beyond the margin you enter (recruiting, sales, office, software, payroll funding float, bad debt).</li>
+            <li>Per diem, travel, lodging, mileage or equipment allowances.</li>
+            <li>Direct-hire or placement fees, temp-to-perm conversion fees and rebates.</li>
+            <li>State, local or country-specific payroll taxes, paid leave and workers' compensation differences.</li>
+            <li>Overtime rules, meal and rest break rules, and worker classification tests.</li>
+          </ul>
+          <p>Overtime pay rules and staffing regulations vary by jurisdiction and by contract. Confirm your burden, overtime and classification positions with a qualified payroll, legal or tax professional before quoting.</p>
+        </div>
+        <div class="card">
+          <h3>Worked examples</h3>
+          <ul>
+            <li><strong>Temp admin (40 regular hours):</strong> $25.00 pay, 22% burden, 30% margin, 1.5× overtime → burdened $30.50, base bill <strong>$43.57</strong>, overtime bill $65.36, weekly revenue $1,742.86, weekly cost $1,220.00, weekly gross profit <strong>$522.86</strong> ($27,188.57 a year).</li>
+            <li><strong>Skilled technician (36 regular + 8 overtime):</strong> $32.00 pay, 28% burden, 35% margin, 1.5× overtime → burdened $40.96, base bill <strong>$63.02</strong>, overtime bill $94.52, blended bill $68.74, weekly gross profit <strong>$1,058.66</strong> ($55,050.24 a year).</li>
+            <li><strong>Contractor (40 regular + 5 overtime at 2.0×):</strong> $19.00 pay, 0% burden, 20% margin → burdened $19.00, base bill <strong>$23.75</strong>, overtime bill $47.50, blended bill $26.39, weekly gross profit <strong>$237.50</strong> ($12,350.00 a year). A 0% burden is unusual for an employer; the tool shows a note so you confirm it.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep the books behind every placement</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Turn weekly billings, payroll cost, gross profit and agency expenses into clean cash-basis books: record transactions in one ledger and see 12-month profit and loss, cash flow, sales tax and a dashboard.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · Excel workbook</small></div>
+            <button type="button" class="btn small" data-product="small-business-bookkeeping-starter" disabled title="Checkout link is being connected" data-checkout-url="https://buy.stripe.com/eVqaEY3R7abrbFG1RC3ZL32">Buy now</button>
+            <a class="btn ghost small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">More free Fieldnote tools</div>
+          <h3>Check the margin from both sides</h3>
+          <p>Convert between margin and markup with the <a href="markup-margin-calculator.html">markup &amp; margin calculator</a>, price contract work with the <a href="consulting-day-rate-calculator.html">consulting day rate calculator</a>, or browse the <a href="../tools/index.html">free tools index</a> and the full <a href="../index.html">Fieldnote storefront</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/index.html">All free tools</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  var raw = inputs || {};
+  function isBlank(v) {
+    return v === null || v === undefined || String(v).trim() === "";
+  }
+  function num(v) {
+    if (isBlank(v)) return 0 / 0;
+    var s = String(v).trim().replace(/,/g, "");
+    return Number(s);
+  }
+  var payRate = num(raw.payRate);
+  var burdenPct = num(raw.burdenPct);
+  var targetMarginPct = num(raw.targetMarginPct);
+  var overtimeMultiplier = num(raw.overtimeMultiplier);
+  var regularHours = isBlank(raw.regularHours) ? 40 : num(raw.regularHours);
+  var overtimeHours = isBlank(raw.overtimeHours) ? 0 : num(raw.overtimeHours);
+
+  var errors = [];
+  if (!isFinite(payRate) || payRate <= 0 || payRate > 10000) errors.push("Pay rate must be greater than $0 and no more than $10,000 per hour.");
+  if (!isFinite(burdenPct) || burdenPct < 0 || burdenPct > 100) errors.push("Burden must be between 0% and 100%.");
+  if (!isFinite(targetMarginPct) || targetMarginPct < 0 || targetMarginPct >= 100) errors.push("Target margin must be 0% or more and less than 100%.");
+  if (!isFinite(overtimeMultiplier) || overtimeMultiplier < 1 || overtimeMultiplier > 3) errors.push("Overtime multiplier must be between 1.0 and 3.0.");
+  if (!isFinite(regularHours) || regularHours < 0 || regularHours > 168) errors.push("Regular hours per week must be between 0 and 168.");
+  if (!isFinite(overtimeHours) || overtimeHours < 0 || overtimeHours > 80) errors.push("Overtime hours per week must be between 0 and 80.");
+  if (isFinite(regularHours) && isFinite(overtimeHours)) {
+    var totalCheck = regularHours + overtimeHours;
+    if (totalCheck <= 0 || totalCheck > 168) errors.push("Regular plus overtime hours must be more than 0 and no more than 168 per week.");
+  }
+  if (errors.length) {
+    return { ok: false, errors: errors, values: null, warnings: [] };
+  }
+
+  var burden = burdenPct / 100;
+  var margin = targetMarginPct / 100;
+  var totalHours = regularHours + overtimeHours;
+  var burdenedPayRate = payRate * (1 + burden);
+  var baseBillRate = burdenedPayRate / (1 - margin);
+  var overtimePayRate = payRate * overtimeMultiplier;
+  var overtimeBurdenedPayRate = burdenedPayRate * overtimeMultiplier;
+  var overtimeBillRate = baseBillRate * overtimeMultiplier;
+  var grossProfitPerHour = baseBillRate - burdenedPayRate;
+  var markupPct = (baseBillRate / burdenedPayRate - 1) * 100;
+  var weeklyRegularRevenue = regularHours * baseBillRate;
+  var weeklyOvertimeRevenue = overtimeHours * overtimeBillRate;
+  var weeklyTotalRevenue = weeklyRegularRevenue + weeklyOvertimeRevenue;
+  var weeklyRegularCost = regularHours * burdenedPayRate;
+  var weeklyOvertimeCost = overtimeHours * overtimeBurdenedPayRate;
+  var weeklyTotalCost = weeklyRegularCost + weeklyOvertimeCost;
+  var weeklyGrossProfit = weeklyTotalRevenue - weeklyTotalCost;
+  var weeklyBlendedBillRate = totalHours > 0 ? weeklyTotalRevenue / totalHours : 0;
+  var weeklyBlendedCostRate = totalHours > 0 ? weeklyTotalCost / totalHours : 0;
+  var weeklyGrossMarginPct = weeklyTotalRevenue > 0 ? (weeklyGrossProfit / weeklyTotalRevenue) * 100 : 0;
+  var annualRevenue = weeklyTotalRevenue * 52;
+  var annualGrossProfit = weeklyGrossProfit * 52;
+
+  var warnings = [];
+  if (burdenPct === 0) warnings.push("Burden is 0%. Employer payroll taxes, insurance and benefits are usually a real cost — confirm your burden figure before quoting.");
+  if (targetMarginPct === 0) warnings.push("A 0% target margin sets the bill rate equal to pay plus burden and leaves nothing for agency overhead or profit.");
+  else if (targetMarginPct < 10) warnings.push("A margin below 10% leaves little room for unbilled admin time, payroll funding float and bad debt.");
+  if (regularHours === 0 && overtimeHours > 0) warnings.push("All scheduled hours are overtime. Confirm the overtime multiplier and the worker's schedule before quoting.");
+  if (totalHours > 60) warnings.push("Scheduled hours exceed 60 per week. Check overtime rules, rest periods and worker availability.");
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      payRate: payRate,
+      burdenPct: burdenPct,
+      targetMarginPct: targetMarginPct,
+      overtimeMultiplier: overtimeMultiplier,
+      regularHours: regularHours,
+      overtimeHours: overtimeHours,
+      totalHours: totalHours,
+      burdenedPayRate: burdenedPayRate,
+      baseBillRate: baseBillRate,
+      overtimePayRate: overtimePayRate,
+      overtimeBurdenedPayRate: overtimeBurdenedPayRate,
+      overtimeBillRate: overtimeBillRate,
+      grossProfitPerHour: grossProfitPerHour,
+      markupPct: markupPct,
+      weeklyRegularRevenue: weeklyRegularRevenue,
+      weeklyOvertimeRevenue: weeklyOvertimeRevenue,
+      weeklyTotalRevenue: weeklyTotalRevenue,
+      weeklyRegularCost: weeklyRegularCost,
+      weeklyOvertimeCost: weeklyOvertimeCost,
+      weeklyTotalCost: weeklyTotalCost,
+      weeklyGrossProfit: weeklyGrossProfit,
+      weeklyBlendedBillRate: weeklyBlendedBillRate,
+      weeklyBlendedCostRate: weeklyBlendedCostRate,
+      weeklyGrossMarginPct: weeklyGrossMarginPct,
+      annualRevenue: annualRevenue,
+      annualGrossProfit: annualGrossProfit
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var PRESETS = {
+    admin: { payRate: "25", burdenPct: "22", targetMarginPct: "30", overtimeMultiplier: "1.5", regularHours: "40", overtimeHours: "0" },
+    tech: { payRate: "32", burdenPct: "28", targetMarginPct: "35", overtimeMultiplier: "1.5", regularHours: "36", overtimeHours: "8" },
+    contractor: { payRate: "19", burdenPct: "0", targetMarginPct: "20", overtimeMultiplier: "2", regularHours: "40", overtimeHours: "5" }
+  };
+  var activePreset = "admin";
+
+  function fmtMoney(v) {
+    if (typeof v !== "number" || !isFinite(v)) return "—";
+    return "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtPct(v, digits) {
+    if (typeof v !== "number" || !isFinite(v)) return "—";
+    var d = typeof digits === "number" ? digits : 1;
+    return v.toFixed(d) + "%";
+  }
+  function fmtMult(v) {
+    if (typeof v !== "number" || !isFinite(v)) return "—";
+    return (Math.round(v * 1000) / 1000).toString() + "×";
+  }
+  function fmtHours(v) {
+    if (typeof v !== "number" || !isFinite(v)) return "—";
+    return (Math.round(v * 100) / 100).toLocaleString("en-US", { maximumFractionDigits: 2 });
+  }
+
+  function collectInputs() {
+    return {
+      payRate: $("pay-rate").value,
+      burdenPct: $("burden-pct").value,
+      targetMarginPct: $("target-margin").value,
+      overtimeMultiplier: $("overtime-multiplier").value,
+      regularHours: $("regular-hours").value,
+      overtimeHours: $("overtime-hours").value
+    };
+  }
+
+  var CLEAR_IDS = [
+    "out-base-bill", "out-base-bill-sub", "out-ot-bill", "out-ot-bill-sub",
+    "out-burdened-pay", "out-burdened-pay-sub", "out-profit-hour", "out-profit-hour-sub",
+    "out-blended-bill", "out-blended-bill-sub", "out-weekly-profit", "out-weekly-profit-sub",
+    "bd-pay", "bd-burden", "bd-burdened", "bd-margin", "bd-base-bill", "bd-multiplier",
+    "bd-ot-pay", "bd-ot-cost", "bd-ot-bill", "bd-profit-hour", "bd-markup",
+    "bd-reg-hours", "bd-reg-rev", "bd-ot-hours", "bd-ot-rev", "bd-week-rev",
+    "bd-week-cost", "bd-week-profit", "bd-week-margin", "bd-blended", "bd-annual-rev", "bd-annual-profit"
+  ];
+
+  function clearResults() {
+    for (var i = 0; i < CLEAR_IDS.length; i++) {
+      $(CLEAR_IDS[i]).textContent = "—";
+    }
+    $("guidance-note").textContent = "Fix the inputs above to see your bill rate and weekly profit.";
+  }
+
+  function render(result, inputs) {
+    var errEl = $("result-message");
+    var warnEl = $("warning-message");
+    if (!result.ok) {
+      errEl.hidden = false;
+      errEl.textContent = "";
+      var strong = document.createElement("strong");
+      strong.textContent = "Check these inputs: ";
+      errEl.appendChild(strong);
+      errEl.appendChild(document.createTextNode(result.errors.join(" ")));
+      warnEl.hidden = true;
+      warnEl.textContent = "";
+      $("results-sub").textContent = "Fix the inputs to see your bill rate and weekly profit.";
+      clearResults();
+      return;
+    }
+    errEl.hidden = true;
+    errEl.textContent = "";
+
+    var v = result.values;
+    $("results-sub").textContent = "Pay " + fmtMoney(v.payRate) + " with " + fmtPct(v.burdenPct) + " burden, a " + fmtPct(v.targetMarginPct) + " target margin and a " + fmtMult(v.overtimeMultiplier) + " overtime multiplier.";
+
+    $("out-base-bill").textContent = fmtMoney(v.baseBillRate);
+    $("out-base-bill-sub").textContent = fmtMoney(v.burdenedPayRate) + " burdened pay ÷ (1 − " + fmtPct(v.targetMarginPct) + ")";
+    $("out-ot-bill").textContent = fmtMoney(v.overtimeBillRate);
+    $("out-ot-bill-sub").textContent = fmtMult(v.overtimeMultiplier) + " base bill · overtime pay " + fmtMoney(v.overtimePayRate) + " + burden";
+    $("out-burdened-pay").textContent = fmtMoney(v.burdenedPayRate);
+    $("out-burdened-pay-sub").textContent = fmtMoney(v.payRate) + " pay × " + (1 + v.burdenPct / 100).toFixed(2) + " burden";
+    $("out-profit-hour").textContent = fmtMoney(v.grossProfitPerHour);
+    $("out-profit-hour-sub").textContent = fmtPct(v.markupPct) + " markup on burdened pay";
+    $("out-blended-bill").textContent = fmtMoney(v.weeklyBlendedBillRate);
+    $("out-blended-bill-sub").textContent = fmtHours(v.regularHours) + " regular + " + fmtHours(v.overtimeHours) + " overtime hours per week";
+    $("out-weekly-profit").textContent = fmtMoney(v.weeklyGrossProfit);
+    $("out-weekly-profit-sub").textContent = fmtMoney(v.weeklyTotalRevenue) + " revenue − " + fmtMoney(v.weeklyTotalCost) + " cost per week";
+
+    $("bd-pay").textContent = fmtMoney(v.payRate);
+    $("bd-burden").textContent = fmtPct(v.burdenPct);
+    $("bd-burdened").textContent = fmtMoney(v.burdenedPayRate);
+    $("bd-margin").textContent = fmtPct(v.targetMarginPct);
+    $("bd-base-bill").textContent = fmtMoney(v.baseBillRate);
+    $("bd-multiplier").textContent = fmtMult(v.overtimeMultiplier);
+    $("bd-ot-pay").textContent = fmtMoney(v.overtimePayRate);
+    $("bd-ot-cost").textContent = fmtMoney(v.overtimeBurdenedPayRate);
+    $("bd-ot-bill").textContent = fmtMoney(v.overtimeBillRate);
+    $("bd-profit-hour").textContent = fmtMoney(v.grossProfitPerHour);
+    $("bd-markup").textContent = fmtPct(v.markupPct);
+    $("bd-reg-hours").textContent = fmtHours(v.regularHours) + " h";
+    $("bd-reg-rev").textContent = fmtMoney(v.weeklyRegularRevenue);
+    $("bd-ot-hours").textContent = fmtHours(v.overtimeHours) + " h";
+    $("bd-ot-rev").textContent = fmtMoney(v.weeklyOvertimeRevenue);
+    $("bd-week-rev").textContent = fmtMoney(v.weeklyTotalRevenue);
+    $("bd-week-cost").textContent = fmtMoney(v.weeklyTotalCost);
+    $("bd-week-profit").textContent = fmtMoney(v.weeklyGrossProfit);
+    $("bd-week-margin").textContent = fmtPct(v.weeklyGrossMarginPct);
+    $("bd-blended").textContent = fmtMoney(v.weeklyBlendedBillRate);
+    $("bd-annual-rev").textContent = fmtMoney(v.annualRevenue);
+    $("bd-annual-profit").textContent = fmtMoney(v.annualGrossProfit);
+
+    $("guidance-note").textContent = "At " + fmtMoney(v.payRate) + " pay with " + fmtPct(v.burdenPct) + " burden, the burdened cost is " + fmtMoney(v.burdenedPayRate) + " an hour. At a " + fmtPct(v.targetMarginPct) + " target margin the base bill rate is " + fmtMoney(v.baseBillRate) + " an hour (" + fmtMoney(v.grossProfitPerHour) + " gross profit); overtime bills at " + fmtMoney(v.overtimeBillRate) + " an hour (" + fmtMult(v.overtimeMultiplier) + ").";
+
+    if (result.warnings.length) {
+      warnEl.hidden = false;
+      warnEl.textContent = "";
+      var wStrong = document.createElement("strong");
+      wStrong.textContent = "Note: ";
+      warnEl.appendChild(wStrong);
+      warnEl.appendChild(document.createTextNode(result.warnings.join(" ")));
+    } else {
+      warnEl.hidden = true;
+      warnEl.textContent = "";
+    }
+  }
+
+  function update() {
+    var inputs = collectInputs();
+    var result = window.calcTool(inputs);
+    render(result, inputs);
+    return result;
+  }
+
+  function applyPreset(key) {
+    var p = PRESETS[key];
+    if (!p) return;
+    activePreset = key;
+    $("pay-rate").value = p.payRate;
+    $("burden-pct").value = p.burdenPct;
+    $("target-margin").value = p.targetMarginPct;
+    $("overtime-multiplier").value = p.overtimeMultiplier;
+    $("regular-hours").value = p.regularHours;
+    $("overtime-hours").value = p.overtimeHours;
+    Array.prototype.forEach.call(document.querySelectorAll(".preset-btn"), function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === key ? "true" : "false");
+    });
+    update();
+  }
+
+  function resultText() {
+    var res = window.calcTool(collectInputs());
+    if (!res.ok) return "";
+    var v = res.values;
+    return [
+      "Staffing bill rate estimate",
+      "Pay rate: " + fmtMoney(v.payRate) + "/hour; burden: " + fmtPct(v.burdenPct) + "; burdened pay rate: " + fmtMoney(v.burdenedPayRate) + "/hour",
+      "Target margin: " + fmtPct(v.targetMarginPct) + "; base bill rate: " + fmtMoney(v.baseBillRate) + "/hour",
+      "Overtime multiplier: " + fmtMult(v.overtimeMultiplier) + "; overtime bill rate: " + fmtMoney(v.overtimeBillRate) + "/hour",
+      "Gross profit per hour: " + fmtMoney(v.grossProfitPerHour) + " (" + fmtPct(v.markupPct) + " markup on burdened pay)",
+      "Weekly hours: " + fmtHours(v.regularHours) + " regular + " + fmtHours(v.overtimeHours) + " overtime; blended bill rate: " + fmtMoney(v.weeklyBlendedBillRate) + "/hour",
+      "Weekly revenue: " + fmtMoney(v.weeklyTotalRevenue) + "; weekly cost: " + fmtMoney(v.weeklyTotalCost) + "; weekly gross profit: " + fmtMoney(v.weeklyGrossProfit),
+      "Annual gross profit (52 weeks): " + fmtMoney(v.annualGrossProfit),
+      "Planning estimate only — not legal, tax or payroll advice."
+    ].join("\n");
+  }
+
+  ["pay-rate", "burden-pct", "target-margin", "overtime-multiplier", "regular-hours", "overtime-hours"].forEach(function (id) {
+    $(id).addEventListener("input", update);
+    $(id).addEventListener("change", update);
+  });
+  $("calc-btn").addEventListener("click", update);
+  $("reset-btn").addEventListener("click", function () { applyPreset(activePreset); });
+  Array.prototype.forEach.call(document.querySelectorAll(".preset-btn"), function (btn) {
+    btn.addEventListener("click", function () { applyPreset(btn.getAttribute("data-preset")); });
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    var text = resultText();
+    if (!text) {
+      $("copy-status").textContent = "Fix the inputs first.";
+      return;
+    }
+    var done = function () { $("copy-status").textContent = "Result copied."; };
+    var fallback = function () {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "absolute";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        $("copy-status").textContent = ok ? "Result copied." : "Copy is not available in this browser.";
+      } catch (e) {
+        $("copy-status").textContent = "Copy is not available in this browser.";
+      }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  applyPreset("admin");
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Wholesale Price Calculator — Cost to Wholesale &amp; MSRP | Fieldnote</title>
+<meta name="description" content="Free wholesale price calculator: enter unit cost, packaging, your target wholesale margin, the retailer margin and a minimum order quantity to see suggested wholesale and MSRP prices, profit per unit at wholesale and retail, and a MOQ scenario table. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/wholesale-price-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Wholesale Price Calculator — Cost to Wholesale &amp; MSRP | Fieldnote">
+<meta property="og:description" content="Free wholesale price calculator: enter unit cost, packaging, your target wholesale margin, the retailer margin and a minimum order quantity to see suggested wholesale and MSRP prices, profit per unit at wholesale and retail, and a MOQ scenario table. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/wholesale-price-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wholesale Price Calculator — Cost to Wholesale &amp; MSRP | Fieldnote">
+<meta name="twitter:description" content="Free wholesale price calculator: enter unit cost, packaging, your target wholesale margin, the retailer margin and a minimum order quantity to see suggested wholesale and MSRP prices, profit per unit at wholesale and retail, and a MOQ scenario table. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+.field-error{font-size:12.5px;color:var(--err);font-weight:600;min-height:0}
+.field-error[hidden]{display:none}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:13.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 13px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Wholesale Price Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Wholesale price calculator · No sign-up</div>
+      <h1>Wholesale Price Calculator</h1>
+      <p class="lede">Enter what one unit costs to make, your packaging, the wholesale margin you want and the margin your retailer needs. See the suggested wholesale price and MSRP, the profit per unit at wholesale and at retail, and what a minimum order quantity looks like in dollars.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are pricing estimates based on the numbers you type — shipping, marketplace fees, taxes and discounts are not included.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your numbers</h2>
+          <p class="panel-sub">Fill in five values. The breakdown updates as you type.</p>
+
+          <div class="field" id="field-unit-cost">
+            <label for="unit-cost">Unit cost of goods ($)</label>
+            <input id="unit-cost" type="number" inputmode="decimal" step="0.01" min="0" value="12" placeholder="12.00" aria-describedby="unit-cost-error">
+            <span class="hint">What one unit costs you to make or buy, before packaging — materials, labor and inbound freight per unit.</span>
+            <p class="field-error" id="unit-cost-error" hidden></p>
+          </div>
+
+          <div class="field" id="field-packaging">
+            <label for="packaging">Packaging per unit ($)</label>
+            <input id="packaging" type="number" inputmode="decimal" step="0.01" min="0" value="1.50" placeholder="1.50" aria-describedby="packaging-error">
+            <span class="hint">Box, jar, label, insert and any other packaging that ships with one unit. Enter 0 if none.</span>
+            <p class="field-error" id="packaging-error" hidden></p>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-wholesale-margin">
+              <label for="wholesale-margin">Target wholesale margin (%)</label>
+              <input id="wholesale-margin" type="number" inputmode="decimal" step="0.1" min="0" max="99.9" value="40" placeholder="40" aria-describedby="wholesale-margin-error">
+              <span class="hint">Your profit as a share of the wholesale price you charge the retailer.</span>
+              <p class="field-error" id="wholesale-margin-error" hidden></p>
+            </div>
+            <div class="field" id="field-retailer-margin">
+              <label for="retailer-margin">Retailer margin (%)</label>
+              <input id="retailer-margin" type="number" inputmode="decimal" step="0.1" min="0" max="99.9" value="50" placeholder="50" aria-describedby="retailer-margin-error">
+              <span class="hint">The margin the retailer needs as a share of the shelf price (MSRP).</span>
+              <p class="field-error" id="retailer-margin-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field" id="field-moq">
+            <label for="moq">Minimum order quantity (units)</label>
+            <input id="moq" type="number" inputmode="numeric" step="1" min="1" value="50" placeholder="50" aria-describedby="moq-error">
+            <span class="hint">The smallest order a retailer can place, used for the MOQ scenario table. Whole units only.</span>
+            <p class="field-error" id="moq-error" hidden></p>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="mug">Ceramic mug: $12 cost, $1.50 packaging, 40% wholesale, 50% retail</button>
+              <button type="button" class="preset-btn" data-preset="candle">Candle: $8.25 cost, $0.90 packaging, 45% wholesale, 40% retail</button>
+              <button type="button" class="preset-btn" data-preset="zero">Zero margin: $20 cost, $0 packaging, 0% / 0%</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The wholesale price breakdown</h2>
+          <p class="panel-sub" id="results-sub">A $12.00 unit cost plus $1.50 packaging at a 40% wholesale margin and a 50% retailer margin.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Suggested wholesale price</div>
+              <div class="v" id="out-wholesale">—</div>
+              <div class="s" id="out-wholesale-sub">Landed cost ÷ (1 − wholesale margin)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Suggested MSRP</div>
+              <div class="v" id="out-msrp">—</div>
+              <div class="s" id="out-msrp-sub">Wholesale ÷ (1 − retailer margin)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit per unit at wholesale</div>
+              <div class="v" id="out-profit-wholesale">—</div>
+              <div class="s" id="out-profit-wholesale-sub">Wholesale price − landed cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit per unit at retail</div>
+              <div class="v" id="out-profit-retail">—</div>
+              <div class="s" id="out-profit-retail-sub">If you sell directly at MSRP: MSRP − landed cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Retailer profit per unit</div>
+              <div class="v" id="out-retailer-profit">—</div>
+              <div class="s" id="out-retailer-profit-sub">MSRP − wholesale price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Landed cost per unit</div>
+              <div class="v" id="out-landed">—</div>
+              <div class="s" id="out-landed-sub">Unit cost + packaging</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Wholesale price calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Unit cost of goods</td><td class="num" id="bd-unit-cost">—</td></tr>
+                <tr><td>Packaging per unit</td><td class="num" id="bd-packaging">—</td></tr>
+                <tr class="total"><td>Landed cost per unit (unit cost + packaging)</td><td class="num" id="bd-landed">—</td></tr>
+                <tr><td>Target wholesale margin</td><td class="num" id="bd-wholesale-margin">—</td></tr>
+                <tr><td>Wholesale price before rounding (landed cost ÷ (1 − margin))</td><td class="num" id="bd-wholesale-raw">—</td></tr>
+                <tr class="sub"><td>Suggested wholesale price (rounded up to the next cent)</td><td class="num" id="bd-wholesale">—</td></tr>
+                <tr><td>Profit per unit at wholesale (wholesale − landed cost)</td><td class="num" id="bd-profit-wholesale">—</td></tr>
+                <tr><td>Effective wholesale margin (wholesale profit ÷ wholesale price)</td><td class="num" id="bd-wholesale-effective">—</td></tr>
+                <tr><td>Target retailer margin</td><td class="num" id="bd-retailer-margin">—</td></tr>
+                <tr><td>MSRP before rounding (wholesale ÷ (1 − retailer margin))</td><td class="num" id="bd-msrp-raw">—</td></tr>
+                <tr class="sub"><td>Suggested MSRP (rounded up to the next cent)</td><td class="num" id="bd-msrp">—</td></tr>
+                <tr><td>Retailer profit per unit (MSRP − wholesale price)</td><td class="num" id="bd-retailer-profit">—</td></tr>
+                <tr><td>Effective retailer margin (retailer profit ÷ MSRP)</td><td class="num" id="bd-retailer-effective">—</td></tr>
+                <tr class="total"><td>Profit per unit at retail if you sell direct at MSRP (MSRP − landed cost)</td><td class="num" id="bd-profit-retail">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are pricing estimates based on the numbers you enter. Shipping, sales tax, payment processing, returns, trade discounts and marketplace fees are not included — treat the result as a starting point, not a guarantee.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="moq-heading">
+      <div class="panel">
+        <h2 id="moq-heading">Minimum order quantity scenario</h2>
+        <p class="panel-sub" id="moq-sub">What one unit, your minimum order quantity and double that quantity look like at the suggested wholesale and MSRP prices.</p>
+        <div class="table-scroll">
+          <table class="data" id="moq-table">
+            <caption class="visually-hidden">Minimum order quantity scenario at the suggested wholesale and MSRP prices</caption>
+            <thead>
+              <tr>
+                <th scope="col">Order size</th>
+                <th scope="col" class="num">Units</th>
+                <th scope="col" class="num">Wholesale revenue</th>
+                <th scope="col" class="num">Production cost</th>
+                <th scope="col" class="num">Your wholesale profit</th>
+                <th scope="col" class="num">Retailer revenue at MSRP</th>
+                <th scope="col" class="num">Retailer profit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Single unit</td><td class="num" id="moq-units-0">—</td><td class="num" id="moq-rev-0">—</td><td class="num" id="moq-cost-0">—</td><td class="num" id="moq-profit-0">—</td><td class="num" id="moq-rrev-0">—</td><td class="num" id="moq-rprofit-0">—</td></tr>
+              <tr class="is-current"><td>Minimum order quantity</td><td class="num" id="moq-units-1">—</td><td class="num" id="moq-rev-1">—</td><td class="num" id="moq-cost-1">—</td><td class="num" id="moq-profit-1">—</td><td class="num" id="moq-rrev-1">—</td><td class="num" id="moq-rprofit-1">—</td></tr>
+              <tr><td>Double the minimum (2× MOQ)</td><td class="num" id="moq-units-2">—</td><td class="num" id="moq-rev-2">—</td><td class="num" id="moq-cost-2">—</td><td class="num" id="moq-profit-2">—</td><td class="num" id="moq-rrev-2">—</td><td class="num" id="moq-rprofit-2">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:8px">Wholesale revenue = suggested wholesale price × units; production cost = landed cost × units; your wholesale profit = revenue − production cost; retailer revenue = suggested MSRP × units; retailer profit = retailer revenue − wholesale revenue. No quantity discounts, shipping or taxes are modeled.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the wholesale price calculator works</h2><span>Work backwards from cost and target margins</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Landed cost per unit</h3>
+          <p>Start with everything that goes into one sellable unit: <code>landed cost = unit cost of goods + packaging</code>. A $12.00 mug with $1.50 of box and insert has a landed cost of $13.50. If you know your cost only per batch, divide it by the number of units in the batch first.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Wholesale price from your target margin</h3>
+          <p>Margin is profit as a share of the selling price, not a markup on cost: <code>wholesale price = landed cost ÷ (1 − wholesale margin)</code>. At a 40% target margin, $13.50 ÷ 0.60 = $22.50. The calculator rounds the suggested price up to the next cent so rounding never pushes you below your target.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: MSRP from the retailer's margin</h3>
+          <p>Retailers price from the shelf price too: <code>MSRP = wholesale price ÷ (1 − retailer margin)</code>. At a 50% retailer margin, $22.50 ÷ 0.50 = $45.00. The retailer keeps $45.00 − $22.50 = $22.50 per unit, and you keep $22.50 − $13.50 = $9.00 per unit at wholesale.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Margins are calculated on the selling price (gross margin), not as a markup on cost.</li>
+            <li>Both margins must be less than 100%; at exactly 100% the price would be infinite, so the calculator rejects it.</li>
+            <li>Prices are rounded up to the next cent, so the effective margins can be a fraction of a percent above your targets.</li>
+            <li>Shipping, taxes, payment fees, returns, samples and trade-show costs are not included — add them to your unit cost or check them separately.</li>
+            <li>Minimum order quantity is treated as a whole number of units at the same per-unit price; quantity discounts are not modeled.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two products you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: ceramic mug, round numbers</h3>
+          <ul>
+            <li>Unit cost $12.00, packaging $1.50 → landed cost <strong>$13.50</strong>.</li>
+            <li>Wholesale price at 40% margin: $13.50 ÷ (1 − 0.40) = $13.50 ÷ 0.60 = <strong>$22.50</strong>; profit per unit at wholesale: $22.50 − $13.50 = <strong>$9.00</strong>.</li>
+            <li>MSRP at 50% retailer margin: $22.50 ÷ (1 − 0.50) = <strong>$45.00</strong>; retailer profit per unit: $45.00 − $22.50 = <strong>$22.50</strong>.</li>
+            <li>If you sell direct at MSRP instead: $45.00 − $13.50 = <strong>$31.50</strong> per unit.</li>
+            <li>MOQ 50: wholesale revenue $22.50 × 50 = <strong>$1,125.00</strong>; production cost $13.50 × 50 = <strong>$675.00</strong>; your wholesale profit <strong>$450.00</strong>; the retailer's revenue at MSRP is $2,250.00 and their profit is $1,125.00.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: candle, rounding up to the cent</h3>
+          <ul>
+            <li>Unit cost $8.25, packaging $0.90 → landed cost <strong>$9.15</strong>.</li>
+            <li>Wholesale price at 45% margin: $9.15 ÷ 0.55 = $16.6363…, rounded up to <strong>$16.64</strong>; profit per unit at wholesale: $16.64 − $9.15 = <strong>$7.49</strong> (an effective margin of 45.01%).</li>
+            <li>MSRP at 40% retailer margin: $16.64 ÷ 0.60 = $27.7333…, rounded up to <strong>$27.74</strong>; retailer profit per unit: $27.74 − $16.64 = <strong>$11.10</strong> (an effective margin of 40.01%).</li>
+            <li>If you sell direct at MSRP: $27.74 − $9.15 = <strong>$18.59</strong> per unit.</li>
+            <li>MOQ 100: wholesale revenue $1,664.00; production cost $915.00; your wholesale profit <strong>$749.00</strong>; retailer revenue at MSRP $2,774.00 and retailer profit $1,110.00.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: the zero-margin edge case</h3>
+          <p>With a $20.00 unit cost, $0 packaging, a 0% wholesale margin and a 0% retailer margin, the suggested wholesale price is $20.00 and the MSRP is also $20.00. Profit per unit is $0.00 at wholesale and at retail, and the retailer makes $0.00. The calculator still returns clean numbers (no errors or infinite values) and warns you that a 0% margin leaves nothing for shipping, fees or returns.</p>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, breakdown and MOQ table update together. For a longer walkthrough of pricing from cost to retail, read the <a href="../blog/wholesale-pricing-calculator-guide.html">wholesale pricing calculator guide</a> or compare markup and margin with the <a href="markup-margin-calculator.html">markup vs. margin calculator</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Track actual sales and costs once your prices are set</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, cost of goods, fees and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step once you have wholesale and retail prices to test.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free tools · No sign-up</div>
+          <h3>More free Fieldnote pricing tools</h3>
+          <p>Check unit economics with the <a href="break-even-calculator.html">break-even calculator</a>, price per item with the <a href="markup-margin-calculator.html">markup vs. margin calculator</a>, or browse the <a href="../free/index.html">free printables</a> and the full <a href="../index.html#products">Fieldnote storefront</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function ceilToCent(x) {
+    return Math.ceil(x * 100 - 1e-7) / 100;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var unitCost = readNumber("unitCost", {
+    min: 0, max: 1e9,
+    requiredMessage: "Unit cost of goods is required.",
+    numberMessage: "Unit cost of goods must be a number.",
+    minMessage: "Unit cost of goods cannot be negative.",
+    maxMessage: "Unit cost of goods must be $1,000,000,000 or less."
+  });
+  var packaging = readNumber("packaging", {
+    min: 0, max: 1e9,
+    requiredMessage: "Packaging per unit is required.",
+    numberMessage: "Packaging per unit must be a number.",
+    minMessage: "Packaging per unit cannot be negative.",
+    maxMessage: "Packaging per unit must be $1,000,000,000 or less."
+  });
+  var wholesaleMargin = readNumber("wholesaleMargin", {
+    min: 0, max: 100,
+    requiredMessage: "Target wholesale margin is required.",
+    numberMessage: "Target wholesale margin must be a number.",
+    minMessage: "Target wholesale margin cannot be negative.",
+    maxMessage: "Target wholesale margin must be less than 100%."
+  });
+  if (wholesaleMargin !== null && wholesaleMargin >= 100) {
+    errors.push("Target wholesale margin must be less than 100%.");
+    wholesaleMargin = null;
+  }
+  var retailerMargin = readNumber("retailerMargin", {
+    min: 0, max: 100,
+    requiredMessage: "Retailer margin is required.",
+    numberMessage: "Retailer margin must be a number.",
+    minMessage: "Retailer margin cannot be negative.",
+    maxMessage: "Retailer margin must be less than 100%."
+  });
+  if (retailerMargin !== null && retailerMargin >= 100) {
+    errors.push("Retailer margin must be less than 100%.");
+    retailerMargin = null;
+  }
+  var moqRaw = rawOf("moq");
+  var moq = null;
+  if (moqRaw === "") {
+    errors.push("Minimum order quantity is required.");
+  } else {
+    var moqNum = Number(moqRaw);
+    if (!isFinite(moqNum)) {
+      errors.push("Minimum order quantity must be a number.");
+    } else if (moqNum < 1) {
+      errors.push("Minimum order quantity must be at least 1 unit.");
+    } else if (Math.abs(moqNum - Math.round(moqNum)) > 1e-9) {
+      errors.push("Minimum order quantity must be a whole number of units.");
+    } else if (moqNum > 1e9) {
+      errors.push("Minimum order quantity must be 1,000,000,000 units or less.");
+    } else {
+      moq = Math.round(moqNum);
+    }
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var landedCost = unitCost + packaging;
+  var rawWholesale = landedCost / (1 - wholesaleMargin / 100);
+  var wholesalePrice = ceilToCent(rawWholesale);
+  var wholesaleProfit = wholesalePrice - landedCost;
+  var effectiveWholesaleMargin = wholesalePrice > 0 ? (wholesaleProfit / wholesalePrice) * 100 : 0;
+  var rawMsrp = wholesalePrice / (1 - retailerMargin / 100);
+  var msrp = ceilToCent(rawMsrp);
+  var retailerProfit = msrp - wholesalePrice;
+  var effectiveRetailerMargin = msrp > 0 ? (retailerProfit / msrp) * 100 : 0;
+  var makerRetailProfit = msrp - landedCost;
+
+  var moqMultipliers = [1, moq, moq * 2];
+  var moqLabels = ["Single unit", "Minimum order quantity", "Double the minimum (2x MOQ)"];
+  var moqScenarios = [];
+  for (var i = 0; i < 3; i++) {
+    var units = moqMultipliers[i];
+    var revenue = wholesalePrice * units;
+    var cost = landedCost * units;
+    var profit = revenue - cost;
+    var retailerRevenue = msrp * units;
+    var retailerProfitTotal = retailerRevenue - revenue;
+    moqScenarios.push({
+      label: moqLabels[i],
+      units: units,
+      wholesaleRevenue: revenue,
+      productionCost: cost,
+      wholesaleProfit: profit,
+      retailerRevenue: retailerRevenue,
+      retailerProfit: retailerProfitTotal
+    });
+  }
+
+  if (landedCost === 0) {
+    warnings.push("Unit cost and packaging are both $0.00, so every price works out to $0.00. Enter your real cost of goods to get a useful wholesale price.");
+  }
+  if (wholesaleMargin === 0) {
+    warnings.push("A 0% wholesale margin prices each unit at your landed cost of " + fmtMoney(landedCost) + ", leaving $0.00 for shipping, payment fees, returns and growth.");
+  }
+  if (retailerMargin === 0) {
+    warnings.push("A 0% retailer margin sets the MSRP equal to the wholesale price, so the retailer makes $0.00 per unit and has no room to discount.");
+  }
+  if (wholesaleMargin >= 70) {
+    warnings.push("A " + fmtPct(wholesaleMargin) + " wholesale margin is high for most retail channels; check that the resulting MSRP still fits what shoppers expect to pay for this kind of product.");
+  }
+  if (wholesaleMargin > 0 && retailerMargin > 0 && landedCost > 0 && wholesaleMargin < 10) {
+    warnings.push("A wholesale margin below 10% leaves very little cushion per unit once shipping, fees and returns are counted.");
+  }
+
+  var explanation;
+  if (landedCost === 0) {
+    explanation = "Your landed cost is $0.00, so the suggested wholesale price and MSRP are $0.00 at any margin. Add the real cost of one unit plus its packaging to get usable prices.";
+  } else if (wholesaleMargin === 0 && retailerMargin === 0) {
+    explanation = "With a $0.00 wholesale margin and a $0.00 retailer margin, the suggested wholesale price is " + fmtMoney(wholesalePrice) + " and the MSRP is the same " + fmtMoney(msrp) + ". Both you and the retailer make $0.00 per unit — fine as a break-even check, but it leaves nothing for shipping, fees or returns.";
+  } else {
+    explanation = "One unit costs " + fmtMoney(landedCost) + " landed (" + fmtMoney(unitCost) + " goods + " + fmtMoney(packaging) + " packaging). To keep a " + fmtPct(wholesaleMargin) + " wholesale margin, divide by (1 − " + fmtNum(wholesaleMargin / 100) + ") and round up to the cent: " + fmtMoney(rawWholesale) + " becomes a suggested wholesale price of " + fmtMoney(wholesalePrice) + ", so you keep " + fmtMoney(wholesaleProfit) + " per unit (" + fmtPct(effectiveWholesaleMargin) + "). At a " + fmtPct(retailerMargin) + " retailer margin, the suggested MSRP is " + fmtMoney(rawMsrp) + " rounded up to " + fmtMoney(msrp) + "; the retailer keeps " + fmtMoney(retailerProfit) + " per unit (" + fmtPct(effectiveRetailerMargin) + ") and you would keep " + fmtMoney(makerRetailProfit) + " per unit if you sold directly at MSRP. At a " + fmtNum(moq) + "-unit minimum order, your wholesale revenue is " + fmtMoney(moqScenarios[1].wholesaleRevenue) + " and your wholesale profit is " + fmtMoney(moqScenarios[1].wholesaleProfit) + ".";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      unitCost: unitCost,
+      packaging: packaging,
+      wholesaleMargin: wholesaleMargin,
+      retailerMargin: retailerMargin,
+      moq: moq,
+      landedCost: landedCost,
+      rawWholesale: rawWholesale,
+      wholesalePrice: wholesalePrice,
+      wholesaleProfit: wholesaleProfit,
+      effectiveWholesaleMargin: effectiveWholesaleMargin,
+      rawMsrp: rawMsrp,
+      msrp: msrp,
+      retailerProfit: retailerProfit,
+      effectiveRetailerMargin: effectiveRetailerMargin,
+      makerRetailProfit: makerRetailProfit,
+      moqScenarios: moqScenarios,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["unitCost", "packaging", "wholesaleMargin", "retailerMargin", "moq"];
+  var FIELD_IDS = { unitCost: "unit-cost", packaging: "packaging", wholesaleMargin: "wholesale-margin", retailerMargin: "retailer-margin", moq: "moq" };
+  var ERROR_IDS = { unitCost: "unit-cost-error", packaging: "packaging-error", wholesaleMargin: "wholesale-margin-error", retailerMargin: "retailer-margin-error", moq: "moq-error" };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    mug: { unitCost: "12", packaging: "1.5", wholesaleMargin: "40", retailerMargin: "50", moq: "50" },
+    candle: { unitCost: "8.25", packaging: "0.9", wholesaleMargin: "45", retailerMargin: "40", moq: "100" },
+    zero: { unitCost: "20", packaging: "0", wholesaleMargin: "0", retailerMargin: "0", moq: "1" }
+  };
+  var DEFAULT_PRESET = PRESETS.mug;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  function clearFieldErrors() {
+    FIELDS.forEach(function (field) {
+      var el = $(ERROR_IDS[field]);
+      el.textContent = "";
+      el.hidden = true;
+      $(FIELD_IDS[field]).removeAttribute("aria-invalid");
+    });
+  }
+
+  var ERROR_MATCHERS = [
+    { field: "unitCost", match: /unit cost/i },
+    { field: "packaging", match: /packaging/i },
+    { field: "wholesaleMargin", match: /wholesale margin/i },
+    { field: "retailerMargin", match: /retailer margin/i },
+    { field: "moq", match: /minimum order quantity/i }
+  ];
+  function showFieldErrors(errors) {
+    clearFieldErrors();
+    errors.forEach(function (text) {
+      for (var i = 0; i < ERROR_MATCHERS.length; i++) {
+        if (ERROR_MATCHERS[i].match.test(text)) {
+          var field = ERROR_MATCHERS[i].field;
+          var el = $(ERROR_IDS[field]);
+          if (el.hidden) {
+            el.textContent = text;
+            el.hidden = false;
+            $(FIELD_IDS[field]).setAttribute("aria-invalid", "true");
+          }
+          return;
+        }
+      }
+    });
+  }
+
+  var outputIds = [
+    "out-wholesale", "out-wholesale-sub", "out-msrp", "out-msrp-sub",
+    "out-profit-wholesale", "out-profit-wholesale-sub", "out-profit-retail", "out-profit-retail-sub",
+    "out-retailer-profit", "out-retailer-profit-sub", "out-landed", "out-landed-sub",
+    "bd-unit-cost", "bd-packaging", "bd-landed", "bd-wholesale-margin", "bd-wholesale-raw",
+    "bd-wholesale", "bd-profit-wholesale", "bd-wholesale-effective", "bd-retailer-margin",
+    "bd-msrp-raw", "bd-msrp", "bd-retailer-profit", "bd-retailer-effective", "bd-profit-retail"
+  ];
+  var moqIds = ["units", "rev", "cost", "profit", "rrev", "rprofit"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-wholesale-sub").textContent = "Landed cost ÷ (1 − wholesale margin)";
+    $("out-msrp-sub").textContent = "Wholesale ÷ (1 − retailer margin)";
+    $("out-profit-wholesale-sub").textContent = "Wholesale price − landed cost";
+    $("out-profit-retail-sub").textContent = "If you sell directly at MSRP: MSRP − landed cost";
+    $("out-retailer-profit-sub").textContent = "MSRP − wholesale price";
+    $("out-landed-sub").textContent = "Unit cost + packaging";
+    for (var i = 0; i < 3; i++) {
+      for (var j = 0; j < moqIds.length; j++) {
+        var el = $("moq-" + moqIds[j] + "-" + i);
+        el.textContent = "—";
+        el.className = "num";
+      }
+    }
+    guidanceEl.textContent = "Fix the inputs above to see the wholesale price breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+    showFieldErrors(result.errors);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all five fields to see the breakdown.";
+      $("moq-sub").textContent = "Fix the inputs to see the minimum order quantity scenario.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "Unit cost " + fmtUsd(v.unitCost) + " + packaging " + fmtUsd(v.packaging) + " = " + fmtUsd(v.landedCost) + " landed · " + fmtPct(v.wholesaleMargin) + " wholesale margin · " + fmtPct(v.retailerMargin) + " retailer margin · MOQ " + fmtNum(v.moq) + " units.";
+    $("moq-sub").textContent = "One unit, your minimum order of " + fmtNum(v.moq) + " units and double that quantity at the suggested wholesale price of " + fmtUsd(v.wholesalePrice) + " and MSRP of " + fmtUsd(v.msrp) + ".";
+
+    $("out-wholesale").textContent = fmtUsd(v.wholesalePrice);
+    $("out-wholesale-sub").textContent = "Rounded up from " + fmtUsd(v.rawWholesale) + " · " + fmtPct(v.effectiveWholesaleMargin) + " effective margin";
+    $("out-msrp").textContent = fmtUsd(v.msrp);
+    $("out-msrp-sub").textContent = "Rounded up from " + fmtUsd(v.rawMsrp) + " · retailer keeps " + fmtPct(v.effectiveRetailerMargin);
+    $("out-profit-wholesale").textContent = fmtUsd(v.wholesaleProfit);
+    $("out-profit-wholesale-sub").textContent = fmtUsd(v.wholesalePrice) + " wholesale − " + fmtUsd(v.landedCost) + " landed";
+    $("out-profit-retail").textContent = fmtUsd(v.makerRetailProfit);
+    $("out-profit-retail-sub").textContent = fmtUsd(v.msrp) + " MSRP − " + fmtUsd(v.landedCost) + " landed";
+    $("out-retailer-profit").textContent = fmtUsd(v.retailerProfit);
+    $("out-retailer-profit-sub").textContent = fmtUsd(v.msrp) + " MSRP − " + fmtUsd(v.wholesalePrice) + " wholesale";
+    $("out-landed").textContent = fmtUsd(v.landedCost);
+    $("out-landed-sub").textContent = fmtUsd(v.unitCost) + " goods + " + fmtUsd(v.packaging) + " packaging";
+
+    $("bd-unit-cost").textContent = fmtUsd(v.unitCost);
+    $("bd-packaging").textContent = fmtUsd(v.packaging);
+    $("bd-landed").textContent = fmtUsd(v.landedCost);
+    $("bd-wholesale-margin").textContent = fmtPct(v.wholesaleMargin);
+    $("bd-wholesale-raw").textContent = fmtUsd(v.rawWholesale);
+    $("bd-wholesale").textContent = fmtUsd(v.wholesalePrice);
+    $("bd-profit-wholesale").textContent = fmtUsd(v.wholesaleProfit);
+    $("bd-wholesale-effective").textContent = fmtPct(v.effectiveWholesaleMargin);
+    $("bd-retailer-margin").textContent = fmtPct(v.retailerMargin);
+    $("bd-msrp-raw").textContent = fmtUsd(v.rawMsrp);
+    $("bd-msrp").textContent = fmtUsd(v.msrp);
+    $("bd-retailer-profit").textContent = fmtUsd(v.retailerProfit);
+    $("bd-retailer-effective").textContent = fmtPct(v.effectiveRetailerMargin);
+    $("bd-profit-retail").textContent = fmtUsd(v.makerRetailProfit);
+
+    for (var i = 0; i < 3; i++) {
+      var s = v.moqScenarios[i];
+      $("moq-units-" + i).textContent = fmtNum(s.units);
+      $("moq-rev-" + i).textContent = fmtUsd(s.wholesaleRevenue);
+      $("moq-cost-" + i).textContent = fmtUsd(s.productionCost);
+      var profitEl = $("moq-profit-" + i);
+      profitEl.textContent = fmtUsd(s.wholesaleProfit);
+      profitEl.className = "num" + (s.wholesaleProfit < 0 ? " neg" : s.wholesaleProfit > 0 ? " pos" : "");
+      $("moq-rrev-" + i).textContent = fmtUsd(s.retailerRevenue);
+      $("moq-rprofit-" + i).textContent = fmtUsd(s.retailerProfit);
+    }
+
+    guidanceEl.textContent = v.explanation;
+
+    var lines = [
+      "Wholesale price estimate",
+      "Unit cost of goods: " + fmtUsd(v.unitCost),
+      "Packaging per unit: " + fmtUsd(v.packaging),
+      "Landed cost per unit: " + fmtUsd(v.landedCost),
+      "Target wholesale margin: " + fmtPct(v.wholesaleMargin) + " (effective " + fmtPct(v.effectiveWholesaleMargin) + ")",
+      "Suggested wholesale price: " + fmtUsd(v.wholesalePrice) + " (before rounding " + fmtUsd(v.rawWholesale) + ")",
+      "Profit per unit at wholesale: " + fmtUsd(v.wholesaleProfit),
+      "Retailer margin target: " + fmtPct(v.retailerMargin) + " (effective " + fmtPct(v.effectiveRetailerMargin) + ")",
+      "Suggested MSRP: " + fmtUsd(v.msrp) + " (before rounding " + fmtUsd(v.rawMsrp) + ")",
+      "Retailer profit per unit: " + fmtUsd(v.retailerProfit),
+      "Profit per unit if sold direct at MSRP: " + fmtUsd(v.makerRetailProfit),
+      "MOQ scenario (" + fmtNum(v.moq) + " units minimum):",
+      "  Single unit: wholesale revenue " + fmtUsd(v.moqScenarios[0].wholesaleRevenue) + ", cost " + fmtUsd(v.moqScenarios[0].productionCost) + ", your profit " + fmtUsd(v.moqScenarios[0].wholesaleProfit),
+      "  At MOQ: wholesale revenue " + fmtUsd(v.moqScenarios[1].wholesaleRevenue) + ", cost " + fmtUsd(v.moqScenarios[1].productionCost) + ", your profit " + fmtUsd(v.moqScenarios[1].wholesaleProfit) + ", retailer profit " + fmtUsd(v.moqScenarios[1].retailerProfit),
+      "  2x MOQ: wholesale revenue " + fmtUsd(v.moqScenarios[2].wholesaleRevenue) + ", cost " + fmtUsd(v.moqScenarios[2].productionCost) + ", your profit " + fmtUsd(v.moqScenarios[2].wholesaleProfit),
+      "Estimate only — shipping, taxes, payment fees and discounts are not included."
+    ];
+    lastSummary = lines.join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(FIELD_IDS[field]).addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      if (ok) done();
+      else copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

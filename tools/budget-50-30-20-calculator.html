@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>50/30/20 Budget Calculator — Needs, Wants &amp; Savings Split | Fieldnote</title>
+<meta name="description" content="Free 50/30/20 budget calculator: split your monthly and annual take-home pay into needs, wants and savings with editable percentages, normalization when they don't total 100%, and a one-click reset.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/budget-50-30-20-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="50/30/20 Budget Calculator — Needs, Wants &amp; Savings Split | Fieldnote">
+<meta property="og:description" content="Split your take-home pay into needs, wants and savings with editable percentages. Free, offline and private.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/budget-50-30-20-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="50/30/20 Budget Calculator — Needs, Wants &amp; Savings Split | Fieldnote">
+<meta name="twitter:description" content="Split your take-home pay into needs, wants and savings with editable percentages.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"50/30/20 Budget Calculator","url":"https://xuan371m.github.io/fieldnote-store/tools/budget-50-30-20-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Fieldnote"},"description":"Free 50/30/20 budget calculator for monthly and annual take-home pay."}</script>
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.divider{height:1px;background:var(--line);margin:16px 0}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Split bar and sum indicator */
+.sum-pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin-top:10px;background:var(--teal-soft);color:var(--teal-dark);border:1px solid #BFE0DB}
+.sum-pill.warn{background:var(--warn-bg);color:#5C3805;border-color:#E8C48E}
+.sum-pill.error{background:var(--err-bg);color:#7F1D1D;border-color:#EDB5B5}
+.split-bar{display:flex;height:18px;border-radius:999px;overflow:hidden;background:#EFEAE1;border:1px solid var(--line);margin-top:14px}
+.split-bar span{display:block;height:100%;width:0;transition:width .15s ease}
+.split-bar .seg-needs{background:#0F766E}
+.split-bar .seg-wants{background:#7FB7AF}
+.split-bar .seg-savings{background:#0F3D3A}
+.split-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.split-legend span{display:inline-flex;align-items:center;gap:6px}
+.split-legend i{display:inline-block;width:10px;height:10px;border-radius:50%}
+.split-legend .lg-needs{background:#0F766E}
+.split-legend .lg-wants{background:#7FB7AF}
+.split-legend .lg-savings{background:#0F3D3A}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row.three{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>50/30/20 Budget Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · 50/30/20 rule · No sign-up</div>
+      <h1>50/30/20 Budget Calculator</h1>
+      <p class="lede">Split your take-home pay into needs, wants and savings. Start from the classic 50/30/20 mix, edit the percentages to fit your life, and see the monthly and annual dollar amounts for each category.</p>
+      <p class="hero-note">Works for any income and any percentage split. Everything runs in your browser.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your pay and split</h2>
+          <p class="panel-sub">Use take-home pay — what actually lands in your account after taxes and deductions.</p>
+
+          <div class="field">
+            <label for="income">Monthly take-home pay ($)</label>
+            <input id="income" type="number" inputmode="decimal" step="0.01" min="0" value="5000" placeholder="5000">
+            <span class="hint">Annual take-home pay is calculated as monthly × 12.</span>
+          </div>
+
+          <div class="form-subhead">Your split (%)</div>
+          <div class="input-row three">
+            <div class="field">
+              <label for="needs">Needs (%)</label>
+              <input id="needs" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="50" placeholder="50">
+            </div>
+            <div class="field">
+              <label for="wants">Wants (%)</label>
+              <input id="wants" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="30" placeholder="30">
+            </div>
+            <div class="field">
+              <label for="savings">Savings (%)</label>
+              <input id="savings" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="20" placeholder="20">
+            </div>
+          </div>
+          <div class="sum-pill" id="sum-indicator" aria-live="polite">Total: 100% — balanced</div>
+          <p class="hint" style="margin-top:8px">If the three percentages do not add up to 100%, the calculator warns you and normalizes them proportionally so the dollar amounts still add up to your full take-home pay.</p>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Update split</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset to 50/30/20</button>
+          </div>
+
+          <div class="form-subhead">What goes where?</div>
+          <ul class="hint" style="margin:0 0 0 18px;display:grid;gap:4px">
+            <li><strong>Needs (50%):</strong> housing, utilities, groceries, insurance, minimum debt payments, basic transport.</li>
+            <li><strong>Wants (30%):</strong> dining out, subscriptions, travel, hobbies, shopping beyond essentials.</li>
+            <li><strong>Savings (20%):</strong> emergency fund, retirement, investments and extra debt payments.</li>
+          </ul>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your monthly split</h2>
+          <p class="panel-sub" id="results-sub">Based on $5,000.00 monthly take-home pay ($60,000.00 a year).</p>
+          <div class="note warn" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat">
+              <div class="k">Needs</div>
+              <div class="v" id="out-needs-monthly">$0.00</div>
+              <div class="s" id="out-needs-sub">50% · $0.00/yr</div>
+            </div>
+            <div class="stat">
+              <div class="k">Wants</div>
+              <div class="v" id="out-wants-monthly">$0.00</div>
+              <div class="s" id="out-wants-sub">30% · $0.00/yr</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Savings</div>
+              <div class="v" id="out-savings-monthly">$0.00</div>
+              <div class="s" id="out-savings-sub">20% · $0.00/yr</div>
+            </div>
+            <div class="stat">
+              <div class="k">Take-home total</div>
+              <div class="v" id="out-total-monthly">$0.00</div>
+              <div class="s" id="out-total-sub">$0.00/yr</div>
+            </div>
+          </div>
+
+          <div class="split-bar" id="split-bar" role="img" aria-label="Budget split: Needs 50%, Wants 30%, Savings 20%">
+            <span class="seg-needs" id="bar-needs"></span>
+            <span class="seg-wants" id="bar-wants"></span>
+            <span class="seg-savings" id="bar-savings"></span>
+          </div>
+          <div class="split-legend" aria-hidden="true">
+            <span><i class="lg-needs"></i>Needs</span>
+            <span><i class="lg-wants"></i>Wants</span>
+            <span><i class="lg-savings"></i>Savings</span>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="split-table">
+              <caption class="visually-hidden">Budget split by category, monthly and annual</caption>
+              <thead>
+                <tr><th scope="col">Category</th><th scope="col" class="num">Entered %</th><th scope="col" class="num">Used %</th><th scope="col" class="num">Monthly</th><th scope="col" class="num">Annual</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Needs</td>
+                  <td class="num" id="tbl-needs-entered">50%</td>
+                  <td class="num" id="tbl-needs-norm">50%</td>
+                  <td class="num" id="tbl-needs-monthly">$0.00</td>
+                  <td class="num" id="tbl-needs-annual">$0.00</td>
+                </tr>
+                <tr>
+                  <td>Wants</td>
+                  <td class="num" id="tbl-wants-entered">30%</td>
+                  <td class="num" id="tbl-wants-norm">30%</td>
+                  <td class="num" id="tbl-wants-monthly">$0.00</td>
+                  <td class="num" id="tbl-wants-annual">$0.00</td>
+                </tr>
+                <tr>
+                  <td>Savings</td>
+                  <td class="num" id="tbl-savings-entered">20%</td>
+                  <td class="num" id="tbl-savings-norm">20%</td>
+                  <td class="num" id="tbl-savings-monthly">$0.00</td>
+                  <td class="num" id="tbl-savings-annual">$0.00</td>
+                </tr>
+                <tr class="total">
+                  <td>Total</td>
+                  <td class="num" id="tbl-total-entered">100%</td>
+                  <td class="num" id="tbl-total-norm">100%</td>
+                  <td class="num" id="tbl-total-monthly">$0.00</td>
+                  <td class="num" id="tbl-total-annual">$0.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint" style="margin-top:10px">“Entered %” is what you typed; “Used %” is what the dollar amounts are based on. They match whenever your percentages total 100%.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the 50/30/20 rule works</h2><span>Plain-language guide</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The basic idea</h3>
+          <p>Start with your monthly take-home pay — the amount deposited after taxes and payroll deductions. The classic split sends 50% to needs, 30% to wants and 20% to savings and extra debt payments. Multiply your monthly pay by each percentage to get the dollar target for that category, then multiply by 12 for the annual amount.</p>
+        </div>
+        <div class="card">
+          <h3>Needs vs wants vs savings</h3>
+          <ul>
+            <li><strong>Needs:</strong> rent or mortgage, utilities, groceries, insurance, minimum debt payments, essential transport and childcare.</li>
+            <li><strong>Wants:</strong> restaurants, streaming and subscriptions, travel, hobbies and non-essential shopping.</li>
+            <li><strong>Savings:</strong> emergency fund, retirement contributions, investments and any extra debt payments above the minimums.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>When percentages don't total 100%</h3>
+          <p>If your entered percentages add up to something other than 100%, the calculator shows a warning and normalizes them proportionally — dividing each by the total and multiplying by 100 — so the dollar amounts still add up to your full take-home pay. The table shows both the entered and used percentages so the adjustment is transparent. If the total is 0%, no split can be calculated.</p>
+        </div>
+        <div class="card">
+          <h3>Make it fit your life</h3>
+          <p>The 50/30/20 rule is a starting point, not a rule you have to follow exactly. High-cost cities often push needs above 50%, and aggressive savers may prefer 50/20/30 or 60/20/20. Enter your own percentages to see what each mix means in dollars, and pair it with a monthly budget to track actual spending.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn the split into a real monthly budget</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>Compare planned vs actual spending by category, see what is left each month, and follow a 96-month debt rollover schedule with Snowball or Avalanche — all in one Excel workbook.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>Freelance Tax Set-Aside Cheat Sheet</h3>
+          <p>If part of your income is freelance, tax money should come off the top before you split the rest. The free two-page cheat sheet gives you the set-aside formula, planning rates and quarterly due dates.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Get the free cheat sheet</a>
+            <a class="btn ghost small" href="../products/freelance-income-tax-tracker.html">Income &amp; Tax Tracker</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function fmt(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function round2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+  function trimNum(x) {
+    if (Math.abs(x - Math.round(x)) < 1e-9) return String(Math.round(x));
+    return String(Math.round(x * 100) / 100);
+  }
+  function pctText(x) { return trimNum(x) + "%"; }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var incomeEl = $("income"), needsEl = $("needs"), wantsEl = $("wants"), savingsEl = $("savings");
+  var msgEl = $("result-message"), sumEl = $("sum-indicator"), barEl = $("split-bar");
+  var keys = ["needs", "wants", "savings"];
+  var inputs = [needsEl, wantsEl, savingsEl];
+
+  function calculate() {
+    var incomeRaw = parseFloat(incomeEl.value);
+    var income = isFinite(incomeRaw) ? Math.max(0, incomeRaw) : 0;
+    var raw = inputs.map(function (el) { return parseFloat(el.value); });
+    var entered = raw.map(function (v) { return isFinite(v) ? Math.max(0, v) : 0; });
+    var hadNegative = raw.some(function (v) { return isFinite(v) && v < 0; });
+    var sum = entered[0] + entered[1] + entered[2];
+    var valid = Math.abs(sum - 100) < 0.005;
+    var normalized = false;
+    var factor = 1;
+    var messages = [];
+    var errorState = false;
+
+    if (isFinite(incomeRaw) && incomeRaw < 0) messages.push("Monthly take-home pay cannot be negative — using $0.");
+    if (hadNegative) messages.push("Percentages cannot be negative — negative entries are treated as 0%.");
+
+    if (sum <= 0) {
+      factor = 0;
+      errorState = true;
+      messages.push("Enter percentages above 0% to split your pay. Needs, wants and savings cannot all be zero.");
+    } else if (!valid) {
+      normalized = true;
+      factor = 100 / sum;
+      var diff = sum - 100;
+      var detail = diff > 0 ? trimNum(round2(diff)) + "% over 100%" : trimNum(round2(Math.abs(diff))) + "% unassigned";
+      messages.push("Your percentages add up to " + trimNum(round2(sum)) + "% (" + detail + "). They were normalized proportionally to 100% so the dollar amounts still add up to your full take-home pay — or adjust the percentages to total 100%.");
+    }
+    if (income <= 0) messages.push("Enter your monthly take-home pay to see dollar amounts.");
+
+    var used = entered.map(function (p) { return p * factor; });
+    var monthly = used.map(function (p) { return income * p / 100; });
+    var annual = monthly.map(function (x) { return x * 12; });
+
+    msgEl.textContent = "";
+    messages.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = messages.length === 0;
+    msgEl.className = "note " + (errorState ? "error" : "warn");
+
+    if (sum <= 0) {
+      sumEl.textContent = "Total: 0% — enter percentages";
+      sumEl.className = "sum-pill error";
+    } else if (valid) {
+      sumEl.textContent = "Total: 100% — balanced";
+      sumEl.className = "sum-pill";
+    } else {
+      sumEl.textContent = "Total: " + trimNum(round2(sum)) + "% — normalized to 100%";
+      sumEl.className = "sum-pill warn";
+    }
+
+    keys.forEach(function (key, i) {
+      $("out-" + key + "-monthly").textContent = fmt(monthly[i]);
+      $("out-" + key + "-sub").textContent = (normalized ? pctText(round2(used[i])) + " normalized (entered " + pctText(entered[i]) + ")" : pctText(entered[i])) + " · " + fmt(annual[i]) + "/yr";
+      $("tbl-" + key + "-entered").textContent = pctText(entered[i]);
+      $("tbl-" + key + "-norm").textContent = pctText(round2(used[i]));
+      $("tbl-" + key + "-monthly").textContent = fmt(monthly[i]);
+      $("tbl-" + key + "-annual").textContent = fmt(annual[i]);
+      $("bar-" + key).style.width = (sum > 0 ? Math.max(0, Math.min(100, used[i])) : 0) + "%";
+    });
+
+    $("out-total-monthly").textContent = fmt(income);
+    $("out-total-sub").textContent = fmt(income * 12) + "/yr";
+    $("tbl-total-entered").textContent = pctText(round2(sum));
+    $("tbl-total-norm").textContent = sum > 0 ? "100%" : "0%";
+    $("tbl-total-monthly").textContent = fmt(income);
+    $("tbl-total-annual").textContent = fmt(income * 12);
+
+    barEl.setAttribute("aria-label", sum > 0
+      ? "Budget split: Needs " + trimNum(round2(used[0])) + "%, Wants " + trimNum(round2(used[1])) + "%, Savings " + trimNum(round2(used[2])) + "%"
+      : "Budget split: no percentages entered");
+
+    $("results-sub").textContent = income > 0
+      ? "Based on " + fmt(income) + " monthly take-home pay (" + fmt(income * 12) + " a year)."
+      : "Enter your monthly take-home pay to see dollar amounts.";
+  }
+
+  [incomeEl, needsEl, wantsEl, savingsEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () {
+    needsEl.value = "50";
+    wantsEl.value = "30";
+    savingsEl.value = "20";
+    calculate();
+  });
+  calculate();
+})();
+</script>
+</body>
+</html>

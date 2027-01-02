@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twitch Stream Schedule &amp; Income Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A formula-driven Excel workbook for Twitch streamers: plan your weekly schedule, log streamed hours, subs, bits, tips and sponsors, and see monthly income and $/hour update automatically.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/twitch-stream-schedule-income-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Twitch Stream Schedule &amp; Income Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A formula-driven Excel workbook for Twitch streamers: plan your weekly schedule, log streamed hours, subs, bits, tips and sponsors, and see monthly income and $/hour update automatically.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/twitch-stream-schedule-income-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/twitch-stream-schedule-income-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Twitch Stream Schedule &amp; Income Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A formula-driven Excel workbook for Twitch streamers: plan your weekly schedule, log streamed hours, subs, bits, tips and sponsors, and see monthly income and $/hour update automatically.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Twitch Stream Schedule & Income Tracker","description":"A formula-driven Excel workbook for Twitch streamers: plan your weekly schedule, log streamed hours, subs, bits, tips and sponsors, and see monthly income and $/hour update automatically.","image":"https://xuan371m.github.io/fieldnote-store/covers/twitch-stream-schedule-income-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/twitch-stream-schedule-income-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/twitch-stream-schedule-income-tracker.html","price":"10.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Microsoft Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts."}},{"@type":"Question","name":"How are hours calculated if a stream runs past midnight?","acceptedAnswer":{"@type":"Answer","text":"The hours formula wraps the end time past midnight, so a 22:00–01:00 stream counts as 3.00 hours."}},{"@type":"Question","name":"Where does the income summary get its numbers?","acceptedAnswer":{"@type":"Answer","text":"Revenue comes from the Subs & donations sheet, grouped by Category (Subs, Bits, Donations, Sponsor, Other) and by month. Hours come from the Hours log sheet. Add a row in either sheet and the summary updates."}},{"@type":"Question","name":"How do I handle platform fees?","acceptedAnswer":{"@type":"Answer","text":"Enter the gross amount paid and your estimated fee percentage in the Subs & donations sheet; the net amount calculates automatically. The sample percentages are illustrative — check your own payout statements and platform terms."}},{"@type":"Question","name":"Can I delete the sample data?","acceptedAnswer":{"@type":"Answer","text":"Yes. The sample rows are labelled \"sample\" in the Notes column. Delete them and add your own; the formulas remain in place."}},{"@type":"Question","name":"Is this tax or financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning and bookkeeping aid. Check your own payout statements and talk to a qualified professional for tax questions."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Twitch Stream Schedule &amp; Income Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Twitch Stream Schedule &amp; Income Tracker</h1>
+        <p class="lede">A formula-driven Excel workbook for Twitch streamers: plan your weekly schedule, log streamed hours, subs, bits, tips and sponsors, and see monthly income and $/hour update automatically.</p>
+        <ul class="checks">
+          <li>5 connected sheets: Stream schedule, Hours log, Subs &amp; donations, Sponsor notes, Income summary</li>
+          <li>Weekly stream planner with planned hours and a target-hours gap</li>
+          <li>Hours log that handles streams crossing midnight</li>
+          <li>Revenue log for subs, bits, tips, sponsorships and other income with automatic net amounts</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$10<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="twitch-stream-schedule-income-tracker" disabled data-checkout-url="https://buy.stripe.com/eVq5kE1IZgzP39a9k43ZL3A">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/twitch-stream-schedule-income-tracker.png" alt="Twitch Stream Schedule &amp; Income Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Twitch streamers who want a simple offline tracker for schedules, hours, revenue and sponsor deals, and anyone comparing how much they earn per hour across months.</li>
+          <li>Also useful for creators on other live platforms who want a lightweight income log.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>5 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Stream schedule</h3>
+          <p>plan your recurring weekly slots with day, start and end time, game, stream title and status dropdowns (Planned / Confirmed / Live / Done / Cancelled). Planned hours calculate from start and end time, including streams that run past midnight, and a weekly target shows the gap.</p>
+        </div>
+        <div class="card">
+          <h3>Hours log</h3>
+          <p>log every stream with date, start and end time, game, average viewers, peak viewers and new followers. Hours streamed calculate automatically, and the summary totals hours, streams, average length, average viewers, peak viewers and followers.</p>
+        </div>
+        <div class="card">
+          <h3>Subs &amp; donations</h3>
+          <p>log subs, gifted subs, Prime subs, bits, tips, sponsor payouts and other income with category and source dropdowns. Enter the gross amount and the platform or payment fee %, and the net amount calculates for you.</p>
+        </div>
+        <div class="card">
+          <h3>Sponsor notes</h3>
+          <p>track sponsor conversations from Lead and Pitched through Negotiating, Signed, Delivered, Paid and Declined. Keep the deliverable, rate quoted, invoiced, paid, outstanding balance, due date and paid date in one place.</p>
+        </div>
+        <div class="card">
+          <h3>Income summary</h3>
+          <p>a 12-month table that pulls subs, bits, donations, sponsorships and other revenue from the revenue log by month, pulls hours from the hours log, and shows total revenue, net income after stream costs, and net income per hour. Enter your own monthly stream costs in the shaded column.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Streaming income is scattered across subscriptions, gifted subs, Prime subs, bits, tips and the occasional sponsor payout — and the hours that earned it are rarely counted. This workbook keeps the schedule, the hours and the money on five connected sheets, so you can see what a month of streaming actually paid per hour.</p>
+<h3>How it works</h3>
+<p>The monthly summary uses SUMIFS formulas over the date and category columns, so anything you add to <strong>Subs &amp; donations</strong> or <strong>Hours log</strong> appears in the right month automatically. Change the summary year in one cell and every month start date — and every formula that depends on it — updates.</p>
+<p>Sample data across January to June 2026 (fictional streamer, games and sponsors) is included so every total shows a real result on day one. Delete the sample rows and add your own; the formulas stay in place. All formula cells are live and contain no macros, add-ins or external links.</p>
+<h3>Good for</h3>
+<p>Twitch streamers who want a simple offline tracker for schedules, hours, revenue and sponsor deals, and anyone comparing how much they earn per hour across months. Also useful for creators on other live platforms who want a lightweight income log.</p>
+<p><strong>Note:</strong> this workbook is a planning and bookkeeping aid, not tax, legal or financial advice. Platform fee rates, payout rules, sponsor terms and tax rules vary by program and region — check your own payout statements and talk to a qualified professional before filing. The sample fee percentages and figures are illustrative only.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Microsoft Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts.</p>
+        </div>
+        <div class="qa">
+          <h3>How are hours calculated if a stream runs past midnight?</h3>
+          <p>The hours formula wraps the end time past midnight, so a 22:00–01:00 stream counts as 3.00 hours.</p>
+        </div>
+        <div class="qa">
+          <h3>Where does the income summary get its numbers?</h3>
+          <p>Revenue comes from the Subs &amp; donations sheet, grouped by Category (Subs, Bits, Donations, Sponsor, Other) and by month. Hours come from the Hours log sheet. Add a row in either sheet and the summary updates.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I handle platform fees?</h3>
+          <p>Enter the gross amount paid and your estimated fee percentage in the Subs &amp; donations sheet; the net amount calculates automatically. The sample percentages are illustrative — check your own payout statements and platform terms.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I delete the sample data?</h3>
+          <p>Yes. The sample rows are labelled &quot;sample&quot; in the Notes column. Delete them and add your own; the formulas remain in place.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this tax or financial advice?</h3>
+          <p>No. It is a planning and bookkeeping aid. Check your own payout statements and talk to a qualified professional for tax questions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

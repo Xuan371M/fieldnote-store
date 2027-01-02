@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compound Interest Calculator — Monthly Contributions &amp; Yearly Table | Fieldnote</title>
+<meta name="description" content="Free compound interest calculator: enter a principal, monthly contribution, annual rate, years and compounding frequency to see the final balance, total contributions, total interest and a year-by-year table. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/compound-interest-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Compound Interest Calculator — Monthly Contributions &amp; Yearly Table | Fieldnote">
+<meta property="og:description" content="Free compound interest calculator: enter a principal, monthly contribution, annual rate, years and compounding frequency to see the final balance, total contributions, total interest and a year-by-year table. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/compound-interest-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Compound Interest Calculator — Monthly Contributions &amp; Yearly Table | Fieldnote">
+<meta name="twitter:description" content="Free compound interest calculator: enter a principal, monthly contribution, annual rate, years and compounding frequency to see the final balance, total contributions, total interest and a year-by-year table. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .preset-btn{padding:7px 11px;font-size:13px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.preset-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Compound Interest Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Compound interest calculator · No sign-up</div>
+      <h1>Compound Interest Calculator</h1>
+      <p class="lede">See how a starting balance and a monthly contribution grow over time. Enter a principal, a monthly contribution, an annual interest rate, a number of years and how often interest compounds. You get the final balance, total contributions, total interest, the effective annual rate, a Rule of 72 estimate, a year-by-year table and a worked example.</p>
+      <p class="hero-note">Estimates only: a constant annual rate and steady monthly contributions are assumptions, not a forecast. Real savings, investments and loans vary in rate and timing. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your compound interest calculation</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Starting amount and contributions</div>
+          <div class="field">
+            <label for="principal">Starting principal ($)</label>
+            <input id="principal" type="number" inputmode="decimal" step="100" min="0" value="1000" placeholder="1000">
+            <span class="hint">The lump sum you start with. Enter 0 if you are starting from nothing.</span>
+          </div>
+          <div class="field">
+            <label for="contribution">Monthly contribution ($)</label>
+            <input id="contribution" type="number" inputmode="decimal" step="25" min="0" value="100" placeholder="100">
+            <span class="hint">Added at the end of each month. Enter 0 for a lump sum with no contributions.</span>
+          </div>
+
+          <div class="form-subhead">Rate and time</div>
+          <div class="field">
+            <label for="rate">Annual interest rate (%)</label>
+            <input id="rate" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="6" placeholder="6">
+            <span class="hint">The nominal annual rate, from 0% to 100%. Interest is credited at the compounding frequency you choose.</span>
+          </div>
+          <div class="preset-row" role="group" aria-label="Example annual rates" style="margin-top:-4px">
+            <button type="button" class="preset-btn" data-rate="3" aria-pressed="false">3%</button>
+            <button type="button" class="preset-btn" data-rate="5" aria-pressed="false">5%</button>
+            <button type="button" class="preset-btn" data-rate="6" aria-pressed="true">6%</button>
+            <button type="button" class="preset-btn" data-rate="8" aria-pressed="false">8%</button>
+          </div>
+          <div class="field" style="margin-top:14px">
+            <label for="years">Years</label>
+            <input id="years" type="number" inputmode="numeric" step="1" min="0" max="80" value="10" placeholder="10">
+            <span class="hint">Whole number of years, from 0 to 80.</span>
+          </div>
+
+          <div class="form-subhead">Compounding</div>
+          <div class="field">
+            <label for="frequency">Compounding frequency</label>
+            <select id="frequency">
+              <option value="1">Annually (once a year)</option>
+              <option value="2">Semiannually (twice a year)</option>
+              <option value="4">Quarterly (four times a year)</option>
+              <option value="12" selected>Monthly (twelve times a year)</option>
+              <option value="365">Daily (365 times a year)</option>
+            </select>
+            <span class="hint">More frequent compounding produces a slightly higher effective annual rate for the same nominal rate.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your result</h2>
+          <p class="panel-sub" id="results-sub">For $1,000.00 starting principal plus $100.00 a month over 10 years at 6% compounded monthly.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Final balance</div>
+              <div class="v" id="out-final">—</div>
+              <div class="s" id="out-final-sub">principal plus contributions plus interest</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total contributions</div>
+              <div class="v" id="out-contrib">—</div>
+              <div class="s" id="out-contrib-sub">starting principal plus all monthly contributions</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total interest earned</div>
+              <div class="v" id="out-interest">—</div>
+              <div class="s" id="out-interest-sub">final balance minus total contributions</div>
+            </div>
+            <div class="stat">
+              <div class="k">Effective annual rate</div>
+              <div class="v" id="out-ear">—</div>
+              <div class="s" id="out-ear-sub">the yearly growth rate after compounding</div>
+            </div>
+          </div>
+
+          <div class="note" id="meaning-note" hidden></div>
+          <div class="note" id="rule72-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Compound interest calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Starting principal</td><td class="num" id="bd-principal">—</td></tr>
+                <tr><td>Monthly contribution</td><td class="num" id="bd-contribution">—</td></tr>
+                <tr><td>Annual interest rate (nominal)</td><td class="num" id="bd-rate">—</td></tr>
+                <tr><td>Years</td><td class="num" id="bd-years">—</td></tr>
+                <tr><td>Compounding frequency</td><td class="num" id="bd-frequency">—</td></tr>
+                <tr><td>Effective monthly rate</td><td class="num" id="bd-monthly-rate">—</td></tr>
+                <tr><td>Effective annual rate</td><td class="num" id="bd-ear">—</td></tr>
+                <tr class="total"><td>Final balance</td><td class="num" id="bd-final">—</td></tr>
+                <tr><td>Total contributions</td><td class="num" id="bd-contrib">—</td></tr>
+                <tr class="total"><td>Total interest earned</td><td class="num" id="bd-interest">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-family:Georgia,'Times New Roman',serif;font-size:18px;margin:20px 0 2px">Year-by-year table</h3>
+          <p class="hint" id="table-hint">Contributions, interest and balance at the end of each year.</p>
+          <div class="table-scroll">
+            <table class="data" id="year-table">
+              <caption class="visually-hidden">Year-by-year compound interest table</caption>
+              <thead>
+                <tr><th scope="col">Year</th><th scope="col" class="num">Contributions this year</th><th scope="col" class="num">Interest this year</th><th scope="col" class="num">Total contributions</th><th scope="col" class="num">Total interest</th><th scope="col" class="num">Balance at year end</th></tr>
+              </thead>
+              <tbody id="year-body">
+                <tr><td colspan="6">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="worked-note" hidden></div>
+          <p class="hint" style="margin-top:10px">This calculator is an estimate for planning, not financial, investment, tax or lending advice. It assumes one constant nominal annual rate compounded at the frequency you choose, with contributions made at the end of each month and no withdrawals, fees or taxes. Check the actual terms of any account or loan before making decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How compound interest works</h2><span>Transparent formulas and assumptions</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The compound interest formula</h3>
+          <p>For a starting principal with no contributions, compound interest is:</p>
+          <p><strong>Final balance = P × (1 + r ÷ n)<sup>n × t</sup></strong></p>
+          <p>where P is the principal, r is the nominal annual rate as a decimal, n is the number of compounding periods per year and t is the number of years. Each period, interest is added to the balance, so later interest is earned on earlier interest.</p>
+        </div>
+        <div class="card">
+          <h3>Adding monthly contributions</h3>
+          <p>Contributions are added at the end of each month, so they earn interest in the months that follow. First convert the nominal rate and compounding frequency into an equivalent monthly rate:</p>
+          <p><strong>i = (1 + r ÷ n)<sup>n ÷ 12</sup> − 1</strong></p>
+          <p>Then the future value of the monthly contributions is an ordinary annuity:</p>
+          <p><strong>Contributions FV = C × ((1 + i)<sup>m</sup> − 1) ÷ i</strong>, where m = 12 × t months. If i = 0, the contributions simply add up to C × m.</p>
+        </div>
+        <div class="card">
+          <h3>Final balance and interest</h3>
+          <p><strong>Final balance = P × (1 + i)<sup>m</sup> + Contributions FV</strong></p>
+          <p><strong>Total contributions = P + C × m</strong></p>
+          <p><strong>Total interest = Final balance − Total contributions</strong></p>
+          <p>The effective annual rate is <strong>(1 + r ÷ n)<sup>n</sup> − 1</strong>, which shows the actual yearly growth rate after compounding. It is slightly higher than the nominal rate whenever n is greater than 1.</p>
+        </div>
+        <div class="card">
+          <h3>The Rule of 72</h3>
+          <p>The Rule of 72 is a quick way to estimate how long money takes to double: divide 72 by the annual interest rate. At 6% a year, 72 ÷ 6 = about 12 years. At 8%, about 9 years. The rule is an approximation — it is closest for rates between roughly 5% and 10% — and you can compare it with the exact doubling time using the effective annual rate on the result panel.</p>
+          <p>The calculator shows both numbers for the inputs you enter, so you can see how close the shortcut is.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>One constant nominal annual rate for the whole period, from 0% to 100%.</li>
+            <li>Compounding occurs annually, semiannually, quarterly, monthly or daily (365 periods).</li>
+            <li>Monthly contributions are made at the end of each month, with no missed months.</li>
+            <li>No withdrawals, fees, taxes or inflation are included; amounts are in US dollars.</li>
+            <li>Years must be a whole number from 0 to 80; results are rounded to cents for display.</li>
+            <li>Real accounts and loans change rates and terms — use this as a planning estimate.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — monthly contributions</h3>
+          <p>$1,000 starting principal plus $100 a month at 6% compounded monthly for 10 years:</p>
+          <ul>
+            <li>Monthly rate = 6% ÷ 12 = 0.5% = 0.005; months = 120</li>
+            <li>Growth factor = 1.005<sup>120</sup> = <strong>1.819397</strong></li>
+            <li>Principal grows to 1,000 × 1.819397 = <strong>$1,819.40</strong></li>
+            <li>Contributions grow to 100 × (1.819397 − 1) ÷ 0.005 = <strong>$16,387.93</strong></li>
+            <li>Final balance = <strong>$18,207.33</strong>; total contributions = $13,000.00; total interest = <strong>$5,207.33</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — quarterly compounding</h3>
+          <p>$5,000 starting principal, no monthly contributions, at 4% compounded quarterly for 5 years:</p>
+          <ul>
+            <li>Quarterly rate = 4% ÷ 4 = 1% = 0.01; quarters = 20</li>
+            <li>Growth factor = 1.01<sup>20</sup> = <strong>1.220190</strong></li>
+            <li>Final balance = 5,000 × 1.220190 = <strong>$6,100.95</strong></li>
+            <li>Total contributions = $5,000.00; total interest = <strong>$1,100.95</strong></li>
+            <li>Effective annual rate = 1.01<sup>4</sup> − 1 = <strong>4.06%</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Put the number to work in your budget</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>A formula-driven monthly budget planner and debt payoff calculator in one Excel workbook — plan every category, track actual spending, and see your debt-free date with a Snowball or Avalanche payoff plan.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote free tools</div>
+          <h3>More money calculators</h3>
+          <p>Estimate a debt payoff plan, split a monthly budget by the 50/30/20 rule, or see what inflation does to savings with the other free Fieldnote calculators.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/debt-payoff-calculator.html">Debt Payoff Calculator</a>
+            <a class="btn ghost small" href="../tools/budget-50-30-20-calculator.html">50/30/20 Budget Calculator</a>
+            <a class="btn ghost small" href="../tools/inflation-calculator.html">Inflation Calculator</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var MAX_PRINCIPAL = 1000000000000;
+  var MAX_CONTRIBUTION = 1000000000;
+  var MAX_RATE = 100;
+  var MAX_YEARS = 80;
+  var FREQ_NAMES = {
+    "1": 1, "annually": 1, "annual": 1, "yearly": 1,
+    "2": 2, "semiannually": 2, "semi-annually": 2, "semiannual": 2,
+    "4": 4, "quarterly": 4, "quarter": 4,
+    "12": 12, "monthly": 12, "month": 12,
+    "365": 365, "daily": 365, "day": 365
+  };
+
+  function emptyResult() {
+    return {
+      ok: false,
+      errors: errors,
+      principal: null,
+      monthlyContribution: null,
+      annualRate: null,
+      years: null,
+      frequency: null,
+      periodsPerYear: null,
+      monthlyRate: null,
+      effectiveAnnualRatePct: null,
+      finalBalance: null,
+      totalContributions: null,
+      totalInterest: null,
+      ruleOf72Years: null,
+      exactDoubleYears: null,
+      yearly: []
+    };
+  }
+
+  function parseNumber(raw, emptyMessage, noun, allowNegative) {
+    if (raw === null || raw === undefined) {
+      errors.push(emptyMessage);
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push(emptyMessage);
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(noun + " must be a number.");
+      return null;
+    }
+    if (!allowNegative && value < 0) {
+      errors.push(noun + " cannot be negative.");
+      return null;
+    }
+    return value;
+  }
+
+  var principal = parseNumber(inputs.principal, "Enter a starting principal.", "Starting principal", false);
+  if (principal !== null && principal > MAX_PRINCIPAL) {
+    errors.push("Starting principal must be " + MAX_PRINCIPAL.toLocaleString("en-US") + " or less.");
+  }
+
+  var contribution = parseNumber(inputs.monthlyContribution, "Enter a monthly contribution (enter 0 if none).", "Monthly contribution", false);
+  if (contribution !== null && contribution > MAX_CONTRIBUTION) {
+    errors.push("Monthly contribution must be " + MAX_CONTRIBUTION.toLocaleString("en-US") + " or less.");
+  }
+
+  var rate = parseNumber(inputs.annualRate, "Enter an annual interest rate.", "Annual interest rate", false);
+  if (rate !== null && rate > MAX_RATE) {
+    errors.push("Annual interest rate must be between 0% and " + MAX_RATE + "%.");
+  }
+
+  var years = parseNumber(inputs.years, "Enter the number of years.", "Years", false);
+  if (years !== null && (Math.floor(years) !== years || years > MAX_YEARS)) {
+    errors.push("Years must be a whole number between 0 and " + MAX_YEARS + ".");
+  }
+
+  var freqKey = inputs.frequency === null || inputs.frequency === undefined ? "" : String(inputs.frequency).trim().toLowerCase();
+  var periods = FREQ_NAMES[freqKey];
+  if (!periods) {
+    errors.push("Choose a compounding frequency: annually, semiannually, quarterly, monthly or daily.");
+  }
+
+  if (errors.length) return emptyResult();
+
+  var rateDecimal = rate / 100;
+  var periodicRate = rateDecimal / periods;
+  var monthlyRate = Math.pow(1 + periodicRate, periods / 12) - 1;
+  var effectiveAnnualRate = Math.pow(1 + periodicRate, periods) - 1;
+  if (!isFinite(monthlyRate) || !isFinite(effectiveAnnualRate)) {
+    errors.push("These inputs produce a value outside the supported range. Try a lower rate or a different compounding frequency.");
+    return emptyResult();
+  }
+
+  var months = years * 12;
+  var growthFactor = Math.pow(1 + monthlyRate, months);
+  if (!isFinite(growthFactor)) {
+    errors.push("These inputs produce a value outside the supported range. Try a smaller principal, a lower rate or fewer years.");
+    return emptyResult();
+  }
+  var principalFV = principal * growthFactor;
+  var contributionsFV = monthlyRate === 0 ? contribution * months : contribution * ((growthFactor - 1) / monthlyRate);
+  var finalBalance = principalFV + contributionsFV;
+  var totalContributions = principal + contribution * months;
+  var totalInterest = finalBalance - totalContributions;
+  if (!isFinite(finalBalance) || !isFinite(contributionsFV) || !isFinite(totalContributions) || !isFinite(totalInterest)) {
+    errors.push("These inputs produce a value outside the supported range. Try a smaller principal, contribution, rate or fewer years.");
+    return emptyResult();
+  }
+
+  var yearly = [{
+    year: 0,
+    contributionsThisYear: 0,
+    interestThisYear: 0,
+    totalContributions: principal,
+    totalInterest: 0,
+    balance: principal
+  }];
+  var factor12 = Math.pow(1 + monthlyRate, 12);
+  var yearContribution = contribution * 12;
+  var balance = principal;
+  var cumulativeContributions = principal;
+  for (var k = 1; k <= years; k++) {
+    var previousBalance = balance;
+    var yearContribFV = monthlyRate === 0 ? yearContribution : contribution * ((factor12 - 1) / monthlyRate);
+    balance = previousBalance * factor12 + yearContribFV;
+    cumulativeContributions = principal + yearContribution * k;
+    var row = {
+      year: k,
+      contributionsThisYear: yearContribution,
+      interestThisYear: balance - previousBalance - yearContribution,
+      totalContributions: cumulativeContributions,
+      totalInterest: balance - cumulativeContributions,
+      balance: balance
+    };
+    if (!isFinite(balance) || !isFinite(row.interestThisYear) || !isFinite(row.totalInterest)) {
+      errors.push("These inputs produce a value outside the supported range. Try a smaller principal, contribution, rate or fewer years.");
+      return emptyResult();
+    }
+    yearly.push(row);
+  }
+
+  var frequencyLabel = periods === 1 ? "annually" : periods === 2 ? "semiannually" : periods === 4 ? "quarterly" : periods === 12 ? "monthly" : "daily";
+  var ruleOf72Years = rate > 0 ? 72 / rate : null;
+  var exactDoubleYears = rate > 0 && effectiveAnnualRate > 0 ? Math.log(2) / Math.log(1 + effectiveAnnualRate) : null;
+
+  return {
+    ok: true,
+    errors: [],
+    principal: principal,
+    monthlyContribution: contribution,
+    annualRate: rate,
+    years: years,
+    frequency: frequencyLabel,
+    periodsPerYear: periods,
+    monthlyRate: monthlyRate,
+    effectiveAnnualRatePct: effectiveAnnualRate * 100,
+    finalBalance: finalBalance,
+    totalContributions: totalContributions,
+    totalInterest: totalInterest,
+    ruleOf72Years: ruleOf72Years,
+    exactDoubleYears: exactDoubleYears,
+    yearly: yearly
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function fmtMoney(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var sign = x < 0 ? "−" : "";
+    return sign + "$" + Math.abs(Number(x)).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtSignedMoney(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var sign = x < 0 ? "−" : (x > 0 ? "+" : "");
+    return sign + "$" + Math.abs(Number(x)).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtPct(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var sign = x < 0 ? "−" : (x > 0 ? "+" : "");
+    return sign + Math.abs(Number(x)).toFixed(2) + "%";
+  }
+  function fmtPlainPct(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return (Math.round(Number(x) * 100) / 100).toString() + "%";
+  }
+  function fmtRatePct(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toFixed(4) + "%";
+  }
+  function fmtYears(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return (Math.round(Number(x) * 10) / 10).toString() + " years";
+  }
+  function fmtFactor(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toFixed(6);
+  }
+
+  var principalEl = $("principal"), contributionEl = $("contribution"), rateEl = $("rate"), yearsEl = $("years"), frequencyEl = $("frequency");
+  var ratePresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-rate]"));
+  var msgEl = $("result-message"), meaningNote = $("meaning-note"), rule72Note = $("rule72-note"), workedNote = $("worked-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function setPressed(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+  function setBlankResults() {
+    ["out-final", "out-contrib", "out-interest", "out-ear", "bd-principal", "bd-contribution", "bd-rate", "bd-years", "bd-frequency", "bd-monthly-rate", "bd-ear", "bd-final", "bd-contrib", "bd-interest"].forEach(function (id) {
+      $(id).textContent = "—";
+    });
+    $("out-final-sub").textContent = "principal plus contributions plus interest";
+    $("out-contrib-sub").textContent = "starting principal plus all monthly contributions";
+    $("out-interest-sub").textContent = "final balance minus total contributions";
+    $("out-ear-sub").textContent = "the yearly growth rate after compounding";
+    $("year-body").innerHTML = '<tr><td colspan="6">—</td></tr>';
+    meaningNote.hidden = true;
+    rule72Note.hidden = true;
+    workedNote.hidden = true;
+  }
+
+  function calculate() {
+    var inputs = {
+      principal: principalEl.value,
+      monthlyContribution: contributionEl.value,
+      annualRate: rateEl.value,
+      years: yearsEl.value,
+      frequency: frequencyEl.value
+    };
+
+    var rateVal = parseFloat(rateEl.value);
+    setPressed(ratePresets, "data-rate", isFinite(rateVal) ? rateVal : -999);
+
+    var result = calcTool(inputs);
+    lastResult = result;
+
+    if (!result.ok) {
+      showErrors(result.errors);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your result.";
+      return;
+    }
+    showErrors([]);
+
+    var r = result;
+    var yearWord = r.years === 1 ? "year" : "years";
+    var months = r.years * 12;
+
+    $("out-final").textContent = fmtMoney(r.finalBalance);
+    $("out-final-sub").textContent = "after " + r.years + " " + yearWord + " at " + fmtPlainPct(r.annualRate) + " compounded " + r.frequency;
+    $("out-contrib").textContent = fmtMoney(r.totalContributions);
+    $("out-contrib-sub").textContent = fmtMoney(r.principal) + " principal + " + fmtMoney(r.monthlyContribution) + " × " + months + " months";
+    $("out-interest").textContent = fmtMoney(r.totalInterest);
+    $("out-interest-sub").textContent = r.finalBalance > 0 ? fmtPlainPct((r.totalInterest / r.finalBalance) * 100) + " of the final balance" : "no interest earned";
+    $("out-ear").textContent = fmtPlainPct(r.effectiveAnnualRatePct);
+    $("out-ear-sub").textContent = "nominal " + fmtPlainPct(r.annualRate) + " compounded " + r.frequency;
+
+    $("results-sub").textContent = "For " + fmtMoney(r.principal) + " starting principal plus " + fmtMoney(r.monthlyContribution) + " a month over " + r.years + " " + yearWord + " at " + fmtPlainPct(r.annualRate) + " compounded " + r.frequency + ".";
+
+    $("bd-principal").textContent = fmtMoney(r.principal);
+    $("bd-contribution").textContent = fmtMoney(r.monthlyContribution);
+    $("bd-rate").textContent = fmtPlainPct(r.annualRate);
+    $("bd-years").textContent = String(r.years);
+    $("bd-frequency").textContent = r.frequency.charAt(0).toUpperCase() + r.frequency.slice(1) + " (" + r.periodsPerYear + "× per year)";
+    $("bd-monthly-rate").textContent = fmtRatePct(r.monthlyRate * 100);
+    $("bd-ear").textContent = fmtRatePct(r.effectiveAnnualRatePct);
+    $("bd-final").textContent = fmtMoney(r.finalBalance);
+    $("bd-contrib").textContent = fmtMoney(r.totalContributions);
+    $("bd-interest").textContent = fmtMoney(r.totalInterest);
+
+    var meaning = [];
+    meaning.push("You put in " + fmtMoney(r.totalContributions) + " in total — " + fmtMoney(r.principal) + " to start plus " + fmtMoney(r.monthlyContribution) + " a month for " + months + " months. Interest adds " + fmtMoney(r.totalInterest) + ", bringing the balance to " + fmtMoney(r.finalBalance) + " after " + r.years + " " + yearWord + ".");
+    if (r.totalContributions > 0) {
+      meaning.push("Every $1 you contribute grows to about $" + (r.finalBalance / r.totalContributions).toFixed(2) + " in this projection. The effective annual rate is " + fmtPlainPct(r.effectiveAnnualRatePct) + ", compared with the nominal " + fmtPlainPct(r.annualRate) + " rate.");
+    } else {
+      meaning.push("With no principal and no monthly contribution there is nothing to grow — add an amount or a monthly contribution to see interest accumulate.");
+    }
+    meaningNote.textContent = "";
+    meaning.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      meaningNote.appendChild(p);
+    });
+    meaningNote.hidden = false;
+
+    rule72Note.textContent = "";
+    var rp = document.createElement("p");
+    var rstrong = document.createElement("strong");
+    rstrong.textContent = "Rule of 72: ";
+    rp.appendChild(rstrong);
+    if (r.ruleOf72Years !== null) {
+      rp.appendChild(document.createTextNode("at " + fmtPlainPct(r.annualRate) + " a year, 72 ÷ " + fmtPlainPct(r.annualRate) + " ≈ " + fmtYears(r.ruleOf72Years) + " for money to double. Using the exact effective annual rate (" + fmtPlainPct(r.effectiveAnnualRatePct) + "), the doubling time is about " + fmtYears(r.exactDoubleYears) + "."));
+    } else {
+      rp.appendChild(document.createTextNode("at 0% a year the balance does not double from interest alone — enter a rate above 0% to see the 72 ÷ rate estimate."));
+    }
+    rule72Note.appendChild(rp);
+    rule72Note.hidden = false;
+
+    var yearBody = $("year-body");
+    yearBody.innerHTML = "";
+    r.yearly.forEach(function (row) {
+      var tr = document.createElement("tr");
+      if (row.year === r.years && r.years > 0) tr.className = "total";
+      var cells = [
+        [row.year === 0 ? "Start" : "Year " + row.year, false],
+        [fmtMoney(row.contributionsThisYear), true],
+        [fmtMoney(row.interestThisYear), true],
+        [fmtMoney(row.totalContributions), true],
+        [fmtMoney(row.totalInterest), true],
+        [fmtMoney(row.balance), true]
+      ];
+      cells.forEach(function (cell) {
+        var td = document.createElement("td");
+        td.textContent = cell[0];
+        if (cell[1]) td.className = "num";
+        tr.appendChild(td);
+      });
+      yearBody.appendChild(tr);
+    });
+    $("table-hint").textContent = "Year 0 is the starting balance; each later row shows the contributions, interest and balance at the end of that year.";
+
+    var worked = [];
+    if (r.years > 0) {
+      worked.push("Monthly rate i = (1 + " + fmtPlainPct(r.annualRate) + " ÷ " + r.periodsPerYear + ")^(" + r.periodsPerYear + " ÷ 12) − 1 = " + fmtRatePct(r.monthlyRate * 100) + ".");
+      worked.push("Growth factor over " + months + " months = (1 + i)^" + months + " = " + fmtFactor(Math.pow(1 + r.monthlyRate, months)) + ".");
+      worked.push("Principal grows to " + fmtMoney(r.principal) + " × " + fmtFactor(Math.pow(1 + r.monthlyRate, months)) + " = " + fmtMoney(r.principal * Math.pow(1 + r.monthlyRate, months)) + "; contributions grow to " + fmtMoney(r.finalBalance - r.principal * Math.pow(1 + r.monthlyRate, months)) + ".");
+      worked.push("Final balance = " + fmtMoney(r.finalBalance) + "; total contributions = " + fmtMoney(r.totalContributions) + "; total interest = " + fmtMoney(r.totalInterest) + ".");
+    } else {
+      worked.push("With 0 years there are no months for interest or contributions to accumulate, so the final balance equals the starting principal of " + fmtMoney(r.principal) + ".");
+    }
+    workedNote.textContent = "";
+    var wp = document.createElement("p");
+    var ws = document.createElement("strong");
+    ws.textContent = "Worked calculation: ";
+    wp.appendChild(ws);
+    wp.appendChild(document.createTextNode(worked.join(" ")));
+    workedNote.appendChild(wp);
+    workedNote.hidden = false;
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Compound Interest Calculator — enter a valid principal, monthly contribution, rate, years and compounding frequency to calculate.";
+    } else {
+      var r = lastResult;
+      text = [
+        "Compound Interest Calculator",
+        "Principal: " + fmtMoney(r.principal) + " · Monthly contribution: " + fmtMoney(r.monthlyContribution) + " · Annual rate: " + fmtPlainPct(r.annualRate) + " · Years: " + r.years + " · Compounding: " + r.frequency,
+        "Final balance: " + fmtMoney(r.finalBalance),
+        "Total contributions: " + fmtMoney(r.totalContributions),
+        "Total interest earned: " + fmtMoney(r.totalInterest),
+        "Effective annual rate: " + fmtPlainPct(r.effectiveAnnualRatePct)
+      ].join("\n");
+    }
+    function done(ok) {
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  ratePresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      rateEl.value = btn.getAttribute("data-rate");
+      calculate();
+    });
+  });
+  [principalEl, contributionEl, rateEl, yearsEl, frequencyEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    principalEl.value = "1000";
+    contributionEl.value = "100";
+    rateEl.value = "6";
+    yearsEl.value = "10";
+    frequencyEl.value = "12";
+    copyNote.hidden = true;
+    calculate();
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,828 @@
+{
+  "page": "store/site/reviews/calendly-vs-cal-com.html",
+  "primary_keyword": "calendly vs cal com",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, plan features, limits, trial terms, security claims and self-hosting details were checked against the official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans and features change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Calendly's or Cal.com's official pricing, feature, security, enterprise, documentation or repository pages are included; each claim records the source URL, the value used on the page, exact quoted wording or values from the source and the checked date. Calendly prices are US-dollar figures from calendly.com/pricing: the page defaults to 'Billed yearly' and its embedded plan data pairs a monthly and an annual price; both are recorded. Cal.com prices are the yearly figures displayed on cal.com/pricing ('Yearly $12 per user/month Save 25%' and 'Yearly $28 per user/month Save 25%') with monthly equivalents from the page's embedded plan data and the '*Annual pricing' footnote. Feature availability is taken from the comparison tables on each pricing page. Self-hosting details come from the cal.com docs self-hosting pages and the github.com/calcom/cal.diy README and LICENSE. Vendor-reported certifications and security controls are attributed to the provider's page rather than treated as an independent audit. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, user surveys, star ratings or testimonials.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:calendly:pricing}}",
+      "program": "Calendly",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:calendly:signup}}",
+      "program": "Calendly",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:cal-com:pricing}}",
+      "program": "Cal.com",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:cal-com:signup}}",
+      "program": "Cal.com",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cal-free-plan",
+      "provider": "Calendly",
+      "claim": "Free plan features and price",
+      "value": "Free, always free: 1 event type, 1 calendar connection, one-on-one scheduling, customizable booking page, browser extension",
+      "quote": "Free Always free Get started Includes: Scheduling One event type One calendar connection One-on-one scheduling Customizable booking page Browser extension",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-billing-toggle",
+      "provider": "Calendly",
+      "claim": "Billing toggle on the pricing page",
+      "value": "Page defaults to Billed yearly and shows Save up to 20%; a Billed monthly toggle is also offered",
+      "quote": "Billed yearly Billed monthly Billed yearly Save up to 20%",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-standard-price",
+      "provider": "Calendly",
+      "claim": "Standard plan price",
+      "value": "$10 per seat per month billed yearly; $12 per seat per month billed monthly; Save 17%",
+      "quote": "Standard Add Notetaker $10 /seat/mo ... Save 17% (embedded plan data: USD monthly $12, annual $10, annualSavingsPercentage 17)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-standard-features",
+      "provider": "Calendly",
+      "claim": "Standard plan features",
+      "value": "Everything in Free plus unlimited event types, connect multiple calendars, automations and reminders, HubSpot and Mailchimp, Stripe and PayPal payments; Notetaker not included",
+      "quote": "Everything in Free, and: Scheduling Unlimited event types Connect multiple calendars Automations & reminders Connect Hubspot, Mailchimp Payments Connect Stripe, PayPal Notetaker Not included",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-seat-note",
+      "provider": "Calendly",
+      "claim": "Seat requirement",
+      "value": "Seats are required for users to connect calendars and host Calendly meetings; meeting invitees do not require a seat",
+      "quote": "Seats are required for users to connect calendars and host Calendly meetings - meeting invitees do not require a seat.",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-teams-price",
+      "provider": "Calendly",
+      "claim": "Teams plan price",
+      "value": "$16 per seat per month billed yearly; $20 per seat per month billed monthly; Save 20%",
+      "quote": "Teams Add Notetaker $16 /seat/mo ... Save 20% (embedded plan data: USD monthly $20, annual $16, annualSavingsPercentage 20)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-teams-features",
+      "provider": "Calendly",
+      "claim": "Teams plan features",
+      "value": "Everything in Standard plus round-robin and team scheduling, qualify/route/schedule leads, centrally managed event types, Marketo and Pardot, send meetings to Salesforce, optional SSO security add-on, advanced admin controls",
+      "quote": "Everything in Standard, and: Scheduling Round-robin & team scheduling Qualify, route, & schedule leads Centrally managed event types Connect Marketo, Pardot Send meetings to Salesforce SSO security add-on (optional) Notetaker Not included Advanced admin controls",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-enterprise-price",
+      "provider": "Calendly",
+      "claim": "Enterprise plan price and minimum",
+      "value": "Starts at $15k/yr, starts at 50 seats, available in USD only",
+      "quote": "Enterprise Starts at $15k /yr Starts at 50 seats. ... Available in USD only.",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-enterprise-features",
+      "provider": "Calendly",
+      "claim": "Enterprise plan features",
+      "value": "Teams features plus Route with Salesforce lookup, Microsoft Dynamics, SSO & SAML, domain control, audit log compliance, data deletion API, onboarding and implementation, dedicated account support",
+      "quote": "Teams plan scheduling features, and: Scheduling Route with Salesforce lookup Connect Microsoft Dynamics Enable SSO & SAML Domain control Audit log compliance Data deletion API Onboarding & implementation Dedicated account support",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-notetaker-addon",
+      "provider": "Calendly",
+      "claim": "Notetaker availability",
+      "value": "Notetaker is sold as an add-on to Standard or Teams plans and is listed as not included on Standard and Teams; Notetaker is only available in English",
+      "quote": "Add Notetaker to Standard or Teams plans ... Notetaker Not included ... Notetaker is only available in English at this time.",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-standard-plus-price",
+      "provider": "Calendly",
+      "claim": "Standard Plus (Standard with Notetaker) price",
+      "value": "$24 per seat per month billed yearly; $32 per seat per month billed monthly; Save 25%",
+      "quote": "Everything in Standard Plus, and: ... prices USD monthly $32, annual $24, annualSavingsPercentage 25 ... Save 25%",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-calendar-connections",
+      "provider": "Calendly",
+      "claim": "Calendar connections by plan",
+      "value": "1 calendar connection on Free; 6 on Standard, Teams and Enterprise",
+      "quote": "Connect calendars Sync your calendars so Calendly can check for conflicts before someone books time. 1 6 6 6",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-one-on-one",
+      "provider": "Calendly",
+      "claim": "One-on-one meetings",
+      "value": "Unlimited one-on-one meetings on all four plans",
+      "quote": "One-on-one meetings Schedule unlimited one-on-one meetings with people based on your availability. Unlimited Unlimited Unlimited Unlimited",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-multiperson",
+      "provider": "Calendly",
+      "claim": "Multi-person meeting types",
+      "value": "Not included on Free; unlimited on Standard, Teams and Enterprise",
+      "quote": "Multi-person meeting types Create booking pages for group, collective, or other shared meeting formats. – Unlimited Unlimited Unlimited",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-round-robin",
+      "provider": "Calendly",
+      "claim": "Round-robin meeting distribution",
+      "value": "Not included on Free or Standard; unlimited on Teams and Enterprise",
+      "quote": "Round-robin meeting distribution Automatically distribute meetings across teammates based on your routing setup. – – Unlimited Unlimited",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-book-on-behalf",
+      "provider": "Calendly",
+      "claim": "Booking meetings on behalf of others",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Book meetings on behalf of others Schedule meetings for teammates without needing them to send their availability manually. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-reminders",
+      "provider": "Calendly",
+      "claim": "Automated meeting reminders",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Automate meeting reminders Send reminders automatically before meetings to cut down on no-shows. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-outreach",
+      "provider": "Calendly",
+      "claim": "Automated scheduling outreach",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Automate scheduling outreach Use automated outreach to prompt people to book time with you. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-cancel-policy",
+      "provider": "Calendly",
+      "claim": "Meeting cancellation policy",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Add a meeting cancellation policy Set expectations around when invitees can cancel or reschedule. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-routing-forms-matrix",
+      "provider": "Calendly",
+      "claim": "Routing forms / lead qualification",
+      "value": "Not included on Free or Standard; included on Teams and Enterprise",
+      "quote": "Create forms, screen invitees, and route leads based on responses Instantly schedule qualified leads with the right teammate—directly from Calendly forms or your existing HubSpot, Pardot, or Marketo forms. (Free: Not included; Standard: Not included; Teams: Included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-payments",
+      "provider": "Calendly",
+      "claim": "Payments at booking",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Collect payments at booking via Stripe and PayPal Collect upfront payments during the booking process using Stripe or PayPal. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-payment-links",
+      "provider": "Calendly",
+      "claim": "Custom payment links",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Custom payment links for one-off services and fees Create and share payment links for services, deposits, or other one-off charges. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-packages",
+      "provider": "Calendly",
+      "claim": "Meeting packages",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Meeting packages for prepaid sessions Sell multiple prepaid sessions as a package and track them over time. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-invoices",
+      "provider": "Calendly",
+      "claim": "Invoices",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Send invoices for project-based work Create and send professional invoices and track invoice status. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-payment-terms",
+      "provider": "Calendly",
+      "claim": "Custom payment terms",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Custom payment terms, discounts, and coupon codes Customize your payment setup with custom terms, discounts, and coupon codes. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-hubspot-zapier",
+      "provider": "Calendly",
+      "claim": "HubSpot, Mailchimp and Zapier integrations",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "HubSpot, Mailchimp, and Zapier for automations Connect popular tools to trigger follow-ups, sync records, and automate workflows. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-analytics-pixel",
+      "provider": "Calendly",
+      "claim": "Google Analytics and Meta Pixel",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Google Analytics and Meta Pixel for tracking conversions and booking activity Track bookings and conversion activity with Google Analytics and Meta Pixel. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-gmail-outlook-workflows",
+      "provider": "Calendly",
+      "claim": "Gmail and Outlook for workflows",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Gmail and Outlook for workflows Connect Gmail or Outlook to support email-based workflows and coordination. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-marketo",
+      "provider": "Calendly",
+      "claim": "Marketo integration",
+      "value": "Not included on Free or Standard; included on Teams and Enterprise",
+      "quote": "Marketo for syncing event data Sync Calendly event data with Marketo for marketing workflows and reporting. (Free: Not included; Standard: Not included; Teams: Included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-salesforce-crm",
+      "provider": "Calendly",
+      "claim": "Salesforce CRM record updates",
+      "value": "Not included on Free or Standard; included on Teams and Enterprise",
+      "quote": "Salesforce for automating CRM record updates Update Salesforce records automatically when meetings are booked or changed. (Free: Not included; Standard: Not included; Teams: Included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-route-hubspot",
+      "provider": "Calendly",
+      "claim": "Route by HubSpot assignment",
+      "value": "Not included on Free or Standard; included on Teams and Enterprise",
+      "quote": "Route by HubSpot assignment Use HubSpot ownership or assignment rules to route bookings to the right rep. (Free: Not included; Standard: Not included; Teams: Included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-route-salesforce",
+      "provider": "Calendly",
+      "claim": "Route by Salesforce assignment",
+      "value": "Enterprise only (not included on Free, Standard or Teams)",
+      "quote": "Route by Salesforce assignment Use Salesforce assignment rules or ownership data to route meetings automatically. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-dynamics",
+      "provider": "Calendly",
+      "claim": "Microsoft Dynamics 365 and Power Automate",
+      "value": "Enterprise only (not included on Free, Standard or Teams)",
+      "quote": "Microsoft Dynamics 365 and Power Automate for CRM workflows Connect Microsoft Dynamics 365 and Power Automate to support CRM workflows. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-remove-branding",
+      "provider": "Calendly",
+      "claim": "Remove Calendly branding",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Remove Calendly branding Show a cleaner white-labeled booking experience by removing Calendly branding. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-embed-colors",
+      "provider": "Calendly",
+      "claim": "Customize embedded colors",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Customize colors when you add Calendly to your website Adjust embedded colors so your scheduling experience better matches your site. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-confirmation-pages",
+      "provider": "Calendly",
+      "claim": "Custom confirmation pages",
+      "value": "Not included on Free; included on Standard, Teams and Enterprise",
+      "quote": "Custom confirmation pages with links and redirects Send invitees to tailored confirmation pages with links, next steps, or redirects. (Free: Not included; Standard, Teams, Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-sso",
+      "provider": "Calendly",
+      "claim": "SAML single sign-on",
+      "value": "Not included on Free or Standard; add-on on Teams; included on Enterprise",
+      "quote": "SAML Single Sign-On (SSO) Let employees sign in securely using your identity provider. (Free: Not included; Standard: Not included; Teams: Add-on; Enterprise: Included) ... Teams: SSO security add-on (optional) ... Enterprise: Enable SSO & SAML",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-scim",
+      "provider": "Calendly",
+      "claim": "SCIM provisioning",
+      "value": "Enterprise only",
+      "quote": "Automate and secure user identities using SCIM Automate user provisioning and deprovisioning through SCIM. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-domain-control",
+      "provider": "Calendly",
+      "claim": "Domain control and account oversight",
+      "value": "Enterprise only",
+      "quote": "Domain control and account oversight Manage accounts tied to your company domain with stronger oversight tools. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-data-deletion-api",
+      "provider": "Calendly",
+      "claim": "Data Deletion API",
+      "value": "Enterprise only",
+      "quote": "Data Deletion API Use an API to delete data programmatically for compliance workflows. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-security-reviews",
+      "provider": "Calendly",
+      "claim": "Security and legal reviews",
+      "value": "Enterprise only",
+      "quote": "Security and legal reviews Access support for security and legal review processes during evaluation and rollout. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-phone-support",
+      "provider": "Calendly",
+      "claim": "Phone support",
+      "value": "Enterprise only",
+      "quote": "Phone support Reach support by phone for direct assistance. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-dedicated-support",
+      "provider": "Calendly",
+      "claim": "Dedicated account support",
+      "value": "Enterprise only",
+      "quote": "Dedicated account support Work with a dedicated team for ongoing account guidance and support. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-onboarding",
+      "provider": "Calendly",
+      "claim": "Dedicated onboarding and implementation",
+      "value": "Enterprise only",
+      "quote": "Dedicated account onboarding and implementation Get guided onboarding and implementation help during rollout. (Free: Not included; Standard: Not included; Teams: Not included; Enterprise: Included)",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-video",
+      "provider": "Calendly",
+      "claim": "Video conferencing integrations",
+      "value": "Zoom, Google Meet, Microsoft Teams and other video conferencing tools included on all plans",
+      "quote": "Zoom, Google Meet, Microsoft Teams and other video conferencing tools Automatically add video conferencing details to meetings. Included on Free, Standard, Teams and Enterprise",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-webhooks",
+      "provider": "Calendly",
+      "claim": "Custom webhooks",
+      "value": "Custom webhooks included on all plans",
+      "quote": "Custom webhooks to get Calendly meeting information in real time Send Calendly meeting data to other systems in real time with webhooks. Included on Free, Standard, Teams and Enterprise",
+      "source_url": "https://calendly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-routing-page",
+      "provider": "Calendly",
+      "claim": "Calendly Routing form logic",
+      "value": "Routing forms use basic routing logic (fixed answer responses) to screen and qualify people before they book; third-party forms can be imported and routes built from visible or hidden fields and Salesforce ownership status",
+      "quote": "Create a routing form that uses basic routing logic (fixed answer responses) to screen and qualify people before they book with you. Import third party forms into Calendly and simply build scheduling routes from visible or hidden fields — as well as Salesforce ownership status.",
+      "source_url": "https://calendly.com/features/routing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-routing-enrichment",
+      "provider": "Calendly",
+      "claim": "Calendly Routing enrichment and CRM ownership matching",
+      "value": "Enrichment data in HubSpot or Marketo workflows can be used to route by industry, company size and other enriched data; known leads can be matched to assigned account owners from Salesforce and HubSpot; conversion reporting covers Calendly, HubSpot, Marketo and Pardot forms",
+      "quote": "Use enrichment data in HubSpot or Marketo workflows. Dial in your scheduling routes with Industry, company size, and other enriched data. Automatically match and schedule known leads and existing customers based on real time CRM account ownership. Report on conversion rates to see the percentage of scheduled meetings coming from Calendly, HubSpot, Marketo, or Pardot forms. ... Automatically look up and match known leads to assigned account owners from Salesforce and HubSpot.",
+      "source_url": "https://calendly.com/features/routing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-workflows-page",
+      "provider": "Calendly",
+      "claim": "Calendly Workflows capabilities",
+      "value": "Workflows automate pre- and post-meeting emails and texts to invitees, hosts and teammates, include reminders and follow-ups, and can be added to multiple meeting types",
+      "quote": "Use Workflows to automate pre- and post-meeting emails and texts to invitees, hosts, and teammates. Add Workflows to multiple meeting types for extra efficiency. ... Before your meeting, send reminders so everyone shows up on time and prepared. Start from a Workflows template or customize your own. ... After your meeting, automatically send an email that shares your link and provides helpful resources to move the conversation forward.",
+      "source_url": "https://calendly.com/features/workflows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-security-page",
+      "provider": "Calendly",
+      "claim": "Calendly security controls",
+      "value": "Calendly lists encryption in transit (TLS 1.2+), encryption at rest (AES-256), logical tenant separation, SSO and SCIM, MFA, real-time audit log, domain control and account oversight, and PII deletion controls",
+      "quote": "Encryption in transit (TLS 1.2+) ... Encryption at rest (AES-256) and in transit ... Single sign-on (SSO) and user lifecycle management (SCIM) ... Multi-factor authentication (2FA) ... Real-time activity (audit) log ... Domain control and account oversight ... PII deletion controls",
+      "source_url": "https://calendly.com/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cal-privacy-ai",
+      "provider": "Calendly",
+      "claim": "Calendly AI and customer data statement",
+      "value": "Calendly states customer data is not used to train models across customers or shared between customers, and that it does not sell customer data or use it to train AI models",
+      "quote": "Customer data is not used to train models across customers or shared between customers. Calendly does not sell customer data or use it to train AI models.",
+      "source_url": "https://calendly.com/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-free-plan",
+      "provider": "Cal.com",
+      "claim": "Free plan features and price",
+      "value": "Free forever for 1 user: unlimited links and calendars, email and SMS notifications, 100+ apps, mobile app, browser extension, accept Stripe and PayPal payments, two-way Salesforce and HubSpot sync, 1-click import of Calendly events",
+      "quote": "Individuals Free Everything you could need for scheduling as an individual. Use for free *Free forever Free features: 1 user Unlimited links & calendars Email & SMS notifications Integrate with 100+ apps Mobile App Browser Extension Accept Stripe & PayPal payments Two-way Salesforce & HubSpot sync 1-click import Calendly events",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-free-no-credit-card",
+      "provider": "Cal.com",
+      "claim": "Free plan usage limits and credit card",
+      "value": "Cal.com says scheduling is free for individuals with no credit card and no usage limits",
+      "quote": "Scheduling for absolutely everyone. Free for individuals, no credit card, no usage limits. ... Start scheduling for free, with no usage limits.",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-teams-price",
+      "provider": "Cal.com",
+      "claim": "Teams plan price",
+      "value": "$12 per user per month billed yearly (Save 25%); $16 per user per month monthly; 14-day free trial",
+      "quote": "Teams Yearly $12 per user/month Save 25% For small teams & startups with combined scheduling needs. Try for free *14 day free trial (embedded plan data: monthlyPrice $16)",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-teams-features",
+      "provider": "Cal.com",
+      "claim": "Teams plan features",
+      "value": "Free plan features plus 1 team with shared availability, round-robin scheduling, managed and collective links, recurring events, customizable email and SMS notifications, remove Cal.com branding, routing forms, booking analytics and custom APIs",
+      "quote": "Free plan features, plus: 1 team, shared availability Round-robin scheduling Managed & collective links Recurring events Customizable email & SMS notifications Remove Cal.com branding Routing forms Booking analytics Custom APIs",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-org-price",
+      "provider": "Cal.com",
+      "claim": "Organizations plan price",
+      "value": "$28 per user per month billed yearly (Save 25%); $37 per user per month monthly; 14-day free trial",
+      "quote": "Organizations Yearly $28 per user/month Save 25% For larger teams looking for more control, privacy, and security. Try for free *14 day free trial (embedded plan data: monthlyPrice $37)",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-org-features",
+      "provider": "Cal.com",
+      "claim": "Organizations plan features",
+      "value": "Teams features plus unlimited sub-teams, route by custom variables, company subdomain, SAML SSO and SCIM, SOC 2/HIPAA/ISO 27001 compliance, instant meetings, domain-wide delegation, role-based permissions and additional APIs",
+      "quote": "Teams plan features, plus: Unlimited sub-teams Route by custom variables Company subdomain (yourcompany.cal.com) SAML SSO and SCIM SOC 2, HIPAA, ISO 27001 compliant Instant meetings Domain-wide-delegation Role-based permissions Additional APIs",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-enterprise",
+      "provider": "Cal.com",
+      "claim": "Enterprise plan price and features",
+      "value": "Custom pricing; Organizations features plus dedicated onboarding and engineering support, SLA and uptime guarantees, HRIS and directory integrations, priority Slack and account support, and a dedicated database",
+      "quote": "Enterprise Custom The most advanced scheduling for enterprise without limits. Talk to sales *Annual pricing Organizations plan features, plus: Dedicated onboarding and engineering support SLA & uptime guarantees HRIS & directory integrations Priority Slack & account support Dedicated database",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-annual-note",
+      "provider": "Cal.com",
+      "claim": "Annual pricing footnote",
+      "value": "Prices shown on the pricing cards are marked Yearly and the page footnote says *Annual pricing",
+      "quote": "Yearly $12 per user/month ... Yearly $28 per user/month ... *Annual pricing",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-matrix-core",
+      "provider": "Cal.com",
+      "claim": "Features included on every Cal.com plan",
+      "value": "Unlimited links, unlimited calendar connections, unlimited meetings, multiple duration options, custom meeting locations, availability control, automatic timezone detection and conflict checking, cancellation, rescheduling, booking calendar and list view, booking questions, custom calendar invites, requires confirmation, host email verification, private links, offer seats, hide organizer email, custom reply-to email, optimized slots, (custom) workflows / booking notifications and webhooks are listed as included on Free, Teams, Organizations and Enterprise",
+      "quote": "Unlimited links Included ... Unlimited calendar connections Included ... Unlimited meetings Included ... Multiple duration options Included ... (Custom) workflows / booking notifications Included ... Webhooks Included (columns: Individuals Free, Teams, Organizations, Enterprise)",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-meeting-reassignment",
+      "provider": "Cal.com",
+      "claim": "Meeting reassignment",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Meeting reassignment Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-redirect-booking",
+      "provider": "Cal.com",
+      "claim": "Redirect on booking",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Redirect on booking Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-common-schedule",
+      "provider": "Cal.com",
+      "claim": "Common schedule",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Common schedule Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-insights",
+      "provider": "Cal.com",
+      "claim": "Insights analytics",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Insights - analytics Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-basic-routing",
+      "provider": "Cal.com",
+      "claim": "Basic routing",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Basic routing Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-round-robin",
+      "provider": "Cal.com",
+      "claim": "Round-robin scheduling",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Round-robin scheduling Not included Included Included Included ... Round-robin groups Not included Included Included Included ... Fixed round-robin scheduling Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-collective-events",
+      "provider": "Cal.com",
+      "claim": "Collective events",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Collective events Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-managed-events",
+      "provider": "Cal.com",
+      "claim": "Managed events",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Managed events Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-dynamic-group",
+      "provider": "Cal.com",
+      "claim": "Dynamic group links",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Dynamic group links Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-recurring",
+      "provider": "Cal.com",
+      "claim": "Recurring events",
+      "value": "Not included on Free; included on Teams, Organizations and Enterprise",
+      "quote": "Recurring events Not included Included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-instant-meetings",
+      "provider": "Cal.com",
+      "claim": "Instant meetings",
+      "value": "Not included on Free or Teams; included on Organizations and Enterprise",
+      "quote": "Instant meetings Not included Not included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-attribute-routing",
+      "provider": "Cal.com",
+      "claim": "Attribute-based routing",
+      "value": "Not included on Free or Teams; included on Organizations and Enterprise",
+      "quote": "Attribute based routing Not included Not included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-member-attributes",
+      "provider": "Cal.com",
+      "claim": "Member attributes",
+      "value": "Not included on Free or Teams; included on Organizations and Enterprise",
+      "quote": "Member attributes Not included Not included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-restriction-schedule",
+      "provider": "Cal.com",
+      "claim": "Restriction schedule",
+      "value": "Not included on Free or Teams; included on Organizations and Enterprise",
+      "quote": "Restriction schedule Not included Not included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-private-org",
+      "provider": "Cal.com",
+      "claim": "Make your organization private",
+      "value": "Not included on Free or Teams; included on Organizations and Enterprise",
+      "quote": "Make your organization private Not included Not included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-blocklist",
+      "provider": "Cal.com",
+      "claim": "Blocklist",
+      "value": "Not included on Free or Teams; included on Organizations and Enterprise",
+      "quote": "Blocklist Not included Not included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-subteams",
+      "provider": "Cal.com",
+      "claim": "Unlimited sub-teams",
+      "value": "Not included on Free or Teams; included on Organizations and Enterprise",
+      "quote": "Unlimited sub-teams Not included Not included Included Included",
+      "source_url": "https://cal.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-workflows-page",
+      "provider": "Cal.com",
+      "claim": "Cal.com Workflows capabilities",
+      "value": "Workflows send texts, emails, WhatsApp messages and calls around every booking in each guest's time zone; triggers are an event booked, canceled or rescheduled or a set time before/after; templates support variables; texts can use SMS credits",
+      "quote": "Texts, emails, WhatsApp messages and calls go out around every booking, when you say, in each guest's own time zone. ... Each workflow has one trigger: an event booked, canceled or rescheduled, or a set time before it starts or after it ends. ... Texts can use SMS credits ... Use Cal.com's template or write your own with variables for the name, the time and the location, so each guest reads their own details.",
+      "source_url": "https://cal.com/features/workflows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-routing-page",
+      "provider": "Cal.com",
+      "claim": "Cal.com routing workflow",
+      "value": "Cal.com's routing page shows a routing form, ordered routes, round-robin assignment, a booking page and a Salesforce update; it reports every response, where it was routed and whether it booked",
+      "quote": "Routing form A lead says who they are ... Routes Her answers meet your rules ... Round robin The right rep is next in line ... Booking page ... Salesforce The CRM is right before the call ... See where leads went. Every response, where it was routed and whether it booked.",
+      "source_url": "https://cal.com/routing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-security-page",
+      "provider": "Cal.com",
+      "claim": "Cal.com security certifications",
+      "value": "Cal.com says it is certified for ISO 27001, SOC 2 Type II, HIPAA, GDPR and CCPA, with the documents available",
+      "quote": "Security at Cal.com Certified for ISO 27001, SOC 2 Type II, HIPAA, GDPR and CCPA, with the documents to show for it.",
+      "source_url": "https://cal.com/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cc-enterprise-page",
+      "provider": "Cal.com",
+      "claim": "Cal.com Enterprise page features",
+      "value": "Enterprise page lists SAML SSO and SCIM provisioning, an audit log for every admin change, paying only for active members, unlimited sub-teams, an Insights dashboard and Slack Connect support",
+      "quote": "SAML SSO and SCIM provisioning Audit log for every admin change 99.99% uptime SLA Pay only for active members ... Create unlimited sub-teams ... Insights dashboard to analyze bookings ... Slack Connect for even faster support",
+      "source_url": "https://cal.com/enterprise",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "caldiy-repo",
+      "provider": "Cal.com",
+      "claim": "Location of Cal.com's open-source repository",
+      "value": "github.com/calcom/cal.com returns an HTTP 301 redirect to github.com/calcom/cal.diy",
+      "quote": "HTTP/2 301 location: https://github.com/calcom/cal.diy",
+      "source_url": "https://github.com/calcom/cal.com",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "caldiy-mit",
+      "provider": "Cal.com",
+      "claim": "Cal.diy license and scope",
+      "value": "Cal.diy is a fork of Cal.com with all enterprise/commercial code removed, 100% MIT-licensed with no proprietary Enterprise Edition features; Teams, Organizations, Insights, Workflows and SSO/SAML are removed; there is no hosted version",
+      "quote": "Cal.diy is the community-driven, fully open-source scheduling platform — a fork of Cal.com with all enterprise/commercial code removed. Cal.diy is 100% MIT-licensed with no proprietary \"Enterprise Edition\" features. ... No enterprise features — Teams, Organizations, Insights, Workflows, SSO/SAML, and other EE-only features have been removed ... No hosted/managed version. You run it on your own infrastructure.",
+      "source_url": "https://github.com/calcom/cal.diy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "caldiy-readme-warning",
+      "provider": "Cal.com",
+      "claim": "Cal.diy self-hosting suitability",
+      "value": "Cal.diy README warns it is strictly recommended for personal, non-production use and requires advanced server administration, database management and security knowledge",
+      "quote": "Use at your own risk. Cal.diy is the open source community edition of Cal.com and it is intended for users who want to self-host their own Cal.diy instance. It is strictly recommended for personal, non-production use. Please review all installation and configuration steps carefully. Self-hosting requires advanced knowledge of server administration, database management, and securing sensitive data. Proceed only if you are comfortable with these responsibilities.",
+      "source_url": "https://github.com/calcom/cal.diy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "caldiy-commercial",
+      "provider": "Cal.com",
+      "claim": "Cal.com commercial and on-prem route",
+      "value": "README says for commercial and enterprise-ready scheduling infrastructure use Cal.com, hosted by Cal.com or via invited on-prem enterprise access through cal.com/sales",
+      "quote": "For any commercial and enterprise-ready scheduling infrastructure, use Cal.com, not Cal.diy; hosted by us or get invited to on-prem enterprise access here: https://cal.com/sales",
+      "source_url": "https://github.com/calcom/cal.diy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "caldiy-license",
+      "provider": "Cal.com",
+      "claim": "Cal.diy license file",
+      "value": "MIT License, Copyright (c) 2020-present Cal.com, Inc.",
+      "quote": "MIT License Copyright (c) 2020-present Cal.com, Inc.",
+      "source_url": "https://github.com/calcom/cal.diy/blob/main/LICENSE",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "caldiy-docs-install",
+      "provider": "Cal.com",
+      "claim": "Cal.diy installation requirements",
+      "value": "Self-hosting Cal.diy requires Node.js, yarn, Git and PostgreSQL; clone github.com/calcom/cal.diy, configure .env and NEXTAUTH_SECRET, build and start, and set up cron jobs",
+      "quote": "To run Cal.diy, you need to install a few things. Node.js, yarn, Git and PostgreSQL. ... git clone https://github.com/calcom/cal.diy.git ... yarn build yarn start ... When self-hosting, you would probably need to set up cron jobs ... Last updated on November 1, 2026",
+      "source_url": "https://cal.com/docs/self-hosting/installation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "caldiy-docs-docker",
+      "provider": "Cal.com",
+      "claim": "Cal.diy Docker deployment",
+      "value": "Cal.diy Docker image is published on Docker Hub at calcom/cal.diy; docker compose up -d runs the local Postgres database, Cal.diy web app and Prisma Studio",
+      "quote": "This image can be found on DockerHub at https://hub.docker.com/r/calcom/cal.diy. ... To run the complete stack, which includes a local Postgres database, Cal.diy web app, and Prisma Studio: docker compose up -d",
+      "source_url": "https://cal.com/docs/self-hosting/docker",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "page": "store/site/reviews/buffer-vs-later.html",
+  "primary_keyword": "buffer vs later",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, platform support, scheduling, visual planning, link in bio, analytics, team and AI features were checked against Buffer's and Later's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Buffer's and Later's official pricing, pricing.md, feature and product pages are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or feature names from the source. Buffer's per-channel pricing is quoted from its official pricing page and machine-readable pricing.md; Later's displayed prices are quoted from its official pricing page with the yearly billing view active (the page labels them 'Billed yearly' with '3 months free | 25% off'), and the page's monthly/yearly toggle is noted. Pros, cons and verdicts are editorial assessments based on these cited facts, not hands-on lab scores, user surveys or ratings.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:buffer:pricing}}",
+      "program": "Buffer",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:later:pricing}}",
+      "program": "Later",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "buf-free-channels",
+      "provider": "Buffer",
+      "claim": "Free plan channel allowance",
+      "value": "Connect up to 3 channels",
+      "quote": "Free forever. Connect up to 3 channels.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-posts",
+      "provider": "Buffer",
+      "claim": "Free plan scheduled posts limit",
+      "value": "10 scheduled posts per channel - refill anytime",
+      "quote": "10 scheduled posts per channel - refill anytime. If you have 3 connected channels, you can schedule 30 posts (10 for each channel) at any one time. Once a scheduled post is published, you can schedule another post for that channel.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-ideas",
+      "provider": "Buffer",
+      "claim": "Free plan idea storage limit",
+      "value": "100 ideas",
+      "quote": "100 ideas: Capture and store up to 100 content ideas in Buffer.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-users",
+      "provider": "Buffer",
+      "claim": "Free plan included users",
+      "value": "1 user account",
+      "quote": "1 user account: The number of users who can access and create content in your Buffer account.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-ai",
+      "provider": "Buffer",
+      "claim": "AI Assistant on Free plan",
+      "value": "Included with unlimited credits",
+      "quote": "AI Assistant: Unlimited use of our AI to create, refine, and repurpose content (optional).",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-insights",
+      "provider": "Buffer",
+      "claim": "Insights history on Free plan",
+      "value": "30-day history",
+      "quote": "Insights: Follower growth, engagement, impressions, and post performance — with 30 days of history.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-api",
+      "provider": "Buffer",
+      "claim": "API access on Free plan",
+      "value": "5 API keys; 1,000 requests per channel/month, up to 3,000",
+      "quote": "API access: Build custom integrations with Buffer's API. Limits are shared by all of your API keys, not applied per key. 5 API keys. 1,000 requests per channel/month, up to 3,000.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-community",
+      "provider": "Buffer",
+      "claim": "Community inbox on Free plan",
+      "value": "Included on Free",
+      "quote": "Community inbox: Manage and reply to comments.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-missing",
+      "provider": "Buffer",
+      "claim": "Features not included on Buffer Free",
+      "value": "First comment scheduling, channel groups, hashtag manager, custom video covers, performance overview, custom analytics, reports, custom UTM parameters, branded reports and approval workflows are not included on Free",
+      "quote": "First comment scheduling | Not included; Channel groups | Not included; Hashtag manager | Not included; Custom video covers | Not included; Performance overview | Not included; Custom analytics | Not included; Reports | Not included; Custom UTM parameters | Not included; Branded reports | Not included; Approval workflows | Not included",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-free-threads-ai-replies",
+      "provider": "Buffer",
+      "claim": "Free plan limits on threaded posts and AI replies",
+      "value": "1 threaded post; AI replies 5 suggestions per week; 1 saved reply",
+      "quote": "Threaded posts | Free: 1 | Essentials: Unlimited | Team: Unlimited. AI replies | Free: 5 suggestions per week | Essentials: Unlimited | Team: Unlimited. Saved replies | Free: 1 saved reply | Essentials: Unlimited | Team: Unlimited.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-essentials-price",
+      "provider": "Buffer",
+      "claim": "Essentials monthly-billing per-channel price",
+      "value": "from $6/month per channel on monthly billing; 1 channel $6/mo monthly or $5/mo billed yearly",
+      "quote": "Essentials — from $6/month per channel. Connect unlimited channels. Price per channel decreases with volume. Example Monthly Costs: Channels 1 | Essentials (monthly) $6/mo | Essentials (yearly) $5/mo.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-essentials-yearly-display",
+      "provider": "Buffer",
+      "claim": "Essentials yearly-billing price shown on the pricing page",
+      "value": "$5/month for 1 channel, $60 billed yearly (save 2 months)",
+      "quote": "Essentials. $5 /month. 1 channel $60 billed yearly (save 2 months).",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-essentials-features",
+      "provider": "Buffer",
+      "claim": "Features included in Buffer Essentials",
+      "value": "Unlimited scheduled posts per channel, unlimited ideas, 1 user account, AI Assistant, advanced analytics, API access (3,000 requests/channel/month up to 30,000), community inbox, hashtag manager, first comment scheduling",
+      "quote": "Unlimited scheduled posts per channel. Unlimited ideas. 1 user account. AI Assistant. Advanced analytics. API access: 5 API keys, 3,000 requests per channel/month, up to 30,000. Community inbox. Hashtag manager. First comment scheduling.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-team-price",
+      "provider": "Buffer",
+      "claim": "Team monthly-billing per-channel price",
+      "value": "from $12/month per channel on monthly billing; 1 channel $12/mo monthly or $10/mo billed yearly",
+      "quote": "Team — from $12/month per channel. Everything in Essentials plus unlimited team members, approval workflows, and access controls. Example Monthly Costs: Channels 1 | Team (monthly) $12/mo | Team (yearly) $10/mo.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-team-yearly-display",
+      "provider": "Buffer",
+      "claim": "Team yearly-billing price shown on the pricing page",
+      "value": "$10/month for 1 channel, $120 billed yearly (save 2 months)",
+      "quote": "Team. $10 /month. 1 channel $120 billed yearly (save 2 months).",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-team-features",
+      "provider": "Buffer",
+      "claim": "Features included in Buffer Team",
+      "value": "Everything in Essentials plus unlimited team members, access levels, content approval workflows, branded reports; API access 10,000 requests per channel/month up to 100,000",
+      "quote": "Everything in Essentials plus unlimited team members, approval workflows, and access controls. Unlimited team members. API access: 5 API keys, 10,000 requests per channel/month, up to 100,000. Access levels. Content approval workflows.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-team-branded-reports",
+      "provider": "Buffer",
+      "claim": "Branded reports availability",
+      "value": "Branded reports included on Team only",
+      "quote": "Branded reports | Free: Not included | Essentials: Not included | Team: Included.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-volume-pricing",
+      "provider": "Buffer",
+      "claim": "Buffer per-channel volume pricing tiers on monthly billing",
+      "value": "1–10 channels: $6/channel Essentials, $12/channel Team; 11–25: $4/channel both; 26–50: $3/channel both; 51+: $1/channel Essentials, $2/channel Team",
+      "quote": "Paid plans use tiered per-channel pricing. The more channels you connect, the lower your per-channel rate. Per-Channel Rates (monthly billing): Channels 1–10 | Essentials $6/channel | Team $12/channel; 11–25 | $4/channel | $4/channel; 26–50 | $3/channel | $3/channel; 51+ | $1/channel | $2/channel.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-volume-examples",
+      "provider": "Buffer",
+      "claim": "Buffer example monthly costs for 3, 5 and 10 channels",
+      "value": "3 channels: $18/mo Essentials monthly, $15/mo yearly, $36/mo Team monthly, $30/mo yearly; 5 channels: $30/mo, $25/mo, $60/mo, $50/mo; 10 channels: $60/mo, $50/mo, $120/mo, $100/mo",
+      "quote": "Example Monthly Costs: 3 | $18/mo | $15/mo | $36/mo | $30/mo; 5 | $30/mo | $25/mo | $60/mo | $50/mo; 10 | $60/mo | $50/mo | $120/mo | $100/mo.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-annual-discount",
+      "provider": "Buffer",
+      "claim": "Annual billing discount",
+      "value": "20% discount with annual billing",
+      "quote": "By selecting annual billing, you'll receive a 20% discount. You can switch between monthly and annual billing at any time.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-platforms",
+      "provider": "Buffer",
+      "claim": "Social platforms Buffer connects",
+      "value": "LinkedIn, Threads, Pinterest, Bluesky, YouTube, X, Google Business Profile, Instagram, Substack, Mastodon, TikTok, Facebook",
+      "quote": "Connect your favorite accounts: Buffer × LinkedIn, Buffer × Threads, Buffer × Pinterest, Buffer × Bluesky, Buffer × YouTube, Buffer × X, Buffer × Google Business Profile, Buffer × Instagram, Buffer × Substack, Buffer × Mastodon, Buffer × TikTok, Buffer × Facebook.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-supported-channels",
+      "provider": "Buffer",
+      "claim": "Supported channel types and automatic vs notification publishing",
+      "value": "Automatic publishing includes Instagram business and creator accounts, Facebook pages, TikTok business profiles, YouTube Shorts, X profiles, LinkedIn pages and profiles, Threads profiles, Pinterest business accounts, Bluesky profiles and Mastodon profiles; Instagram personal profiles and Facebook groups use notification publishing (reminders to post)",
+      "quote": "Instagram business accounts | Automatic Publishing: Included | Notification Publishing: Included; Instagram personal profiles | Automatic Publishing: Not included | Notification Publishing: Included; Facebook pages | Automatic Publishing: Included; Facebook groups | Automatic Publishing: Not included | Notification Publishing: Included; TikTok business profiles | Included; YouTube (Shorts) | Included; X / Twitter free profiles | Included; X / Twitter premium profiles | Included; LinkedIn pages | Included; LinkedIn profiles | Included; Threads profiles | Included; Pinterest business accounts | Included; Bluesky profiles | Included; Mastodon profiles | Included.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-reminders",
+      "provider": "Buffer",
+      "claim": "Reminder notifications platforms",
+      "value": "Available for Instagram, TikTok and YouTube",
+      "quote": "Reminder notifications: Get a mobile notification when it's time to post so that you can finish the post natively. Available for Instagram, TikTok, and YouTube.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-visual-calendar",
+      "provider": "Buffer",
+      "claim": "Visual content calendar availability",
+      "value": "Included on Free, Essentials and Team",
+      "quote": "Visual content calendar: Visualize your content schedule across weeks or months. | Free: Included | Essentials: Included | Team: Included.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-board-view",
+      "provider": "Buffer",
+      "claim": "Board view and idea organization",
+      "value": "Board view included on all plans; 250 tags on all plans",
+      "quote": "Board view: Organize your ideas into kanban-style columns. | Included | Included | Included. Tags: 250 tags | 250 tags | 250 tags.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-community-features",
+      "provider": "Buffer",
+      "claim": "Community inbox feature set",
+      "value": "Reply to comments, comment score, comment insights and turn comments into posts included on all plans; AI replies 5 suggestions/week on Free, unlimited on paid; saved replies 1 on Free, unlimited on paid",
+      "quote": "Reply to comments | Included | Included | Included; Comment score | Included | Included | Included; Comment insights | Included | Included | Included; Turn comments into posts | Included | Included | Included; AI replies | 5 suggestions per week | Unlimited | Unlimited; Saved replies | 1 saved reply | Unlimited | Unlimited.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-analytics-tiers",
+      "provider": "Buffer",
+      "claim": "Analytics features by plan",
+      "value": "Insights 30-day history on Free, 2-year history on Essentials and Team; performance overview, custom analytics, reports and custom UTM parameters on Essentials and Team; Takeaways on all plans",
+      "quote": "Insights | 30-day history | 2-year history | 2-year history; Performance overview | Not included | Included | Included; Custom analytics | Not included | Included | Included; Takeaways | Included | Included | Included; Reports | Not included | Included | Included; Custom UTM parameters | Not included | Included | Included.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-integrations",
+      "provider": "Buffer",
+      "claim": "Buffer integrations",
+      "value": "Bitly, Canva, ChatGPT, Claude, Cursor, Dropbox, Google Drive and Photos, IFTTT, Make, n8n, OneDrive, Perplexity Web, Raycast, Unsplash, WordPress and Zapier on all plans",
+      "quote": "Integrations: Bitly, Canva, ChatGPT, Claude, Cursor, Dropbox, Google Drive and Photos, IFTTT, Make, n8n, One Drive, Perplexity Web, Raycast, Unsplash, WordPress, Zapier — Yes on Free, Essentials and Team.",
+      "source_url": "https://buffer.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "buf-collab-tiers",
+      "provider": "Buffer",
+      "claim": "Collaboration features by plan",
+      "value": "Included users: 1 on Free, 1 on Essentials, unlimited on Team; Notes on Essentials and Team; Approval workflows and custom access and permissions on Team only",
+      "quote": "Included users | 1 | 1 | Unlimited; Notes | No | Yes | Yes; Approval workflows | No | No | Yes; Custom access and permissions | No | No | Yes.",
+      "source_url": "https://buffer.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-trial",
+      "provider": "Later",
+      "claim": "Later trial offer",
+      "value": "Free for 14 days; no credit card required",
+      "quote": "Manage your entire social media strategy. Free for 14 days.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-trial-no-card",
+      "provider": "Later",
+      "claim": "Trial does not require a credit card",
+      "value": "Free 14-day free trial. No credit card required.",
+      "quote": "Free 14-day free trial. No credit card required.",
+      "source_url": "https://later.com/social-media-scheduler/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-plans-shown",
+      "provider": "Later",
+      "claim": "Plans listed on Later's pricing page",
+      "value": "Starter, Growth and Scale; no permanent free plan listed on the page checked",
+      "quote": "Starter — For casual scheduling; Growth — Most popular; Scale — For Enterprise-level analytics — without the enterprise contract. Bill Monthly / Bill Yearly.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-yearly-display-note",
+      "provider": "Later",
+      "claim": "How Later's pricing page displays prices",
+      "value": "Prices shown with the yearly billing view active: 'Billed yearly' and '3 months free | 25% off'; page has a Bill Monthly / Bill Yearly toggle",
+      "quote": "Bill Monthly ... Bill Yearly ... 3 months free | 25% off ... Billed yearly 3 months free | 25% off ... *Prices are billed in USD, applicable taxes are extra",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-starter-price",
+      "provider": "Later",
+      "claim": "Starter plan price as displayed",
+      "value": "$18.75 USD/month, billed yearly (3 months free | 25% off)",
+      "quote": "Starter. $18.75 USD/month*. Billed yearly. 3 months free | 25% off.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-starter-features",
+      "provider": "Later",
+      "claim": "Starter plan inclusions",
+      "value": "1 social set (8 profiles total, 1 of each), 1 user, schedule up to 30 posts per profile, 5 AI credits/month, platform analytics up to 3 months, Link in Bio, basic customer support; extra social sets, users and AI credits not available",
+      "quote": "1 social set (8 profiles total)(1 of each); 1 user; Schedule up to 30 posts per profile; AI content tools (5 AI credits /month); Platform analytics (Up to 3 months); Link in Bio; Basic customer support; Extra Social Sets, users and AI credits not available.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-growth-price",
+      "provider": "Later",
+      "claim": "Growth plan price as displayed",
+      "value": "$37.50 USD/month, billed yearly (3 months free | 25% off)",
+      "quote": "Growth. $37.50 USD/month*. Billed yearly. 3 months free | 25% off.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-growth-features",
+      "provider": "Later",
+      "claim": "Growth plan inclusions",
+      "value": "2 social sets (16 profiles total, 2 of each), 2 users, multi-profile Best Times to Post, Smart Scheduling with Future Trends, internal and external collaboration and approvals, social inbox, schedule up to 180 posts per profile, 50 AI credits/month, platform analytics up to 1 year, UGC collection, custom roles and permissions; extra social sets $11.25/mo each, extra users $3.75/mo each, extra AI credits $3.75/mo for 100 credits/month",
+      "quote": "2 social sets (16 profiles total)(2 of each); 2 users; Multi-profile Best Times to Post; Smart Scheduling with Future Trends; Internal & External collaboration and approvals; Social inbox; Schedule up to 180 posts per profile; AI content tools (50 AI credits /month); Platform analytics (up to 1 year); UGC collection; Custom roles and permissions; Extra Social Sets ($11.25 USD/month each); Extra users ($3.75 USD/month each); Extra AI credits ($3.75 USD/month for 100 credits/month).",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-scale-price",
+      "provider": "Later",
+      "claim": "Scale plan price as displayed",
+      "value": "$82.50 USD/month, billed yearly (3 months free | 25% off)",
+      "quote": "Scale. $82.50 USD/month*. Billed yearly. 3 months free | 25% off.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-scale-features",
+      "provider": "Later",
+      "claim": "Scale plan inclusions",
+      "value": "6 social sets (48 profiles total, 6 of each), 4 users, Meta Ads Analytics, custom analytics, competitive benchmarking, future industry insights, Brand Health, Brand Mentions, unlimited posts, 100 AI credits/month, platform analytics up to 2 years, priority support",
+      "quote": "6 social sets (48 profiles total)(6 of each); 4 users; Meta Ads Analytics; Custom analytics; Competitive benchmarking; Future industry insights; Brand Health; Brand Mentions; Unlimited posts; AI content tools (100 AI credits /month); Platform analytics (up to 2 years); Priority support.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-platforms",
+      "provider": "Later",
+      "claim": "Social platforms Later supports",
+      "value": "Instagram, Facebook, TikTok, Threads, YouTube, Pinterest, LinkedIn and Snapchat (8 platforms)",
+      "quote": "Later supports Instagram, Facebook, TikTok, Threads, YouTube, Pinterest, LinkedIn and Snapchat. Social sets include one profile from each of Later's supported social platforms.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-social-set",
+      "provider": "Later",
+      "claim": "What a Later Social Set includes",
+      "value": "One profile from each supported platform: Instagram, Facebook, TikTok, Pinterest, LinkedIn, YouTube, Threads and Snapchat (8 profiles per set)",
+      "quote": "A Social Set includes one of each profile we support: Instagram, Facebook, TikTok, Pinterest, LinkedIn, YouTube, Threads and Snapchat. It helps you organize your content by brand or client.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-post-caps",
+      "provider": "Later",
+      "claim": "Scheduled posts per profile by plan",
+      "value": "Starter 30 per profile per month; Growth 180 per profile per month; Scale unlimited",
+      "quote": "Social posts | Starter: 30 per profile, per month | Growth: 180 per profile, per month | Scale: Unlimited.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-post-types",
+      "provider": "Later",
+      "claim": "Post types Later can schedule",
+      "value": "Instagram posts, Instagram Stories, Instagram Reels, Facebook posts, Facebook Reels, TikTok posts, Threads posts, Pinterest Pins, YouTube Shorts, LinkedIn posts, Snapchat Spotlight and Snapchat Stories",
+      "quote": "Social posts: Schedule Instagram posts, Instagram Stories, Instagram Reels, Facebook posts, Facebook Reels, TikTok posts, Threads posts, Pinterest Pins, Youtube Shorts, LinkedIn posts, Snapchat Spotlight, and Snapchat Stories.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-auto-publish",
+      "provider": "Later",
+      "claim": "Platforms supported by Auto Publish",
+      "value": "Instagram business profiles or creator accounts, TikTok, Facebook, Threads, Pinterest and LinkedIn",
+      "quote": "Auto Publish Posts: Automatically publish posts scheduled to Instagram business profiles or creator accounts, TikTok, Facebook, Threads, Pinterest, and LinkedIn. | Yes | Yes | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-multi-profile",
+      "provider": "Later",
+      "claim": "Multi-profile scheduling",
+      "value": "Schedule one post to multiple social profiles from Later on the web; up to 10 social profiles at once",
+      "quote": "Multi-Profile Scheduling: Schedule one post to multiple social profiles from Later on the web. | Yes | Yes | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-multi-profile-10",
+      "provider": "Later",
+      "claim": "Number of profiles that can be scheduled at once",
+      "value": "Schedule up to 10 social profiles at once",
+      "quote": "Later lets you schedule posts for multiple profiles at the same time, and customize the post for each. You can schedule up to 10 social profiles at once.",
+      "source_url": "https://later.com/social-media-scheduler/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-visual-planner",
+      "provider": "Later",
+      "claim": "Visual Planner functionality",
+      "value": "Drag and drop media or text-only posts to plan your schedule across all platforms on one visual calendar; preview your feed before it goes live",
+      "quote": "Visual Planner: Drag and drop media or text-only posts to plan out your entire social media schedule across all platforms on one visual calendar. | Yes | Yes | Yes. Preview your feed before it goes live. Drag, drop, and rearrange posts until your feed looks exactly how you want it.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-best-times",
+      "provider": "Later",
+      "claim": "Best Time to Post features by plan",
+      "value": "Instagram, TikTok and Facebook Best Time to Post on all plans; Multi-profile Best Times to Post on Growth and Scale only",
+      "quote": "Multi-profile Best Times to Post | Starter: No | Growth: Yes | Scale: Yes; Instagram Best Time to Post | Yes | Yes | Yes; TikTok Best Time to Post | Yes | Yes | Yes; Facebook Best Time to Post | Yes | Yes | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-ai-credits",
+      "provider": "Later",
+      "claim": "AI credits by plan and what a credit covers",
+      "value": "5 credits/month Starter, 50/month Growth, 100/month Scale; 1 credit generates 3 ideas or 1 caption",
+      "quote": "AI credits: AI credits are used to power Later's AI features: Ideas and Caption Writer. 1 credit generates 3 ideas or 1 caption. | 5 per month | 50 per month | 100 per month.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-link-in-bio-included",
+      "provider": "Later",
+      "claim": "Link in Bio availability",
+      "value": "Link in Bio included on Starter, Growth and Scale; Link in Bio Analytics up to 1 year on Starter and Growth, up to 2 years on Scale",
+      "quote": "Link in Bio (Starter list). Link in Bio Analytics: See how people are interacting with your Link in Bio page. | Up to 1 year | Up to 1 year | Up to 2 years. Link in Bio Page View by Location | Yes | Yes | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-link-in-bio-features",
+      "provider": "Later",
+      "claim": "Link in Bio customization features",
+      "value": "Custom buttons, featured media, scrollable banners, linked posts, custom backgrounds, text colors and themes, featured banner, Mailchimp integration and custom SEO (title tag and meta description)",
+      "quote": "Customize with buttons, featured media, scrollable banners, linked posts, and design your page to match your brand aesthetic. Custom design: Bring your brand to life with custom buttons, backgrounds, text colors, and themes. Featured banner: Drive traffic to your most important links with a featured banner that shows off your top content. Mailchimp integration: Collect and grow your list of email subscribers and keep your audience in the know. Custom SEO: Personalize the title tag and meta description of your link in bio page for search engines.",
+      "source_url": "https://later.com/link-in-bio/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-link-in-bio-eligibility",
+      "provider": "Later",
+      "claim": "Link in Bio profile eligibility",
+      "value": "Any Instagram profile (personal, creator or business); TikTok requires a TikTok Business account with over 1,000 followers",
+      "quote": "You can use link in bio on any Instagram profile! Yep, that's right—personal, creator, or business profiles are all eligible for link in bio. Adding a bio link to TikTok requires a TikTok Business account (not a personal account) with over 1,000 followers.",
+      "source_url": "https://later.com/link-in-bio/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-link-in-bio-multi-link",
+      "provider": "Later",
+      "claim": "Multiple links per post on Link in Bio",
+      "value": "Single links can be added to all TikTok, Instagram and Snap posts; Growth and Advanced plans can add up to 5 links per Instagram post",
+      "quote": "Linking is available on all Later plans. Single links can be added to all TikTok, Instagram, and Snap posts. Growth and Advanced plans can add up to 5 links per Instagram post.",
+      "source_url": "https://later.com/link-in-bio/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-link-in-bio-sales",
+      "provider": "Later",
+      "claim": "Link in Bio sales tracking",
+      "value": "Track sales with custom affiliate links for Instagram, TikTok and Snap",
+      "quote": "Turn followers into customers. Track sales with custom affiliate links for Instagram, TikTok, and Snap.",
+      "source_url": "https://later.com/link-in-bio/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-analytics-tiers",
+      "provider": "Later",
+      "claim": "Platform analytics history by plan",
+      "value": "Instagram, TikTok, Facebook and Threads analytics up to 3 months on Starter, up to 1 year on Growth, up to 2 years on Scale; Pinterest analytics up to 3 months on all plans",
+      "quote": "Instagram Analytics | Up to 3 months | Up to 1 year | Up to 2 years; TikTok Analytics | Up to 3 months | Up to 1 year | Up to 2 years; Facebook Analytics | Up to 3 months | Up to 1 year | Up to 2 years; Threads Analytics | Up to 3 months | Up to 1 year | Up to 2 years; Pinterest Analytics | Up to 3 months | Up to 3 months | Up to 3 months.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-custom-analytics",
+      "provider": "Later",
+      "claim": "Custom Analytics and Meta Ads Analytics availability",
+      "value": "Custom Analytics and Meta Ads Analytics on Scale only",
+      "quote": "Custom Analytics: View performance across all your connected social profiles in one place, with filters, and shareable reports. | No | No | Yes. Meta Ads Analytics: Connect your Meta Ad accounts to view paid and organic performance together in Custom Analytics. | No | No | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-benchmarking",
+      "provider": "Later",
+      "claim": "Competitive benchmarking and brand tracking",
+      "value": "Competitive benchmarking tracks key metrics for up to 20 competitors; Brand Health and Brand Mentions available on Scale only",
+      "quote": "Competitive Benchmarking: Track key social media performance metrics for up to 20 competitors so you can easily compare performance. | No | No | Yes. Brand Health | No | No | Yes. Brand Mentions | No | No | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-team-tiers",
+      "provider": "Later",
+      "claim": "Team collaboration features by plan",
+      "value": "Users: 1 on Starter, 2 on Growth, 4 on Scale; Content Approval Workflow and External Comment Workflow on Growth and Scale; Calendar Notes, Post Comments and Activity Log, Share Calendar on Growth and Scale; custom roles and permissions on Growth and Scale",
+      "quote": "Content Approval Workflow: Collaborate with your team to submit and approve posts, or request post approval within Later Social on the web. | No | Yes | Yes. External Comment Workflow | No | Yes | Yes. Share Calendar | No | Yes | Yes. Calendar Notes | No | Yes | Yes. Post Comments & Activity Log | No | Yes | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-social-inbox",
+      "provider": "Later",
+      "claim": "Social inbox availability",
+      "value": "Instagram, Facebook and TikTok conversations (DMs, comments and mentions) available on Growth and Scale, not Starter",
+      "quote": "Instagram Conversations: Manage and reply to your Instagram DMs, comments, and post mentions or tags directly in Later Social on the web. | No | Yes | Yes. Facebook Conversations | No | Yes | Yes. TikTok Conversations | No | Yes | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "later-media-tools",
+      "provider": "Later",
+      "claim": "Media library and content tools",
+      "value": "Unlimited media storage (20MB/photo, 512MB/video max), Canva export, media editing, Chrome extension, search by profile and hashtag on all plans",
+      "quote": "Unlimited Media Storage: Upload and store unlimited photos and videos in your Media Library. Maximum file sizes 20MB/photo & 512MB/video. | Yes | Yes | Yes. Export from Canva | Yes | Yes | Yes. Media Editing | Yes | Yes | Yes. Chrome Extension | Yes | Yes | Yes.",
+      "source_url": "https://later.com/pricing/",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

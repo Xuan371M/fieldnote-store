@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tile Layout &amp; Waste Calculator — Free Tile Count, Box &amp; Cost Estimator | Fieldnote</title>
+<meta name="description" content="Free tile calculator: enter room dimensions or total area, tile size, grout line and waste percentage to estimate tiles needed, boxes to buy, rows × columns layout and material cost.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/tile-layout-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Tile Layout &amp; Waste Calculator — Free Tile Count, Box &amp; Cost Estimator | Fieldnote">
+<meta property="og:description" content="Free tile calculator: enter room dimensions or total area, tile size, grout line and waste percentage to estimate tiles needed, boxes to buy, rows × columns layout and material cost.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/tile-layout-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tile Layout &amp; Waste Calculator — Free Tile Count, Box &amp; Cost Estimator | Fieldnote">
+<meta name="twitter:description" content="Free tile calculator: enter room dimensions or total area, tile size, grout line and waste percentage to estimate tiles needed, boxes to buy, rows × columns layout and material cost.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:6px;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:auto}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note ul{margin:4px 0 0 18px;display:grid;gap:3px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{background:#F1EDE5;border-radius:5px;padding:1px 5px;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--muted);margin-top:10px;min-height:20px}
+[hidden]{display:none!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,.cta-grid,.skip-link{display:none!important}
+  .tool-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{border:1px solid #999;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Tile Layout &amp; Waste Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Tile layout &amp; waste estimator · No sign-up</div>
+      <h1>Tile Layout &amp; Waste Calculator</h1>
+      <p class="lede">Work out how many tiles and boxes you need for a floor, wall or backsplash. Enter room dimensions or a total area, your tile size and grout line, and a waste allowance to see tiles needed, boxes to buy, the rows × columns layout and an estimated material cost.</p>
+      <p class="hero-note">Works for square and rectangular tile, floors, walls and backsplashes, in inches or millimeters, feet or meters. Runs entirely in your browser and works offline — nothing is uploaded or saved.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your space and tile</h2>
+          <p class="panel-sub">Results update as you type. Choose room dimensions for a rows × columns layout, or enter a total area if you already measured it.</p>
+
+          <div class="field">
+            <label for="mode">How do you want to enter the area?</label>
+            <select id="mode">
+              <option value="dimensions" selected>Room or wall dimensions (length × width)</option>
+              <option value="area">Total area (sq ft or m²)</option>
+            </select>
+          </div>
+
+          <div id="dimensions-group">
+            <div class="form-subhead">Room or wall dimensions</div>
+            <div class="input-row-3">
+              <div class="field">
+                <label for="length">Length (<span id="unit-length">ft</span>)</label>
+                <input id="length" type="number" inputmode="decimal" step="0.1" min="0" value="10" placeholder="10">
+              </div>
+              <div class="field">
+                <label for="width">Width (<span id="unit-width">ft</span>)</label>
+                <input id="width" type="number" inputmode="decimal" step="0.1" min="0" value="10" placeholder="10">
+              </div>
+            </div>
+            <div class="field">
+              <label for="length-unit">Dimension unit</label>
+              <select id="length-unit">
+                <option value="ft" selected>Feet (ft)</option>
+                <option value="m">Meters (m)</option>
+              </select>
+            </div>
+            <p class="hint" style="margin:-6px 0 14px">Measure the longest length and widest width of the floor or wall face. For L-shaped or irregular spaces, split the area into rectangles and add them up.</p>
+          </div>
+
+          <div id="area-group" hidden>
+            <div class="form-subhead">Total area</div>
+            <div class="input-row-3">
+              <div class="field">
+                <label for="area">Total area</label>
+                <input id="area" type="number" inputmode="decimal" step="0.1" min="0" value="100" placeholder="100">
+              </div>
+              <div class="field">
+                <label for="area-unit">Area unit</label>
+                <select id="area-unit">
+                  <option value="sqft" selected>Square feet (sq ft)</option>
+                  <option value="sqm">Square meters (m²)</option>
+                </select>
+              </div>
+            </div>
+            <p class="hint" style="margin:-6px 0 14px">Total area mode estimates tile count from the area and the tile-plus-grout module. Switch to room dimensions to see rows × columns.</p>
+          </div>
+
+          <div class="form-subhead">Tile size and grout</div>
+          <div class="field">
+            <label for="dim-unit">Tile and grout units</label>
+            <select id="dim-unit">
+              <option value="in" selected>Inches</option>
+              <option value="mm">Millimeters</option>
+            </select>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="tile-width">Tile width (<span id="unit-tile-w">in</span>)</label>
+              <input id="tile-width" type="number" inputmode="decimal" step="0.01" min="0" value="12" placeholder="12">
+              <span class="hint">Horizontal side of one tile.</span>
+            </div>
+            <div class="field">
+              <label for="tile-height">Tile height (<span id="unit-tile-h">in</span>)</label>
+              <input id="tile-height" type="number" inputmode="decimal" step="0.01" min="0" value="12" placeholder="12">
+              <span class="hint">Vertical side of one tile.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="grout">Grout line (<span id="unit-grout">in</span>)</label>
+            <input id="grout" type="number" inputmode="decimal" step="0.001" min="0" value="0.125" placeholder="0.125">
+            <span class="hint" id="hint-grout">1/8 in = 3.18 mm is a common floor-tile grout line. Enter 0 for butt-jointed tile.</span>
+          </div>
+
+          <div class="form-subhead">Waste, boxes and cost</div>
+          <div class="field">
+            <label for="waste-pct">Waste allowance (%)</label>
+            <input id="waste-pct" type="number" inputmode="decimal" step="1" min="0" value="10" placeholder="10">
+            <span class="hint">Extra tile for cuts, breakage and future repairs. 10% is a common starting point; add 15% for diagonal or herringbone layouts.</span>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="tiles-per-box">Tiles per box</label>
+              <input id="tiles-per-box" type="number" inputmode="numeric" step="1" min="1" value="10" placeholder="10">
+              <span class="hint">Check the box label — often 6–12 tiles per box.</span>
+            </div>
+            <div class="field">
+              <label for="price-per-box">Price per box ($)</label>
+              <input id="price-per-box" type="number" inputmode="decimal" step="0.01" min="0" value="40" placeholder="40">
+              <span class="hint">Enter 0 to see tile counts without a cost.</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate tiles</button>
+            <button type="button" class="btn ghost" id="example-btn">Load worked example</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 10 ft × 10 ft floor with 12 × 12 in tile and 1/8 in grout.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warn-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Tiles needed</div>
+              <div class="v" id="out-tiles">—</div>
+              <div class="s" id="out-tiles-sub">Includes waste allowance</div>
+            </div>
+            <div class="stat">
+              <div class="k">Boxes to buy</div>
+              <div class="v" id="out-boxes">—</div>
+              <div class="s" id="out-boxes-sub">Rounded up to whole boxes</div>
+            </div>
+            <div class="stat">
+              <div class="k">Layout estimate</div>
+              <div class="v" id="out-layout">—</div>
+              <div class="s" id="out-layout-sub">Rows × columns</div>
+            </div>
+            <div class="stat">
+              <div class="k">Estimated cost</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">Boxes × price per box</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Tile estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Tiled area</td><td class="num" id="bd-area">—</td></tr>
+                <tr><td>Tile size</td><td class="num" id="bd-tile">—</td></tr>
+                <tr><td>Grout line</td><td class="num" id="bd-grout">—</td></tr>
+                <tr><td>Tile + grout module</td><td class="num" id="bd-module">—</td></tr>
+                <tr><td>Layout (rows × columns)</td><td class="num" id="bd-layout">—</td></tr>
+                <tr><td>Tiles for layout / area (no waste)</td><td class="num" id="bd-tiles">—</td></tr>
+                <tr><td>Waste allowance</td><td class="num" id="bd-waste">—</td></tr>
+                <tr class="sub"><td>Tiles needed with waste</td><td class="num" id="bd-tiles-waste">—</td></tr>
+                <tr><td>Tiles per box</td><td class="num" id="bd-per-box">—</td></tr>
+                <tr class="total"><td>Boxes to buy</td><td class="num" id="bd-boxes">—</td></tr>
+                <tr><td>Tiles left over in full boxes</td><td class="num" id="bd-leftover">—</td></tr>
+                <tr><td>Price per box</td><td class="num" id="bd-price">—</td></tr>
+                <tr class="sub"><td>Estimated material cost</td><td class="num" id="bd-cost">—</td></tr>
+                <tr><td>Cost per sq ft</td><td class="num" id="bd-cost-sqft">—</td></tr>
+                <tr><td>Cost per m²</td><td class="num" id="bd-cost-sqm">—</td></tr>
+                <tr><td>Tile coverage per box (no waste)</td><td class="num" id="bd-coverage">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <p class="status-line" id="copy-status" role="status"></p>
+          <p class="hint" style="margin-top:6px">Estimates assume a straight grid layout and whole tiles for every cut edge. Check your tile box for the actual tiles per box, and buy a spare box if your pattern needs matching dye lots or future repairs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the tile math works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1 — Measure the area</h3>
+          <p>With room dimensions, the tiled area is <code>length × width</code>. With total area, use the number you measured directly. Results are converted to square feet and square meters so you can compare with tile box coverage: <code>1 sq ft = 0.09290304 m²</code>.</p>
+          <p>For irregular rooms, split the space into rectangles, calculate each one and add the totals together before entering the total area.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2 — Add the grout line to get the module</h3>
+          <p>Each tile sits in a grid cell made of the tile plus one grout line: <code>module width = tile width + grout</code> and <code>module height = tile height + grout</code>. The number of columns is <code>ceil(length ÷ module width)</code> and rows is <code>ceil(width ÷ module height)</code>, so any partial edge still counts as a full tile to buy.</p>
+          <p>In total area mode, the estimate is <code>ceil(area ÷ (module width × module height))</code> using the same module footprint.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3 — Add waste and round up to boxes</h3>
+          <p>Tiles with waste = <code>ceil(tiles without waste × (1 + waste % ÷ 100))</code>. Boxes to buy = <code>ceil(tiles with waste ÷ tiles per box)</code>. Leftover tiles = <code>boxes × tiles per box − tiles with waste</code>.</p>
+          <p>Estimated cost = <code>boxes × price per box</code>. Cost per sq ft = <code>total cost ÷ area in sq ft</code>. Entering 0 tiles per box is rejected; entering 0% waste is allowed if you plan to reuse offcuts.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 10 ft × 10 ft floor</h3>
+          <p>10 ft × 10 ft = 120 × 120 in = <strong>100 sq ft</strong> (9.29 m²). Tile 12 × 12 in with 1/8 in grout gives a 12.125 × 12.125 in module. Columns = ceil(120 ÷ 12.125) = <strong>10</strong>; rows = <strong>10</strong>; layout = <strong>100 tiles</strong>. With 10% waste: ceil(110) = <strong>110 tiles</strong>. At 10 tiles per box: ceil(110 ÷ 10) = <strong>11 boxes</strong>, 0 tiles left over. At $40 per box the estimate is <strong>$440</strong> ($4.40 per sq ft).</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — 20 m² backsplash in metric tile</h3>
+          <p>20 m² of 600 × 300 mm tile with 3 mm grout gives a 603 × 303 mm module = 0.182709 m². Tiles without waste = ceil(20 ÷ 0.182709) = <strong>110 tiles</strong>. With 5% waste: ceil(110 × 1.05) = <strong>116 tiles</strong>. At 6 tiles per box: ceil(116 ÷ 6) = <strong>20 boxes</strong>, 4 tiles left over. At $30 per box the estimate is <strong>$600</strong> ($30.00 per m²).</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check before buying</h3>
+          <ul>
+            <li>The floor or wall is a single rectangle; add separate rectangles for L-shaped or irregular spaces.</li>
+            <li>Tiles are laid in a straight grid. Diagonal, herringbone and patterned layouts usually need 15% waste or more.</li>
+            <li>Every partial tile at an edge is counted as one whole tile; offcuts are not reused in the layout count.</li>
+            <li>The grout line is added once per tile module; the calculator does not estimate grout volume or weight.</li>
+            <li>Prices are per box before tax and delivery; check the box label for the exact tiles per box and dye lot.</li>
+            <li>Results are planning estimates only — confirm quantities with your tile supplier before ordering.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Tracking a whole renovation?</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Log tile, grout, paint colors, fixtures, appliances and warranty dates room by room so future repairs and top-ups are a quick lookup instead of a guessing game.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free printable · No email required</div>
+          <h3>Home Maintenance Checklist</h3>
+          <p>A room-by-room seasonal maintenance checklist to pair with your tiling project. Print it, tick things off, and keep the home running smoothly.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/home-maintenance-checklist.html">Get the free checklist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-tool">
+(function (root) {
+  "use strict";
+  function toNumber(value) {
+    if (value === null || value === undefined) return NaN;
+    if (typeof value === "string" && value.trim() === "") return NaN;
+    var n = Number(value);
+    return isFinite(n) ? n : NaN;
+  }
+  function ceilSafe(x) { return Math.ceil(x - 1e-9); }
+  function roundTo(x, digits) {
+    var f = Math.pow(10, digits);
+    return Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+  }
+  var FT_TO_IN = 12;
+  var M_TO_IN = 39.37007874015748;
+  var MM_TO_IN = 1 / 25.4;
+  var SQFT_TO_SQM = 0.09290304;
+  var SQM_TO_SQFT = 1 / SQFT_TO_SQM;
+
+  function calcTool(inputs) {
+    var src = inputs || {};
+    var mode = src.mode === "area" ? "area" : "dimensions";
+    var lengthUnit = src.lengthUnit === "m" ? "m" : "ft";
+    var areaUnit = src.areaUnit === "sqm" ? "sqm" : "sqft";
+    var dimUnit = src.dimUnit === "mm" ? "mm" : "in";
+    var errors = [];
+    var notes = [];
+
+    var length = toNumber(src.length);
+    var width = toNumber(src.width);
+    var area = toNumber(src.area);
+    var tileWidth = toNumber(src.tileWidth);
+    var tileHeight = toNumber(src.tileHeight);
+    var grout = toNumber(src.grout);
+    var wastePct = toNumber(src.wastePct);
+    var tilesPerBox = toNumber(src.tilesPerBox);
+    var pricePerBox = toNumber(src.pricePerBox);
+
+    if (mode === "dimensions") {
+      if (isNaN(length) || length <= 0) errors.push("Enter a room length greater than 0.");
+      if (isNaN(width) || width <= 0) errors.push("Enter a room width greater than 0.");
+    } else {
+      if (isNaN(area) || area <= 0) errors.push("Enter a total area greater than 0.");
+    }
+    if (isNaN(tileWidth) || tileWidth <= 0) errors.push("Enter a tile width greater than 0.");
+    if (isNaN(tileHeight) || tileHeight <= 0) errors.push("Enter a tile height greater than 0.");
+    if (isNaN(grout) || grout < 0) errors.push("Enter a grout line of 0 or more.");
+    if (isNaN(wastePct) || wastePct < 0) errors.push("Enter a waste allowance of 0% or more.");
+    if (isNaN(tilesPerBox) || tilesPerBox < 1 || Math.abs(tilesPerBox - Math.round(tilesPerBox)) > 1e-9) {
+      errors.push("Enter a whole number of tiles per box (1 or more).");
+    }
+    if (isNaN(pricePerBox) || pricePerBox < 0) errors.push("Enter a price per box of 0 or more.");
+
+    var areaSqft = null;
+    var areaSqm = null;
+    var lengthIn = null;
+    var widthIn = null;
+    var tileWidthIn = null;
+    var tileHeightIn = null;
+    var groutIn = null;
+    var moduleWidthIn = null;
+    var moduleHeightIn = null;
+    var tileAreaSqft = null;
+    var rows = null;
+    var columns = null;
+    var layoutTiles = null;
+    var tilesNeat = null;
+    var tilesWithWaste = null;
+    var wasteTiles = null;
+    var boxes = null;
+    var leftoverTiles = null;
+    var totalCost = null;
+    var costPerSqft = null;
+    var costPerSqm = null;
+    var coveragePerBoxSqft = null;
+
+    if (mode === "dimensions") {
+      if (!isNaN(length) && length > 0) lengthIn = lengthUnit === "m" ? length * M_TO_IN : length * FT_TO_IN;
+      if (!isNaN(width) && width > 0) widthIn = lengthUnit === "m" ? width * M_TO_IN : width * FT_TO_IN;
+      if (lengthIn !== null && widthIn !== null) {
+        areaSqft = (lengthIn * widthIn) / 144;
+        areaSqm = areaSqft * SQFT_TO_SQM;
+      }
+    } else {
+      if (!isNaN(area) && area > 0) {
+        areaSqft = areaUnit === "sqm" ? area * SQM_TO_SQFT : area;
+        areaSqm = areaSqft * SQFT_TO_SQM;
+      }
+    }
+    if (!isNaN(tileWidth) && tileWidth > 0) tileWidthIn = dimUnit === "mm" ? tileWidth * MM_TO_IN : tileWidth;
+    if (!isNaN(tileHeight) && tileHeight > 0) tileHeightIn = dimUnit === "mm" ? tileHeight * MM_TO_IN : tileHeight;
+    if (!isNaN(grout) && grout >= 0) groutIn = dimUnit === "mm" ? grout * MM_TO_IN : grout;
+
+    if (errors.length === 0) {
+      moduleWidthIn = tileWidthIn + groutIn;
+      moduleHeightIn = tileHeightIn + groutIn;
+      tileAreaSqft = (tileWidthIn * tileHeightIn) / 144;
+
+      if (mode === "dimensions") {
+        columns = ceilSafe(lengthIn / moduleWidthIn);
+        rows = ceilSafe(widthIn / moduleHeightIn);
+        layoutTiles = rows * columns;
+        tilesNeat = layoutTiles;
+      } else {
+        tilesNeat = ceilSafe((areaSqft * 144) / (moduleWidthIn * moduleHeightIn));
+      }
+
+      tilesWithWaste = ceilSafe(tilesNeat * (1 + wastePct / 100));
+      wasteTiles = tilesWithWaste - tilesNeat;
+      boxes = ceilSafe(tilesWithWaste / tilesPerBox);
+      leftoverTiles = boxes * tilesPerBox - tilesWithWaste;
+      totalCost = boxes * pricePerBox;
+      costPerSqft = totalCost / areaSqft;
+      costPerSqm = totalCost / areaSqm;
+      coveragePerBoxSqft = (tilesPerBox * tileWidthIn * tileHeightIn) / 144;
+
+      if (grout === 0) {
+        notes.push("Grout line is 0 (butt-jointed tile). Most tile jobs use a 1/16–1/8 in (1.5–3 mm) grout line; add one if you plan to grout.");
+      }
+      if (wastePct === 0) {
+        notes.push("Waste allowance is 0%. Most tile jobs use 5–10% extra for cuts, breakage and future repairs.");
+      }
+      if (mode === "dimensions" && (lengthIn < moduleWidthIn || widthIn < moduleHeightIn)) {
+        notes.push("One room dimension is smaller than a single tile module, so the layout counts one full tile across that edge. Check that dimensions and tile size use the same unit.");
+      }
+      if (boxes !== null && boxes >= 100) {
+        notes.push("That is a large order (" + boxes + " boxes). Double-check the area and units before buying.");
+      }
+    }
+
+    var ok = errors.length === 0;
+    return {
+      ok: ok,
+      errors: errors,
+      notes: notes,
+      mode: mode,
+      lengthUnit: lengthUnit,
+      areaUnit: areaUnit,
+      dimUnit: dimUnit,
+      lengthIn: lengthIn === null ? null : roundTo(lengthIn, 2),
+      widthIn: widthIn === null ? null : roundTo(widthIn, 2),
+      areaSqft: areaSqft === null ? null : roundTo(areaSqft, 2),
+      areaSqm: areaSqm === null ? null : roundTo(areaSqm, 2),
+      tileWidthIn: tileWidthIn === null ? null : roundTo(tileWidthIn, 3),
+      tileHeightIn: tileHeightIn === null ? null : roundTo(tileHeightIn, 3),
+      groutIn: groutIn === null ? null : roundTo(groutIn, 3),
+      moduleWidthIn: moduleWidthIn === null ? null : roundTo(moduleWidthIn, 3),
+      moduleHeightIn: moduleHeightIn === null ? null : roundTo(moduleHeightIn, 3),
+      tileAreaSqft: tileAreaSqft === null ? null : roundTo(tileAreaSqft, 4),
+      rows: rows,
+      columns: columns,
+      layoutTiles: layoutTiles,
+      tilesNeat: tilesNeat,
+      tilesWithWaste: tilesWithWaste,
+      wasteTiles: wasteTiles,
+      tilesPerBox: isNaN(tilesPerBox) ? null : tilesPerBox,
+      boxes: boxes,
+      leftoverTiles: leftoverTiles,
+      pricePerBox: isNaN(pricePerBox) ? null : pricePerBox,
+      totalCost: totalCost === null ? null : roundTo(totalCost, 2),
+      costPerSqft: costPerSqft === null ? null : roundTo(costPerSqft, 2),
+      costPerSqm: costPerSqm === null ? null : roundTo(costPerSqm, 2),
+      coveragePerBoxSqft: coveragePerBoxSqft === null ? null : roundTo(coveragePerBoxSqft, 2)
+    };
+  }
+
+  root.calcTool = calcTool;
+  if (typeof module !== "undefined" && module.exports) module.exports = { calcTool: calcTool };
+})(typeof window !== "undefined" ? window : (typeof globalThis !== "undefined" ? globalThis : this));
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    mode: $("mode"),
+    length: $("length"), width: $("width"), lengthUnit: $("length-unit"),
+    area: $("area"), areaUnit: $("area-unit"),
+    tileWidth: $("tile-width"), tileHeight: $("tile-height"), dimUnit: $("dim-unit"), grout: $("grout"),
+    wastePct: $("waste-pct"), tilesPerBox: $("tiles-per-box"), pricePerBox: $("price-per-box")
+  };
+  var lastResult = null;
+
+  function trimNum(x, maxDigits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var d = maxDigits === undefined ? 2 : maxDigits;
+    var f = Math.pow(10, d);
+    var v = Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+    if (Math.abs(v - Math.round(v)) < 1e-9) return String(Math.round(v));
+    return String(v);
+  }
+  function money(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return "$" + x.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function unitLabels() {
+    var dim = fields.dimUnit.value;
+    var lu = fields.lengthUnit.value;
+    $("unit-length").textContent = lu;
+    $("unit-width").textContent = lu;
+    $("unit-tile-w").textContent = dim;
+    $("unit-tile-h").textContent = dim;
+    $("unit-grout").textContent = dim;
+    if (dim === "in") {
+      $("hint-grout").textContent = "1/8 in = 3.18 mm is a common floor-tile grout line. Enter 0 for butt-jointed tile.";
+    } else {
+      $("hint-grout").textContent = "3 mm is a common floor-tile grout line; 1.5–2 mm suits wall tile. Enter 0 for butt-jointed tile.";
+    }
+    var isArea = fields.mode.value === "area";
+    $("dimensions-group").hidden = isArea;
+    $("area-group").hidden = !isArea;
+  }
+  function readInputs() {
+    return {
+      mode: fields.mode.value,
+      length: fields.length.value,
+      width: fields.width.value,
+      lengthUnit: fields.lengthUnit.value,
+      area: fields.area.value,
+      areaUnit: fields.areaUnit.value,
+      tileWidth: fields.tileWidth.value,
+      tileHeight: fields.tileHeight.value,
+      dimUnit: fields.dimUnit.value,
+      grout: fields.grout.value,
+      wastePct: fields.wastePct.value,
+      tilesPerBox: fields.tilesPerBox.value,
+      pricePerBox: fields.pricePerBox.value
+    };
+  }
+  function showMessages(el, messages, heading) {
+    el.textContent = "";
+    if (!messages || messages.length === 0) { el.hidden = true; return; }
+    if (heading) {
+      var p = document.createElement("p");
+      var strong = document.createElement("strong");
+      strong.textContent = heading;
+      p.appendChild(strong);
+      el.appendChild(p);
+    }
+    if (messages.length === 1) {
+      var single = document.createElement("p");
+      single.textContent = messages[0];
+      el.appendChild(single);
+    } else {
+      var ul = document.createElement("ul");
+      messages.forEach(function (text) {
+        var li = document.createElement("li");
+        li.textContent = text;
+        ul.appendChild(li);
+      });
+      el.appendChild(ul);
+    }
+    el.hidden = false;
+  }
+  function setStat(id, value) { $(id).textContent = value; }
+  function dimText(inches, dimUnit) {
+    if (inches === null || inches === undefined || !isFinite(inches)) return "—";
+    if (dimUnit === "mm") return trimNum(inches * 25.4, 1) + " mm (" + trimNum(inches, 3) + " in)";
+    return trimNum(inches, 3) + " in (" + trimNum(inches * 25.4, 1) + " mm)";
+  }
+
+  function render() {
+    unitLabels();
+    var inputs = readInputs();
+    var r = window.calcTool(inputs);
+    lastResult = r;
+    var errEl = $("result-message"), warnEl = $("warn-note");
+    showMessages(errEl, r.errors, "Check these inputs");
+
+    var statIds = ["out-tiles", "out-boxes", "out-layout", "out-cost"];
+    var bdIds = ["bd-area", "bd-tile", "bd-grout", "bd-module", "bd-layout", "bd-tiles", "bd-waste", "bd-tiles-waste", "bd-per-box", "bd-boxes", "bd-leftover", "bd-price", "bd-cost", "bd-cost-sqft", "bd-cost-sqm", "bd-coverage"];
+    if (!r.ok) {
+      statIds.forEach(function (id) { setStat(id, "—"); });
+      bdIds.forEach(function (id) { setStat(id, "—"); });
+      $("out-tiles-sub").textContent = "Fix the highlighted inputs to see an estimate";
+      $("out-boxes-sub").textContent = "Rounded up to whole boxes";
+      $("out-layout-sub").textContent = "Rows × columns";
+      $("out-cost-sub").textContent = "Boxes × price per box";
+      $("results-sub").textContent = "Enter valid measurements to calculate tiles.";
+      warnEl.hidden = true;
+      $("copy-status").textContent = "";
+      return;
+    }
+
+    var isAreaMode = r.mode === "area";
+    var areaUnitText = isAreaMode ? (inputs.areaUnit === "sqm" ? "m²" : "sq ft") : (inputs.lengthUnit === "m" ? "m" : "ft");
+    if (isAreaMode) {
+      $("results-sub").textContent = "For " + trimNum(Number(inputs.area), 2) + " " + areaUnitText + " of " +
+        trimNum(Number(inputs.tileWidth), 3) + " × " + trimNum(Number(inputs.tileHeight), 3) + " " + inputs.dimUnit +
+        " tile with " + trimNum(Number(inputs.grout), 3) + " " + inputs.dimUnit + " grout.";
+    } else {
+      $("results-sub").textContent = "For a " + trimNum(Number(inputs.length), 2) + " " + areaUnitText + " × " +
+        trimNum(Number(inputs.width), 2) + " " + areaUnitText + " space with " +
+        trimNum(Number(inputs.tileWidth), 3) + " × " + trimNum(Number(inputs.tileHeight), 3) + " " + inputs.dimUnit +
+        " tile and " + trimNum(Number(inputs.grout), 3) + " " + inputs.dimUnit + " grout.";
+    }
+
+    setStat("out-tiles", r.tilesWithWaste + (r.tilesWithWaste === 1 ? " tile" : " tiles"));
+    $("out-tiles-sub").textContent = r.tilesNeat + " tiles without waste + " + trimNum(Number(inputs.wastePct), 2) + "% waste (" + r.wasteTiles + " extra)";
+    setStat("out-boxes", r.boxes + (r.boxes === 1 ? " box" : " boxes"));
+    $("out-boxes-sub").textContent = trimNum(r.tilesPerBox, 2) + " tiles per box · " + r.leftoverTiles + (r.leftoverTiles === 1 ? " tile left over" : " tiles left over");
+    if (isAreaMode) {
+      setStat("out-layout", "—");
+      $("out-layout-sub").textContent = "Switch to room dimensions to see rows × columns";
+    } else {
+      setStat("out-layout", r.columns + " × " + r.rows);
+      $("out-layout-sub").textContent = r.columns + " columns × " + r.rows + " rows = " + r.layoutTiles + " tile positions";
+    }
+    setStat("out-cost", money(r.totalCost));
+    $("out-cost-sub").textContent = money(r.costPerSqft) + " per sq ft · " + r.boxes + " × " + money(r.pricePerBox) + " per box";
+
+    setStat("bd-area", trimNum(r.areaSqft, 2) + " sq ft (" + trimNum(r.areaSqm, 2) + " m²)");
+    setStat("bd-tile", dimText(r.tileWidthIn, r.dimUnit) + " × " + dimText(r.tileHeightIn, r.dimUnit));
+    setStat("bd-grout", dimText(r.groutIn, r.dimUnit));
+    setStat("bd-module", trimNum(r.moduleWidthIn, 3) + " × " + trimNum(r.moduleHeightIn, 3) + " in");
+    setStat("bd-layout", isAreaMode ? "Not available in total area mode" : (r.columns + " columns × " + r.rows + " rows"));
+    setStat("bd-tiles", isAreaMode ? (r.tilesNeat + " tiles (area ÷ module)") : (r.layoutTiles + " tiles (" + r.columns + " × " + r.rows + ")"));
+    setStat("bd-waste", trimNum(Number(inputs.wastePct), 2) + "% = " + r.wasteTiles + " extra tiles");
+    setStat("bd-tiles-waste", r.tilesWithWaste + (r.tilesWithWaste === 1 ? " tile" : " tiles"));
+    setStat("bd-per-box", trimNum(r.tilesPerBox, 2) + " tiles");
+    setStat("bd-boxes", r.boxes + (r.boxes === 1 ? " box" : " boxes"));
+    setStat("bd-leftover", r.leftoverTiles + (r.leftoverTiles === 1 ? " tile" : " tiles"));
+    setStat("bd-price", money(r.pricePerBox) + " per box");
+    setStat("bd-cost", money(r.totalCost));
+    setStat("bd-cost-sqft", money(r.costPerSqft));
+    setStat("bd-cost-sqm", money(r.costPerSqm));
+    setStat("bd-coverage", trimNum(r.coveragePerBoxSqft, 2) + " sq ft per box (" + trimNum(r.coveragePerBoxSqft * 0.09290304, 2) + " m²)");
+
+    var warnings = [];
+    r.notes.forEach(function (n) { warnings.push(n); });
+    showMessages(warnEl, warnings, "Worth checking");
+    $("copy-status").textContent = "";
+  }
+
+  function summaryText() {
+    var r = lastResult;
+    if (!r || !r.ok) return "";
+    var lines = [];
+    lines.push("Tile estimate — Fieldnote");
+    lines.push($("results-sub").textContent);
+    lines.push("Tiles needed: " + r.tilesWithWaste + " (" + r.tilesNeat + " without waste + " + r.wasteTiles + " extra for " + trimNum(Number(fields.wastePct.value), 2) + "% waste)");
+    lines.push("Boxes to buy: " + r.boxes + " × " + trimNum(r.tilesPerBox, 2) + " tiles per box (" + r.leftoverTiles + " tiles left over)");
+    if (r.mode === "dimensions") lines.push("Layout: " + r.columns + " columns × " + r.rows + " rows = " + r.layoutTiles + " tile positions");
+    else lines.push("Layout: not available in total area mode");
+    lines.push("Area: " + trimNum(r.areaSqft, 2) + " sq ft (" + trimNum(r.areaSqm, 2) + " m²)");
+    lines.push("Tile + grout module: " + trimNum(r.moduleWidthIn, 3) + " × " + trimNum(r.moduleHeightIn, 3) + " in");
+    lines.push("Estimated material cost: " + money(r.totalCost) + " (" + r.boxes + " boxes × " + money(r.pricePerBox) + ")");
+    lines.push("Cost per sq ft: " + money(r.costPerSqft) + "; cost per m²: " + money(r.costPerSqm));
+    if (r.notes.length) lines.push("Notes: " + r.notes.join(" "));
+    return lines.join("\n");
+  }
+
+  function copyResult() {
+    var text = summaryText();
+    var status = $("copy-status");
+    if (!text) { status.textContent = "Fix the input errors first, then copy the estimate."; return; }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var copied = false;
+      try { copied = document.execCommand("copy"); } catch (e) { copied = false; }
+      document.body.removeChild(ta);
+      status.textContent = copied ? "Estimate copied to the clipboard." : "Could not copy automatically. Select the estimate text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        status.textContent = "Estimate copied to the clipboard.";
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function setDefaultExample() {
+    fields.mode.value = "dimensions";
+    fields.length.value = "10";
+    fields.width.value = "10";
+    fields.lengthUnit.value = "ft";
+    fields.area.value = "100";
+    fields.areaUnit.value = "sqft";
+    fields.tileWidth.value = "12";
+    fields.tileHeight.value = "12";
+    fields.dimUnit.value = "in";
+    fields.grout.value = "0.125";
+    fields.wastePct.value = "10";
+    fields.tilesPerBox.value = "10";
+    fields.pricePerBox.value = "40";
+    render();
+  }
+
+  function loadWorkedExample() {
+    fields.mode.value = "area";
+    fields.length.value = "10";
+    fields.width.value = "10";
+    fields.lengthUnit.value = "ft";
+    fields.area.value = "20";
+    fields.areaUnit.value = "sqm";
+    fields.tileWidth.value = "600";
+    fields.tileHeight.value = "300";
+    fields.dimUnit.value = "mm";
+    fields.grout.value = "3";
+    fields.wastePct.value = "5";
+    fields.tilesPerBox.value = "6";
+    fields.pricePerBox.value = "30";
+    render();
+  }
+
+  Object.keys(fields).forEach(function (key) {
+    fields[key].addEventListener("input", render);
+    fields[key].addEventListener("change", render);
+  });
+  $("calc-btn").addEventListener("click", render);
+  $("reset-btn").addEventListener("click", setDefaultExample);
+  $("example-btn").addEventListener("click", loadWorkedExample);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  render();
+})();
+</script>
+</body>
+</html>

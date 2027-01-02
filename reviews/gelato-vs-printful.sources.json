@@ -1,0 +1,753 @@
+{
+  "page": "store/site/reviews/gelato-vs-printful.html",
+  "slug": "gelato-vs-printful",
+  "primary_keyword": "gelato vs printful",
+  "checked_date": "2026-12-31",
+  "disclosure": "Visible affiliate disclosure at the top of the article body, before the eyebrow, headline and first paragraph: Fieldnote may earn a commission if a reader signs up for Gelato or Printful through a link on the page, at no extra cost; Fieldnote is not affiliated with either company.",
+  "methodology": "Comparison criteria: global fulfillment network; base costs and shipping by region; product catalog and quality; integration and branding; verdict for international sellers. Every factual claim below was read from the vendor's official pricing, print-on-demand, shipping, quality, integrations or help-center pages on the checked date and is quoted verbatim. Recommendations in the verdict are Fieldnote's assessment of those cited facts; no lab benchmarks, user surveys, star ratings or testimonials are used.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:gelato:website}}",
+      "program": "gelato",
+      "destination": "website",
+      "purpose": "Gelato website link in the intro CTA row and the Gelato shipping/catalog paragraph",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:gelato:signup}}",
+      "program": "gelato",
+      "destination": "signup",
+      "purpose": "Gelato signup link in the verdict CTA row",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    },
+    {
+      "token": "{{AFFILIATE:printful:website}}",
+      "program": "printful",
+      "destination": "website",
+      "purpose": "Printful website link in the intro CTA row",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    },
+    {
+      "token": "{{AFFILIATE:printful:signup}}",
+      "program": "printful",
+      "destination": "signup",
+      "purpose": "Printful signup link in the verdict CTA row",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    }
+  ],
+  "affiliate_token_rules": "All outbound commercial links use only the placeholder tokens listed above with rel=\"sponsored nofollow\". No live affiliate URLs, tracking IDs or commission figures appear in the page. The integration pass replaces each token with the approved tracking link for the matching program. Official vendor pages cited as sources are plain informational links marked rel=\"nofollow noopener\", not affiliate links.",
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Gelato",
+      "title": "Print on demand: create and sell custom products",
+      "url": "https://www.gelato.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S02",
+      "publisher": "Gelato",
+      "title": "Pricing",
+      "url": "https://www.gelato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S03",
+      "publisher": "Gelato",
+      "title": "Gelato+ plans and features",
+      "url": "https://www.gelato.com/plus",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S04",
+      "publisher": "Gelato",
+      "title": "Shipping and delivery",
+      "url": "https://www.gelato.com/shipping-and-delivery",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S05",
+      "publisher": "Gelato Help Center",
+      "title": "Getting Started with Shipping",
+      "url": "https://support.gelato.com/en/articles/8996174-getting-started-with-shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S06",
+      "publisher": "Gelato Help Center",
+      "title": "Where can I find the flat rates for shipping?",
+      "url": "https://support.gelato.com/en/articles/8996177-where-can-i-find-the-flat-rates-for-shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S07",
+      "publisher": "Gelato Help Center",
+      "title": "Do you support all products and formats in all countries?",
+      "url": "https://support.gelato.com/en/articles/8996118-do-you-support-all-products-and-formats-in-all-countries",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S08",
+      "publisher": "Gelato Help Center",
+      "title": "What are the shipping options for my orders?",
+      "url": "https://support.gelato.com/en/articles/8996176-what-are-the-shipping-options-for-my-orders",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S09",
+      "publisher": "Gelato Help Center",
+      "title": "Gelato's global shipping network",
+      "url": "https://support.gelato.com/en/articles/8996190-gelato-s-global-shipping-network",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S10",
+      "publisher": "Gelato",
+      "title": "Gelato's quality commitment",
+      "url": "https://www.gelato.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S11",
+      "publisher": "Gelato",
+      "title": "Integrate with Gelato",
+      "url": "https://www.gelato.com/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S12",
+      "publisher": "Gelato Help Center",
+      "title": "How quickly do you deliver?",
+      "url": "https://support.gelato.com/en/articles/8996050-how-quickly-do-you-deliver",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S13",
+      "publisher": "Printful",
+      "title": "Printful pricing",
+      "url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S14",
+      "publisher": "Printful",
+      "title": "Print on Demand for Individuals and Brands",
+      "url": "https://www.printful.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S15",
+      "publisher": "Printful",
+      "title": "Shipping Speeds & Pricing",
+      "url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S16",
+      "publisher": "Printful",
+      "title": "Product and Service Quality",
+      "url": "https://www.printful.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S17",
+      "publisher": "Printful",
+      "title": "Ecommerce Dropshipping Integrations",
+      "url": "https://www.printful.com/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S18",
+      "publisher": "Printful Help Center",
+      "title": "Where are the Printful fulfillment centers located?",
+      "url": "https://help.printful.com/hc/en-us/articles/50265275089041-Where-are-the-Printful-fulfillment-centers-located",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S19",
+      "publisher": "Printful Help Center",
+      "title": "Can I use Printful in my country?",
+      "url": "https://help.printful.com/hc/en-us/articles/50260105614481-Can-I-use-Printful-in-my-country",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S20",
+      "publisher": "Printful Help Center",
+      "title": "Can I use Printful Enterprise for my international business?",
+      "url": "https://help.printful.com/hc/en-us/articles/50265735597585-Can-I-use-Printful-Enterprise-for-my-international-business",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "claims": [
+    {
+      "id": "G01",
+      "product": "gelato",
+      "section": "Global fulfillment network",
+      "claim": "Gelato's print-on-demand page lists 250+ print partners worldwide, 32 countries with local production and 650+ products.",
+      "quote": "250+ print partners worldwide · 32 countries with local production · 650+ products to design and sell",
+      "source_url": "https://www.gelato.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G02",
+      "product": "gelato",
+      "section": "Global fulfillment network",
+      "claim": "Gelato says 90% of orders arrive within 5 days (marketing figure).",
+      "quote": "90% of orders delivered within 5 days",
+      "source_url": "https://www.gelato.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G03",
+      "product": "gelato",
+      "section": "Global fulfillment network",
+      "claim": "Gelato's print-on-demand page cites 60+ logistics partners delivering with tracking.",
+      "quote": "one of 250+ print partners in 32 countries makes it near your customer, and 60+ logistics partners deliver it with tracking. 90% of orders arrive within 5 days.",
+      "source_url": "https://www.gelato.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G04",
+      "product": "gelato",
+      "section": "Global fulfillment network",
+      "claim": "Gelato's help center cites local production in 32 countries, 140+ print partners and delivery to over 200 countries.",
+      "quote": "We offer global delivery to over 200 countries and have established local production in 32 countries, supported by a network exceeding 140 print partners.",
+      "source_url": "https://support.gelato.com/en/articles/8996118-do-you-support-all-products-and-formats-in-all-countries",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G05",
+      "product": "gelato",
+      "section": "Global fulfillment network",
+      "claim": "Gelato says 95% of orders are produced in the same country as their delivery destination.",
+      "quote": "Despite occasional international routing, Gelato maintains a high rate of local production, with 95% of orders produced in the same country as their delivery destination.",
+      "source_url": "https://support.gelato.com/en/articles/8996174-getting-started-with-shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G06",
+      "product": "gelato",
+      "section": "Global fulfillment network",
+      "claim": "Gelato says routing depends on stock availability, production capacity and logistics, and customs fees may apply on internationally routed shipments.",
+      "quote": "While Gelato strives to produce orders as close to the delivery address as possible, factors like stock availability, production capacity, and logistics determine the optimal production location. … For international shipments, customs fees may apply based on local regulations.",
+      "source_url": "https://support.gelato.com/en/articles/8996174-getting-started-with-shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G07",
+      "product": "gelato",
+      "section": "Global fulfillment network",
+      "claim": "Gelato says it ships on pallets for orders weighing over 28 kg.",
+      "quote": "we will ship on pallets for orders weighing over 28kg.",
+      "source_url": "https://support.gelato.com/en/articles/8996176-what-are-the-shipping-options-for-my-orders",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G08",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato has no upfront costs and does not charge commission; you pay the product and shipping cost per order.",
+      "quote": "There are no upfront costs, and Gelato does not charge commission. … You only pay for what you order from Gelato. There are no additional fees or commission.",
+      "source_url": "https://www.gelato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G09",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato's Free plan is $0 forever; Gelato+ is $29.99/month billed monthly or $19.99/month billed annually, saving $120/yr; Platinum is custom-priced.",
+      "quote": "FREE $0/forever · Gelato+ $29.99/month billed monthly · $19.99/month billed annually (Save $120/yr) · Platinum Custom pricing",
+      "source_url": "https://www.gelato.com/plus",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G10",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato+ includes up to 33% off products, 800+ premium mockups, AI creator tools and branded packaging options.",
+      "quote": "Product discounts: Up to 33% · 800+ premium mockups: Full access · Branded labels and packaging inserts available for posters",
+      "source_url": "https://www.gelato.com/plus",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G11",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato starting product prices: T-shirts from $9.29, hoodies from $21.59, wall art from $3.99, mugs from $6.26, phone cases from $7.35, water bottles from $15.05, tote bags from $9.32, pet products from $17.41, hats from $12.50, photo books from $7.69, greeting cards from $5.21, canvas from $11.69.",
+      "quote": "T-shirts From $9.29 · Hoodies From $21.59 · Wall art From $3.99 · Mugs From $6.26 · Phone cases From $7.35 · Water bottles From $15.05 · Tote bags From $9.32 · Pet products From $17.41 · Hats From $12.50 · Photo books From $7.69 · Greeting cards From $5.21 · Canvas From $11.69",
+      "source_url": "https://www.gelato.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G12",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato offers a multi-currency wallet, accepts USD, EUR, GBP, JPY and more, and notifies buyers of VAT/tax at checkout where applicable.",
+      "quote": "We accept USD, EUR, GBP, JPY, and more. … Multi-currency wallet … Where VAT and tax is applicable we will notify you at the checkout before completing your order.",
+      "source_url": "https://www.gelato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G13",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato's flat shipping rates apply to most products within geographical zones: USA, Europe, Germany, UK/Ireland, Scandinavia (Denmark, Norway, Sweden), EFTA States excluding Norway (Iceland, Liechtenstein, Switzerland), Canada, Australia/New Zealand, Brazil, Singapore and Worldwide.",
+      "quote": "The defined geographical areas include: USA · Europe · Germany · UK/Ireland · Scandinavia: Denmark, Norway, Sweden · EFTA States (excluding Norway): Iceland, Liechtenstein, Switzerland · Canada · Australia/New Zealand · Brazil · Singapore · Worldwide: Rest of the World",
+      "source_url": "https://support.gelato.com/en/articles/8996177-where-can-i-find-the-flat-rates-for-shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G14",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato's flat rates are displayed on product pages in the catalog, set in EUR with a fixed exchange rate applied at order time, and differentiate the first product from additional products.",
+      "quote": "While our flat shipping rates are set in EUR, we automatically apply the current fixed exchange rate if you sell in a different currency. … The provided rates represent the standard shipping costs. These rates differentiate between the first product in an order and any additional products within the same order.",
+      "source_url": "https://support.gelato.com/en/articles/8996177-where-can-i-find-the-flat-rates-for-shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G15",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato says Standard/Economy delivery is typically 2–4 days domestic and 4–6 days international, with Express available in most countries.",
+      "quote": "In most countries, you can choose between Standard/Economy (typical domestic delivery within 2-4 days, international delivery within 4-6 days) and Express Shipping (prioritized expedited delivery).",
+      "source_url": "https://support.gelato.com/en/articles/8996174-getting-started-with-shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G16",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato says domestic standard parcel delivery normally takes between 2 and 4 days.",
+      "quote": "Delivery time for domestic standard parcel delivery normally takes between 2-4 days.",
+      "source_url": "https://support.gelato.com/en/articles/8996176-what-are-the-shipping-options-for-my-orders",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G17",
+      "product": "gelato",
+      "section": "Base costs and shipping by region",
+      "claim": "Gelato's help center says it partners with over 40 shipping providers globally.",
+      "quote": "Gelato partners with over 40 shipping providers globally to ensure efficient and reliable product delivery.",
+      "source_url": "https://support.gelato.com/en/articles/8996190-gelato-s-global-shipping-network",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G18",
+      "product": "gelato",
+      "section": "Product catalog and quality",
+      "claim": "Gelato says each product is validated by hand and visually inspected before printing, and undergoes a final quality check after printing and before packaging.",
+      "quote": "Each product is validated by hand and visually inspected before printing. … After printing and before packaging, each product undergoes a final quality check by the production team.",
+      "source_url": "https://www.gelato.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G19",
+      "product": "gelato",
+      "section": "Product catalog and quality",
+      "claim": "Gelato audits production partners before they join its network, conducts periodic reviews and removes partners that do not meet its standards; it offers a free reprint if an item does not meet its quality standards (terms apply).",
+      "quote": "We audit production partners before they join our network and conduct periodic reviews to ensure consistent quality. … Partners not meeting our standards are removed from the network. … Free reprints: If an item doesn’t meet our quality standards, we offer a free reprint (Terms and Conditions apply).",
+      "source_url": "https://www.gelato.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G20",
+      "product": "gelato",
+      "section": "Integration and branding",
+      "claim": "Gelato connects Shopify, Etsy, WooCommerce, TikTok Shop, Amazon, Wix, Squarespace, BigCommerce and custom stores via API.",
+      "quote": "Connect Shopify, Etsy, WooCommerce, TikTok Shop, Amazon, Wix, Squarespace, BigCommerce, or your custom store via API.",
+      "source_url": "https://www.gelato.com/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G21",
+      "product": "gelato",
+      "section": "Integration and branding",
+      "claim": "Gelato's TikTok Shop integration is currently available for US and UK sellers.",
+      "quote": "Gelato’s TikTok Shop integration is currently available for US and UK sellers.",
+      "source_url": "https://www.gelato.com/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G22",
+      "product": "gelato",
+      "section": "Integration and branding",
+      "claim": "Gelato's API is described as a REST gateway to its production partners accessed over HTTPS with authentication; the page cites 100+ production partners.",
+      "quote": "Our print on demand API provides a gateway from your online store to our 100+ production partners worldwide. … Our print API is securely accessed over HTTPS and can only be used by authenticated clients. It is based on RESTful principles",
+      "source_url": "https://www.gelato.com/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G23",
+      "product": "gelato",
+      "section": "Integration and branding",
+      "claim": "Gelato's company name appears as the sender on shipping labels, and branded labels and packaging inserts start at $0.49 each and are available with a Gelato+ subscription.",
+      "quote": "While your company name appears as the sender on shipping labels, branded packaging and insert labels are available with Gelato+ subscription. … Inserts and labels start at $0.49 each.",
+      "source_url": "https://www.gelato.com/plus",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "G24",
+      "product": "gelato",
+      "section": "Integration and branding",
+      "claim": "Gelato+ includes 800+ premium mockups and AI-powered tools such as Magic Mockups, Instant Collections and Velocity Switch.",
+      "quote": "800+ premium mockups for your products · Full access … Magic Mockups puts your products in real-life scenes, without a photo shoot. Instant Collections puts your designs onto a whole product category at once. Velocity Switch moves your products and store from another provider to Gelato",
+      "source_url": "https://www.gelato.com/plus",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P01",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful Free is $0/month with access to 638 custom products, in-house production with quality-checked fulfillment, unlimited stores and 10 Quick Stores, free Design Maker and Mockup Generator, selling on 20+ platforms and 24/7 support.",
+      "quote": "$0 /month … Access to 638 custom products · In-house production with automatic, quality-checked fulfillment for every order. · Unlimited stores and 10 Quick Stores · Free Design Maker and Mockup Generator · Sell on 20+ ecommerce platforms and marketplaces · 24/7 customer support",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P02",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful Growth is $24.99/month, free when you reach $12K/year in sales, with a 14-day trial, up to 33% off product pricing, 9% off product branding, 25% off sample orders and an exclusive large front print for selected products.",
+      "quote": "$24.99 /month · Free when you reach $12K/year in sales · Start a 14-day trial · Up to 33% off product pricing for bigger margins or lower prices · 9% off product branding · 25% off sample orders · Exclusive large front print for selected products",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P03",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful Enterprise is custom-priced.",
+      "quote": "Enterprise · Custom pricing",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P04",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful's base price covers the blank product, one print or embroidery design placement and fulfillment, and prices may vary slightly by fulfillment location.",
+      "quote": "The base price shown in our catalog covers: The blank product · One print or embroidery design placement · Fulfillment · Prices may vary slightly by fulfillment location.",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P05",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful extras include additional print or embroidery placements, one-time embroidery digitization, premium Getty images, custom labels and branded packaging and inserts.",
+      "quote": "Pay extra for additional features: Additional print or embroidery placements · One-time embroidery digitization fee for new designs · Premium images from Getty · Custom labels · Branded packaging and inserts",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P06",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful charges $0.99 per printed inside apparel label and $2.49 per printed outside apparel label.",
+      "quote": "Printed inside apparel labels ($0.99 per label) · Printed outside apparel labels ($2.49 per label)",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P07",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful embroidery digitization is $2.95–$6.50 per design (one-time); extra embroidery designs cost $2.95 per additional placement; premium images cost $1 per image, placement and item sold.",
+      "quote": "Digitization fee – $2.95-$6.50 per design (one-time) · Extra embroidery designs ($2.95 per additional placement) · Premium Images for your designs ($1 per image, placement, and item sold)",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P08",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful's pricing calculator shows the Unisex Staple T-Shirt (Bella + Canvas 3001) starting from $11.92.",
+      "quote": "Unisex Staple T-Shirt · Bella + Canvas 3001 · Starting from $11.92",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P09",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful charges tax based on the customer's location and ships from the fulfillment center nearest the customer; shipping costs depend on product type, order size and destination.",
+      "quote": "Printful also charges tax based on your customer’s location. … We ship from the fulfillment center nearest to your customer to reduce cost and delivery time. Shipping costs depend on product type, order size, and destination.",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P10",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful covers a free reprint or refund if a manufacturing error occurs.",
+      "quote": "If a manufacturing error occurs, we cover a free reprint or refund.",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P11",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful shirt single-product Standard shipping rates: USA $4.95 (+$2.20 additional), Europe $4.99 (+$1.45), UK $4.79 (+$1.50), EFTA States $10.39 (+$1.10), Canada $8.59 (+$1.95), Australia/New Zealand $7.99 (+$1.40), Japan $4.95 (+$2.00), Brazil $12.49 (+$6.00), Worldwide $12.49 (+$6.00).",
+      "quote": "Shirts — USA $4.95 +$2.20 · Europe $4.99 +$1.45 · UK $4.79 +$1.50 · EFTA States $10.39 +$1.10 · Canada $8.59 +$1.95 · Australia / New Zealand $7.99 +$1.40 · Japan $4.95 +$2.00 · Brazil $12.49 +$6.00 · Worldwide $12.49 +$6.00",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P12",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful hoodie and sweatshirt single-product Standard shipping rates: USA $8.79, Europe $7.29, UK $7.29, Canada $10.59, Australia/New Zealand $12.49, Japan $7.89, Brazil and Worldwide $17.69.",
+      "quote": "Hoodies, sweatshirts, pullovers, jackets, sweatpants, joggers, pants — USA $8.79 +$2.50 · Europe $7.29 +$2.40 · UK $7.29 +$2.40 · EFTA States $11.39 +$2.20 · Canada $10.59 +$2.35 · Australia / New Zealand $12.49 +$2.25 · Japan $7.89 +$2.60 · Brazil $17.69 +$8.00 · Worldwide $17.69 +$8.00",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P13",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful 11 oz mug single-product Standard shipping rates: USA $6.69, Europe $5.39, UK $5.19, Canada $8.09, Australia/New Zealand $8.69, Japan $4.99, Brazil and Worldwide $12.49.",
+      "quote": "Mugs — White mugs, Black Mugs (11oz) — USA $6.69 +$3.50 · Europe $5.39 +$2.05 · UK $5.19 +$1.25 · EFTA States $10.79 +$1.75 · Canada $8.09 +$4.70 · Australia / New Zealand $8.69 +$3.65 · Japan $4.99 +$1.60 · Brazil $12.49 +$6.50 · Worldwide $12.49 +$6.50",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P14",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful small poster single-product Standard shipping rates: USA $4.99, Europe $5.79, UK $5.79, Canada $5.69, Australia/New Zealand $6.69, Japan $6.49, Brazil and Worldwide $11.99.",
+      "quote": "Posters — Small — USA $4.99 +$0.40 · Europe $5.79 +$0.30 · UK $5.79 +$0.30 · EFTA States $10.49 +$0.40 · Canada $5.69 +$0.30 · Australia / New Zealand $6.69 +$0.30 · Japan $6.49 +$1.30 · Brazil $11.99 +$1.00 · Worldwide $11.99 +$1.00",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P15",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful charges a $0.40 surcharge on all orders with a US destination address from October 15, 2026 to January 17, 2027, across all shipping methods.",
+      "quote": "From Oct 15, 2026, to Jan 17, 2027, a $0.40 surcharge will be added to all orders with a US destination address, across all shipping methods – the same rate as in 2025.",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P16",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful fulfillment takes 2–5 business days to create a product and fulfill an order.",
+      "quote": "It takes 2–5 business days to create a product and fulfill an order",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P17",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful domestic shipping (US and Canada) offers Flat Rate (Standard) at 3–4 business days after fulfillment and Express at 1–3 business days after fulfillment.",
+      "quote": "Domestic shipping (US and Canada) · Flat Rate (Standard) (3–4 business days after fulfillment) · Express (1–3 business days after fulfillment)",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P18",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful international shipping from the US and Canada lists Flat Rate (Standard) at 5–20 business days after fulfillment, Standard DDP at 3–5 business days (up to 12 business days to the Atlantic region), and Express at 1–3 business days for Canada.",
+      "quote": "International shipping (US and Canada) · Flat Rate (Standard) (5–20 business days after fulfillment) · Standard DDP (3–5 business days after fulfillment, up to 12 business days to the Atlantic region) Canada only · Express (1–3 business days after fulfillment)",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P19",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful international shipping (Europe) lists Flat Rate (Standard) at 5–20 business days after fulfillment, Standard DDP at 3–7 business days after fulfillment, and Express at 1–3 business days for the UK.",
+      "quote": "International shipping (Europe) · Flat Rate (Standard) (5–20 business days after fulfillment) · Standard DDP (3–7 business days after fulfillment) UK only · Express (1–3 business days after fulfillment)",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P20",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful lists restricted destinations including Crimea, Luhansk and Donetsk regions in Ukraine, Russia, Belarus, Ecuador, Cuba, Iran, Syria and North Korea.",
+      "quote": "we don’t ship to the following destinations: Crimea, Luhansk, and Donetsk regions in Ukraine · Russia · Belarus · Ecuador · Cuba · Iran · Syria · North Korea",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P21",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful says some products always ship separately, including mugs, posters, framed posters, canvas, stickers, hats, backpacks, water bottles, notebooks and pillows with stuffing, so mixed orders may ship separately at higher shipping cost.",
+      "quote": "The products we’ll always ship separately* are: snapback hats, trucker hats, dad hats/baseball caps, and visors · backpacks · mugs · stickers · pillows with stuffing · posters · framed posters · canvas · bean bag cases · water bottles · notebooks … Multiple shipment orders will have higher shipping costs than single shipment orders.",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P22",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful says orders shipped from a facility in a different region than the delivery destination may face handling and/or customs fees, and recommends choosing products fulfilled close to the delivery region.",
+      "quote": "If your order is shipped from a facility that's in a different region than your delivery destination, you might have to pay handling and/or customs fees upon delivery. … To avoid customs fees, order products that we fulfill close to your delivery region",
+      "source_url": "https://www.printful.com/shipping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P23",
+      "product": "printful",
+      "section": "Global fulfillment network",
+      "claim": "Printful operates seven in-house fulfillment centers across Europe and North America plus partner facilities in Brazil, Japan and Australia for selected products.",
+      "quote": "We operate seven in-house fulfillment centers across Europe and North America to help ship orders quickly and efficiently. In addition to our core facilities, we also work with partner facilities in Brazil, Japan, and Australia to support local fulfillment for selected Printful products.",
+      "source_url": "https://help.printful.com/hc/en-us/articles/50265275089041-Where-are-the-Printful-fulfillment-centers-located",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P24",
+      "product": "printful",
+      "section": "Global fulfillment network",
+      "claim": "Printful's seven in-house centers are in Riga (Latvia), Barcelona (Spain), Birmingham/Wolverhampton (UK), Charlotte NC (USA), Dallas-area Coppell TX (USA), Tijuana (Mexico) and the Toronto area (Mississauga, Ontario, Canada).",
+      "quote": "Riga, Latvia … Barcelona, Spain … Birmingham, United Kingdom … Charlotte, NC, United States … Dallas, TX, United States … Tijuana, Mexico … Toronto, Canada",
+      "source_url": "https://help.printful.com/hc/en-us/articles/50265275089041-Where-are-the-Printful-fulfillment-centers-located",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P25",
+      "product": "printful",
+      "section": "Global fulfillment network",
+      "claim": "Printful's UK facility fulfills only orders with delivery addresses within the UK due to high international shipping costs from the UK.",
+      "quote": "Due to high international shipping costs from the UK, only orders with delivery addresses within the UK are fulfilled at this facility.",
+      "source_url": "https://help.printful.com/hc/en-us/articles/50265275089041-Where-are-the-Printful-fulfillment-centers-located",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P26",
+      "product": "printful",
+      "section": "Global fulfillment network",
+      "claim": "Printful says orders fulfilled in Tijuana are transferred across the border and shipped domestically within the United States, and the Toronto-area facility handles local fulfillment for the Canadian market.",
+      "quote": "This facility supports the U.S. market. Orders fulfilled there are transferred across the border and shipped domestically within the United States … It handles local fulfillment for the Canadian market, helping reduce shipping times and import-related costs for customers in Canada.",
+      "source_url": "https://help.printful.com/hc/en-us/articles/50265275089041-Where-are-the-Printful-fulfillment-centers-located",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P27",
+      "product": "printful",
+      "section": "Global fulfillment network",
+      "claim": "Printful automatically selects the fulfillment facility based on product availability, stock levels and printing method; sellers cannot manually choose a fulfillment center.",
+      "quote": "Our system automatically selects the most suitable fulfillment facility for each order based on product availability, stock levels, and printing method availability to ensure the most local and efficient fulfillment possible. It’s not possible to manually select a fulfillment center.",
+      "source_url": "https://help.printful.com/hc/en-us/articles/50265275089041-Where-are-the-Printful-fulfillment-centers-located",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P28",
+      "product": "printful",
+      "section": "Global fulfillment network",
+      "claim": "Printful partners with facilities in Japan, Brazil and Australia.",
+      "quote": "We also team up with partner facilities in: Japan · Brazil · Australia",
+      "source_url": "https://help.printful.com/hc/en-us/articles/50260105614481-Can-I-use-Printful-in-my-country",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P29",
+      "product": "printful",
+      "section": "Global fulfillment network",
+      "claim": "Printful Enterprise describes in-house facilities in the United States, Canada, Mexico, the United Kingdom, Spain and Latvia, plus partner facilities in Japan, Brazil, Australia and other regions.",
+      "quote": "We operate in-house facilities in the United States, Canada, Mexico, the United Kingdom, Spain, and Latvia. In addition, we partner with trusted facilities in Japan, Brazil, Australia, and other regions.",
+      "source_url": "https://help.printful.com/hc/en-us/articles/50265735597585-Can-I-use-Printful-Enterprise-for-my-international-business",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P30",
+      "product": "printful",
+      "section": "Product catalog and quality",
+      "claim": "Printful lists 638 custom products.",
+      "quote": "638 Product count",
+      "source_url": "https://www.printful.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P31",
+      "product": "printful",
+      "section": "Product catalog and quality",
+      "claim": "Printful's vendor-published figures include 99.76% of orders meet or exceed customer expectations, 156M items shipped since 2013 and 1M+ items fulfilled every month.",
+      "quote": "99.76% of orders meet or exceed our customer expectations · 156M Items shipped since 2013 · 1M+ Items fulfilled every month",
+      "source_url": "https://www.printful.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P32",
+      "product": "printful",
+      "section": "Product catalog and quality",
+      "claim": "Printful says all products undergo a rigorous 3-step quality control on every order, with checks during printing and a final apparel check before packaging.",
+      "quote": "All products undergo a rigorous 3-step quality control, no matter the scale. … All orders go through our 3-step quality check · check products during printing · final apparel check before packaging",
+      "source_url": "https://www.printful.com/print-on-demand",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P33",
+      "product": "printful",
+      "section": "Product catalog and quality",
+      "claim": "Printful names its production equipment by product type: Kornit DTG apparel, Coloreel unlimited-color embroidery, Happy and Tajima hat embroidery, MS all-over print, Mimaki sublimation, Mimaki UV phone cases and Epson wall art.",
+      "quote": "Kornit series printers and inks for DTG apparel · Coloreel embroidery machines for unlimited color products · Happy and Tajima embroidery machines for hats · MS printers and inks for all-over print products · Mimaki inkjet printers and inks for sublimation products · Mimaki UV printers and inks for phone cases · Epson series printers and inks for wall art",
+      "source_url": "https://www.printful.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P34",
+      "product": "printful",
+      "section": "Product catalog and quality",
+      "claim": "Printful lists print methods including DTG, embroidery, all-over printing, sublimation and direct-to-film (DTF).",
+      "quote": "Direct-to-garment (DTG) · Embroidery · All-over printing · sublimation · Direct-to-film (DTF)",
+      "source_url": "https://www.printful.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P35",
+      "product": "printful",
+      "section": "Integration and branding",
+      "claim": "Printful uses white-label packaging, post-consumer recycled (PCR) plastic packaging for apparel orders from in-house facilities, compostable eco mailers for printed apparel orders fulfilled in Australia, and corrugated cardboard boxes for hats and large-quantity orders.",
+      "quote": "Get your products delivered in white-label packaging · We use post-consumer recycled (PCR) plastic packaging for all apparel orders shipped from our in-house facilities. · We use compostable eco mailers for all printed apparel orders fulfilled in Australia. · Hats and large quantity orders come packaged in corrugated cardboard boxes.",
+      "source_url": "https://www.printful.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P36",
+      "product": "printful",
+      "section": "Integration and branding",
+      "claim": "Printful's quality page cites 22 large and respected platforms; its pricing page lists selling on 20+ ecommerce platforms and marketplaces.",
+      "quote": "Grow your brand with 22 large and respected platforms · Sell on 20+ ecommerce platforms and marketplaces",
+      "source_url": "https://www.printful.com/quality",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P37",
+      "product": "printful",
+      "section": "Integration and branding",
+      "claim": "Printful's integrations page says it offers 638 high-quality products locally and globally.",
+      "quote": "Offer 638 high-quality products to your customers locally and globally",
+      "source_url": "https://www.printful.com/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "P38",
+      "product": "printful",
+      "section": "Base costs and shipping by region",
+      "claim": "Printful's pricing page lists one print or embroidery design placement included, with additional placements, digitization, premium images, custom labels and branded packaging available as extras.",
+      "quote": "One print or embroidery design placement · Pay extra for additional features: Additional print or embroidery placements · One-time embroidery digitization fee for new designs · Premium images from Getty · Custom labels · Branded packaging and inserts",
+      "source_url": "https://www.printful.com/pricing",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "notes": [
+    "All vendor pages were fetched and checked on 2026-12-31 (America/Los_Angeles; 2027-01-01 UTC). Prices and shipping rates are standard list values in USD unless the cited page states otherwise; promotions are excluded except where explicitly quoted.",
+    "Gelato's marketing pages cite 250+ print partners while its help-center articles cite 140+ print partners; both figures are recorded as separate claims (G01, G04) and the page explains the discrepancy rather than picking one silently.",
+    "Gelato does not publish a single public USD shipping rate table for every product and zone on the pages reviewed; its help center says flat rates are displayed per product page in the catalog and set in EUR with a fixed exchange rate applied at checkout. The page states this limitation and points readers to the catalog for live rates.",
+    "Printful's shipping rates were read from the per-category rate tables on https://www.printful.com/shipping on the checked date; rates can change and a US destination surcharge of $0.40 applies from October 15, 2026 to January 17, 2027.",
+    "No fabricated reviews, ratings, user counts or testimonials are used. Vendor-published figures (e.g., 95% same-country production, 90% within 5 days, 99.76% satisfaction, 156M items shipped) are attributed to the vendor and recorded in the claims list.",
+    "Affiliate tokens are placeholders only: {{AFFILIATE:gelato:website}} ×2, {{AFFILIATE:gelato:signup}} ×1, {{AFFILIATE:printful:website}} ×1, {{AFFILIATE:printful:signup}} ×1."
+  ]
+}

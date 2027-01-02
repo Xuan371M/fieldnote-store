@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leathercraft Order &amp; Inventory Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Run a small leathercraft workshop from one workbook: price each product from leather, hardware and labor, log orders, track hides and hardware stock, and read monthly profit and inventory value that update themselves.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/leathercraft-order-inventory-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Leathercraft Order &amp; Inventory Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Run a small leathercraft workshop from one workbook: price each product from leather, hardware and labor, log orders, track hides and hardware stock, and read monthly profit and inventory value that update themselves.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/leathercraft-order-inventory-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/leathercraft-order-inventory-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leathercraft Order &amp; Inventory Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Run a small leathercraft workshop from one workbook: price each product from leather, hardware and labor, log orders, track hides and hardware stock, and read monthly profit and inventory value that update themselves.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Leathercraft Order & Inventory Tracker","description":"Run a small leathercraft workshop from one workbook: price each product from leather, hardware and labor, log orders, track hides and hardware stock, and read monthly profit and inventory value that update themselves.","image":"https://xuan371m.github.io/fieldnote-store/covers/leathercraft-order-inventory-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/leathercraft-order-inventory-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/leathercraft-order-inventory-tracker.html","price":"10.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Excel, Apple Numbers and LibreOffice and imports into Google Sheets. There are no macros, add-ins or accounts, and every calculated cell is a live formula."}},{"@type":"Question","name":"How does the Order log know the price and cost?","acceptedAnswer":{"@type":"Answer","text":"When you pick a product from the dropdown, the Order log looks up that product's selling price and total unit cost on the Pricing sheet by exact product name. If you rename a product on Pricing, update the matching orders (or re-pick from the dropdown) so the lookup keeps working."}},{"@type":"Question","name":"Can I use it for one maker with a handful of products?","acceptedAnswer":{"@type":"Answer","text":"Yes. Delete the example rows you do not need and keep your own products, hides, hardware and orders. The formulas are pre-filled to 12 product rows, 40 hide rows, 40 hardware rows and 100 order rows."}},{"@type":"Question","name":"How is profit calculated on an order?","acceptedAnswer":{"@type":"Answer","text":"Revenue is quantity × unit price. Total cost is quantity × total unit cost from Pricing (leather, hardware, packaging, labor and overhead). Gross profit is revenue minus total cost, and margin is gross profit divided by revenue. Shipping, marketplace fees and taxes are not included."}},{"@type":"Question","name":"What does the price check mean?","acceptedAnswer":{"@type":"Answer","text":"Each product has its own target margin. The check shows Meets target when the actual margin at your selling price is at or above that target, and Below target when it is lower, so you can see at a glance which prices need raising or costs need trimming."}},{"@type":"Question","name":"How does the stock status work?","acceptedAnswer":{"@type":"Answer","text":"A hide shows Out of stock when its remaining area is zero or less, Reorder when the remaining area is at or below its reorder level, and In stock otherwise. Hardware follows the same rule using quantity on hand. Both statuses update the moment you change the area used or quantity on hand."}},{"@type":"Question","name":"How do I see a different month?","acceptedAnswer":{"@type":"Answer","text":"Change the yellow Report month cell (B4) on Profit summary to the first day of the month you want — for example 2026-11-01. Every KPI, the sales-by-product table and the orders-by-status table recalculate for that month. The inventory figures are the current snapshot and do not change with the month."}},{"@type":"Question","name":"Is this accounting or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning and record-keeping workbook for pricing, orders and stock. Check your local tax, invoicing and record-keeping requirements and ask a qualified professional."}},{"@type":"Question","name":"Can I add more hides, hardware items or products?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use the blank pre-formatted rows directly below the samples. Each row already has its formulas and dropdown validation; if you go past the pre-formatted range, copy the last formula row down."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Leathercraft Order &amp; Inventory Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Leathercraft Order &amp; Inventory Tracker</h1>
+        <p class="lede">Run a small leathercraft workshop from one workbook: price each product from leather, hardware and labor, log orders, track hides and hardware stock, and read monthly profit and inventory value that update themselves.</p>
+        <ul class="checks">
+          <li>7 sheets: Instructions, Pricing, Order log, Hide inventory, Hardware costs, Profit summary and Lists</li>
+          <li>Pricing builds each product&#39;s unit cost from leather square footage, leather cost per square foot, hardware, packaging, labor minutes and overhead %</li>
+          <li>Suggested price at your target margin, profit per unit, actual margin, markup and a Meets target / Below target price check on every product</li>
+          <li>Order log looks up unit price and unit cost from Pricing by product name — pick the product from the dropdown and the numbers fill in</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$10<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="leathercraft-order-inventory-tracker" disabled data-checkout-url="https://buy.stripe.com/7sY8wQcnD97nfVW7bW3ZL03">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/leathercraft-order-inventory-tracker.png" alt="Leathercraft Order &amp; Inventory Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Independent leathercrafters and small leather workshops making belts, wallets, card holders, journal covers, collars and bags; Etsy and craft-fair sellers who want a defensible price per piece; makers who buy hides in whole sides and need to see how much square footage and value is left; and small studios that want orders, stock and monthly profit in one file without another monthly subscription.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>7 sheets · live formulas, dropdowns, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>what the workbook does, a 6-step quick start, a sheet guide, colour legend, formula notes, assumptions and limits, and the worked sample numbers to check your copy against</p>
+        </div>
+        <div class="card">
+          <h3>Pricing</h3>
+          <p>workshop settings (labor rate, default target margin, default overhead) plus 12 product rows: product ID, name, category, leather sq ft per unit, leather cost per sq ft, hardware, packaging, labor minutes, overhead %, total unit cost, target margin, suggested price, your selling price, profit per unit, actual margin, markup and a price check (Meets target / Below target)</p>
+        </div>
+        <div class="card">
+          <h3>Order log</h3>
+          <p>100 pre-formatted rows: order ID, date, customer, product dropdown, quantity, looked-up unit price and unit cost, revenue, total cost, gross profit, margin, status, amount paid, balance due and notes, plus a totals row that excludes cancelled orders</p>
+        </div>
+        <div class="card">
+          <h3>Hide inventory</h3>
+          <p>40 pre-formatted rows: hide ID, leather type, tannery or supplier, color, thickness, purchase date, area purchased, cost per sq ft, total cost, area used, area remaining, reorder level, value remaining and status, plus a stock snapshot (area purchased, used and remaining, inventory value, average cost per sq ft, hides to reorder)</p>
+        </div>
+        <div class="card">
+          <h3>Hardware costs</h3>
+          <p>40 pre-formatted rows: item, category, supplier, pack or unit, pack quantity, pack cost, unit cost, quantity on hand, reorder level, stock value and status, plus a stock snapshot (items tracked, items to reorder, out of stock, total stock value)</p>
+        </div>
+        <div class="card">
+          <h3>Profit summary</h3>
+          <p>report month selector (B4), 14 month and inventory KPIs, sales by product (units, revenue, cost, gross profit, margin) and orders by status, all refiltered by the report month</p>
+        </div>
+        <div class="card">
+          <h3>Lists</h3>
+          <p>editable dropdown options for order statuses, leather types, hardware categories and product categories</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A leathercraft workshop usually keeps its numbers in three places that never agree: a price list, an order notebook and a mental note of how much hide is left on the rack. By the time a belt is sold, the true cost — leather, hardware, packaging, labor minutes and overhead — is buried in receipts, and the stock value sitting on the shelf is anyone&#39;s guess.</p>
+<p>This workbook puts all of it in one file with live formulas that talk to each other. <strong>Pricing</strong> turns your workshop labor rate and each product&#39;s materials into a unit cost, a suggested price at your target margin and the profit you actually make at your price. <strong>Order log</strong> pulls the unit price and unit cost straight from Pricing when you pick a product from the dropdown, then tracks revenue, gross profit, margin, status, payments and balance due. <strong>Hide inventory</strong> follows every hide from purchase to remaining square footage and value. <strong>Hardware costs</strong> tracks buckles, rivets, rings, thread, edge finishes and packaging down to the cost per unit. <strong>Profit summary</strong> rolls the orders into a month at a glance, with a by-product table and an orders-by-status table for whichever month you choose.</p>
+<h3>How it works</h3>
+<ol><li>Open <strong>Pricing</strong> and set the workshop labor rate, default target margin and default overhead in the yellow cells. Replace the six example products with your own — blank rows are ignored.</li><li>Enter each hide on <strong>Hide inventory</strong>: area purchased, cost per sq ft, area used and a reorder level. Total cost, remaining area, value remaining and status calculate automatically.</li><li>Enter hardware, thread, finishes and packaging on <strong>Hardware costs</strong> with pack size and pack cost. Unit cost, stock value and status calculate automatically.</li><li>Log orders on <strong>Order log</strong>: choose a Product from the dropdown, then enter quantity, status and amount paid. Unit price, unit cost, revenue, gross profit, margin and balance due fill in from Pricing.</li><li>Pick a month in <strong>Profit summary</strong> cell B4 (the first day of the month, for example 2026-12-01) to see that month&#39;s orders, units, revenue, cost, gross profit, margin, cash collected, outstanding balances and by-product table.</li><li>Replace the fictional sample rows with your own data. Add rows inside the pre-formatted ranges and the formulas keep working.</li></ol>
+<h3>Worked sample data (fictional)</h3>
+<p>The workbook ships with fictional sample data — 6 products, 6 hides, 12 hardware items and 14 orders across November and December 2026 — so you can check the formulas immediately:</p>
+<ul><li><strong>Pricing</strong> — six products, 4 meet target and 2 sit below target, average actual margin 45.0%. The Everyday belt has leather $25.30, labor $22.00, overhead $4.21 and total unit cost $56.86; at a 45% target the suggested price is $103.39, and the $109.00 selling price gives $52.14 profit per unit (47.8% margin, 91.7% markup) — Meets target. The Messenger bag has total unit cost $243.79, suggested price $406.31 at a 40% target, and at $449.00 makes $205.21 per unit (45.7% margin) — Meets target.</li><li><strong>Order log</strong> — 14 orders (13 active, 1 cancelled): revenue $2,561.00, total cost $1,417.13, gross profit $1,143.87 (44.7% margin), collected $1,631.00 and $930.00 still due.</li><li><strong>Hide inventory</strong> — 6 hides: 112.00 sq ft purchased, 50.40 sq ft remaining worth $397.24, average purchase cost $8.80 per sq ft, 2 hides at or below reorder level (1 out of stock).</li><li><strong>Hardware costs</strong> — 12 items worth $391.07 on hand; 4 items at or below reorder level (1 out of stock).</li><li><strong>Profit summary</strong> with B4 = 2026-12-01 (December 2026): 7 orders, 17 units, revenue $1,393.00, total cost $774.07, gross profit $618.93 (44.4% margin), average order value $199.00, collected $712.00, $681.00 outstanding on December orders and $930.00 all-time outstanding. Top product by revenue: Messenger bag — veg tan ($449.00); top by units: Card holder — chrome tan (10 units). Switching B4 to 2026-11-01 shows 6 orders, 12 units, revenue $1,168.00, gross profit $524.94 (44.9% margin) and $249.00 outstanding.</li><li><strong>Inventory snapshot</strong> — hide value $397.24 plus hardware stock value $391.07 equals $788.31 in total inventory value, with 6 items (hides + hardware) at or below reorder level.</li></ul>
+<p>Replace the sample rows with your own data.</p>
+<h3>Good for</h3>
+<p>Independent leathercrafters and small leather workshops making belts, wallets, card holders, journal covers, collars and bags; Etsy and craft-fair sellers who want a defensible price per piece; makers who buy hides in whole sides and need to see how much square footage and value is left; and small studios that want orders, stock and monthly profit in one file without another monthly subscription.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping tool and general information, not accounting, tax or financial advice. Costs, prices and sample rows are fictional illustrations — replace them with your own and confirm your pricing, invoicing and tax requirements with a qualified professional. Shipping charges, marketplace and payment fees, sales tax and tool depreciation are not included.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Excel, Apple Numbers and LibreOffice and imports into Google Sheets. There are no macros, add-ins or accounts, and every calculated cell is a live formula.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the Order log know the price and cost?</h3>
+          <p>When you pick a product from the dropdown, the Order log looks up that product&#39;s selling price and total unit cost on the Pricing sheet by exact product name. If you rename a product on Pricing, update the matching orders (or re-pick from the dropdown) so the lookup keeps working.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it for one maker with a handful of products?</h3>
+          <p>Yes. Delete the example rows you do not need and keep your own products, hides, hardware and orders. The formulas are pre-filled to 12 product rows, 40 hide rows, 40 hardware rows and 100 order rows.</p>
+        </div>
+        <div class="qa">
+          <h3>How is profit calculated on an order?</h3>
+          <p>Revenue is quantity × unit price. Total cost is quantity × total unit cost from Pricing (leather, hardware, packaging, labor and overhead). Gross profit is revenue minus total cost, and margin is gross profit divided by revenue. Shipping, marketplace fees and taxes are not included.</p>
+        </div>
+        <div class="qa">
+          <h3>What does the price check mean?</h3>
+          <p>Each product has its own target margin. The check shows Meets target when the actual margin at your selling price is at or above that target, and Below target when it is lower, so you can see at a glance which prices need raising or costs need trimming.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the stock status work?</h3>
+          <p>A hide shows Out of stock when its remaining area is zero or less, Reorder when the remaining area is at or below its reorder level, and In stock otherwise. Hardware follows the same rule using quantity on hand. Both statuses update the moment you change the area used or quantity on hand.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I see a different month?</h3>
+          <p>Change the yellow Report month cell (B4) on Profit summary to the first day of the month you want — for example 2026-11-01. Every KPI, the sales-by-product table and the orders-by-status table recalculate for that month. The inventory figures are the current snapshot and do not change with the month.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or tax advice?</h3>
+          <p>No. It is a planning and record-keeping workbook for pricing, orders and stock. Check your local tax, invoicing and record-keeping requirements and ask a qualified professional.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I add more hides, hardware items or products?</h3>
+          <p>Yes. Use the blank pre-formatted rows directly below the samples. Each row already has its formulas and dropdown validation; if you go past the pre-formatted range, copy the last formula row down.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

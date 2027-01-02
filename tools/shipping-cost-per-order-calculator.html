@@ -1,0 +1,1270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping Cost Per Order Calculator — Zones, Weight, Packaging &amp; Free-Shipping Threshold | Fieldnote</title>
+<meta name="description" content="Free shipping cost per order calculator: compare three carriers across shipping zones, weight and packaging cost, then see the net shipping cost per order against your free-shipping threshold. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/shipping-cost-per-order-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Shipping Cost Per Order Calculator — Zones, Weight, Packaging &amp; Free-Shipping Threshold | Fieldnote">
+<meta property="og:description" content="Free shipping cost per order calculator: compare three carriers across shipping zones, weight and packaging cost, then see the net shipping cost per order against your free-shipping threshold. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/shipping-cost-per-order-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shipping Cost Per Order Calculator — Zones, Weight, Packaging &amp; Free-Shipping Threshold | Fieldnote">
+<meta name="twitter:description" content="Free shipping cost per order calculator: compare three carriers across shipping zones, weight and packaging cost, then see the net shipping cost per order against your free-shipping threshold. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data th.num{text-align:right;font-variant-numeric:tabular-nums}
+table.data td:first-child,table.data th:first-child{white-space:nowrap}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9}
+table.data tr.is-cheapest td{background:#F4FAF9;font-weight:600}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.carrier-block{border:1px solid var(--line);border-radius:12px;padding:12px 14px 4px;margin-bottom:12px;background:#FCFBF8}
+.carrier-block .carrier-title{font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:8px;letter-spacing:.1px}
+.carrier-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+.carrier-grid .field{margin-bottom:10px}
+.carrier-grid .field label{font-size:12.5px;font-weight:600;color:var(--muted)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .carrier-grid{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Shipping Cost Per Order Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Shipping cost per order · No sign-up</div>
+      <h1>Shipping Cost Per Order Calculator</h1>
+      <p class="lede">Compare three carriers across four shipping zones, add packaging cost and see your true shipping cost per order — then check what it costs after the flat fee customers pay below your free-shipping threshold.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the carrier rates and assumptions you enter — real carrier invoices include accessorials, dimensional weight and negotiated discounts that this calculator does not model.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your shipping numbers</h2>
+          <p class="panel-sub">Fill in weight, zone, packaging and carrier rates. The results update as you type.</p>
+
+          <h3 class="sub-head">Weight and zone</h3>
+          <div class="input-row">
+            <div class="field" id="field-weight">
+              <label for="weight">Average package weight (lb)</label>
+              <input id="weight" type="number" inputmode="decimal" step="0.01" min="0.01" value="1.2" placeholder="1.20">
+              <span class="hint">Billed weight per order, including packaging. Use the greater of actual and dimensional weight if your carrier bills that way.</span>
+            </div>
+            <div class="field" id="field-zone">
+              <label for="zone">Shipping zone</label>
+              <select id="zone">
+                <option value="local">Local (Zone 2)</option>
+                <option value="regional" selected>Regional (Zone 4)</option>
+                <option value="national">National (Zone 6)</option>
+                <option value="cross-country">Cross-country (Zone 8)</option>
+              </select>
+              <span class="hint">The zone multiplier scales the weight-based charge (Local 1.00, Regional 1.20, National 1.45, Cross-country 1.75).</span>
+            </div>
+          </div>
+
+          <h3 class="sub-head">Packaging cost</h3>
+          <div class="field" id="field-packaging">
+            <label for="packaging-cost">Packaging cost per order ($)</label>
+            <input id="packaging-cost" type="number" inputmode="decimal" step="0.01" min="0" value="0.65" placeholder="0.65">
+            <span class="hint">Box or mailer, filler, tape and label — the packing materials that go out with every order.</span>
+          </div>
+
+          <h3 class="sub-head">Carrier rate inputs</h3>
+          <div class="carrier-block">
+            <div class="carrier-title">Carrier 1 · Economy ground</div>
+            <div class="carrier-grid">
+              <div class="field"><label for="c1-base">Base rate ($)</label><input id="c1-base" type="number" inputmode="decimal" step="0.01" min="0" value="3.80" placeholder="3.80"></div>
+              <div class="field"><label for="c1-perlb">Per-lb rate ($/lb)</label><input id="c1-perlb" type="number" inputmode="decimal" step="0.01" min="0" value="0.55" placeholder="0.55"></div>
+              <div class="field"><label for="c1-fuel">Fuel surcharge (%)</label><input id="c1-fuel" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="6" placeholder="6"></div>
+              <div class="field"><label for="c1-res">Residential surcharge ($)</label><input id="c1-res" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0"></div>
+            </div>
+          </div>
+          <div class="carrier-block">
+            <div class="carrier-title">Carrier 2 · Standard ground</div>
+            <div class="carrier-grid">
+              <div class="field"><label for="c2-base">Base rate ($)</label><input id="c2-base" type="number" inputmode="decimal" step="0.01" min="0" value="5.40" placeholder="5.40"></div>
+              <div class="field"><label for="c2-perlb">Per-lb rate ($/lb)</label><input id="c2-perlb" type="number" inputmode="decimal" step="0.01" min="0" value="0.70" placeholder="0.70"></div>
+              <div class="field"><label for="c2-fuel">Fuel surcharge (%)</label><input id="c2-fuel" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="7" placeholder="7"></div>
+              <div class="field"><label for="c2-res">Residential surcharge ($)</label><input id="c2-res" type="number" inputmode="decimal" step="0.01" min="0" value="4.95" placeholder="4.95"></div>
+            </div>
+          </div>
+          <div class="carrier-block">
+            <div class="carrier-title">Carrier 3 · Express</div>
+            <div class="carrier-grid">
+              <div class="field"><label for="c3-base">Base rate ($)</label><input id="c3-base" type="number" inputmode="decimal" step="0.01" min="0" value="8.90" placeholder="8.90"></div>
+              <div class="field"><label for="c3-perlb">Per-lb rate ($/lb)</label><input id="c3-perlb" type="number" inputmode="decimal" step="0.01" min="0" value="1.05" placeholder="1.05"></div>
+              <div class="field"><label for="c3-fuel">Fuel surcharge (%)</label><input id="c3-fuel" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="8.5" placeholder="8.5"></div>
+              <div class="field"><label for="c3-res">Residential surcharge ($)</label><input id="c3-res" type="number" inputmode="decimal" step="0.01" min="0" value="5.25" placeholder="5.25"></div>
+            </div>
+          </div>
+
+          <h3 class="sub-head">Orders and free-shipping threshold</h3>
+          <div class="input-row">
+            <div class="field" id="field-orders">
+              <label for="orders-per-month">Orders per month</label>
+              <input id="orders-per-month" type="number" inputmode="decimal" step="1" min="1" value="180" placeholder="180">
+              <span class="hint">Used to turn the per-order result into monthly and annual shipping cost.</span>
+            </div>
+            <div class="field" id="field-aov">
+              <label for="average-order-value">Average order value ($)</label>
+              <input id="average-order-value" type="number" inputmode="decimal" step="0.01" min="0.01" value="62" placeholder="62.00">
+              <span class="hint">The typical merchandise total of one order before shipping.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field" id="field-threshold">
+              <label for="free-shipping-threshold">Free-shipping threshold ($)</label>
+              <input id="free-shipping-threshold" type="number" inputmode="decimal" step="0.01" min="0" value="75" placeholder="75.00">
+              <span class="hint">Orders at or above this value ship free and the business absorbs the cost. Enter 0 to make every order free shipping.</span>
+            </div>
+            <div class="field" id="field-flat-fee">
+              <label for="flat-shipping-fee">Flat shipping fee below threshold ($)</label>
+              <input id="flat-shipping-fee" type="number" inputmode="decimal" step="0.01" min="0" value="4.95" placeholder="4.95">
+              <span class="hint">What the customer pays toward shipping when the order is below the threshold.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="apparel">Apparel store: 1.2 lb, regional, $0.65 packaging, 180 orders</button>
+              <button type="button" class="preset-btn" data-preset="homegoods">Home goods: 4.5 lb, national, $1.35 packaging, 90 orders</button>
+              <button type="button" class="preset-btn" data-preset="accessories">Small accessories: 0.4 lb, local, $0.45 packaging, 300 orders</button>
+              <button type="button" class="preset-btn" data-preset="qualifies">Free shipping qualifies: $85 order value, $75 threshold</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The shipping cost breakdown</h2>
+          <p class="panel-sub" id="results-sub">Cheapest carrier per order across three carriers, including packaging and the free-shipping threshold.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Cheapest total cost per order</div>
+              <div class="v" id="out-cheapest">—</div>
+              <div class="s" id="out-cheapest-sub">Carrier cost + packaging</div>
+            </div>
+            <div class="stat">
+              <div class="k">Net shipping cost per order</div>
+              <div class="v" id="out-net">—</div>
+              <div class="s" id="out-net-sub">Total cost − customer-paid shipping</div>
+            </div>
+            <div class="stat">
+              <div class="k">Shipping % of order value</div>
+              <div class="v" id="out-pct">—</div>
+              <div class="s" id="out-pct-sub">Net shipping cost ÷ average order value</div>
+            </div>
+            <div class="stat">
+              <div class="k">Monthly net shipping cost</div>
+              <div class="v" id="out-monthly">—</div>
+              <div class="s" id="out-monthly-sub">Net cost per order × orders per month</div>
+            </div>
+            <div class="stat">
+              <div class="k">Annual net shipping cost</div>
+              <div class="v" id="out-annual">—</div>
+              <div class="s" id="out-annual-sub">Monthly net cost × 12</div>
+            </div>
+            <div class="stat">
+              <div class="k">Free-shipping threshold</div>
+              <div class="v" id="out-threshold">—</div>
+              <div class="s" id="out-threshold-sub">Average order value vs threshold</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are planning estimates based on the carrier rates you enter. Dimensional weight, peak surcharges, remote-area fees, insurance and negotiated discounts are not included — check a recent carrier invoice before making a decision.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="carrier-heading">
+      <div class="panel">
+        <h2 id="carrier-heading">Carrier comparison</h2>
+        <p class="panel-sub" id="carrier-sub">All three carriers at the current weight and zone. The cheapest carrier is highlighted.</p>
+        <div class="table-scroll">
+          <table class="data" id="carrier-table">
+            <caption class="visually-hidden">Shipping cost by carrier</caption>
+            <thead>
+              <tr>
+                <th scope="col">Carrier</th>
+                <th scope="col" class="num">Base rate</th>
+                <th scope="col" class="num">Weight charge</th>
+                <th scope="col" class="num">Fuel surcharge</th>
+                <th scope="col" class="num">Residential</th>
+                <th scope="col" class="num">Carrier cost</th>
+                <th scope="col" class="num">Packaging</th>
+                <th scope="col" class="num">Total per order</th>
+                <th scope="col" class="num">Customer pays</th>
+                <th scope="col" class="num">Net cost</th>
+                <th scope="col" class="num">Monthly net</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="ct-row-0">
+                <td id="ct-name-0">Carrier 1 · Economy ground</td>
+                <td class="num" id="ct-base-0">—</td>
+                <td class="num" id="ct-weight-0">—</td>
+                <td class="num" id="ct-fuel-0">—</td>
+                <td class="num" id="ct-res-0">—</td>
+                <td class="num" id="ct-carrier-0">—</td>
+                <td class="num" id="ct-pack-0">—</td>
+                <td class="num" id="ct-total-0">—</td>
+                <td class="num" id="ct-cust-0">—</td>
+                <td class="num" id="ct-net-0">—</td>
+                <td class="num" id="ct-monthly-0">—</td>
+              </tr>
+              <tr id="ct-row-1">
+                <td id="ct-name-1">Carrier 2 · Standard ground</td>
+                <td class="num" id="ct-base-1">—</td>
+                <td class="num" id="ct-weight-1">—</td>
+                <td class="num" id="ct-fuel-1">—</td>
+                <td class="num" id="ct-res-1">—</td>
+                <td class="num" id="ct-carrier-1">—</td>
+                <td class="num" id="ct-pack-1">—</td>
+                <td class="num" id="ct-total-1">—</td>
+                <td class="num" id="ct-cust-1">—</td>
+                <td class="num" id="ct-net-1">—</td>
+                <td class="num" id="ct-monthly-1">—</td>
+              </tr>
+              <tr id="ct-row-2">
+                <td id="ct-name-2">Carrier 3 · Express</td>
+                <td class="num" id="ct-base-2">—</td>
+                <td class="num" id="ct-weight-2">—</td>
+                <td class="num" id="ct-fuel-2">—</td>
+                <td class="num" id="ct-res-2">—</td>
+                <td class="num" id="ct-carrier-2">—</td>
+                <td class="num" id="ct-pack-2">—</td>
+                <td class="num" id="ct-total-2">—</td>
+                <td class="num" id="ct-cust-2">—</td>
+                <td class="num" id="ct-net-2">—</td>
+                <td class="num" id="ct-monthly-2">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:8px">Carrier cost = (base rate + weight × per-lb rate × zone multiplier) × (1 + fuel surcharge %) + residential surcharge. Total per order adds packaging cost. Net cost subtracts what the customer pays.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="zone-heading">
+      <div class="panel">
+        <h2 id="zone-heading">Carrier zone comparison</h2>
+        <p class="panel-sub">The cheapest carrier at the current weight and packaging cost in each of the four zones. The current zone is highlighted.</p>
+        <div class="table-scroll">
+          <table class="data" id="zone-table">
+            <caption class="visually-hidden">Cheapest shipping cost by zone</caption>
+            <thead>
+              <tr>
+                <th scope="col">Zone</th>
+                <th scope="col" class="num">Multiplier</th>
+                <th scope="col">Cheapest carrier</th>
+                <th scope="col" class="num">Carrier cost</th>
+                <th scope="col" class="num">Packaging</th>
+                <th scope="col" class="num">Total per order</th>
+                <th scope="col" class="num">Customer pays</th>
+                <th scope="col" class="num">Net cost</th>
+                <th scope="col" class="num">Monthly net</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="zn-row-0">
+                <td id="zn-label-0">Local (Zone 2)</td>
+                <td class="num" id="zn-mult-0">—</td>
+                <td id="zn-carrier-0">—</td>
+                <td class="num" id="zn-carrier-cost-0">—</td>
+                <td class="num" id="zn-pack-0">—</td>
+                <td class="num" id="zn-total-0">—</td>
+                <td class="num" id="zn-cust-0">—</td>
+                <td class="num" id="zn-net-0">—</td>
+                <td class="num" id="zn-monthly-0">—</td>
+              </tr>
+              <tr id="zn-row-1">
+                <td id="zn-label-1">Regional (Zone 4)</td>
+                <td class="num" id="zn-mult-1">—</td>
+                <td id="zn-carrier-1">—</td>
+                <td class="num" id="zn-carrier-cost-1">—</td>
+                <td class="num" id="zn-pack-1">—</td>
+                <td class="num" id="zn-total-1">—</td>
+                <td class="num" id="zn-cust-1">—</td>
+                <td class="num" id="zn-net-1">—</td>
+                <td class="num" id="zn-monthly-1">—</td>
+              </tr>
+              <tr id="zn-row-2">
+                <td id="zn-label-2">National (Zone 6)</td>
+                <td class="num" id="zn-mult-2">—</td>
+                <td id="zn-carrier-2">—</td>
+                <td class="num" id="zn-carrier-cost-2">—</td>
+                <td class="num" id="zn-pack-2">—</td>
+                <td class="num" id="zn-total-2">—</td>
+                <td class="num" id="zn-cust-2">—</td>
+                <td class="num" id="zn-net-2">—</td>
+                <td class="num" id="zn-monthly-2">—</td>
+              </tr>
+              <tr id="zn-row-3">
+                <td id="zn-label-3">Cross-country (Zone 8)</td>
+                <td class="num" id="zn-mult-3">—</td>
+                <td id="zn-carrier-3">—</td>
+                <td class="num" id="zn-carrier-cost-3">—</td>
+                <td class="num" id="zn-pack-3">—</td>
+                <td class="num" id="zn-total-3">—</td>
+                <td class="num" id="zn-cust-3">—</td>
+                <td class="num" id="zn-net-3">—</td>
+                <td class="num" id="zn-monthly-3">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:8px">Zone multipliers are fixed planning assumptions in this calculator: Local ×1.00, Regional ×1.20, National ×1.45, Cross-country ×1.75. Replace the carrier rates with your own quoted rates for each zone if you have them.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="weight-heading">
+      <div class="panel">
+        <h2 id="weight-heading">Weight sensitivity</h2>
+        <p class="panel-sub">How the cheapest total cost per order changes as package weight rises, at the current zone and packaging cost.</p>
+        <div class="table-scroll">
+          <table class="data" id="weight-table">
+            <caption class="visually-hidden">Cheapest shipping cost by package weight</caption>
+            <thead>
+              <tr>
+                <th scope="col">Weight</th>
+                <th scope="col">Cheapest carrier</th>
+                <th scope="col" class="num">Total per order</th>
+                <th scope="col" class="num">Net cost</th>
+                <th scope="col" class="num">Monthly net</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td id="wt-weight-0">—</td><td id="wt-carrier-0">—</td><td class="num" id="wt-total-0">—</td><td class="num" id="wt-net-0">—</td><td class="num" id="wt-monthly-0">—</td></tr>
+              <tr><td id="wt-weight-1">—</td><td id="wt-carrier-1">—</td><td class="num" id="wt-total-1">—</td><td class="num" id="wt-net-1">—</td><td class="num" id="wt-monthly-1">—</td></tr>
+              <tr><td id="wt-weight-2">—</td><td id="wt-carrier-2">—</td><td class="num" id="wt-total-2">—</td><td class="num" id="wt-net-2">—</td><td class="num" id="wt-monthly-2">—</td></tr>
+              <tr><td id="wt-weight-3">—</td><td id="wt-carrier-3">—</td><td class="num" id="wt-total-3">—</td><td class="num" id="wt-net-3">—</td><td class="num" id="wt-monthly-3">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:8px">Rows show 0.5×, 1×, 1.5× and 2× your average package weight, with packaging cost and the customer-paid amount held constant.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="threshold-heading">
+      <div class="panel">
+        <h2 id="threshold-heading">Free-shipping threshold comparison</h2>
+        <p class="panel-sub" id="threshold-sub">What the customer pays and what shipping costs the business at four order values around your free-shipping threshold.</p>
+        <div class="table-scroll">
+          <table class="data" id="threshold-table">
+            <caption class="visually-hidden">Shipping cost around the free-shipping threshold</caption>
+            <thead>
+              <tr>
+                <th scope="col">Order value</th>
+                <th scope="col">Free shipping?</th>
+                <th scope="col" class="num">Customer pays</th>
+                <th scope="col" class="num">Net cost per order</th>
+                <th scope="col" class="num">Shipping % of order</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="th-row-0"><td id="th-value-0">—</td><td id="th-qual-0">—</td><td class="num" id="th-cust-0">—</td><td class="num" id="th-net-0">—</td><td class="num" id="th-pct-0">—</td></tr>
+              <tr id="th-row-1"><td id="th-value-1">—</td><td id="th-qual-1">—</td><td class="num" id="th-cust-1">—</td><td class="num" id="th-net-1">—</td><td class="num" id="th-pct-1">—</td></tr>
+              <tr id="th-row-2"><td id="th-value-2">—</td><td id="th-qual-2">—</td><td class="num" id="th-cust-2">—</td><td class="num" id="th-net-2">—</td><td class="num" id="th-pct-2">—</td></tr>
+              <tr id="th-row-3"><td id="th-value-3">—</td><td id="th-qual-3">—</td><td class="num" id="th-cust-3">—</td><td class="num" id="th-net-3">—</td><td class="num" id="th-pct-3">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:8px">Order values are 50%, 90%, 100% and 125% of the free-shipping threshold (or 50%, 100% and 150% of average order value when the threshold is $0). Net cost uses the cheapest total cost per order from the main calculation.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the shipping cost calculator works</h2><span>Five lines of arithmetic per carrier</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Carrier cost per order</h3>
+          <p>Each carrier is priced from a base rate plus a weight charge, scaled by the zone multiplier and increased by a fuel surcharge, then a residential surcharge is added. <code>Weight charge = weight × per-lb rate × zone multiplier</code>. <code>Carrier cost = (base rate + weight charge) × (1 + fuel surcharge %) + residential surcharge</code>. Enter the rates from your carrier quote or a recent invoice.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Packaging cost</h3>
+          <p>Shipping is more than postage. Add the box or mailer, filler, tape and label to every order: <code>Total cost per order = carrier cost + packaging cost</code>. The same packaging cost is added to every carrier, so it does not change which carrier is cheapest, but it does change your true cost per order and your monthly shipping bill.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Free-shipping threshold and flat fee</h3>
+          <p>Compare the average order value with your free-shipping threshold. At or above the threshold, the customer pays $0 and the business absorbs the full cost. Below the threshold, the customer pays your flat shipping fee: <code>Net shipping cost per order = total cost per order − customer-paid shipping</code>. If the flat fee is higher than your cost, the net is negative — the business collects more than it spends.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4: Scale to the month</h3>
+          <p>Multiply the net cost per order by orders per month for the monthly shipping cost, and by 12 for the annual figure. Divide the net cost per order by the average order value to see shipping as a percentage of revenue. The 15% planning mark is a quick flag: above it, shipping is eating a large share of each order and is worth renegotiating.</p>
+        </div>
+        <div class="card">
+          <h3>Step 5: Compare zones, weight and carriers</h3>
+          <p>The zone table recalculates the cheapest carrier in each of the four zones at the current weight. The weight table shows 0.5×, 1×, 1.5× and 2× your average weight. The threshold table shows what happens to net cost at order values around the threshold. Use them to see where a rate change or a heavier product hurts most.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Zone multipliers are fixed planning assumptions (Local 1.00, Regional 1.20, National 1.45, Cross-country 1.75); real carrier zone charts vary by carrier and weight bracket.</li>
+            <li>Fuel surcharge is applied to base rate plus weight charge, not to the residential surcharge.</li>
+            <li>Dimensional weight, peak or holiday surcharges, remote-area fees, insurance, signature fees and negotiated discounts are not modeled.</li>
+            <li>The customer-paid amount is either the flat fee or $0 — partial subsidies, coupons and tiered thresholds are not modeled.</li>
+            <li>All figures are per order and use the single average package weight and average order value you enter.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three stores you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: apparel store (default)</h3>
+          <ul>
+            <li>1.2 lb package, Regional zone (×1.20), $0.65 packaging, 180 orders a month, $62 average order value, $75 free-shipping threshold, $4.95 flat fee.</li>
+            <li>Carrier 1 · Economy: weight charge 1.2 × $0.55 × 1.20 = $0.79; base + weight = $4.59; fuel 6% = $0.28; carrier cost <strong>$4.87</strong>; with packaging <strong>$5.52</strong> per order.</li>
+            <li>Order value $62 is below the $75 threshold, so the customer pays $4.95. Net cost per order = $5.52 − $4.95 = <strong>$0.57</strong>, or $102.15 a month across 180 orders and 0.92% of order value.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: home goods store</h3>
+          <ul>
+            <li>4.5 lb package, National zone (×1.45), $1.35 packaging, 90 orders a month, $48 average order value, $60 threshold, $7.95 flat fee.</li>
+            <li>Carrier 1 · Economy: weight charge 4.5 × $0.55 × 1.45 = $3.59; base + weight = $7.39; fuel 6% = $0.44; carrier cost <strong>$7.83</strong>; with packaging <strong>$9.18</strong> per order.</li>
+            <li>Order value $48 is below the $60 threshold, so the customer pays $7.95. Net cost per order = $9.18 − $7.95 = <strong>$1.23</strong>, or $110.89 a month across 90 orders and 2.57% of order value.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: small accessories store</h3>
+          <ul>
+            <li>0.4 lb package, Local zone (×1.00), $0.45 packaging, 300 orders a month, $28 average order value, $35 threshold, $4.95 flat fee.</li>
+            <li>Carrier 1 · Economy: weight charge 0.4 × $0.55 × 1.00 = $0.22; base + weight = $4.02; fuel 6% = $0.24; carrier cost <strong>$4.26</strong>; with packaging <strong>$4.71</strong> per order.</li>
+            <li>Order value $28 is below the $35 threshold, so the customer pays $4.95 — more than the $4.71 cost. Net cost per order = −<strong>$0.24</strong>: the business collects $0.24 more per order than it spends, about $71.64 a month.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, carrier table, zone table, weight table and threshold table update together. For pricing and break-even, try the <a href="break-even-calculator.html">break-even calculator</a> and the <a href="markup-margin-calculator.html">markup vs. margin calculator</a>. For the bookkeeping side, read the <a href="../blog/small-business-bookkeeping-basics.html">small business bookkeeping basics guide</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Track shipping and fees against your actual orders</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, cost of goods, shipping, fees and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step once you know your shipping cost per order.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Try the <a href="break-even-calculator.html">break-even calculator</a> to price each product, the <a href="markup-margin-calculator.html">markup vs. margin calculator</a> to set a margin, browse the <a href="../free/index.html">free printables</a>, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var ZONES = {
+    local: { label: "Local (Zone 2)", multiplier: 1.0 },
+    regional: { label: "Regional (Zone 4)", multiplier: 1.2 },
+    national: { label: "National (Zone 6)", multiplier: 1.45 },
+    "cross-country": { label: "Cross-country (Zone 8)", multiplier: 1.75 }
+  };
+  var ZONE_KEYS = ["local", "regional", "national", "cross-country"];
+  var CARRIER_LABELS = ["Carrier 1 · Economy ground", "Carrier 2 · Standard ground", "Carrier 3 · Express"];
+
+  var zoneKey = rawOf("zone");
+  var zone = ZONES[zoneKey];
+  if (!zone) errors.push("Choose a shipping zone: local, regional, national or cross-country.");
+
+  var weight = readNumber("weight", {
+    min: 0.01, max: 1000,
+    requiredMessage: "Package weight is required.",
+    numberMessage: "Package weight must be a number.",
+    minMessage: "Package weight must be greater than 0 lb.",
+    maxMessage: "Package weight must be 1,000 lb or less."
+  });
+  var packagingCost = readNumber("packagingCost", {
+    min: 0, max: 100000,
+    requiredMessage: "Packaging cost is required.",
+    numberMessage: "Packaging cost must be a number.",
+    minMessage: "Packaging cost cannot be negative.",
+    maxMessage: "Packaging cost must be $100,000 or less."
+  });
+  var ordersPerMonth = readNumber("ordersPerMonth", {
+    min: 0.01, max: 1e9,
+    requiredMessage: "Orders per month is required.",
+    numberMessage: "Orders per month must be a number.",
+    minMessage: "Orders per month must be greater than 0.",
+    maxMessage: "Orders per month must be 1,000,000,000 or less."
+  });
+  var averageOrderValue = readNumber("averageOrderValue", {
+    min: 0.01, max: 1e12,
+    requiredMessage: "Average order value is required.",
+    numberMessage: "Average order value must be a number.",
+    minMessage: "Average order value must be greater than 0.",
+    maxMessage: "Average order value must be $1,000,000,000,000 or less."
+  });
+  var freeShippingThreshold = readNumber("freeShippingThreshold", {
+    min: 0, max: 1e12,
+    requiredMessage: "Free-shipping threshold is required.",
+    numberMessage: "Free-shipping threshold must be a number.",
+    minMessage: "Free-shipping threshold cannot be negative.",
+    maxMessage: "Free-shipping threshold must be $1,000,000,000,000 or less."
+  });
+  var flatShippingFee = readNumber("flatShippingFee", {
+    min: 0, max: 1e12,
+    requiredMessage: "Flat shipping fee is required.",
+    numberMessage: "Flat shipping fee must be a number.",
+    minMessage: "Flat shipping fee cannot be negative.",
+    maxMessage: "Flat shipping fee must be $1,000,000,000,000 or less."
+  });
+
+  var carriers = [];
+  for (var ci = 0; ci < 3; ci++) {
+    var p = "c" + (ci + 1);
+    var cname = CARRIER_LABELS[ci];
+    var base = readNumber(p + "Base", {
+      min: 0, max: 1e9,
+      requiredMessage: cname + " base rate is required.",
+      numberMessage: cname + " base rate must be a number.",
+      minMessage: cname + " base rate cannot be negative.",
+      maxMessage: cname + " base rate must be $1,000,000,000 or less."
+    });
+    var perLb = readNumber(p + "PerLb", {
+      min: 0, max: 1e6,
+      requiredMessage: cname + " per-lb rate is required.",
+      numberMessage: cname + " per-lb rate must be a number.",
+      minMessage: cname + " per-lb rate cannot be negative.",
+      maxMessage: cname + " per-lb rate must be $1,000,000 or less."
+    });
+    var fuelPct = readNumber(p + "Fuel", {
+      min: 0, max: 100,
+      requiredMessage: cname + " fuel surcharge is required.",
+      numberMessage: cname + " fuel surcharge must be a number.",
+      minMessage: cname + " fuel surcharge cannot be negative.",
+      maxMessage: cname + " fuel surcharge must be 100% or less."
+    });
+    var residential = readNumber(p + "Res", {
+      min: 0, max: 1e6,
+      requiredMessage: cname + " residential surcharge is required.",
+      numberMessage: cname + " residential surcharge must be a number.",
+      minMessage: cname + " residential surcharge cannot be negative.",
+      maxMessage: cname + " residential surcharge must be $1,000,000 or less."
+    });
+    carriers.push({ name: cname, base: base, perLb: perLb, fuelPct: fuelPct, residential: residential });
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: [], values: null };
+  }
+
+  function carrierCostAt(c, w, mult) {
+    var weightCharge = w * c.perLb * mult;
+    var preFuel = c.base + weightCharge;
+    var fuel = preFuel * c.fuelPct / 100;
+    var carrierCost = preFuel + fuel + c.residential;
+    return { weightCharge: weightCharge, fuel: fuel, carrierCost: carrierCost };
+  }
+  function cheapestAt(w, mult) {
+    var bestIdx = 0;
+    var bestCost = null;
+    var list = [];
+    for (var i = 0; i < carriers.length; i++) {
+      var r = carrierCostAt(carriers[i], w, mult);
+      r.index = i;
+      r.name = carriers[i].name;
+      list.push(r);
+      if (bestCost === null || r.carrierCost < bestCost - 1e-12) {
+        bestCost = r.carrierCost;
+        bestIdx = i;
+      }
+    }
+    return { index: bestIdx, cost: bestCost, list: list };
+  }
+
+  var qualifiesFreeShipping = averageOrderValue >= freeShippingThreshold;
+  var customerPays = qualifiesFreeShipping ? 0 : flatShippingFee;
+  var thresholdGap = qualifiesFreeShipping ? 0 : freeShippingThreshold - averageOrderValue;
+
+  var current = cheapestAt(weight, zone.multiplier);
+  var carrierRows = [];
+  for (var i = 0; i < carriers.length; i++) {
+    var r = current.list[i];
+    var totalPerOrder = r.carrierCost + packagingCost;
+    var netPerOrder = totalPerOrder - customerPays;
+    carrierRows.push({
+      name: r.name,
+      base: carriers[i].base,
+      weightCharge: r.weightCharge,
+      fuel: r.fuel,
+      residential: carriers[i].residential,
+      carrierCost: r.carrierCost,
+      packaging: packagingCost,
+      totalPerOrder: totalPerOrder,
+      customerPays: customerPays,
+      netPerOrder: netPerOrder,
+      monthlyNet: netPerOrder * ordersPerMonth,
+      annualNet: netPerOrder * ordersPerMonth * 12,
+      shippingPctOfOrder: netPerOrder / averageOrderValue,
+      cheapest: i === current.index
+    });
+  }
+  var cheapestCarrier = carrierRows[current.index];
+  var totalPerOrder = cheapestCarrier.totalPerOrder;
+  var netPerOrder = cheapestCarrier.netPerOrder;
+  var monthlyNetCost = netPerOrder * ordersPerMonth;
+  var annualNetCost = monthlyNetCost * 12;
+  var shippingPctOfAov = netPerOrder / averageOrderValue;
+
+  var zoneRows = [];
+  for (var zi = 0; zi < ZONE_KEYS.length; zi++) {
+    var zk = ZONE_KEYS[zi];
+    var z = ZONES[zk];
+    var zBest = cheapestAt(weight, z.multiplier);
+    var zTotal = zBest.cost + packagingCost;
+    var zNet = zTotal - customerPays;
+    zoneRows.push({
+      key: zk,
+      label: z.label,
+      multiplier: z.multiplier,
+      carrierIndex: zBest.index,
+      carrierName: zBest.list[zBest.index].name,
+      carrierCost: zBest.cost,
+      packaging: packagingCost,
+      totalPerOrder: zTotal,
+      customerPays: customerPays,
+      netPerOrder: zNet,
+      monthlyNet: zNet * ordersPerMonth,
+      current: zk === zoneKey
+    });
+  }
+
+  var weightMults = [0.5, 1, 1.5, 2];
+  var weightRows = [];
+  for (var wi = 0; wi < weightMults.length; wi++) {
+    var w = weight * weightMults[wi];
+    var wBest = cheapestAt(w, zone.multiplier);
+    var wTotal = wBest.cost + packagingCost;
+    var wNet = wTotal - customerPays;
+    weightRows.push({
+      multiplier: weightMults[wi],
+      weight: w,
+      carrierIndex: wBest.index,
+      carrierName: wBest.list[wBest.index].name,
+      totalPerOrder: wTotal,
+      netPerOrder: wNet,
+      monthlyNet: wNet * ordersPerMonth
+    });
+  }
+
+  var orderValues = freeShippingThreshold > 0
+    ? [freeShippingThreshold * 0.5, freeShippingThreshold * 0.9, freeShippingThreshold, freeShippingThreshold * 1.25]
+    : [averageOrderValue * 0.5, averageOrderValue, averageOrderValue * 1.5];
+  var thresholdRows = [];
+  for (var ti = 0; ti < orderValues.length; ti++) {
+    var ov = orderValues[ti];
+    var q = ov >= freeShippingThreshold;
+    var cp = q ? 0 : flatShippingFee;
+    var tn = totalPerOrder - cp;
+    thresholdRows.push({
+      orderValue: ov,
+      qualifies: q,
+      customerPays: cp,
+      netPerOrder: tn,
+      shippingPctOfOrder: tn / ov
+    });
+  }
+
+  if (!qualifiesFreeShipping) {
+    warnings.push("Average order value (" + fmtMoney(averageOrderValue) + ") is " + fmtMoney(thresholdGap) + " below the " + fmtMoney(freeShippingThreshold) + " free-shipping threshold, so customers pay the flat " + fmtMoney(flatShippingFee) + " shipping fee. Raise average order value by " + fmtMoney(thresholdGap) + " or lower the threshold to " + fmtMoney(averageOrderValue) + " to qualify for free shipping.");
+  }
+  if (!qualifiesFreeShipping && flatShippingFee > totalPerOrder + 1e-9) {
+    warnings.push("The flat shipping fee (" + fmtMoney(flatShippingFee) + ") is higher than the cheapest total shipping cost (" + fmtMoney(totalPerOrder) + "), so the business collects " + fmtMoney(flatShippingFee - totalPerOrder) + " more per order than it spends on shipping.");
+  }
+  if (shippingPctOfAov > 0.15) {
+    warnings.push("Net shipping absorbs " + fmtPct(shippingPctOfAov * 100) + " of the average order value — above the 15% planning mark. Compare a cheaper carrier, lighter packaging or a higher free-shipping threshold.");
+  }
+
+  var explanation;
+  var costSentence = "At " + fmtNum(weight) + " lb in the " + zone.label + " zone, " + cheapestCarrier.name + " is the cheapest option at " + fmtMoney(totalPerOrder) + " per order including " + fmtMoney(packagingCost) + " packaging. ";
+  if (qualifiesFreeShipping) {
+    explanation = costSentence + "Average order value (" + fmtMoney(averageOrderValue) + ") meets the " + fmtMoney(freeShippingThreshold) + " free-shipping threshold, so the business absorbs the full cost: " + fmtMoney(netPerOrder) + " per order, " + fmtMoney(monthlyNetCost) + " a month across " + fmtNum(ordersPerMonth) + " orders (" + fmtPct(shippingPctOfAov * 100) + " of order value).";
+  } else if (netPerOrder >= 0) {
+    explanation = costSentence + "Average order value (" + fmtMoney(averageOrderValue) + ") is below the " + fmtMoney(freeShippingThreshold) + " free-shipping threshold, so customers pay the flat " + fmtMoney(flatShippingFee) + " fee. That leaves " + fmtMoney(netPerOrder) + " net shipping cost per order (" + fmtMoney(monthlyNetCost) + " a month across " + fmtNum(ordersPerMonth) + " orders, " + fmtPct(shippingPctOfAov * 100) + " of order value).";
+  } else {
+    explanation = costSentence + "Average order value (" + fmtMoney(averageOrderValue) + ") is below the " + fmtMoney(freeShippingThreshold) + " free-shipping threshold, so customers pay the flat " + fmtMoney(flatShippingFee) + " fee. That is " + fmtMoney(-netPerOrder) + " more than the cheapest shipping cost per order, so the business collects " + fmtMoney(-monthlyNetCost) + " a month more than it spends.";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      zoneKey: zoneKey,
+      zoneLabel: zone.label,
+      zoneMultiplier: zone.multiplier,
+      weight: weight,
+      packagingCost: packagingCost,
+      ordersPerMonth: ordersPerMonth,
+      averageOrderValue: averageOrderValue,
+      freeShippingThreshold: freeShippingThreshold,
+      flatShippingFee: flatShippingFee,
+      qualifiesFreeShipping: qualifiesFreeShipping,
+      customerPays: customerPays,
+      thresholdGap: thresholdGap,
+      cheapestIndex: current.index,
+      cheapestCarrierName: cheapestCarrier.name,
+      carrierRows: carrierRows,
+      cheapestCarrierCost: cheapestCarrier.carrierCost,
+      totalPerOrder: totalPerOrder,
+      netPerOrder: netPerOrder,
+      monthlyNetCost: monthlyNetCost,
+      annualNetCost: annualNetCost,
+      shippingPctOfAov: shippingPctOfAov,
+      zoneRows: zoneRows,
+      weightRows: weightRows,
+      thresholdRows: thresholdRows,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = [
+    "weight", "zone", "packagingCost", "ordersPerMonth", "averageOrderValue", "freeShippingThreshold", "flatShippingFee",
+    "c1Base", "c1PerLb", "c1Fuel", "c1Res",
+    "c2Base", "c2PerLb", "c2Fuel", "c2Res",
+    "c3Base", "c3PerLb", "c3Fuel", "c3Res"
+  ];
+  var FIELD_IDS = {
+    weight: "weight", zone: "zone", packagingCost: "packaging-cost", ordersPerMonth: "orders-per-month",
+    averageOrderValue: "average-order-value", freeShippingThreshold: "free-shipping-threshold", flatShippingFee: "flat-shipping-fee",
+    c1Base: "c1-base", c1PerLb: "c1-perlb", c1Fuel: "c1-fuel", c1Res: "c1-res",
+    c2Base: "c2-base", c2PerLb: "c2-perlb", c2Fuel: "c2-fuel", c2Res: "c2-res",
+    c3Base: "c3-base", c3PerLb: "c3-perlb", c3Fuel: "c3-fuel", c3Res: "c3-res"
+  };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var CARRIER_DEFAULTS = {
+    c1Base: "3.80", c1PerLb: "0.55", c1Fuel: "6", c1Res: "0",
+    c2Base: "5.40", c2PerLb: "0.70", c2Fuel: "7", c2Res: "4.95",
+    c3Base: "8.90", c3PerLb: "1.05", c3Fuel: "8.5", c3Res: "5.25"
+  };
+  function withCarriers(obj) {
+    var out = {};
+    FIELDS.forEach(function (f) { out[f] = obj[f]; });
+    Object.keys(CARRIER_DEFAULTS).forEach(function (k) { if (out[k] === undefined) out[k] = CARRIER_DEFAULTS[k]; });
+    return out;
+  }
+  var PRESETS = {
+    apparel: withCarriers({ weight: "1.2", zone: "regional", packagingCost: "0.65", ordersPerMonth: "180", averageOrderValue: "62", freeShippingThreshold: "75", flatShippingFee: "4.95" }),
+    homegoods: withCarriers({ weight: "4.5", zone: "national", packagingCost: "1.35", ordersPerMonth: "90", averageOrderValue: "48", freeShippingThreshold: "60", flatShippingFee: "7.95" }),
+    accessories: withCarriers({ weight: "0.4", zone: "local", packagingCost: "0.45", ordersPerMonth: "300", averageOrderValue: "28", freeShippingThreshold: "35", flatShippingFee: "4.95" }),
+    qualifies: withCarriers({ weight: "2.5", zone: "regional", packagingCost: "0.85", ordersPerMonth: "120", averageOrderValue: "85", freeShippingThreshold: "75", flatShippingFee: "5.95" })
+  };
+  var DEFAULT_PRESET = PRESETS.apparel;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return String(p[field]) === String(preset[field]); });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var cardIds = ["out-cheapest", "out-cheapest-sub", "out-net", "out-net-sub", "out-pct", "out-pct-sub", "out-monthly", "out-monthly-sub", "out-annual", "out-annual-sub", "out-threshold", "out-threshold-sub"];
+  var carrierCells = ["name", "base", "weight", "fuel", "res", "carrier", "pack", "total", "cust", "net", "monthly"];
+  var zoneCells = ["label", "mult", "carrier", "carrier-cost", "pack", "total", "cust", "net", "monthly"];
+  var weightCells = ["weight", "carrier", "total", "net", "monthly"];
+  var thresholdCells = ["value", "qual", "cust", "net", "pct"];
+
+  function clearOutputs() {
+    cardIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-cheapest-sub").textContent = "Carrier cost + packaging";
+    $("out-net-sub").textContent = "Total cost − customer-paid shipping";
+    $("out-pct-sub").textContent = "Net shipping cost ÷ average order value";
+    $("out-monthly-sub").textContent = "Net cost per order × orders per month";
+    $("out-annual-sub").textContent = "Monthly net cost × 12";
+    $("out-threshold-sub").textContent = "Average order value vs threshold";
+    for (var i = 0; i < 3; i++) {
+      for (var j = 0; j < carrierCells.length; j++) {
+        var el = $("ct-" + carrierCells[j] + "-" + i);
+        el.textContent = "—";
+        if (j > 0) el.className = "num";
+      }
+      $("ct-row-" + i).className = "";
+    }
+    for (var z = 0; z < 4; z++) {
+      for (var k = 0; k < zoneCells.length; k++) {
+        var ze = $("zn-" + zoneCells[k] + "-" + z);
+        ze.textContent = "—";
+        if (k > 0 && k !== 2) ze.className = "num";
+      }
+      $("zn-row-" + z).className = "";
+      for (var w = 0; w < weightCells.length; w++) {
+        var we = $("wt-" + weightCells[w] + "-" + z);
+        we.textContent = "—";
+        if (w > 1) we.className = "num";
+      }
+      for (var t = 0; t < thresholdCells.length; t++) {
+        var te = $("th-" + thresholdCells[t] + "-" + z);
+        te.textContent = "—";
+        if (t > 1) te.className = "num";
+      }
+      $("th-row-" + z).style.display = "";
+    }
+    guidanceEl.textContent = "Fix the inputs above to see the shipping cost breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all fields to see the shipping cost breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = fmtNum(v.weight) + " lb in the " + v.zoneLabel + " zone · " + fmtNum(v.ordersPerMonth) + " orders per month · average order value " + fmtUsd(v.averageOrderValue) + " · free-shipping threshold " + fmtUsd(v.freeShippingThreshold) + ".";
+
+    $("out-cheapest").textContent = fmtUsd(v.totalPerOrder);
+    $("out-cheapest-sub").textContent = v.cheapestCarrierName + " · " + fmtUsd(v.cheapestCarrierCost) + " carrier + " + fmtUsd(v.packagingCost) + " packaging";
+    $("out-net").textContent = fmtUsd(v.netPerOrder);
+    if (v.netPerOrder < -1e-9) {
+      $("out-net-sub").textContent = "Business collects " + fmtUsd(-v.netPerOrder) + " more per order than it spends";
+    } else {
+      $("out-net-sub").textContent = fmtUsd(v.totalPerOrder) + " total − " + fmtUsd(v.customerPays) + " customer-paid";
+    }
+    $("out-pct").textContent = fmtPct(v.shippingPctOfAov * 100);
+    $("out-pct-sub").textContent = fmtUsd(v.netPerOrder) + " ÷ " + fmtUsd(v.averageOrderValue) + " average order value";
+    $("out-monthly").textContent = fmtUsd(v.monthlyNetCost);
+    $("out-monthly-sub").textContent = fmtUsd(v.netPerOrder) + " × " + fmtNum(v.ordersPerMonth) + " orders per month";
+    $("out-annual").textContent = fmtUsd(v.annualNetCost);
+    $("out-annual-sub").textContent = fmtUsd(v.monthlyNetCost) + " × 12 months";
+    if (v.qualifiesFreeShipping) {
+      $("out-threshold").textContent = "Free shipping";
+      $("out-threshold-sub").textContent = "Order value " + fmtUsd(v.averageOrderValue) + " meets the " + fmtUsd(v.freeShippingThreshold) + " threshold";
+    } else {
+      $("out-threshold").textContent = "Below threshold";
+      $("out-threshold-sub").textContent = fmtUsd(v.thresholdGap) + " short — customers pay " + fmtUsd(v.flatShippingFee) + " flat";
+    }
+
+    $("carrier-sub").textContent = "All three carriers at " + fmtNum(v.weight) + " lb in the " + v.zoneLabel + " zone. The cheapest carrier is highlighted.";
+    for (var i = 0; i < 3; i++) {
+      var c = v.carrierRows[i];
+      $("ct-name-" + i).textContent = c.name;
+      $("ct-base-" + i).textContent = fmtUsd(c.base);
+      $("ct-weight-" + i).textContent = fmtUsd(c.weightCharge);
+      $("ct-fuel-" + i).textContent = fmtUsd(c.fuel);
+      $("ct-res-" + i).textContent = fmtUsd(c.residential);
+      $("ct-carrier-" + i).textContent = fmtUsd(c.carrierCost);
+      $("ct-pack-" + i).textContent = fmtUsd(c.packaging);
+      $("ct-total-" + i).textContent = fmtUsd(c.totalPerOrder);
+      $("ct-cust-" + i).textContent = fmtUsd(c.customerPays);
+      $("ct-net-" + i).textContent = fmtUsd(c.netPerOrder);
+      $("ct-net-" + i).className = "num" + (c.netPerOrder < 0 ? " neg" : "");
+      $("ct-monthly-" + i).textContent = fmtUsd(c.monthlyNet);
+      $("ct-monthly-" + i).className = "num" + (c.monthlyNet < 0 ? " neg" : "");
+      $("ct-row-" + i).className = c.cheapest ? "is-cheapest" : "";
+    }
+
+    for (var z = 0; z < 4; z++) {
+      var zr = v.zoneRows[z];
+      $("zn-label-" + z).textContent = zr.label;
+      $("zn-mult-" + z).textContent = "×" + zr.multiplier.toFixed(2);
+      $("zn-carrier-" + z).textContent = zr.carrierName;
+      $("zn-carrier-cost-" + z).textContent = fmtUsd(zr.carrierCost);
+      $("zn-pack-" + z).textContent = fmtUsd(zr.packaging);
+      $("zn-total-" + z).textContent = fmtUsd(zr.totalPerOrder);
+      $("zn-cust-" + z).textContent = fmtUsd(zr.customerPays);
+      $("zn-net-" + z).textContent = fmtUsd(zr.netPerOrder);
+      $("zn-net-" + z).className = "num" + (zr.netPerOrder < 0 ? " neg" : "");
+      $("zn-monthly-" + z).textContent = fmtUsd(zr.monthlyNet);
+      $("zn-monthly-" + z).className = "num" + (zr.monthlyNet < 0 ? " neg" : "");
+      $("zn-row-" + z).className = zr.current ? "is-current" : "";
+    }
+
+    for (var w = 0; w < 4; w++) {
+      var wr = v.weightRows[w];
+      $("wt-weight-" + w).textContent = fmtNum(wr.weight) + " lb (" + wr.multiplier + "×)";
+      $("wt-carrier-" + w).textContent = wr.carrierName;
+      $("wt-total-" + w).textContent = fmtUsd(wr.totalPerOrder);
+      $("wt-net-" + w).textContent = fmtUsd(wr.netPerOrder);
+      $("wt-net-" + w).className = "num" + (wr.netPerOrder < 0 ? " neg" : "");
+      $("wt-monthly-" + w).textContent = fmtUsd(wr.monthlyNet);
+      $("wt-monthly-" + w).className = "num" + (wr.monthlyNet < 0 ? " neg" : "");
+    }
+
+    $("threshold-sub").textContent = v.freeShippingThreshold > 0
+      ? "What the customer pays and what shipping costs the business at four order values around the " + fmtUsd(v.freeShippingThreshold) + " free-shipping threshold."
+      : "The free-shipping threshold is $0.00, so every order ships free; rows show three order values around the average order value.";
+    for (var t = 0; t < 4; t++) {
+      var tr = v.thresholdRows[t];
+      if (!tr) {
+        $("th-row-" + t).style.display = "none";
+        continue;
+      }
+      $("th-row-" + t).style.display = "";
+      $("th-value-" + t).textContent = fmtUsd(tr.orderValue);
+      $("th-qual-" + t).textContent = tr.qualifies ? "Yes" : "No";
+      $("th-qual-" + t).className = tr.qualifies ? "pos" : "";
+      $("th-cust-" + t).textContent = fmtUsd(tr.customerPays);
+      $("th-net-" + t).textContent = fmtUsd(tr.netPerOrder);
+      $("th-net-" + t).className = "num" + (tr.netPerOrder < 0 ? " neg" : "");
+      $("th-pct-" + t).textContent = fmtPct(tr.shippingPctOfOrder * 100);
+      $("th-pct-" + t).className = "num" + (tr.shippingPctOfOrder < 0 ? " neg" : "");
+    }
+
+    guidanceEl.textContent = v.explanation;
+
+    var lines = [
+      "Shipping cost per order estimate",
+      "Weight: " + fmtNum(v.weight) + " lb · zone: " + v.zoneLabel + " (×" + v.zoneMultiplier.toFixed(2) + ")",
+      "Packaging cost per order: " + fmtUsd(v.packagingCost),
+      "Orders per month: " + fmtNum(v.ordersPerMonth),
+      "Average order value: " + fmtUsd(v.averageOrderValue) + " · free-shipping threshold: " + fmtUsd(v.freeShippingThreshold) + " · flat fee below threshold: " + fmtUsd(v.flatShippingFee),
+      "Cheapest carrier: " + v.cheapestCarrierName + " at " + fmtUsd(v.cheapestCarrierCost) + " carrier cost + " + fmtUsd(v.packagingCost) + " packaging = " + fmtUsd(v.totalPerOrder) + " per order",
+      "Customer pays: " + fmtUsd(v.customerPays) + (v.qualifiesFreeShipping ? " (free shipping)" : " (flat fee, below threshold)"),
+      "Net shipping cost per order: " + fmtUsd(v.netPerOrder) + " (" + fmtPct(v.shippingPctOfAov * 100) + " of order value)",
+      "Monthly net shipping cost: " + fmtUsd(v.monthlyNetCost) + " · annual: " + fmtUsd(v.annualNetCost),
+      "Carriers: " + v.carrierRows.map(function (c) { return c.name + " " + fmtUsd(c.totalPerOrder) + (c.cheapest ? " (cheapest)" : ""); }).join("; "),
+      "Estimate only — dimensional weight, peak surcharges and negotiated discounts are not included."
+    ];
+    lastSummary = lines.join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    var el = $(FIELD_IDS[field]);
+    var handler = function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    };
+    el.addEventListener("input", handler);
+    el.addEventListener("change", handler);
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

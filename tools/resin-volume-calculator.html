@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resin Volume Calculator — Free Mold Volume, Mix &amp; Cost Tool | Fieldnote</title>
+<meta name="description" content="Free resin volume calculator: turn mold dimensions or a known volume into resin in ml and grams, Part A and Part B weights by mix ratio, and a cost estimate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/resin-volume-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Resin Volume Calculator — Free Mold Volume, Mix &amp; Cost Tool | Fieldnote">
+<meta property="og:description" content="Free resin volume calculator: turn mold dimensions or a known volume into resin in ml and grams, Part A and Part B weights by mix ratio, and a cost estimate. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/resin-volume-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Resin Volume Calculator — Free Mold Volume, Mix &amp; Cost Tool | Fieldnote">
+<meta name="twitter:description" content="Free resin volume calculator: turn mold dimensions or a known volume into resin in ml and grams, Part A and Part B weights by mix ratio, and a cost estimate. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note ul{margin:4px 0 0 18px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card .formula{font-family:Consolas,"Courier New",monospace;font-size:13.5px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0;color:var(--ink);overflow-wrap:anywhere}
+.example-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+.safety-list{list-style:none;margin:0;display:grid;gap:7px}
+.safety-list li{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:start}
+.safety-list .mark{color:#9B1C1C;font-weight:800}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.example-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:560px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row.three{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.copy-status,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .panel{border-color:#ccc;break-inside:avoid}
+  .tool-grid{display:block}
+  .panel + .panel{margin-top:16px}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Resin Volume Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Resin calculator · No sign-up</div>
+      <h1>Resin Volume Calculator</h1>
+      <p class="lede">Turn mold or tray dimensions — or a known mold volume — into the resin you need: volume in ml, total weight in grams, Part A and Part B weights for your mix ratio, a waste allowance and a cost estimate.</p>
+      <p class="hero-note">Built for epoxy, UV and polyurethane casting in silicone molds and trays. Enter dimensions in centimetres or inches, pick your resin density and mix ratio, then read a plain-language breakdown of every number. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your mold and resin</h2>
+          <p class="panel-sub">Results update as you type. All fields are estimates for planning your pour.</p>
+
+          <div class="field">
+            <label for="mode">What do you want to enter?</label>
+            <select id="mode">
+              <option value="shape" selected>Mold or tray dimensions</option>
+              <option value="volume">A known mold volume (ml)</option>
+            </select>
+          </div>
+
+          <div id="shape-fields">
+            <div class="field">
+              <label for="shape">Mold shape</label>
+              <select id="shape">
+                <option value="rect" selected>Rectangular mold or tray (length × width × depth)</option>
+                <option value="cylinder">Cylindrical mold (diameter × height)</option>
+                <option value="sphere">Sphere mold (diameter)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="unit">Dimension unit</label>
+              <select id="unit">
+                <option value="cm" selected>Centimetres (cm)</option>
+                <option value="in">Inches (in)</option>
+              </select>
+            </div>
+            <div class="input-row three" id="dim-row">
+              <div class="field">
+                <label for="dim-a" id="label-a">Length (cm)</label>
+                <input id="dim-a" type="number" inputmode="decimal" step="0.1" min="0" value="20" placeholder="20">
+              </div>
+              <div class="field" id="field-b">
+                <label for="dim-b" id="label-b">Width (cm)</label>
+                <input id="dim-b" type="number" inputmode="decimal" step="0.1" min="0" value="12" placeholder="12">
+              </div>
+              <div class="field" id="field-c">
+                <label for="dim-c" id="label-c">Depth (cm)</label>
+                <input id="dim-c" type="number" inputmode="decimal" step="0.1" min="0" value="1.5" placeholder="1.5">
+              </div>
+            </div>
+            <span class="hint" id="shape-hint">Measure the inside of the mold. 1 cm³ = 1 ml. For a tray, depth is the resin layer thickness you plan to pour.</span>
+          </div>
+
+          <div id="volume-fields" hidden>
+            <div class="field">
+              <label for="volume">Mold volume (ml)</label>
+              <input id="volume" type="number" inputmode="decimal" step="0.1" min="0" value="360" placeholder="360">
+              <span class="hint">Use the capacity printed on the mold or the volume of water it holds. 1 ml = 1 cm³.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Resin and mix</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="density">Resin density (g/ml)</label>
+              <input id="density" type="number" inputmode="decimal" step="0.01" min="0.1" max="5" value="1.1" placeholder="1.1">
+            </div>
+            <div class="field">
+              <label for="waste">Waste allowance (%)</label>
+              <input id="waste" type="number" inputmode="decimal" step="0.5" min="0" max="100" value="5" placeholder="5">
+            </div>
+          </div>
+          <span class="hint">Density is usually about 1.1 g/ml for craft epoxy — check your kit's technical data sheet. Waste covers mixing cup residue, spills and trimmed edges; 5%–10% is a common starting point.</span>
+
+          <div class="input-row" style="margin-top:14px">
+            <div class="field">
+              <label for="ratio-a">Mix ratio — Part A (parts)</label>
+              <input id="ratio-a" type="number" inputmode="decimal" step="0.1" min="0" value="2" placeholder="2">
+            </div>
+            <div class="field">
+              <label for="ratio-b">Mix ratio — Part B (parts)</label>
+              <input id="ratio-b" type="number" inputmode="decimal" step="0.1" min="0" value="1" placeholder="1">
+            </div>
+          </div>
+          <span class="hint">Enter the ratio printed on your resin kit, for example 2 and 1 for a 2:1 mix or 1 and 1 for a 1:1 mix. The calculator splits the total weight by these parts.</span>
+
+          <div class="form-subhead">Optional cost estimate</div>
+          <div class="input-row three">
+            <div class="field">
+              <label for="price">Kit price ($)</label>
+              <input id="price" type="number" inputmode="decimal" step="0.01" min="0" placeholder="29.99">
+            </div>
+            <div class="field">
+              <label for="kit-size">Kit size</label>
+              <input id="kit-size" type="number" inputmode="decimal" step="0.1" min="0" placeholder="500">
+            </div>
+            <div class="field">
+              <label for="kit-unit">Kit size unit</label>
+              <select id="kit-unit">
+                <option value="g" selected>Grams (g)</option>
+                <option value="ml">Millilitres (ml)</option>
+              </select>
+            </div>
+          </div>
+          <span class="hint">Leave price and kit size blank if you do not want a cost estimate. A kit size in ml is converted to grams using the density above.</span>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate resin</button>
+            <button type="button" class="btn ghost small" id="example1-btn">Load example 1</button>
+            <button type="button" class="btn ghost small" id="example2-btn">Load example 2</button>
+            <button type="button" class="btn ghost small" id="reset-btn">Reset defaults</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your resin estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 20 × 12 × 1.5 cm rectangular tray, 1.1 g/ml, 2:1 mix and 5% waste.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat">
+              <div class="k">Mold volume</div>
+              <div class="v" id="out-volume">—</div>
+              <div class="s" id="out-volume-sub">Interior volume</div>
+            </div>
+            <div class="stat">
+              <div class="k">Resin to mix (with waste)</div>
+              <div class="v" id="out-total-volume">—</div>
+              <div class="s" id="out-total-volume-sub">Mold volume plus waste allowance</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Total resin weight</div>
+              <div class="v" id="out-weight">—</div>
+              <div class="s" id="out-weight-sub">Volume × density</div>
+            </div>
+            <div class="stat">
+              <div class="k">Part A weight</div>
+              <div class="v" id="out-a">—</div>
+              <div class="s" id="out-a-sub">Part A share of the mix</div>
+            </div>
+            <div class="stat">
+              <div class="k">Part B weight</div>
+              <div class="v" id="out-b">—</div>
+              <div class="s" id="out-b-sub">Part B share of the mix</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost estimate</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">Enter kit price and size to estimate</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Plain-language resin calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Step</th><th scope="col">Calculation</th><th scope="col" class="num">Result</th></tr>
+              </thead>
+              <tbody id="breakdown-body">
+                <tr><td colspan="3">Enter your mold dimensions to see the breakdown.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="assumption-note">
+            <strong>Estimate only:</strong> the calculator assumes your mold's interior dimensions, that Part A and Part B together have the density you entered, and that the mix ratio is by weight. Follow your resin manufacturer's mixing, safety and cure instructions — this tool is a planning aid, not professional advice.
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">Weigh Part A and Part B on a scale accurate to at least 0.1 g, mix thoroughly, and pour in thin layers if the mold is deep to limit heat build-up.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the resin volume calculator works</h2><span>Simple, transparent formulas</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formulas</h3>
+          <p>Every result comes from the mold volume, your density, the mix ratio and the waste percentage:</p>
+          <div class="formula">Rectangular mold: volume (ml) = length × width × depth (cm)</div>
+          <div class="formula">Cylinder: volume (ml) = π × (diameter ÷ 2)² × height</div>
+          <div class="formula">Sphere: volume (ml) = 4/3 × π × (diameter ÷ 2)³</div>
+          <div class="formula">Inches: multiply each dimension by 2.54 cm before calculating</div>
+          <div class="formula">Total volume = mold volume × (1 + waste % ÷ 100)</div>
+          <div class="formula">Total weight (g) = total volume (ml) × density (g/ml)</div>
+          <div class="formula">Part A = total weight × A ÷ (A + B); Part B = total weight × B ÷ (A + B)</div>
+          <div class="formula">Cost = total weight × kit price ÷ kit weight in grams</div>
+        </div>
+        <div class="card">
+          <h3>Mix ratio and waste</h3>
+          <p>The mix ratio is applied by weight: if your kit says 2:1, Part A is two-thirds of the total weight and Part B is one-third. Enter the ratio exactly as printed on your kit — 2 and 1 for 2:1, 1 and 1 for 1:1, 3 and 1 for 3:1.</p>
+          <p>Waste adds extra resin for what stays in the mixing cup, drips onto the bench or gets trimmed off after curing. A 5% allowance on a 360 ml tray adds 18 ml, so you mix 378 ml instead of 360 ml. For large or deep pours, or when you are pouring several small pieces from one cup, a 10% allowance is a safer starting point.</p>
+        </div>
+        <div class="card">
+          <h3>Density assumptions</h3>
+          <p>Resin weight depends on density. Craft epoxies are commonly around 1.1 g/ml, but the exact figure varies by brand and by the Part A to Part B mix; some filled or specialty resins are heavier. Check the technical data sheet that came with your kit and enter its density for the most accurate weight.</p>
+          <p>If your kit lists density only for Part A and Part B separately, the density of the mixed resin is close to the weighted average of the two. For most 1:1 and 2:1 craft kits the difference is small enough that a single mixed density works well for planning.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Dimensions are the <strong>inside</strong> of the mold, not the outside, and include any lip or reservoir you plan to fill.</li>
+            <li>Shrinkage, doming and meniscus effects are ignored; the calculator gives the geometric volume.</li>
+            <li>The mix ratio is treated as parts by weight. If your kit specifies parts by volume, confirm the weight ratio on the label before weighing.</li>
+            <li>The cost estimate assumes the whole kit is usable and the kit size is the total weight or volume of both parts together.</li>
+            <li>Pigments, glitters and inclusions can change the density slightly; the estimate is still a good planning figure.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two pours you can check by hand</span></div>
+      <div class="example-grid">
+        <div class="card">
+          <h3>Example 1: Rectangular tray, 2:1 mix</h3>
+          <p>A 20 cm × 12 cm × 1.5 cm tray, resin density 1.1 g/ml, 2:1 mix, 5% waste, and a 500 g kit costing $29.99.</p>
+          <div class="table-scroll">
+            <table class="data">
+              <tbody>
+                <tr><td>Mold volume</td><td class="num">20 × 12 × 1.5 = 360.00 ml</td></tr>
+                <tr><td>Waste (5%)</td><td class="num">18.00 ml</td></tr>
+                <tr><td>Resin to mix</td><td class="num">378.00 ml</td></tr>
+                <tr><td>Total weight</td><td class="num">378.00 × 1.1 = 415.80 g</td></tr>
+                <tr><td>Part A (2 of 3 parts)</td><td class="num">277.20 g</td></tr>
+                <tr><td>Part B (1 of 3 parts)</td><td class="num">138.60 g</td></tr>
+                <tr class="total"><td>Cost estimate</td><td class="num">415.80 g × $29.99 ÷ 500 g = $24.94</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row"><button type="button" class="btn ghost small" id="example1-load">Load example 1</button></div>
+        </div>
+        <div class="card">
+          <h3>Example 2: Cylindrical mold, 1:1 mix</h3>
+          <p>An 8 cm diameter × 6 cm tall cylinder, density 1.05 g/ml, 1:1 mix, 10% waste, and a 1,000 ml kit costing $45.</p>
+          <div class="table-scroll">
+            <table class="data">
+              <tbody>
+                <tr><td>Mold volume</td><td class="num">π × 4² × 6 = 301.59 ml</td></tr>
+                <tr><td>Waste (10%)</td><td class="num">30.16 ml</td></tr>
+                <tr><td>Resin to mix</td><td class="num">331.75 ml</td></tr>
+                <tr><td>Total weight</td><td class="num">331.75 × 1.05 = 348.34 g</td></tr>
+                <tr><td>Part A (1 of 2 parts)</td><td class="num">174.17 g</td></tr>
+                <tr><td>Part B (1 of 2 parts)</td><td class="num">174.17 g</td></tr>
+                <tr class="total"><td>Cost estimate</td><td class="num">348.34 g × $45 ÷ 1,050 g = $14.93</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row"><button type="button" class="btn ghost small" id="example2-load">Load example 2</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="safety-heading">
+      <div class="sec-head"><h2 id="safety-heading">Resin casting safety</h2><span>Read before you mix</span></div>
+      <div class="card">
+        <ul class="safety-list">
+          <li><span class="mark">1</span><span>Read and follow the resin manufacturer's safety data sheet and mixing instructions — ratios, pot life and cure times vary by product.</span></li>
+          <li><span class="mark">2</span><span>Work in a well-ventilated area, wear nitrile gloves and eye protection, and avoid skin contact. Uncured resin and hardener can irritate skin and lungs.</span></li>
+          <li><span class="mark">3</span><span>Measure by weight on a scale accurate to at least 0.1 g and mix thoroughly, scraping the sides and bottom of the cup.</span></li>
+          <li><span class="mark">4</span><span>Pour in thin layers for deep molds. Epoxy cures exothermically, and a large single pour can overheat, crack or release fumes.</span></li>
+          <li><span class="mark">5</span><span>Keep resins away from children and pets, and dispose of leftover mixed resin only after it has fully cured, following local rules.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Organize your molds, supplies and costs</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Track what you own, what it cost and when each warranty ends. The same structure works for a resin craft bench: record your molds, scales, silicone, pigments and kits with purchase dates, costs and warranty end dates in one Excel workbook.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free tools · No email required</div>
+          <h3>More free Fieldnote calculators</h3>
+          <p>Browse the rest of the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  var raw = inputs || {};
+  var errors = [];
+  var PI = Math.PI;
+  var IN_TO_CM = 2.54;
+
+  function addError(field, message) { errors.push({ field: field, message: message }); }
+  function parseNum(value) {
+    if (value === null || value === undefined) return NaN;
+    if (typeof value === "number") return value;
+    var s = String(value).trim();
+    if (s === "") return NaN;
+    if (!/^[+-]?(\d+(\.\d*)?|\.\d+)$/.test(s)) return NaN;
+    return Number(s);
+  }
+  function r2(n) { return Math.round(n * 100) / 100; }
+  function r4(n) { return Math.round(n * 10000) / 10000; }
+  function fmt(n) { return n.toFixed(2); }
+
+  var mode = raw.mode === "volume" ? "volume" : "shape";
+  var shape = raw.shape === "cylinder" || raw.shape === "sphere" ? raw.shape : "rect";
+  var unit = raw.unit === "in" ? "in" : "cm";
+  var factor = unit === "in" ? IN_TO_CM : 1;
+  var unitLabel = unit === "in" ? "in" : "cm";
+
+  var moldVolumeRaw = 0;
+  var dimensionsLabel = "";
+
+  if (mode === "volume") {
+    var vol = parseNum(raw.volume);
+    if (!isFinite(vol)) addError("volume", "Mold volume must be a number greater than 0.");
+    else if (vol <= 0) addError("volume", "Mold volume must be greater than 0 ml.");
+    else if (vol > 1000000) addError("volume", "Mold volume looks too large — enter a value up to 1,000,000 ml.");
+    else moldVolumeRaw = vol;
+    dimensionsLabel = isFinite(vol) && vol > 0 ? fmt(vol) + " ml (known volume)" : "Known volume";
+  } else {
+    var dimA = parseNum(raw.dimA);
+    var dimB = parseNum(raw.dimB);
+    var dimC = parseNum(raw.dimC);
+    var maxDim = 2000;
+    var labelA = shape === "rect" ? "Length" : "Diameter";
+    var labelB = "Width";
+    var labelC = shape === "rect" ? "Depth" : "Height";
+    function checkDim(field, label, val) {
+      if (!isFinite(val)) { addError(field, label + " must be a number greater than 0."); return false; }
+      if (val <= 0) { addError(field, label + " must be greater than 0."); return false; }
+      if (val > maxDim) { addError(field, label + " looks too large — enter a value up to " + maxDim + " " + unitLabel + "."); return false; }
+      return true;
+    }
+    var okA = checkDim("dimA", labelA, dimA);
+    var okB = shape === "rect" ? checkDim("dimB", labelB, dimB) : true;
+    var okC = shape !== "sphere" ? checkDim("dimC", labelC, dimC) : true;
+    if (okA && okB && okC) {
+      var aCm = dimA * factor;
+      if (shape === "rect") {
+        var bCm = dimB * factor;
+        var cCm = dimC * factor;
+        moldVolumeRaw = aCm * bCm * cCm;
+        dimensionsLabel = dimA + " × " + dimB + " × " + dimC + " " + unitLabel + " rectangular mold";
+      } else if (shape === "cylinder") {
+        var hCm = dimC * factor;
+        moldVolumeRaw = PI * Math.pow(aCm / 2, 2) * hCm;
+        dimensionsLabel = dimA + " " + unitLabel + " diameter × " + dimC + " " + unitLabel + " tall cylinder";
+      } else {
+        moldVolumeRaw = (4 / 3) * PI * Math.pow(aCm / 2, 3);
+        dimensionsLabel = dimA + " " + unitLabel + " diameter sphere";
+      }
+    }
+  }
+
+  var density = parseNum(raw.density);
+  if (!isFinite(density)) addError("density", "Resin density must be a number in g/ml (for example 1.1).");
+  else if (density <= 0) addError("density", "Resin density must be greater than 0 g/ml.");
+  else if (density < 0.1 || density > 5) addError("density", "Resin density must be between 0.1 and 5 g/ml (most craft resins are about 1.1 g/ml).");
+
+  var ratioA = parseNum(raw.ratioA);
+  var ratioB = parseNum(raw.ratioB);
+  if (!isFinite(ratioA)) addError("ratioA", "Part A parts must be a number greater than 0.");
+  else if (ratioA <= 0) addError("ratioA", "Part A parts must be greater than 0.");
+  else if (ratioA > 100) addError("ratioA", "Part A parts look too large — enter a value up to 100.");
+  if (!isFinite(ratioB)) addError("ratioB", "Part B parts must be a number greater than 0.");
+  else if (ratioB <= 0) addError("ratioB", "Part B parts must be greater than 0.");
+  else if (ratioB > 100) addError("ratioB", "Part B parts look too large — enter a value up to 100.");
+
+  var waste = parseNum(raw.waste);
+  if (!isFinite(waste)) addError("waste", "Waste allowance must be a number between 0 and 100.");
+  else if (waste < 0) addError("waste", "Waste allowance cannot be negative.");
+  else if (waste > 100) addError("waste", "Waste allowance must be 100% or less.");
+
+  var priceRaw = raw.price;
+  var kitSizeRaw = raw.kitSize;
+  var kitUnit = raw.kitUnit === "ml" ? "ml" : "g";
+  var priceBlank = priceRaw === null || priceRaw === undefined || String(priceRaw).trim() === "";
+  var kitBlank = kitSizeRaw === null || kitSizeRaw === undefined || String(kitSizeRaw).trim() === "";
+  var price = NaN;
+  var kitSize = NaN;
+  var wantsCost = !(priceBlank && kitBlank);
+  if (wantsCost) {
+    if (priceBlank) addError("price", "Enter a kit price, or leave both kit price and kit size blank.");
+    if (kitBlank) addError("kitSize", "Enter a kit size, or leave both kit price and kit size blank.");
+    if (!priceBlank) {
+      price = parseNum(priceRaw);
+      if (!isFinite(price)) addError("price", "Kit price must be a number greater than 0.");
+      else if (price <= 0) addError("price", "Kit price must be greater than 0.");
+      else if (price > 10000000) addError("price", "Kit price looks too large.");
+    }
+    if (!kitBlank) {
+      kitSize = parseNum(kitSizeRaw);
+      if (!isFinite(kitSize)) addError("kitSize", "Kit size must be a number greater than 0.");
+      else if (kitSize <= 0) addError("kitSize", "Kit size must be greater than 0.");
+      else if (kitSize > 10000000) addError("kitSize", "Kit size looks too large.");
+    }
+  }
+
+  if (errors.length) {
+    return {
+      ok: false,
+      errors: errors,
+      error: errors[0].message,
+      values: null
+    };
+  }
+
+  var wasteVolumeRaw = moldVolumeRaw * waste / 100;
+  var totalVolumeRaw = moldVolumeRaw * (1 + waste / 100);
+  var totalWeightRaw = totalVolumeRaw * density;
+  var ratioTotal = ratioA + ratioB;
+  var partARaw = totalWeightRaw * ratioA / ratioTotal;
+  var partBRaw = totalWeightRaw * ratioB / ratioTotal;
+
+  var kitWeightRaw = null;
+  var costPerGRaw = null;
+  var batchCostRaw = null;
+  if (wantsCost) {
+    kitWeightRaw = kitUnit === "ml" ? kitSize * density : kitSize;
+    costPerGRaw = price / kitWeightRaw;
+    batchCostRaw = totalWeightRaw * costPerGRaw;
+  }
+
+  var warnings = [];
+  if (density < 0.95 || density > 1.35) warnings.push("Density of " + density + " g/ml is outside the usual craft-resin range (about 1.0–1.3 g/ml). Double-check your kit's technical data sheet.");
+  if (waste > 25) warnings.push("A waste allowance above 25% is generous — check that you meant to mix that much extra resin.");
+  var commonRatios = [0.25, 0.5, 1, 2, 3, 4, 5];
+  var ratioValue = ratioA / ratioB;
+  var common = commonRatios.some(function (c) { return Math.abs(ratioValue - c) / c <= 0.02; });
+  if (!common) warnings.push("A " + ratioA + ":" + ratioB + " mix ratio is less common — confirm the ratio printed on your resin kit.");
+  if (totalVolumeRaw > 20000) warnings.push("That is a large pour (over 20 L). Consider splitting it into smaller batches to limit heat build-up.");
+
+  var values = {
+    mode: mode,
+    shape: mode === "volume" ? "volume" : shape,
+    unit: unit,
+    dimensionsLabel: dimensionsLabel,
+    moldVolumeMl: r2(moldVolumeRaw),
+    wastePct: waste,
+    wasteVolumeMl: r2(wasteVolumeRaw),
+    totalVolumeMl: r2(totalVolumeRaw),
+    densityGPerMl: density,
+    totalWeightG: r2(totalWeightRaw),
+    ratioA: ratioA,
+    ratioB: ratioB,
+    ratioTotal: ratioTotal,
+    partAG: r2(partARaw),
+    partBG: r2(partBRaw),
+    hasCost: wantsCost,
+    kitUnit: kitUnit,
+    kitSize: wantsCost ? kitSize : null,
+    kitWeightG: wantsCost ? r2(kitWeightRaw) : null,
+    costPerG: wantsCost ? r4(costPerGRaw) : null,
+    batchCost: wantsCost ? r2(batchCostRaw) : null,
+    warnings: warnings
+  };
+
+  var breakdown = [
+    { label: "Mold volume", calculation: dimensionsLabel + (mode === "volume" ? "" : " (inside dimensions)"), result: fmt(values.moldVolumeMl) + " ml" },
+    { label: "Waste allowance (" + waste + "%)", calculation: fmt(values.moldVolumeMl) + " ml × " + waste + "%", result: fmt(values.wasteVolumeMl) + " ml" },
+    { label: "Resin to mix", calculation: fmt(values.moldVolumeMl) + " ml + " + fmt(values.wasteVolumeMl) + " ml", result: fmt(values.totalVolumeMl) + " ml" },
+    { label: "Total resin weight", calculation: fmt(values.totalVolumeMl) + " ml × " + density + " g/ml", result: fmt(values.totalWeightG) + " g" },
+    { label: "Part A weight", calculation: fmt(values.totalWeightG) + " g × " + ratioA + " ÷ " + ratioTotal + " parts", result: fmt(values.partAG) + " g" },
+    { label: "Part B weight", calculation: fmt(values.totalWeightG) + " g × " + ratioB + " ÷ " + ratioTotal + " parts", result: fmt(values.partBG) + " g" }
+  ];
+  if (wantsCost) {
+    breakdown.push({
+      label: "Cost estimate",
+      calculation: fmt(values.totalWeightG) + " g × $" + fmt(price) + " ÷ " + fmt(values.kitWeightG) + " g kit" + (kitUnit === "ml" ? " (" + fmt(kitSize) + " ml × " + density + " g/ml)" : ""),
+      result: "$" + fmt(values.batchCost)
+    });
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    error: "",
+    values: values,
+    breakdown: breakdown
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script id="calc-ui">
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var modeEl = $("mode"), shapeEl = $("shape"), unitEl = $("unit");
+  var dimAEl = $("dim-a"), dimBEl = $("dim-b"), dimCEl = $("dim-c");
+  var labelA = $("label-a"), labelB = $("label-b"), labelC = $("label-c");
+  var fieldB = $("field-b"), fieldC = $("field-c"), dimRow = $("dim-row");
+  var shapeFields = $("shape-fields"), volumeFields = $("volume-fields");
+  var densityEl = $("density"), wasteEl = $("waste"), ratioAEl = $("ratio-a"), ratioBEl = $("ratio-b");
+  var priceEl = $("price"), kitSizeEl = $("kit-size"), kitUnitEl = $("kit-unit");
+  var resultMessage = $("result-message"), warningMessage = $("warning-message");
+  var resultsSub = $("results-sub"), breakdownBody = $("breakdown-body");
+  var copyStatus = $("copy-status");
+  var lastSummary = "";
+  var DEFAULTS = { mode: "shape", shape: "rect", unit: "cm", dimA: "20", dimB: "12", dimC: "1.5", volume: "360", density: "1.1", waste: "5", ratioA: "2", ratioB: "1", price: "", kitSize: "", kitUnit: "g" };
+
+  function syncFields() {
+    var isVolume = modeEl.value === "volume";
+    shapeFields.hidden = isVolume;
+    volumeFields.hidden = !isVolume;
+    var shape = shapeEl.value;
+    var u = unitEl.value === "in" ? "in" : "cm";
+    labelA.textContent = (shape === "rect" ? "Length" : "Diameter") + " (" + u + ")";
+    labelB.textContent = "Width (" + u + ")";
+    labelC.textContent = (shape === "rect" ? "Depth" : "Height") + " (" + u + ")";
+    fieldB.hidden = shape !== "rect";
+    fieldC.hidden = shape === "sphere";
+    dimRow.classList.toggle("three", shape === "rect");
+    dimRow.classList.toggle("two", shape !== "rect");
+    $("shape-hint").textContent = shape === "rect"
+      ? "Measure the inside of the mold. 1 cm³ = 1 ml. For a tray, depth is the resin layer thickness you plan to pour."
+      : shape === "cylinder"
+        ? "Measure the inside diameter and the height you plan to fill. 1 cm³ = 1 ml."
+        : "Measure the inside diameter of the spherical mold. 1 cm³ = 1 ml.";
+  }
+
+  function readInputs() {
+    return {
+      mode: modeEl.value,
+      shape: shapeEl.value,
+      unit: unitEl.value,
+      dimA: dimAEl.value,
+      dimB: dimBEl.value,
+      dimC: dimCEl.value,
+      volume: $("volume").value,
+      density: densityEl.value,
+      waste: wasteEl.value,
+      ratioA: ratioAEl.value,
+      ratioB: ratioBEl.value,
+      price: priceEl.value,
+      kitSize: kitSizeEl.value,
+      kitUnit: kitUnitEl.value
+    };
+  }
+
+  function fmt(n) { return Number(n).toFixed(2); }
+  function setInvalid(fields) {
+    [["volume", $("volume")], ["dimA", dimAEl], ["dimB", dimBEl], ["dimC", dimCEl], ["density", densityEl], ["waste", wasteEl], ["ratioA", ratioAEl], ["ratioB", ratioBEl], ["price", priceEl], ["kitSize", kitSizeEl]].forEach(function (pair) {
+      pair[1].setAttribute("aria-invalid", fields.indexOf(pair[0]) >= 0 ? "true" : "false");
+    });
+  }
+
+  function clearOutputs() {
+    ["out-volume", "out-total-volume", "out-weight", "out-a", "out-b", "out-cost"].forEach(function (id) { $(id).textContent = "—"; });
+    $("out-volume-sub").textContent = "Interior volume";
+    $("out-total-volume-sub").textContent = "Mold volume plus waste allowance";
+    $("out-weight-sub").textContent = "Volume × density";
+    $("out-a-sub").textContent = "Part A share of the mix";
+    $("out-b-sub").textContent = "Part B share of the mix";
+    $("out-cost-sub").textContent = "Enter kit price and size to estimate";
+    breakdownBody.innerHTML = "<tr><td colspan=\"3\">Fix the highlighted inputs to see the breakdown.</td></tr>";
+    lastSummary = "";
+  }
+
+  function render(result) {
+    if (!result.ok) {
+      clearOutputs();
+      setInvalid(result.errors.map(function (e) { return e.field; }));
+      resultMessage.hidden = false;
+      resultMessage.innerHTML = "<strong>Check these inputs:</strong><ul>" + result.errors.map(function (e) { return "<li>" + e.message + "</li>"; }).join("") + "</ul>";
+      warningMessage.hidden = true;
+      resultsSub.textContent = "Fix the highlighted inputs to see your resin estimate.";
+      return;
+    }
+    setInvalid([]);
+    resultMessage.hidden = true;
+    var v = result.values;
+    resultsSub.textContent = "For " + v.dimensionsLabel + ", " + v.densityGPerMl + " g/ml, " + v.ratioA + ":" + v.ratioB + " mix and " + v.wastePct + "% waste.";
+    $("out-volume").textContent = fmt(v.moldVolumeMl) + " ml";
+    $("out-volume-sub").textContent = v.dimensionsLabel;
+    $("out-total-volume").textContent = fmt(v.totalVolumeMl) + " ml";
+    $("out-total-volume-sub").textContent = fmt(v.moldVolumeMl) + " ml + " + fmt(v.wasteVolumeMl) + " ml waste";
+    $("out-weight").textContent = fmt(v.totalWeightG) + " g";
+    $("out-weight-sub").textContent = fmt(v.totalVolumeMl) + " ml × " + v.densityGPerMl + " g/ml";
+    $("out-a").textContent = fmt(v.partAG) + " g";
+    $("out-a-sub").textContent = "Part A — " + v.ratioA + " of " + v.ratioTotal + " parts by weight";
+    $("out-b").textContent = fmt(v.partBG) + " g";
+    $("out-b-sub").textContent = "Part B — " + v.ratioB + " of " + v.ratioTotal + " parts by weight";
+    if (v.hasCost) {
+      $("out-cost").textContent = "$" + fmt(v.batchCost);
+      $("out-cost-sub").textContent = "$" + fmt(v.costPerG) + " per gram × " + fmt(v.totalWeightG) + " g";
+    } else {
+      $("out-cost").textContent = "—";
+      $("out-cost-sub").textContent = "Enter kit price and size to estimate";
+    }
+    breakdownBody.innerHTML = "";
+    result.breakdown.forEach(function (row) {
+      var tr = document.createElement("tr");
+      var td1 = document.createElement("td"); td1.textContent = row.label;
+      var td2 = document.createElement("td"); td2.textContent = row.calculation;
+      var td3 = document.createElement("td"); td3.className = "num"; td3.textContent = row.result;
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3);
+      breakdownBody.appendChild(tr);
+    });
+    if (v.warnings.length) {
+      warningMessage.hidden = false;
+      warningMessage.innerHTML = "<strong>Worth a quick check:</strong><ul>" + v.warnings.map(function (w) { return "<li>" + w + "</li>"; }).join("") + "</ul>";
+    } else {
+      warningMessage.hidden = true;
+    }
+    var lines = [
+      "Resin volume calculator estimate",
+      "Mold: " + v.dimensionsLabel,
+      "Mold volume: " + fmt(v.moldVolumeMl) + " ml",
+      "Waste allowance (" + v.wastePct + "%): " + fmt(v.wasteVolumeMl) + " ml",
+      "Resin to mix: " + fmt(v.totalVolumeMl) + " ml",
+      "Total resin weight: " + fmt(v.totalWeightG) + " g at " + v.densityGPerMl + " g/ml",
+      "Part A (" + v.ratioA + " parts): " + fmt(v.partAG) + " g",
+      "Part B (" + v.ratioB + " parts): " + fmt(v.partBG) + " g"
+    ];
+    if (v.hasCost) lines.push("Cost estimate: $" + fmt(v.batchCost) + " at $" + fmt(v.costPerG) + " per gram");
+    if (v.warnings.length) lines.push("Checks: " + v.warnings.join(" "));
+    lines.push("Estimate only — follow your resin manufacturer's mixing, safety and cure instructions.");
+    lastSummary = lines.join("\n");
+  }
+
+  function calculate() {
+    syncFields();
+    var result = window.calcTool(readInputs());
+    render(result);
+  }
+
+  function loadState(state) {
+    modeEl.value = state.mode; shapeEl.value = state.shape; unitEl.value = state.unit;
+    dimAEl.value = state.dimA; dimBEl.value = state.dimB; dimCEl.value = state.dimC;
+    $("volume").value = state.volume; densityEl.value = state.density; wasteEl.value = state.waste;
+    ratioAEl.value = state.ratioA; ratioBEl.value = state.ratioB;
+    priceEl.value = state.price; kitSizeEl.value = state.kitSize; kitUnitEl.value = state.kitUnit;
+    copyStatus.textContent = "";
+    calculate();
+  }
+
+  function loadExample1() {
+    loadState({ mode: "shape", shape: "rect", unit: "cm", dimA: "20", dimB: "12", dimC: "1.5", volume: "360", density: "1.1", waste: "5", ratioA: "2", ratioB: "1", price: "29.99", kitSize: "500", kitUnit: "g" });
+  }
+  function loadExample2() {
+    loadState({ mode: "shape", shape: "cylinder", unit: "cm", dimA: "8", dimB: "12", dimC: "6", volume: "360", density: "1.05", waste: "10", ratioA: "1", ratioB: "1", price: "45", kitSize: "1000", kitUnit: "ml" });
+  }
+
+  [modeEl, shapeEl, unitEl].forEach(function (el) { el.addEventListener("change", calculate); });
+  [dimAEl, dimBEl, dimCEl, $("volume"), densityEl, wasteEl, ratioAEl, ratioBEl, priceEl, kitSizeEl, kitUnitEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  $("calc-btn").addEventListener("click", function () { calculate(); copyStatus.textContent = ""; });
+  $("example1-btn").addEventListener("click", loadExample1);
+  $("example2-btn").addEventListener("click", loadExample2);
+  $("example1-load").addEventListener("click", loadExample1);
+  $("example2-load").addEventListener("click", loadExample2);
+  $("reset-btn").addEventListener("click", function () { loadState(DEFAULTS); });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

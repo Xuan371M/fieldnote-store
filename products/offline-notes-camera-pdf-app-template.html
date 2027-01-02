@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline Notes, Camera &amp; PDF App Template — Source Code Starter | Fieldnote</title>
+<meta name="description" content="A production-shaped React + Capacitor starter for offline-first apps: IndexedDB notes, camera capture with web fallback, polished PDF export and JSON backup — shipped as a complete working demo app.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/offline-notes-camera-pdf-app-template.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Offline Notes, Camera &amp; PDF App Template — Source Code Starter | Fieldnote">
+<meta property="og:description" content="A production-shaped React + Capacitor starter for offline-first apps: IndexedDB notes, camera capture with web fallback, polished PDF export and JSON backup — shipped as a complete working demo app.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/offline-notes-camera-pdf-app-template.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/offline-notes-camera-pdf-app-template.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Offline Notes, Camera &amp; PDF App Template — Source Code Starter | Fieldnote">
+<meta name="twitter:description" content="A production-shaped React + Capacitor starter for offline-first apps: IndexedDB notes, camera capture with web fallback, polished PDF export and JSON backup — shipped as a complete working demo app.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Offline Notes, Camera & PDF App Template","description":"A production-shaped React + Capacitor starter for offline-first apps: IndexedDB notes, camera capture with web fallback, polished PDF export and JSON backup — shipped as a complete working demo app.","image":"https://xuan371m.github.io/fieldnote-store/covers/offline-notes-camera-pdf-app-template.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/offline-notes-camera-pdf-app-template.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/offline-notes-camera-pdf-app-template.html","price":"49.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a Mac or Xcode to use this?","acceptedAnswer":{"@type":"Answer","text":"No. The template runs and builds as a web app or PWA with just Node.js and npm. Native Android/iOS folders are generated with Capacitor on your machine when you need them — `SETUP.md` lists the commands and the iOS permission strings."}},{"@type":"Question","name":"Which parts are tested?","acceptedAnswer":{"@type":"Answer","text":"78 Vitest tests cover the data layer (CRUD, filters, tags, attachments, settings, backup/restore), the PDF layout engine (note and notebook layouts, pagination, photos, page sizes), image downscale math, camera helpers and UI smoke flows."}},{"@type":"Question","name":"Can I use it for a paid client app or a commercial product?","acceptedAnswer":{"@type":"Answer","text":"Yes. The included template license allows unlimited personal and commercial applications, including paid apps with ads or in-app purchases. You may not resell or redistribute the template source itself."}},{"@type":"Question","name":"Does the app send anything to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Notes, photos and settings stay on the device in IndexedDB; there are no accounts, analytics or network calls."}},{"@type":"Question","name":"How do I turn it into my own app?","acceptedAnswer":{"@type":"Answer","text":"`CUSTOMIZING.md` covers renaming the app and bundle id, changing colors and copy, adding fields or note types, and stripping the demo content before shipping."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Offline Notes, Camera &amp; PDF App Template</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Source code starter · instant download</div>
+        <h1>Offline Notes, Camera &amp; PDF App Template</h1>
+        <p class="lede">A production-shaped React + Capacitor starter for offline-first apps: IndexedDB notes, camera capture with web fallback, polished PDF export and JSON backup — shipped as a complete working demo app.</p>
+        <ul class="checks">
+          <li>Complete React 19 + TypeScript 6 + Vite 8 + Capacitor 8 starter with a working notes demo app</li>
+          <li>IndexedDB storage via Dexie 4: typed repositories, live queries, settings sanitization, storage stats</li>
+          <li>Camera capture with native Capacitor Camera and a zero-dependency web file-picker fallback</li>
+          <li>Photos stored as ArrayBuffer + MIME in IndexedDB and rendered via object URLs — no base64 in the DOM</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$49<small>one-time · one .zip source code</small></div>
+          <button class="btn" data-product="offline-notes-camera-pdf-app-template" disabled data-checkout-url="https://buy.stripe.com/dRm6oI4VbgzP6lm8g03ZL1X">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/offline-notes-camera-pdf-app-template.png" alt="Offline Notes, Camera &amp; PDF App Template cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Developers who want a head start on an offline-first mobile or PWA app — notes, field logs, inspections, journals, inventories or any app that combines local records, photos and PDF reports — and anyone learning how React, IndexedDB, Capacitor and jsPDF fit together in a real project.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>React 19 + TypeScript + Capacitor 8 · 78 Vitest tests · 4 docs</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Working demo app (&quot;Pocket Notes&quot;)</h3>
+          <p>notes list with search, favorites and tag filters; note editor; photo capture; single-note and full-notebook PDF export; settings; backup and restore</p>
+        </div>
+        <div class="card">
+          <h3>Local storage layer</h3>
+          <p>Dexie (IndexedDB) schema, typed repositories, settings sanitization, a `useLiveQuery` hook and storage stats</p>
+        </div>
+        <div class="card">
+          <h3>Camera capture</h3>
+          <p>`@capacitor/camera` on iOS/Android with a zero-dependency `&lt;input type=&quot;file&quot;&gt;` fallback on the web (camera or photo library), with cancellation handled cleanly</p>
+        </div>
+        <div class="card">
+          <h3>PDF export</h3>
+          <p>jsPDF layouts for a single note and a full notebook (cover, contents and one page per note), automatic pagination, page footers, optional downscaled photos, A4 or US Letter</p>
+        </div>
+        <div class="card">
+          <h3>Backup and restore</h3>
+          <p>versioned JSON backup with embedded photos, strict validation and transactional restore</p>
+        </div>
+        <div class="card">
+          <h3>PWA-ready</h3>
+          <p>`vite-plugin-pwa` service worker and web app manifest so the web build installs and works offline</p>
+        </div>
+        <div class="card">
+          <h3>Tests</h3>
+          <p>78 Vitest tests across 8 files (jsdom + fake-indexeddb) covering the data layer, PDF engine, camera helpers, backup format and UI smoke flows</p>
+        </div>
+        <div class="card">
+          <h3>Docs</h3>
+          <p>README, `SETUP.md` (web and native build steps), `ARCHITECTURE.md` (how every layer works) and `CUSTOMIZING.md` (rename, extend, rebrand)</p>
+        </div>
+        <div class="card">
+          <h3>Tooling</h3>
+          <p>Vite 8, TypeScript 6, ESLint 10, Vitest 4, `package-lock.json` for reproducible installs, and a template license that lets you ship unlimited commercial apps</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Most offline-first app ideas need the same unglamorous pieces: local storage that survives reloads, photos saved without blowing up the database, a camera that works on the web and on a phone, and an export that produces a document someone would actually pay for. Building those pieces from scratch for every project is where weeks disappear.</p>
+<p>This template hands you the finished foundation and a working demo app, <strong>Pocket Notes</strong>, that uses all of it. Create notes, tag and favorite them, attach camera or library photos, export one note or the whole notebook as a PDF, and back everything up to a single JSON file. There are no accounts, no servers, no analytics and no network calls — the app runs fully offline in a browser, an installed PWA, or a native iOS/Android shell.</p>
+<p>The code is deliberately generic: a typed data layer, a live-query hook, a camera service, a pure PDF layout engine and a validated backup format. Rename it, restyle it and turn it into your own notes, field-log, inspection, journal or inventory app.</p>
+<h3>How it works</h3>
+<ol><li><strong>Storage</strong> — notes, photo bytes and settings live in IndexedDB through Dexie. Photos are stored as <code>ArrayBuffer</code> + MIME type and wrapped into <code>Blob</code>s on read, so structured cloning behaves reliably in every browser and WebView.</li><li><strong>Reactivity</strong> — pages read data through <code>useLiveQuery</code>, which subscribes to Dexie <code>liveQuery</code> and re-renders whenever the database changes.</li><li><strong>Camera</strong> — <code>capturePhoto()</code> uses the native Capacitor Camera on iOS/Android and a hidden file input on the web. Cancellation resolves to <code>null</code>; real errors surface as a message in the editor.</li><li><strong>PDF</strong> — <code>exportNotePdf()</code> downscales photos on a canvas, renders a jsPDF document with wrapped text, page breaks and <code>Page X of Y</code> footers, then downloads the blob. The layout functions are pure and unit-tested.</li><li><strong>Backup</strong> — <code>createBackup()</code> serializes notes, attachments and settings into a versioned JSON file; <code>parseBackup()</code> validates it before <code>restoreBackup()</code> replaces local data in one transaction.</li></ol>
+<p>Native projects are not baked into the zip: <code>SETUP.md</code> walks through <code>npx cap add android</code> / <code>npx cap add ios</code>, syncing, and the iOS camera/photo permission strings, so you generate them with your own bundle id and signing.</p>
+<h3>Good for</h3>
+<p>Developers who want a head start on an offline-first mobile or PWA app — notes, field logs, inspections, journals, inventories or any app that combines local records, photos and PDF reports — and anyone learning how React, IndexedDB, Capacitor and jsPDF fit together in a real project.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need a Mac or Xcode to use this?</h3>
+          <p>No. The template runs and builds as a web app or PWA with just Node.js and npm. Native Android/iOS folders are generated with Capacitor on your machine when you need them — `SETUP.md` lists the commands and the iOS permission strings.</p>
+        </div>
+        <div class="qa">
+          <h3>Which parts are tested?</h3>
+          <p>78 Vitest tests cover the data layer (CRUD, filters, tags, attachments, settings, backup/restore), the PDF layout engine (note and notebook layouts, pagination, photos, page sizes), image downscale math, camera helpers and UI smoke flows.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it for a paid client app or a commercial product?</h3>
+          <p>Yes. The included template license allows unlimited personal and commercial applications, including paid apps with ads or in-app purchases. You may not resell or redistribute the template source itself.</p>
+        </div>
+        <div class="qa">
+          <h3>Does the app send anything to a server?</h3>
+          <p>No. Notes, photos and settings stay on the device in IndexedDB; there are no accounts, analytics or network calls.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I turn it into my own app?</h3>
+          <p>`CUSTOMIZING.md` covers renaming the app and bundle id, changing colors and copy, adding fields or note types, and stripping the demo content before shipping.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/offline-utility-suite-starter.html">
+          <img src="../covers/offline-utility-suite-starter.png" alt="Offline Utility Suite Starter cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Offline Utility Suite Starter</h3>
+            <p>A production-shaped npm workspaces monorepo for shipping multiple offline-first utility PWAs from shared packages, tests, build scripts and deployment docs — four complete installable apps included.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/monthly-budget-debt-payoff.html">
+          <img src="../covers/monthly-budget-debt-payoff.png" alt="Monthly Budget &amp; Debt Payoff Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+            <p>A formula-driven monthly budget planner and debt payoff calculator in one Excel workbook — plan every category, track actual spending, and see your debt-free date with a Snowball or Avalanche payoff plan.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/freelance-income-tax-tracker.html">
+          <img src="../covers/freelance-income-tax-tracker.png" alt="Freelance Income &amp; Tax Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Freelance Income &amp; Tax Tracker</h3>
+            <p>A clean, formula-driven Excel workbook to track freelance income, business expenses, invoices and quarterly tax set-asides — without touching a formula.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

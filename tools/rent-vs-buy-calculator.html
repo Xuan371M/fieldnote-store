@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rent vs. Buy Calculator — Total Cost &amp; Break-Even Year | Fieldnote</title>
+<meta name="description" content="Free rent vs. buy calculator: enter rent, rent growth, home price, down payment, mortgage rate, taxes, insurance, maintenance, appreciation and years to compare monthly and total costs, break-even year and net cost difference. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/rent-vs-buy-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Rent vs. Buy Calculator — Total Cost &amp; Break-Even Year | Fieldnote">
+<meta property="og:description" content="Free rent vs. buy calculator: enter rent, rent growth, home price, down payment, mortgage rate, taxes, insurance, maintenance, appreciation and years to compare monthly and total costs, break-even year and net cost difference. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/rent-vs-buy-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rent vs. Buy Calculator — Total Cost &amp; Break-Even Year | Fieldnote">
+<meta name="twitter:description" content="Free rent vs. buy calculator: enter rent, rent growth, home price, down payment, mortgage rate, taxes, insurance, maintenance, appreciation and years to compare monthly and total costs, break-even year and net cost difference. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[type="number"][aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.warm{background:#FFF8EE;border-color:#F1DFC3}
+.stat.warm .v{color:#7A4A06}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.be td{background:#E8F3F1;font-weight:700}
+table.data tr.neg td.num{color:#0F3D3A}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Rent vs. Buy Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Rent vs. buy calculator · No sign-up</div>
+      <h1>Rent vs. Buy Calculator</h1>
+      <p class="lede">Compare the real cost of renting and buying over the years you plan to stay. Enter your rent, rent growth, home price, down payment, mortgage rate, property taxes, insurance, maintenance, appreciation and horizon to see average monthly costs, total costs, the break-even year and the net cost difference.</p>
+      <p class="hero-note">Estimates only: real outcomes depend on the home you buy, local taxes and insurance, closing costs, investment returns and what happens to the market. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your assumptions</h2>
+          <p class="panel-sub">Results update as you type. Edit any field to compare scenarios.</p>
+
+          <div class="form-subhead">Renting</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="rent">Monthly rent ($)</label>
+              <input id="rent" type="number" inputmode="decimal" step="50" min="0" max="100000" value="2200" placeholder="2200">
+              <span class="hint">Current monthly rent before utilities.</span>
+            </div>
+            <div class="field">
+              <label for="rent-growth">Rent growth (% per year)</label>
+              <input id="rent-growth" type="number" inputmode="decimal" step="0.1" min="0" max="20" value="3" placeholder="3">
+              <span class="hint">How much rent rises each year.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Buying</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="home-price">Home price ($)</label>
+              <input id="home-price" type="number" inputmode="decimal" step="5000" min="1" max="100000000" value="420000" placeholder="420000">
+              <span class="hint">Purchase price of the home.</span>
+            </div>
+            <div class="field">
+              <label for="down-payment">Down payment ($)</label>
+              <input id="down-payment" type="number" inputmode="decimal" step="1000" min="0" value="84000" placeholder="84000">
+              <span class="hint">Cash paid up front; cannot exceed the home price.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="mortgage-rate">Mortgage rate (% per year)</label>
+              <input id="mortgage-rate" type="number" inputmode="decimal" step="0.1" min="0" max="25" value="6.5" placeholder="6.5">
+              <span class="hint">Fixed rate on a 30-year loan; enter 0 for no interest.</span>
+            </div>
+            <div class="field">
+              <label for="property-tax">Property taxes (% of home value per year)</label>
+              <input id="property-tax" type="number" inputmode="decimal" step="0.05" min="0" max="10" value="1.1" placeholder="1.1">
+              <span class="hint">Annual property tax as a share of home value.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="insurance">Home insurance ($ per year)</label>
+              <input id="insurance" type="number" inputmode="decimal" step="100" min="0" max="100000" value="1800" placeholder="1800">
+              <span class="hint">Annual homeowners insurance premium.</span>
+            </div>
+            <div class="field">
+              <label for="maintenance">Maintenance (% of home value per year)</label>
+              <input id="maintenance" type="number" inputmode="decimal" step="0.1" min="0" max="10" value="1" placeholder="1">
+              <span class="hint">Repairs and upkeep as a share of home value.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="appreciation">Home appreciation (% per year)</label>
+              <input id="appreciation" type="number" inputmode="decimal" step="0.1" min="-20" max="20" value="3" placeholder="3">
+              <span class="hint">Annual change in home value; negative values allowed.</span>
+            </div>
+            <div class="field">
+              <label for="years">Years to compare</label>
+              <input id="years" type="number" inputmode="numeric" step="1" min="1" max="40" value="10" placeholder="10">
+              <span class="hint">How long you expect to stay, 1 to 40 years.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Sale assumption</div>
+          <div class="field">
+            <label for="selling-costs">Selling costs (% of sale price)</label>
+            <input id="selling-costs" type="number" inputmode="decimal" step="0.5" min="0" max="15" value="6" placeholder="6">
+            <span class="hint">Agent commissions and closing costs paid when you sell at the end of the horizon.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your estimate</h2>
+          <p class="panel-sub" id="results-sub">Compare renting and buying over your chosen horizon.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Avg monthly cost · Buying</div>
+              <div class="v" id="out-buy-monthly">—</div>
+              <div class="s" id="out-buy-monthly-sub">net cost after selling costs</div>
+            </div>
+            <div class="stat">
+              <div class="k">Avg monthly cost · Renting</div>
+              <div class="v" id="out-rent-monthly">—</div>
+              <div class="s" id="out-rent-monthly-sub">average rent over the horizon</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total net cost · Buying</div>
+              <div class="v" id="out-buy-total">—</div>
+              <div class="s" id="out-buy-total-sub">cash outlay minus equity at sale</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total cost · Renting</div>
+              <div class="v" id="out-rent-total">—</div>
+              <div class="s" id="out-rent-total-sub">total rent paid</div>
+            </div>
+            <div class="stat warm">
+              <div class="k">Break-even year</div>
+              <div class="v" id="out-breakeven">—</div>
+              <div class="s" id="out-breakeven-sub">when buying pulls ahead</div>
+            </div>
+            <div class="stat warm">
+              <div class="k">Net cost difference</div>
+              <div class="v" id="out-diff">—</div>
+              <div class="s" id="out-diff-sub">buying minus renting</div>
+            </div>
+          </div>
+
+          <div class="note" id="verdict-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Rent vs. buy cost breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Monthly rent (year 1)</td><td class="num" id="bd-rent-now">—</td></tr>
+                <tr><td>Average monthly rent over the horizon</td><td class="num" id="bd-rent-avg">—</td></tr>
+                <tr><td>Mortgage payment, principal &amp; interest (year 1)</td><td class="num" id="bd-pi">—</td></tr>
+                <tr><td>Property tax (monthly, year 1)</td><td class="num" id="bd-tax-monthly">—</td></tr>
+                <tr><td>Home insurance (monthly)</td><td class="num" id="bd-ins-monthly">—</td></tr>
+                <tr><td>Maintenance (monthly, year 1)</td><td class="num" id="bd-maint-monthly">—</td></tr>
+                <tr class="total"><td>Year-1 monthly buying cost (gross)</td><td class="num" id="bd-buy-monthly-y1">—</td></tr>
+                <tr><td>Average monthly net buying cost</td><td class="num" id="bd-buy-monthly-avg">—</td></tr>
+                <tr><td>Down payment</td><td class="num" id="bd-down">—</td></tr>
+                <tr><td>Total mortgage payments over the horizon</td><td class="num" id="bd-pi-total">—</td></tr>
+                <tr><td>Total property taxes</td><td class="num" id="bd-tax-total">—</td></tr>
+                <tr><td>Total home insurance</td><td class="num" id="bd-ins-total">—</td></tr>
+                <tr><td>Total maintenance</td><td class="num" id="bd-maint-total">—</td></tr>
+                <tr class="total"><td>Total buying cash outlay</td><td class="num" id="bd-cash-total">—</td></tr>
+                <tr><td>Home value at end of horizon</td><td class="num" id="bd-home-end">—</td></tr>
+                <tr><td>Selling costs at end</td><td class="num" id="bd-sell-cost">—</td></tr>
+                <tr><td>Remaining mortgage balance</td><td class="num" id="bd-balance">—</td></tr>
+                <tr><td>Equity after selling costs</td><td class="num" id="bd-equity">—</td></tr>
+                <tr class="total"><td>Net cost of buying</td><td class="num" id="bd-net-buy">—</td></tr>
+                <tr><td>Total rent paid</td><td class="num" id="bd-rent-total">—</td></tr>
+                <tr class="total"><td>Net cost difference (buying − renting)</td><td class="num" id="bd-diff">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-family:Georgia,'Times New Roman',serif;font-size:18px;margin:20px 0 2px">Year-by-year breakdown</h3>
+          <p class="hint">Cumulative figures at the end of each year. The break-even year is highlighted when buying&rsquo;s net cost is at or below total rent paid.</p>
+          <div class="table-scroll">
+            <table class="data" id="year-table">
+              <caption class="visually-hidden">Year-by-year rent vs. buy breakdown</caption>
+              <thead>
+                <tr><th scope="col">Year</th><th scope="col" class="num">Rent paid</th><th scope="col" class="num">Buy cash</th><th scope="col" class="num">Equity after sale</th><th scope="col" class="num">Net buy cost</th><th scope="col" class="num">Difference</th></tr>
+              </thead>
+              <tbody id="year-body">
+                <tr><td colspan="6">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="hint" style="margin-top:10px">This calculator is an estimate for planning, not financial, tax or legal advice. It leaves out closing costs, mortgage insurance, HOA dues, utilities, renters insurance, tax deductions, moving costs and investment returns on the down payment. Actual home prices, rents, rates, taxes and insurance vary by location and change over time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the rent vs. buy math works</h2><span>Transparent formulas and assumptions</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Monthly cost of buying</h3>
+          <p><strong>Loan amount</strong> = home price − down payment. The mortgage is a 30-year fixed-rate loan with monthly payments, so the principal and interest payment is:</p>
+          <p><strong>M = L × r ÷ (1 − (1 + r)<sup>−360</sup>)</strong></p>
+          <p>where L is the loan amount and r is the monthly interest rate (annual rate ÷ 12 ÷ 100). If the rate is 0%, the payment is simply L ÷ 360. After 360 payments the loan is paid off and principal and interest drop to $0.</p>
+          <p>Property taxes and maintenance are charged each year as a percentage of the home&rsquo;s value at the start of that year. Home insurance is the flat annual premium you enter. <strong>Year-1 monthly buying cost</strong> = principal and interest + monthly property tax + monthly insurance + monthly maintenance.</p>
+        </div>
+        <div class="card">
+          <h3>Net cost of buying</h3>
+          <p>Buying builds equity, so comparing raw cash outlay with rent is misleading. The calculator measures what buying actually costs you over the horizon:</p>
+          <p><strong>Total buying cash</strong> = down payment + all mortgage payments + all property taxes + all insurance + all maintenance over the horizon.</p>
+          <p><strong>Equity after sale</strong> = home value at the end − selling costs − remaining mortgage balance.</p>
+          <p><strong>Net cost of buying</strong> = total buying cash − equity after sale. If equity exceeds your cash outlay, the net cost of buying is negative — buying came out ahead.</p>
+        </div>
+        <div class="card">
+          <h3>Renting and the net difference</h3>
+          <p>Rent starts at the monthly figure you enter and rises once a year by the rent growth rate:</p>
+          <p><strong>Total rent</strong> = 12 × monthly rent × the sum of (1 + rent growth)<sup>year − 1</sup> for each year in the horizon.</p>
+          <p><strong>Average monthly rent</strong> = total rent ÷ (12 × years). <strong>Average monthly net buying cost</strong> = net cost of buying ÷ (12 × years).</p>
+          <p><strong>Net cost difference</strong> = net cost of buying − total rent. A negative number means buying costs less over the horizon; a positive number means renting costs less.</p>
+        </div>
+        <div class="card">
+          <h3>Break-even year and assumptions</h3>
+          <p>The break-even year is the first year in the horizon when cumulative net cost of buying is less than or equal to cumulative rent paid. If that never happens within the years you entered, the result says there is no break-even in the horizon.</p>
+          <p>Assumptions: fixed 30-year mortgage, monthly payments, one rent increase per year, home value changes once per year, taxes and maintenance based on start-of-year value, and selling costs taken from the sale price at the end of the horizon. The calculator ignores closing costs, PMI, HOA fees, utilities, tax deductions, maintenance timing and investment returns.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — the default scenario</h3>
+          <p>$2,200 monthly rent rising 3% a year; $420,000 home, $84,000 down, 6.5% mortgage, 1.1% property tax, $1,800 insurance, 1% maintenance, 3% appreciation, 6% selling costs, 10-year horizon:</p>
+          <ul>
+            <li>Loan = 420,000 − 84,000 = <strong>$336,000</strong>; monthly principal and interest ≈ <strong>$2,123.75</strong></li>
+            <li>Total buying cash outlay ≈ <strong>$457,961.24</strong>; home value after 10 years ≈ <strong>$564,444.88</strong></li>
+            <li>Equity after 6% selling costs and the remaining loan ≈ <strong>$245,730.40</strong>; net cost of buying ≈ <strong>$212,230.84</strong></li>
+            <li>Total rent paid ≈ <strong>$302,646.41</strong>; buying costs about <strong>$90,415.57 less</strong> than renting, with a break-even year of <strong>4</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — flat rent, 6% mortgage</h3>
+          <p>$2,000 monthly rent with 0% rent growth; $400,000 home, $80,000 down, 6% mortgage, 1.2% property tax, $2,400 insurance, 1% maintenance, 3% appreciation, 6% selling costs, 10-year horizon:</p>
+          <ul>
+            <li>Loan = <strong>$320,000</strong>; monthly principal and interest ≈ <strong>$1,918.56</strong></li>
+            <li>Total buying cash outlay ≈ <strong>$435,109.54</strong>; equity after sale ≈ <strong>$237,518.24</strong>; net cost of buying ≈ <strong>$197,591.30</strong></li>
+            <li>Total rent paid = 2,000 × 120 = <strong>$240,000</strong>; buying costs about <strong>$42,408.70 less</strong> than renting</li>
+            <li>Buying is ahead from <strong>year 5</strong> onward — later than example 1 because rent is not rising and the mortgage rate is lower.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Track the numbers after you buy</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Rental Property Tracker</h3>
+          <p>If you are buying to rent it out, the Rental Property Income &amp; Expense Tracker keeps rent, expenses, mileage and per-property profit in one live Excel workbook with a loan schedule and dashboard.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/rental-property-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote free tools</div>
+          <h3>More money calculators</h3>
+          <p>Check what you can afford, compare debt payoff strategies or plan a monthly budget with the other free Fieldnote calculators.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/home-affordability-calculator.html">Home Affordability Calculator</a>
+            <a class="btn ghost small" href="../tools/budget-50-30-20-calculator.html">50/30/20 Budget Calculator</a>
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var invalidFields = [];
+  var MAX_MORTGAGE_RATE = 25;
+  var MAX_TAX_PCT = 10;
+  var MAX_INSURANCE = 100000;
+  var MAX_RENT = 100000;
+  var MAX_RENT_GROWTH = 20;
+  var MAX_HOME_PRICE = 100000000;
+  var MAX_APPRECIATION = 20;
+  var MAX_SELLING_COSTS = 15;
+  var MAX_YEARS = 40;
+  var TERM_MONTHS = 360;
+
+  function parseNumber(raw, label, field, opts) {
+    opts = opts || {};
+    if (raw === null || raw === undefined) {
+      errors.push("Enter " + label + ".");
+      invalidFields.push(field);
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push("Enter " + label + ".");
+      invalidFields.push(field);
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be a number.");
+      invalidFields.push(field);
+      return null;
+    }
+    if (value < 0 && !opts.allowNegative) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      invalidFields.push(field);
+      return null;
+    }
+    if (opts.allowNegative && value < opts.min) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be at least " + opts.min + "%.");
+      invalidFields.push(field);
+      return null;
+    }
+    if (!opts.allowNegative && !opts.allowZero && value === 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be greater than 0.");
+      invalidFields.push(field);
+      return null;
+    }
+    if (opts.max !== undefined && value > opts.max) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be " + opts.max + " or less.");
+      invalidFields.push(field);
+      return null;
+    }
+    return value;
+  }
+
+  var rent = parseNumber(inputs.rent, "monthly rent", "rent", { allowZero: true, max: MAX_RENT });
+  var rentGrowth = parseNumber(inputs.rentGrowth, "rent growth", "rentGrowth", { allowZero: true, max: MAX_RENT_GROWTH });
+  var homePrice = parseNumber(inputs.homePrice, "home price", "homePrice", { allowZero: false, max: MAX_HOME_PRICE });
+  var downPayment = parseNumber(inputs.downPayment, "down payment", "downPayment", { allowZero: true });
+  var mortgageRate = parseNumber(inputs.mortgageRate, "mortgage rate", "mortgageRate", { allowZero: true, max: MAX_MORTGAGE_RATE });
+  var propertyTaxRate = parseNumber(inputs.propertyTaxRate, "property tax rate", "propertyTaxRate", { allowZero: true, max: MAX_TAX_PCT });
+  var insurance = parseNumber(inputs.insurance, "home insurance", "insurance", { allowZero: true, max: MAX_INSURANCE });
+  var maintenanceRate = parseNumber(inputs.maintenanceRate, "maintenance rate", "maintenanceRate", { allowZero: true, max: MAX_TAX_PCT });
+  var appreciation = parseNumber(inputs.appreciation, "home appreciation", "appreciation", { allowNegative: true, min: -MAX_APPRECIATION, max: MAX_APPRECIATION });
+  var years = parseNumber(inputs.years, "years to compare", "years", { allowZero: false, max: MAX_YEARS });
+  var sellingCosts = parseNumber(inputs.sellingCosts, "selling costs", "sellingCosts", { allowZero: true, max: MAX_SELLING_COSTS });
+
+  if (years !== null && Math.floor(years) !== years) {
+    errors.push("Years to compare must be a whole number between 1 and " + MAX_YEARS + ".");
+    invalidFields.push("years");
+  }
+  if (downPayment !== null && homePrice !== null && downPayment > homePrice) {
+    errors.push("Down payment cannot be more than the home price.");
+    invalidFields.push("downPayment");
+  }
+
+  if (errors.length) {
+    return {
+      ok: false,
+      errors: errors,
+      invalidFields: invalidFields,
+      rent: null, rentGrowth: null, homePrice: null, downPayment: null, mortgageRate: null,
+      propertyTaxRate: null, insurance: null, maintenanceRate: null, appreciation: null,
+      years: null, sellingCosts: null,
+      loanAmount: null, monthlyRate: null, monthlyPI: null, year1MonthlyBuy: null,
+      totalRent: null, totalBuyCash: null, totalMortgagePayments: null, totalTaxes: null,
+      totalInsurance: null, totalMaintenance: null, homeValueEnd: null, sellingCostsAmount: null,
+      remainingBalance: null, equityEnd: null, netBuyCost: null, netDifference: null,
+      avgMonthlyRent: null, avgMonthlyBuy: null, breakEvenYear: null, breakEvenLabel: "",
+      yearlyBreakdown: []
+    };
+  }
+
+  var loan = Math.max(0, homePrice - downPayment);
+  var r = mortgageRate / 100 / 12;
+  var monthlyPI;
+  if (loan <= 0) {
+    monthlyPI = 0;
+  } else if (r === 0) {
+    monthlyPI = loan / TERM_MONTHS;
+  } else {
+    monthlyPI = loan * r / (1 - Math.pow(1 + r, -TERM_MONTHS));
+  }
+  var g = appreciation / 100;
+  var rg = rentGrowth / 100;
+  var sc = sellingCosts / 100;
+
+  function balanceAfter(months) {
+    if (loan <= 0 || months >= TERM_MONTHS) return 0;
+    if (r === 0) return Math.max(0, loan - monthlyPI * months);
+    var growthFactor = Math.pow(1 + r, months);
+    return loan * growthFactor - monthlyPI * (growthFactor - 1) / r;
+  }
+
+  var cumRent = 0;
+  var cumBuy = downPayment;
+  var totalPI = 0;
+  var totalTaxes = 0;
+  var totalInsurance = 0;
+  var totalMaintenance = 0;
+  var breakEvenYear = null;
+  var rows = [];
+
+  for (var y = 1; y <= years; y++) {
+    var valueStart = homePrice * Math.pow(1 + g, y - 1);
+    var valueEnd = homePrice * Math.pow(1 + g, y);
+    var monthsPaid = Math.min(12, Math.max(0, TERM_MONTHS - (y - 1) * 12));
+    var annualPI = monthlyPI * monthsPaid;
+    var annualTax = valueStart * propertyTaxRate / 100;
+    var annualMaint = valueStart * maintenanceRate / 100;
+    var annualRent = 12 * rent * Math.pow(1 + rg, y - 1);
+
+    totalPI += annualPI;
+    totalTaxes += annualTax;
+    totalInsurance += insurance;
+    totalMaintenance += annualMaint;
+    cumBuy += annualPI + annualTax + insurance + annualMaint;
+    cumRent += annualRent;
+
+    var balance = balanceAfter(Math.min(12 * y, TERM_MONTHS));
+    var sellCost = valueEnd * sc;
+    var equity = valueEnd - sellCost - balance;
+    var netBuy = cumBuy - equity;
+    var diff = netBuy - cumRent;
+    if (breakEvenYear === null && netBuy <= cumRent + 1e-9) {
+      breakEvenYear = y;
+    }
+    rows.push({
+      year: y,
+      rentPaid: annualRent,
+      buyCash: annualPI + annualTax + insurance + annualMaint,
+      cumRent: cumRent,
+      cumBuyCash: cumBuy,
+      homeValue: valueEnd,
+      sellingCosts: sellCost,
+      remainingBalance: balance,
+      equity: equity,
+      netBuyCost: netBuy,
+      difference: diff
+    });
+  }
+
+  var last = rows[rows.length - 1];
+  var months = 12 * years;
+  var homeValueEnd = homePrice * Math.pow(1 + g, years);
+  var sellingCostsAmount = homeValueEnd * sc;
+  var year1MonthlyBuy = monthlyPI + (homePrice * propertyTaxRate / 100) / 12 + insurance / 12 + (homePrice * maintenanceRate / 100) / 12;
+  var avgMonthlyBuy = last.netBuyCost / months;
+
+  return {
+    ok: true,
+    errors: [],
+    invalidFields: [],
+    rent: rent,
+    rentGrowth: rentGrowth,
+    homePrice: homePrice,
+    downPayment: downPayment,
+    mortgageRate: mortgageRate,
+    propertyTaxRate: propertyTaxRate,
+    insurance: insurance,
+    maintenanceRate: maintenanceRate,
+    appreciation: appreciation,
+    years: years,
+    sellingCosts: sellingCosts,
+    loanAmount: loan,
+    monthlyRate: r,
+    monthlyPI: monthlyPI,
+    year1MonthlyBuy: year1MonthlyBuy,
+    totalRent: cumRent,
+    totalBuyCash: cumBuy,
+    totalMortgagePayments: totalPI,
+    totalTaxes: totalTaxes,
+    totalInsurance: totalInsurance,
+    totalMaintenance: totalMaintenance,
+    homeValueEnd: homeValueEnd,
+    sellingCostsAmount: sellingCostsAmount,
+    remainingBalance: last.remainingBalance,
+    equityEnd: last.equity,
+    netBuyCost: last.netBuyCost,
+    netDifference: last.difference,
+    avgMonthlyRent: cumRent / months,
+    avgMonthlyBuy: avgMonthlyBuy,
+    breakEvenYear: breakEvenYear,
+    breakEvenLabel: breakEvenYear === null ? "No break-even within " + years + " years" : "Year " + breakEvenYear,
+    yearlyBreakdown: rows
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var DEFAULTS = {
+    rent: "2200", "rent-growth": "3", "home-price": "420000", "down-payment": "84000",
+    "mortgage-rate": "6.5", "property-tax": "1.1", insurance: "1800", maintenance: "1",
+    appreciation: "3", years: "10", "selling-costs": "6"
+  };
+  var FIELD_MAP = {
+    rent: "rent", rentGrowth: "rent-growth", homePrice: "home-price", downPayment: "down-payment",
+    mortgageRate: "mortgage-rate", propertyTaxRate: "property-tax", insurance: "insurance",
+    maintenanceRate: "maintenance", appreciation: "appreciation", years: "years", sellingCosts: "selling-costs"
+  };
+  function fmtMoney(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return "$" + Number(x).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtTrim(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return String(Math.round(x * 100) / 100);
+  }
+  var msgEl = $("result-message"), verdictNote = $("verdict-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function inputValue(id) { return $(id).value; }
+  function collectInputs() {
+    return {
+      rent: inputValue("rent"),
+      rentGrowth: inputValue("rent-growth"),
+      homePrice: inputValue("home-price"),
+      downPayment: inputValue("down-payment"),
+      mortgageRate: inputValue("mortgage-rate"),
+      propertyTaxRate: inputValue("property-tax"),
+      insurance: inputValue("insurance"),
+      maintenanceRate: inputValue("maintenance"),
+      appreciation: inputValue("appreciation"),
+      years: inputValue("years"),
+      sellingCosts: inputValue("selling-costs")
+    };
+  }
+  function showErrors(errors, invalidFields) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    Object.keys(FIELD_MAP).forEach(function (field) {
+      var el = $(FIELD_MAP[field]);
+      if (el) el.setAttribute("aria-invalid", invalidFields && invalidFields.indexOf(field) >= 0 ? "true" : "false");
+    });
+  }
+  function setBlankResults() {
+    ["out-buy-monthly", "out-rent-monthly", "out-buy-total", "out-rent-total", "out-breakeven", "out-diff",
+      "bd-rent-now", "bd-rent-avg", "bd-pi", "bd-tax-monthly", "bd-ins-monthly", "bd-maint-monthly",
+      "bd-buy-monthly-y1", "bd-buy-monthly-avg", "bd-down", "bd-pi-total", "bd-tax-total", "bd-ins-total",
+      "bd-maint-total", "bd-cash-total", "bd-home-end", "bd-sell-cost", "bd-balance", "bd-equity",
+      "bd-net-buy", "bd-rent-total", "bd-diff"].forEach(function (id) { $(id).textContent = "—"; });
+    $("year-body").innerHTML = '<tr><td colspan="6">—</td></tr>';
+    verdictNote.hidden = true;
+  }
+
+  function calculate() {
+    var result = calcTool(collectInputs());
+    lastResult = result;
+    if (!result.ok) {
+      showErrors(result.errors, result.invalidFields);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your comparison.";
+      return;
+    }
+    showErrors([], []);
+    var r = result;
+    $("results-sub").textContent = "Comparing " + fmtTrim(r.years) + " years: " + fmtMoney(r.rent) + " rent rising " + fmtTrim(r.rentGrowth) + "% a year vs. a " + fmtMoney(r.homePrice) + " home with " + fmtMoney(r.downPayment) + " down at " + fmtTrim(r.mortgageRate) + "% over 30 years.";
+
+    $("out-buy-monthly").textContent = fmtMoney(r.avgMonthlyBuy);
+    $("out-buy-monthly-sub").textContent = "net of " + fmtMoney(r.equityEnd) + " equity after sale";
+    $("out-rent-monthly").textContent = fmtMoney(r.avgMonthlyRent);
+    $("out-rent-monthly-sub").textContent = "average over " + fmtTrim(r.years) + " years";
+    $("out-buy-total").textContent = fmtMoney(r.netBuyCost);
+    $("out-buy-total-sub").textContent = fmtMoney(r.totalBuyCash) + " cash − " + fmtMoney(r.equityEnd) + " equity";
+    $("out-rent-total").textContent = fmtMoney(r.totalRent);
+    $("out-rent-total-sub").textContent = fmtMoney(r.rent) + "/mo in year 1, rising " + fmtTrim(r.rentGrowth) + "%/yr";
+    $("out-breakeven").textContent = r.breakEvenYear === null ? "None" : "Year " + r.breakEvenYear;
+    $("out-breakeven-sub").textContent = r.breakEvenYear === null ? "buying stays behind for " + fmtTrim(r.years) + " years" : "buying pulls ahead in year " + r.breakEvenYear;
+    var absDiff = Math.abs(r.netDifference);
+    $("out-diff").textContent = (r.netDifference <= 0 ? "−" : "+") + fmtMoney(absDiff);
+    $("out-diff-sub").textContent = r.netDifference <= 0 ? "buying costs " + fmtMoney(absDiff) + " less" : "renting costs " + fmtMoney(absDiff) + " less";
+
+    $("bd-rent-now").textContent = fmtMoney(r.rent);
+    $("bd-rent-avg").textContent = fmtMoney(r.avgMonthlyRent);
+    $("bd-pi").textContent = fmtMoney(r.monthlyPI);
+    $("bd-tax-monthly").textContent = fmtMoney((r.homePrice * r.propertyTaxRate / 100) / 12);
+    $("bd-ins-monthly").textContent = fmtMoney(r.insurance / 12);
+    $("bd-maint-monthly").textContent = fmtMoney((r.homePrice * r.maintenanceRate / 100) / 12);
+    $("bd-buy-monthly-y1").textContent = fmtMoney(r.year1MonthlyBuy);
+    $("bd-buy-monthly-avg").textContent = fmtMoney(r.avgMonthlyBuy);
+    $("bd-down").textContent = fmtMoney(r.downPayment);
+    $("bd-pi-total").textContent = fmtMoney(r.totalMortgagePayments);
+    $("bd-tax-total").textContent = fmtMoney(r.totalTaxes);
+    $("bd-ins-total").textContent = fmtMoney(r.totalInsurance);
+    $("bd-maint-total").textContent = fmtMoney(r.totalMaintenance);
+    $("bd-cash-total").textContent = fmtMoney(r.totalBuyCash);
+    $("bd-home-end").textContent = fmtMoney(r.homeValueEnd);
+    $("bd-sell-cost").textContent = "−" + fmtMoney(r.sellingCostsAmount);
+    $("bd-balance").textContent = "−" + fmtMoney(r.remainingBalance);
+    $("bd-equity").textContent = fmtMoney(r.equityEnd);
+    $("bd-net-buy").textContent = fmtMoney(r.netBuyCost);
+    $("bd-rent-total").textContent = fmtMoney(r.totalRent);
+    $("bd-diff").textContent = (r.netDifference <= 0 ? "−" : "+") + fmtMoney(absDiff);
+
+    verdictNote.textContent = "";
+    var vp = document.createElement("p");
+    if (r.netDifference <= 0) {
+      vp.textContent = "Over " + fmtTrim(r.years) + " years, buying comes out about " + fmtMoney(absDiff) + " cheaper than renting after selling costs. " + (r.breakEvenYear === null ? "" : "Buying pulls ahead in year " + r.breakEvenYear + ".");
+    } else {
+      vp.textContent = "Over " + fmtTrim(r.years) + " years, renting comes out about " + fmtMoney(absDiff) + " cheaper than buying after selling costs. " + (r.breakEvenYear === null ? "Buying does not break even within this horizon." : "Buying pulls ahead in year " + r.breakEvenYear + ".");
+    }
+    verdictNote.appendChild(vp);
+    verdictNote.hidden = false;
+
+    var yearBody = $("year-body");
+    yearBody.innerHTML = "";
+    r.yearlyBreakdown.forEach(function (row) {
+      var tr = document.createElement("tr");
+      if (row.year === r.breakEvenYear) tr.className = "be";
+      var cells = [
+        ["Year " + row.year, false],
+        [fmtMoney(row.cumRent), true],
+        [fmtMoney(row.cumBuyCash), true],
+        [fmtMoney(row.equity), true],
+        [fmtMoney(row.netBuyCost), true],
+        [(row.difference <= 0 ? "−" : "+") + fmtMoney(Math.abs(row.difference)), true]
+      ];
+      cells.forEach(function (c) {
+        var td = document.createElement("td");
+        td.textContent = c[0];
+        if (c[1]) td.className = "num";
+        tr.appendChild(td);
+      });
+      yearBody.appendChild(tr);
+    });
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Rent vs. Buy Calculator — enter valid assumptions to calculate an estimate.";
+    } else {
+      var r = lastResult;
+      text = [
+        "Rent vs. Buy Calculator — " + fmtTrim(r.years) + "-year comparison",
+        "Rent: " + fmtMoney(r.rent) + "/month rising " + fmtTrim(r.rentGrowth) + "%/year",
+        "Home: " + fmtMoney(r.homePrice) + " with " + fmtMoney(r.downPayment) + " down, " + fmtTrim(r.mortgageRate) + "% mortgage, " + fmtTrim(r.propertyTaxRate) + "% taxes, " + fmtMoney(r.insurance) + "/year insurance, " + fmtTrim(r.maintenanceRate) + "% maintenance, " + fmtTrim(r.appreciation) + "% appreciation, " + fmtTrim(r.sellingCosts) + "% selling costs",
+        "Average monthly cost — buying: " + fmtMoney(r.avgMonthlyBuy) + " (net of equity)",
+        "Average monthly cost — renting: " + fmtMoney(r.avgMonthlyRent),
+        "Total net cost — buying: " + fmtMoney(r.netBuyCost),
+        "Total cost — renting: " + fmtMoney(r.totalRent),
+        "Break-even year: " + r.breakEvenLabel,
+        "Net cost difference (buying − renting): " + (r.netDifference <= 0 ? "−" : "+") + fmtMoney(Math.abs(r.netDifference)),
+        "Estimate only, not financial advice."
+      ].join("\n");
+    }
+    function fallbackCopy() {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(area);
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        copyNote.textContent = "Result copied to your clipboard.";
+        copyNote.hidden = false;
+      }, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  }
+
+  Object.keys(FIELD_MAP).forEach(function (field) {
+    var el = $(FIELD_MAP[field]);
+    if (el) el.addEventListener("input", calculate);
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    Object.keys(DEFAULTS).forEach(function (id) { $(id).value = DEFAULTS[id]; });
+    copyNote.hidden = true;
+    calculate();
+  });
+  calculate();
+})();
+</script>
+</body>
+</html>

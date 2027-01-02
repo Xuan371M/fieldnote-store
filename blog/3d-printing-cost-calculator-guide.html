@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>3D Printing Cost Calculator: Filament, Power, Failure Rate</title>
+<meta name="description" content="Use a 3D printing cost calculator to price prints for profit: filament by weight, power draw, machine wear, failure rate and your sale price.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/3d-printing-cost-calculator-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="3D Printing Cost Calculator: Filament, Power, Failure Rate">
+<meta property="og:description" content="Use a 3D printing cost calculator to price prints for profit: filament by weight, power draw, machine wear, failure rate and your sale price.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/3d-printing-cost-calculator-guide.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D Printing Cost Calculator: Filament, Power, Failure Rate">
+<meta name="twitter:description" content="Use a 3D printing cost calculator to price prints for profit: filament by weight, power draw, machine wear, failure rate and your sale price.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"3D Printing Cost Calculator: Filament, Power, Wear and Failure Rate","description":"Use a 3D printing cost calculator to price prints for profit: filament by weight, power draw, machine wear, failure rate and your sale price.","image":"https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/3d-printing-cost-calculator-guide.html"},"about":"3D printing cost calculator"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate the cost of a 3D print?","acceptedAnswer":{"@type":"Answer","text":"Add filament cost by weight, electricity, machine wear, maintenance reserve, a failure-rate buffer, labor and packaging, then divide by the number of good prints. Filament cost is the slicer's gram weight plus a waste allowance, divided by spool weight and multiplied by spool price. Electricity is print hours times average watts divided by 1,000, multiplied by your price per kWh. Machine wear and maintenance are print hours multiplied by an hourly rate you set. The failure buffer multiplies filament and power cost by (1 / (1 - failure rate) - 1). In the worked example in this guide, one good 85 g print costs about $8.47 including 15 minutes of labor at $20 an hour."}},{"@type":"Question","name":"What failure rate should I use in a 3D printing cost calculator?","acceptedAnswer":{"@type":"Answer","text":"There is no universal failure rate. Use your own print log for the exact printer, filament and profile: count failed attempts that had to be reprinted and divide by total attempts. For a proven profile on a well-maintained printer the rate may be low single digits; for a new filament, a new model or an untested profile, plan for a higher rate until the log proves otherwise. The calculator converts whatever rate you enter into attempts per good print: at an 8% failure rate, 1 / (1 - 0.08) = 1.087 attempts per good print, so the buffer is 8.7% of filament and power cost."}},{"@type":"Question","name":"Should I include my time and machine wear when pricing 3D prints?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you sell prints or quote custom work. Machine wear is a real cost of every print hour: a $450 printer expected to last 5,000 print hours works out to $0.09 an hour, which is $0.59 on a 6.5-hour print. Your time is real too: 15 minutes of handling, post-processing and packing at $20 an hour adds $5.00 per good print. If you leave either out, a print that looks profitable on filament alone can lose money once you replace a nozzle, a build plate or a printer. Even for a hobby, calculating both tells you what you are really spending."}}]}</script>
+<style>
+.article-body .table-wrap { overflow-x: auto; margin: 6px 0 20px; }
+.article-body .table-wrap table { margin: 0; min-width: 540px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>3D Printing Cost Calculator</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">3d printing &amp; pricing</div>
+      <h1>3D Printing Cost Calculator: Filament, Power, Wear and Failure Rate</h1>
+      <p class="dek">A 3D printing cost calculator turns a model's weight and print time into the true cost of one good print. Here is the full formula — filament, electricity, machine wear, maintenance, failure buffer, labor and sale price — with worked numbers you can copy.</p>
+      <p class="byline">By Fieldnote · Last updated: December 31, 2026 · 12 min read</p>
+      <div class="article-body">
+<p>A <strong>3D printing cost calculator</strong> answers a question that the slicer never does: if this print comes off the bed and sells, what did it really cost to make? Filament weight is only the first line. Electricity, machine wear, maintenance, failed attempts, your handling time, packaging and marketplace fees all sit on top, and together they often double or triple the number a maker quotes from the spool alone.</p>
+<p>This guide explains each cost line, gives you the formulas to build your own calculator in a spreadsheet, and works through one complete example so you can check your numbers. Every third-party figure below is linked to its primary source and was checked on December 31, 2026. The example prices and rates are labelled assumptions — replace them with your own spool price, electricity rate and hourly value.</p>
+
+<h2>How a 3D printing cost calculator works</h2>
+<p>Every useful print-cost model comes back to the same structure. You work out the cost of one good print, then divide that by the number of good prints you expect from a batch, or price it directly with a margin:</p>
+<div class="callout">
+<p><strong>Cost per good print = (filament + electricity + machine wear + maintenance) × attempts per good print + labor + packaging</strong></p>
+<p><strong>Attempts per good print = 1 ÷ (1 − failure rate)</strong></p>
+<p><strong>Price at target margin = cost per good print ÷ (1 − target margin)</strong></p>
+</div>
+<p>The first bracket is the cost of a single attempt on the machine. Multiplying it by attempts per good print covers the failed attempts that had to be thrown away and printed again. Labor and packaging are counted once per good print, because you handle and pack the prints that succeed. From there, a margin-based price tells you what to charge so that profit is the share of the sale price you want.</p>
+<p>A calculator is more than a quote tool: it shows which line dominates. For a small decorative print, filament and packaging may matter most. For a large print that runs overnight, electricity, machine wear and the failure buffer grow with time. For custom work, your handling and design time usually dwarf the plastic.</p>
+
+<h2>Filament cost by weight</h2>
+<p>Filament is sold by weight, and slicers estimate how many grams a model needs. Start from that gram figure and convert it with the price you actually paid for the spool.</p>
+
+<h3>Start from grams, not metres</h3>
+<p>Ignore the metre count your slicer shows for costing purposes. A spool of 1 kg contains 1,000 g of filament, so the cost per gram is simply the spool price divided by the spool weight in grams. A $20 spool of 1 kg PLA works out to <strong>$0.020 per gram</strong>; a $28 spool of 1 kg PETG is <strong>$0.028 per gram</strong>. Keep the price you paid including shipping, because delivery is part of what the spool cost you.</p>
+
+<h3>Add purge, supports and waste</h3>
+<p>The slicer's model weight is not what the printer actually consumes. Multi-colour prints purge filament between colour changes. Supports are printed and then thrown away. A prime line, a skirt or a brim uses a little more, and some prints fail partway through after consuming material. Add a waste allowance on top of the slicer estimate — for a single-colour print a 5–10% allowance is a reasonable planning start, and for multi-colour or support-heavy models it needs to be much higher, based on your own weighed waste.</p>
+<p>In the worked example below, an 85 g model with a 10% allowance uses 93.5 g of filament. At $0.020 per gram that is <strong>$1.87</strong> of filament per attempt. If you print a batch of twenty, the same arithmetic scales: 1,870 g, or $37.40 of filament.</p>
+
+<h3>Check spool weight and dry filament</h3>
+<p>Some spools are sold as 500 g or 2.25 kg rather than 1 kg, and the spool itself adds a little empty weight you should not count as filament. Moisture is another cost hidden in the price: damp filament can string, bubble and fail, wasting the whole print. Store opened spools dry and note the filament brand, colour and batch in your print log, because a cheap spool that fails twice costs more than a reliable one.</p>
+
+<h2>Print time and power draw</h2>
+<p>Electricity is usually the smallest line in a 3D print's cost, but it is not zero, and it grows with print time. The formula is straightforward once you know two numbers: how long the print runs and how much power the printer draws on average.</p>
+
+<h3>Convert watts to kilowatt-hours</h3>
+<p>Electricity is billed in kilowatt-hours (kWh). One kilowatt-hour is 1,000 watts used for one hour. Multiply the average power draw in watts by the print time in hours, then divide by 1,000:</p>
+<div class="callout">
+<p><strong>Energy (kWh) = average watts × print hours ÷ 1,000</strong></p>
+<p><strong>Electricity cost = energy (kWh) × your price per kWh</strong></p>
+</div>
+<p>For a 120 W average draw over a 6.5-hour print: 120 × 6.5 ÷ 1,000 = <strong>0.78 kWh</strong>. The average draw should include the heated bed and hotend during heat-up and the fans, motors and electronics during the print; many printers draw more during the first minutes and less once the bed is at temperature. A plug-in power meter gives you the real figure for your machine in an hour or two.</p>
+
+<h3>Use your own electricity price</h3>
+<p>For a U.S. residential customer, the U.S. Energy Information Administration reports an average residential price of <strong>18.64 cents per kWh</strong> in October 2026 (preliminary estimate; <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" target="_blank" rel="nofollow noopener">EIA Electric Power Monthly, Table 5.6.A</a>, checked December 31, 2026). The same table lists an average commercial price of 14.06 cents per kWh, and prices vary widely by state and by utility. Use the number on your own bill — including any time-of-use rate you print under — rather than a national average.</p>
+<p>At 18.64 cents per kWh, the 0.78 kWh print costs <strong>$0.15</strong> of electricity. If you print at night on a lower off-peak rate, recalculate with that rate; if you run a heated enclosure or a filament dryer alongside the printer, add their draw too.</p>
+
+<h3>What the calculator counts that the slicer does not</h3>
+<p>Slicer time estimates cover the print itself. Add heat-up and cool-down time, any calibration or bed-mesh routine before the print, and the time the machine sits idle between prints if you are working out capacity. For electricity, preheat and calibration are small but real; for machine wear they count as print hours too.</p>
+
+<h2>Machine wear and maintenance</h2>
+<p>A 3D printer is a consumable machine. Belts stretch, nozzles wear, build plates lose their grip, bearings get noisy and electronics eventually fail. A cost calculator turns those costs into a per-hour rate so every print carries its share.</p>
+
+<h3>Depreciation per print hour</h3>
+<p>Estimate how many print hours you expect from the printer before it needs replacing, then divide its purchase price by that number. A $450 printer expected to last 5,000 print hours costs <strong>$0.09 per print hour</strong>. That is not an accounting rule; it is a planning estimate. If you print 500 hours a year, 5,000 hours is about ten years of service, which is optimistic for a budget machine used daily, so pick a number you believe and update it as the printer ages.</p>
+<p>On a 6.5-hour print, $0.09 per hour adds <strong>$0.59</strong> of machine wear. On a 24-hour print it is $2.16 — more than the filament for many small models.</p>
+
+<h3>Consumables and maintenance reserve</h3>
+<p>Wear parts are a separate line from depreciation. Nozzles, build plates, PTFE tubing, belts, lubricant and occasional replacement fans or heaters cost money over the life of the machine. One practical approach is to set a maintenance reserve per print hour — $0.03 to $0.08 per hour is a reasonable planning range for a hobby or small-farm printer — and keep a maintenance log so the reserve reflects your actual spending rather than a guess. At $0.05 per hour, the 6.5-hour print carries <strong>$0.33</strong> of maintenance reserve.</p>
+<p>If you run several printers, calculate the rate per machine rather than one blended figure: a heavily used printer with a worn nozzle consumes parts faster than a spare machine that prints twice a month. When a repair costs more than the machine's remaining value, the reserve is what lets you replace it without it feeling like a surprise.</p>
+
+<h2>Failure rate buffer</h2>
+<p>Failed prints are the cost line most makers forget. A print that detaches from the bed at hour five has already consumed filament and electricity, and the next attempt consumes them again. The failure buffer prices that risk into every good print.</p>
+
+<h3>Failure rate is a planning number</h3>
+<p>Your failure rate is the share of attempts that do not produce a sellable print and have to be redone. It depends on the model, the filament, the profile, the printer and even the weather. A proven profile on a well-maintained printer may fail rarely; a new filament, a tall thin model or a freshly built printer needs more caution. There is no universal percentage — use your own print log, and if you do not have one yet, start with a conservative planning number and replace it as data arrives.</p>
+
+<h3>Attempts per good print</h3>
+<p>The calculator turns a failure rate into attempts per good print with the formula <strong>1 ÷ (1 − failure rate)</strong>. At an 8% failure rate: 1 ÷ 0.92 = 1.087 attempts per good print. The extra 0.087 attempts are what the buffer covers. Multiply the per-attempt cost (filament plus electricity) by (attempts − 1) to get the buffer:</p>
+<div class="callout">
+<p><strong>Failure buffer = (filament cost + electricity cost) × (1 ÷ (1 − failure rate) − 1)</strong></p>
+<p>At 8%: ($1.87 + $0.15) × (1.087 − 1) = $2.02 × 0.087 = <strong>$0.18</strong></p>
+</div>
+<p>Notice that the buffer is calculated on filament and electricity, the costs that are actually consumed by a failed attempt. Machine wear and maintenance are counted by print hour on the good print in this example; if you want to be more conservative, apply the failure multiplier to wear as well, or simply raise your failure rate to cover the time lost on failed prints.</p>
+
+<h3>How to track your real failure rate</h3>
+<p>Keep a simple print log: date, model, filament, profile, slicer time, grams, outcome and why it failed. Count failures that required a reprint and divide by total attempts over a month. Separate failures caused by a bad model or a design change from genuine print failures, and track new filaments or profiles separately until they have a few successful prints behind them. A log also shows which changes actually reduce failures, which is worth more than any generic estimate.</p>
+
+<h2>Worked example: the real cost of one good print</h2>
+<p>Here is the whole calculation for a single-colour planter sold at a market stall. The inputs are labelled planning assumptions; swap in your own.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Cost line</th><th>Assumption</th><th>Calculation</th><th>Cost</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Filament</strong></td><td>85 g slicer weight + 10% waste; $20 per 1 kg spool</td><td>93.5 g × $0.020/g</td><td>$1.87</td></tr>
+<tr><td><strong>Electricity</strong></td><td>6.5 hours at 120 W average; 18.64&cent;/kWh</td><td>0.78 kWh × $0.1864</td><td>$0.15</td></tr>
+<tr><td><strong>Machine wear</strong></td><td>$450 printer, 5,000-hour life</td><td>6.5 h × $0.09/h</td><td>$0.59</td></tr>
+<tr><td><strong>Maintenance reserve</strong></td><td>Nozzles, plates, belts and parts</td><td>6.5 h × $0.05/h</td><td>$0.33</td></tr>
+<tr><td><strong>Failure buffer</strong></td><td>8% failure rate; filament + electricity per attempt</td><td>($1.87 + $0.15) × (1/0.92 − 1)</td><td>$0.18</td></tr>
+<tr><td><strong>Labor</strong></td><td>15 minutes handling, finishing and packing at $20/h</td><td>0.25 h × $20</td><td>$5.00</td></tr>
+<tr><td><strong>Packaging</strong></td><td>Box, tissue and care card</td><td>Flat per good print</td><td>$0.35</td></tr>
+<tr><td><strong>Total cost per good print</strong></td><td></td><td>Sum of the lines above</td><td><strong>$8.47</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>Filament and electricity together are only $2.02, yet the print costs $8.47 once wear, maintenance, the failure buffer, your time and packaging are counted. That is the gap between a maker who charges $4 for a planter and wonders why the business never grows, and one who prices from a real cost base.</p>
+<p>Now apply a target margin. To keep 40% of the sale price as gross profit, divide the cost by (1 − 0.40): $8.47 ÷ 0.60 = <strong>$14.12</strong>. If you list the planter at $19.99, profit is $11.52, gross margin is 57.6% of the price and markup on cost is 136%. Use the free <a href="../tools/markup-margin-calculator.html">markup vs. margin calculator</a> to check the difference between margin and markup on any price you are considering.</p>
+
+<h2>Pricing for sale</h2>
+<p>A cost calculator tells you the floor; pricing is the decision about where to stand above it. Three numbers are worth keeping straight.</p>
+
+<h3>Margin, markup and target price</h3>
+<p><strong>Margin</strong> is profit as a share of the selling price. <strong>Markup</strong> is profit as a share of your cost. They are not the same number: a 50% markup on an $8.47 print adds $4.24 and gives a $12.71 price, which is only a 33.3% margin. If you think in margins, price as cost ÷ (1 − target margin). If you think in markups, price as cost × (1 + markup). Write down which one you are using so a 50% target does not quietly become a 33% outcome.</p>
+
+<h3>Marketplace fees, shipping and payment costs</h3>
+<p>If you sell through a marketplace or payment processor, their fees come out of the sale price before your profit. On Etsy, listing, transaction and payment processing fees all apply, and some of them are charged on shipping too; our <a href="../blog/etsy-fee-calculator-guide.html">Etsy fee calculator guide</a> shows the current rates and worked examples, and the <a href="../tools/break-even-calculator.html">break-even calculator</a> helps you find how many prints a month cover a fixed cost such as a printer payment or a stall fee. Either add the fees on top of your target price or subtract them before checking your margin — but do not ignore them.</p>
+<p>Shipping is its own line. If you include free shipping in the price, add the postage and packaging cost to your cost base before dividing by (1 − target margin). If you sell print-on-demand products through a supplier rather than printing at home, the <a href="../tools/print-on-demand-profit-calculator.html">print-on-demand profit calculator</a> handles the supplier base cost and shipping side, and our <a href="../blog/print-on-demand-profit-margins.html">print-on-demand profit margin guide</a> compares platform costs.</p>
+
+<h3>When to charge more — and when not to</h3>
+<p>Charge more when the job includes design or customisation time, a rush turnaround, an uncommon filament or colour, or extra post-processing such as sanding, painting or assembly. Price those as separate lines rather than hiding them in the per-gram rate. Charge less only when you know which cost is genuinely lower — for example, a batch of identical prints that amortises setup time, or a customer who supplies their own filament — and never below the cost of materials and power, because every sale below cost digs the business deeper.</p>
+<p>Keep quotes consistent by recording the inputs you used: grams, hours, failure rate and hourly value. When a customer asks for a repeat or a variation, you can update one number instead of guessing from scratch.</p>
+
+<h2>Checklist: what your calculator should include</h2>
+<ul>
+<li><strong>Filament weight</strong> from the slicer plus a waste allowance for purge, supports and prime lines.</li>
+<li><strong>Spool price and spool weight</strong> as you actually paid, so cost per gram is real.</li>
+<li><strong>Print hours</strong> including heat-up and calibration, not just the slicer estimate.</li>
+<li><strong>Average power draw in watts</strong> and your own electricity price per kWh.</li>
+<li><strong>Machine wear rate</strong> from printer cost divided by expected print hours.</li>
+<li><strong>Maintenance reserve per hour</strong> for nozzles, plates, belts and parts.</li>
+<li><strong>Failure rate</strong> from your print log, converted to attempts per good print.</li>
+<li><strong>Handling and post-processing time</strong> at an hourly value you set.</li>
+<li><strong>Packaging</strong>, hardware and any extras used per good print.</li>
+<li><strong>Marketplace and payment fees</strong>, plus shipping if you absorb it.</li>
+<li><strong>Target margin</strong> and a planned price, with profit and margin shown both ways.</li>
+</ul>
+<p>If you would rather not build the spreadsheet from scratch, the <a href="../products/small-business-bookkeeping-starter.html">Small Business Bookkeeping Starter Workbook</a> ($15) records sales, fees, shipping and expenses in one cash-basis ledger with a 12-month profit-and-loss view, and the free <a href="../free/index.html">Fieldnote free cheat sheet</a> covers the basics of keeping your numbers straight. For a quick check of any price before you quote, the <a href="../tools/markup-margin-calculator.html">markup vs. margin calculator</a> is free and works offline in your browser.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate the cost of a 3D print?</h3>
+<p>Add filament cost by weight, electricity, machine wear, maintenance reserve, a failure-rate buffer, labor and packaging, then divide by the number of good prints. Filament cost is the slicer's gram weight plus a waste allowance, divided by spool weight and multiplied by spool price. Electricity is print hours times average watts divided by 1,000, multiplied by your price per kWh. Machine wear and maintenance are print hours multiplied by an hourly rate you set. The failure buffer multiplies filament and power cost by (1 ÷ (1 − failure rate) − 1). In the worked example above, one good 85 g print costs about $8.47 including 15 minutes of labor at $20 an hour.</p>
+<h3>What failure rate should I use in a 3D printing cost calculator?</h3>
+<p>There is no universal failure rate. Use your own print log for the exact printer, filament and profile: count failed attempts that had to be reprinted and divide by total attempts. For a proven profile on a well-maintained printer the rate may be low single digits; for a new filament, a new model or an untested profile, plan for a higher rate until the log proves otherwise. The calculator converts whatever rate you enter into attempts per good print: at an 8% failure rate, 1 ÷ (1 − 0.08) = 1.087 attempts per good print, so the buffer is 8.7% of filament and power cost.</p>
+<h3>Should I include my time and machine wear when pricing 3D prints?</h3>
+<p>Yes, if you sell prints or quote custom work. Machine wear is a real cost of every print hour: a $450 printer expected to last 5,000 print hours works out to $0.09 an hour, which is $0.59 on a 6.5-hour print. Your time is real too: 15 minutes of handling, post-processing and packing at $20 an hour adds $5.00 per good print. If you leave either out, a print that looks profitable on filament alone can lose money once you replace a nozzle, a build plate or a printer. Even for a hobby, calculating both tells you what you are really spending.</p>
+<p><em>Last updated: December 31, 2026. The EIA electricity price was checked on December 31, 2026 against the U.S. Energy Information Administration's Electric Power Monthly Table 5.6.A (October 2026 data, released December 22, 2026; 2026 values are preliminary estimates). Prices, rates and assumptions in the worked example are illustrations, not quotes. This article is general information and a planning method, not financial, tax or legal advice; confirm your own utility rate, supplier prices and local rules before pricing or selling.</em></p>
+<p><strong>Primary source:</strong> <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" target="_blank" rel="nofollow noopener">U.S. Energy Information Administration — Electric Power Monthly, Table 5.6.A, Average Price of Electricity to Ultimate Customers by End-Use Sector</a> (October 2026 and 2025, cents per kilowatthour).</p>
+      </div>
+
+      <div class="cta-card">
+        <img src="../covers/small-business-bookkeeping-starter.png" alt="Small Business Bookkeeping Starter Workbook cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote tool</div>
+          <h2>Small Business Bookkeeping Starter Workbook</h2>
+          <p>Turn your print costs and sales into clean books: record every sale, fee, shipping cost and expense in one cash-basis ledger, then see 12-month profit and loss, cash flow, sales tax and a dashboard.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <button class="btn small" data-product="small-business-bookkeeping-starter" disabled data-checkout-url="https://buy.stripe.com/eVqaEY3R7abrbFG1RC3ZL32">Buy now</button>
+            <a class="btn ghost small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Free calculators: <a href="../tools/markup-margin-calculator.html">Markup vs. margin calculator</a> · <a href="../tools/break-even-calculator.html">Break-even calculator</a> · <a href="../tools/print-on-demand-profit-calculator.html">Print-on-demand profit calculator</a></p>
+          <p class="buy-note">Pairs with: <a href="../blog/etsy-fee-calculator-guide.html">Etsy fee calculator guide</a> · <a href="../free/index.html">Free cheat sheet</a> · <a href="../products/bundle.html">Everything Bundle</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

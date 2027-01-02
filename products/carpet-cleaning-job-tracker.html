@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carpet Cleaning Job Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A carpet cleaning job tracker for room pricing, treatment add-ons, travel fees, supply costs and monthly profit — with automatic lookups, job totals, estimated job profit and a 12-month profit summary in one formula-driven workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/carpet-cleaning-job-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Carpet Cleaning Job Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A carpet cleaning job tracker for room pricing, treatment add-ons, travel fees, supply costs and monthly profit — with automatic lookups, job totals, estimated job profit and a 12-month profit summary in one formula-driven workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/carpet-cleaning-job-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/carpet-cleaning-job-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Carpet Cleaning Job Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A carpet cleaning job tracker for room pricing, treatment add-ons, travel fees, supply costs and monthly profit — with automatic lookups, job totals, estimated job profit and a 12-month profit summary in one formula-driven workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Carpet Cleaning Job Tracker","description":"A carpet cleaning job tracker for room pricing, treatment add-ons, travel fees, supply costs and monthly profit — with automatic lookups, job totals, estimated job profit and a 12-month profit summary in one formula-driven workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/carpet-cleaning-job-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/carpet-cleaning-job-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/carpet-cleaning-job-tracker.html","price":"11.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Excel to use it?","acceptedAnswer":{"@type":"Answer","text":"It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas, dropdowns and number formats are standard spreadsheet features with no macros, add-ins or external links."}},{"@type":"Question","name":"How does the room pricing lookup work?","acceptedAnswer":{"@type":"Answer","text":"Each Room ID on Room pricing (R01–R20) has a room type, base price and estimated hours. On Job log, pick a Room ID from the dropdown and the sheet pulls those values in with INDEX/MATCH. Enter the number of rooms and the room subtotal and estimated hours calculate. Keep the Room IDs as they are so existing Job log rows still resolve, and edit the names, prices, hours and notes to match your market."}},{"@type":"Question","name":"How is the travel fee calculated?","acceptedAnswer":{"@type":"Answer","text":"Enter round-trip travel miles on Job log. When miles are zero or blank, the travel fee is $0. Otherwise it is the travel base fee plus the mileage rate for every mile above the free travel radius — with the default settings, $25 plus $1.25 per mile beyond 10 miles. You can change all three values on Instructions."}},{"@type":"Question","name":"How are supply costs and job profit estimated?","acceptedAnswer":{"@type":"Answer","text":"On Supply costs, each line calculates cost per unit (pack cost ÷ pack size) and estimated cost per room (units used per room × cost per unit). The sum of those per-room estimates × the number of rooms gives each job's estimated supply cost. Travel cost is round-trip miles × the vehicle cost per mile on Instructions. Estimated job profit is the pre-tax taxable subtotal minus those two estimates, so tax is excluded from profit. These are planning estimates, not actual expenses from your books."}},{"@type":"Question","name":"Why does a month show zero net profit?","acceptedAnswer":{"@type":"Answer","text":"Monthly profit only counts Job log rows marked Completed, and fixed monthly overhead is applied only to months with at least one completed job. Months with no completed jobs show zero. Mark a job Completed (and check its date falls in the year on Instructions) and the month's revenue, costs, gross profit, overhead and net profit update automatically."}},{"@type":"Question","name":"Is this accounting or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook is a job-tracking, quoting and costing aid, not professional accounting, tax, legal or insurance advice. Confirm sales-tax treatment, mileage and vehicle-cost deductions, invoice requirements and record-keeping rules with a qualified professional in your area."}},{"@type":"Question","name":"Are the example rows real data?","acceptedAnswer":{"@type":"Answer","text":"No. All example customers, phone numbers, jobs, discounts, amounts and dates are fictional sample data for illustration. Room prices, add-on prices, supply costs and overhead lines are editable starter values, not quotes or market research. Delete the nine sample rows on Job log before adding your own records."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Carpet Cleaning Job Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Carpet Cleaning Job Tracker</h1>
+        <p class="lede">A carpet cleaning job tracker for room pricing, treatment add-ons, travel fees, supply costs and monthly profit — with automatic lookups, job totals, estimated job profit and a 12-month profit summary in one formula-driven workbook.</p>
+        <ul class="checks">
+          <li>6 sheets: Instructions, Job log, Room pricing, Add-on services, Supply costs, Monthly profit</li>
+          <li>Automatic Job IDs built from ROW(), so they renumber if you insert or delete rows</li>
+          <li>Room lookups: pick a Room ID and room type, base price and estimated hours fill in</li>
+          <li>Room subtotal and estimated hours from room quantity × the rate card</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$11<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="carpet-cleaning-job-tracker" disabled data-checkout-url="https://buy.stripe.com/5kQfZigDTdnD8tu67S3ZK1X">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/carpet-cleaning-job-tracker.png" alt="Carpet Cleaning Job Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Owner-operator carpet cleaners, two- and three-van cleaning companies, upholstery and area-rug cleaners, apartment-turn and property-maintenance crews, commercial janitorial teams that add carpet care, and new cleaning businesses that want a repeatable way to quote rooms, add-ons and travel before they buy a field-service subscription.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>a one-page guide, editable settings (as-of date, default tax rate, travel base fee, free travel radius, mileage rate, vehicle cost per mile and monthly profit year), how every formula works, a self-check with expected values for the sample rows, and a plain-language disclaimer</p>
+        </div>
+        <div class="card">
+          <h3>Job log</h3>
+          <p>40 job rows: automatic Job ID, job date, customer, phone, Room ID with looked-up room type / base price / room subtotal / est. hours, optional Add-on ID with looked-up add-on name / price / subtotal, round-trip travel miles, travel fee, subtotal, discount, taxable subtotal, optional tax-rate override, effective tax rate, tax, job total, estimated supply cost, estimated travel cost, estimated job profit, profit margin, job status and notes, plus eight summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Room pricing</h3>
+          <p>20 room, package and service rows: Room ID, room type, base price, estimated hours and scope notes, plus summary tiles for rooms listed, average base price, average est. hours, highest and lowest base price</p>
+        </div>
+        <div class="card">
+          <h3>Add-on services</h3>
+          <p>12 treatment, protection, specialty and prep add-ons: Add-on ID, name, category, price, extra minutes and scope notes, plus summary tiles for add-ons listed, average price, highest price, average extra minutes and treatment add-on count</p>
+        </div>
+        <div class="card">
+          <h3>Supply costs</h3>
+          <p>20 consumable and equipment rows: Supply ID, supply name, category, unit, pack size, pack cost, cost per unit, stock on hand, reorder level, stock value, stock status, units used per room, estimated cost per room and notes, plus six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Monthly profit</h3>
+          <p>year-at-a-glance tiles, eight editable fixed monthly overhead lines with a total, and a 12-month table (January to December) showing completed jobs, revenue (pre-tax), supply cost, travel cost, gross profit, gross margin, fixed overhead, net profit and net margin, with a full-year total row</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A carpet cleaning business prices jobs in the van, on the phone or at the door: so many rooms at the going rate, a pet treatment here, a protector there, a trip charge and mileage for the drive out, maybe a discount for a repeat customer. Then at the end of the month the real question shows up — what did the jobs actually earn after supplies, fuel and fixed overhead? This workbook keeps the rate card, the job log, the supply shelf and the monthly profit picture in one connected Excel file so nothing gets re-entered twice and every total updates as you type.</p>
+<p>Start with <strong>Room pricing</strong> and <strong>Add-on services</strong> — your editable rate cards. List each room, package or service once with its base price, estimated hours and a short scope note, and list your treatment, protection, specialty and prep add-ons with price and extra minutes. Then log each job on <strong>Job log</strong>: pick a Room ID from the dropdown and the room type, base price and estimated hours fill in; enter the number of rooms and the room subtotal calculates. Pick an optional Add-on ID and quantity and the add-on name, price and subtotal fill in. Enter round-trip travel miles and the travel fee calculates from your base trip fee, free travel radius and mileage rate. Add a discount and an optional tax-rate override to see the taxable subtotal, tax, job total, estimated supply cost, estimated travel cost and estimated job profit.</p>
+<p><strong>Supply costs</strong> tracks the consumables and equipment you buy: pack size, pack cost, stock on hand, reorder level and estimated units used per room. Cost per unit, stock value, an OK / Reorder / Out of stock status and the estimated consumable cost per room all calculate automatically, and that per-room figure feeds every job&#39;s estimated supply cost. Finally, <strong>Monthly profit</strong> rolls completed jobs up by month for the year you choose: completed jobs, revenue (pre-tax), supply cost, travel cost, gross profit, gross margin, fixed monthly overhead, net profit and net margin, with a full-year total. Edit the overhead lines (insurance, equipment lease, vehicle, phone and booking software, marketing, training, uniforms and other) to match your business.</p>
+<h3>How it works</h3>
+<p>Job log starts with nine fictional example rows shaded in yellow and labelled &quot;Fictional sample&quot; in the Notes column, spanning November and December 2026, so every lookup, total, status and monthly profit row is alive on day one. Delete rows 12–20 on Job log and add your own jobs; the blank rows below them already contain the formulas, number formats and dropdown validation. Room pricing, Add-on services, Supply costs and the overhead lines are editable starter values — check them against your own market, suppliers and records before relying on them.</p>
+<p>Dropdowns keep entries consistent across sheets: Room ID, Add-on ID, job status, supply category, unit and add-on category. Cross-sheet lookups use INDEX/MATCH wrapped in IFERROR so an unrecognised Room ID or Add-on ID shows a clear message instead of an error. Every calculated cell is a live formula, not a pasted number. No macros, no external links, no add-ins.</p>
+<p>Monthly profit counts only Job log rows marked Completed. Revenue is the pre-tax taxable subtotal (after any discount) for that month, so tax collected is not treated as income. Supply cost and travel cost sum the matching estimated costs from Job log. Gross profit is revenue minus those two costs, and net profit subtracts the total monthly fixed overhead — applied only to months with at least one completed job, so quiet months show zero rather than a loss. Scheduled and Cancelled jobs stay out of the profit sheet until their status changes to Completed.</p>
+<h3>Good for</h3>
+<p>Owner-operator carpet cleaners, two- and three-van cleaning companies, upholstery and area-rug cleaners, apartment-turn and property-maintenance crews, commercial janitorial teams that add carpet care, and new cleaning businesses that want a repeatable way to quote rooms, add-ons and travel before they buy a field-service subscription.</p>
+<p><strong>A note on the sample data:</strong> the example customers, phone numbers, jobs, amounts and dates are fictional sample data for illustration only. Replace them with your own records. The room prices, add-on prices, supply costs and overhead lines are editable starter values, not market research or supplier quotes. This workbook is a job-tracking, quoting and costing aid, not professional accounting, tax, legal or insurance advice; confirm sales-tax treatment, mileage and vehicle-cost deductions, invoice requirements and record-keeping rules with a qualified professional in your area. Estimated supply and travel costs are planning estimates based on the usage rates and per-mile cost you enter, not actual expenses from your books.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Excel to use it?</h3>
+          <p>It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas, dropdowns and number formats are standard spreadsheet features with no macros, add-ins or external links.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the room pricing lookup work?</h3>
+          <p>Each Room ID on Room pricing (R01–R20) has a room type, base price and estimated hours. On Job log, pick a Room ID from the dropdown and the sheet pulls those values in with INDEX/MATCH. Enter the number of rooms and the room subtotal and estimated hours calculate. Keep the Room IDs as they are so existing Job log rows still resolve, and edit the names, prices, hours and notes to match your market.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the travel fee calculated?</h3>
+          <p>Enter round-trip travel miles on Job log. When miles are zero or blank, the travel fee is $0. Otherwise it is the travel base fee plus the mileage rate for every mile above the free travel radius — with the default settings, $25 plus $1.25 per mile beyond 10 miles. You can change all three values on Instructions.</p>
+        </div>
+        <div class="qa">
+          <h3>How are supply costs and job profit estimated?</h3>
+          <p>On Supply costs, each line calculates cost per unit (pack cost ÷ pack size) and estimated cost per room (units used per room × cost per unit). The sum of those per-room estimates × the number of rooms gives each job&#39;s estimated supply cost. Travel cost is round-trip miles × the vehicle cost per mile on Instructions. Estimated job profit is the pre-tax taxable subtotal minus those two estimates, so tax is excluded from profit. These are planning estimates, not actual expenses from your books.</p>
+        </div>
+        <div class="qa">
+          <h3>Why does a month show zero net profit?</h3>
+          <p>Monthly profit only counts Job log rows marked Completed, and fixed monthly overhead is applied only to months with at least one completed job. Months with no completed jobs show zero. Mark a job Completed (and check its date falls in the year on Instructions) and the month&#39;s revenue, costs, gross profit, overhead and net profit update automatically.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or tax advice?</h3>
+          <p>No. The workbook is a job-tracking, quoting and costing aid, not professional accounting, tax, legal or insurance advice. Confirm sales-tax treatment, mileage and vehicle-cost deductions, invoice requirements and record-keeping rules with a qualified professional in your area.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the example rows real data?</h3>
+          <p>No. All example customers, phone numbers, jobs, discounts, amounts and dates are fictional sample data for illustration. Room prices, add-on prices, supply costs and overhead lines are editable starter values, not quotes or market research. Delete the nine sample rows on Job log before adding your own records.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

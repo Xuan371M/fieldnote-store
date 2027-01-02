@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Use SVG Icons in Websites, Slides &amp; Documents | Fieldnote</title>
+<meta name="description" content="A practical guide to using SVG icons: inline SVG vs img tags, currentColor, sizing, accessibility, and adding icons to slides, documents and web pages.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/how-to-use-svg-icons-guide.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="How to Use SVG Icons in Websites, Slides &amp; Documents | Fieldnote">
+<meta property="og:description" content="A practical guide to using SVG icons: inline SVG vs img tags, currentColor, sizing, accessibility, and adding icons to slides, documents and web pages.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/how-to-use-svg-icons-guide.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/minimal-svg-icon-pack.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Use SVG Icons in Websites, Slides &amp; Documents | Fieldnote">
+<meta name="twitter:description" content="A practical guide to using SVG icons: inline SVG vs img tags, currentColor, sizing, accessibility, and adding icons to slides, documents and web pages.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Use SVG Icons in Websites, Slides and Documents","description":"A practical guide to using SVG icons: inline SVG vs img tags, currentColor, sizing, accessibility, and adding icons to slides, documents and web pages.","image":"https://xuan371m.github.io/fieldnote-store/covers/minimal-svg-icon-pack.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/how-to-use-svg-icons-guide.html"},"about":"Minimal SVG Icon Pack"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do my SVG icons show up black?","acceptedAnswer":{"@type":"Answer","text":"An SVG placed with an image tag cannot inherit currentColor, so it falls back to black. Use inline SVG so the icon inherits CSS color, replace currentColor with a hex value, or recolor it with a CSS mask."}},{"@type":"Question","name":"What size should SVG icons be?","acceptedAnswer":{"@type":"Answer","text":"The 24×24 grid is the source; display icons at 16px for inline text, 20 to 24px for buttons and navigation, and 32 to 48px for feature lists. At 16px, raise stroke-width to 2 so the lines stay legible."}},{"@type":"Question","name":"How do I make icon-only buttons accessible?","acceptedAnswer":{"@type":"Answer","text":"Give the button an aria-label that names its action, hide the decorative SVG with aria-hidden=\"true\" and focusable=\"false\", and make the tap target at least 44×44 pixels. Meaningful standalone icons can use role=\"img\" with a title element."}},{"@type":"Question","name":"Can I use the icon pack in commercial or client work?","acceptedAnswer":{"@type":"Answer","text":"Yes. The license covers personal and commercial use for one buyer, including products and client projects. You may not resell or redistribute the icon files themselves."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>How to Use SVG Icons in Websites, Slides and Documents</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">how to use svg icons</div>
+      <h1>How to Use SVG Icons in Websites, Slides and Documents</h1>
+      <p class="dek">SVG icons stay sharp at any size and can inherit your text color. Here is how to place, recolor and size them properly on the web, in slide decks and in documents.</p>
+      <p class="byline">By Fieldnote · December 31, 2026 · 6 min read</p>
+      <div class="article-body">
+<p>Icons do quiet work in a good interface: they help people scan a menu, recognize a file type or find the search button without reading a label. SVG makes that easy, because an SVG icon is a small text file describing shapes rather than a grid of pixels. It stays crisp at any size, weighs little and can be recolored with one line of CSS.</p>
+<p>That flexibility is also where people get stuck. Should the icon be inline or an image tag? Why does it turn black with <code>&lt;img&gt;</code>? How do you put one in a slide deck without it looking blurry? Here are practical rules for each.</p>
+
+<h2>What makes a good SVG icon set</h2>
+<p>Consistency matters more than quantity. A useful set uses one grid, one stroke weight and one corner style, so icons look like they belong together at any size. The <a href="../products/minimal-svg-icon-pack.html">Minimal SVG Icon Pack</a>, for example, uses a 24×24 grid, a 1.75px stroke with round caps and joins, and a single <code>currentColor</code> stroke with no fonts, masks or transforms. Pick one style per project; mixing filled, outlined, rounded and sharp icons in one toolbar looks accidental.</p>
+
+<h2>Choose the right size for the job</h2>
+<p>The 24×24 grid is the source, not the display size. Scale icons to match their role: 16px for inline text and dense toolbars, 20 to 24px for buttons and navigation, and 32 to 48px for feature lists or accents. Set width and height attributes or CSS, and keep <code>viewBox="0 0 24 24"</code> so the icon scales proportionally. At 16px, raise <code>stroke-width</code> from 1.75 to 2 so thin lines stay legible.</p>
+
+<h2>Using SVG icons on the web</h2>
+<p>There are three common ways to place an icon on a web page, each with a tradeoff.</p>
+<h3>Inline SVG (recommended for most sites)</h3>
+<p>Paste the SVG code directly into your HTML. Because it is part of the document, CSS can style it and <code>currentColor</code> inherits the surrounding text color. A typical wrapper looks like this:</p>
+<p><code>&lt;svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;...&lt;/svg&gt;</code></p>
+<p>Replace the ellipsis with the icon's shapes. Inline SVG adds a little markup, but it gives you control over color, hover states and animation, and avoids an extra network request. Color is controlled by CSS: set <code>color</code> on the icon or a parent, and the stroke follows. Keep contrast in mind — WCAG asks for at least 3:1 for meaningful interface graphics and 4.5:1 for text — and do not rely on color alone to convey meaning.</p>
+<h3>Image tag</h3>
+<p><code>&lt;img src=&quot;icons/home.svg&quot; alt=&quot;&quot; width=&quot;24&quot; height=&quot;24&quot;&gt;</code> is the simplest option and caches well, but an external SVG cannot inherit <code>currentColor</code>. It usually renders black unless you change the stroke to a hex value inside the file. Use it when you have many icons and do not need them to change color.</p>
+<h3>CSS mask or sprite</h3>
+<p>For a large single-color set, a CSS mask lets an external SVG take on any color: set <code>mask: url(icons/home.svg) center / contain no-repeat</code> and <code>background-color: currentColor</code>. Or combine icons into one SVG sprite and reference each with <code>&lt;use href=&quot;#home&quot;&gt;</code>. Both reduce repeated markup but need a little setup, so start with inline SVG if you are unsure.</p>
+
+<h2>Accessibility basics</h2>
+<p>Decorative icons that repeat adjacent text should be hidden from assistive technology with <code>aria-hidden="true"</code> and <code>focusable="false"</code>. Meaningful icons need an accessible name: add <code>role="img"</code> and a <code>&lt;title&gt;</code> inside the SVG, or an <code>aria-label</code> on the interactive element. An icon-only button needs a label such as <code>aria-label="Search"</code>, and its tap target should be at least 44×44 pixels even if the icon is 24px.</p>
+
+<h2>SVG icons in slide decks</h2>
+<p>Presentations benefit from one consistent icon style, but restraint matters: a few icons for section markers, three-step diagrams and callouts read better than an icon on every bullet. Recent versions of PowerPoint can insert SVG files directly and convert an icon to an editable shape so you can recolor parts. If your slide tool does not accept SVG, export a PNG at two to four times the display size — a 24px icon becomes a 96px or 192px PNG — and place it at the smaller size. Keep icons the same size within a role and use one accent color on light backgrounds and white or a pale tint on dark ones.</p>
+
+<h2>SVG icons in documents</h2>
+<p>In Word and similar editors that support SVG, insert the file directly or paste it as a picture; in tools that do not, use a high-resolution PNG export. For print, vector SVG stays sharp at any resolution, while a PNG fallback should be exported at 300 DPI or roughly four times the display size. Use icons for callout headings, checklists and short feature lists at 12 to 16px inline or 24px in callouts. Do not put essential information only inside an icon; a printed page cannot be hovered over.</p>
+
+<h2>Editing icons to match your brand</h2>
+<p>Every icon in a plain SVG set is editable in Figma, Illustrator, Inkscape or a text editor. To recolor, replace <code>currentColor</code> with your hex value. To adjust weight, change the single <code>stroke-width</code> attribute on the root SVG. Keep the 24×24 viewBox, avoid adding transforms or masks, and save a copy before editing.</p>
+
+<h2>A ready-made set to start with</h2>
+<p>Group icons by purpose — business, communication, media, files, interface, shopping, travel, time and weather — and keep the originals, a preview sheet and a short README in one folder. The <a href="../products/minimal-svg-icon-pack.html">Minimal SVG Icon Pack</a> ($9) follows that structure: 72 hand-drawn line icons across 8 categories, nine each, on the same 24×24 grid with a 1.75px stroke and <code>currentColor</code>. Every file is plain SVG with no fonts, masks or transforms, and the download includes a README with inline and image-tag usage, a two-page PDF preview sheet and a browser preview. The license covers personal and commercial use for one buyer, including client projects; you may not resell or redistribute the files themselves.</p>
+<p>If you are designing social posts to go with your site, pair it with the <a href="../products/social-media-template-pack.html">Social Media Template Pack</a> ($12) — 20 editable SVG templates on the same calm editorial palette. Or get both in the <a href="../products/bundle.html">Everything Bundle</a> ($79) and browse the <a href="../index.html">Fieldnote storefront</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Why do my SVG icons show up black?</h3>
+<p>An SVG placed with an image tag cannot inherit currentColor, so it falls back to black. Use inline SVG so the icon inherits CSS color, replace currentColor with a hex value, or recolor it with a CSS mask.</p>
+<h3>What size should SVG icons be?</h3>
+<p>The 24×24 grid is the source; display icons at 16px for inline text, 20 to 24px for buttons and navigation, and 32 to 48px for feature lists. At 16px, raise stroke-width to 2 so the lines stay legible.</p>
+<h3>How do I make icon-only buttons accessible?</h3>
+<p>Give the button an aria-label that names its action, hide the decorative SVG with aria-hidden="true" and focusable="false", and make the tap target at least 44×44 pixels. Meaningful standalone icons can use role="img" with a title element.</p>
+<h3>Can I use the icon pack in commercial or client work?</h3>
+<p>Yes. The license covers personal and commercial use for one buyer, including products and client projects. You may not resell or redistribute the icon files themselves.</p>
+      </div>
+      <div class="cta-card">
+        <img src="../covers/minimal-svg-icon-pack.png" alt="Minimal SVG Icon Pack cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote tool</div>
+          <h2>Minimal SVG Icon Pack</h2>
+          <p>72 hand-drawn line icons on one consistent 24×24 grid, in 8 everyday categories — plain SVG with a single currentColor stroke, ready for websites, apps, slides and products.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time</small></div>
+            <button class="btn small" data-product="minimal-svg-icon-pack" disabled data-checkout-url="https://buy.stripe.com/14A00k87n6ZffVWbsc3ZL0n">Buy now</button>
+            <a class="btn ghost small" href="../products/minimal-svg-icon-pack.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Pairs with: <a href="../products/social-media-template-pack.html">Social Media Template Pack</a> · <a href="../products/bundle.html">Everything Bundle</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

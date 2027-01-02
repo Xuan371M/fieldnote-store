@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline-First PWA Starter — Digital Download | Fieldnote</title>
+<meta name="description" content="A complete offline-first app starter: React, TypeScript, Vite, Dexie and Capacitor with a hand-written service worker, installable PWA manifest and icons, an IndexedDB data layer, a sync-ready outbox and a working notes app — 112 passing tests included.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/offline-first-pwa-starter.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Offline-First PWA Starter — Digital Download | Fieldnote">
+<meta property="og:description" content="A complete offline-first app starter: React, TypeScript, Vite, Dexie and Capacitor with a hand-written service worker, installable PWA manifest and icons, an IndexedDB data layer, a sync-ready outbox and a working notes app — 112 passing tests included.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/offline-first-pwa-starter.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/offline-first-pwa-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Offline-First PWA Starter — Digital Download | Fieldnote">
+<meta name="twitter:description" content="A complete offline-first app starter: React, TypeScript, Vite, Dexie and Capacitor with a hand-written service worker, installable PWA manifest and icons, an IndexedDB data layer, a sync-ready outbox and a working notes app — 112 passing tests included.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Offline-First PWA Starter","description":"A complete offline-first app starter: React, TypeScript, Vite, Dexie and Capacitor with a hand-written service worker, installable PWA manifest and icons, an IndexedDB data layer, a sync-ready outbox and a working notes app — 112 passing tests included.","image":"https://xuan371m.github.io/fieldnote-store/covers/offline-first-pwa-starter.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/offline-first-pwa-starter.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/offline-first-pwa-starter.html","price":"49.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a backend or database server?","acceptedAnswer":{"@type":"Answer","text":"No. Notes live in IndexedDB via Dexie, and the default sync transport is an in-memory demo server so the outbox works immediately. The HTTP transport and the two-endpoint server contract (`POST /sync/push`, `GET /sync/pull`) are included for when you connect your own API."}},{"@type":"Question","name":"Does the service worker work in `npm run dev`?","acceptedAnswer":{"@type":"Answer","text":"No — registration runs only in production builds so development is never served from a stale cache. Run `npm run build && npm run preview`, then go offline in DevTools to test the PWA shell."}},{"@type":"Question","name":"Are native Android and iOS projects included in this starter?","acceptedAnswer":{"@type":"Answer","text":"`capacitor.config.ts`, dependencies and npm scripts are included, and the README walks through `npx cap add android` / `ios` and `npx cap sync`. Pre-scrubbed native projects with AdMob and in-app purchase boilerplate are available separately in the Capacitor AdMob + IAP Starter."}},{"@type":"Question","name":"How is this different from the Local-First React + Dexie Starter?","acceptedAnswer":{"@type":"Answer","text":"This product is the full app starter: PWA shell, service worker, install and connectivity hooks, Capacitor packaging and a complete notes app. The Local-First React + Dexie Starter focuses on the data layer itself — a three-version migration history, repository and outbox internals — without PWA or Capacitor. Both share the same architecture, so they work well together."}},{"@type":"Question","name":"Can I use it in client work and commercial apps?","acceptedAnswer":{"@type":"Answer","text":"Yes. The license covers unlimited personal and commercial projects for one buyer, including client projects and paid apps. You may not resell or redistribute the source as a starter kit or template."}},{"@type":"Question","name":"How do I update the service worker after changing caching rules?","acceptedAnswer":{"@type":"Answer","text":"Bump `VERSION` at the top of `public/sw.js`; the activate handler deletes every cache that is not the current shell or runtime cache. The launch checklist in `docs/PWA-CHECKLIST.md` lists the rest."}},{"@type":"Question","name":"What was verified before release?","acceptedAnswer":{"@type":"Answer","text":"`npm install` (305 packages), `npm run build` (`tsc -b && vite build`), `npm run lint` (0 warnings) and `npm test` (15 files, 112 tests passed) all ran clean on Node 26.13.1. Native Android/iOS builds require the platform SDKs and are documented step by step."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Offline-First PWA Starter</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Digital download · instant download</div>
+        <h1>Offline-First PWA Starter</h1>
+        <p class="lede">A complete offline-first app starter: React, TypeScript, Vite, Dexie and Capacitor with a hand-written service worker, installable PWA manifest and icons, an IndexedDB data layer, a sync-ready outbox and a working notes app — 112 passing tests included.</p>
+        <ul class="checks">
+          <li>Complete React 19 + TypeScript 6 + Vite 8 + Dexie 4 + Capacitor 8 source starter with 112 passing Vitest tests across 15 files</li>
+          <li>Hand-written, dependency-free `public/sw.js`: precached shell, cache-first assets, network-first navigations, versioned caches, API/sync bypass</li>
+          <li>Service worker tested for real in a sandboxed `vm` context with fake Cache Storage and fetch (10 lifecycle, navigation, asset and bypass tests)</li>
+          <li>Installable PWA: manifest, maskable icons, Apple touch icon, `beforeinstallprompt` install button and `appinstalled` handling</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$49<small>one-time · one .zip download</small></div>
+          <button class="btn" data-product="offline-first-pwa-starter" disabled data-checkout-url="https://buy.stripe.com/9B63cwgDT5Vb5higMw3ZL1W">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/offline-first-pwa-starter.png" alt="Offline-First PWA Starter cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>React and TypeScript developers building offline-first web apps, installable PWAs, or Capacitor mobile apps who want a clean, tested foundation instead of wiring Dexie, a service worker, an install prompt and sync queues from scratch.</li>
+          <li>Also useful as a reference implementation for teams standardising how offline apps are structured.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>Complete source starter (.zip) · React 19 + TypeScript 6 + Vite 8 + Dexie 4 + Capacitor 8 · 112 Vitest tests · 3 docs</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Working demo app (Offline Notes)</h3>
+          <p>notes with tags, pin, colors, search, sort, trash/restore, light/dark theme, online/offline pill, offline banner, pending-sync pill, install button and auto-sync on reconnect</p>
+        </div>
+        <div class="card">
+          <h3>PWA shell</h3>
+          <p>`public/manifest.webmanifest` (standalone, theme colors, 3 icon entries), four generated PNG icons (192, 512, maskable 512, Apple touch 180), SVG favicon, Apple meta tags in `index.html`</p>
+        </div>
+        <div class="card">
+          <h3>Service worker (`public/sw.js`)</h3>
+          <p>precached app shell, cache-first static assets with background refresh, network-first navigations with cached `index.html` fallback, versioned caches with cleanup on activate, 503/504 offline fallbacks, and a hard bypass for non-GET, `/api/*`, `/sync/*` and cross-origin requests</p>
+        </div>
+        <div class="card">
+          <h3>Service worker test harness</h3>
+          <p>the real `public/sw.js` runs inside a sandboxed `vm` context with fake Cache Storage and fetch; 10 tests cover install, activate, navigation online/offline, asset caching, fallbacks, bypass rules and `SKIP_WAITING`</p>
+        </div>
+        <div class="card">
+          <h3>Install and connectivity hooks</h3>
+          <p>`useInstallPrompt` (`beforeinstallprompt` capture, `promptInstall`, `appinstalled`), `useOnlineStatus` (`useSyncExternalStore` over online/offline events), `registerServiceWorker` (safe no-op outside browsers), `isStandalone`</p>
+        </div>
+        <div class="card">
+          <h3>Dexie data layer</h3>
+          <p>typed `Note` model, normalisers for titles/tags/bodies, settings table (sort, theme), soft delete + trash, pure `selectNotes` filter/sort shared by repository and UI</p>
+        </div>
+        <div class="card">
+          <h3>Sync-ready outbox</h3>
+          <p>one coalesced operation per note, exponential backoff (`min(5 min, 5 s × 2^attempts)`), injectable transport, reference HTTP transport (`POST /sync/push`, `GET /sync/pull?cursor=…`), in-memory demo transport, pull cursor and deterministic conflict handling</p>
+        </div>
+        <div class="card">
+          <h3>Capacitor configuration</h3>
+          <p>`capacitor.config.ts` with placeholder `appId` (`com.example.offlinefirst`), `webDir: &#39;dist&#39;` and npm scripts for `cap add` / `cap sync` / `cap open`</p>
+        </div>
+        <div class="card">
+          <h3>Config placeholders</h3>
+          <p>`.env.example` for app name, sync endpoint, sync toggle and dev-only token</p>
+        </div>
+        <div class="card">
+          <h3>Documentation</h3>
+          <p>`README.md`, `docs/ARCHITECTURE.md` (layers, data flow, caching table, sync contract, extending) and `docs/PWA-CHECKLIST.md` (launch checklist for manifest, service worker, hosting, install and native packaging)</p>
+        </div>
+        <div class="card">
+          <h3>License and attribution</h3>
+          <p>commercial single-buyer license plus attribution and dependency notes</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Most &quot;PWA starters&quot; give you a manifest and a plugin, then leave you to figure out caching, install prompts, offline writes and what happens when the network returns. This starter ships the whole offline-first loop as readable, tested code you own.</p>
+<p>It is built on the same architecture as production offline-first React + Capacitor apps: pure storage modules over Dexie, a sync outbox with coalescing and backoff, small hooks that connect the UI to storage and sync, and a plain-JavaScript service worker with a caching strategy you can audit line by line. The included demo app, <strong>Offline Notes</strong>, is a real working app — create, edit, pin, tag, search, sort, trash and restore notes, switch light/dark themes, install it as an app, and watch changes queue while offline and drain when you reconnect.</p>
+<h3>How it works</h3>
+<p>Every write goes through <code>src/storage/repository.ts</code> and runs in one Dexie transaction together with its outbox entry. <code>useNotes</code> refreshes the list after mutations; <code>useSync</code> subscribes to the outbox and meta tables with Dexie <code>liveQuery</code>, so the pending badge updates the moment a note is saved and an <code>online</code> event drains queued work automatically. <code>drainOutbox(transport)</code> pushes due entries oldest-first and marks notes synced with the server revision, or records <code>attempts</code>, <code>lastError</code> and <code>nextAttemptAt</code>; <code>pullRemote(transport)</code> applies remote notes with a clear policy — local pending edits win, stale rows are skipped, everything else is applied as synced. Swap in your API by implementing the <code>SyncTransport</code> type.</p>
+<p>The service worker registers only in production builds (<code>import.meta.env.PROD</code>), so the Vite dev server is never shadowed by a stale cache. Build and preview, go offline in DevTools, and the app keeps booting and working.</p>
+<h3>Good for</h3>
+<p>React and TypeScript developers building offline-first web apps, installable PWAs, or Capacitor mobile apps who want a clean, tested foundation instead of wiring Dexie, a service worker, an install prompt and sync queues from scratch. Also useful as a reference implementation for teams standardising how offline apps are structured.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need a backend or database server?</h3>
+          <p>No. Notes live in IndexedDB via Dexie, and the default sync transport is an in-memory demo server so the outbox works immediately. The HTTP transport and the two-endpoint server contract (`POST /sync/push`, `GET /sync/pull`) are included for when you connect your own API.</p>
+        </div>
+        <div class="qa">
+          <h3>Does the service worker work in `npm run dev`?</h3>
+          <p>No — registration runs only in production builds so development is never served from a stale cache. Run `npm run build &amp;&amp; npm run preview`, then go offline in DevTools to test the PWA shell.</p>
+        </div>
+        <div class="qa">
+          <h3>Are native Android and iOS projects included in this starter?</h3>
+          <p>`capacitor.config.ts`, dependencies and npm scripts are included, and the README walks through `npx cap add android` / `ios` and `npx cap sync`. Pre-scrubbed native projects with AdMob and in-app purchase boilerplate are available separately in the Capacitor AdMob + IAP Starter.</p>
+        </div>
+        <div class="qa">
+          <h3>How is this different from the Local-First React + Dexie Starter?</h3>
+          <p>This product is the full app starter: PWA shell, service worker, install and connectivity hooks, Capacitor packaging and a complete notes app. The Local-First React + Dexie Starter focuses on the data layer itself — a three-version migration history, repository and outbox internals — without PWA or Capacitor. Both share the same architecture, so they work well together.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it in client work and commercial apps?</h3>
+          <p>Yes. The license covers unlimited personal and commercial projects for one buyer, including client projects and paid apps. You may not resell or redistribute the source as a starter kit or template.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I update the service worker after changing caching rules?</h3>
+          <p>Bump `VERSION` at the top of `public/sw.js`; the activate handler deletes every cache that is not the current shell or runtime cache. The launch checklist in `docs/PWA-CHECKLIST.md` lists the rest.</p>
+        </div>
+        <div class="qa">
+          <h3>What was verified before release?</h3>
+          <p>`npm install` (305 packages), `npm run build` (`tsc -b &amp;&amp; vite build`), `npm run lint` (0 warnings) and `npm test` (15 files, 112 tests passed) all ran clean on Node 26.13.1. Native Android/iOS builds require the platform SDKs and are documented step by step.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/home-inventory-tracker.html">
+          <img src="../covers/home-inventory-tracker.png" alt="Home Inventory &amp; Warranty Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Home Inventory &amp; Warranty Tracker</h3>
+            <p>Know what you own, what it cost and exactly when each warranty runs out — a formula-driven Excel workbook with an insurance-ready dashboard.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/obsidian-life-os-vault.html">
+          <img src="../covers/obsidian-life-os-vault.png" alt="Obsidian Life OS Vault cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Obsidian Life OS Vault</h3>
+            <p>A calm, plain-text system for running your days, weeks, projects and goals in Obsidian. 21 files, 6 templates, zero plugins required.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/adhd-daily-planner.html">
+          <img src="../covers/adhd-daily-planner.png" alt="ADHD-Friendly Daily Planner cover" loading="lazy">
+          <div class="rc-body">
+            <h3>ADHD-Friendly Daily Planner</h3>
+            <p>A calm, low-clutter daily page with brain dump, top 3 priorities, time blocks, habit anchors, medication and water tracking — 14 printable pages made for ADHD brains.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

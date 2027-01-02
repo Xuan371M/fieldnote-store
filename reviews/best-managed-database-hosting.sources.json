@@ -1,0 +1,978 @@
+{
+  "page": "store/site/reviews/best-managed-database-hosting.html",
+  "slug": "best-managed-database-hosting",
+  "title": "Best Managed Database Hosting: Supabase, Neon, Render, Railway, DigitalOcean, PlanetScale, MongoDB Atlas, Aiven and Amazon RDS Compared",
+  "primary_keyword": "best managed database hosting",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States (AWS us-east-1 where a region is stated)",
+  "methodology": "Source-verified comparison of managed database hosts based only on each provider's own pricing pages, documentation, price lists and status pages checked on 2026-12-31 (America/Los_Angeles). Every price, plan limit, engine, backup window and scaling claim is recorded with its source URL, checked date, displayed value and quoted wording in this file. AWS RDS instance and storage prices come from the official AWS Price List API for us-east-1 (publication date 2026-12-18). No accounts were created and no databases were deployed or benchmarked hands-on. Pros, cons, best-pick framing, the verdict and the monthly RDS arithmetic (0.016 USD/hour x 730 hours) are Fieldnote editorial assessment of the cited facts. No star ratings, customer reviews, testimonials, user counts or vendor marketing statistics are used.",
+  "checked_date_note": "All pricing, plan limits, engine lists, backup retention, PITR windows, scaling and SLA statements were checked against the official pages listed in sources and claims on 2026-12-31 (America/Los_Angeles). Prices are shown in USD as displayed on the providers' US pages; DigitalOcean, PlanetScale and AWS RDS figures use their US pricing pages / AWS us-east-1. Some providers display region-specific or usage-based estimates; those are labelled as estimates or region-specific.",
+  "affiliate_disclosure": "Visible at the top of the page above the fold. Links use documented placeholder tokens only; no live affiliate URL, tracking ID or commission is claimed.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:supabase:pricing}}",
+      "program": "supabase",
+      "program_name": "Supabase",
+      "destination": "https://supabase.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:neon:pricing}}",
+      "program": "neon",
+      "program_name": "Neon",
+      "destination": "https://neon.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:render:pricing}}",
+      "program": "render",
+      "program_name": "Render",
+      "destination": "https://render.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:railway:pricing}}",
+      "program": "railway",
+      "program_name": "Railway",
+      "destination": "https://railway.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:digitalocean:pricing}}",
+      "program": "digitalocean",
+      "program_name": "DigitalOcean",
+      "destination": "https://www.digitalocean.com/pricing/managed-databases",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:planetscale:pricing}}",
+      "program": "planetscale",
+      "program_name": "PlanetScale",
+      "destination": "https://planetscale.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:mongodb-atlas:pricing}}",
+      "program": "mongodb-atlas",
+      "program_name": "MongoDB Atlas",
+      "destination": "https://www.mongodb.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:aiven:pricing}}",
+      "program": "aiven",
+      "program_name": "Aiven",
+      "destination": "https://aiven.io/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:aws-rds:pricing}}",
+      "program": "aws-rds",
+      "program_name": "Amazon RDS",
+      "destination": "https://aws.amazon.com/rds/pricing/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    }
+  ],
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:supabase:pricing}}",
+      "program": "supabase",
+      "program_name": "Supabase",
+      "destination": "https://supabase.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:neon:pricing}}",
+      "program": "neon",
+      "program_name": "Neon",
+      "destination": "https://neon.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:render:pricing}}",
+      "program": "render",
+      "program_name": "Render",
+      "destination": "https://render.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:railway:pricing}}",
+      "program": "railway",
+      "program_name": "Railway",
+      "destination": "https://railway.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:digitalocean:pricing}}",
+      "program": "digitalocean",
+      "program_name": "DigitalOcean",
+      "destination": "https://www.digitalocean.com/pricing/managed-databases",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:planetscale:pricing}}",
+      "program": "planetscale",
+      "program_name": "PlanetScale",
+      "destination": "https://planetscale.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:mongodb-atlas:pricing}}",
+      "program": "mongodb-atlas",
+      "program_name": "MongoDB Atlas",
+      "destination": "https://www.mongodb.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:aiven:pricing}}",
+      "program": "aiven",
+      "program_name": "Aiven",
+      "destination": "https://aiven.io/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:aws-rds:pricing}}",
+      "program": "aws-rds",
+      "program_name": "Amazon RDS",
+      "destination": "https://aws.amazon.com/rds/pricing/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all nine provider links in one row)"
+      ],
+      "status": "placeholder_only"
+    }
+  ],
+  "affiliate_tokens_note": "Every affiliate link href is a documented {{AFFILIATE:<program>:<destination>}} placeholder token with rel=\"sponsored nofollow noopener\". Integration replaces tokens only after the matching affiliate program is approved; no live affiliate IDs appear on this page.",
+  "internal_links": [
+    "../index.html",
+    "../index.html#products",
+    "../index.html#bundle",
+    "../blog/index.html",
+    "../free/index.html",
+    "../products/freelance-income-tax-tracker.html",
+    "../products/small-business-bookkeeping-starter.html",
+    "../products/bundle.html",
+    "../reviews/best-static-site-hosting.html",
+    "../reviews/best-website-builders-freelancers.html",
+    "../tools/consulting-day-rate-calculator.html",
+    "../tools/csv-to-json-converter.html",
+    "../tools/json-formatter-validator.html",
+    "../tools/cron-expression-explainer.html",
+    "best-managed-database-hosting.sources.json"
+  ],
+  "page_cta": {
+    "product": "freelance-income-tax-tracker",
+    "price": "$12",
+    "source_url": "https://xuan371m.github.io/fieldnote-store/products/freelance-income-tax-tracker.html",
+    "note": "Fieldnote's own CTA product price shown in the in-page CTA card, not a third-party claim."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Supabase Pricing",
+      "url": "https://supabase.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Supabase Docs — Database backups",
+      "url": "https://supabase.com/docs/guides/platform/backups",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S3",
+      "name": "Neon Pricing",
+      "url": "https://neon.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S4",
+      "name": "Neon Docs — Plans",
+      "url": "https://neon.com/docs/introduction/plans",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S5",
+      "name": "Neon Docs — Instant restore",
+      "url": "https://neon.com/docs/introduction/instant-restore",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S6",
+      "name": "Render Pricing",
+      "url": "https://render.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S7",
+      "name": "Render Docs — Deploy for Free (30-day Postgres limit)",
+      "url": "https://render.com/docs/free",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S8",
+      "name": "Render Docs — Render Postgres Recovery and Backups",
+      "url": "https://render.com/docs/postgresql-backups",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S9",
+      "name": "Render Docs — High Availability for Render Postgres",
+      "url": "https://render.com/docs/postgresql-high-availability",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S10",
+      "name": "Render Docs — Read Replicas for Render Postgres",
+      "url": "https://render.com/docs/postgresql-read-replicas",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S11",
+      "name": "Railway Pricing",
+      "url": "https://railway.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S12",
+      "name": "Railway Docs — Databases",
+      "url": "https://docs.railway.com/databases",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S13",
+      "name": "DigitalOcean Managed Databases Pricing",
+      "url": "https://www.digitalocean.com/pricing/managed-databases",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S14",
+      "name": "DigitalOcean Docs — Managed Databases overview",
+      "url": "https://docs.digitalocean.com/products/databases/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S15",
+      "name": "DigitalOcean Docs — PostgreSQL Limits",
+      "url": "https://docs.digitalocean.com/products/databases/postgresql/details/limits/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S16",
+      "name": "DigitalOcean Docs — Restore PostgreSQL clusters from backups",
+      "url": "https://docs.digitalocean.com/products/databases/postgresql/how-to/restore-from-backups/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S17",
+      "name": "PlanetScale Pricing",
+      "url": "https://planetscale.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S18",
+      "name": "PlanetScale Pricing catalog (pricing.md, AWS us-east-1, generated 2027-01-01T05:50Z)",
+      "url": "https://planetscale.com/pricing.md",
+      "checked_date": "2026-12-31",
+      "type": "official vendor price catalog"
+    },
+    {
+      "id": "S19",
+      "name": "PlanetScale Docs — Back up and restore (Vitess)",
+      "url": "https://planetscale.com/docs/vitess/backups",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S20",
+      "name": "PlanetScale Docs — Postgres back up and restore",
+      "url": "https://planetscale.com/docs/postgres/backups",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S21",
+      "name": "PlanetScale Docs — Postgres cluster storage configuration",
+      "url": "https://planetscale.com/docs/postgres/cluster-configuration/cluster-storage",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S22",
+      "name": "MongoDB Pricing",
+      "url": "https://www.mongodb.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S23",
+      "name": "MongoDB Docs — Atlas Free Cluster Limitations",
+      "url": "https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S24",
+      "name": "MongoDB Docs — Atlas Flex Cluster Limitations",
+      "url": "https://www.mongodb.com/docs/atlas/reference/flex-limitations/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S25",
+      "name": "MongoDB Docs — Free Cluster Backups",
+      "url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/free-cluster-backup/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S26",
+      "name": "MongoDB Docs — Flex Cluster Backups",
+      "url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/flex-cluster-backup/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S27",
+      "name": "MongoDB Docs — Back Up, Restore, and Archive Data",
+      "url": "https://www.mongodb.com/docs/atlas/backup-restore-cluster/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S28",
+      "name": "MongoDB Docs — Manage Backup Policies",
+      "url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/configure-backup-policy/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S29",
+      "name": "MongoDB Docs — Back Up Your Cluster (Cloud Backups overview)",
+      "url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/overview/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S30",
+      "name": "Aiven Pricing",
+      "url": "https://aiven.io/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S31",
+      "name": "Aiven Docs — PostgreSQL backups",
+      "url": "https://aiven.io/docs/products/postgresql/concepts/pg-backups",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S32",
+      "name": "Aiven Docs — Restore PostgreSQL from a backup",
+      "url": "https://aiven.io/docs/products/postgresql/howto/restore-backup",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S33",
+      "name": "Amazon RDS Pricing",
+      "url": "https://aws.amazon.com/rds/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S34",
+      "name": "AWS Price List API — AmazonRDS us-east-1 (publication date 2026-12-18)",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRDS/current/us-east-1/index.json",
+      "checked_date": "2026-12-31",
+      "type": "official vendor price list"
+    },
+    {
+      "id": "S35",
+      "name": "Amazon RDS User Guide — Working with automated backups",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S36",
+      "name": "Amazon RDS User Guide — Backup retention period",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.BackupRetention.html",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S37",
+      "name": "Amazon RDS User Guide — Working with DB instance read replicas",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    }
+  ],
+  "claims": [
+    {
+      "id": "supa-free-plan",
+      "provider": "Supabase",
+      "claim": "Free plan price and inclusions",
+      "value": "Free $0/month; paused after 1 week of inactivity; limit of 2 active projects; 500 MB database size; shared CPU 500 MB RAM; 5 GB egress; 5 GB cached egress; 1 GB file storage; unlimited API requests; 50,000 monthly active users; community support",
+      "quote": "Free ... $0 / month ... Free projects are paused after 1 week of inactivity. Limit of 2 active projects. ... Unlimited API requests ... 50,000 monthly active users ... 500 MB database size ... Shared CPU • 500 MB RAM ... 5 GB egress ... 5 GB cached egress ... 1 GB file storage ... Community support",
+      "source_url": "https://supabase.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "supa-pro-plan",
+      "provider": "Supabase",
+      "claim": "Pro plan price and inclusions",
+      "value": "Pro from $25/month, first project included and additional from $10/mo; 100,000 MAU then $0.00325 per MAU; 8 GB disk size per project then $0.125 per GB; 250 GB egress then $0.09 per GB; 250 GB cached egress then $0.03 per GB; 100 GB file storage then $0.0213 per GB; daily backups stored for 7 days; 7-day log retention",
+      "quote": "Pro ... From $25 / month ... First project included. Additional from $10/mo. ... 100,000 monthly active users then $0.00325 per MAU ... 8 GB disk size per project then $0.125 per GB ... 250 GB egress then $0.09 per GB ... 250 GB cached egress then $0.03 per GB ... 100 GB file storage then $0.0213 per GB ... Daily backups stored for 7 days ... 7-day log retention",
+      "source_url": "https://supabase.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "supa-team-plan",
+      "provider": "Supabase",
+      "claim": "Team plan price and inclusions",
+      "value": "Team from $599/month; SOC2 and ISO 27001; HIPAA available as a paid add-on; SSO for Supabase Dashboard; priority email support and SLAs; daily backups stored for 14 days; 28-day log retention",
+      "quote": "Team ... From $599 / month ... SOC2 & ISO 27001 ... HIPAA available as paid add-on ... SSO for Supabase Dashboard ... Priority email support & SLAs ... Daily backups stored for 14 days ... 28-day log retention",
+      "source_url": "https://supabase.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "supa-compute",
+      "provider": "Supabase",
+      "claim": "Compute add-on sizes and prices",
+      "value": "Micro $10 (shared, 1 GB RAM); Small $15 (shared, 2 GB RAM); Medium $60 (shared, 4 GB RAM); Large $110 (dedicated, 2 vCPU, 8 GB RAM); XL $210 (4 vCPU, 16 GB); 2XL $410 (8 vCPU, 32 GB); 4XL $960 (16 vCPU, 64 GB); 8XL $1,870 (32 vCPU, 128 GB); paid plans include $10/mo compute credits covering one Micro instance; scale up to 64 vCPUs and 256 GB RAM",
+      "quote": "Micro $10 Shared compute 1 GB ... Small $15 Shared compute 2 GB ... Medium $60 Shared compute 4 GB ... Large $110 Dedicated · 2 vCPUs 8 GB ... XL $210 Dedicated · 4 vCPUs 16 GB ... 2XL $410 ... 8 vCPUs 32 GB ... 4XL $960 ... 16 vCPUs 64 GB ... 8XL $1,870 ... 32 vCPUs 128 GB ... Paid plans include $10/mo in compute credits, enough to cover one Micro instance. ... Scale compute up to 64 vCPUs and 256 GB RAM",
+      "source_url": "https://supabase.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "supa-backups",
+      "provider": "Supabase",
+      "claim": "Daily backup retention and PITR pricing",
+      "value": "Pro projects can access the last 7 days of daily backups; Team 14 days; Enterprise up to 30 days; Free plan has no backups and Supabase recommends regular exports; Point-in-Time Recovery priced by recovery retention period: 7 days $0.137/hour (~$100/month), 14 days $0.274/hour (~$200/month), 28 days $0.55/hour (~$400/month)",
+      "quote": "Pro Plan projects can access the last 7 days of daily backups. Team Plan projects can access the last 14 days of daily backups, while Enterprise Plan projects can access up to 30 days of daily backups. ... We recommend that Free Plan projects regularly export their data ... Pricing depends on the recovery retention period ... 7 $0.137 ~$100 ... 14 $0.274 ~$200 ... 28 $0.55 ~$400",
+      "source_url": "https://supabase.com/docs/guides/platform/backups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "supa-engines",
+      "provider": "Supabase",
+      "claim": "Engine and platform scope",
+      "value": "Every project comes with its own dedicated Postgres instance; the platform also bundles authentication, storage, edge functions, realtime and a vector/AI toolkit",
+      "quote": "Every project on the Supabase Platform comes with its own dedicated Postgres instance. ... Database Fully portable Postgres database ... Authentication ... Storage ... Edge Functions ... Realtime ... Vector",
+      "source_url": "https://supabase.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "neon-free",
+      "provider": "Neon",
+      "claim": "Free plan price and allowances",
+      "value": "Free $0; 100 projects; 100 CU-hours monthly per project; 1 GB storage per project; 5 GB egress per project; sizes up to 2 CU (8 GB RAM); unlimited team members; no time limits and no credit card required",
+      "quote": "Free $0 ... 100 projects ... 100 CU-hrs monthly per project ... 1 GB of storage per project ... 5 GB of egress per project ... Sizes up to 2 CU (8 GB RAM) ... Unlimited team members",
+      "source_url": "https://neon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "neon-launch",
+      "provider": "Neon",
+      "claim": "Launch plan usage rates and limits",
+      "value": "Launch usage-based: $0.106 per CU-hour; $0.35 per GB-month; 500 GB of egress per project; sizes up to 16 CU (64 GB RAM); 3-day metrics/logs in UI; estimated $16/month for a side project or MVP",
+      "quote": "Launch Usage-based Estimated cost: $16 /mo ... $0.106 per CU-hr $0.35 per GB-month ... 500 GB of egress per project ... Sizes up to 16 CU (64 GB RAM) ... 3-day metrics/logs in UI",
+      "source_url": "https://neon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "neon-scale",
+      "provider": "Neon",
+      "claim": "Scale plan usage rates and limits",
+      "value": "Scale usage-based: $0.222 per CU-hour; $0.35 per GB-month; 1,000+ projects; 500 GB egress per project; sizes up to 56 CU (224 GB RAM); SLAs, HIPAA and private network; estimated $932/month for a production SaaS at scale",
+      "quote": "Scale Usage-based Estimated cost: $932 /mo ... 1,000+ projects ... $0.222 per CU-hr $0.35 per GB-month ... 500 GB of egress per project ... Sizes up to 56 CU (224 GB RAM) ... SLAs, HIPAA, private network",
+      "source_url": "https://neon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "neon-no-minimum",
+      "provider": "Neon",
+      "claim": "No monthly minimum or per-project fee",
+      "value": "Neon charges for usage with no monthly minimum or per-project fee; published estimates include Launch $16/mo (side project), Launch $26/mo (always-on small SaaS) and Scale $932/mo (high load)",
+      "quote": "Neon charges for usage, with no monthly minimum or per-project fee. ... Side project or MVP ... Launch $16/mo ... Intermittent load SaaS with paying users ... Launch $26/mo ... High load Production SaaS at scale ... Launch $577/mo Scale $932/mo",
+      "source_url": "https://neon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "neon-restore",
+      "provider": "Neon",
+      "claim": "Instant restore / point-in-time restore windows",
+      "value": "Instant restore: Free no charge up to 6 hours, limited to 1 GB of change history per project; Launch up to 7 days; Scale up to 30 days; PITR storage charged at $0.20/GB-month on paid plans",
+      "quote": "Instant restore No charge, up to 6 hours $0.20/GB-month $0.20/GB-month History window 6 hours, up to 1 GB of changes Up to 7 days Up to 30 days ... Free: No charge, up to 6 hours, limited to 1 GB of change history per project",
+      "source_url": "https://neon.com/docs/introduction/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "neon-snapshots",
+      "provider": "Neon",
+      "claim": "Snapshots and scheduled backups",
+      "value": "Free: 1 manual snapshot; Launch and Scale: 100 manual snapshots; snapshot storage $0.09/GB-month; scheduled backups are not available on the Free plan",
+      "quote": "Snapshots ... Free: 1 manual snapshot ... Launch: 100 manual snapshots ... Scale: 100 manual snapshots ... Pricing: Snapshot storage is billed at $0.09/GB-month ... scheduled backups are not available on the Free plan",
+      "source_url": "https://neon.com/docs/introduction/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "neon-engines",
+      "provider": "Neon",
+      "claim": "Engine and architecture",
+      "value": "Neon is serverless Postgres (Lakebase Postgres) with branching, autoscaling, scale-to-zero, instant restore and 100 free projects",
+      "quote": "Neon pricing plans Free $0 Build and learn free with no time limits ... 100 projects ... Lakebase Postgres ... Branching ... Autoscaling ... scale to zero when idle ... Instant restore",
+      "source_url": "https://neon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-workspace",
+      "provider": "Render",
+      "claim": "Workspace plan prices",
+      "value": "Hobby $0/mo + compute; Pro $25/mo + compute; Scale $499/mo + compute; compute is billed per service by the second",
+      "quote": "Hobby ... $0 /mo + compute ... Pro ... $25 /mo + compute ... Scale ... $499 /mo + compute ... Compute is billed per service, by the second.",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-postgres-price",
+      "provider": "Render",
+      "claim": "Render Postgres compute and storage prices",
+      "value": "Postgres compute: Free 256 MB $0/month (limitations apply); 0.1c-256mb $6/month (256 MB RAM, 100 connections); 0.5c-1g $19/month (1 GB RAM, 100 connections); 1c-2g $40/month (2 GB RAM); 1c-4g $55/month; 2c-4g $75/month; 2c-8g $100/month (200 connections); expandable storage $0.30/GB; connection pooling and PITR listed",
+      "quote": "Postgres ... Free (limitations apply) 256 MB 100 connections free $0/month ... Less than 1 CPU 256 MB 100 connections 0.1c-256mb $6/month ... 1 GB 100 connections 0.5c-1g $19/month ... 1 CPU 2GB 100 connections 1c-2g $40/month ... 4GB 100 connections 1c-4g $55/month ... 2 CPU 4GB 100 connections 2c-4g $75/month ... 8GB 200 connections 2c-8g $100/month ... Expandable storage ($0.30/GB) ... Connection pooling ... Point-in-time-recovery (PITR)",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-free-db",
+      "provider": "Render",
+      "claim": "Free Render Postgres limits",
+      "value": "Free Render Postgres: fixed 1 GB storage; expires 30 days after creation; 14-day grace period to upgrade before deletion; only one Free Render Postgres database active per workspace; no recovery capabilities or logical backups on the Free compute plan",
+      "quote": "Free Render Postgres databases have a fixed storage capacity of 1 GB. ... Free Render Postgres databases expire 30 days after creation. ... you have a grace period of 14 days to upgrade it to a paid compute plan. After the grace period, Render deletes the database ... Only one Free Render Postgres database can be active for any given workspace. ... Render does not provide recovery capabilities for databases on the Free compute plan. ... Render does not create logical backups for databases on the Free compute plan.",
+      "source_url": "https://render.com/docs/free",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-pitr",
+      "provider": "Render",
+      "claim": "PITR recovery windows",
+      "value": "Render continually backs up paid Render Postgres databases for PITR; Hobby workspace recovery window is the past 3 days, Pro or higher the past 7 days; upgrading from Hobby does not backfill; Free compute plan has no recovery",
+      "quote": "Render continually backs up paid Render Postgres databases to provide point-in-time recovery (PITR). ... Workspace plan Recovery window Hobby Past 3 days Pro or higher Past 7 days ... Upgrading from Hobby does not retroactively \"backfill\" your recovery window. Instead, your existing 3-day window extends to 7 days going forward.",
+      "source_url": "https://render.com/docs/postgresql-backups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-logical",
+      "provider": "Render",
+      "claim": "Logical backups",
+      "value": "Logical backups are retained for seven days after creation regardless of workspace plan; Render does not create logical backups for Free compute plan databases",
+      "quote": "Render retains logical backups for seven days after creation, regardless of your workspace plan. Render does not create logical backups for databases on the Free compute plan.",
+      "source_url": "https://render.com/docs/postgresql-backups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-ha",
+      "provider": "Render",
+      "claim": "High availability",
+      "value": "HA maintains a separate standby instance in another zone that asynchronously replicates the primary; failover is automatic when the primary is unavailable for 30 seconds; the standby has the same compute plan and storage as the primary and is billed accordingly; requires a compute plan with at least 1 CPU",
+      "quote": "When you enable HA, Render maintains a separate standby instance of your database that asynchronously replicates the state of your primary instance ... Render automatically triggers a failover to your database's standby instance whenever your primary instance becomes unavailable for 30 seconds. ... Your standby instance always has the same compute plan and storage as your primary instance and is billed accordingly. ... Use a compute plan with at least 1 CPU",
+      "source_url": "https://render.com/docs/postgresql-high-availability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-replicas",
+      "provider": "Render",
+      "claim": "Read replicas",
+      "value": "Read replicas are separate, managed, read-only instances; Render asynchronously replicates writes to them; they always have the same compute plan and storage as their primary and are billed accordingly, and run in the same region",
+      "quote": "Read replicas are separate, managed instances of your Render Postgres database that only allow read operations. As you write data to your primary instance, Render asynchronously replicates those changes to your read replicas ... Read replicas always have the same compute plan and storage as their primary database and are billed accordingly. They also run in the same region as their primary database.",
+      "source_url": "https://render.com/docs/postgresql-read-replicas",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-kv",
+      "provider": "Render",
+      "claim": "Render Key Value (Redis-compatible) pricing",
+      "value": "Render Key Value: Free 25 MB $0/month; Standard 256 MB RAM/256 MB storage $10/month; 1 GB RAM/2.5 GB storage $20/month; 3 GB $60/month; 5 GB $100/month; 10 GB $200/month; disk-backed persistence on paid plans",
+      "quote": "Key Value ... Free (limitations apply) 25 MB -- 50 connections free $0/month ... Standard CPU 256 MB 256 MB storage 250 connections 256mb $10/month ... 1 GB 2.5 GB storage 1,000 connections 1g $20/month ... 3 GB 3 GB storage 3,000 connections 3g $60/month ... 5 GB 5 GB storage 5,000 connections 5g $100/month ... 10 GB 10 GB storage 10,000 connections 10g $200/month",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-engines",
+      "provider": "Render",
+      "claim": "Engines",
+      "value": "Render Postgres is PostgreSQL-only; Render Key Value is a Redis-compatible key-value store; static sites, web services, workers and cron jobs run alongside",
+      "quote": "Postgres ... Fully managed PostgreSQL ... Key Value ... Fully managed Redis-compatible storage ... Static sites ... Web services ... Background workers ... Cron jobs",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "railway-plans",
+      "provider": "Railway",
+      "claim": "Plan prices and limits",
+      "value": "Free $0/month: $5 of monthly usage credits, up to 1 vCPU / 0.5 GB RAM per service, 0.5 GB volume storage, 1 project, 3 services, 1 replica; Hobby $5/month minimum usage including $5 credits, up to 48 vCPU / 48 GB RAM per service, 5 GB storage, 6 replicas, 50 projects; Pro $20/month minimum usage including $20 credits, up to 1,000 vCPU / 1 TB RAM, 1 TB storage, 42 replicas, 100 projects, unlimited team members; 99.9% availability target on Hobby and 99.99% on Pro",
+      "quote": "Free $0 per month ... $5 of monthly usage credits ... Up to 1 vCPU / 0.5 GB RAM per service, 0.5 GB volume storage ... Hobby $5 minimum usage ... Includes $5 of monthly usage credits ... Up to 48 vCPU / 48 GB RAM per service ... Up to 5 GB storage ... 99.9% Availability Target ... Pro $20 minimum usage ... Includes $20 of monthly usage credits ... Up to 1,000 vCPU / 1 TB RAM per service ... Up to 1 TB storage ... 99.99% Availability Target",
+      "source_url": "https://railway.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "railway-rates",
+      "provider": "Railway",
+      "claim": "Usage rates",
+      "value": "Memory $0.00000386 per GB/sec; CPU $0.00000772 per vCPU/sec; volumes $0.00000006 per GB/sec; egress $0.05 per GB for services",
+      "quote": "Memory $0.00000386 per GB / sec CPU $0.00000772 per vCPU / sec Volumes $0.00000006 per GB / sec Egress $0.05 per GB for services",
+      "source_url": "https://railway.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "railway-dbs",
+      "provider": "Railway",
+      "claim": "Managed database templates and operational split",
+      "value": "Railway maintains PostgreSQL, MySQL, Redis and MongoDB templates plus HA variants (Postgres HA, MySQL HA with Group Replication failover, Redis HA with Sentinel failover, MongoDB HA replica set with automatic failover); provisioning, storage, networking and security patches are Railway's; major version upgrades, backups, PITR (PostgreSQL, MySQL), HA/failover and Postgres connection pooling are user-controlled; no published uptime SLA",
+      "quote": "Railway maintains its PostgreSQL, MySQL, Redis and MongoDB templates: it provisions them and ships security patches for their images. Converting one to high availability and turning on backups, point-in-time recovery (PostgreSQL, MySQL) and connection pooling (PostgreSQL) from the dashboard gives you a managed database ... Railway ... does not publish an uptime SLA today. ... Backups Scheduled daily, weekly and monthly by default on new databases in Pro and Enterprise workspaces; otherwise the user turns them on Point-in-time recovery (PostgreSQL, MySQL) User turns it on High availability and failover ... User turns it on",
+      "source_url": "https://docs.railway.com/databases",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "railway-db-limits",
+      "provider": "Railway",
+      "claim": "Database availability by plan",
+      "value": "Free plan has no managed databases; Hobby, Pro and Enterprise include managed Postgres, Redis and more; built-in database and volume backups are listed on Hobby, Pro and Enterprise; volume storage 0.5 GB on Free, up to 5 GB on Hobby and up to 1 TB on Pro",
+      "quote": "Databases & Storage Managed databases No Managed Postgres, Redis, and more Managed Postgres, Redis, and more Managed Postgres, Redis, and more ... Built-in database and volume backups ... Volume storage 0.5 GB Up to 5 GB Up to 1 TB Up to 5 TB",
+      "source_url": "https://railway.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "do-pg-prices",
+      "provider": "DigitalOcean",
+      "claim": "Managed PostgreSQL/MySQL prices",
+      "value": "PostgreSQL and MySQL Standard: 1 GiB RAM / 1 vCPU $15.15/month ($0.02254/hr) with 10-30 GiB storage; 2 GiB RAM $30.45/month; 4 GiB RAM / 2 vCPU $60.90/month; 8 GiB RAM / 4 vCPU $122.10/month; 16 GiB RAM / 6 vCPU $244.35/month; storage $0.215/GiB/mo in 10 GiB increments",
+      "quote": "PostgreSQL ... 1 GiB 1 vCPU Storage range: 10 GiB - 30 GiB. $0.215/GiB/mo, 10 GiB increments. $0.02254 $15.15 ... 2 GiB 1 vCPU ... $0.04531 $30.45 ... 4 GiB 2 vCPUs ... $0.09063 $60.90 ... 8 GiB 4 vCPUs ... $0.18170 $122.10 ... 16 GiB 6 vCPUs ... $0.36362 $244.35",
+      "source_url": "https://www.digitalocean.com/pricing/managed-databases",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "do-other-prices",
+      "provider": "DigitalOcean",
+      "claim": "MongoDB, Valkey, Kafka and OpenSearch prices",
+      "value": "MongoDB: 1 GiB $15.23/month, 2 GiB $30.51, 4 GiB $60.84, 8 GiB $121.80, 16 GiB $243.72, 32 GiB $487.56, 64 GiB $975.24; Valkey: 1 GiB $15.00/month, 2 GiB $30.00, 4 GiB $60.00, 8 GiB $120.00, 16 GiB $240.00, 32 GiB $480.00, 64 GiB $960.00; Kafka: 6 GiB / 6 vCPU $148.80/month (3 brokers), 12 GiB $296.25/month; OpenSearch: 2 GiB $19.60/month, 4 GiB $37.05, 8 GiB $76.25",
+      "quote": "MongoDB ... 1 GiB 1 vCPU ... $0.02266 $15.23 ... 2 GiB ... $30.51 ... 4 GiB ... $60.84 ... 8 GiB ... $121.80 ... 16 GiB ... $243.72 ... 32 GiB ... $487.56 ... 64 GiB ... $975.24 ... Valkey ... 1 GiB 1 vCPU 10 GiB $0.02232 $15.00 ... 2 GiB ... $30.00 ... 4 GiB ... $60.00 ... 8 GiB ... $120.00 ... 16 GiB ... $240.00 ... 32 GiB ... $480.00 ... 64 GiB ... $960.00 ... Kafka ... 6 GiB 6 vCPUs ... $0.22143 $148.80 ... 12 GiB 6 vCPUs ... $0.44085 $296.25 ... OpenSearch ... 2 GiB 1 vCPU ... $0.02917 $19.60 ... 4 GiB 2 vCPUs ... $0.05513 $37.05 ... 8 GiB 4 vCPUs ... $0.11347 $76.25",
+      "source_url": "https://www.digitalocean.com/pricing/managed-databases",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "do-engines",
+      "provider": "DigitalOcean",
+      "claim": "Engines and backup inclusion",
+      "value": "Engines: PostgreSQL, MySQL, MongoDB, Kafka, Valkey and OpenSearch; clusters include high availability with automated failover and end-to-end SSL encryption; PostgreSQL, MySQL, MongoDB and OpenSearch clusters include daily backups with point-in-time recovery (PITR)",
+      "quote": "We currently offer the following database engines: PostgreSQL ... MySQL ... Kafka ... MongoDB ... OpenSearch ... Valkey ... Clusters include high availability with automated failover and end-to-end SSL encryption. PostgreSQL, MySQL, MongoDB, and OpenSearch clusters also include daily backups with point-in-time recovery (PITR).",
+      "source_url": "https://docs.digitalocean.com/products/databases/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "do-limits",
+      "provider": "DigitalOcean",
+      "claim": "PITR window, node limit and connection limits",
+      "value": "PITR is limited to the last 7 days; each cluster is limited to 3 nodes; restore from a backup must go to a new node and read-only/standby nodes must be re-added; available backend connections by plan size: 1 GiB 22, 2 GiB 47, 4 GiB 97, 8 GiB 197, 16 GiB 397, 32 GiB 797, 64 GiB and above 997; trusted sources limited to 2,000 IP addresses",
+      "quote": "Point-in-time-recovery (PITR) is limited to the last 7 days. When you restore from a backup, you must restore to a new node and re-add any read-only or standby nodes. ... Each cluster is limited to 3 nodes. ... 1 GiB RAM 22 ... 2 GiB RAM 47 ... 4 GiB RAM 97 ... 8 GiB RAM 197 ... 16 GiB RAM 397 ... 32 GiB RAM 797 ... 64 GiB RAM 997 ... 2,000-address maximum",
+      "source_url": "https://docs.digitalocean.com/products/databases/postgresql/details/limits/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "do-restore",
+      "provider": "DigitalOcean",
+      "claim": "Manual restore workflow",
+      "value": "DigitalOcean documents manual restoration of PostgreSQL clusters from backups, restoring into a new database cluster",
+      "quote": "How to Manually Restore PostgreSQL Database Clusters from Backups ... Restore from Backups",
+      "source_url": "https://docs.digitalocean.com/products/databases/postgresql/how-to/restore-from-backups/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ps-pricing",
+      "provider": "PlanetScale",
+      "claim": "Product line starting prices",
+      "value": "Vitess MySQL-compatible with horizontal sharding starting at $39/month; Neki sharded Postgres; PlanetScale Postgres single node starting at $5/month, High Availability starting at $15/month (1 primary + 2 replicas across 3 availability zones), Metal starting at $50/month; Base plan pay-as-you-go; pricing factors include compute, topology, storage, usage (backup storage and network egress) and add-ons",
+      "quote": "Vitess MySQL-compatible with horizontal sharding ... Starting at $39/month. Neki Postgres with horizontal sharding ... PlanetScale Postgres Single node ... Starting at $5/month. High Availability 1 primary + 2 replicas across 3 availability zones. Starting at $15/month. Metal ... Starting at $50/month. ... Pay as you go ... Compute ... Topology ... Storage ... Usage — Backup storage and network egress ... Add-ons",
+      "source_url": "https://planetscale.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ps-postgres-skus",
+      "provider": "PlanetScale",
+      "claim": "PlanetScale Postgres SKU prices (AWS us-east-1)",
+      "value": "Postgres EBS non-HA: PS-5 $5/month (1/16 vCPU, 512 MiB RAM), PS-10 $10/month arm64 or $13/month x86-64 (1 GiB), PS-20 $17/$20 (2 GiB), PS-40 $28/$33 (4 GiB), PS-80 $50/$60 (8 GiB); Postgres EBS HA 3-node: PS-5 $15/month, PS-10 $30/$39, PS-20 $50/$59, PS-40 $83/$99; Metal 3-node from $50/month; prices based on AWS us-east-1 and vary by cloud provider and region",
+      "quote": "Postgres EBS non-HA (single node) ... PS-5 x86-64 1/16 512 MiB $5 ... PS-10 arm64 1/8 1 GiB $10 ... x86-64 ... $13 ... PS-20 ... $17 ... $20 ... PS-40 ... $28 ... $33 ... PS-80 ... $50 ... $60 ... Postgres EBS HA (3-node: 1 primary + 2 replicas) ... PS-5 ... $15 ... PS-10 ... $30 ... $39 ... Postgres metal (3-node ...) ... M-10 ... $50 ... Prices on this page based on AWS us-east-1 (N. Virginia) Actual prices vary by cloud provider and region.",
+      "source_url": "https://planetscale.com/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ps-backups-pg",
+      "provider": "PlanetScale",
+      "claim": "Postgres automatic backups and PITR",
+      "value": "All PlanetScale Postgres databases include automatic scheduled backups every 12 hours for production and development branches with no additional charges; default retention is 2 days; PITR uses WAL files and can restore to any timestamp between the oldest backup and 5 minutes before the current time; each branch includes backup storage equal to twice its allocated disk size",
+      "quote": "All PlanetScale Postgres databases include automatic scheduled backups that run every 12 hours for production and development branches. Default backups are created automatically and don't require any setup. There are no additional charges for these backups. ... The default, included backup schedule retains backups for 2 days. ... Restore to any timestamp between your oldest backup and 5 minutes prior to the current time ... Each branch receives backup storage equal to twice the allocated disk size.",
+      "source_url": "https://planetscale.com/docs/postgres/backups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ps-backups-vitess",
+      "provider": "PlanetScale",
+      "claim": "Vitess automatic backups",
+      "value": "PlanetScale Base plan includes automated backups every 12 hours; manual backups are not free; backups are stored encrypted in the same cloud provider and region as the branch and cannot be exported directly to external object storage or copied across regions",
+      "quote": "Our Base plan includes automated backups every 12 hours. ... Manual backups are not free ... Backups are stored encrypted in the same cloud provider and region as the branch and cannot be exported directly to external object storage or copied across regions.",
+      "source_url": "https://planetscale.com/docs/vitess/backups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ps-storage-limit",
+      "provider": "PlanetScale",
+      "claim": "Postgres storage limits and autoscaling",
+      "value": "Maximum disk size for network-attached storage is 65,536 GB (64 TB); storage autoscaling is available for network-attached storage clusters and enabled by default; Metal clusters scale by increasing the cluster instance size",
+      "quote": "The maximum disk size for network-attached storage is 65536 GB (64 TB). Enable autoscaling PlanetScale storage autoscaling is only for network-attached storage database clusters. For PlanetScale Metal based clusters you will need to increase the cluster instance size. Disk autoscaling is enabled by default",
+      "source_url": "https://planetscale.com/docs/postgres/cluster-configuration/cluster-storage",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ps-engines",
+      "provider": "PlanetScale",
+      "claim": "Engines",
+      "value": "Three product lines: Vitess (MySQL-compatible, horizontal sharding), Neki (Postgres with horizontal sharding) and PlanetScale Postgres (single node, HA or Metal)",
+      "quote": "Vitess MySQL-compatible with horizontal sharding ... Neki Postgres with horizontal sharding ... PlanetScale Postgres Single node ... High Availability ... Metal",
+      "source_url": "https://planetscale.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atlas-free",
+      "provider": "MongoDB Atlas",
+      "claim": "Free tier price and limits",
+      "value": "Free (M0) $0/hour forever: 512 MB storage, shared RAM and shared vCPU; maximum 500 connections; 100 read/write operations per second; maximum 100 databases and 500 collections; 10 GB in and 10 GB out per rolling seven-day period; automatically paused after 30 days of inactivity with zero connections",
+      "quote": "Free $0/hour ... Free forever ... 512MB of storage Shared RAM Shared vCPU ... Free clusters can only have a maximum of 500 connections. ... Free clusters can have a maximum of 100 databases and 500 collections total. ... Free clusters: 10 GB in and 10 GB out per period ... Free clusters: 100 operations per second ... Atlas automatically pauses Free clusters after 30 days of inactivity where there are zero connections to the cluster.",
+      "source_url": "https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atlas-free-backup",
+      "provider": "MongoDB Atlas",
+      "claim": "Free cluster backups",
+      "value": "Free cluster backups are an optional billed subscription at $0.10 per day per cluster up to $3.00 per month; available as a private preview; daily snapshot with the last four snapshots retained; no custom policies or on-demand snapshots",
+      "quote": "Atlas offers an optional backup subscription for Free clusters (M0). When you enable backups for a Free cluster, Atlas takes daily snapshots of the cluster and retains the last four snapshots. Atlas bills $0.10 per day for each Free cluster with backups enabled, up to a maximum of $3.00 per month per cluster. ... Backups for Free clusters are available as a private preview. ... Custom policies are not supported ... On-demand snapshots are not supported for Free clusters.",
+      "source_url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/free-cluster-backup/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atlas-flex",
+      "provider": "MongoDB Atlas",
+      "claim": "Flex tier price and limits",
+      "value": "Flex $0.01/hour, up to $30/month: 5 GB storage, shared RAM and shared vCPU; maximum 500 connections; 500 operations per second; maximum 100 databases and 500 collections; no continuous backup or point-in-time restore",
+      "quote": "Flex $0.01/hour ... Up to $30/month ... 5GB of storage Shared RAM Shared vCPU ... Flex clusters have a maximum of 500 connections. ... Flex clusters limit the maximum total data storage space to 5 GB. ... Flex clusters limit the number of read and write operations to 500 operations per second. ... Flex clusters don't support Continuous Backup and Point-in-Time Restore.",
+      "source_url": "https://www.mongodb.com/docs/atlas/reference/flex-limitations/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atlas-flex-backup",
+      "provider": "MongoDB Atlas",
+      "claim": "Flex cluster backups",
+      "value": "Atlas takes daily snapshots of Flex clusters starting 24 hours after creation and retains the last 8 daily snapshots; snapshots come from a secondary node; no custom policies or on-demand snapshots",
+      "quote": "Atlas takes daily snapshots of Flex clusters. Atlas takes these snapshots automatically starting 24 hours after you create your cluster. Atlas always takes Flex clusters snapshots from a secondary node ... Atlas retains the last 8 daily snapshots ... Custom policies are not supported for Flex cluster snapshots. ... On-demand snapshots are not supported for Flex clusters.",
+      "source_url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/flex-cluster-backup/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atlas-dedicated",
+      "provider": "MongoDB Atlas",
+      "claim": "Dedicated tier price and range",
+      "value": "Dedicated $0.08/hour, starting at $56.94/month: 10 GB to 4 TB storage; 2 GB to 768 GB RAM; 2 to 96 vCPUs",
+      "quote": "Dedicated $0.08/hour ... Starts at $56.94/month ... 10GB to 4TB of storage 2GB to 768GB RAM 2vCPUs to 96vCPUs",
+      "source_url": "https://www.mongodb.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atlas-dedicated-backup",
+      "provider": "MongoDB Atlas",
+      "claim": "M10+ Cloud Backup and PITR",
+      "value": "Cloud Backup is the default backup option for Dedicated clusters (M10 and larger); Continuous Cloud Backup replays the oplog to restore to a point in time within the restore window; the default backup policy takes hourly snapshots (every 12 hours on NVMe, every 6 hours on non-NVMe) retained 7 days, daily snapshots retained 7 days, weekly 4 weeks, monthly 12 months and yearly 1 year",
+      "quote": "Cloud Backup is the default backup option for Dedicated clusters (M10 and larger). ... Continuous Cloud Backup: After Atlas restores a snapshot, Atlas replays the oplog to restore a cluster from a particular point in time within a window specified in the backup policy. ... The default backup policy specifies a snapshot time of 18:00 UTC ... Hourly NVMe Enabled Every 12 hours 7 days ... Hourly non-NVMe Enabled Every 6 hours 7 days ... Daily All ... Every day 7 days ... Weekly All ... Every Saturday 4 weeks ... Monthly All ... Last day of the month 12 months ... Yearly All ... Every 1st of December 1 year",
+      "source_url": "https://www.mongodb.com/docs/atlas/backup/cloud-backup/configure-backup-policy/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atlas-engines",
+      "provider": "MongoDB Atlas",
+      "claim": "Engine and adjacent services",
+      "value": "MongoDB Atlas is MongoDB-only; adjacent services include Atlas Search, Vector Search, Stream Processing, Data Federation, Charts and Atlas SQL",
+      "quote": "MongoDB Atlas ... 512MB of storage ... Atlas Search ... MongoDB Vector Search on Atlas ... Atlas Stream Processing ... Atlas Data Federation ... Atlas Charts ... Atlas SQL Interface",
+      "source_url": "https://www.mongodb.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "aiven-plans",
+      "provider": "Aiven",
+      "claim": "Plan prices and resources",
+      "value": "PostgreSQL plans: Free $0/month (1 dedicated VM, 1 CPU, 1 GB RAM, 1 GB total storage, cannot select cloud/region, no integrations or pooling); Developer $5/month (1 CPU, 1 GB RAM, 8 GB storage, limited clouds); Hobbyist from $12/month ($0.02/hour, 1 CPU, 1 GB RAM, 8 GB storage); Startup from $75/month ($0.10/hour, 1 VM, 2-32 CPU, 4-192 GB RAM, 80 GB-11 TB storage, 99.99% uptime SLA); Business from $180/month ($0.25/hour, 2 VMs, high availability); Premium from $270/month ($0.37/hour, 3 VMs, second standby node)",
+      "quote": "Free $0/month ... 1 dedicated VM 1 CPU per VM 1 GB RAM per VM 1 GB total storage Cannot select a specific cloud or region No integrations or connection pooling ... Developer $5/month ... 8 GB total storage ... Hobbyist starting from $12/month $0.02/hour ... Startup starting from $75/month $0.10/hour ... 1 dedicated VM 2-32 CPU per VM 4-192 GB RAM per VM 80 GB-11 TB total storage 99.99% uptime SLA ... Business starting from $180/month $0.25/hour ... 2 dedicated VM ... high availability ... Premium starting from $270/month $0.37/hour ... 3 dedicated VM ... second standby node",
+      "source_url": "https://aiven.io/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "aiven-backups",
+      "provider": "Aiven",
+      "claim": "PostgreSQL backups, retention and PITR by plan",
+      "value": "Aiven for PostgreSQL makes full backups daily and copies write-ahead logs at 5-minute intervals; backup retention: Startup 2 days, Business 14 days, Premium 30 days; Free, Developer and Hobbyist include a single backup only for disaster recovery with no PITR; restore works by forking a new PostgreSQL service to the latest transaction or a point in time",
+      "quote": "Aiven for PostgreSQL databases are automatically backed up, with full backups made daily, and write-ahead logs (WAL) copied at 5 minute intervals ... Backup retention time by plan ... Hobbyist None Startup 2 days Business 14 days Premium 30 days ... Restore to any point in time (PITR) Single backup only for disaster recovery ... 2 days 14 days 30 days ... Restore PostgreSQL from a backup ... The restore is created by forking: a new PostgreSQL instance is created and content from the original database is restored into it.",
+      "source_url": "https://aiven.io/docs/products/postgresql/concepts/pg-backups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "aiven-engines",
+      "provider": "Aiven",
+      "claim": "Engines and services",
+      "value": "Aiven offers PostgreSQL, MySQL, Valkey, OpenSearch, Apache Kafka (plus Kafka Connect and MirrorMaker 2), ClickHouse, DataHub, Grafana and Metrics",
+      "quote": "PostgreSQL® MySQL Valkey™ OpenSearch® Apache Kafka® Apache Kafka® Connect Apache Kafka® MirrorMaker 2 ClickHouse® DataHub ... Metrics Grafana®",
+      "source_url": "https://aiven.io/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "aiven-ha",
+      "provider": "Aiven",
+      "claim": "High availability and scaling",
+      "value": "Startup includes 1 dedicated VM and a 99.99% uptime SLA; Business adds high availability with 2 VMs; Premium adds a second standby node with 3 VMs; read-only access to replica nodes and dynamic disk sizing are available on Business and Premium (dynamic disk sizing at additional cost on Startup and above)",
+      "quote": "Startup ... 1 dedicated VM ... 99.99% uptime SLA ... Business ... 2 dedicated VM ... Everything in Startup, plus high availability ... Premium ... 3 dedicated VM ... Everything in Business, plus a second standby node ... Read-only access to DB replica nodes ... Available at an additional cost ... Dynamic disk sizing ... Available at an additional cost",
+      "source_url": "https://aiven.io/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "rds-pricing",
+      "provider": "Amazon RDS",
+      "claim": "On-demand instance and storage prices (us-east-1)",
+      "value": "RDS for PostgreSQL db.t4g.micro Single-AZ in us-east-1 is $0.016/hour (about $11.68/month at 730 hours, our arithmetic); db.t4g.small is $0.032/hour; db.t3.micro is $0.018/hour; GP3 storage is $0.115/GB-month Single-AZ and $0.23/GB-month Multi-AZ; additional backup storage beyond the free allowance is $0.095/GB-month",
+      "quote": "RDS for PostgreSQL ... $ 0.016 per RDS db.t4g.micro Single-AZ instance hour (or partial hour) running PostgreSQL ... db.t4g.small $0.032 ... db.t3.micro $0.018 ... RDS:GP3-Storage ... 0.1150000000 GB-Mo $0.115 per GB-month of provisioned GP3 storage running PostgreSQL ... RDS:Multi-AZ-GP3-Storage ... $0.23 per GB-month ... RDS:ChargedBackupUsage ... $0.095 per additional GB-month of backup storage exceeding free allocation running PostgreSQL",
+      "source_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRDS/current/us-east-1/index.json",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "rds-free-tier",
+      "provider": "Amazon RDS",
+      "claim": "Free tier terms",
+      "value": "RDS is free to try and you pay only for what you use with no minimum fees; accounts that signed up for AWS Free Tier before July 15, 2025 can use RDS free for up to 12 months on select single-AZ instances (750 hours/month, MySQL/MariaDB/PostgreSQL/SQL Server Express) plus 20 GB gp2 storage and 20 GB automated backup storage per month; accounts after July 15, 2025 choose a Free or Paid plan with $100 in credits plus up to $100 more for foundational services, valid up to 12 months",
+      "quote": "Amazon RDS is free to try and you pay only for what you use with no minimum fees. ... If you signed up for AWS Free Tier prior to July 15, 2025, you can continue to use RDS for free for up to 12 months on select single-AZ instance databases with up to 750 hours per month. ... (Available engines: MySQL, MariaDB, PostgreSQL, or SQL Server – SQL Server Express Edition only.) You also receive 20 GB of General Purpose SSD storage (gp2) per month and 20 GB of automated database backup storage per month for 1 year. If you sign up for AWS Free Tier after July 15, 2025, you can choose between a Free Plan or a Paid Plan for access to RDS. Either plan will offer $100 in credits and up to an additional $100 in credits for activating foundational AWS services. Free Tier credits are valid for up to 12 months.",
+      "source_url": "https://aws.amazon.com/rds/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "rds-backups",
+      "provider": "Amazon RDS",
+      "claim": "Automated backups, PITR and retention",
+      "value": "RDS creates automated backups during the configured backup window and can recover to any point in time within the backup retention period; retention can be set between 0 and 35 days (0 disables; default 1 day via API/CLI, 7 days via console); Multi-AZ DB clusters allow 1-35 days; free backup storage equals 100% of total provisioned database storage per Region",
+      "quote": "Amazon RDS creates and saves automated backups of your DB instance or Multi-AZ DB cluster during the backup window that you configure. ... If necessary, you can recover your DB instance to any point in time during the backup retention period. ... You can set the backup retention period of a DB instance to between 0 and 35 days. Setting the backup retention period to 0 disables automated backups. ... default backup retention period is one day. ... console, the default backup retention period is seven days. ... For a Multi-AZ DB cluster, you can set the backup retention period to between 1 and 35 days ... Amazon RDS provides a free amount of backup storage equal to 100 percent of the total provisioned database storage in your AWS account for each Region.",
+      "source_url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.BackupRetention.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "rds-replicas",
+      "provider": "Amazon RDS",
+      "claim": "Read replicas and Multi-AZ",
+      "value": "A read replica is a read-only copy of a DB instance used to offload read queries; RDS supports Single-AZ, Multi-AZ DB instance (primary plus standby) and Multi-AZ DB cluster (writer plus two readable standbys) deployments; data transfer between Availability Zones for Multi-AZ replication is free",
+      "quote": "A read replica is a read-only copy of a DB instance. You can reduce the load on your primary DB instance by routing queries ... Automated backups are supported for all Amazon RDS deployment types: Single-AZ DB instance deployments, Multi-AZ DB instance deployments (a primary DB instance with one standby DB instance), and Multi-AZ DB cluster deployments (a writer DB instance with two readable standby DB instances). ... Data transferred between Availability Zones for replication of Multi-AZ deployments Free.",
+      "source_url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "rds-engines",
+      "provider": "Amazon RDS",
+      "claim": "Engines",
+      "value": "Amazon RDS engines: Aurora, MySQL, PostgreSQL, MariaDB, Oracle, SQL Server and Db2",
+      "quote": "Pricing by Amazon RDS engines Amazon Aurora Pricing Amazon RDS for MySQL Pricing Amazon RDS for PostgreSQL Pricing Amazon RDS for MariaDB Pricing Amazon RDS for Oracle Pricing Amazon RDS for SQL Server Pricing Amazon RDS for Db2 Pricing",
+      "source_url": "https://aws.amazon.com/rds/pricing/",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

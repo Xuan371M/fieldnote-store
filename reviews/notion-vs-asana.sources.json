@@ -1,0 +1,324 @@
+{
+  "page": "store/site/reviews/notion-vs-asana.html",
+  "primary_keyword": "notion vs asana",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, views, database features, automation rules and integrations were checked against Notion's and Asana's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Notion's and Asana's official pricing, help center, product and integrations pages are included. Each claim records the source URL, checked date, the value used on the page and the quoted wording or feature names from the source. Notion's pricing page opens with the yearly billing option selected ('Pay yearly' with 'Save up to 20% with yearly'), so its $10 Plus and $20 Business figures are the yearly-billed per-seat prices displayed; Asana's pricing page shows yearly-billed prices by default ('Save up to 18%') and also lists monthly-billed prices for Starter ($13.49) and Advanced ($30.49). Pros, cons and verdicts are editorial assessments based on these cited facts, not hands-on lab scores, user surveys or ratings.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:notion:pricing}}",
+      "program": "Notion",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:notion:signup}}",
+      "program": "Notion",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:asana:pricing}}",
+      "program": "Asana",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:asana:signup}}",
+      "program": "Asana",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "notion-free-price",
+      "provider": "Notion",
+      "claim": "Free plan price",
+      "value": "$0 per seat / month",
+      "quote": "Free $0 per seat / month",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-plus-price",
+      "provider": "Notion",
+      "claim": "Plus plan price (yearly billing shown)",
+      "value": "$10 per seat / month",
+      "quote": "Plus $10 per seat / month",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-business-price",
+      "provider": "Notion",
+      "claim": "Business plan price (yearly billing shown)",
+      "value": "$20 per seat / month",
+      "quote": "Business Recommended $20 per seat / month",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-enterprise-price",
+      "provider": "Notion",
+      "claim": "Enterprise plan price",
+      "value": "Custom pricing",
+      "quote": "Enterprise Custom pricing",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-yearly-toggle",
+      "provider": "Notion",
+      "claim": "Yearly billing discount and default toggle",
+      "value": "Pay yearly selected by default; save up to 20% with yearly",
+      "quote": "Pay monthly Pay yearly Save up to 20% with yearly",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-per-member",
+      "provider": "Notion",
+      "claim": "Paid plan billing per member",
+      "value": "Charged a fee per member",
+      "quote": "If you upgrade your workspace to one of the paid plans, you will be charged a fee per member.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-guests-free",
+      "provider": "Notion",
+      "claim": "Guest pricing and access",
+      "value": "Guests are free but can only access individual pages they are invited to",
+      "quote": "Guests are free of charge – but they can only access individual pages they are invited to.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-free-bullets",
+      "provider": "Notion",
+      "claim": "Free plan features",
+      "value": "Limited storage; trial of Notion AI; basic forms; basic sites; Notion Calendar; databases including subtasks, dependencies and custom properties",
+      "quote": "Limited storage Trial AI capabilities like generating docs, or autofilling databases Trial of Notion AI Capture, organize, and act on responses right inside Notion. Basic forms Publish a Notion page to the web Basic sites Connect multiple Calendars to manage work and time together. Notion Calendar Organize hundreds or thousands of items in one place, like projects or tasks Databases including subtasks, dependencies, custom properties and more",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-plus-bullets",
+      "provider": "Notion",
+      "claim": "Plus plan features added over Free",
+      "value": "Trial of Notion AI; custom forms; custom sites; charts; collaborative blocks; file uploads",
+      "quote": "Everything in Free, and: Trial AI capabilities like generating docs, or autofilling databases Trial of Notion AI Remove Notion branding from public forms Custom forms Customize your top header, choose a light or dark theme, add a custom favicon, and integrate with Google Analytics. Custom sites Visualize data from databases in different ways (e.g. donut, bar, and line charts). Charts Blocks are pieces of content you add to a page (e.g. to-do checkboxes, paragraphs, bullet points, etc.). Collaborative blocks A per file size limit may apply to any file that you upload to a Notion page or database. File uploads",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-business-bullets",
+      "provider": "Notion",
+      "claim": "Business plan features added over Plus",
+      "value": "Notion Agent; Custom Agents; Notion Notetaker; Enterprise Search Beta; SAML SSO; granular database permissions; verify any page; private teamspaces; domain verification; Workers Beta; 1,500 Standard credits / month; 500 Select credits / month",
+      "quote": "Everything in Plus, and: Does work for you. Completes complex, multi-step tasks using context from Notion, your connected apps, and the web. Notion Agent AI agents handle repetitive tasks autonomously, so your team doesn’t have to. Custom Agents Automate your meeting notes and follow-ups, no bot needed Notion Notetaker Search across connected apps like Slack, Github & more Enterprise Search Beta Manage employee access at scale with secure single sign-on. SAML SSO Collaborate in Notion databases without giving access to the entire database. Limit access to rows where the collaborator is assigned. Granular database permissions Add a verified badge to pages that are up to date. Appears in search results and AI citations. Verify any page Create teamspaces that can’t be seen or discovered by anyone except those you add. Great for sensitive information like company planning or performance reviews. Private teamspaces Verify ownership of an email domain to access advanced security features including single-sign on. Domain verification Extend Notion with custom code to build agent tools, sync external data, and trigger Notion workflows from anywhere Workers Beta Per seat. Used for work where Notion picks the model, like Notion Agent on Auto. 1,500 Standard credits / month Per seat. Used for work where you pick the model, plus Custom Agents you own. 500 Select credits / month",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-views",
+      "provider": "Notion",
+      "claim": "Database view layouts",
+      "value": "Table, Board, Timeline, Calendar, List, Gallery and Chart views",
+      "quote": "Table: Tables allow you to see your database pages as rows, with every property represented by a column. Board: This view groups your items by property. Timeline: Use your database to plot project milestones on a timeline so you can see when they're happening and how long they'll take to complete. Calendar: Calendar view displays your items based on their Date property. List: Lists are a very clean, minimal layout of your database items. Gallery: This view is useful for highlighting images. Chart: This view visualizes your database items in a bar, line, or donut chart so you can easily analyze and report on the data.",
+      "source_url": "https://www.notion.com/help/views-filters-and-sorts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-timeline",
+      "provider": "Notion",
+      "claim": "Timeline view behaviour",
+      "value": "Plots project milestones on a timeline to show when they happen and how long they take",
+      "quote": "Timeline: Use your database to plot project milestones on a timeline so you can see when they’re happening and how long they’ll take to complete.",
+      "source_url": "https://www.notion.com/help/views-filters-and-sorts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-row-page",
+      "provider": "Notion",
+      "claim": "Database table rows are pages and can open as full pages",
+      "value": "Table views show database pages as rows with properties as columns; pages can open as full pages",
+      "quote": "Table: Tables allow you to see your database pages as rows, with every property represented by a column.",
+      "source_url": "https://www.notion.com/help/views-filters-and-sorts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-automations-paid",
+      "provider": "Notion",
+      "claim": "Database automation plan availability",
+      "value": "Available on paid plans across all platforms",
+      "quote": "Database automations are available on paid plans across all platforms.",
+      "source_url": "https://www.notion.com/help/database-automations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-automations-free",
+      "provider": "Notion",
+      "claim": "Free plan database automation limit",
+      "value": "Free plan users cannot create database automations",
+      "quote": "Free Plan users can't create database automations, including ones that send Slack notifications.",
+      "source_url": "https://www.notion.com/help/database-automations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-buttons",
+      "provider": "Notion",
+      "claim": "Database buttons plan availability",
+      "value": "Available on all plans, some actions paid only",
+      "quote": "Database buttons are available on all plans, but certain database button actions are only available on paid plans.",
+      "source_url": "https://www.notion.com/help/database-buttons",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-integrations",
+      "provider": "Notion",
+      "claim": "Integrations directory listings",
+      "value": "Public integrations directory including Dropbox, Lucidchart, Pipedream, ChartBase and Fillout among the listings checked",
+      "quote": "Notion Connections & Integrations ... Dropbox ... Pipedream ... ChartBase ... Lucidchart ... Fillout",
+      "source_url": "https://www.notion.com/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-api",
+      "provider": "Notion",
+      "claim": "Public Notion API documentation",
+      "value": "Notion API quickstart, guides and API reference at developers.notion.com",
+      "quote": "Notion API Quickstart ... Developer portal ... Guides ... API Reference ... CLI Reference ... Workers ... Custom blocks ... Admin API",
+      "source_url": "https://developers.notion.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-personal-price",
+      "provider": "Asana",
+      "claim": "Personal plan price and audience",
+      "value": "$0, free forever, for one or two people",
+      "quote": "Personal For one or two people managing personal projects. $0 Free forever",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-personal-features",
+      "provider": "Asana",
+      "claim": "Personal plan features",
+      "value": "2 users; unlimited tasks and projects; list, board and calendar views; unlimited storage with 100MB max per file; status updates; time tracking with integrations; 100+ free integrations",
+      "quote": "Manage tasks and personal to-dos: 2 users Unlimited tasks and projects List, board, and calendar views Unlimited storage, 100MB max per file Status updates Time tracking with integrations 100+ free integrations",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-starter-price",
+      "provider": "Asana",
+      "claim": "Starter plan price",
+      "value": "$10.99 per user per month billed annually; $13.49 billed monthly",
+      "quote": "Starter For small teams and professionals that need to track their projects progress and hit deadlines. $10.99 Per user, per month billed annually. $13.49 billed monthly",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-starter-features",
+      "provider": "Asana",
+      "claim": "Starter plan features",
+      "value": "No user seat limits; Timeline and Gantt views; reporting dashboards; unlimited automations; forms; custom templates; custom fields; unlimited free guests; AI Teammates and Asana Dash; AI Studio",
+      "quote": "Asana AI included: AI Teammates and Asana Dash AI Studio Everything in Personal, plus: No user seat limits Timeline and Gantt views Reporting dashboards Unlimited automations Forms Custom templates Custom fields Unlimited free guests",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-advanced-price",
+      "provider": "Asana",
+      "claim": "Advanced plan price",
+      "value": "$24.99 per user per month billed annually; $30.49 billed monthly",
+      "quote": "Advanced For growing teams that turn goals into actionable projects, plan team capacity, and keep decisions moving. $24.99 Per user, per month billed annually. $30.49 billed monthly",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-advanced-features",
+      "provider": "Asana",
+      "claim": "Advanced plan features",
+      "value": "Unlimited portfolios; goals; resource management; approvals and proofing; tables; forms branching and customization; time tracking; scaled security; Salesforce, Tableau and Power BI support",
+      "quote": "Asana AI included: AI Meetings AI Teammates and Asana Dash AI Studio Everything in Starter, plus: Unlimited portfolios Goals Resource management Approvals and proofing Tables Forms branching & customization Time tracking Scaled security Connect Salesforce, Tableau, PowerBI Support",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-enterprise-price",
+      "provider": "Asana",
+      "claim": "Enterprise plan price",
+      "value": "Contact sales for custom pricing",
+      "quote": "Enterprise For organizations that scale work across departments with security built in. Contact sales for pricing",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-yearly-discount",
+      "provider": "Asana",
+      "claim": "Billing toggle and yearly discount",
+      "value": "Monthly or yearly billing; save up to 18% on yearly",
+      "quote": "Power every team with AI Monthly Yearly Save up to 18%",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-views-faq",
+      "provider": "Asana",
+      "claim": "Project view availability by plan",
+      "value": "List, board and calendar views on all plans; Timeline (Gantt) views require Starter, Advanced or Enterprise",
+      "quote": "The Asana plans that include project views are all plans for list, board, and calendar views. Timeline (Gantt) views require Starter, Advanced, or Enterprise plans.",
+      "source_url": "https://asana.com/features/project-management/project-views",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-integrations",
+      "provider": "Asana",
+      "claim": "Free integrations count and examples",
+      "value": "100+ free integrations including Microsoft 365, Google Workspace and Slack",
+      "quote": "100+ free integrations, including Microsoft 365, Google Workspace, Slack, and other everyday apps",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-ai-requests",
+      "provider": "Asana",
+      "claim": "Pre-paid AI request price",
+      "value": "$0.50 per request",
+      "quote": "Pre-paid AI requests are $0.50 per request",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-ai-packs",
+      "provider": "Asana",
+      "claim": "AI usage packs plan availability",
+      "value": "Available on Starter, Advanced, Enterprise and Enterprise+ plans",
+      "quote": "Available on Starter, Advanced, Enterprise, and Enterprise+ plans",
+      "source_url": "https://asana.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-apps",
+      "provider": "Asana",
+      "claim": "App integrations directory",
+      "value": "Asana app integrations directory",
+      "quote": "Connect with the app integrations your team uses every day",
+      "source_url": "https://asana.com/apps",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "asana-rules",
+      "provider": "Asana",
+      "claim": "Rules, bundles and workflow features",
+      "value": "Rules automate routine tasks; bundles create, apply and update processes across projects",
+      "quote": "Rules Automate routine tasks to get more done, faster. Bundles Easily create, apply, and update processes across projects in one place.",
+      "source_url": "https://asana.com/features",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

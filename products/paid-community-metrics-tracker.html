@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paid Community Metrics Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Track every member, monthly activity, retention and churn, content calendar and moderation case in one live Excel workbook — with risk flags, MRR and retention snapshots, a roster reconciliation check and 3 fictional sample rows per log to show how every formula works.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/paid-community-metrics-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Paid Community Metrics Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Track every member, monthly activity, retention and churn, content calendar and moderation case in one live Excel workbook — with risk flags, MRR and retention snapshots, a roster reconciliation check and 3 fictional sample rows per log to show how every formula works.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/paid-community-metrics-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/paid-community-metrics-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paid Community Metrics Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Track every member, monthly activity, retention and churn, content calendar and moderation case in one live Excel workbook — with risk flags, MRR and retention snapshots, a roster reconciliation check and 3 fictional sample rows per log to show how every formula works.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Paid Community Metrics Tracker","description":"Track every member, monthly activity, retention and churn, content calendar and moderation case in one live Excel workbook — with risk flags, MRR and retention snapshots, a roster reconciliation check and 3 fictional sample rows per log to show how every formula works.","image":"https://xuan371m.github.io/fieldnote-store/covers/paid-community-metrics-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/paid-community-metrics-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/paid-community-metrics-tracker.html","price":"14.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts."}},{"@type":"Question","name":"What is the difference between Active MRR on the snapshot and Ending MRR on the log?","acceptedAnswer":{"@type":"Answer","text":"Active MRR sums only members with status Active on the Member log. Ending MRR on the monthly retention log counts every member still on the books for that month (Active plus Paused), so December ending MRR equals Active MRR plus Paused MRR when the starting figures are carried forward correctly. The reconciliation cell flags any mismatch."}},{"@type":"Question","name":"Why does the sample show 3 members while the activity log shows 1–2 active members per month?","acceptedAnswer":{"@type":"Answer","text":"The activity log is a manual monthly count from your platform export, while the Member log is a snapshot at the as-of date. In the fictional sample, one member cancels in October and a new member joins in November, so the active count moves from 1 to 2 while the snapshot at 31 December shows 2 active members."}},{"@type":"Question","name":"How is the risk flag decided?","acceptedAnswer":{"@type":"Answer","text":"Cancelled members are marked Churned. Active or Paused members are marked At risk when they have 30 or more days since their last active date or an engagement score of 2 or less. Everyone else is OK. Change the as-of date in Member log B3 to re-snapshot."}},{"@type":"Question","name":"What counts as gross churn and net revenue retention?","acceptedAnswer":{"@type":"Answer","text":"Gross revenue churn is churned MRR divided by starting MRR for the month. Net revenue retention here is a simple ending MRR divided by starting MRR ratio — it is not a cohort expansion measure. Logo churn is churned members divided by starting members."}},{"@type":"Question","name":"Is the sample data real?","acceptedAnswer":{"@type":"Answer","text":"No. Every sample row is fictional and labelled Sample. The numbers are there to show how the formulas work and are not benchmarks, income claims or advice."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Paid Community Metrics Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Paid Community Metrics Tracker</h1>
+        <p class="lede">Track every member, monthly activity, retention and churn, content calendar and moderation case in one live Excel workbook — with risk flags, MRR and retention snapshots, a roster reconciliation check and 3 fictional sample rows per log to show how every formula works.</p>
+        <ul class="checks">
+          <li>6 connected sheets: Instructions, Member log, Activity metrics, Retention tracker, Content calendar, Moderation log</li>
+          <li>Live roster snapshot: active members, active MRR, paused MRR, at-risk members and MRR, ARR run-rate, ARPA, average engagement and tenure, retention rate and logo churn</li>
+          <li>Automatic risk flags for Active or Paused members with 30+ days since last activity or an engagement score of 2 or less</li>
+          <li>12-month retention and churn log with ending members, ending MRR, gross revenue churn, net revenue retention, logo churn and net member growth</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$14<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="paid-community-metrics-tracker" disabled data-checkout-url="https://buy.stripe.com/3cI9AUcnD3N3112ao83ZL20">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/paid-community-metrics-tracker.png" alt="Paid Community Metrics Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Paid community managers, membership site owners, cohort course creators, Patreon and Substack community operators, Discord and Slack community leads, mastermind and networking group hosts, gyms and studios with member communities, and creators who bill members monthly and want a clear view of engagement, retention, churn, content and moderation without connecting another analytics tool.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>what the workbook does, a five-step quick start, a sheet guide, colour legend, formula notes, assumptions and limits, and 3 worked test cases with inputs and expected outputs.</p>
+        </div>
+        <div class="card">
+          <h3>Member log</h3>
+          <p>one row per member across 50 ready rows: Member ID, display name, join date, plan (Monthly, Annual, Founding, Scholarship), status (Active, Paused, Cancelled), monthly value, last active date and engagement score (1–5). Live formulas calculate tenure in months, days since active, risk flag (Churned when cancelled; At risk when Active or Paused with 30+ days since last active or a score of 2 or less; otherwise OK) and annual value. Includes a roster summary by status and a risk summary by flag, each with member counts, MRR and share.</p>
+        </div>
+        <div class="card">
+          <h3>Activity metrics</h3>
+          <p>one row per month (12 months ready): posts published, comments, active members, new members and event attendees. Live formulas calculate total contributions, contributions per active member, active share of the roster and event attendance. The summary block totals posts, comments, contributions, new members and attendees, averages active members, contributions per active member, active share and attendance, finds the best month by contributions, and shows the latest month&#39;s change versus the prior month.</p>
+        </div>
+        <div class="card">
+          <h3>Retention tracker</h3>
+          <p>a live roster snapshot from Member log (15 metrics including active MRR, paused MRR, at-risk members and MRR, ARR run-rate, ARPA, average active engagement and tenure, retention rate and logo churn), a target monthly gross churn input, a 12-month retention and churn log with starting, new and churned members and MRR, ending members and MRR, gross revenue churn, net revenue retention, logo churn and net member growth, plus a summary with totals, average churn vs target, highest churn month, best MRR month and a roster reconciliation check.</p>
+        </div>
+        <div class="card">
+          <h3>Content calendar</h3>
+          <p>25 ready rows for posts, discussion prompts, live events, newsletters, polls and resources, with date, auto week number, title, format, pillar, owner, status, channel, reach, engagement, clicks, auto engagement rate and a published flag. The summary block counts items by status, totals reach, engagement and clicks, averages the engagement rate, finds the next scheduled date and the top format by engagement.</p>
+        </div>
+        <div class="card">
+          <h3>Moderation log</h3>
+          <p>25 ready rows for moderation cases with log ID, date, member ID (dropdown from the Member log), automatic member name lookup, category, severity, action, status, resolved date, days to resolve, open age in days (against the single as-of date) and notes. The summary block counts open, resolved and escalated cases, resolved share, average days to resolve, total open age, warnings issued, content removed, high-severity cases and unknown member IDs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Paid communities leak quietly. A member stops showing up, a renewal slips past, a content week goes unplanned, a moderation issue sits open — and the first sign is a lower MRR number a month later. The Paid Community Metrics Tracker puts the whole community on six connected sheets so you can see who is active, who is drifting away, whether revenue is holding, what you are publishing and how moderation is being handled.</p>
+<p>Start on the <strong>Member log</strong> and enter one row per member: plan, status, monthly value, last active date and a 1–5 engagement score. The workbook calculates tenure, days since active, a risk flag and annual value for every row, and the snapshot on <strong>Retention tracker</strong> rolls the roster into active members, active MRR, paused MRR, at-risk MRR, ARR run-rate, ARPA, average engagement and tenure, retention rate and logo churn. Below that, a 12-month retention and churn log tracks members and MRR month by month — new, churned, ending members, ending MRR, gross revenue churn, net revenue retention, logo churn and net member growth — with a summary that compares average gross churn against a target you set and checks December&#39;s ending figures against the live roster.</p>
+<h3>How it works</h3>
+<ul><li>Yellow cells are inputs; white and grey cells are live formulas — no macros, add-ins, external links or accounts.</li><li>The as-of date is a single input cell on the Member log (cell B3, default 2026-12-31). It drives tenure, days since active, risk flags, open moderation age and the roster reconciliation, so the workbook never changes silently when you open it on a different day.</li><li>Sample data is fictional and labelled Sample throughout: 3 sample members, 3 sample activity months (Oct–Dec 2026), 3 sample retention months (Oct–Dec 2026), 3 sample content items and 3 sample moderation cases. Replace them with your own records.</li><li>The sample figures reconcile: the retention log&#39;s December ending members (2) and ending MRR ($53.00) match the live roster snapshot (2 active members, $53.00 active MRR), and the reconciliation cell reports &quot;Matches roster&quot;.</li><li>558 live formulas and dropdown, date, whole-number and decimal validation across every input row.</li><li>Dropdown validation on plan, status, format, pillar, owner, content status, channel, member ID, category, severity, action and moderation status; whole-number validation on engagement scores and activity counts; decimal validation on money and churn target inputs.</li><li>Member log formulas read rows 6–55, and every summary reads its sheet&#39;s data rows; insert rows above the last data row to extend ranges automatically.</li></ul>
+<h3>Good for</h3>
+<p>Paid community managers, membership site owners, cohort course creators, Patreon and Substack community operators, Discord and Slack community leads, mastermind and networking group hosts, gyms and studios with member communities, and creators who bill members monthly and want a clear view of engagement, retention, churn, content and moderation without connecting another analytics tool.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping template and general information, not accounting, tax or financial advice. The sample numbers are fictional illustrations, not benchmarks or income claims. Confirm your reporting definitions and business decisions with a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts.</p>
+        </div>
+        <div class="qa">
+          <h3>What is the difference between Active MRR on the snapshot and Ending MRR on the log?</h3>
+          <p>Active MRR sums only members with status Active on the Member log. Ending MRR on the monthly retention log counts every member still on the books for that month (Active plus Paused), so December ending MRR equals Active MRR plus Paused MRR when the starting figures are carried forward correctly. The reconciliation cell flags any mismatch.</p>
+        </div>
+        <div class="qa">
+          <h3>Why does the sample show 3 members while the activity log shows 1–2 active members per month?</h3>
+          <p>The activity log is a manual monthly count from your platform export, while the Member log is a snapshot at the as-of date. In the fictional sample, one member cancels in October and a new member joins in November, so the active count moves from 1 to 2 while the snapshot at 31 December shows 2 active members.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the risk flag decided?</h3>
+          <p>Cancelled members are marked Churned. Active or Paused members are marked At risk when they have 30 or more days since their last active date or an engagement score of 2 or less. Everyone else is OK. Change the as-of date in Member log B3 to re-snapshot.</p>
+        </div>
+        <div class="qa">
+          <h3>What counts as gross churn and net revenue retention?</h3>
+          <p>Gross revenue churn is churned MRR divided by starting MRR for the month. Net revenue retention here is a simple ending MRR divided by starting MRR ratio — it is not a cohort expansion measure. Logo churn is churned members divided by starting members.</p>
+        </div>
+        <div class="qa">
+          <h3>Is the sample data real?</h3>
+          <p>No. Every sample row is fictional and labelled Sample. The numbers are there to show how the formulas work and are not benchmarks, income claims or advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

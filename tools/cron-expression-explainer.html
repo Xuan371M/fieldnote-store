@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cron Expression Explainer — Plain-English 5-Field Cron &amp; Next Run Times | Fieldnote</title>
+<meta name="description" content="Free offline cron expression explainer: paste a 5-field cron schedule to see each field in plain English and the next 5 run times. No sign-up, runs in your browser.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/cron-expression-explainer.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Cron Expression Explainer — Plain-English 5-Field Cron &amp; Next Run Times | Fieldnote">
+<meta property="og:description" content="Paste a 5-field cron schedule to see each field in plain English and the next 5 run times. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/cron-expression-explainer.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cron Expression Explainer | Fieldnote">
+<meta name="twitter:description" content="Paste a 5-field cron schedule to see each field in plain English and the next 5 run times.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px;overflow-wrap:anywhere}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label,.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="text"],input[type="datetime-local"]{width:100%;min-width:0;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:12px;padding:11px 13px;line-height:1.4}
+#cron-input{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:17px;letter-spacing:.3px}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.preset{font:inherit;font-size:12.5px;font-weight:600;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer;line-height:1.3;text-align:left}
+.preset:hover{border-color:var(--teal);color:var(--teal-dark)}
+.preset code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;color:var(--muted);margin-left:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:22px;font-weight:600;line-height:1.25;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.note code,.card code,.inline-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:5px;padding:1px 5px;color:var(--ink);overflow-wrap:anywhere}
+.note.error code{background:#FADCDC}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data caption{text-align:left;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:700;padding:0 0 6px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.badge.ok{background:#D1FAE5;color:#065F46}
+.badge.bad{background:#FEE2E2;color:#991B1B}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.status-line{font-size:13px;color:var(--teal-dark);font-weight:600;min-height:1.4em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  h1{font-size:29px}
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:20px;overflow-wrap:anywhere}
+  .btn{padding:11px 16px;font-size:14px}
+  .panel{padding:18px 14px}
+  .preset{font-size:12px;padding:7px 10px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.crumbs,.tool-inputs,.explain,.cta,.site-footer,.skip-link,.status-line,.no-print{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .tool-grid{display:block}
+  .panel{border:none;padding:0}
+  .note{break-inside:avoid}
+  .table-scroll{overflow:visible}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Cron Expression Explainer</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · 5-field cron explainer · No sign-up</div>
+      <h1>Cron Expression Explainer</h1>
+      <p class="lede">Paste a 5-field cron schedule to see each field explained in plain English and the next 5 run times — with clear validation errors when something is out of range.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline from a saved file. Nothing is uploaded, stored or shared.</p>
+    </section>
+
+    <section aria-label="Cron expression explainer">
+      <div class="tool-grid">
+        <div class="panel tool-inputs">
+          <h2>Schedule input</h2>
+          <p class="panel-sub">Enter five space-separated fields: minute, hour, day of month, month, day of week. Results update as you type.</p>
+
+          <div class="field">
+            <label for="cron-input">Cron expression (5 fields)</label>
+            <input type="text" id="cron-input" value="*/15 * * * *" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="cron-hint cron-error" placeholder="*/15 * * * *">
+            <span class="hint" id="cron-hint">Order: minute (0–59) · hour (0–23) · day of month (1–31) · month (1–12 or JAN–DEC) · day of week (0–6 or SUN–SAT; 7 also means Sunday).</span>
+          </div>
+
+          <div class="field">
+            <label for="from-input">Show next runs starting from</label>
+            <input type="datetime-local" id="from-input" step="60" aria-describedby="from-hint">
+            <span class="hint" id="from-hint">The list starts at the next whole minute after this time. Uses your device's local time zone.</span>
+          </div>
+
+          <div class="form-subhead">Common presets</div>
+          <div class="presets" id="presets">
+            <button type="button" class="preset" data-expr="* * * * *">Every minute<code>* * * * *</code></button>
+            <button type="button" class="preset" data-expr="*/15 * * * *">Every 15 minutes<code>*/15 * * * *</code></button>
+            <button type="button" class="preset" data-expr="0 * * * *">Hourly at :00<code>0 * * * *</code></button>
+            <button type="button" class="preset" data-expr="30 2 * * *">Daily at 02:30<code>30 2 * * *</code></button>
+            <button type="button" class="preset" data-expr="0 9 * * 1-5">Weekdays at 09:00<code>0 9 * * 1-5</code></button>
+            <button type="button" class="preset" data-expr="0 8 * * 1">Mondays at 08:00<code>0 8 * * 1</code></button>
+            <button type="button" class="preset" data-expr="0 0 1 * *">1st of the month<code>0 0 1 * *</code></button>
+            <button type="button" class="preset" data-expr="0 0 1 1,4,7,10 *">Quarterly at midnight<code>0 0 1 1,4,7,10 *</code></button>
+            <button type="button" class="preset" data-expr="0 0 1 1 *">Yearly, Jan 1<code>0 0 1 1 *</code></button>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calculate-btn">Explain schedule</button>
+            <button type="button" class="btn ghost small" id="reset-btn">Reset</button>
+          </div>
+          <div class="status-line" id="status-line" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Result</h2>
+          <p class="panel-sub" id="results-sub">The plain-English breakdown and next run times appear here.</p>
+
+          <div class="note error" id="error-note" role="alert" hidden></div>
+          <div class="note warn" id="warning-note" hidden></div>
+          <div class="note" id="summary-note" hidden><strong>In plain English:</strong> <span id="summary-text"></span></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Status</div>
+              <div class="v" id="out-status">Waiting for input</div>
+              <div class="s" id="out-status-sub">A valid 5-field schedule shows its meaning and next runs</div>
+            </div>
+            <div class="stat">
+              <div class="k">Next run</div>
+              <div class="v" id="out-next">–</div>
+              <div class="s" id="out-next-sub">Local time</div>
+            </div>
+            <div class="stat">
+              <div class="k">Runs listed</div>
+              <div class="v" id="out-count">–</div>
+              <div class="s">Next 5 matching times, strictly after the start time</div>
+            </div>
+            <div class="stat">
+              <div class="k">Start from</div>
+              <div class="v" id="out-from">–</div>
+              <div class="s" id="out-from-sub">Local time zone</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" aria-describedby="runs-caption">
+              <caption id="runs-caption">Next 5 run times</caption>
+              <thead>
+                <tr><th scope="col" class="num">#</th><th scope="col">Date</th><th scope="col">Day</th><th scope="col">Time</th></tr>
+              </thead>
+              <tbody id="runs-body">
+                <tr><td class="num">–</td><td colspan="3">Enter a valid cron expression to see run times.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" aria-describedby="fields-caption">
+              <caption id="fields-caption">Field-by-field explanation</caption>
+              <thead>
+                <tr><th scope="col">Field</th><th scope="col">Value</th><th scope="col">What it means</th><th scope="col">Status</th></tr>
+              </thead>
+              <tbody id="fields-body">
+                <tr><td>Minute</td><td><code>–</code></td><td>–</td><td><span class="badge">–</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row no-print">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explain" aria-label="How cron expressions work">
+      <div class="sec-head">
+        <h2>How the 5-field cron format works</h2>
+        <span>Syntax, assumptions and two worked examples</span>
+      </div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Fields and order</h3>
+          <p>A standard cron expression has five space-separated fields, read left to right:</p>
+          <ol>
+            <li><strong>Minute</strong> — 0 to 59</li>
+            <li><strong>Hour</strong> — 0 to 23 (24-hour clock)</li>
+            <li><strong>Day of month</strong> — 1 to 31</li>
+            <li><strong>Month</strong> — 1 to 12, or JAN through DEC</li>
+            <li><strong>Day of week</strong> — 0 to 6, or SUN through SAT (0 and 7 both mean Sunday)</li>
+          </ol>
+          <p>Seconds, years, time-zone fields, macros such as <code>@daily</code>, and special characters such as <code>L</code>, <code>W</code> or <code>#</code> are not part of this 5-field format and are rejected with an error.</p>
+        </div>
+        <div class="card">
+          <h3>Syntax cheatsheet</h3>
+          <ul>
+            <li><code>*</code> — every value in the field's range</li>
+            <li><code>15</code> — one exact value</li>
+            <li><code>1,15,30</code> — a list of values</li>
+            <li><code>9-17</code> — an inclusive range from 9 through 17</li>
+            <li><code>*/15</code> — every 15th value starting at the minimum (0, 15, 30, 45)</li>
+            <li><code>5-55/10</code> — every 10th value from 5 through 55 (5, 15, 25, 35, 45, 55)</li>
+            <li><code>5/15</code> — from 5 to the end of the range in steps of 15 (5, 20, 35, 50)</li>
+            <li>Names are accepted for months (<code>JAN</code>–<code>DEC</code>) and weekdays (<code>SUN</code>–<code>SAT</code>), case-insensitively.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Day-of-month and day-of-week rule</h3>
+          <p>When both the day-of-month and day-of-week fields are restricted (neither is <code>*</code>), a date matches if <strong>either</strong> condition is true — the standard cron OR rule. For example, <code>0 0 13 * 5</code> runs at 00:00 on the 13th of the month <em>and</em> on every Friday.</p>
+          <p>When one of the two fields is <code>*</code>, only the restricted field decides the day. The result panel notes this rule whenever both fields are restricted.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>Times are calculated in your device's local time zone and shown in 24-hour time.</li>
+            <li>The next-run list begins at the first whole minute strictly after the "starting from" time.</li>
+            <li>Daylight-saving changes follow your browser's clock; a local time that does not exist on a spring-forward day is skipped.</li>
+            <li>The search looks up to 30 years ahead. If no matching date exists (for example 31 February), the schedule is reported as having no run times.</li>
+            <li>This is a standard 5-field (Vixie-style) explainer. Other schedulers may add seconds, years or different day rules — always check the docs for the system that will run your job.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — weekday office hours</h3>
+          <p><code>*/15 9-17 * * 1-5</code></p>
+          <p><strong>Minute:</strong> every 15 minutes at 0, 15, 30 and 45. <strong>Hour:</strong> every hour from 09:00 through 17:59. <strong>Day of month:</strong> every day. <strong>Month:</strong> every month. <strong>Day of week:</strong> Monday through Friday.</p>
+          <p>Starting from Wednesday 2026-01-07 at 08:50, the next five runs are 09:00, 09:15, 09:30, 09:45 and 10:00 that morning.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — monthly first-of-month report</h3>
+          <p><code>30 2 1 * *</code></p>
+          <p><strong>Minute:</strong> at minute 30. <strong>Hour:</strong> at 02:00. <strong>Day of month:</strong> on day 1. <strong>Month:</strong> every month. <strong>Day of week:</strong> every day of the week (ignored because day of month is restricted).</p>
+          <p>Starting from 2026-01-15 at 12:00, the next five runs are 2026-02-01, 2026-03-01, 2026-04-01, 2026-05-01 and 2026-06-01, all at 02:30 local time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-label="Related Fieldnote product">
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote tool</div>
+          <h3>Obsidian Life OS Vault</h3>
+          <p>Keep your recurring routines, weekly reviews and maintenance schedules in one calm plain-text system that opens in core Obsidian with zero plugins.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <a class="btn teal small" href="../products/obsidian-life-os-vault.html">See what's inside</a>
+            <a class="btn ghost small" href="../products/bundle.html">Everything Bundle</a>
+          </div>
+          <p class="buy-note">More free tools: <a href="../tools/unix-timestamp-converter.html">Unix timestamp converter</a> &middot; <a href="../tools/meeting-time-zone-planner.html">Meeting time zone planner</a> &middot; <a href="../index.html">Fieldnote storefront</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+var FIELD_DEFS = [
+  { key: "minute", name: "Minute", min: 0, max: 59, names: null },
+  { key: "hour", name: "Hour", min: 0, max: 23, names: null },
+  { key: "dom", name: "Day of month", min: 1, max: 31, names: null },
+  { key: "month", name: "Month", min: 1, max: 12, names: { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12 } },
+  { key: "dow", name: "Day of week", min: 0, max: 7, names: { SUN: 0, MON: 1, TUE: 2, WED: 3, THU: 4, FRI: 5, SAT: 6 }, normalize: function (v) { return v === 7 ? 0 : v; } }
+];
+var MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+var MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+var DAY_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+var CRON_PRESETS = [
+  { label: "Every minute", expr: "* * * * *" },
+  { label: "Every 15 minutes", expr: "*/15 * * * *" },
+  { label: "Hourly at :00", expr: "0 * * * *" },
+  { label: "Daily at 02:30", expr: "30 2 * * *" },
+  { label: "Weekdays at 09:00", expr: "0 9 * * 1-5" },
+  { label: "Mondays at 08:00", expr: "0 8 * * 1" },
+  { label: "1st of the month", expr: "0 0 1 * *" },
+  { label: "Quarterly at midnight", expr: "0 0 1 1,4,7,10 *" },
+  { label: "Yearly, Jan 1", expr: "0 0 1 1 *" }
+];
+
+function pad2(n) { return (n < 10 ? "0" : "") + n; }
+function stripParens(text) { return String(text).replace(/\s*\([^)]*\)/g, ""); }
+function joinWords(list) {
+  if (list.length === 0) return "";
+  if (list.length === 1) return list[0];
+  if (list.length === 2) return list[0] + " and " + list[1];
+  return list.slice(0, -1).join(", ") + " and " + list[list.length - 1];
+}
+function compressRuns(values) {
+  var runs = [];
+  for (var i = 0; i < values.length; i++) {
+    var v = values[i];
+    if (runs.length && v === runs[runs.length - 1][1] + 1) runs[runs.length - 1][1] = v;
+    else runs.push([v, v]);
+  }
+  return runs.map(function (r) { return r[0] === r[1] ? String(r[0]) : r[0] + "–" + r[1]; }).join(", ");
+}
+function hour12(h) {
+  if (h === 0) return "12 AM";
+  if (h === 12) return "12 PM";
+  return h < 12 ? h + " AM" : (h - 12) + " PM";
+}
+function parseToken(token, def) {
+  var t = String(token).trim();
+  if (!t) return { error: "empty value" };
+  var upper = t.toUpperCase();
+  if (def.names && Object.prototype.hasOwnProperty.call(def.names, upper)) return { value: def.names[upper] };
+  if (!/^\d+$/.test(t)) {
+    var nameHint = def.names ? " or a name such as " + Object.keys(def.names).slice(0, 3).join("/") : "";
+    return { error: "'" + t + "' is not a number" + nameHint + " (allowed range " + def.min + "–" + def.max + ")" };
+  }
+  var n = parseInt(t, 10);
+  if (n < def.min || n > def.max) return { error: n + " is outside the allowed range " + def.min + "–" + def.max };
+  return { value: n };
+}
+function parseCronField(raw, def) {
+  var errors = [];
+  var set = new Set();
+  if (raw === "") { errors.push("this field is empty"); return { valid: false, values: [], errors: errors }; }
+  var parts = raw.split(",");
+  for (var p = 0; p < parts.length; p++) {
+    var part = parts[p];
+    if (part === "") { errors.push("empty list item — check for a stray comma"); continue; }
+    if (/^-\d+\/?/.test(part)) { errors.push("'" + part + "' is not a number (negative values are not allowed; allowed range " + def.min + "–" + def.max + ")"); continue; }
+    var slash = part.split("/");
+    if (slash.length > 2) { errors.push("'" + part + "' has more than one '/'"); continue; }
+    var base = slash[0];
+    var step = 1;
+    var hasStep = slash.length === 2;
+    if (hasStep) {
+      if (!/^\d+$/.test(slash[1]) || parseInt(slash[1], 10) < 1) { errors.push("step '" + slash[1] + "' must be a whole number of 1 or more"); continue; }
+      step = parseInt(slash[1], 10);
+    }
+    if (base === "") { errors.push("missing value before '/' in '" + part + "'"); continue; }
+    var start, end;
+    if (base === "*") {
+      start = def.min;
+      end = def.key === "dow" ? 6 : def.max;
+    } else if (base.indexOf("-") !== -1) {
+      var rangeParts = base.split("-");
+      if (rangeParts.length !== 2) { errors.push("'" + base + "' is not a valid range"); continue; }
+      var a = parseToken(rangeParts[0], def);
+      var b = parseToken(rangeParts[1], def);
+      if (a.error || b.error) { errors.push(a.error || b.error); continue; }
+      if (a.value > b.value) { errors.push("range " + rangeParts[0] + "-" + rangeParts[1] + " is reversed (start is greater than end)"); continue; }
+      start = a.value;
+      end = b.value;
+    } else {
+      var single = parseToken(base, def);
+      if (single.error) { errors.push(single.error); continue; }
+      if (!hasStep) {
+        set.add(def.normalize ? def.normalize(single.value) : single.value);
+        continue;
+      }
+      start = single.value;
+      end = def.key === "dow" ? 6 : def.max;
+    }
+    for (var v = start; v <= end; v += step) {
+      set.add(def.normalize ? def.normalize(v) : v);
+    }
+  }
+  var values = Array.from(set).sort(function (a, b) { return a - b; });
+  if (!errors.length && values.length === 0) errors.push("no values matched this field");
+  return { valid: errors.length === 0, values: values, errors: errors };
+}
+function describeMinute(raw, values) {
+  if (raw === "*") return "Every minute";
+  if (/^\*\/\d+$/.test(raw)) {
+    var step = parseInt(raw.slice(2), 10);
+    var tail = values.length <= 12 ? " (at minutes " + values.join(", ") + ")" : "";
+    return "Every " + step + " minutes" + tail;
+  }
+  if (values.length === 1) return "At minute " + values[0] + (values[0] === 0 ? " (the start of the hour)" : "");
+  if (values.length <= 12) return "At minutes " + joinWords(values.map(String));
+  return "At minutes " + compressRuns(values);
+}
+function describeHour(raw, values) {
+  if (raw === "*") return "Every hour";
+  if (/^\*\/\d+$/.test(raw)) {
+    var step = parseInt(raw.slice(2), 10);
+    var tail = values.length <= 12 ? " (at " + values.map(function (h) { return pad2(h) + ":00"; }).join(", ") + ")" : "";
+    return "Every " + step + " hours" + tail;
+  }
+  if (values.length === 1) return "At " + pad2(values[0]) + ":00 (" + hour12(values[0]) + ")";
+  if (values.length <= 12) return "At " + joinWords(values.map(function (h) { return pad2(h) + ":00"; }));
+  return "At hours " + compressRuns(values);
+}
+function describeDom(raw, values) {
+  if (raw === "*") return "Every day of the month";
+  if (/^\*\/\d+$/.test(raw)) {
+    var step = parseInt(raw.slice(2), 10);
+    var tail = values.length <= 12 ? " (days " + values.join(", ") + ")" : "";
+    return "Every " + step + " days of the month" + tail;
+  }
+  if (values.length === 1) return "On day " + values[0] + " of the month";
+  if (raw.indexOf("-") !== -1 && raw.indexOf(",") === -1 && raw.indexOf("/") === -1 && values[values.length - 1] - values[0] === values.length - 1) return "On days " + values[0] + " through " + values[values.length - 1] + " of the month";
+  if (values.length <= 12) return "On days " + joinWords(values.map(String)) + " of the month";
+  return "On days " + compressRuns(values) + " of the month";
+}
+function describeMonth(raw, values) {
+  if (raw === "*") return "Every month";
+  var names = values.map(function (m) { return MONTH_NAMES[m - 1]; });
+  if (/^\*\/\d+$/.test(raw)) {
+    var step = parseInt(raw.slice(2), 10);
+    return "Every " + step + " months (" + names.join(", ") + ")";
+  }
+  if (values.length === 1) return "In " + names[0];
+  if (raw.indexOf("-") !== -1 && raw.indexOf(",") === -1 && raw.indexOf("/") === -1 && values[values.length - 1] - values[0] === values.length - 1) return "In " + names[0] + " through " + names[names.length - 1];
+  return "In " + joinWords(names);
+}
+function describeDow(raw, values) {
+  if (raw === "*") return "Every day of the week";
+  var names = values.map(function (d) { return DAY_NAMES[d]; });
+  if (/^\*\/\d+$/.test(raw)) {
+    var step = parseInt(raw.slice(2), 10);
+    return "Every " + step + " days of the week (" + names.join(", ") + ")";
+  }
+  if (values.length === 1) return "On " + names[0] + "s";
+  if (values.length === 5 && values.join(",") === "1,2,3,4,5") return "Monday through Friday (weekdays)";
+  if (raw.indexOf("-") !== -1 && raw.indexOf(",") === -1 && raw.indexOf("/") === -1 && values[values.length - 1] - values[0] === values.length - 1 && values[0] !== 0) return "On " + names[0] + " through " + names[names.length - 1];
+  if (values.length === 2 && values.join(",") === "0,6") return "On Saturdays and Sundays (weekends)";
+  return "On " + joinWords(names.map(function (n) { return n + "s"; }));
+}
+function describeField(key, raw, values) {
+  if (key === "minute") return describeMinute(raw, values);
+  if (key === "hour") return describeHour(raw, values);
+  if (key === "dom") return describeDom(raw, values);
+  if (key === "month") return describeMonth(raw, values);
+  return describeDow(raw, values);
+}
+function parseFromInput(from) {
+  if (from instanceof Date && !isNaN(from.getTime())) return new Date(from.getFullYear(), from.getMonth(), from.getDate(), from.getHours(), from.getMinutes(), from.getSeconds(), 0);
+  if (typeof from === "string") {
+    var m = from.trim().match(/^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})(?::(\d{2}))?$/);
+    if (!m) return null;
+    var d = new Date(parseInt(m[1], 10), parseInt(m[2], 10) - 1, parseInt(m[3], 10), parseInt(m[4], 10), parseInt(m[5], 10), parseInt(m[6] || "0", 10), 0);
+    if (d.getFullYear() !== parseInt(m[1], 10) || d.getMonth() !== parseInt(m[2], 10) - 1 || d.getDate() !== parseInt(m[3], 10) || d.getHours() !== parseInt(m[4], 10) || d.getMinutes() !== parseInt(m[5], 10)) return null;
+    return d;
+  }
+  return new Date();
+}
+function isoLocal(d) {
+  return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()) + "T" + pad2(d.getHours()) + ":" + pad2(d.getMinutes()) + ":00";
+}
+function formatRun(d) {
+  return {
+    iso: isoLocal(d),
+    weekday: DAY_SHORT[d.getDay()],
+    dateLabel: MONTH_SHORT[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear(),
+    timeLabel: pad2(d.getHours()) + ":" + pad2(d.getMinutes()),
+    label: DAY_SHORT[d.getDay()] + ", " + MONTH_SHORT[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear() + " · " + pad2(d.getHours()) + ":" + pad2(d.getMinutes())
+  };
+}
+function calcTool(inputs) {
+  inputs = inputs || {};
+  var expression = typeof inputs.expression === "string" ? inputs.expression.trim() : "";
+  var count = Math.max(1, Math.min(20, parseInt(inputs.count, 10) || 5));
+  var from = parseFromInput(inputs.from === undefined || inputs.from === null || inputs.from === "" ? new Date() : inputs.from);
+  var fields = FIELD_DEFS.map(function (def) {
+    return { key: def.key, name: def.name, raw: "", valid: false, error: "", explanation: "" };
+  });
+  var warnings = [];
+  if (!from) {
+    return {
+      ok: false,
+      expression: expression,
+      error: "Start time could not be read. Use the date and time fields, or pass a value like 2026-01-01T00:00.",
+      summary: "",
+      fields: fields,
+      nextRuns: [],
+      count: 0,
+      warnings: warnings,
+      from: null,
+      fromLabel: ""
+    };
+  }
+  var fromLabel = formatRun(from);
+  var tokens = expression === "" ? [] : expression.split(/\s+/);
+  if (tokens.length !== 5) {
+    var fieldCountError = expression === ""
+      ? "Enter a 5-field cron expression, for example */15 * * * *."
+      : "A cron expression needs exactly 5 fields (minute hour day-of-month month day-of-week); found " + tokens.length + ".";
+    for (var i = 0; i < 5; i++) {
+      fields[i].raw = tokens[i] || "";
+      if (tokens.length === 5) continue;
+      fields[i].error = tokens.length < 5 ? (tokens[i] ? "field could not be parsed until all 5 fields are present" : "missing field") : "extra field beyond the 5-field format";
+    }
+    return {
+      ok: false,
+      expression: expression,
+      error: fieldCountError,
+      summary: "",
+      fields: fields,
+      nextRuns: [],
+      count: 0,
+      warnings: warnings,
+      from: isoLocal(from),
+      fromLabel: fromLabel.label
+    };
+  }
+  var parsed = [];
+  var firstError = "";
+  for (var f = 0; f < 5; f++) {
+    var def = FIELD_DEFS[f];
+    var res = parseCronField(tokens[f], def);
+    parsed.push(res);
+    fields[f].raw = tokens[f];
+    fields[f].valid = res.valid;
+    if (res.valid) {
+      fields[f].explanation = describeField(def.key, tokens[f], res.values);
+    } else {
+      fields[f].error = res.errors.join("; ");
+      fields[f].explanation = "Fix this field to see its meaning.";
+      if (!firstError) firstError = def.name + " field: " + fields[f].error + ".";
+    }
+  }
+  if (firstError) {
+    return {
+      ok: false,
+      expression: expression,
+      error: firstError,
+      summary: "",
+      fields: fields,
+      nextRuns: [],
+      count: 0,
+      warnings: warnings,
+      from: isoLocal(from),
+      fromLabel: fromLabel.label
+    };
+  }
+  var domRestricted = tokens[2] !== "*";
+  var dowRestricted = tokens[4] !== "*";
+  if (domRestricted && dowRestricted) warnings.push("Both day-of-month and day-of-week are restricted, so a date matches when EITHER condition is true (standard cron OR rule).");
+  if (/\b7\b/.test(tokens[4])) warnings.push("Day-of-week 7 is treated as Sunday, the same as 0.");
+  var minuteSet = parsed[0].values, hourSet = parsed[1].values, domSet = parsed[2].values, monthSet = parsed[3].values, dowSet = parsed[4].values;
+  var domHas = new Set(domSet), monthHas = new Set(monthSet), dowHas = new Set(dowSet);
+  var start = new Date(from.getFullYear(), from.getMonth(), from.getDate(), from.getHours(), from.getMinutes() + 1, 0, 0);
+  var baseDay = new Date(start.getFullYear(), start.getMonth(), start.getDate());
+  var runs = [];
+  var maxDays = 366 * 30;
+  for (var offset = 0; offset <= maxDays && runs.length < count; offset++) {
+    var day = new Date(baseDay.getFullYear(), baseDay.getMonth(), baseDay.getDate() + offset);
+    var month = day.getMonth() + 1;
+    if (!monthHas.has(month)) continue;
+    var dom = day.getDate();
+    var dow = day.getDay();
+    var dayOk;
+    if (domRestricted && dowRestricted) dayOk = domHas.has(dom) || dowHas.has(dow);
+    else if (domRestricted) dayOk = domHas.has(dom);
+    else if (dowRestricted) dayOk = dowHas.has(dow);
+    else dayOk = true;
+    if (!dayOk) continue;
+    for (var hi = 0; hi < hourSet.length && runs.length < count; hi++) {
+      for (var mi = 0; mi < minuteSet.length && runs.length < count; mi++) {
+        var dt = new Date(day.getFullYear(), day.getMonth(), day.getDate(), hourSet[hi], minuteSet[mi], 0, 0);
+        if (dt.getMonth() !== day.getMonth() || dt.getDate() !== day.getDate() || dt.getHours() !== hourSet[hi] || dt.getMinutes() !== minuteSet[mi]) continue;
+        if (dt.getTime() < start.getTime()) continue;
+        runs.push(formatRun(dt));
+      }
+    }
+  }
+  if (runs.length === 0) {
+    return {
+      ok: false,
+      expression: expression,
+      error: "No matching run time exists in the next 30 years. Check that the day of month exists in the selected month(s) — for example, 31 February never occurs.",
+      summary: "",
+      fields: fields,
+      nextRuns: [],
+      count: 0,
+      warnings: warnings,
+      from: isoLocal(from),
+      fromLabel: fromLabel.label
+    };
+  }
+  var minuteSingle = parsed[0].values.length === 1;
+  var hourSingle = parsed[1].values.length === 1;
+  var minuteDesc = stripParens(fields[0].explanation);
+  var hourDesc = stripParens(fields[1].explanation);
+  var dateDesc;
+  if (!domRestricted && !dowRestricted) dateDesc = "every day";
+  else if (domRestricted && !dowRestricted) dateDesc = stripParens(fields[2].explanation).replace(/^On /, "on ").replace(/^Every /, "every ");
+  else if (!domRestricted && dowRestricted) dateDesc = stripParens(fields[4].explanation).replace(/^On /, "on ").replace(/^Every /, "every ");
+  else dateDesc = stripParens(fields[2].explanation).replace(/^On /, "on ").replace(/^Every /, "every ") + " OR " + stripParens(fields[4].explanation).replace(/^On /, "on ").replace(/^Every /, "every ") + " (either match counts)";
+  var monthDesc = !tokens[3] || tokens[3] === "*" ? "" : ", " + stripParens(fields[3].explanation).replace(/^In /, "in ").replace(/^Every /, "every ");
+  var summary;
+  if (minuteSingle && hourSingle) {
+    summary = "At " + pad2(parsed[1].values[0]) + ":" + pad2(parsed[0].values[0]) + ", " + dateDesc + monthDesc + ".";
+  } else if (tokens[0] === "*" && tokens[1] === "*") {
+    summary = "Every minute of every hour, " + dateDesc + monthDesc + ".";
+  } else {
+    summary = minuteDesc + ", " + hourDesc.toLowerCase() + ", " + dateDesc + monthDesc + ".";
+  }
+  summary = summary.charAt(0).toUpperCase() + summary.slice(1);
+  var incomplete = runs.length < count;
+  if (incomplete) warnings.push("Only " + runs.length + " matching run time" + (runs.length === 1 ? "" : "s") + " found within the next 30 years.");
+  return {
+    ok: true,
+    expression: expression,
+    error: "",
+    summary: summary,
+    fields: fields,
+    nextRuns: runs,
+    count: runs.length,
+    warnings: warnings,
+    from: isoLocal(from),
+    fromLabel: fromLabel.label
+  };
+}
+window.calcTool = calcTool;
+window.CRON_PRESETS = CRON_PRESETS;
+
+function initTool() {
+  var cronInput = document.getElementById("cron-input");
+  var fromInput = document.getElementById("from-input");
+  var errorNote = document.getElementById("error-note");
+  var warningNote = document.getElementById("warning-note");
+  var summaryNote = document.getElementById("summary-note");
+  var summaryText = document.getElementById("summary-text");
+  var outStatus = document.getElementById("out-status");
+  var outStatusSub = document.getElementById("out-status-sub");
+  var outNext = document.getElementById("out-next");
+  var outNextSub = document.getElementById("out-next-sub");
+  var outCount = document.getElementById("out-count");
+  var outFrom = document.getElementById("out-from");
+  var runsBody = document.getElementById("runs-body");
+  var fieldsBody = document.getElementById("fields-body");
+  var statusLine = document.getElementById("status-line");
+  var calculateBtn = document.getElementById("calculate-btn");
+  var resetBtn = document.getElementById("reset-btn");
+  var copyBtn = document.getElementById("copy-btn");
+  var printBtn = document.getElementById("print-btn");
+  var presetsWrap = document.getElementById("presets");
+  var lastResult = null;
+
+  function localNowValue() {
+    var n = new Date();
+    return n.getFullYear() + "-" + pad2(n.getMonth() + 1) + "-" + pad2(n.getDate()) + "T" + pad2(n.getHours()) + ":" + pad2(n.getMinutes());
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function render() {
+    var result = calcTool({ expression: cronInput.value, from: fromInput.value });
+    lastResult = result;
+    if (!result.ok) cronInput.setAttribute("aria-invalid", "true");
+    else cronInput.removeAttribute("aria-invalid");
+    if (!result.ok) {
+      errorNote.hidden = false;
+      errorNote.innerHTML = "<strong>Check the expression:</strong> " + esc(result.error);
+    } else {
+      errorNote.hidden = true;
+      errorNote.textContent = "";
+    }
+    if (result.warnings && result.warnings.length) {
+      warningNote.hidden = false;
+      warningNote.innerHTML = result.warnings.map(function (w) { return esc(w); }).join("<br>");
+    } else {
+      warningNote.hidden = true;
+      warningNote.textContent = "";
+    }
+    if (result.ok && result.summary) {
+      summaryNote.hidden = false;
+      summaryText.textContent = result.summary;
+    } else {
+      summaryNote.hidden = true;
+      summaryText.textContent = "";
+    }
+    outStatus.textContent = result.ok ? "Valid schedule" : "Fix the expression";
+    outStatusSub.textContent = result.ok ? result.expression : "See the error note above";
+    if (result.ok && result.nextRuns.length) {
+      outNext.textContent = result.nextRuns[0].dateLabel + " · " + result.nextRuns[0].timeLabel;
+      outNextSub.textContent = result.nextRuns[0].weekday + " · local time";
+    } else {
+      outNext.textContent = "–";
+      outNextSub.textContent = "No matching run time";
+    }
+    outCount.textContent = result.ok ? result.count + " of 5" : "–";
+    outFrom.textContent = result.fromLabel || "–";
+    document.getElementById("out-from-sub").textContent = "Local time zone";
+    if (result.ok && result.nextRuns.length) {
+      runsBody.innerHTML = result.nextRuns.map(function (run, idx) {
+        return "<tr><td class=\"num\">" + (idx + 1) + "</td><td>" + esc(run.dateLabel) + "</td><td>" + esc(run.weekday) + "</td><td>" + esc(run.timeLabel) + "</td></tr>";
+      }).join("");
+    } else {
+      runsBody.innerHTML = "<tr><td class=\"num\">–</td><td colspan=\"3\">Enter a valid cron expression to see run times.</td></tr>";
+    }
+    fieldsBody.innerHTML = result.fields.map(function (field) {
+      var badge = field.valid ? "<span class=\"badge ok\">Valid</span>" : "<span class=\"badge bad\">Invalid</span>";
+      var meaning = field.valid ? esc(field.explanation) : esc(field.error || "Missing or invalid value");
+      return "<tr><td><strong>" + esc(field.name) + "</strong></td><td><code>" + (field.raw ? esc(field.raw) : "–") + "</code></td><td>" + meaning + "</td><td>" + badge + "</td></tr>";
+    }).join("");
+    if (statusLine.textContent && result.ok) statusLine.textContent = "";
+    return result;
+  }
+  function plainText(result) {
+    var lines = ["Cron expression: " + (result.expression || "(empty)")];
+    lines.push("Start from: " + (result.fromLabel || "not set"));
+    if (!result.ok) {
+      lines.push("Invalid: " + result.error);
+      return lines.join("\n");
+    }
+    lines.push("In plain English: " + result.summary);
+    lines.push("Fields:");
+    result.fields.forEach(function (f) { lines.push("- " + f.name + " (" + f.raw + "): " + f.explanation); });
+    if (result.warnings.length) result.warnings.forEach(function (w) { lines.push("Note: " + w); });
+    lines.push("Next " + result.nextRuns.length + " run times (local time):");
+    result.nextRuns.forEach(function (r, i) { lines.push((i + 1) + ". " + r.label); });
+    return lines.join("\n");
+  }
+  function applyExpression(expr) {
+    cronInput.value = expr;
+    render();
+    statusLine.textContent = "Loaded preset: " + expr;
+  }
+  cronInput.addEventListener("input", render);
+  fromInput.addEventListener("input", render);
+  fromInput.addEventListener("change", render);
+  calculateBtn.addEventListener("click", function () {
+    var r = render();
+    statusLine.textContent = r.ok ? "Schedule explained — " + r.count + " next run times listed." : "Fix the highlighted problem to see run times.";
+  });
+  presetsWrap.addEventListener("click", function (ev) {
+    var btn = ev.target.closest ? ev.target.closest(".preset") : null;
+    if (btn && btn.dataset && btn.dataset.expr) applyExpression(btn.dataset.expr);
+  });
+  resetBtn.addEventListener("click", function () {
+    cronInput.value = CRON_PRESETS[1].expr;
+    fromInput.value = localNowValue();
+    render();
+    statusLine.textContent = "Reset to the default example and current time.";
+  });
+  copyBtn.addEventListener("click", function () {
+    var text = lastResult ? plainText(lastResult) : "";
+    function fallbackCopy() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      statusLine.textContent = ok ? "Copied the result to your clipboard." : "Copy is not available in this browser — select the result text to copy it.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        statusLine.textContent = "Copied the result to your clipboard.";
+      }).catch(fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  });
+  printBtn.addEventListener("click", function () {
+    if (typeof window.print === "function") window.print();
+  });
+  fromInput.value = localNowValue();
+  render();
+}
+if (typeof document !== "undefined") initTool();
+</script>
+</body>
+</html>

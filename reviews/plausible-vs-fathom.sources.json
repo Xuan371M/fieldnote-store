@@ -1,0 +1,861 @@
+{
+  "page": "store/site/reviews/plausible-vs-fathom.html",
+  "primary_keyword": "plausible vs fathom",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan features, dashboard features, privacy and data-handling statements, self-hosting details and export options were checked against Plausible's and Fathom's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only claims appearing on Plausible's and Fathom's official pricing, feature, data-policy, self-hosting, help or documentation pages (plus the official Fathom Lite GitHub README) are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or data from the source. Monthly prices are reported in US dollars as displayed on each official page; both providers price yearly billing at 10 times the monthly price. Pros, cons, verdicts and recommendations are editorial assessments based on these cited facts, not independent lab tests, user surveys or ratings.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:plausible:pricing}}",
+      "program": "Plausible",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:fathom:pricing}}",
+      "program": "Fathom",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "pl-trial",
+      "provider": "Plausible",
+      "claim": "Free trial length and card requirement",
+      "value": "30-day free trial, no credit card required",
+      "quote": "Sign up for 30-day free trial. No credit card required.",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-10k",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 10k monthly pageviews",
+      "value": "Starter $9/month, Growth $14/month, Business $19/month",
+      "quote": "{volume:\"10k\",starter:9,growth:14,business:19}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-100k",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 100k monthly pageviews",
+      "value": "Starter $19/month, Growth $29/month, Business $39/month",
+      "quote": "{volume:\"100k\",starter:19,growth:29,business:39}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-200k",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 200k monthly pageviews",
+      "value": "Starter $29/month, Growth $44/month, Business $59/month",
+      "quote": "{volume:\"200k\",starter:29,growth:44,business:59}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-500k",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 500k monthly pageviews",
+      "value": "Starter $49/month, Growth $74/month, Business $99/month",
+      "quote": "{volume:\"500k\",starter:49,growth:74,business:99}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-1m",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 1M monthly pageviews",
+      "value": "Starter $69/month, Growth $104/month, Business $139/month",
+      "quote": "{volume:\"1M\",starter:69,growth:104,business:139}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-2m",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 2M monthly pageviews",
+      "value": "Starter $89/month, Growth $134/month, Business $179/month",
+      "quote": "{volume:\"2M\",starter:89,growth:134,business:179}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-5m",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 5M monthly pageviews",
+      "value": "Starter $129/month, Growth $194/month, Business $259/month",
+      "quote": "{volume:\"5M\",starter:129,growth:194,business:259}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-10m",
+      "provider": "Plausible",
+      "claim": "Monthly prices at up to 10M monthly pageviews",
+      "value": "Starter $169/month, Growth $254/month, Business $339/month",
+      "quote": "{volume:\"10M\",starter:169,growth:254,business:339}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-pricing-custom",
+      "provider": "Plausible",
+      "claim": "Price above 10M monthly pageviews",
+      "value": "Custom (Contact us)",
+      "quote": "Custom",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-yearly",
+      "provider": "Plausible",
+      "claim": "Yearly billing discount",
+      "value": "2 months free; yearly price equals 10 times the monthly price",
+      "quote": "2 months free ... price(e,t,s,r,o=!1){... u=\"yearly\"===r?10*volumesWithPrices[t][s]...}",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-starter-features",
+      "provider": "Plausible",
+      "claim": "Starter plan features",
+      "value": "One site; No retention limit; dashboard; Email/Slack reports; Google Analytics import; Goals and custom events; Saved Segments; Annotations; AI integration (300 MCP calls/hr)",
+      "quote": "One site / No retention limit / Intuitive, fast and privacy-friendly dashboard / Email/Slack reports / Google Analytics import / Goals and custom events / Saved Segments / Annotations / AI integration (300 MCP calls/hr)",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-growth-features",
+      "provider": "Plausible",
+      "claim": "Growth plan features",
+      "value": "Everything in Starter; Up to 3 sites; Up to 3 team members; Team Management; Shared Links; Embedded Dashboards; Shared Segments; Shared Annotations",
+      "quote": "Everything in Starter / Up to 3 sites / Up to 3 team members / Team Management / Shared Links / Embedded Dashboards / Shared Segments / Shared Annotations",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-business-features",
+      "provider": "Plausible",
+      "claim": "Business plan features",
+      "value": "Everything in Growth; Up to 10 sites; Up to 10 team members; Custom Properties; Stats API; 600 API/MCP calls/hr; Data Studio Connector; Ecommerce revenue attribution; Funnels and user journeys; Consolidated View",
+      "quote": "Everything in Growth / Up to 10 sites / Up to 10 team members / Custom Properties / Stats API / 600 API/MCP calls/hr / Data Studio Connector / Ecommerce revenue attribution / Funnels and user journeys / Consolidated View",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-enterprise-features",
+      "provider": "Plausible",
+      "claim": "Enterprise plan features",
+      "value": "Everything in Business; 10+ sites and team members; 600+ API/MCP calls/hr; Sites API access; Single Sign-On (SSO); Managed Proxy; Scheduled raw event data exports; Annual billing by invoice; Priority support",
+      "quote": "Everything in Business / 10+ sites and team members / 600+ API/MCP calls/hr / Sites API access / Single Sign-On (SSO) / Managed Proxy / Scheduled raw event data exports / Annual billing by invoice / Priority support",
+      "source_url": "https://plausible.io/#pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-home-features",
+      "provider": "Plausible",
+      "claim": "Dashboard and reporting features listed on the homepage",
+      "value": "Automatic scroll depth tracking; AI traffic tracking; Search Console integration; UTM campaigns with automatic channel grouping; MCP AI assistant; codeless goals and revenue tracking; funnels and user journeys; built-in bot filtering",
+      "quote": "Automatic scroll depth tracking ... Track AI traffic ... Analyze SEO performance ... Connect Search Console ... Measure paid ads and campaigns ... Track UTM campaigns with automatic channel grouping ... Ask your AI assistant about your stats ... Connect your assistant through MCP ... Codeless goals and revenue tracking ... Funnels and user journeys ... Built-in bot filtering",
+      "source_url": "https://plausible.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-eu-hosted-home",
+      "provider": "Plausible",
+      "claim": "EU hosting claim on the homepage",
+      "value": "Made and hosted in the EU; visitor data processed on European-owned servers and never leaves the EU",
+      "quote": "All visitor data is processed on servers owned by European companies and never leaves the EU.",
+      "source_url": "https://plausible.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-open-source-home",
+      "provider": "Plausible",
+      "claim": "Open-source code claim",
+      "value": "Code is open source",
+      "quote": "Our code is open source too, so you're never locked in.",
+      "source_url": "https://plausible.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-no-cookies",
+      "provider": "Plausible",
+      "claim": "Cookies and persistent identifiers",
+      "value": "No cookies and no persistent visitor identifiers",
+      "quote": "The goal of Plausible Analytics is to understand overall trends in your website traffic. We don't use cookies or generate persistent visitor identifiers.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-no-cross-tracking",
+      "provider": "Plausible",
+      "claim": "Cross-device and cross-site tracking",
+      "value": "Does not track people across devices, websites or apps",
+      "quote": "We do not track people across devices, websites or apps.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-daily-hash",
+      "provider": "Plausible",
+      "claim": "Daily visitor identifier method",
+      "value": "hash(daily_salt + website_domain + ip_address + user_agent); salt rotated and deleted every 24 hours; raw IP and User-Agent never stored",
+      "quote": "We use these to generate a daily identifier: hash(daily_salt + website_domain + ip_address + user_agent). The salt is rotated and deleted every 24 hours. Raw IP addresses and User-Agent data are never stored.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-data-collected",
+      "provider": "Plausible",
+      "claim": "Analytics data points collected",
+      "value": "Page URL; referral sources and campaigns; browser, OS and device type; country, region and city; engagement measurements; pageviews and custom events; custom properties; revenue data when configured",
+      "quote": "We collect and store the following types of analytics data: Page URL ... Referral sources and campaigns ... Browser, operating system and device type ... Country, region and city ... Engagement measurements ... Pageviews and custom events (when configured) ... Custom properties (when configured) ... Revenue data (when configured)",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-version-location",
+      "provider": "Plausible",
+      "claim": "Granularity of stored browser and location data",
+      "value": "Browser and OS versions stored as major and minor version only; location recorded only as country, region and city, never exact location",
+      "quote": "Browser and operating system versions are stored as the major and minor version only, such as Chrome 153.0. Location is recorded only as country, region and city, never as an exact location.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-query-params",
+      "provider": "Plausible",
+      "claim": "URL query parameter handling",
+      "value": "Hostname and path stored; query parameters discarded except supported campaign and referral parameters",
+      "quote": "For page URLs, we store the hostname and path. Query parameters are discarded except for supported campaign and referral parameters.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-script-storage",
+      "provider": "Plausible",
+      "claim": "What the script stores in the browser",
+      "value": "Stores nothing on the visitor's device; no cookies, local storage or browser cache writes",
+      "quote": "Our script stores nothing on the visitor's device. It sets no cookies and writes nothing to local storage or the browser cache.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-eu-infra",
+      "provider": "Plausible",
+      "claim": "EU data storage and legal entity",
+      "value": "All visitor data processed and stored in the EU on European-owned infrastructure; legal entity incorporated in Estonia; visitor data does not leave the EU",
+      "quote": "All visitor data is securely processed and stored in the EU on infrastructure owned by European companies. This ensures compliance with EU data protection laws. Visitor data does not leave the EU. ... The legal entity is incorporated in Estonia.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-retention",
+      "provider": "Plausible",
+      "claim": "Data retention while subscribed",
+      "value": "No retention limit on site stats; kept for as long as subscription is active; deleted if trial expires or subscription lapses",
+      "quote": "There's no retention limit on your site stats. They're kept for as long as your subscription is active. If your trial expires or your subscription lapses, they're deleted as our Terms of Service describe.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-delete",
+      "provider": "Plausible",
+      "claim": "Account deletion and backups",
+      "value": "Can delete account and site data at any time; encrypted backup copies removed automatically within 30 days",
+      "quote": "You can delete your account and your site data at any time. All data will be permanently deleted without undue delay and you can't recover it. Copies in our encrypted backups are removed automatically within 30 days.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-gdpr",
+      "provider": "Plausible",
+      "claim": "Cookie banner claim",
+      "value": "No cookie banners needed for analytics or tracking consent",
+      "quote": "By using Plausible, you do not need cookie banners for analytics or to collect consent for tracking.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-open-source-verifiable",
+      "provider": "Plausible",
+      "claim": "Open source verification claim",
+      "value": "Open source website analytics tool with source publicly available on GitHub",
+      "quote": "Plausible is an open source website analytics tool. Our source code is publicly available on GitHub.",
+      "source_url": "https://plausible.io/data-policy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce",
+      "provider": "Plausible",
+      "claim": "Plausible Community Edition",
+      "value": "Free, self-hosted, AGPL-licensed release run on your own server",
+      "quote": "Plausible Community Edition (CE) is the free, self-hosted, AGPL-licensed release: you run it on your own server and manage everything yourself.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce-license",
+      "provider": "Plausible",
+      "claim": "Community Edition license",
+      "value": "GNU Affero General Public License Version 3 (AGPLv3) or any later version",
+      "quote": "Plausible Community Edition is open source under the GNU Affero General Public License Version 3 (AGPLv3) or any later version.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce-release",
+      "provider": "Plausible",
+      "claim": "Community Edition release cadence",
+      "value": "Long-term release published twice per year",
+      "quote": "It's a long term release published twice per year so latest features and improvements won't be immediately available.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce-missing",
+      "provider": "Plausible",
+      "claim": "Premium features not in Community Edition",
+      "value": "Marketing funnels, user journeys, ecommerce revenue goals, SSO and sites API are not available in CE",
+      "quote": "Marketing funnels, user journeys, ecommerce revenue goals, SSO and sites API are not available to help support the project's long-term sustainability.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce-bots",
+      "provider": "Plausible",
+      "claim": "Bot filtering difference between Cloud and CE",
+      "value": "Cloud uses advanced bot filtering and excludes ~40,800 data center IP ranges by default; CE has basic bot filtering based on User-Agent and referrer spam domains",
+      "quote": "Basic bot filtering that targets the most common non-human traffic based on the User-Agent header and referrer spam domains. ... We exclude ~40,800 data center IP ranges (i.e. a lot of bot IP addresses) by default.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce-support",
+      "provider": "Plausible",
+      "claim": "Community Edition support",
+      "value": "Community supported only; premium support not included",
+      "quote": "Premium support is not included. Self-hosting is community supported only.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-cloud-server",
+      "provider": "Plausible",
+      "claim": "Plausible Cloud server locations",
+      "value": "Data on Hetzner servers in Falkenstein, Germany, and UpCloud (Finland) for database hosting and storage of data exports",
+      "quote": "We keep your site data on secure, encrypted and green energy powered servers in Falkenstein, Germany, owned by Hetzner, and use UpCloud (a European provider from Finland) for database hosting and storage of data exports.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-export",
+      "provider": "Plausible",
+      "claim": "Cloud data export options",
+      "value": "CSV export, stats API or Data Studio Connector",
+      "quote": "You can download the stats using the CSV export, stats API or the Data Studio Connector.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce-export",
+      "provider": "Plausible",
+      "claim": "Community Edition data portability",
+      "value": "Can export and import data to and from the cloud; Data Studio Connector not available",
+      "quote": "You can export and import data to and from the cloud. The Data Studio Connector is not available.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pl-ce-responsibility",
+      "provider": "Plausible",
+      "claim": "Community Edition operational responsibility",
+      "value": "You get a server and manage infrastructure, installation, maintenance, upgrades, capacity, uptime, backup and security",
+      "quote": "You do it all yourself. You need to get a server and you need to manage your infrastructure. You are responsible for installation, maintenance, upgrades, server capacity, uptime, backup, security, stability, consistency, loading time and so on.",
+      "source_url": "https://plausible.io/self-hosted-web-analytics",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-100k",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 100k monthly pageviews",
+      "value": "$15/month up to 100,000 monthly pageviews",
+      "quote": "$15/month Up to 100,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-200k",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 200k monthly pageviews",
+      "value": "$25/month up to 200,000 monthly pageviews",
+      "quote": "$25/month Up to 200,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-500k",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 500k monthly pageviews",
+      "value": "$45/month up to 500,000 monthly pageviews",
+      "quote": "$45/month Up to 500,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-1m",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 1M monthly pageviews",
+      "value": "$60/month up to 1,000,000 monthly pageviews",
+      "quote": "$60/month Up to 1,000,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-2m",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 2M monthly pageviews",
+      "value": "$100/month up to 2,000,000 monthly pageviews",
+      "quote": "$100/month Up to 2,000,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-5m",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 5M monthly pageviews",
+      "value": "$140/month up to 5,000,000 monthly pageviews",
+      "quote": "$140/month Up to 5,000,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-10m",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 10M monthly pageviews",
+      "value": "$200/month up to 10,000,000 monthly pageviews",
+      "quote": "$200/month Up to 10,000,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-15m",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 15M monthly pageviews",
+      "value": "$290/month up to 15,000,000 monthly pageviews",
+      "quote": "$290/month Up to 15,000,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-20m",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 20M monthly pageviews",
+      "value": "$380/month up to 20,000,000 monthly pageviews",
+      "quote": "$380/month Up to 20,000,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pricing-25m",
+      "provider": "Fathom",
+      "claim": "Monthly price up to 25M monthly pageviews and above",
+      "value": "$470/month up to 25,000,000 monthly pageviews; Custom over 25,000,000 monthly pageviews",
+      "quote": "$470/month Up to 25,000,000 monthly pageviews ... Custom Over 25,000,000 monthly pageviews",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-yearly",
+      "provider": "Fathom",
+      "claim": "Yearly billing price",
+      "value": "Yearly plans cost 10 times the monthly price",
+      "quote": "Yearly plans cost 10 times the monthly price.",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-all-plans-features",
+      "provider": "Fathom",
+      "claim": "Features included on every plan",
+      "value": "50 sites included; unlimited team members; admin, editor and viewer roles; cookie-free analytics; EU data isolation; unlimited data retention; real-time dashboard; event and revenue tracking; UTM campaign tracking; saved views and shared dashboards; automatic bot filtering; Google Search Console integration; Google Analytics import; unlimited email reports and exports; Analytics API; email support from real humans",
+      "quote": "Every plan includes: 50 sites included / Unlimited team members / Admin, editor and viewer roles / Cookie-free analytics / EU data isolation / Unlimited data retention / Real-time dashboard / Event and revenue tracking / UTM campaign tracking / Saved views and shared dashboards / Automatic bot filtering / Google Search Console integration / Google Analytics import / Unlimited email reports and exports / Analytics API / Email support from real humans",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-trial",
+      "provider": "Fathom",
+      "claim": "Free trial terms",
+      "value": "7-day free trial with card required; card not charged until trial ends",
+      "quote": "Choose a plan and add your card to start a 7-day free trial. Your card is not charged until the trial ends, and we'll email you before your plan starts billing.",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-no-free-plan",
+      "provider": "Fathom",
+      "claim": "Free plan availability",
+      "value": "No free plan",
+      "quote": "Do you offer a free plan? Nope, and here's why: we've invested heavily in fast, reliable infrastructure (we don't host Fathom on cheap servers that go offline). Our business model is selling software, not your data, so we've priced Fathom to be sustainable for a very long time.",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-shared-allowance",
+      "provider": "Fathom",
+      "claim": "Pageview allowance scope",
+      "value": "Pageviews and custom events share your allowance across all sites",
+      "quote": "Pageviews and custom events share your allowance across all sites (how limits work).",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-extra-sites",
+      "provider": "Fathom",
+      "claim": "Extra site pricing",
+      "value": "Every plan includes at least 50 sites; extra sites in packs of 50 for $10/month",
+      "quote": "Every plan includes at least 50 sites, and you can add extra sites in packs of 50 for $10/month.",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-events-count",
+      "provider": "Fathom",
+      "claim": "What counts toward the allowance",
+      "value": "Each custom event counts toward the monthly pageview allowance; Analytics API requests count too",
+      "quote": "Yes. Each custom event counts towards your monthly pageview allowance, whether it comes from your website or our API. Requests to our Analytics API count too.",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-over-limit",
+      "provider": "Fathom",
+      "claim": "Over-limit behavior",
+      "value": "Never turns analytics off for occasional traffic spikes; emails about a larger plan; keeps collecting data before pausing dashboard and API access",
+      "quote": "We'll never turn your analytics off for occasional traffic spikes. If you stay well over your limit, we'll email you about a larger plan, and you decide whether to upgrade or cancel (no hard feelings either way). We send a few friendly reminders and extra time before we pause dashboard and API access, and we keep collecting your data throughout.",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-cancel-export",
+      "provider": "Fathom",
+      "claim": "Cancellation and data export",
+      "value": "No contracts; can cancel anytime in account settings and export data before cancelling",
+      "quote": "There are no contracts, and you can export your data before cancelling.",
+      "source_url": "https://usefathom.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-cookie-free",
+      "provider": "Fathom",
+      "claim": "Cookie-free tracking",
+      "value": "Never sets a cookie in visitors' browsers",
+      "quote": "Fathom never sets a cookie in your visitors' browsers, and it still gives you accurate, useful analytics.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-gdpr",
+      "provider": "Fathom",
+      "claim": "Compliance claims",
+      "value": "Built to help comply with GDPR, ePrivacy, PECR and CCPA; EU visitor data processed in the EU automatically",
+      "quote": "Fathom is built to help you comply with GDPR, ePrivacy, PECR and CCPA, because digital privacy sits at the core of the product. ... EU visitor data is processed in the EU automatically.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-unlimited-team",
+      "provider": "Fathom",
+      "claim": "Team members",
+      "value": "Every plan includes unlimited team members; invited people need no plan or card",
+      "quote": "Every plan includes unlimited team members. Give colleagues, contractors and clients their own login, and your price stays the same, because it follows your pageviews, not your headcount. The people you invite don't need a plan or a card of their own.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-realtime",
+      "provider": "Fathom",
+      "claim": "Real-time reporting",
+      "value": "Data shows up in real time, not 24 to 48 hours later",
+      "quote": "Data shows up in real time, not 24 to 48 hours later.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-ai-referrals",
+      "provider": "Fathom",
+      "claim": "AI traffic reporting",
+      "value": "Visitors from AI tools get their own tab and source",
+      "quote": "Visitors from ChatGPT, Claude, Perplexity, Gemini, Copilot and other AI tools get their own tab and their own source, separate from search and campaigns.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-luna",
+      "provider": "Fathom",
+      "claim": "AI assistant",
+      "value": "Luna answers questions about Fathom from the dashboard",
+      "quote": "Luna, our AI assistant, answers questions about Fathom straight from your dashboard.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-saved-views",
+      "provider": "Fathom",
+      "claim": "Saved views and comparisons",
+      "value": "Saved views, milestones and date comparisons",
+      "quote": "Combine filters, give the view a name and open it again in one click. ... Mark a launch, a redesign or a press mention on your chart with a milestone. Compare dates to see how traffic changed from the previous week, month or year, or choose your own periods.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-events",
+      "provider": "Fathom",
+      "claim": "Event and revenue tracking",
+      "value": "Record signups, form submissions and purchases as events; send a value with a purchase and choose currency",
+      "quote": "Record newsletter signups, form submissions and purchases as events. Send a value with a purchase and choose the currency for your events, so you can see sales totals alongside completion counts.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-utm",
+      "provider": "Fathom",
+      "claim": "UTM campaign tracking",
+      "value": "UTM tags distinguish newsletters, ads and social campaigns; filter dashboard by campaign",
+      "quote": "Use UTM tags to tell your newsletters, ads and social campaigns apart. Filter the dashboard by a campaign to see its traffic, the pages people visited and the events they completed.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-email-reports",
+      "provider": "Fathom",
+      "claim": "Email reports",
+      "value": "Schedule weekly or monthly email reports for yourself, colleagues or clients; combine sites in one email",
+      "quote": "Schedule weekly or monthly emails for yourself, colleagues or clients. Send a report for one website, or bring several sites together in the same email. Each recipient gets the sites you select.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-all-sites",
+      "provider": "Fathom",
+      "claim": "All-sites view",
+      "value": "Every plan includes at least 50 sites; all-sites view shows combined totals and a chart for each site",
+      "quote": "Every plan includes at least 50 sites. See them side by side in the all-sites view, with combined totals and a chart for each site, so you can spot which one needs attention.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-share-link",
+      "provider": "Fathom",
+      "claim": "Dashboard sharing",
+      "value": "Separate dashboard link per client or contractor with optional password and expiry date; revoke links; public dashboards",
+      "quote": "Create a separate dashboard link for each client or contractor, with an optional password and expiry date. When someone no longer needs access, revoke their link and everyone else's keeps working. You can also make a dashboard public.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-firewall",
+      "provider": "Fathom",
+      "claim": "Firewall and data removals",
+      "value": "Firewall blocks or allows specific pages, IPs, referrers, domains, countries and events; remove visits from every report and undo",
+      "quote": "Use the Firewall to block, or only allow, specific pages, IPs, referrers, domains, countries and events. If test runs or a staging site already got in, remove those visits from every report, and undo it if you change your mind.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-csv-api",
+      "provider": "Fathom",
+      "claim": "CSV export and API",
+      "value": "Download CSV files or use the API",
+      "quote": "Download CSV files for a spreadsheet or report, or use our API to bring Fathom data into your own tools.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-no-self-host",
+      "provider": "Fathom",
+      "claim": "Self-hosting availability",
+      "value": "Cannot host data locally; Fathom is a hosted product",
+      "quote": "Can I host the data locally? No. Fathom is a hosted product so we can process pageviews on a global CDN, keep dashboards fast, and process EU visitor data in the EU. Everyone else's pageviews are processed on our US infrastructure.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-ownership",
+      "provider": "Fathom",
+      "claim": "Data ownership",
+      "value": "You own your data; Fathom sells software, not data",
+      "quote": "Who owns my data? You do. We sell software, not data.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-no-individual-tracking",
+      "provider": "Fathom",
+      "claim": "Tracking individuals",
+      "value": "Fathom doesn't track individuals; anonymises data with hashes and salts",
+      "quote": "Fathom doesn't track individuals. We anonymise data with hashes and salts.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-opt-out",
+      "provider": "Fathom",
+      "claim": "Opting out of own visits",
+      "value": "Block IP or run a browser console script; can honour DNT",
+      "quote": "If you still don't want your own visits on a dashboard, block your IP or run a small script from your browser console. You can also set Fathom to honour DNT.",
+      "source_url": "https://usefathom.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-isolation",
+      "provider": "Fathom",
+      "claim": "EU data isolation",
+      "value": "EU visitors' personal data stays in the EU; anonymized analytics stored on US infrastructure; available on all plans with no setup",
+      "quote": "EU visitors' personal data stays in the EU. Anonymized analytics are stored on our US infrastructure. ... This feature exists for all customers on all plans and happens without any programming or setup required.",
+      "source_url": "https://usefathom.com/features/data-isolation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-isolation-routing",
+      "provider": "Fathom",
+      "claim": "How EU traffic is routed",
+      "value": "EU visitor pageviews go to European servers; IP address stripped inside the EU and never reaches US infrastructure",
+      "quote": "If a visitor is inside the EU, our CDN sends their pageview to our European servers and anonymizes their data immediately. The IP address (personal data under GDPR) is stripped from the request inside of the EU and never reaches our US infrastructure.",
+      "source_url": "https://usefathom.com/features/data-isolation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-canadian",
+      "provider": "Fathom",
+      "claim": "Company jurisdiction",
+      "value": "Fathom is a Canadian corporation",
+      "quote": "Since Fathom is a Canadian corporation (eh), we've implemented strict Data Isolation, built to help you comply with GDPR while ensuring EU visitor IP addresses never reach US-servers.",
+      "source_url": "https://usefathom.com/features/data-isolation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-sha256",
+      "provider": "Fathom",
+      "claim": "Visitor signature method",
+      "value": "SHA-256 site-specific visitor signatures using site identity and a daily salt rotating at midnight UTC",
+      "quote": "Fathom combines request information with the site's identity and a daily salt to create site-specific visitor signatures using SHA-256. The daily salt rotates at midnight UTC. The site's identity is part of the input, so the same visitor has different signatures on different sites.",
+      "source_url": "https://usefathom.com/docs/troubleshooting/hashes-salts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-page-sig",
+      "provider": "Fathom",
+      "claim": "Page signature input",
+      "value": "Page signatures incorporate the pathname",
+      "quote": "Page signatures also incorporate the pathname.",
+      "source_url": "https://usefathom.com/docs/troubleshooting/hashes-salts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-rotation-not-delete",
+      "provider": "Fathom",
+      "claim": "Salt rotation and historical data",
+      "value": "Daily rotation changes signatures for new visits; does not delete previously stored analytics records; historical analytics available while subscription active",
+      "quote": "Daily rotation changes the signatures generated for new visits. It does not delete previously stored analytics records. Your historical analytics remains available while your subscription is active; the DPA describes personal-data processing and retention.",
+      "source_url": "https://usefathom.com/docs/troubleshooting/hashes-salts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-pseudonymization",
+      "provider": "Fathom",
+      "claim": "Hashing vs anonymity",
+      "value": "Distinguishes pseudonymization and anonymity in its GDPR guide",
+      "quote": "See our GDPR guide for the distinction between pseudonymization and anonymity.",
+      "source_url": "https://usefathom.com/docs/troubleshooting/hashes-salts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-privacy-corp",
+      "provider": "Fathom",
+      "claim": "Legal entity in privacy policy",
+      "value": "Conva Ventures Inc. is the corporation behind Fathom Analytics",
+      "quote": "This privacy notice explains how we, Conva Ventures Inc. (the corporation behind Fathom Analytics), process personal data in our business as per the General Data Protection Regulation (GDPR)",
+      "source_url": "https://usefathom.com/legal/privacy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-privacy-access-logs",
+      "provider": "Fathom",
+      "claim": "Access logs on Fathom's own website",
+      "value": "Briefly processes IP address and user agent on its own website; keeps partial access logs (time and total requests per IP, not pages viewed) after a DDoS",
+      "quote": "When you use our website, we briefly process your IP address and user agent, which are considered personal data under the GDPR. Following a significant DDoS (Distributed Denial of Service) attack, we were also forced to start keeping partial access logs. We don't keep track of which pages are viewed, only the time & total requests per IP.",
+      "source_url": "https://usefathom.com/legal/privacy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-custom-export",
+      "provider": "Fathom",
+      "claim": "Custom data export",
+      "value": "Download analytics data in CSV format; choose data, grouping and time period",
+      "quote": "Our custom data export lets you download your analytics data in a CSV format. You choose exactly what data you need, how it's grouped, and for what time period.",
+      "source_url": "https://usefathom.com/docs/features/exporting",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-export-config",
+      "provider": "Fathom",
+      "claim": "Export configuration options",
+      "value": "Choose Pageviews or Events; date range; timezone; grouping Hourly/Daily/Weekly/Monthly/Yearly; dimensions; metrics; preview then download CSV",
+      "quote": "Select whether you want to export Pageviews or Events data ... Select your date range ... Pick a date grouping - Choose how you want your data aggregated: Hourly ... Daily ... Weekly ... Monthly ... Yearly ... Select your dimensions ... Choose your metrics ... Preview Export ... Start Export ... click the download button to get your CSV file.",
+      "source_url": "https://usefathom.com/docs/features/exporting",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-dashboard-export",
+      "provider": "Fathom",
+      "claim": "Dashboard export",
+      "value": "Export directly from the dashboard including applied filters",
+      "quote": "You can also export the data directly from your dashboard. This is a quick way to download exactly what you're looking at, including any filters you've applied.",
+      "source_url": "https://usefathom.com/docs/features/exporting",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-export-queued",
+      "provider": "Fathom",
+      "claim": "Large export processing",
+      "value": "Export appears in exports list with Queued status; email confirms when complete",
+      "quote": "Your export will appear in the exports list with a \"Queued\" status. Large exports can take a bit of time, we'll also send an email to confirm an export is complete.",
+      "source_url": "https://usefathom.com/docs/features/exporting",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-lite",
+      "provider": "Fathom",
+      "claim": "Fathom Lite status",
+      "value": "Previous open-source version; no new features; maintained long-term with bug fixes",
+      "quote": "Fathom Lite is a previous and open-source version of Fathom Analytics (a paid, hosted Google Analytics alternative). It was the very first version of our software, and has been downloaded millions of times! While we are no longer adding features to this Lite version, we will be continuing to maintain it long-term and fix any bugs that come up.",
+      "source_url": "https://github.com/usefathom/fathom",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-lite-license",
+      "provider": "Fathom",
+      "claim": "Fathom Lite license",
+      "value": "MIT licensed",
+      "quote": "[MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)",
+      "source_url": "https://github.com/usefathom/fathom",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fa-lite-table",
+      "provider": "Fathom",
+      "claim": "Fathom Lite vs hosted feature differences",
+      "value": "Lite is self-hosted (you run servers and updates), uses cookies, older UI, no API, no custom events/ecommerce/UTMs, no EU isolation, no GA import/email reports/CSV export/shared dashboards, bugfix maintenance only; hosted includes these",
+      "quote": "Fully managed: Self-hosted; you run servers and updates ... Cookie-free: Uses cookies ... API: none ... Custom events, ecommerce, UTMs: none ... EU isolation & custom domains: none ... GA import, email reports, CSV export, shared dashboards: none ... Active feature development: Bugfixes / maintenance",
+      "source_url": "https://github.com/usefathom/fathom",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

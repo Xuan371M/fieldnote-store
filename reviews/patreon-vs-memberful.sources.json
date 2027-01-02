@@ -1,0 +1,441 @@
+{
+  "page": "store/site/reviews/patreon-vs-memberful.html",
+  "primary_keyword": "patreon vs memberful",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, fee rates, payout terms, domain rules, limits and feature lists were checked against Patreon's and Memberful's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans and limits change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Patreon's or Memberful's official pricing, feature and help pages are included; each claim records the source URL, the value used on the page, exact quoted wording or values from the source and the checked date. Patreon fees are those published for the standard 10% plan that applies to creator pages published after August 4, 2025, with legacy plan rates noted separately. Memberful prices are from memberful.com/pricing and its documentation. Worked fee arithmetic is simple arithmetic from the published rates and is labelled as illustrative; it excludes currency conversion, payout fees, taxes and any international card surcharges. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, user surveys, star ratings or testimonials.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:patreon:pricing}}",
+      "program": "Patreon",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:patreon:signup}}",
+      "program": "Patreon",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:memberful:pricing}}",
+      "program": "Memberful",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:memberful:signup}}",
+      "program": "Memberful",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "pa-free-start",
+      "provider": "Patreon",
+      "claim": "Patreon has no monthly fee to start",
+      "value": "Free to start; you only pay when you start earning",
+      "quote": "Patreon is free to start. You only pay when you start earning.",
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-platform-fee",
+      "provider": "Patreon",
+      "claim": "Patreon platform fee percentage and additional fees",
+      "value": "10% of the income you earn on Patreon, plus payment processing, currency conversion and payout fees, and applicable taxes",
+      "quote": "10% of the income you earn on Patreon. Plus payment processing, currency conversion, and payout fees, and applicable taxes.",
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-standard-plan",
+      "provider": "Patreon",
+      "claim": "Who the standard 10% platform plan applies to",
+      "value": "Any creator who publishes their Patreon page after August 4, 2025",
+      "quote": "The standard 10% pricing plan + relevant taxes applies to any creator who publishes their Patreon page after August 4, 2025.",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-legacy-plans",
+      "provider": "Patreon",
+      "claim": "Legacy Patreon platform plan rates and availability",
+      "value": "Founders 5%, Pro 8%, Pro + Merch 11%; all unavailable for new creators (Founders as of May 7, 2019; Pro and Pro + Merch after August 4, 2025)",
+      "quote": "Founders | 5% | Unavailable for new creators (as of May 7, 2019) ... Pro | 8% | Unavailable for new creators (after August 4, 2025) ... Pro + Merch | 11% | Unavailable for new creators (after August 4, 2025) | Includes Merch fulfillment",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-core-features",
+      "provider": "Patreon",
+      "claim": "Features included in the 10% platform fee",
+      "value": "Hosted creator page; monthly and annual memberships; digital product sales; video hosting up to 100 hours/month with paying fans; community tools: chats, polls, comments; audience and growth insights",
+      "quote": "The 10% platform fee gives you access to all of Patreon's core features, including: Hosted creator page; Monthly and annual memberships; Digital product sales (one-time purchases); Video hosting (up to 100 hours/month if you have paying fans); Community tools: chats, polls, comments; Audience and growth insights",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-processing-usd",
+      "provider": "Patreon",
+      "claim": "Payment processing rates for USD payouts on the standard 10% plan",
+      "value": "Credit card / Apple Pay: 2.9% + $0.30; PayPal / Venmo US: 2.9% + $0.30; PayPal / Venmo non-US: 3.9% + $0.30",
+      "quote": "Credit card / Apple Pay | Any | 2.9% + $0.30 ... PayPal / Venmo | US | 2.9% + $0.30 ... PayPal / Venmo | Non-US | 3.9% + $0.30",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-processing-nonusd",
+      "provider": "Patreon",
+      "claim": "Payment processing rates for non-USD payout currencies",
+      "value": "EUR 3.4% + €0.35; GBP 3.4% + £0.35; CAD 3.2% + CA$0.35; AUD 3% + A$0.30",
+      "quote": "EUR | 3.4% + €0.35 ... GBP | 3.4% + £0.35 ... CAD | 3.2% + CA$0.35 ... AUD | 3% + A$0.30",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-currency-fee",
+      "provider": "Patreon",
+      "claim": "Patreon currency conversion fee",
+      "value": "2.5% on any payment made in a currency different from your payout currency, calculated on the full payment including tax",
+      "quote": "A 2.5% currency conversion fee applies to any payment made in a currency different from your payout currency. This fee is: Calculated on the full payment (including tax)",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/36426991446797-A-standard-platform-fee-for-new-creators-effective-after-August-4-2025",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-one-time-fees",
+      "provider": "Patreon",
+      "claim": "Fees on one-time purchases under the standard plan",
+      "value": "One-time purchases are subject to the same fees as membership payments",
+      "quote": "One-time purchases are subject to the same fees as membership payments",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/36426991446797-A-standard-platform-fee-for-new-creators-effective-after-August-4-2025",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-payout-fees",
+      "provider": "Patreon",
+      "claim": "Patreon payout transaction fees by method",
+      "value": "US bank transfer via Stripe $0.25 per payout; PayPal 1% (minimum $0.25, capped at $20.00) with a $10 minimum to pay out; Payoneer Wallet $1.00 per payout for non-US creators receiving USD with a $25 minimum payout",
+      "quote": "Bank transfer (processed by Stripe) | $0.25 USD per payout ... PayPal | 1% of the amount transferred with a minimum of $0.25, capped at $20.00 USD ($10 minimum to be able to pay out) ... Payoneer Wallet | ... $1.00 USD per payout to your Payoneer account ... ($25 minimum to be able to pay out)",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/36426991446797-A-standard-platform-fee-for-new-creators-effective-after-August-4-2025",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-payout-timing",
+      "provider": "Patreon",
+      "claim": "Patreon payout schedule and pending periods",
+      "value": "Withdraw anytime or opt in to automatic payouts on the 5th of each month; web and Android commerce funds pending up to 7 days; iOS in-app purchase funds pending up to 75 days; no cost to keep funds in the creator balance",
+      "quote": "Once funds are available to withdraw, you can pay out your balance whenever you'd like, wait for the automatic-5th-of-the-month payout (if enabled), or keep funds in your balance for a later date. There is no cost to creators for keeping funds in their creator balance. ... Funds from Commerce sales: Pending for up to 7 days before they are available for payout ... Funds from iOS in-app purchases will appear as pending on your account until Apple has settled the transaction. This means that funds from Commerce sales and Membership payments will be pending for up to 75 days before they are available for payout.",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/15458893135501-How-payments-reach-you",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-ios-fee",
+      "provider": "Patreon",
+      "claim": "Apple commission on Patreon iOS in-app purchases",
+      "value": "Apple takes 30% of the iOS sale price for memberships made on the Patreon iOS app; Patreon does not charge a payment processing fee on iOS transactions",
+      "quote": "Apple takes 30% of the iOS sale price for memberships made on the iOS app. Patreon does not charge a payment processing fee on iOS transactions.",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/15458893135501-How-payments-reach-you",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-feature-list",
+      "provider": "Patreon",
+      "claim": "Patreon feature list on the pricing page",
+      "value": "Monthly and annual subscriptions; membership tiers; one-time payments; audio, images and rich text editing; native video and livestreaming; email newsletters; chats, DMs and comments; exportable email lists; automated growth tools; member analytics and insights; free trials, discounts and sales; creator-first discovery; podcast importing and syncing; multiple podcasts; Spotify integration and Synced Feeds; RSS distribution",
+      "quote": "Monthly and annual subscriptions; Membership tiers; One-time payments; Audio, images and rich text editing; Native video and livestreaming; Email newsletters; Chats, DMs and comments; Exportable email lists; Automated growth tools; Member analytics and insights; Free trials, discounts and sales; Creator-first discovery; Podcast importing and syncing; Support for multiple podcasts; Spotify integration and Synced Feeds; Distribute your episodes via RSS",
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-no-stripe",
+      "provider": "Patreon",
+      "claim": "Patreon handles payment infrastructure and tax paperwork",
+      "value": "No need to set up Stripe or deal with tax paperwork; Patreon manages payments infrastructure and most applicable tax collection and remittance; supports 16+ currencies for payouts and pay-ins",
+      "quote": "No need to set up Stripe or deal with tax paperwork. We manage all of it behind the scenes so you don't have to. ... We take care of most applicable tax collections and remittance for you ... We support 16+ currencies for both payouts and pay-ins",
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-payment-methods",
+      "provider": "Patreon",
+      "claim": "Payment methods Patreon supports for fans",
+      "value": "Credit card, PayPal, Apple Pay, Venmo and local methods such as Sofort",
+      "quote": "From PayPal and Apple Pay to Venmo and Sofort, we support payment methods your fans actually use around the world. ... Members and customers can use a credit card, PayPal, Apple Pay, or Venmo.",
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-custom-domain",
+      "provider": "Patreon",
+      "claim": "Patreon custom domain availability and behavior",
+      "value": "Custom domains are only available on the new creator page; replace patreon.com/yourname with yourname.com or members.yourname.com; HTTPS secured automatically; original patreon.com link redirects; activation up to 24 hours after verification",
+      "quote": "Custom domains are only available on the new creator page. ... A custom domain lets you replace your Patreon URL (patreon.com/yourname) with a branded link like yourname.com or members.yourname.com. ... Once your domain is connected and verified, we'll automatically secure it with HTTPS ... Your original patreon.com/creatorname link will keep working. Once your custom domain is active, anyone visiting your Patreon link will be automatically redirected to your new domain ... After 24h, your page goes live",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/40759159136525-Connect-a-custom-domain-to-your-Patreon",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-custom-domain-limits",
+      "provider": "Patreon",
+      "claim": "Patreon custom domain limitations",
+      "value": "Only one custom domain per creator page (subdomain and root domain count as two); multi-domain setups not supported; once a subdomain points to Patreon only Patreon-hosted pages can live there; some ccTLDs such as .de or .uk need extra help",
+      "quote": "You can connect only one custom domain per creator page. (A subdomain and a root/apex domain count as two separate domains.) ... Multi-domain setups aren't supported. ... Some country-level domains (ccTLDs, like .de or .uk) have special DNS rules. ... Once you point a subdomain (like members.yourname.com) to Patreon, only Patreon-hosted pages can live there. You can't serve other content on the same subdomain",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/40759159136525-Connect-a-custom-domain-to-your-Patreon",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pa-sales-tax",
+      "provider": "Patreon",
+      "claim": "Patreon sales tax collection responsibility and basis",
+      "value": "Patreon is required by law to add sales tax (including VAT, GST or similar taxes) to some member payments; tax is charged based on the location of the member/customer, not the creator",
+      "quote": "Patreon is required by law to add sales tax (including VAT, GST, or other similar taxes) to some payments made by members. ... For transactions where we collect tax, sales tax is charged on supplies to members and customers generally based on the location of the member/customer and not of the creator.",
+      "source_url": "https://support.patreon.com/hc/en-us/articles/360043054911-Patreon-s-Sales-Tax-Requirements",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-standard-price",
+      "provider": "Memberful",
+      "claim": "Memberful Standard plan price and transaction fee",
+      "value": "Standard: $49/month + 4.9% transaction fee",
+      "quote": "Standard $49 / month + 4.9% transaction fee. Access everything Memberful has to offer for one monthly price.",
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-enterprise",
+      "provider": "Memberful",
+      "claim": "Memberful Enterprise pricing",
+      "value": "Enterprise: custom pricing",
+      "quote": "Enterprise Custom Pricing. Dedicated support and the flexibility to build exactly what your members deserve.",
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-free-until-live",
+      "provider": "Memberful",
+      "claim": "Memberful free trial until the account goes live",
+      "value": "Try free for as long as you like; charged only when you go live and start accepting payments",
+      "quote": "Try it for free for as long as you like. You'll only be charged when you go live and start accepting payments.",
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-unlimited-members",
+      "provider": "Memberful",
+      "claim": "Items included in every Memberful plan",
+      "value": "Unlimited members, SSL security and high-availability backups are always included",
+      "quote": "Always included: Unlimited members, SSL security, and high-availability backups.",
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-transaction-fee",
+      "provider": "Memberful",
+      "claim": "Memberful transaction fee and Stripe processing",
+      "value": "Flat 4.9% transaction fee on purchases and renewals; Stripe charges an additional credit card processing fee that varies by country",
+      "quote": "Once a member completes a purchase or renewal, we'll apply a flat transaction fee of 4.9%. Stripe charges you an additional credit card processing fee that varies by country.",
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-stripe-fee",
+      "provider": "Memberful",
+      "claim": "Stripe processing fee cited by Memberful",
+      "value": "Stripe fee: 2.9% + $0.30 per transaction",
+      "quote": "Stripe fee: 2.9% + $0.30/transaction",
+      "source_url": "https://memberful.com/memberful-vs-substack",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-stripe-only",
+      "provider": "Memberful",
+      "claim": "Memberful requires a Stripe account and supports no other processor",
+      "value": "Memberful uses Stripe to process credit card payments; you connect a Stripe account to accept payments, manage payouts and handle disputes; no other payment processors are supported",
+      "quote": "Memberful uses Stripe to process credit card payments. Connect a Stripe account to accept payments, manage payouts, and handle disputes for your subscriptions. ... Do you support other payment processors? We don't support any other payment processors at this time.",
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-country-limits",
+      "provider": "Memberful",
+      "claim": "Stripe availability and countries Memberful cannot support",
+      "value": "Stripe is available in more than 45 countries; Memberful cannot support businesses in Brazil, India, Malaysia, Mexico, Thailand and countries in the extended network",
+      "quote": "Stripe is available in more than 45 countries. ... Stripe does not support the collection of application fees in the countries listed below. As a result, Memberful cannot support businesses in these countries: Brazil; India; Malaysia; Mexico; Thailand; Countries in the extended network",
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-payouts",
+      "provider": "Memberful",
+      "claim": "How Memberful payouts reach the creator",
+      "value": "Stripe handles back-end card processing and automatically deposits payments received through Memberful directly to your bank account",
+      "quote": "Stripe connects with your bank and handles the back-end credit card processing for Memberful. They automatically deposit any payments you receive through Memberful directly to your bank account.",
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-payment-methods",
+      "provider": "Memberful",
+      "claim": "Payment methods members can use on Memberful",
+      "value": "Any major credit or debit card; eligible members can also pay with Apple Pay, Google Pay or Link by Stripe",
+      "quote": "Once you've connected your Stripe account, members can pay you with any major credit or debit card from anywhere in the world. Eligible members can also pay through Apple Pay, Google Pay, or Link by Stripe.",
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-branding",
+      "provider": "Memberful",
+      "claim": "Memberful branding customization",
+      "value": "Customize brand colors, logo and favicon; add a custom domain",
+      "quote": "Customize your brand colors, logo, and even add a custom domain to have full control what your members see.",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-website-builder",
+      "provider": "Memberful",
+      "claim": "Memberful website builder and content presentation features",
+      "value": "Built-in website builder, branded pricing page with visual editor, dynamic paywalls, custom themes and branding, integrated comments",
+      "quote": "Custom themes and branding; Integrated comments ... Built-in website builder ... Branded pricing page: Launch a professional pricing page in minutes. Use our visual editor to customize your tiers and features without touching a line of code. ... Dynamic paywalls",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-custom-domain",
+      "provider": "Memberful",
+      "claim": "Memberful custom domain availability and setup",
+      "value": "Custom domain replaces ACCOUNT-URL.memberful.com; contact Memberful with the domain, add a CNAME record pointing to domains.memberful.com; applies to Memberful-hosted sign-up, checkout, account pages and member website; subdomain usual, top-level domain on request",
+      "quote": "Use your own domain for Memberful-hosted sign-up, checkout, and account pages ... A custom domain replaces your ACCOUNT-URL.memberful.com address with an address that uses your own domain. ... Contact us with the custom domain you want to use, and we'll help you complete the setup. ... you'll add a CNAME record at your domain provider, which tells your custom domain to show the pages hosted at domains.memberful.com. ... In most cases, your custom domain will be a subdomain of your main website domain. ... If you want to use a top-level domain instead of a subdomain, contact us to discuss your options.",
+      "source_url": "https://memberful.com/docs/configuration/branding/set-up-a-custom-domain",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-custom-domain-scope",
+      "provider": "Memberful",
+      "claim": "Scope of Memberful custom domains",
+      "value": "A custom domain only applies to pages hosted by Memberful; pages hosted on your external website already use your own domain",
+      "quote": "A custom domain only applies to pages hosted by Memberful. Pages hosted on your external website already use your own domain.",
+      "source_url": "https://memberful.com/docs/configuration/branding/set-up-a-custom-domain",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-wordpress",
+      "provider": "Memberful",
+      "claim": "Memberful WordPress integration",
+      "value": "WordPress plugin protects content server-side for members only",
+      "quote": "The Memberful WordPress plugin makes it easy to integrate Memberful with your WordPress website and protect content server-side, for members only.",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-member-crm",
+      "provider": "Memberful",
+      "claim": "Memberful member CRM and activity feed",
+      "value": "Central member data with individual history, custom metadata and account activity",
+      "quote": "Member CRM & activity feed. A central command for member data. Track individual history, manage custom metadata, and oversee all account activity without the clutter of a traditional CRM.",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-subscription-management",
+      "provider": "Memberful",
+      "claim": "Subscription types supported by Memberful",
+      "value": "Monthly, annual and custom subscriptions; choose what you pay; one-time payments; group subscriptions",
+      "quote": "Subscription management ... Monthly, annual, & custom subscriptions; Choose what you pay; One-time payments; Group subscriptions; International payment support",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-retention",
+      "provider": "Memberful",
+      "claim": "Memberful refunds, retention and staff tools",
+      "value": "Refunds, discounts, retention flows, built-in referral program, cancellation surveys, staff accounts",
+      "quote": "Refunds, discounts, retention flows. Issue refunds, launch promotional campaigns, and deploy smart retention logic to minimize churn. ... Built-in referral program; Automated retention discounts; Cancellation surveys; Staff accounts",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-email-templates",
+      "provider": "Memberful",
+      "claim": "Memberful transactional email templates",
+      "value": "Editable, responsive automated email templates for receipts, account notifications and other stages",
+      "quote": "Transactional email templates. Automated emails for every stage. Clean, responsive templates, from receipts to account notifications, that look great on any device.",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-white-label-email",
+      "provider": "Memberful",
+      "claim": "White-label transactional email through your own SMTP service",
+      "value": "Send Memberful account, order and subscription messages through your own SMTP server or transactional email service; Gmail cannot be used as the SMTP server",
+      "quote": "White-label transactional emails let you send Memberful account, order, and subscription messages through your own SMTP server or transactional email service. ... Enter the server, port, username, password, and sender information provided by your SMTP service. You can't use Gmail as your SMTP server.",
+      "source_url": "https://memberful.com/docs/configuration/emails/white-label-transactional-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-newsletter",
+      "provider": "Memberful",
+      "claim": "Memberful built-in newsletter posts and audience targeting",
+      "value": "Send posts as a members-only newsletter, publish to a Memberful-hosted website, or both; audience targeting for all members, active members on all plans, active members on select plans, or free and inactive members; scheduling; send test email; replies forwarded to account owner",
+      "quote": "Our posts feature is two features in one. It allows you to: Send posts via email — allowing you to send out a members-only newsletter. Publish posts to a Memberful-hosted website ... Your posts can be sent out to All members (including free members), or send a targeted newsletter to Active members on all plans, Active members on select plans, or Free and inactive members. ... You can schedule your post to be published or sent sometime in the future. ... Before you publish the post, click Send test email ... Replies from members will be forwarded to the account owner's email address.",
+      "source_url": "https://memberful.com/docs/overview/setup-guides/member-newsletter",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-newsletter-limits",
+      "provider": "Memberful",
+      "claim": "Memberful email sending limits and test-mode restrictions",
+      "value": "Up to 10 emails per day; posts cannot be sent via email or scheduled while in test mode; connect Stripe to enable",
+      "quote": "You can send up to 10 emails per day. You can't send posts via email or schedule them while in test mode. Connect to Stripe to enable that. If you need to send more than ten emails per day, contact us to discuss your use case and how we might support it.",
+      "source_url": "https://memberful.com/docs/overview/setup-guides/member-newsletter",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-member-profile",
+      "provider": "Memberful",
+      "claim": "Memberful member profile contents and integrations tracked",
+      "value": "Each member profile brings together account details, subscriptions, integrations, activity, invoices and email history; private notes; Members CSV export; integration status for Campaign Monitor, Kit, Discord, Drip, Mailchimp, MailerLite and Sailthru",
+      "quote": "Each member profile brings together account details, subscriptions, integrations, activity, invoices, and email history so you can manage the member from one place. ... Add a private note ... Open Integrations on the member's profile to review their status with Campaign Monitor, Kit, Discord, Drip, Mailchimp, MailerLite, and Sailthru.",
+      "source_url": "https://memberful.com/docs/member-management/subscription-management/admin-member-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-community-integrations",
+      "provider": "Memberful",
+      "claim": "Memberful community and platform integrations",
+      "value": "Integrations with Discord, Discourse and Circle; managed integrations include WordPress, Mailchimp, Discord and Kit; 18 integrations included including MailChimp and Kit",
+      "quote": "Easily integrate with the most popular community platforms like Discord, Discourse, and Circle. ... Managed integrations: WordPress; Mailchimp; Discord; Kit; Many more… ... Integrations: 18 integrations included, including email tools like MailChimp and Kit",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-content-types",
+      "provider": "Memberful",
+      "claim": "Content types Memberful supports",
+      "value": "Podcasts, newsletters, communities, courses and downloads; digital downloads can be sold standalone or included with plans",
+      "quote": "Support for all types of content: Podcasts; Newsletters; Communities; Courses; Downloads ... Sell downloads (such as PDFs or MP3s) as standalone products or include them with your plans.",
+      "source_url": "https://memberful.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-feature-included",
+      "provider": "Memberful",
+      "claim": "Features included in every Memberful plan",
+      "value": "Free and paid trials, free registration, group plans, one-time payments, monthly/annual/weekly billing, choose what to pay, coupons and discounts, custom fields, 15 language translations, global tax collection, gift purchases",
+      "quote": "Coupons and discounts; Custom fields; 15 language translations; Global tax collection; Gift purchases; Free and paid trials; Free registration; Group plans; One-time payments; Monthly, annual, weekly; Choose what to pay",
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mf-taxes",
+      "provider": "Memberful",
+      "claim": "Regions where Memberful tax collection is available",
+      "value": "Tax collection is available in the United States, European Union, United Kingdom, Canada and Australia",
+      "quote": "Tax collection is available in the United States, European Union, United Kingdom, Canada, and Australia.",
+      "source_url": "https://memberful.com/docs/configuration/taxes/collect-taxes",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

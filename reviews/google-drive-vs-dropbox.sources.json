@@ -1,0 +1,357 @@
+{
+  "page": "store/site/reviews/google-drive-vs-dropbox.html",
+  "primary_keyword": "google drive vs dropbox",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, storage allowances, sharing permissions, Office integrations, sync features and version-history windows were checked against Google's and Dropbox's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Google's and Dropbox's official pricing, plan and help pages are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or feature names from the source. Dropbox's plans page had the 'Billed yearly' toggle selected by default when checked, so its displayed monthly prices are yearly-billed figures; Google One's plans page had the monthly view selected by default with an 'Annual — Save up to 16%' toggle. Pros, cons and verdicts are editorial assessments based on these cited facts, not hands-on lab benchmarks, user surveys or ratings.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:google-drive:pricing}}",
+      "program": "Google Drive / Google One",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:dropbox:pricing}}",
+      "program": "Dropbox",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "gdrive-free-storage",
+      "provider": "Google Drive",
+      "claim": "Free storage included with a Google Account",
+      "value": "Up to 15 GB of free storage shared across Gmail, Google Drive and Google Photos",
+      "quote": "Each Google Account includes up to 15 GB of storage, which is shared across Gmail, Google Drive, and Google Photos.",
+      "source_url": "https://support.google.com/drive/answer/9312312?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-one-basic",
+      "provider": "Google One",
+      "claim": "Google One Basic plan price and storage",
+      "value": "100 GB total storage for $1.99/month in the monthly view; share storage with up to 5 others",
+      "quote": "Recommended Basic (100 GB) $1.99/mo Get started Share storage with up to 5 others check 100 GB total storage for Google Photos, Drive & Gmail",
+      "source_url": "https://one.google.com/about/plans?hl=en-US",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-one-ai-plus",
+      "provider": "Google One",
+      "claim": "Google AI Plus plan price and storage",
+      "value": "2 TB total storage for $9.99/month in the monthly view",
+      "quote": "Google AI Plus (2 TB) $9.99/mo Get started Share storage with up to 5 others Get access to new and powerful features check 2 TB total storage for Google Photos, Drive & Gmail",
+      "source_url": "https://one.google.com/about/plans?hl=en-US",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-one-ai-pro",
+      "provider": "Google One",
+      "claim": "Google AI Pro plan price and storage",
+      "value": "5 TB total storage for $19.99/month in the monthly view",
+      "quote": "Google AI Pro (5 TB) $19.99/mo Get started Share storage with up to 5 others Get access to new and powerful features check 5 TB total storage for Google Photos, Drive & Gmail",
+      "source_url": "https://one.google.com/about/plans?hl=en-US",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "google-one-billing-share",
+      "provider": "Google One",
+      "claim": "Google One billing toggle and storage sharing",
+      "value": "Monthly view selected by default; annual view advertised as saving up to 16%; storage can be shared with up to 5 others; cancel anytime",
+      "quote": "Monthly Annual Save up to 16% ... Share storage with up to 5 others ... Cancel anytime.",
+      "source_url": "https://one.google.com/about/plans?hl=en-US",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-basic",
+      "provider": "Dropbox",
+      "claim": "Dropbox Basic free plan storage",
+      "value": "2 GB free to store and share files",
+      "quote": "Basic Free 2 GB to store and share your files",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-plus-price-storage",
+      "provider": "Dropbox",
+      "claim": "Dropbox Plus price, billing view and storage",
+      "value": "$9.99/month in the yearly-billed view for 1 person with 2 TB (2,000 GB) of storage",
+      "quote": "Plus ... $9.99 / month ... For 1 person 2 TB of storage ... Storage 2,000 GB of storage ... Choose your billing cycle ... Billed monthly ... Billed yearly (selected)",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-plus-features",
+      "provider": "Dropbox",
+      "claim": "Dropbox Plus features",
+      "value": "Sync files across unlimited devices, 30 days to restore deleted files, flexible sharing, transfer files up to 50 GB, edit PDFs and get signatures",
+      "quote": "Sync files across unlimited devices 30 days to restore deleted files Flexible sharing Transfer files up to 50 GB Edit PDFs and get signatures",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-plus-rewind",
+      "provider": "Dropbox",
+      "claim": "Dropbox Plus includes Dropbox Rewind",
+      "value": "Dropbox Plus offers 2 TB of space plus advanced syncing, security and file recovery features, including Dropbox Rewind to undo a large number of changes at once",
+      "quote": "The Dropbox Plus plan offers 2 TB of space, as well as advanced syncing, security, and file recovery features. ... Dropbox Rewind lets you undo a large number of changes at once.",
+      "source_url": "https://help.dropbox.com/plans/dropbox-plus",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-standard",
+      "provider": "Dropbox",
+      "claim": "Dropbox Standard price, storage and features",
+      "value": "$15/user/month in the yearly-billed view for 1 person or more; starts at 3 TB for the team; 180-day restore history; password protect files; transfer files up to 100 GB; team folders and admin controls",
+      "quote": "Standard ... $15 / user / month ... For 1 person or more Starts at 3 TB for the team ... 180 days to restore deleted files Flexible sharing Password protect files Transfer files up to 100 GB ... Team folders for organization Manage team sharing Create groups and roles Admin control",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-advanced",
+      "provider": "Dropbox",
+      "claim": "Dropbox Advanced price, storage and features",
+      "value": "$24/user/month in the yearly-billed view for 3 people or more; starts at 15 TB for the team; 1-year restore history; end-to-end encryption, advanced key management, compliance tracking and single sign-on",
+      "quote": "Advanced ... $24 / user / month ... For 3 people or more Starts at 15 TB for the team ... 1 year to restore deleted files ... End-to-end encryption Advanced key management Compliance tracking Single sign-on",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-billing-view",
+      "provider": "Dropbox",
+      "claim": "Dropbox plans page default billing view",
+      "value": "The plans page showed 'Billed yearly' selected by default when checked on 2026-12-31",
+      "quote": "Billed monthly [unchecked] ... Billed yearly [checked]",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-trial",
+      "provider": "Dropbox",
+      "claim": "Dropbox free trial advertised on plans page",
+      "value": "Page title advertises a 30-day free trial; Standard and Advanced cards show 'Try for free or buy now'",
+      "quote": "Find Your Dropbox Plan | Get 30 Days Free Trial ... Try for free or buy now",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-roles",
+      "provider": "Google Drive",
+      "claim": "Google Drive access roles",
+      "value": "Viewer can view but not change, comment or share; Commenter can make comments and suggestions; Editor can open, edit, delete or move files and add new files; editors can change permissions and share by default",
+      "quote": "Viewer: People can view the file or folder and open all files within a shared folder. They cannot make changes, add comments, or share the item. Commenter: People can make comments and suggestions on files. ... Editor: People can open, edit, delete, or move any files within the folder, as well as add new files. Editors can also change permissions and share items with others by default.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-link-access",
+      "provider": "Google Drive",
+      "claim": "Google Drive general link access options",
+      "value": "Restricted means only people given access can open; Anyone with the link means anyone on the internet with the link can open the file without signing in to a Google Account and can view it",
+      "quote": "Restricted: Only people who have been given access can open the file. Anyone with the link: Anyone on the internet who has the link can open the file without signing in to a Google Account. Anyone with the link can view it.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-folder-inheritance",
+      "provider": "Google Drive",
+      "claim": "Google Drive folder permission inheritance",
+      "value": "Files and subfolders inherit folder sharing permissions; you cannot give someone less access to a single file than they have to its parent folder",
+      "quote": "When you share a folder, all files and subfolders inside it inherit those same sharing permissions. You cannot give someone less access to a specific file than they have to its parent folder.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-sharing-limits",
+      "provider": "Google Drive",
+      "claim": "Google Drive sharing limits",
+      "value": "A single file can be shared with up to 600 individual email addresses; a Google file can be actively edited on up to 100 open tabs or devices at the same time",
+      "quote": "You can share a single file with up to 600 individual email addresses. A Google file can only be actively edited on up to 100 open tabs or devices at the same time.",
+      "source_url": "https://support.google.com/drive/answer/2494822?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-folder-roles",
+      "provider": "Dropbox",
+      "claim": "Dropbox shared file and folder roles",
+      "value": "Shared files and folders have owner, editor and viewer roles; Can edit lets a member add, edit, delete, share or download files; Can view lets a member view, download, share and comment but not add, edit or delete files",
+      "quote": "Can edit: Any team member you give this permission to can add, edit, delete, share, or download files in that folder. Can view: Any team member you give this permission to can view, download, share, and comment on files in the shared folder, but not add, edit, or delete files. ... Members of a shared file or folder can have one of three roles: owner, editor, or viewer.",
+      "source_url": "https://help.dropbox.com/share/set-file-folder-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-link-permissions-plans",
+      "provider": "Dropbox",
+      "claim": "Which Dropbox plans include link password, expiry and download controls",
+      "value": "Passwords, expiration dates and disabling downloads for shared links are available to customers on Dropbox Professional, Essentials, Standard, Advanced, Business, Business Plus and Enterprise; the plans page comparison marks these rows as not included on Plus",
+      "quote": "The features listed below are only available to customers on Dropbox Professional, Essentials, Standard, Advanced, Business, Business Plus, and Enterprise. ... Password-protected links: - [Plus] ... Disable downloads: - [Plus] ... Custom expiration dates: - [Plus]",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-link-controls",
+      "provider": "Dropbox",
+      "claim": "Dropbox shared link password, expiry and download controls",
+      "value": "Customers on eligible plans can add a password to a shared link, set an expiration date after which the link is disabled, and disable downloads through Dropbox",
+      "quote": "When someone opens the link, they'll need the password to see its contents. ... People can access the shared link only until the expiration date. After the expiration date, the link is disabled. ... Disabling downloads for a shared link prevents people from downloading the contents of a link through Dropbox.",
+      "source_url": "https://help.dropbox.com/share/set-link-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-direct-share-downloads",
+      "provider": "Dropbox",
+      "claim": "Download permissions on Dropbox direct sharing",
+      "value": "Downloads cannot be disabled when using direct sharing; shared links must be used to set download permissions",
+      "quote": "Downloads can’t be disabled when using direct sharing. To set download permissions, use shared links.",
+      "source_url": "https://help.dropbox.com/share/set-file-folder-permissions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-office-editing",
+      "provider": "Google Drive",
+      "claim": "Editing Microsoft Office files with Google Docs, Sheets and Slides",
+      "value": "You can edit, download and convert Microsoft Office files in Google Docs, Sheets and Slides; edit the file using Office Compatibility Mode or edit it directly in Google Docs, Sheets or Slides",
+      "quote": "You can edit, download, and convert Microsoft® Office files in Google Docs, Sheets, and Slides. To edit an Office file, you can either: Edit the file using Office Compatibility Mode (OCM) Edit the file directly in Google Docs, Sheets, or Slides.",
+      "source_url": "https://support.google.com/docs/answer/6055139?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-ocm",
+      "provider": "Google Drive",
+      "claim": "Office Compatibility Mode browser requirement",
+      "value": "Office Compatibility Mode can only be used with Google Docs, Sheets and Slides in a Chrome browser on your computer",
+      "quote": "You can only use OCM using a Chrome browser on your computer.",
+      "source_url": "https://support.google.com/docs/answer/6055139?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-desktop-office",
+      "provider": "Google Drive",
+      "claim": "Google Drive for desktop with Microsoft Office and offline access",
+      "value": "With Google Drive for desktop and Microsoft Office you can work in Microsoft Office and sync files to Google Drive, work in Microsoft Office files with others in real time, send and save files with Microsoft Outlook, and work on files offline including shared drive files",
+      "quote": "When you use Google Drive for desktop with Microsoft Office, you can: Work in Microsoft Office & sync files to Google Drive Work in Microsoft Office files with others in real time Send & save files with Microsoft Outlook Use files offline: Work on files and folders even without the internet. This includes files from shared drives.",
+      "source_url": "https://support.google.com/drive/answer/10838124?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-stream-mirror",
+      "provider": "Google Drive",
+      "claim": "Google Drive for desktop streaming and mirroring",
+      "value": "Streaming a file uses almost no computer space while mirroring downloads a full copy to your computer; shared files can fill your hard drive if you sync them but do not count against your Google storage",
+      "quote": "Streaming a file uses almost no computer space, but mirroring downloads a full copy directly to your computer. Shared files can fill up your hard drive if you sync them, but they never count against your Google space.",
+      "source_url": "https://support.google.com/drive/answer/10838124?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-file-versions",
+      "provider": "Google Drive",
+      "claim": "Google Drive file version retention",
+      "value": "A Drive file version might be permanently deleted after 30 days or if there are 100 newer versions",
+      "quote": "A version might be permanently deleted after 30 days or if there are 100 newer versions.",
+      "source_url": "https://support.google.com/drive/answer/2409045?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gdrive-trash",
+      "provider": "Google Drive",
+      "claim": "Google Drive Trash retention",
+      "value": "Files remain in Trash for 30 days, then are deleted forever",
+      "quote": "Files remain in Trash for 30 days, then they’re deleted forever.",
+      "source_url": "https://support.google.com/drive/answer/1716222?hl=en",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-sync",
+      "provider": "Dropbox",
+      "claim": "Dropbox automatic file sync",
+      "value": "When you sync files with Dropbox, files are kept up to date everywhere; a change on one device is automatically updated everywhere else",
+      "quote": "When you sync files with Dropbox, those files are kept up to date everywhere you use Dropbox. This means that if you add or make changes to a file from one device, the file is automatically updated everywhere else.",
+      "source_url": "https://help.dropbox.com/sync/sync-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-selective-sync",
+      "provider": "Dropbox",
+      "claim": "Dropbox selective sync availability and behavior",
+      "value": "Selective sync is available to all Dropbox users including Basic and lets you add or remove folders from your hard drive to save space without deleting the files",
+      "quote": "This feature is available to all Dropbox users, including those on Dropbox Basic. ... Selective sync is a feature in the Dropbox desktop app that allows you to add or remove Dropbox folders from your hard drive to save space on your computer without deleting the files themselves.",
+      "source_url": "https://help.dropbox.com/sync/selective-sync-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-lan-sync",
+      "provider": "Dropbox",
+      "claim": "Dropbox LAN sync behavior and availability",
+      "value": "LAN sync uses your local area network to sync files stored on that LAN, which may speed up syncing for those files; available to all Dropbox users unless otherwise stated",
+      "quote": "Enabling LAN sync tells Dropbox to use your LAN to sync files that are stored on your LAN, which may speed up syncing for those files. ... The information in this article applies to all Dropbox users, unless otherwise stated.",
+      "source_url": "https://help.dropbox.com/sync/lan-sync-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-online-only",
+      "provider": "Dropbox",
+      "claim": "Dropbox online-only files",
+      "value": "Online-only files are stored in the cloud and do not take up storage space on your computer or mobile device; files available offline can be opened without internet access",
+      "quote": "Online-only: An online-only file is stored in the cloud and won’t take up storage space on your computer or mobile device. Available offline: If a file is available offline, you can open it from the Dropbox folder on your computer or from your mobile device without needing access to the internet.",
+      "source_url": "https://help.dropbox.com/sync/make-files-online-only",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-version-retention",
+      "provider": "Dropbox",
+      "claim": "Dropbox version history retention by plan",
+      "value": "Basic, Plus and Family have 30 days; Professional, Essentials, Business and Standard have 180 days; Business Plus, Advanced and Enterprise have 365 days",
+      "quote": "Dropbox Basic, Plus, and Family customers have 30 days. Dropbox Professional, Essentials, Business, and Standard customers have 180 days. Dropbox Business Plus, Advanced, and Enterprise customers have 365 days.",
+      "source_url": "https://help.dropbox.com/delete-restore/version-history-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-version-exclusions",
+      "provider": "Dropbox",
+      "claim": "Dropbox version history scope",
+      "value": "Version history lets you view, compare and restore previous versions of files and folders; it does not apply to web-based files such as Google Docs/Sheets/Slides, Paper docs or Microsoft Office Online files",
+      "quote": "Version history is a feature that helps you view all of the changes made to a file or folder over a certain period, compare versions, and restore previous versions of those files and folders. ... Version history doesn’t apply to web-based files, like Google Docs/Sheets/Slides, Paper docs, or Microsoft Office Online files.",
+      "source_url": "https://help.dropbox.com/delete-restore/version-history-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-sync-claim",
+      "provider": "Dropbox",
+      "claim": "Dropbox marketing description of its sync technology",
+      "value": "Dropbox's plans page lists 'Best-in-class sync technology' as a feature; this is the vendor's own description, not an independent benchmark",
+      "quote": "Best-in-class sync technology",
+      "source_url": "https://www.dropbox.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-office-integration",
+      "provider": "Dropbox",
+      "claim": "Microsoft Office for Dropbox integration",
+      "value": "Available to all Dropbox users; lets you open Office files stored in Dropbox, make changes in the Office mobile and web apps and save changes back to Dropbox; editable file types and limits shown are docx (<100 MB), xlsx (<100 MB) and pptx (<2 GB)",
+      "quote": "The information in this article applies to all Dropbox users. This integration lets you open Office files stored in your Dropbox, make changes in the Office mobile and web apps, and save those changes directly back to your Dropbox. ... docx (<100 MB) .xlsx (<100 MB) .pptx (<2 GB)",
+      "source_url": "https://help.dropbox.com/integrations/microsoft-office-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-office-place",
+      "provider": "Dropbox",
+      "claim": "Dropbox as a Place in Microsoft Office 365",
+      "value": "Adding Dropbox as a Place lets you save to, open from and share using Dropbox from Word, Excel and PowerPoint; requirements are a Windows computer, Dropbox desktop app version 29 or later, and Microsoft Office 365",
+      "quote": "Add Dropbox as a Place to open, share, and save files using Dropbox from within Microsoft Word, Excel, and PowerPoint. ... Requirements To add Dropbox as a Place in Office, you must: Use a Windows computer Run version 29 of the Dropbox desktop app or later Run Microsoft Office 365",
+      "source_url": "https://help.dropbox.com/integrations/adding-place-microsoft-office",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dropbox-slack",
+      "provider": "Dropbox",
+      "claim": "Dropbox integration for Slack",
+      "value": "Available to all Dropbox users; lets you search for and send Dropbox files from Slack, save files to Dropbox and view previews of shared Dropbox files in Slack",
+      "quote": "This article describes a feature available to all Dropbox users. ... With the Dropbox integration for Slack, you can search for and send Dropbox files directly from Slack, save files to Dropbox, and view previews of shared Dropbox files directly in Slack.",
+      "source_url": "https://help.dropbox.com/integrations/slack-app",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

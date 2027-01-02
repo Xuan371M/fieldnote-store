@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Loan Repayment Calculator — Payment, Interest &amp; Payoff Date | Fieldnote</title>
+<meta name="description" content="Free student loan calculator: enter balance, APR, repayment term, extra monthly payment and grace period to estimate your monthly payment, total interest, payoff date with and without extra payments and interest saved. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/student-loan-repayment-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Student Loan Repayment Calculator — Payment, Interest &amp; Payoff Date | Fieldnote">
+<meta property="og:description" content="Free student loan calculator: enter balance, APR, repayment term, extra monthly payment and grace period to estimate your monthly payment, total interest, payoff date with and without extra payments and interest saved. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/student-loan-repayment-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Student Loan Repayment Calculator — Payment, Interest &amp; Payoff Date | Fieldnote">
+<meta name="twitter:description" content="Free student loan calculator: enter balance, APR, repayment term, extra monthly payment and grace period to estimate your monthly payment, total interest, payoff date with and without extra payments and interest saved. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .preset-btn{padding:7px 11px;font-size:13px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.preset-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+.checks{display:flex;align-items:flex-start;gap:9px;margin:-2px 0 14px;font-size:14px;color:var(--ink);line-height:1.4}
+.checks input{width:17px;height:17px;margin-top:2px;accent-color:var(--teal);flex:none}
+.checks label{font-weight:600}
+input[type="date"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="date"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Student Loan Repayment Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Student loan calculator · No sign-up</div>
+      <h1>Student Loan Repayment Calculator</h1>
+      <p class="lede">Estimate your student loan payment before you commit to a repayment plan. Enter your balance, APR, repayment term, extra monthly payment, grace period and loan start date to see your scheduled monthly payment, total interest, payoff date with and without extra payments, interest saved and a year-by-year amortization summary.</p>
+      <p class="hero-note">Estimates only: real servicers may capitalize interest differently, round payments differently or place you on a different repayment plan. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your student loan</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Loan balance and rate</div>
+          <div class="field">
+            <label for="balance">Loan balance ($)</label>
+            <input id="balance" type="number" inputmode="decimal" step="100" min="0" value="30000" placeholder="30000">
+            <span class="hint">Outstanding principal at the start of the grace period (or today if your loan is already in repayment).</span>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="apr">APR (%)</label>
+              <input id="apr" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="6.5" placeholder="6.5">
+              <span class="hint">Annual percentage rate. Enter 0 for a 0% loan.</span>
+            </div>
+            <div class="field">
+              <label for="term-months">Repayment term (months)</label>
+              <input id="term-months" type="number" inputmode="numeric" step="1" min="1" max="600" value="120" placeholder="120">
+              <span class="hint">Whole number of monthly payments, up to 600.</span>
+            </div>
+          </div>
+          <div class="preset-row" role="group" aria-label="Term presets" style="margin-top:-4px">
+            <button type="button" class="preset-btn" data-term="60" aria-pressed="false">5 yr · 60 mo</button>
+            <button type="button" class="preset-btn" data-term="120" aria-pressed="true">10 yr · 120 mo</button>
+            <button type="button" class="preset-btn" data-term="180" aria-pressed="false">15 yr · 180 mo</button>
+            <button type="button" class="preset-btn" data-term="240" aria-pressed="false">20 yr · 240 mo</button>
+            <button type="button" class="preset-btn" data-term="300" aria-pressed="false">25 yr · 300 mo</button>
+          </div>
+
+          <div class="form-subhead">Grace period and dates</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="grace-months">Grace period (months)</label>
+              <input id="grace-months" type="number" inputmode="numeric" step="1" min="0" max="60" value="6" placeholder="6">
+              <span class="hint">Months after the loan start date before the first payment is due (0–60).</span>
+            </div>
+            <div class="field">
+              <label for="start-date">Loan start date</label>
+              <input id="start-date" type="date" value="">
+              <span class="hint">Date the loan starts (or today). Payoff dates count from here, including the grace period.</span>
+            </div>
+          </div>
+          <div class="checks">
+            <input id="grace-accrues" type="checkbox" checked>
+            <label for="grace-accrues">Interest accrues during grace (typical for unsubsidized loans)</label>
+          </div>
+
+          <div class="form-subhead">Extra payments</div>
+          <div class="field">
+            <label for="extra-monthly">Extra monthly payment ($)</label>
+            <input id="extra-monthly" type="number" inputmode="decimal" step="10" min="0" value="0" placeholder="0">
+            <span class="hint">Optional amount added to every scheduled payment and applied to principal. Enter 0 for no extra payment.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your estimate</h2>
+          <p class="panel-sub" id="results-sub">Enter your loan details to see an estimate.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Monthly payment</div>
+              <div class="v" id="out-monthly">—</div>
+              <div class="s" id="out-monthly-sub">scheduled payment</div>
+            </div>
+            <div class="stat">
+              <div class="k">Payoff time</div>
+              <div class="v" id="out-payoff">—</div>
+              <div class="s" id="out-payoff-sub">with extra payments</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total interest</div>
+              <div class="v" id="out-interest">—</div>
+              <div class="s" id="out-interest-sub">including grace period interest</div>
+            </div>
+            <div class="stat">
+              <div class="k">Interest saved</div>
+              <div class="v" id="out-saved">—</div>
+              <div class="s" id="out-saved-sub">from extra monthly payments</div>
+            </div>
+          </div>
+
+          <div class="note" id="payoff-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Student loan calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Loan balance</td><td class="num" id="bd-balance">—</td></tr>
+                <tr><td>APR</td><td class="num" id="bd-apr">—</td></tr>
+                <tr><td>Repayment term</td><td class="num" id="bd-term">—</td></tr>
+                <tr><td>Grace period</td><td class="num" id="bd-grace">—</td></tr>
+                <tr><td>Interest during grace</td><td class="num" id="bd-grace-interest">—</td></tr>
+                <tr class="total"><td>Balance at repayment start</td><td class="num" id="bd-start-balance">—</td></tr>
+                <tr><td>Monthly payment (scheduled)</td><td class="num" id="bd-monthly">—</td></tr>
+                <tr><td>Extra monthly payment</td><td class="num" id="bd-extra">—</td></tr>
+                <tr><td>Total monthly payment (with extra)</td><td class="num" id="bd-total-monthly">—</td></tr>
+                <tr><td>Payoff date without extra</td><td class="num" id="bd-payoff-without">—</td></tr>
+                <tr><td>Payoff date with extra</td><td class="num" id="bd-payoff-with">—</td></tr>
+                <tr><td>Total interest without extra</td><td class="num" id="bd-interest-without">—</td></tr>
+                <tr><td>Total interest with extra</td><td class="num" id="bd-interest">—</td></tr>
+                <tr><td>Interest saved by extra payments</td><td class="num" id="bd-saved">—</td></tr>
+                <tr class="total"><td>Total paid with extra (balance + interest)</td><td class="num" id="bd-total-paid">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-family:Georgia,'Times New Roman',serif;font-size:18px;margin:20px 0 2px">Amortization summary</h3>
+          <p class="hint">Yearly totals from the payment schedule, including any extra monthly payment. Grace period months are not shown as payments.</p>
+          <div class="table-scroll">
+            <table class="data" id="amort-table">
+              <caption class="visually-hidden">Yearly amortization summary</caption>
+              <thead>
+                <tr><th scope="col">Year</th><th scope="col" class="num">Payments</th><th scope="col" class="num">Principal</th><th scope="col" class="num">Interest</th><th scope="col" class="num">Remaining balance</th></tr>
+              </thead>
+              <tbody id="amort-body">
+                <tr><td colspan="5">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="worked-note" hidden></div>
+          <p class="hint" style="margin-top:10px">This calculator is an estimate for planning, not a loan offer or financial advice. Lenders and servicers may calculate interest daily, round payments differently, capitalize unpaid interest at different points or place you on an income-driven plan. Check your servicer's disclosure and your repayment plan terms before making decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the student loan math works</h2><span>Transparent formulas and assumptions</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Grace period and balance at repayment start</h3>
+          <p>During the grace period no payments are due. When the <strong>interest accrues during grace</strong> box is checked (typical for unsubsidized loans), monthly interest compounds on the balance and is added to principal when repayment begins:</p>
+          <p><strong>P = B × (1 + r)<sup>g</sup></strong></p>
+          <p>where B is your loan balance, r is the monthly rate (APR ÷ 12 ÷ 100) and g is the grace period in months. For example, $10,000 at 6% APR with a 6-month grace period becomes 10,000 × 1.005<sup>6</sup> = <strong>$10,303.78</strong>, adding <strong>$303.78</strong> of interest. Uncheck the box for subsidized loans where no interest accrues during grace; then P = B.</p>
+        </div>
+        <div class="card">
+          <h3>Monthly payment</h3>
+          <p>The scheduled payment is the standard fixed-rate amortization payment on the balance at repayment start:</p>
+          <p><strong>M = P × r ÷ (1 − (1 + r)<sup>−n</sup>)</strong></p>
+          <p>where P is the balance at repayment start, r is the monthly interest rate and n is the repayment term in months. When the APR is 0%, the payment is simply P ÷ n. Your servicer sets the actual payment, which may differ slightly because of rounding or an income-driven plan.</p>
+        </div>
+        <div class="card">
+          <h3>Total interest and payoff dates</h3>
+          <p>The calculator simulates each payment month: interest = remaining balance × monthly rate, and the rest of the payment reduces principal. <strong>Total interest</strong> is the grace period interest plus the sum of all monthly interest charges.</p>
+          <p><strong>Payoff date without extra</strong> = loan start date + grace months + repayment term − 1 month. <strong>Payoff date with extra</strong> = loan start date + grace months + months actually paid − 1 month. The first payment is due after the grace period, so a loan started on 2027-01-01 with a 6-month grace period and a 60-month term finishes on 2032-06-01.</p>
+        </div>
+        <div class="card">
+          <h3>Extra payments and interest saved</h3>
+          <p>An extra monthly payment is added to the scheduled payment each month and goes entirely toward principal. Because interest is charged on the remaining balance, a lower balance reduces future interest, so the loan is paid off sooner and costs less overall. <strong>Interest saved</strong> = total interest without extra − total interest with extra; <strong>months saved</strong> = repayment term − months actually paid.</p>
+          <p>Assumptions: fixed APR for the whole term, monthly compounding, payments made at the end of each month, no prepayment penalty, no missed payments, no capitalization of unpaid interest after repayment starts and no fees.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — no grace, no extra</h3>
+          <p>$10,000 balance, 6% APR, 60-month term, 0 grace months, $0 extra, start date 2027-01-01:</p>
+          <ul>
+            <li>Monthly rate = 6% ÷ 12 = 0.5%; balance at repayment start = <strong>$10,000</strong></li>
+            <li>Monthly payment = 10,000 × 0.005 ÷ (1 − 1.005<sup>−60</sup>) = <strong>$193.33</strong></li>
+            <li>Total interest = 193.328 × 60 − 10,000 = <strong>$1,599.68</strong></li>
+            <li>Payoff date = 2027-01-01 + 60 − 1 months = <strong>2031-12-01</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — extra payment saves time and interest</h3>
+          <p>Same $10,000 loan at 6% APR over 60 months, now with <strong>$100 extra</strong> per month (start date 2027-01-01):</p>
+          <ul>
+            <li>Scheduled payment stays <strong>$193.33</strong>; you pay $293.33 per month</li>
+            <li>The balance clears in <strong>38 months</strong> instead of 60 (22 months sooner)</li>
+            <li>Payoff date moves from 2031-12-01 to <strong>2030-02-01</strong></li>
+            <li>Total interest falls from $1,599.68 to <strong>$991.06</strong>, saving <strong>$608.62</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Plan the whole monthly budget</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>A formula-driven monthly budget planner and debt payoff calculator in one Excel workbook — plan every category, track actual spending, and see your debt-free date with a Snowball or Avalanche payoff plan.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote free tools</div>
+          <h3>More money calculators</h3>
+          <p>Compare debt payoff strategies or estimate a mortgage payment with the other free Fieldnote calculators, or browse every workbook in the storefront.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/debt-payoff-calculator.html">Debt Payoff Calculator</a>
+            <a class="btn ghost small" href="../tools/mortgage-payment-calculator.html">Mortgage Calculator</a>
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var MAX_BALANCE = 1000000;
+  var MAX_APR = 100;
+  var MAX_TERM_MONTHS = 600;
+  var MAX_GRACE_MONTHS = 60;
+
+  function parseNumber(raw, label, allowZero, opts) {
+    opts = opts || {};
+    if (raw === null || raw === undefined) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be a number.");
+      return null;
+    }
+    if (value < 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      return null;
+    }
+    if (!allowZero && value === 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be greater than 0.");
+      return null;
+    }
+    if (opts.max !== undefined && value > opts.max) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be " + opts.max + " or less.");
+      return null;
+    }
+    return value;
+  }
+
+  function parseIsoDate(raw) {
+    if (raw === null || raw === undefined) return null;
+    var m = String(raw).trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!m) return null;
+    var y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    var dt = new Date(Date.UTC(y, mo - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+    return { y: y, m: mo, d: d };
+  }
+
+  function addMonths(dateObj, months) {
+    var dt = new Date(Date.UTC(dateObj.y, dateObj.m - 1 + months, 1));
+    var last = new Date(Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth() + 1, 0)).getUTCDate();
+    dt.setUTCDate(Math.min(dateObj.d, last));
+    return dt.toISOString().slice(0, 10);
+  }
+
+  var balance = parseNumber(inputs.balance, "loan balance", true, { max: MAX_BALANCE });
+  var apr = parseNumber(inputs.apr, "APR", true, { max: MAX_APR });
+  var termMonths = parseNumber(inputs.termMonths, "repayment term in months", false);
+  if (termMonths !== null && (Math.floor(termMonths) !== termMonths || termMonths < 1 || termMonths > MAX_TERM_MONTHS)) {
+    errors.push("Repayment term must be a whole number between 1 and " + MAX_TERM_MONTHS + " months.");
+  }
+  var extraMonthly = parseNumber(inputs.extraMonthly, "extra monthly payment", true);
+  var graceMonths = parseNumber(inputs.graceMonths, "grace period in months", true);
+  if (graceMonths !== null && (Math.floor(graceMonths) !== graceMonths || graceMonths < 0 || graceMonths > MAX_GRACE_MONTHS)) {
+    errors.push("Grace period must be a whole number between 0 and " + MAX_GRACE_MONTHS + " months.");
+  }
+  var graceAccrues = inputs.graceAccrues === undefined ? true : !!inputs.graceAccrues;
+  var startDate = parseIsoDate(inputs.startDate);
+  if (!startDate) {
+    errors.push("Enter a valid loan start date (YYYY-MM-DD).");
+  }
+
+  if (errors.length) {
+    return {
+      ok: false,
+      errors: errors,
+      balance: null,
+      apr: null,
+      termMonths: null,
+      extraMonthly: null,
+      graceMonths: null,
+      graceAccrues: null,
+      startDate: null,
+      monthlyRate: null,
+      balanceAtRepayment: null,
+      graceInterest: null,
+      noLoan: null,
+      scheduledMonthlyPayment: null,
+      scheduledTotalInterest: null,
+      monthlyPayment: null,
+      payoffMonths: null,
+      payoffLabel: null,
+      payoffDateWithoutExtra: null,
+      payoffDateWithExtra: null,
+      totalInterest: null,
+      totalPayments: null,
+      interestSaved: null,
+      monthsSaved: null,
+      yearlySummary: null
+    };
+  }
+
+  var monthlyRate = apr / 100 / 12;
+  var balanceAtRepayment = graceAccrues ? balance * Math.pow(1 + monthlyRate, graceMonths) : balance;
+  var graceInterest = balanceAtRepayment - balance;
+  var noLoan = balance <= 0;
+  if (noLoan) {
+    balanceAtRepayment = 0;
+    graceInterest = 0;
+  }
+
+  var scheduledMonthlyPayment = 0;
+  if (!noLoan) {
+    if (monthlyRate === 0) {
+      scheduledMonthlyPayment = balanceAtRepayment / termMonths;
+    } else {
+      scheduledMonthlyPayment = (balanceAtRepayment * monthlyRate) / (1 - Math.pow(1 + monthlyRate, -termMonths));
+    }
+  }
+  var scheduledRepaymentInterest = noLoan ? 0 : Math.max(0, scheduledMonthlyPayment * termMonths - balanceAtRepayment);
+  var scheduledTotalInterest = graceInterest + scheduledRepaymentInterest;
+
+  var balanceNow = balanceAtRepayment;
+  var repaymentInterest = 0;
+  var totalPaymentsWithExtra = 0;
+  var payoffMonths = 0;
+  var schedule = [];
+  if (!noLoan) {
+    var guard = 0;
+    while (balanceNow > 1e-7 && guard < 12000) {
+      guard++;
+      var interest = balanceNow * monthlyRate;
+      var payment = scheduledMonthlyPayment + extraMonthly;
+      var principal = payment - interest;
+      if (principal >= balanceNow) {
+        principal = balanceNow;
+        payment = principal + interest;
+        balanceNow = 0;
+      } else {
+        balanceNow = balanceNow - principal;
+        if (balanceNow < 1e-7) balanceNow = 0;
+      }
+      repaymentInterest += interest;
+      totalPaymentsWithExtra += payment;
+      payoffMonths++;
+      schedule.push({ month: payoffMonths, payment: payment, interest: interest, principal: principal, balance: balanceNow });
+    }
+  }
+
+  var totalInterest = graceInterest + repaymentInterest;
+  var totalPayments = noLoan ? 0 : balance + totalInterest;
+  var interestSaved = noLoan ? 0 : Math.max(0, scheduledTotalInterest - totalInterest);
+  if (interestSaved < 0.005) interestSaved = 0;
+  var monthsSaved = noLoan ? 0 : termMonths - payoffMonths;
+  var payoffDateWithoutExtra = noLoan ? null : addMonths(startDate, graceMonths + termMonths - 1);
+  var payoffDateWithExtra = noLoan ? null : addMonths(startDate, graceMonths + payoffMonths - 1);
+
+  var payoffLabel;
+  if (noLoan) {
+    payoffLabel = "No loan needed";
+  } else {
+    var yearsPart = Math.floor(payoffMonths / 12);
+    var monthsPart = payoffMonths % 12;
+    payoffLabel = payoffMonths + (payoffMonths === 1 ? " month" : " months");
+    if (yearsPart > 0) {
+      payoffLabel += " (" + yearsPart + " yr" + (monthsPart > 0 ? " " + monthsPart + " mo" : "") + ")";
+    }
+  }
+
+  var yearlySummary = [];
+  for (var i = 0; i < schedule.length; i += 12) {
+    var chunk = schedule.slice(i, i + 12);
+    var paymentsSum = 0;
+    var principalSum = 0;
+    var interestSum = 0;
+    for (var j = 0; j < chunk.length; j++) {
+      paymentsSum += chunk[j].payment;
+      principalSum += chunk[j].principal;
+      interestSum += chunk[j].interest;
+    }
+    var opening = i === 0 ? balanceAtRepayment : yearlySummary[yearlySummary.length - 1].closingBalance;
+    yearlySummary.push({
+      year: Math.floor(i / 12) + 1,
+      months: chunk.length,
+      openingBalance: opening,
+      payments: paymentsSum,
+      principal: principalSum,
+      interest: interestSum,
+      closingBalance: chunk[chunk.length - 1].balance
+    });
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    balance: balance,
+    apr: apr,
+    termMonths: termMonths,
+    extraMonthly: extraMonthly,
+    graceMonths: graceMonths,
+    graceAccrues: graceAccrues,
+    startDate: startDate.y + "-" + String(startDate.m).padStart(2, "0") + "-" + String(startDate.d).padStart(2, "0"),
+    monthlyRate: monthlyRate,
+    balanceAtRepayment: balanceAtRepayment,
+    graceInterest: graceInterest,
+    noLoan: noLoan,
+    scheduledMonthlyPayment: scheduledMonthlyPayment,
+    scheduledTotalInterest: scheduledTotalInterest,
+    monthlyPayment: scheduledMonthlyPayment,
+    payoffMonths: payoffMonths,
+    payoffLabel: payoffLabel,
+    payoffDateWithoutExtra: payoffDateWithoutExtra,
+    payoffDateWithExtra: payoffDateWithExtra,
+    totalInterest: totalInterest,
+    totalPayments: totalPayments,
+    interestSaved: interestSaved,
+    monthsSaved: monthsSaved,
+    yearlySummary: yearlySummary
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function fmtMoney(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return "$" + Number(x).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtTrim(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return String(Math.round(x * 100) / 100);
+  }
+  function todayIso() {
+    var d = new Date();
+    var m = String(d.getMonth() + 1).padStart(2, "0");
+    var day = String(d.getDate()).padStart(2, "0");
+    return d.getFullYear() + "-" + m + "-" + day;
+  }
+
+  var termPresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-term]"));
+  var balanceEl = $("balance"), aprEl = $("apr"), termEl = $("term-months"), extraEl = $("extra-monthly");
+  var graceEl = $("grace-months"), startEl = $("start-date"), accruesEl = $("grace-accrues");
+  var msgEl = $("result-message"), payoffNote = $("payoff-note"), workedNote = $("worked-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function setPressed(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+  function setBlankResults() {
+    ["out-monthly", "out-payoff", "out-interest", "out-saved", "bd-balance", "bd-apr", "bd-term", "bd-grace", "bd-grace-interest", "bd-start-balance", "bd-monthly", "bd-extra", "bd-total-monthly", "bd-payoff-without", "bd-payoff-with", "bd-interest-without", "bd-interest", "bd-saved", "bd-total-paid"].forEach(function (id) {
+      $(id).textContent = "—";
+    });
+    $("out-monthly-sub").textContent = "scheduled payment";
+    $("out-payoff-sub").textContent = "with extra payments";
+    $("out-interest-sub").textContent = "including grace period interest";
+    $("out-saved-sub").textContent = "from extra monthly payments";
+    $("amort-body").innerHTML = '<tr><td colspan="5">—</td></tr>';
+    payoffNote.hidden = true;
+    workedNote.hidden = true;
+  }
+
+  function calculate() {
+    var inputs = {
+      balance: balanceEl.value,
+      apr: aprEl.value,
+      termMonths: termEl.value,
+      extraMonthly: extraEl.value,
+      graceMonths: graceEl.value,
+      graceAccrues: accruesEl.checked,
+      startDate: startEl.value
+    };
+
+    var termVal = parseFloat(termEl.value);
+    setPressed(termPresets, "data-term", isFinite(termVal) ? termVal : -1);
+
+    var result = calcTool(inputs);
+    lastResult = result;
+
+    if (!result.ok) {
+      showErrors(result.errors);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your estimate.";
+      return;
+    }
+    showErrors([]);
+
+    var r = result;
+    $("out-monthly").textContent = fmtMoney(r.monthlyPayment);
+    $("out-monthly-sub").textContent = r.noLoan
+      ? "no loan needed — balance is $0"
+      : "scheduled payment over " + fmtTrim(r.termMonths) + " months at " + fmtTrim(r.apr) + "% APR";
+    $("out-payoff").textContent = r.noLoan ? "No loan" : fmtTrim(r.payoffMonths) + " mo";
+    $("out-payoff-sub").textContent = r.noLoan
+      ? "nothing to repay"
+      : (r.extraMonthly > 0
+        ? fmtMoney(r.extraMonthly) + "/mo extra" + (r.monthsSaved > 0 ? " · " + r.monthsSaved + " months sooner" : "")
+        : "scheduled " + fmtTrim(r.termMonths) + "-month term");
+    $("out-interest").textContent = fmtMoney(r.totalInterest);
+    $("out-interest-sub").textContent = r.graceInterest > 0
+      ? fmtMoney(r.graceInterest) + " accrued during grace"
+      : "over the life of the loan";
+    $("out-saved").textContent = fmtMoney(r.interestSaved);
+    $("out-saved-sub").textContent = r.extraMonthly > 0
+      ? "vs. paying the scheduled amount only"
+      : "add an extra monthly payment to see savings";
+
+    $("results-sub").textContent = "For a " + fmtMoney(r.balance) + " balance at " + fmtTrim(r.apr) + "% APR over " + fmtTrim(r.termMonths) + " months with a " + fmtTrim(r.graceMonths) + "-month grace period (" + (r.graceAccrues ? "interest accrues" : "no grace interest") + "), starting " + r.startDate + (r.extraMonthly > 0 ? " and " + fmtMoney(r.extraMonthly) + "/mo extra" : "") + ".";
+
+    $("bd-balance").textContent = fmtMoney(r.balance);
+    $("bd-apr").textContent = fmtTrim(r.apr) + "%";
+    $("bd-term").textContent = fmtTrim(r.termMonths) + " months";
+    $("bd-grace").textContent = fmtTrim(r.graceMonths) + " months" + (r.graceAccrues ? " (interest accrues)" : " (no interest)");
+    $("bd-grace-interest").textContent = fmtMoney(r.graceInterest);
+    $("bd-start-balance").textContent = fmtMoney(r.balanceAtRepayment);
+    $("bd-monthly").textContent = fmtMoney(r.monthlyPayment);
+    $("bd-extra").textContent = fmtMoney(r.extraMonthly);
+    $("bd-total-monthly").textContent = r.noLoan ? "—" : fmtMoney(r.scheduledMonthlyPayment + r.extraMonthly);
+    $("bd-payoff-without").textContent = r.noLoan ? "No loan needed" : r.payoffDateWithoutExtra + " (" + r.termMonths + " payments)";
+    $("bd-payoff-with").textContent = r.noLoan ? "No loan needed" : r.payoffDateWithExtra + " (" + r.payoffMonths + " payments)";
+    $("bd-interest-without").textContent = fmtMoney(r.scheduledTotalInterest);
+    $("bd-interest").textContent = fmtMoney(r.totalInterest);
+    $("bd-saved").textContent = fmtMoney(r.interestSaved);
+    $("bd-total-paid").textContent = fmtMoney(r.totalPayments);
+
+    var amortBody = $("amort-body");
+    amortBody.innerHTML = "";
+    if (!r.yearlySummary.length) {
+      var emptyRow = document.createElement("tr");
+      var emptyCell = document.createElement("td");
+      emptyCell.colSpan = 5;
+      emptyCell.textContent = "No loan payments — the balance is $0.";
+      emptyRow.appendChild(emptyCell);
+      amortBody.appendChild(emptyRow);
+    } else {
+      r.yearlySummary.forEach(function (y) {
+        var tr = document.createElement("tr");
+        var cells = [
+          ["Year " + y.year + " (" + y.months + " mo)", false],
+          [fmtMoney(y.payments), true],
+          [fmtMoney(y.principal), true],
+          [fmtMoney(y.interest), true],
+          [fmtMoney(y.closingBalance), true]
+        ];
+        cells.forEach(function (c) {
+          var td = document.createElement("td");
+          td.textContent = c[0];
+          if (c[1]) td.className = "num";
+          tr.appendChild(td);
+        });
+        amortBody.appendChild(tr);
+      });
+    }
+
+    payoffNote.textContent = "";
+    var pn = document.createElement("p");
+    if (r.noLoan) {
+      pn.textContent = "No loan needed: your balance is $0, so there is nothing to repay.";
+    } else {
+      var baseText = "Without extra payments: payoff date " + r.payoffDateWithoutExtra + " after " + r.termMonths + " payments.";
+      if (r.extraMonthly > 0) {
+        baseText += " With " + fmtMoney(r.extraMonthly) + " extra each month: payoff date " + r.payoffDateWithExtra + " after " + r.payoffMonths + " payments" + (r.monthsSaved > 0 ? " (" + r.monthsSaved + " months sooner)" : "") + ", saving " + fmtMoney(r.interestSaved) + " in interest.";
+      } else {
+        baseText += " Add an extra monthly payment to see how much sooner the loan clears and how much interest it saves.";
+      }
+      pn.textContent = baseText;
+    }
+    payoffNote.appendChild(pn);
+    payoffNote.hidden = false;
+
+    var step = [];
+    if (r.noLoan) {
+      step.push("Balance is $0, so no payments are needed.");
+    } else {
+      if (r.graceMonths > 0 && r.graceAccrues) {
+        step.push("Grace period: " + fmtMoney(r.balance) + " × (1 + " + (Math.round(r.monthlyRate * 1000000) / 1000000) + ")^" + r.graceMonths + " = " + fmtMoney(r.balanceAtRepayment) + " at repayment start (grace interest " + fmtMoney(r.graceInterest) + ").");
+      } else {
+        step.push("Balance at repayment start: " + fmtMoney(r.balanceAtRepayment) + (r.graceMonths > 0 ? " (no interest accrues during the " + r.graceMonths + "-month grace period)." : " (no grace period)."));
+      }
+      if (r.monthlyRate === 0) {
+        step.push("Monthly payment at 0% APR: " + fmtMoney(r.balanceAtRepayment) + " ÷ " + fmtTrim(r.termMonths) + " = " + fmtMoney(r.scheduledMonthlyPayment) + ".");
+      } else {
+        step.push("Monthly rate: " + fmtTrim(r.apr) + "% ÷ 12 = " + (Math.round(r.monthlyRate * 1000000) / 1000000) + "; scheduled payment = " + fmtMoney(r.scheduledMonthlyPayment) + " over " + fmtTrim(r.termMonths) + " months.");
+      }
+      step.push("Total interest: " + fmtMoney(r.totalInterest) + " with extra payments vs. " + fmtMoney(r.scheduledTotalInterest) + " without extra; interest saved " + fmtMoney(r.interestSaved) + ".");
+      step.push("Payoff date: without extra " + r.payoffDateWithoutExtra + " (" + r.termMonths + " payments); with extra " + r.payoffDateWithExtra + " (" + r.payoffMonths + " payments).");
+    }
+    workedNote.textContent = "";
+    var wp = document.createElement("p");
+    var ws = document.createElement("strong");
+    ws.textContent = "Worked calculation: ";
+    wp.appendChild(ws);
+    wp.appendChild(document.createTextNode(step.join(" ")));
+    workedNote.appendChild(wp);
+    workedNote.hidden = false;
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Student Loan Repayment Calculator — enter valid loan details to calculate an estimate.";
+    } else {
+      var r = lastResult;
+      text = [
+        "Student Loan Repayment Calculator",
+        "Loan balance: " + fmtMoney(r.balance),
+        "APR: " + fmtTrim(r.apr) + "% · Repayment term: " + fmtTrim(r.termMonths) + " months",
+        "Grace period: " + fmtTrim(r.graceMonths) + " months (" + (r.graceAccrues ? "interest accrues" : "no interest") + ") · Start date: " + r.startDate,
+        "Balance at repayment start: " + fmtMoney(r.balanceAtRepayment) + " (grace interest " + fmtMoney(r.graceInterest) + ")",
+        "Monthly payment (scheduled): " + fmtMoney(r.monthlyPayment),
+        "Extra monthly payment: " + fmtMoney(r.extraMonthly),
+        "Payoff time with extra: " + r.payoffLabel,
+        "Payoff date without extra: " + (r.payoffDateWithoutExtra || "No loan needed"),
+        "Payoff date with extra: " + (r.payoffDateWithExtra || "No loan needed"),
+        "Total interest with extra: " + fmtMoney(r.totalInterest),
+        "Total interest without extra: " + fmtMoney(r.scheduledTotalInterest),
+        "Interest saved by extra payments: " + fmtMoney(r.interestSaved),
+        "Total paid with extra: " + fmtMoney(r.totalPayments)
+      ].join("\n");
+    }
+    function done(ok) {
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  termPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      termEl.value = btn.getAttribute("data-term");
+      calculate();
+    });
+  });
+  [balanceEl, aprEl, termEl, extraEl, graceEl, startEl, accruesEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    balanceEl.value = "30000";
+    aprEl.value = "6.5";
+    termEl.value = "120";
+    extraEl.value = "0";
+    graceEl.value = "6";
+    startEl.value = todayIso();
+    accruesEl.checked = true;
+    copyNote.hidden = true;
+    calculate();
+  });
+
+  if (!startEl.value) startEl.value = todayIso();
+  calculate();
+})();
+</script>
+</body>
+</html>

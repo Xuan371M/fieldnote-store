@@ -1,0 +1,706 @@
+{
+  "page": "store/site/reviews/hubspot-vs-pipedrive.html",
+  "primary_keyword": "hubspot vs pipedrive",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, feature and add-on claims were checked on 2026-12-31 (America/Los_Angeles) against HubSpot and Pipedrive official pricing, product-catalog and help-center pages listed in each claim. HubSpot prices were checked with the pricing page's annual billing default and its monthly toggle; Pipedrive prices were checked with the annual billing default and after selecting the monthly billing toggle. Prices are shown in USD as displayed. HubSpot's pricing page displays new-customer discount prices alongside list prices, while its legal product catalog lists separate list prices; both are recorded below. Pipedrive prices are VAT exclusive.",
+  "methodology": "Only facts appearing on the vendors' own official pages are included, each with the source URL, checked date and exact quoted wording. No accounts were created and no products were tested hands-on. Pros, cons, verdict-by-sales-motion framing and the bottom line are Fieldnote editorial assessment based on the cited facts, not vendor claims. No star ratings, testimonials, customer counts or revenue figures are published, and vendor marketing claims are not treated as verified facts.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate accounts are connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. Prices and features were checked against the providers' official pages on December 31, 2026; always confirm current pricing on the provider's site before buying. This is general information, not legal, tax or accounting advice.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:hubspot:pricing}}",
+      "program": "HubSpot",
+      "destination": "pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Comparison table HubSpot plan link",
+        "Pricing section HubSpot pricing link",
+        "Verdict CTA row"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:pipedrive:pricing}}",
+      "program": "Pipedrive",
+      "destination": "pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Comparison table Pipedrive plan link",
+        "Pricing section Pipedrive pricing link",
+        "Verdict CTA row"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commission amounts are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing, catalog and help pages in the Sources checked list are plain citations with rel=\"nofollow noopener\" and carry no affiliate token.",
+  "claims": {
+    "hubspot-free": {
+      "tool": "HubSpot",
+      "claim": "HubSpot Sales Hub has a Free tier at $0/mo, free for up to 2 users with no credit card required.",
+      "figure": "$0/mo; up to 2 users",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "$0/mo",
+      "supporting_quotes": [
+        "Free for up to 2 users. No credit card required."
+      ]
+    },
+    "hubspot-starter-annual": {
+      "tool": "HubSpot",
+      "claim": "With annual billing selected, HubSpot displays Starter at $7/mo/seat alongside a $20/mo/seat list price and a footnote that discounts are available for new customers only.",
+      "figure": "$7/mo/seat annual; $20/mo/seat list",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "$7/mo/seat",
+      "supporting_quotes": [
+        "$20/mo/seat",
+        "*Discounts available for new customers only."
+      ]
+    },
+    "hubspot-starter-monthly": {
+      "tool": "HubSpot",
+      "claim": "With monthly billing selected, HubSpot displays Starter at $10/mo/seat with the $20/mo/seat list price also shown.",
+      "figure": "$10/mo/seat monthly; $20/mo/seat list",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "$10",
+      "supporting_quotes": [
+        "$20/mo/seat",
+        "*Discounts available for new customers only."
+      ]
+    },
+    "hubspot-pro-annual": {
+      "tool": "HubSpot",
+      "claim": "With annual billing selected, HubSpot displays Professional at $90/mo/seat alongside a $100/mo/seat list price; the page states the price does not include the required one-time Professional Onboarding fee of $1,500.",
+      "figure": "$90/mo/seat annual; $100/mo/seat list; $1,500 onboarding",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "$90/mo/seat",
+      "supporting_quotes": [
+        "$100/mo/seat",
+        "*Cost shown does not include the required, one-time Professional Onboarding for a fee of $1,500."
+      ]
+    },
+    "hubspot-pro-monthly": {
+      "tool": "HubSpot",
+      "claim": "With monthly billing selected, HubSpot displays Professional at $100/mo/seat.",
+      "figure": "$100/mo/seat monthly",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "$100",
+      "supporting_quotes": [
+        "$100/mo/seat",
+        "Commit monthly"
+      ]
+    },
+    "hubspot-enterprise": {
+      "tool": "HubSpot",
+      "claim": "HubSpot displays Enterprise at $150/mo/seat; the page states the price does not include the required one-time Enterprise Onboarding fee of $3,500.",
+      "figure": "$150/mo/seat; $3,500 onboarding",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "$150/mo/seat",
+      "supporting_quotes": [
+        "*Cost shown does not include the required, one-time Enterprise Onboarding for a fee of $3,500."
+      ]
+    },
+    "hubspot-tax": {
+      "tool": "HubSpot",
+      "claim": "HubSpot states prices on the Sales Hub pricing page are shown in USD and subject to applicable tax.",
+      "figure": "USD; tax applies",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Price shown in USD and subject to applicable tax."
+    },
+    "hubspot-credits": {
+      "tool": "HubSpot",
+      "claim": "HubSpot includes 500 HubSpot Credits on Starter, 3,000 on Professional and 5,000 on Enterprise.",
+      "figure": "500 / 3,000 / 5,000 credits",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "500 HubSpot Credits",
+      "supporting_quotes": [
+        "3,000 HubSpot Credits",
+        "5,000 HubSpot Credits"
+      ]
+    },
+    "hubspot-catalog-prices": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's legal product catalog lists Sales Hub Starter at $20/month per Core Seat, Professional at $100/month per Sales Seat and Enterprise at $150/month per Sales Seat (billed annually), with required one-time onboarding fees of $1,500 and $3,500 for Professional and Enterprise.",
+      "figure": "$20 / $100 / $150 per seat/month; $1,500 and $3,500 onboarding",
+      "source_url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/products",
+      "checked_date": "2026-12-31",
+      "quote": "Sales Hub Starter Starts at $20/month per Core Seat",
+      "supporting_quotes": [
+        "Sales Hub Professional Starts at $100/month per Sales Seat",
+        "Sales Hub Enterprise Starts at $150/month per Sales Seat (billed annually)",
+        "$1,500 one-time required onboarding",
+        "$3,500 one-time required onboarding"
+      ]
+    },
+    "hubspot-contacts": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's contact limit is 1,000 on free accounts and 15 million on paid accounts.",
+      "figure": "1,000 free / 15 million paid",
+      "source_url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/technical-limits",
+      "checked_date": "2026-12-31",
+      "quote": "1,000 (free accounts), 15 million (paid accounts)"
+    },
+    "hubspot-pipelines": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's pipeline limits are up to 15 total pipelines per account across object types on Starter, up to 100 on Professional and up to 350 on Enterprise.",
+      "figure": "15 / 100 / 350 pipelines",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Up to 15 total pipelines per account across object types.",
+      "supporting_quotes": [
+        "Up to 100 total pipelines per account across object types.",
+        "Up to 350 total pipelines per account across object types."
+      ]
+    },
+    "hubspot-workflows": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's sales automation limits are up to 50 workflows with restricted triggers and actions on Starter, up to 300 fully customizable workflows on Professional and up to 1,000 fully customizable workflows on Enterprise, including triggering sequences, quote-based workflows and workflow health monitoring.",
+      "figure": "50 / 300 / 1,000 workflows",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Up to 50 workflows with restricted triggers and actions.",
+      "supporting_quotes": [
+        "Up to 300 fully customizable workflows.",
+        "Up to 1,000 fully customizable workflows, with the ability to trigger sequences. Also includes quote-based workflows and workflow health monitoring."
+      ]
+    },
+    "hubspot-sequences": {
+      "tool": "HubSpot",
+      "claim": "HubSpot includes 5,000 sequences per account on Professional with up to 500 email sends/user/day, and 5,000 sequences per account on Enterprise with up to 1,000 email sends/user/day; LinkedIn actions require a Sales Navigator subscription.",
+      "figure": "5,000 sequences/account; 500 or 1,000 sends/user/day",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "5,000 sequences per account, and up to 500 email sends/user/day. LinkedIn actions require a Sales Navigator subscription.",
+      "supporting_quotes": [
+        "5,000 sequences per account, and up to 1,000 email sends/user/day. LinkedIn actions require a Sales Navigator subscription. Includes the ability to trigger sequences via workflows."
+      ]
+    },
+    "hubspot-reporting": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's reporting dashboard limits are 10 dashboards on Free, 30 on Starter, 75 on Professional and 100 on Enterprise, each with 50 reports per dashboard.",
+      "figure": "10 / 30 / 75 / 100 dashboards; 50 reports each",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "10 dashboards, 50 reports per dashboard",
+      "supporting_quotes": [
+        "30 dashboards, 50 reports per dashboard",
+        "75 dashboards, 50 reports per dashboard",
+        "100 dashboards, 50 reports per dashboard"
+      ]
+    },
+    "hubspot-custom-reports": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's custom reporting limits are up to 100 custom reports and 10 million events per custom reporting query on Professional, and up to 500 custom reports and 100 million events per custom reporting query on Enterprise.",
+      "figure": "100 reports/10 million events; 500 reports/100 million events",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Up to 100 custom reports and 10 million events per custom reporting query",
+      "supporting_quotes": [
+        "Up to 500 custom reports and 100 million events per custom reporting query"
+      ]
+    },
+    "hubspot-forecasting": {
+      "tool": "HubSpot",
+      "claim": "HubSpot includes default and custom forecasting and reporting on Professional, and adds forecasting across team hierarchies on Enterprise.",
+      "figure": "Default and custom forecasting; team hierarchies on Enterprise",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Default and custom forecasting and reporting",
+      "supporting_quotes": [
+        "Default and custom forecasting and reporting, including forecasting across team hierarchies."
+      ]
+    },
+    "hubspot-meetings": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's Free plan allows a maximum of 1 personal meetings link with HubSpot branding; Starter, Professional and Enterprise allow 1,000 personal and team meetings links and remove HubSpot branding.",
+      "figure": "1 branded link free; 1,000 links paid",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Maximum of 1 personal meetings link Includes HubSpot branding",
+      "supporting_quotes": [
+        "1,000 personal & team meetings links Remove HubSpot branding"
+      ]
+    },
+    "hubspot-calling": {
+      "tool": "HubSpot",
+      "claim": "HubSpot's calling limits are 500 minutes on Starter, 3,000 minutes on Professional and 12,000 minutes on Enterprise.",
+      "figure": "500 / 3,000 / 12,000 minutes",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "500 minutes",
+      "supporting_quotes": [
+        "3,000 minutes",
+        "12,000 minutes"
+      ]
+    },
+    "hubspot-templates": {
+      "tool": "HubSpot",
+      "claim": "HubSpot allows up to 3 email templates per account and 3 canned snippets on Free, and up to 10,000 email templates per account and 5,000 snippets on paid plans.",
+      "figure": "3 free / 10,000 paid templates; 3 free / 5,000 paid snippets",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Up to 3 email templates per account.",
+      "supporting_quotes": [
+        "Up to 10,000 email templates per account.",
+        "Up to 3 snippets",
+        "Up to 5,000 snippets"
+      ]
+    },
+    "hubspot-pro-features": {
+      "tool": "HubSpot",
+      "claim": "HubSpot Professional adds Forecasting, Conversation intelligence, Sequences, Deal Progression (Beta) and Deal Plans (Beta) beyond Starter.",
+      "figure": "Forecasting, Conversation intelligence, Sequences, Deal Progression (Beta), Deal Plans (Beta)",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Deal Progression (Beta)",
+      "supporting_quotes": [
+        "Deal Plans (Beta)",
+        "Sales Hub Starter, plus:",
+        "Forecasting",
+        "Conversation intelligence",
+        "Sequences"
+      ]
+    },
+    "hubspot-enterprise-features": {
+      "tool": "HubSpot",
+      "claim": "HubSpot Enterprise adds Deal splits, Deal journey analytics, Lead Form Routing, Pipeline approvals for Deals and a Standard sandbox account beyond Professional.",
+      "figure": "Deal splits, Deal journey analytics, Lead Form Routing, Pipeline approvals for Deals, Standard sandbox account",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "Sales Hub Professional, plus:",
+      "supporting_quotes": [
+        "Deal splits",
+        "Deal journey analytics",
+        "Lead Form Routing",
+        "Pipeline approvals for Deals",
+        "Standard sandbox account"
+      ]
+    },
+    "hubspot-integrations": {
+      "tool": "HubSpot",
+      "claim": "HubSpot states that Sales Hub works with 2,000+ integrations.",
+      "figure": "2,000+ integrations",
+      "source_url": "https://www.hubspot.com/pricing/sales",
+      "checked_date": "2026-12-31",
+      "quote": "2,000+ integrations."
+    },
+    "pipedrive-plans": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive offers four pricing plans: Lite, Growth, Premium and Ultimate.",
+      "figure": "Four plans: Lite, Growth, Premium, Ultimate",
+      "source_url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "Pipedrive offers four pricing plans to fit teams of any size: Lite, Growth, Premium and Ultimate."
+    },
+    "pipedrive-trial": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive offers a free 14-day trial with no credit card required.",
+      "figure": "14-day free trial; no credit card",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Free 14-day trial. No credit card required."
+    },
+    "pipedrive-annual-savings": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive says annual billing saves up to 42%.",
+      "figure": "Save up to 42%",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Save up to 42%"
+    },
+    "pipedrive-lite-annual": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Lite costs US$14 per seat per month billed annually, or US$168 per seat per year.",
+      "figure": "US$14/seat/month; US$168/seat/year",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "One payment of US$ 168 per seat/year",
+      "supporting_quotes": [
+        "Per seat per month, billed annually"
+      ]
+    },
+    "pipedrive-growth-annual": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Growth costs US$39 per seat per month billed annually, or US$468 per seat per year.",
+      "figure": "US$39/seat/month; US$468/seat/year",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "One payment of US$ 468 per seat/year",
+      "supporting_quotes": [
+        "Per seat per month, billed annually"
+      ]
+    },
+    "pipedrive-premium-annual": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Premium costs US$59 per seat per month billed annually, or US$708 per seat per year.",
+      "figure": "US$59/seat/month; US$708/seat/year",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "One payment of US$ 708 per seat/year",
+      "supporting_quotes": [
+        "Per seat per month, billed annually"
+      ]
+    },
+    "pipedrive-ultimate-annual": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Ultimate costs US$79 per seat per month billed annually, or US$948 per seat per year.",
+      "figure": "US$79/seat/month; US$948/seat/year",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "One payment of US$ 948 per seat/year",
+      "supporting_quotes": [
+        "Per seat per month, billed annually"
+      ]
+    },
+    "pipedrive-lite-monthly": {
+      "tool": "Pipedrive",
+      "claim": "With monthly billing selected, Pipedrive Lite costs US$24 per seat per month.",
+      "figure": "US$24/seat/month monthly",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Prices updated to monthly billing. Lite: US$24, Growth: US$49, Premium: US$79, Ultimate: US$99",
+      "supporting_quotes": [
+        "Per seat per month, billed monthly"
+      ]
+    },
+    "pipedrive-growth-monthly": {
+      "tool": "Pipedrive",
+      "claim": "With monthly billing selected, Pipedrive Growth costs US$49 per seat per month.",
+      "figure": "US$49/seat/month monthly",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Prices updated to monthly billing. Lite: US$24, Growth: US$49, Premium: US$79, Ultimate: US$99",
+      "supporting_quotes": [
+        "Per seat per month, billed monthly"
+      ]
+    },
+    "pipedrive-premium-monthly": {
+      "tool": "Pipedrive",
+      "claim": "With monthly billing selected, Pipedrive Premium costs US$79 per seat per month.",
+      "figure": "US$79/seat/month monthly",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Prices updated to monthly billing. Lite: US$24, Growth: US$49, Premium: US$79, Ultimate: US$99",
+      "supporting_quotes": [
+        "Per seat per month, billed monthly"
+      ]
+    },
+    "pipedrive-ultimate-monthly": {
+      "tool": "Pipedrive",
+      "claim": "With monthly billing selected, Pipedrive Ultimate costs US$99 per seat per month.",
+      "figure": "US$99/seat/month monthly",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Prices updated to monthly billing. Lite: US$24, Growth: US$49, Premium: US$79, Ultimate: US$99",
+      "supporting_quotes": [
+        "Per seat per month, billed monthly"
+      ]
+    },
+    "pipedrive-vat": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive states its prices are VAT exclusive.",
+      "figure": "VAT exclusive",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Please note that our prices are VAT exclusive."
+    },
+    "pipedrive-contacts": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive has no usage limits for contacts, though third-party apps like Google Contacts can impose limits.",
+      "figure": "No contact usage limit",
+      "source_url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "Pipedrive has no usage limits for contacts. However, third-party apps like Google Contacts can."
+    },
+    "pipedrive-deals-limits": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive's leads and deals limits per company are 2,500 x seats (up to 300,000) on Lite, 5,000 x seats (up to 300,000) on Growth, 15,000 x seats (up to 300,000) on Premium and 20,000 x seats (up to 300,000) on Ultimate.",
+      "figure": "2,500 / 5,000 / 15,000 / 20,000 x seats, max 300,000",
+      "source_url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "| Leads and deals (per company) | 2,500 x seats (up to 300,000) | 5,000 x seats (up to 300,000) | 15,000 x seats (up to 300,000) | 20,000 x seats (up to 300,000) |"
+    },
+    "pipedrive-custom-fields": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive's custom field limits per company are 30 on Lite, 100 on Growth, 300 on Premium and 500 on Ultimate.",
+      "figure": "30 / 100 / 300 / 500 custom fields",
+      "source_url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "| Custom fields (per company) | 30 | 100 | 300 | 500 |"
+    },
+    "pipedrive-report-limits": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive's Insights report limits per user are 15 on Lite, 50 on Growth, 250 on Premium and 500 on Ultimate.",
+      "figure": "15 / 50 / 250 / 500 reports per user",
+      "source_url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "| Insights reports (per user) | 15 | 50 | 250 | 500 |"
+    },
+    "pipedrive-automation-limits": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive allows 50 automations per company on Growth, 150 on Premium and 250 on Ultimate, with 3, 10 and 20 if/else conditions per automation respectively; automations are not available on Lite.",
+      "figure": "50 / 150 / 250 automations; 3 / 10 / 20 if/else",
+      "source_url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "| Automations (per company) | N/A | 50 | 150 | 250 |",
+      "supporting_quotes": [
+        "| If/else condition (per automation) | N/A | 3 | 10 | 20 |"
+      ]
+    },
+    "pipedrive-sequence-limits": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive allows 5 sequences per company on Growth, 25 on Premium and 50 on Ultimate; sequences are not available on Lite.",
+      "figure": "5 / 25 / 50 sequences per company",
+      "source_url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "| Sequences (per company) | N/A | 5 | 25 | 50 |"
+    },
+    "pipedrive-email-sync": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive allows 1 email account per user on Growth, 3 on Premium and 5 on Ultimate for multiple email sync; shared team inboxes are 1 email account on Premium and 5 email accounts on Ultimate.",
+      "figure": "1 / 3 / 5 email accounts; 1 / 5 shared inbox accounts",
+      "source_url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "| Multiple email sync (per user) | N/A | 1 email account | 3 email accounts | 5 email accounts |",
+      "supporting_quotes": [
+        "| Shared team inboxes (per company) | N/A | N/A | 1 email account | 5 email accounts |"
+      ]
+    },
+    "pipedrive-lite-features": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Lite includes lead, calendar and pipeline management, AI-powered report creation, 500+ integrations and meeting intelligence.",
+      "figure": "Lead, calendar and pipeline management; AI report creation; 500+ integrations; meeting intelligence",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Lead, calendar and pipeline management",
+      "supporting_quotes": [
+        "AI-powered report creation",
+        "500+ integrations",
+        "Meeting intelligence"
+      ]
+    },
+    "pipedrive-growth-features": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Growth adds full email sync with tracking, automations and nurturing sequences, subscriptions and forecast reports, and a meeting scheduler and contacts timeline.",
+      "figure": "Email sync with tracking; automations; sequences; forecast reports; meeting scheduler; contacts timeline",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Full email sync with tracking",
+      "supporting_quotes": [
+        "Automations and nurturing sequences",
+        "Subscriptions and forecast reports",
+        "Meeting scheduler and contacts timeline"
+      ]
+    },
+    "pipedrive-premium-features": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Premium adds lead generation and routing, custom scoring and company data enrichment, AI-powered multi-email tools, contracts and e-signatures, and enhanced customization for teams, reports and data fields.",
+      "figure": "Lead routing; custom scoring; enrichment; AI multi-email tools; contracts and e-signatures; enhanced customization",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Lead generation and routing",
+      "supporting_quotes": [
+        "Custom scoring and company data enrichment",
+        "AI-powered multi-email tools",
+        "Contracts and e-signatures",
+        "Enhanced customization for teams, reports and data fields"
+      ]
+    },
+    "pipedrive-ultimate-features": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive Ultimate adds fortified account security with rules and alerts, phone and email data enrichment, a sandbox testing account, extended phone support and partnership discounts.",
+      "figure": "Security rules and alerts; phone and email enrichment; sandbox; extended phone support; partnership discounts",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Fortified account security with rules and alerts",
+      "supporting_quotes": [
+        "Phone and email data enrichment",
+        "Sandbox testing account",
+        "Extended phone support",
+        "Partnership discounts"
+      ]
+    },
+    "pipedrive-pipelines": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive lets customers create multiple pipelines, each with its own stages, and notes that it is not possible to view all pipelines combined in a single board even if they share stage names.",
+      "figure": "Multiple pipelines; no combined single-board view",
+      "source_url": "https://support.pipedrive.com/en/article/how-can-i-have-multiple-pipelines",
+      "checked_date": "2026-12-31",
+      "quote": "It’s not possible to view all pipelines combined in a single board, even if they share the same stage names.",
+      "supporting_quotes": [
+        "In Pipedrive, you can create multiple pipelines to manage different sales processes in parallel. Each pipeline has its own set of stages"
+      ]
+    },
+    "pipedrive-core-features": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive includes customizable pipelines, deal card customization and deal rotting on all four plans.",
+      "figure": "Customizable pipelines, deal card customization, deal rotting on all plans",
+      "source_url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "quote": "| Customizable pipelines | ✔️ | ✔️ | ✔️ | ✔️ |",
+      "supporting_quotes": [
+        "| Deal card customization | ✔️ | ✔️ | ✔️ | ✔️ |",
+        "| Deal rotting | ✔️ | ✔️ | ✔️ | ✔️ |"
+      ]
+    },
+    "pipedrive-growth-automation": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive includes email sync, email templates and signatures, email scheduling, automations, delay and wait steps, if/else steps, sequences and forecast view from Growth upward.",
+      "figure": "Email sync, automations, sequences and forecast view from Growth",
+      "source_url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "quote": "| Automations | | ✔️ | ✔️ | ✔️ |",
+      "supporting_quotes": [
+        "| Email sync | | ✔️ | ✔️ | ✔️ |",
+        "| Email templates and signatures | | ✔️ | ✔️ | ✔️ |",
+        "| Email scheduling | | ✔️ | ✔️ | ✔️ |",
+        "| Delay and wait for steps | | ✔️ | ✔️ | ✔️ |",
+        "| If/else steps | | ✔️ | ✔️ | ✔️ |",
+        "| Sequences | | ✔️ | ✔️ | ✔️ |",
+        "| Forecast view | | ✔️ | ✔️ | ✔️ |"
+      ]
+    },
+    "pipedrive-premium-additions": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive includes required fields, formula fields, pipeline-specific fields, custom visibility groups, custom permission sets, custom scoring, organization data enrichment, team inbox and phone support from Premium upward; Smart Docs, Projects and LeadBooster are included from Premium upward.",
+      "figure": "Premium adds fields, visibility, permissions, scoring, enrichment, team inbox, phone support, Smart Docs, Projects, LeadBooster",
+      "source_url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "quote": "| Required fields | | | ✔️ | ✔️ |",
+      "supporting_quotes": [
+        "| Formula fields | | | ✔️ | ✔️ |",
+        "| Pipeline-specific fields | | | ✔️ | ✔️ |",
+        "| Custom visibility groups | | | ✔️ | ✔️ |",
+        "| Custom permission sets | | | ✔️ | ✔️ |",
+        "| Custom scoring | | | ✔️ | ✔️ |",
+        "| Organization data enrichment | | | ✔️ | ✔️ |",
+        "| Team inbox | | | ✔️ | ✔️ |",
+        "| Phone support | | | ✔️ | ✔️ |",
+        "| Smart Docs | Paid add-on | Paid add-on | ✔️ | ✔️ |",
+        "| Projects add-on | Paid add-on | Paid add-on | ✔️ | ✔️ |",
+        "| LeadBooster add-on | Paid add-on | Paid add-on | ✔️ | ✔️ |"
+      ]
+    },
+    "pipedrive-addons": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive's LeadBooster, Projects and Smart Docs are paid add-ons on Lite and Growth and included in Premium and Ultimate; Campaigns and Web Visitors are add-ons on all four plans.",
+      "figure": "LeadBooster, Projects, Smart Docs add-ons on Lite/Growth, included Premium/Ultimate; Campaigns and Web Visitors add-ons on all plans",
+      "source_url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "quote": "Only Premium and Ultimate plans include some add-ons at no additional cost.",
+      "supporting_quotes": [
+        "| LeadBooster | Add-on | Add-on | Included | Included |",
+        "| Projects | Add-on | Add-on | Included | Included |",
+        "| Smart Docs | Add-on | Add-on | Included | Included |",
+        "| Campaigns | Add-on | Add-on | Add-on | Add-on |",
+        "| Web Visitors | Add-on | Add-on | Add-on | Add-on |"
+      ]
+    },
+    "pipedrive-implementation": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive says implementation is free when signing up for a pricing plan over $400 a year.",
+      "figure": "Free implementation for plans over $400/year",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "If you choose Pipedrive, implementation is free when you sign up for a pricing plan that’s over $400 a year."
+    },
+    "pipedrive-integrations": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive says it integrates with 500+ apps, including Zapier, Zoom and Lemlist.",
+      "figure": "500+ integrations",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Integrate with 500+ apps, including Zapier, Zoom and Lemlist."
+    },
+    "pipedrive-ai-reports": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive lists AI-powered report creation as a key feature on Lite, its entry plan.",
+      "figure": "AI-powered report creation on Lite",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "AI-powered report creation"
+    },
+    "pipedrive-forecast": {
+      "tool": "Pipedrive",
+      "claim": "Pipedrive includes subscriptions and forecast reports, and a forecast view, from Growth upward.",
+      "figure": "Forecast reports and forecast view from Growth",
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "quote": "Subscriptions and forecast reports",
+      "supporting_quotes": [
+        "| Forecast view | | ✔️ | ✔️ | ✔️ |"
+      ]
+    }
+  },
+  "sources_checked": [
+    {
+      "tool": "HubSpot",
+      "url": "https://www.hubspot.com/pricing/sales",
+      "page": "Sales Hub pricing",
+      "checked_date": "2026-12-31",
+      "note": "Checked with annual billing default and with the monthly billing toggle selected; rendered page and fetched text both reviewed. Displayed prices include new-customer discount footnotes and list prices; feature table limits recorded."
+    },
+    {
+      "tool": "HubSpot",
+      "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/products",
+      "page": "HubSpot Product and Services Catalog — Products",
+      "checked_date": "2026-12-31",
+      "note": "Sales Hub Pricing table column headers and required onboarding rows used for list prices and onboarding fees."
+    },
+    {
+      "tool": "HubSpot",
+      "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/technical-limits",
+      "page": "HubSpot Product and Services Catalog — Technical limits",
+      "checked_date": "2026-12-31",
+      "note": "Contacts row used for free and paid contact limits."
+    },
+    {
+      "tool": "Pipedrive",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "page": "Pipedrive pricing",
+      "checked_date": "2026-12-31",
+      "note": "Checked with annual billing default and after clicking the monthly billing toggle; annual per-seat prices, annual totals, monthly prices, plan feature bullets, integrations and pricing FAQ recorded. Prices are VAT exclusive."
+    },
+    {
+      "tool": "Pipedrive",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "page": "Usage limits in Pipedrive",
+      "checked_date": "2026-12-31",
+      "note": "Current four-plan table (Lite, Growth, Premium, Ultimate) used for leads and deals, custom fields, Insights reports, automations, sequences, email sync, shared inboxes and if/else limits. Article updated December 2026."
+    },
+    {
+      "tool": "Pipedrive",
+      "url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "page": "What features do the Pipedrive plans have?",
+      "checked_date": "2026-12-31",
+      "note": "Current four-plan feature table rows used. Article updated September 2, 2026."
+    },
+    {
+      "tool": "Pipedrive",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "page": "How does pricing work in Pipedrive?",
+      "checked_date": "2026-12-31",
+      "note": "Plan names, billing-cycle explanation and add-ons table used. Article updated December 22, 2026."
+    },
+    {
+      "tool": "Pipedrive",
+      "url": "https://support.pipedrive.com/en/article/how-can-i-have-multiple-pipelines",
+      "page": "How can I have multiple pipelines?",
+      "checked_date": "2026-12-31",
+      "note": "Multiple-pipeline behavior and single-board limitation recorded. Article updated September 3, 2026."
+    }
+  ],
+  "unverified_or_not_stated": [
+    "Hands-on usability, onboarding duration, support response quality, email deliverability and AI output quality were not tested; no accounts were created for either product.",
+    "HubSpot's official pages show different price points: the Sales Hub pricing page displayed new-customer discounted prices of $7/mo/seat annual and $10/mo/seat monthly for Starter (with $20/mo/seat shown as list) and $90/mo/seat annual and $100/mo/seat monthly for Professional (with $100/mo/seat shown as list), while HubSpot's legal product catalog lists Sales Hub Starter at $20/month per Core Seat, Professional at $100/month per Sales Seat and Enterprise at $150/month per Sales Seat (billed annually). The page reports both and does not treat either as the guaranteed checkout price; eligibility, term, seats, credits and tax can change the final quote.",
+    "Pipedrive's monthly prices were read from the rendered pricing page after selecting the monthly billing toggle; annual prices and annual totals were read from the default annual view. Pipedrive states prices are VAT exclusive and VAT is billed to EU customers in line with applicable rates.",
+    "Pipedrive's pricing page lists a 14-day free trial and no free plan; whether a free tier is offered in a specific region or promotion was not verified.",
+    "HubSpot's feature table extraction showed ambiguous column alignment for some rows (for example Conversation intelligence and Deal Progression (Beta)); plan feature additions were taken from the pricing cards and only clearly aligned feature-table rows were cited.",
+    "Affiliate program commission rates and tracking-link terms were not checked; only placeholder tokens are present and no live affiliate links are published on the page."
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "page": "store/site/reviews/klaviyo-review.html",
+  "provider": "klaviyo",
+  "reviewed": "Klaviyo",
+  "checked_date": "2026-12-31",
+  "methodology": "All pricing, plan, feature, limit, integration and partner-program facts were checked on 2026-12-31 against Klaviyo's official pricing, product, help-center, developer and legal pages. Each claim records the source URL, a short quote or close paraphrase of the source wording, and the checked date. Pros, cons and verdict are editorial assessment based on these facts, not independent testing, user surveys or testimonials.",
+  "affiliate_tokens": {
+    "{{AFFILIATE:klaviyo:pricing}}": {
+      "provider": "klaviyo",
+      "status": "placeholder",
+      "destination": "https://www.klaviyo.com/pricing",
+      "note": "Placeholder only. Klaviyo has no open public affiliate signup found on 2026-12-31; the partner program is application-based. Replace with a real tracking URL only after a partner account is approved and connected."
+    },
+    "{{AFFILIATE:klaviyo:free-plan}}": {
+      "provider": "klaviyo",
+      "status": "placeholder",
+      "destination": "https://www.klaviyo.com/pricing",
+      "note": "Placeholder only. No live affiliate ID or commission amount is asserted."
+    }
+  },
+  "affiliate_program": {
+    "open_public_affiliate_found": false,
+    "checked_date": "2026-12-31",
+    "evidence_claim_ids": [
+      "partner-program",
+      "partner-referral-fees",
+      "partner-guide-not-public",
+      "no-public-affiliate"
+    ],
+    "summary": "Official partner pages describe application-based Agency and Solution Partner and Technology Partner tracks. The Agency Partner Program Agreement (updated Feb 25, 2026) provides for Referral Fees and Co-sell Fees per a Partner Program Guide available to partners, without publishing percentages. No open public affiliate signup page was found on klaviyo.com on 2026-12-31."
+  },
+  "claims": [
+    {
+      "id": "free-plan-limits",
+      "provider": "klaviyo",
+      "claim": "Free plan active profile and email send limits",
+      "value": "250 active profiles and 500 emails per month",
+      "quote": "Free plan: 500 emails per month to 250 active profiles",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "free-plan-included",
+      "provider": "klaviyo",
+      "claim": "What the free plan includes across products",
+      "value": "$10 Composer usage, $5 mobile messages, 50 review orders, 250 Customer Hub profiles, 10 Customer Agent resolutions, 10 Helpdesk tickets per month",
+      "quote": "Free plan includes Composer $10 usage, Mobile messages $5, Reviews 50 orders, Customer Hub 250 active profiles, Customer Agent 10 resolutions, Helpdesk 10 tickets",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-plan-start",
+      "provider": "klaviyo",
+      "claim": "Email plan starting price and included limits",
+      "value": "$20/month for 500 active profiles and up to 5,000 email sends per month",
+      "quote": "Email: $20/month, 500 profiles, Up to 5,000 email sends / mo",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "marketing-plan-start",
+      "provider": "klaviyo",
+      "claim": "Marketing plan starting price and included limits",
+      "value": "$25/month for 500 active profiles and up to 5,000 email sends per month",
+      "quote": "Marketing: $25/month, 500 profiles, Up to 5,000 email sends / mo",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "marketing-promo",
+      "provider": "klaviyo",
+      "claim": "Limited-time Marketing plan promotion",
+      "value": "First month of an eligible Marketing plan for $1, up to 5,000 active profiles (limited time)",
+      "quote": "Limited time: Get your first month of an eligible Klaviyo Marketing Plan for just $1, for up to 5,000 active profiles.",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "custom-plan-threshold",
+      "provider": "klaviyo",
+      "claim": "When Klaviyo moves customers to a Custom plan",
+      "value": "Over 150,000 active profiles",
+      "quote": "Custom: Over 150,000 active profiles",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "send-ratio",
+      "provider": "klaviyo",
+      "claim": "Relationship between profile tier and included email sends",
+      "value": "Monthly email sends of 10x the active profile count",
+      "quote": "Paid plans start at $20 a month for 500 active profiles, with monthly email sends of 10x your profile count.",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "marketing-plan-includes",
+      "provider": "klaviyo",
+      "claim": "What the Marketing plan adds over the Email plan",
+      "value": "Social marketing for 500 active profiles, Reviews with no order limit, Customer Hub for 500 active profiles",
+      "quote": "Everything included in Email, plus Social marketing 500 active profiles, Reviews No order limit, Customer Hub 500 active profiles",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-plan-addons",
+      "provider": "klaviyo",
+      "claim": "Add-ons available on the Email plan",
+      "value": "Social marketing, Customer Hub, Composer, Customer Agent, Helpdesk, Personalization, SMS/MMS",
+      "quote": "Email plan add-ons: Social marketing, Customer Hub, Composer, Customer Agent, Helpdesk, Personalization, SMS/MMS",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "free-ab-testing",
+      "provider": "klaviyo",
+      "claim": "A/B testing availability by plan",
+      "value": "Not included on Free; included on Email and Marketing",
+      "quote": "A/B testing: not listed on Free; included on Email and Marketing plan comparison",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "composer-free",
+      "provider": "klaviyo",
+      "claim": "Free plan Composer allowance",
+      "value": "$10 of Composer usage per month",
+      "quote": "Composer: $10 usage included on Free plan",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "customer-agent-free",
+      "provider": "klaviyo",
+      "claim": "Free plan Customer Agent allowance",
+      "value": "10 resolutions per month",
+      "quote": "Customer Agent: 10 resolutions included on Free plan",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "helpdesk-free",
+      "provider": "klaviyo",
+      "claim": "Free plan Helpdesk allowance",
+      "value": "10 tickets per month",
+      "quote": "Helpdesk: 10 tickets included on Free plan",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "reviews-free",
+      "provider": "klaviyo",
+      "claim": "Free plan Reviews allowance",
+      "value": "50 orders per month",
+      "quote": "Reviews: 50 orders included on Free plan",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "customer-hub-free",
+      "provider": "klaviyo",
+      "claim": "Free plan Customer Hub allowance",
+      "value": "250 active profiles",
+      "quote": "Customer Hub: 250 active profiles included on Free plan",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "social-free",
+      "provider": "klaviyo",
+      "claim": "Free plan Social marketing allowance",
+      "value": "250 active profiles",
+      "quote": "Social marketing: 250 active profiles included on Free plan",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sso-custom",
+      "provider": "klaviyo",
+      "claim": "SSO and multi-account billing availability",
+      "value": "Custom plan only",
+      "quote": "SSO and multi-account billing: listed on Custom plan only in plan comparison",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "support-free",
+      "provider": "klaviyo",
+      "claim": "Free plan support level",
+      "value": "Email support for the first 60 days",
+      "quote": "Email support: First 60 days (Free plan)",
+      "source_url": "https://www.klaviyo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "billing-monthly",
+      "provider": "klaviyo",
+      "claim": "Monthly billing renewal dates",
+      "value": "Free plans renew on the 1st; paid plans renew on the sign-up date",
+      "quote": "All plans renew monthly; free plans renew on the first of the month, while paid plans renew on your account's sign-up date.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "billing-cycle",
+      "provider": "klaviyo",
+      "claim": "Definition of a billing cycle",
+      "value": "30-day interval based on when you signed up for a paid plan",
+      "quote": "Your billing cycle is a 30-day interval based on when you signed up for a paid plan.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "active-profile-definition",
+      "provider": "klaviyo",
+      "claim": "How Klaviyo defines an active profile",
+      "value": "A profile with an email address that is not suppressed from email; a phone number alone does not count toward the Profiles and Email plan",
+      "quote": "Active profiles are profiles with an email address that are not suppressed from email. A phone number alone does not make a profile count toward your Profiles and Email plan.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suppressed-excluded",
+      "provider": "klaviyo",
+      "claim": "Treatment of email-suppressed profiles in billing",
+      "value": "Retained for reporting but not counted in active email profiles once suppression is processed",
+      "quote": "Email-suppressed profiles remain in your account for reporting but are not included in the active email profile count once suppression is processed.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "count-refresh",
+      "provider": "klaviyo",
+      "claim": "Delay in refreshing profile count after cleanup",
+      "value": "Up to 72 hours",
+      "quote": "After a large cleanup, the profile count displayed in billing may take up to 72 hours to refresh.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "double-optin-free",
+      "provider": "klaviyo",
+      "claim": "Whether double opt-in confirmation emails count",
+      "value": "They do not count toward email send usage on any plan",
+      "quote": "Double opt-in (confirmation) emails don't count toward your email send usage, regardless of your plan.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "bounced-count",
+      "provider": "klaviyo",
+      "claim": "What counts as a sent email for billing",
+      "value": "Received or bounced emails count; skipped emails do not",
+      "quote": "Any received or bounced emails count toward your plan limit, but skipped emails do not.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "profile-overage",
+      "provider": "klaviyo",
+      "claim": "What happens when active profiles exceed the plan limit",
+      "value": "Sending and adding profiles continue; account is notified and moved to a profile-compliant tier at the next billing cycle",
+      "quote": "When you exceed your plan's active profile limit, Klaviyo does not stop you from sending or adding profiles; you are notified and will be moved to a profile-compliant plan tier as of your next billing cycle.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "upgrade-immediate",
+      "provider": "klaviyo",
+      "claim": "How plan upgrades are billed",
+      "value": "Take effect immediately and charge the difference for the current billing cycle",
+      "quote": "When you upgrade your plan, it takes effect immediately and you are charged the difference between your current plan and the new plan for the current billing cycle.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "downgrade-timing",
+      "provider": "klaviyo",
+      "claim": "How plan downgrades are billed",
+      "value": "Typically take effect at the next billing cycle; no refunds for mid-cycle downgrades",
+      "quote": "A downgrade typically takes effect at your next billing cycle, and Klaviyo does not offer refunds for mid-cycle downgrades.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "free-plan-250-500",
+      "provider": "klaviyo",
+      "claim": "Free email plan limits",
+      "value": "Up to 250 active profiles and 500 email sends per month",
+      "quote": "The free plan allows up to 250 active profiles and 500 email sends per month.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "support-paid",
+      "provider": "klaviyo",
+      "claim": "Paid plan support channels",
+      "value": "Email and chat support",
+      "quote": "Free plans include email support for the first 60 days; paid plans include email and chat support.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "send-limit-behavior",
+      "provider": "klaviyo",
+      "claim": "What happens when the email send limit is reached",
+      "value": "Sending stops until the next billing cycle or an upgrade; flow emails can be skipped",
+      "quote": "If you reach your email send limit, sending stops until your next billing cycle or until you upgrade your email plan. Flow emails can be skipped when you reach the send limit.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "paid-branding-email",
+      "provider": "klaviyo",
+      "claim": "Klaviyo branding in email footers",
+      "value": "Present on free accounts; removed automatically on a paid email/profile plan; paying for SMS alone does not remove it",
+      "quote": "Free accounts include Klaviyo branding in email footers. Upgrading to a paid email/profile plan removes it; paying for SMS alone does not.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "paid-branding-forms",
+      "provider": "klaviyo",
+      "claim": "Klaviyo branding on signup forms",
+      "value": "Removed with a paid email or SMS plan; embedded forms do not display it",
+      "quote": "Branding on pop-up, flyout and full-page forms is removed with a paid email or SMS plan; embedded forms do not display Klaviyo branding.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "custom-hosted-pages",
+      "provider": "klaviyo",
+      "claim": "Requirements for custom hosted pages",
+      "value": "Paid email/profile plan and completed account verification",
+      "quote": "Custom hosted subscribe and preference pages require a paid email/profile plan and completed account verification.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dedicated-csm",
+      "provider": "klaviyo",
+      "claim": "Availability of dedicated onboarding or customer success",
+      "value": "Not included with every paid plan; only qualifying higher tiers",
+      "quote": "A dedicated onboarding specialist or customer success manager is not included with every paid plan; only qualifying higher tiers may offer it.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mobile-allowance-plans",
+      "provider": "klaviyo",
+      "claim": "Mobile message allowance on Free, Email and Marketing plans",
+      "value": "$5 of mobile messages per month",
+      "quote": "The free plan and the Email and Marketing plans include $5 of mobile messages per month.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing/pricing-guide",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-pricing-change-date",
+      "provider": "klaviyo",
+      "claim": "Date mobile messaging moved to per-message dollar-based pricing",
+      "value": "July 13, 2026; credits replaced by per-message dollar-based rates",
+      "quote": "Starting July 13, 2026, Klaviyo is moving Mobile Messaging pricing from credits to per-message, dollar-based rates.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/52952739755931",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-new-tiers",
+      "provider": "klaviyo",
+      "claim": "Number of new mobile messaging plan tiers",
+      "value": "Over 70 new plan tiers",
+      "quote": "More than 70 new plan tiers with smaller gaps between them.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/52952739755931",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-carrier-included",
+      "provider": "klaviyo",
+      "claim": "Carrier fee treatment in mobile rates",
+      "value": "Carrier fees are included in the rate; no separate carrier fee line items",
+      "quote": "Carrier fees remain included in your rates - no separate carrier fee line items.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/52952739755931",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-upfront",
+      "provider": "klaviyo",
+      "claim": "How mobile messaging plans are purchased and reset",
+      "value": "Purchased upfront for the expected monthly spend (e.g. $15 or $25); resets monthly; unused dollars do not carry over",
+      "quote": "On dollar-based pricing, you pay upfront for the monthly spend you expect to need, such as $15 or $25. The plan resets monthly, and unused dollars don't carry over.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing/pricing-guide",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-rate-factors",
+      "provider": "klaviyo",
+      "claim": "Factors that determine mobile messaging rates",
+      "value": "Channel, recipient country or region, number type for US/Canada (toll-free vs short code), carrier and provider costs built into the rate",
+      "quote": "Rates vary by channel, recipient country or region, and number type for the US and Canada such as toll-free versus short code; carrier and provider costs are built into the rate.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing/pricing-guide",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-pricing-example",
+      "provider": "klaviyo",
+      "claim": "Mobile messaging pricing example shown on the SMS product page",
+      "value": "$15/month at $0.011 per send for United States toll-free",
+      "quote": "Mobile Messaging example: $15/month, $0.011 per send, United States - Toll free.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-flex-eligible",
+      "provider": "klaviyo",
+      "claim": "Eligibility for flexible sending (Flex) overages",
+      "value": "Month-to-month paid plans of at least $490 on dollar-based pricing or $495 on credit-based pricing",
+      "quote": "Flex is available for month-to-month paid plans of at least $490 on dollar-based pricing or $495 on credit-based pricing.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing/pricing-guide",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-segments",
+      "provider": "klaviyo",
+      "claim": "SMS segment character limits and billing",
+      "value": "160 characters per segment (70 with emoji/special character); multipart messages drop to 153 characters (67 with emoji) per segment; each segment is billed",
+      "quote": "A single SMS segment allows up to 160 characters, or 70 characters when there's an emoji or special character. A header keeps the segments in order and reduces each segment's capacity to 153 characters, or 67 characters when the SMS contains an emoji or special character.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/13502982552347",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mms-limits",
+      "provider": "klaviyo",
+      "claim": "MMS character and media limits",
+      "value": "Up to 1,600 characters plus an image or GIF under 600 KB covered by the MMS rate",
+      "quote": "MMS allows up to 1,600 characters, and your MMS rate covers messages with an image or GIF under 600 KB.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/13502982552347",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-billable",
+      "provider": "klaviyo",
+      "claim": "Which SMS, MMS and WhatsApp messages are billable",
+      "value": "Campaigns, flows, outbound conversations and auto-responses are billable; inbound messages, opt-in one-time codes and YES/HELP replies are not; failed SMS/MMS deliveries still count while skipped messages do not; WhatsApp charges apply to delivered marketing or utility template messages",
+      "quote": "Billable: campaigns, flows, conversations, auto-responses. Not billable: inbound messages, opt-in one-time codes, YES/HELP replies. Failed SMS/MMS deliveries still count; skipped messages do not.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/13502982552347",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-illustrative-cost",
+      "provider": "klaviyo",
+      "claim": "How SMS cost is calculated",
+      "value": "Rate per segment x recipients x segments; example: a one-segment SMS to 10 people at $0.02 per segment costs $0.20",
+      "quote": "Cost = rate per segment x recipients x segments. Example: a one-segment SMS to 10 people at $0.02 per segment costs $0.20.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/13502982552347",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-features-consent",
+      "provider": "klaviyo",
+      "claim": "Consent collection for marketing and transactional SMS",
+      "value": "Marketing and transactional consent are collected separately",
+      "quote": "Collect marketing and transactional consent separately.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-conversations",
+      "provider": "klaviyo",
+      "claim": "Automated SMS conversations feature",
+      "value": "Automated keyword and SMS conversations",
+      "quote": "Automated SMS conversations and keyword auto-responses are supported.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-compliance-hub",
+      "provider": "klaviyo",
+      "claim": "SMS Compliance Hub feature",
+      "value": "Monitor SMS compliance health and get guidance",
+      "quote": "Compliance Hub lets you monitor your SMS compliance health and get guidance.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-rcs",
+      "provider": "klaviyo",
+      "claim": "RCS support on Apple devices",
+      "value": "RCS supported on Apple devices for rich media and interactive elements",
+      "quote": "RCS is supported on Apple devices, enabling rich media and interactive elements.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sms-availability",
+      "provider": "klaviyo",
+      "claim": "Countries where Klaviyo SMS is available",
+      "value": "US, Canada, UK, Australia, New Zealand, France, Germany, Netherlands, Ireland, Austria, Spain, Switzerland, Denmark, Finland, Norway, Sweden, Italy, Portugal, Belgium, Poland, Hungary, Luxembourg, Mexico",
+      "quote": "Klaviyo SMS is currently available in the United States, Canada, the United Kingdom, Australia, New Zealand, France, Germany, the Netherlands, Ireland, Austria, Spain, Switzerland, Denmark, Finland, Norway, Sweden, Italy, Portugal, Belgium, Poland, Hungary, Luxembourg and Mexico, and we are continuing to expand to new regions.",
+      "source_url": "https://www.klaviyo.com/products/sms-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "upgrade-options",
+      "provider": "klaviyo",
+      "claim": "Upgrade preference options",
+      "value": "Flexible overages, automatic upgrade, or none",
+      "quote": "You can choose flexible overages, automatically upgrade, or no overage preference.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/4405883690651",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "upgrade-auto-default",
+      "provider": "klaviyo",
+      "claim": "Default upgrade preference for new subscriptions",
+      "value": "Auto-upgrade enabled by default for new Profiles & Email and Mobile Messaging subscriptions",
+      "quote": "Automatic upgrade is enabled by default for new Profiles & Email and Mobile Messaging subscriptions.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/4405883690651",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "upgrade-notifications",
+      "provider": "klaviyo",
+      "claim": "Usage notification thresholds",
+      "value": "Notifications at 75% and 90% of the limit",
+      "quote": "Notifications are sent to the account owner at 75% and 90% of the usage limit.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/4405883690651",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "auto-downgrade",
+      "provider": "klaviyo",
+      "claim": "Profile auto-downgrade behavior",
+      "value": "Optional; checks active profiles shortly before renewal and moves to a lower tier for the next cycle; cannot be combined with auto-upgrade",
+      "quote": "Profile auto-downgrade checks active profiles shortly before renewal and moves you to a lower tier for the next cycle; it cannot be combined with auto-upgrade.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/4405883690651",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-templates",
+      "provider": "klaviyo",
+      "claim": "Email template and pre-built flow counts on the email marketing page",
+      "value": "Over 160 customizable templates and 70+ pre-built flows",
+      "quote": "Choose from over 160 customizable templates and 70+ pre-built flows to create polished campaigns faster.",
+      "source_url": "https://www.klaviyo.com/products/email-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "forms-templates",
+      "provider": "klaviyo",
+      "claim": "Form template count",
+      "value": "Over 70 customizable form templates",
+      "quote": "Over 70 customizable form templates.",
+      "source_url": "https://www.klaviyo.com/products/email-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flows-templates",
+      "provider": "klaviyo",
+      "claim": "Pre-built flow template count on the flows page",
+      "value": "60+ pre-built, customizable flow templates",
+      "quote": "Create flows in seconds with AI, or choose from 60+ pre-built, customizable templates.",
+      "source_url": "https://www.klaviyo.com/features/flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flows-channels",
+      "provider": "klaviyo",
+      "claim": "Channels supported in a single flow",
+      "value": "Email, SMS and push notifications",
+      "quote": "Build cross-channel experiences with email, SMS, and push notifications in a single flow.",
+      "source_url": "https://www.klaviyo.com/features/flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flows-triggers",
+      "provider": "klaviyo",
+      "claim": "Flow trigger examples",
+      "value": "Viewed a product, started checkout, placed an order, filled out a form, price drop, dates, predicted next order, no engagement after a while, signed up for SMS",
+      "quote": "Triggers include viewed a product, started checkout, placed an order, filled out a form, price drop, dates, predicted next order, no engagement after a while, signed up for SMS.",
+      "source_url": "https://www.klaviyo.com/features/flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flows-splits",
+      "provider": "klaviyo",
+      "claim": "Flow split logic examples",
+      "value": "Cart value, VIP vs non-VIP, new vs returning, location, visited site in last 3 days, viewed product or not, product type, high vs low predicted LTV, random sampling for A/B testing",
+      "quote": "Split logic includes cart value, VIP vs non-VIP, new vs returning, location, visited site in the last 3 days, viewed a product or not, product type, high vs low predicted lifetime value, and random sampling for A/B testing.",
+      "source_url": "https://www.klaviyo.com/features/flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flows-webhooks",
+      "provider": "klaviyo",
+      "claim": "Webhooks in flows",
+      "value": "Add processes from integrated apps and servers to a flow",
+      "quote": "Webhooks let you add processes from integrated apps and servers to your flow.",
+      "source_url": "https://www.klaviyo.com/features/flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flows-ab",
+      "provider": "klaviyo",
+      "claim": "A/B testing within flows",
+      "value": "Test send times, channels, message content and discount offers",
+      "quote": "Test send times, channels, message content and discount offers in flows.",
+      "source_url": "https://www.klaviyo.com/features/flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flows-ai",
+      "provider": "klaviyo",
+      "claim": "AI flow builder",
+      "value": "Describe the flow and Klaviyo AI builds it",
+      "quote": "Type a description and Klaviyo AI will build the flow.",
+      "source_url": "https://www.klaviyo.com/features/flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "segmentation-realtime",
+      "provider": "klaviyo",
+      "claim": "How Klaviyo segments update",
+      "value": "Segments update automatically as subscribers meet or stop meeting the criteria",
+      "quote": "Segments update automatically as subscribers meet or stop meeting the criteria.",
+      "source_url": "https://www.klaviyo.com/products/email-marketing/segmentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "segmentation-predictive",
+      "provider": "klaviyo",
+      "claim": "Predictive properties available in segments",
+      "value": "Predicted churn risk and predicted customer lifetime value",
+      "quote": "Build segments on predictive data such as churn risk and predicted customer lifetime value.",
+      "source_url": "https://www.klaviyo.com/products/email-marketing/segmentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "predictive-analytics",
+      "provider": "klaviyo",
+      "claim": "Predictive analytics features",
+      "value": "Predicted lifetime value, next order date and churn risk",
+      "quote": "Predictive analytics for lifetime value, next order date and churn risk.",
+      "source_url": "https://www.klaviyo.com/products/email-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ab-testing-features",
+      "provider": "klaviyo",
+      "claim": "A/B testing capabilities",
+      "value": "Campaign testing and flow email testing; multiple variations with adjustable recipient allocation; subject lines, content, images, calls to action and send times; automatic winner selection with manual override; statistical significance analysis",
+      "quote": "A/B test campaigns and flow emails with multiple variations, adjustable recipient allocation, subject line/content/image/CTA/send-time tests, automatic winner selection with manual override, and statistical significance analysis.",
+      "source_url": "https://www.klaviyo.com/products/email-marketing/ab-testing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendor-claims",
+      "provider": "klaviyo",
+      "claim": "Klaviyo's own marketing claims",
+      "value": "Trusted by 200,000+ brands; average 63x ROI claim (vendor claims, not independently verified)",
+      "quote": "Trusted by 200,000+ brands; Klaviyo delivers an average of 63x ROI.",
+      "source_url": "https://www.klaviyo.com/products/email-marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "integrations-400",
+      "provider": "klaviyo",
+      "claim": "Integration catalog size",
+      "value": "400+ apps and integrations",
+      "quote": "Integrations with 400+ apps to unify your tech stack.",
+      "source_url": "https://www.klaviyo.com/integrate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "integrations-apis",
+      "provider": "klaviyo",
+      "claim": "API and webhook availability",
+      "value": "Open APIs and flexible webhooks",
+      "quote": "Open APIs and flexible webhooks.",
+      "source_url": "https://www.klaviyo.com/integrate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "warehouse-export",
+      "provider": "klaviyo",
+      "claim": "Data warehouse export targets",
+      "value": "Snowflake, BigQuery, Azure and others",
+      "quote": "Export to data warehouses such as Snowflake, BigQuery and Azure.",
+      "source_url": "https://www.klaviyo.com/integrate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ecommerce-integrations",
+      "provider": "klaviyo",
+      "claim": "Ecommerce platform integrations",
+      "value": "Shopify, WooCommerce, BigCommerce, Square, Wix, Magento 2, PrestaShop, Salesforce Commerce Cloud",
+      "quote": "Ecommerce integrations include Shopify, WooCommerce, BigCommerce, Square, Wix, Magento 2, PrestaShop and Salesforce Commerce Cloud.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/360020698171",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-processing",
+      "provider": "klaviyo",
+      "claim": "Processing delay even with real-time sync",
+      "value": "Real-time sync sends updates as events occur, but processing can delay when data appears",
+      "quote": "Real-time sync sends updates as events occur, but processing can delay when data appears in Klaviyo.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-shopify",
+      "provider": "klaviyo",
+      "claim": "Shopify sync frequency",
+      "value": "Real time except Markets price changes every 14 days; collections periodic sync every 6 hours, collection names real time",
+      "quote": "Shopify: orders, catalog and customer data sync in real time except Markets price changes every 14 days; collections periodic sync every 6 hours (collection names update in real time).",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-woocommerce",
+      "provider": "klaviyo",
+      "claim": "WooCommerce sync frequency",
+      "value": "Real time",
+      "quote": "WooCommerce: real time.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-bigcommerce",
+      "provider": "klaviyo",
+      "claim": "BigCommerce sync frequency",
+      "value": "Real time",
+      "quote": "BigCommerce: real time.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-wix",
+      "provider": "klaviyo",
+      "claim": "Wix sync frequency",
+      "value": "Real time",
+      "quote": "Wix: real time.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-magento",
+      "provider": "klaviyo",
+      "claim": "Magento 2 sync frequency",
+      "value": "Every 30 minutes",
+      "quote": "Magento 2: every 30 minutes.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-sfcc",
+      "provider": "klaviyo",
+      "claim": "Salesforce Commerce Cloud sync frequency",
+      "value": "Orders and customers every hour; catalog every 8 hours",
+      "quote": "Salesforce Commerce Cloud: orders and customers hourly, catalog every 8 hours.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-prestashop",
+      "provider": "klaviyo",
+      "claim": "PrestaShop sync frequency",
+      "value": "Transactional order events and customer data real time; non-transactional order events and catalog products every 30 minutes; variant inventory every 8 hours",
+      "quote": "PrestaShop: transactional order events and customer data real time; non-transactional order events and catalog products every 30 minutes; variant inventory every 8 hours.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-square",
+      "provider": "klaviyo",
+      "claim": "Square sync frequency",
+      "value": "Square Online orders and customer updates real time; Square POS orders every 30 minutes; catalog data every 30 minutes",
+      "quote": "Square: Square Online orders and customer updates real time; Square POS orders every 30 minutes; catalog data every 30 minutes.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-mailchimp",
+      "provider": "klaviyo",
+      "claim": "Mailchimp integration sync frequency",
+      "value": "Existing audience membership and unsubscribes every 30 minutes; new audiences every 6 hours; campaign activity checked periodically for 5 days after sending",
+      "quote": "Mailchimp: existing audience membership and unsubscribes every 30 minutes; new audiences every 6 hours; campaign activity checked periodically for 5 days after sending.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-stripe",
+      "provider": "klaviyo",
+      "claim": "Stripe integration sync frequency",
+      "value": "Every hour",
+      "quote": "Stripe: every hour.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-segment",
+      "provider": "klaviyo",
+      "claim": "Segment integration sync frequency",
+      "value": "Real time (inbound sync)",
+      "quote": "Segment: track and identify calls real time (inbound sync).",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sync-meta-google",
+      "provider": "klaviyo",
+      "claim": "Meta Ads, Google Ads, Pinterest and TikTok sync timing",
+      "value": "Meta Ads lead properties real time, custom audiences appear within 24-48 hours; Google Ads receives real-time updates from Klaviyo but Google can take up to 48 hours; Pinterest and TikTok audiences appear within 48 hours",
+      "quote": "Meta Ads: lead properties real time, custom audiences appear within 24-48 hours. Google Ads: real-time updates from Klaviyo, Google can take up to 48 hours. Pinterest and TikTok audiences appear within 48 hours.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shopify-subscriber-sync",
+      "provider": "klaviyo",
+      "claim": "Shopify email subscriber sync behavior",
+      "value": "Automatically imports historical email subscribers and syncs new opt-ins from checkout and signup forms to a chosen Klaviyo list",
+      "quote": "Enabling email subscriber sync automatically imports historical email subscribers and syncs new opt-ins from Shopify checkout and signup forms to a chosen Klaviyo list.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005080407",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shopify-sms-history",
+      "provider": "klaviyo",
+      "claim": "Shopify historical SMS subscriber sync",
+      "value": "Historical email subscribers sync automatically; historical SMS subscribers do not",
+      "quote": "Historical email subscribers sync automatically; historical SMS subscribers do not.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/25184840445467",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shopify-revenue",
+      "provider": "klaviyo",
+      "claim": "How Klaviyo reports Shopify revenue",
+      "value": "Klaviyo does not pull revenue figures from Shopify; it calculates purchases and revenue from Placed Order events",
+      "quote": "Klaviyo does not pull revenue figures from Shopify; linking a Shopify location tells Klaviyo which in-store orders belong to that location, and Klaviyo calculates purchases and revenue itself from Placed Order events.",
+      "source_url": "https://help.klaviyo.com/hc/en-us/articles/115005080407",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "api-rate-tiers",
+      "provider": "klaviyo",
+      "claim": "Klaviyo API rate limit tiers",
+      "value": "XS 1/s burst and 15/min steady; S 3/s and 60/min; M 10/s and 150/min; L 75/s and 700/min; XL 350/s and 3,500/min",
+      "quote": "XS: 1/s burst, 15/m steady. S: 3/s, 60/m. M: 10/s, 150/m. L: 75/s, 700/m. XL: 350/s, 3,500/m.",
+      "source_url": "https://developers.klaviyo.com/en/docs/rate_limits_and_error_handling",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "api-rate-window",
+      "provider": "klaviyo",
+      "claim": "API rate limit algorithm and error behavior",
+      "value": "Per-account fixed window with a 1-second burst window and 1-minute steady window; exceeding returns HTTP 429 with a Retry-After header",
+      "quote": "Rate limits use a per-account fixed-window algorithm with a 1-second burst window and a 1-minute steady window. Exceeding either returns HTTP 429; the Retry-After header gives the seconds to wait.",
+      "source_url": "https://developers.klaviyo.com/en/docs/rate_limits_and_error_handling",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "api-oauth-quota",
+      "provider": "klaviyo",
+      "claim": "How OAuth app quotas are assigned",
+      "value": "OAuth apps receive their own quota per installed app instance; private-key integrations share a quota per account",
+      "quote": "OAuth apps receive their own quota per installed app instance; private key integrations share a quota per account.",
+      "source_url": "https://developers.klaviyo.com/en/docs/rate_limits_and_error_handling",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "api-query-limits",
+      "provider": "klaviyo",
+      "claim": "Stricter rate limits for additional-fields or include parameters",
+      "value": "Requests with additional-fields or include parameters enforce a stricter rate limit",
+      "quote": "Requests that use additional-fields or include parameters enforce a stricter rate limit.",
+      "source_url": "https://developers.klaviyo.com/en/docs/rate_limits_and_error_handling",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "partner-program",
+      "provider": "klaviyo",
+      "claim": "Klaviyo partner program tracks",
+      "value": "Application-based Agency and Solution Partners and Technology Partners tracks (K:Partners)",
+      "quote": "K:Partners offers Agency and Solution Partners and Technology Partners tracks; applications are reviewed by Klaviyo.",
+      "source_url": "https://www.klaviyo.com/partners",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "partner-referral-fees",
+      "provider": "klaviyo",
+      "claim": "Referral Fee and Co-sell Fee terms in the partner agreement",
+      "value": "Referral Fees and Co-sell Fees set out in the Partner Program Guide, based on subscription fees Klaviyo receives net of discounts, taxes and refunds, paid within 45 days after the end of the next calendar quarter",
+      "quote": "Referral Fees and Co-sell Fees are set forth in the Partner Program Guide and calculated on subscription fees Klaviyo receives net of discounts, taxes and refunds; paid within 45 days after the end of the next calendar quarter.",
+      "source_url": "https://www.klaviyo.com/legal/partner-terms-conditions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "partner-guide-not-public",
+      "provider": "klaviyo",
+      "claim": "Status of the Partner Program Guide",
+      "value": "A document Klaviyo provides and makes available to Partners; fee percentages are not published on the public agreement page",
+      "quote": "Partner Program Guide means the guide Klaviyo provides and makes available to Partners.",
+      "source_url": "https://www.klaviyo.com/legal/partner-terms-conditions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-public-affiliate",
+      "provider": "klaviyo",
+      "claim": "Whether an open public affiliate signup exists",
+      "value": "No open, public affiliate signup page was found on klaviyo.com on 2026-12-31; referral links exist inside the application-based partner program",
+      "quote": "The official partner pages describe application-based Agency and Solution Partner and Technology Partner tracks; no open affiliate signup page was found on klaviyo.com when checked on 2026-12-31.",
+      "source_url": "https://www.klaviyo.com/partners",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.klaviyo.com/pricing",
+      "title": "Klaviyo pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/products/sms-marketing/pricing-guide",
+      "title": "Klaviyo Mobile Messaging pricing guide",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+      "title": "How Klaviyo billing works",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+      "title": "Understanding how free and paid plans differ",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/52952739755931",
+      "title": "Mobile Messaging pricing update FAQ (July 13, 2026)",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/13502982552347",
+      "title": "Understand Klaviyo's mobile messaging system",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/4405883690651",
+      "title": "How to choose your upgrade preference",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/products/email-marketing",
+      "title": "Klaviyo Email Marketing Platform",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/features/flows",
+      "title": "Klaviyo Automated Flows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/products/email-marketing/segmentation",
+      "title": "Klaviyo email segmentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/products/email-marketing/ab-testing",
+      "title": "Klaviyo email A/B testing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/products/sms-marketing",
+      "title": "Klaviyo SMS Marketing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/integrate",
+      "title": "Klaviyo 400+ apps and integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005253208",
+      "title": "How often integrations sync reference",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360020698171",
+      "title": "Integrations for ecommerce businesses reference",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005080407",
+      "title": "Getting started with Shopify",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://help.klaviyo.com/hc/en-us/articles/25184840445467",
+      "title": "How to add historical Shopify SMS subscribers to your list",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://developers.klaviyo.com/en/docs/rate_limits_and_error_handling",
+      "title": "Rate limits, status codes and errors (Klaviyo developers)",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/partners",
+      "title": "Become a Klaviyo Partner",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.klaviyo.com/legal/partner-terms-conditions",
+      "title": "Klaviyo Agency Partner Program Agreement (updated February 25, 2026)",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

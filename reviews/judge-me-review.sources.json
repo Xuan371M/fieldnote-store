@@ -1,0 +1,557 @@
+{
+  "page": "store/site/reviews/judge-me-review.html",
+  "slug": "judge-me-review",
+  "title": "Judge.me Review: Pricing, Features and Verdict for Shopify",
+  "primary_keyword": "judge.me review",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "checked_date_note": "All prices, plan terms, feature descriptions, limits and policy statements were checked against Judge.me's official pricing page, Judge.me Email page, help-center articles and partner pages listed in sources on 2026-12-31 (America/Los_Angeles). Prices, plans, features and limits change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Judge.me's official pricing, help-center, email or partner pages are included. Each claim records the provider, the value used on the page, exact quoted wording from the source, the source URL and the checked date. Worked cost examples are arithmetic using the published rates, labelled as examples, and exclude Shopify subscription fees, taxes and currency conversion. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, star ratings, user surveys or testimonials. This review is documentation-based: no app was installed, no store was created and no review campaigns were run for this page. No user counts, revenue figures, review scores or income claims are made by Fieldnote.",
+  "affiliate_disclosure": "Visible at the top of the page above the fold. Links use documented placeholder tokens only ({{AFFILIATE:judgeme:pricing}}, {{AFFILIATE:judgeme:signup}}, {{AFFILIATE:judgeme:agency-partners}}) with rel=\"sponsored nofollow noopener\"; no live affiliate URL, tracking ID or commission is claimed. Judge.me's public partner pages do not publish a cash commission rate; the rail stays inactive until Lawrence or Captain confirms an approved partner or affiliate program.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:judgeme:pricing}}",
+      "program": "Judge.me",
+      "destination": "pricing",
+      "status": "placeholder - no live affiliate/partner link connected; no commission rate published on Judge.me public partner pages"
+    },
+    {
+      "token": "{{AFFILIATE:judgeme:signup}}",
+      "program": "Judge.me",
+      "destination": "signup",
+      "status": "placeholder - no live affiliate/partner link connected; no commission rate published on Judge.me public partner pages"
+    },
+    {
+      "token": "{{AFFILIATE:judgeme:agency-partners}}",
+      "program": "Judge.me",
+      "destination": "agency-partners",
+      "status": "placeholder - agency partner program page; no cash commission rate published"
+    }
+  ],
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:judgeme:pricing}}",
+      "program": "judgeme",
+      "program_name": "Judge.me",
+      "destination": "pricing page",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Affiliate note button row (See Judge.me pricing)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:judgeme:signup}}",
+      "program": "judgeme",
+      "program_name": "Judge.me",
+      "destination": "Shopify App Store signup",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Affiliate note button row (Install Judge.me on Shopify)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:judgeme:agency-partners}}",
+      "program": "judgeme",
+      "program_name": "Judge.me",
+      "destination": "agency partners page",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Affiliate note button row (Judge.me agency partners)"
+      ],
+      "status": "placeholder_only"
+    }
+  ],
+  "internal_links": [
+    "../index.html",
+    "../index.html#products",
+    "../blog/index.html",
+    "../free/index.html",
+    "../index.html#bundle",
+    "../products/small-business-bookkeeping-starter.html",
+    "../products/freelance-income-tax-tracker.html",
+    "../products/bundle.html",
+    "../blog/small-business-bookkeeping-basics.html",
+    "payhip-review.html",
+    "best-shopify-inventory-apps.html",
+    "shopify-vs-woocommerce.html",
+    "judge-me-review.sources.json"
+  ],
+  "page_cta": {
+    "product": "small-business-bookkeeping-starter",
+    "price": "$15",
+    "source_url": "https://xuan371m.github.io/fieldnote-store/products/small-business-bookkeeping-starter.html",
+    "note": "Fieldnote's own CTA product price shown in the in-page CTA card, not a third-party claim."
+  },
+  "derived_calculations": [
+    {
+      "id": "calc-monthly-25000-both-awesome",
+      "description": "25,000 Judge.me Email sends with both Awesome plans: $15 Reviews Awesome + $15 Email Awesome + $1.50 overage (10,000 over at $0.15/1,000)",
+      "based_on": [
+        "jm-plan-awesome",
+        "jm-email-awesome",
+        "jm-email-examples"
+      ],
+      "result": "$31.50"
+    },
+    {
+      "id": "calc-monthly-25000-free-email",
+      "description": "25,000 Judge.me Email sends on the free email plan with Reviews Awesome: $15 + $1.50 overage",
+      "based_on": [
+        "jm-plan-awesome",
+        "jm-email-examples"
+      ],
+      "result": "$16.50"
+    },
+    {
+      "id": "calc-email-25k-overage",
+      "description": "Judge.me Email published overage example: 25,000 - 15,000 = 10,000 extra emails at $0.15 per 1,000",
+      "based_on": [
+        "jm-email-examples"
+      ],
+      "result": "$1.50"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://judge.me/pricing",
+      "title": "Judge.me Pricing",
+      "checked_date": "2026-12-31",
+      "used_for": "Plans, prices, Free/Awesome feature lists, pricing philosophy, cancellation FAQ, support FAQ, feature matrix"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "title": "Judge.me Reviews: Plans and pricing",
+      "checked_date": "2026-12-31",
+      "used_for": "Free and Awesome plan descriptions, $15 USD and local currency conversion, trial, downgrade and 48-hour reset, kept data, refund policy, no annual plan or discounts"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/8389728-getting-started-with-judge-me",
+      "title": "Getting started with Judge.me",
+      "checked_date": "2026-12-31",
+      "used_for": "Setup steps, default 14-day request timing, widget list, import options, Awesome features, no-code setup"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/8379844-automatic-review-request-emails",
+      "title": "Automatic review request emails",
+      "checked_date": "2026-12-31",
+      "used_for": "Auto-enabled Fulfilled trigger, order triggers, order types, 1-7 products per order, separate vs single emails, request frequency limits, 180-day review link and Verified marking"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/11792628-automatic-review-request-reminder-emails",
+      "title": "Automatic review request reminder emails",
+      "checked_date": "2026-12-31",
+      "used_for": "Awesome-only reminders, up to 3 reminders, delay ranges, default skip of non-openers, recommendation to limit to 1 reminder"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/8380029-sending-review-request-emails-for-past-orders",
+      "title": "Sending review request emails for past orders",
+      "checked_date": "2026-12-31",
+      "used_for": "5,000-order limit, one-time import, skipped canceled/refunded/returned orders"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/8403959-partner-with-judge-me",
+      "title": "Partner with Judge.me",
+      "checked_date": "2026-12-31",
+      "used_for": "Shopify exclusivity and sunset platforms, partner program types, OAuth API access"
+    },
+    {
+      "url": "https://judge.me/agency-partners",
+      "title": "Judge.me Agency Partners",
+      "checked_date": "2026-12-31",
+      "used_for": "Agency partner program description and absence of published commission rate"
+    },
+    {
+      "url": "https://judge.me/email",
+      "title": "Judge.me Email",
+      "checked_date": "2026-12-31",
+      "used_for": "15,000 free emails per month, $0.15 per 1,000 additional emails"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/16005591-judge-me-email-getting-started",
+      "title": "Judge.me Email: Getting started",
+      "checked_date": "2026-12-31",
+      "used_for": "Separate app and plan, 15,000 free emails per month and $0.15 per 1,000 overage"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/16005599-judge-me-email-plans-and-pricing",
+      "title": "Judge.me Email: Plans and pricing",
+      "checked_date": "2026-12-31",
+      "used_for": "Free allowance, Awesome email plan features, pricing examples, development store cap"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/19163771-sending-review-emails-from-judge-me-email",
+      "title": "Sending review emails from Judge.me Email",
+      "checked_date": "2026-12-31",
+      "used_for": "Awesome requirement, review emails count toward Email allowance, content limits, fallback to Judge.me Reviews templates"
+    },
+    {
+      "url": "https://judge.me/help/en/articles/17349568-judge-me-email-sending-limits-and-how-to-ask-for-more",
+      "title": "Judge.me Email: Sending limits and how to ask for more",
+      "checked_date": "2026-12-31",
+      "used_for": "Paced sending, shared campaign/automated limit, new-store limits, support review"
+    }
+  ],
+  "claims": [
+    {
+      "id": "jm-plan-free",
+      "provider": "Judge.me",
+      "claim": "Judge.me Reviews Free plan price",
+      "value": "Free plan costs $0 per month",
+      "quote": "Free $0 per month. Perfect for new or smaller stores to start building trust with unlimited reviews.",
+      "source_url": "https://judge.me/pricing",
+      "secondary_source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-plan-awesome",
+      "provider": "Judge.me",
+      "claim": "Judge.me Reviews Awesome plan price",
+      "value": "Awesome plan costs $15 USD per month, billed monthly through Shopify",
+      "quote": "Awesome $15 per month. Ideal for brands looking for more advanced capabilities to scale faster. | The Awesome plan costs $15 USD per month.",
+      "source_url": "https://judge.me/pricing",
+      "secondary_source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-flat-pricing",
+      "provider": "Judge.me",
+      "claim": "Judge.me flat pricing model with no scaling costs",
+      "value": "Two plans, one flat price, no hidden fees and no scaling costs; $15/month is the most a merchant pays Judge.me Reviews",
+      "quote": "Our pricing isn't typically \"SaaS-y\": $15 per month is the most you can ever pay us. We exist to boost your growth, not your costs. | With Judge.me, pricing is simple: two plans, one flat price, no hidden fees and no scaling costs.",
+      "source_url": "https://judge.me/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-free-features",
+      "provider": "Judge.me",
+      "claim": "Features included in the Judge.me Reviews Free plan",
+      "value": "Unlimited product & store reviews, unlimited photo & video reviews, Google Rich Snippets, review displays (reviews, ratings, carousels), 24/7 chat and email support, SOC 2 Type 2 and ISO 27001",
+      "quote": "Unlimited product & store reviews | Unlimited photo & video reviews | Google Rich Snippets | Displays (Reviews, Ratings, Carousels) | 24/7 chat and email support | SOC 2 Type 2, ISO 27001",
+      "source_url": "https://judge.me/pricing",
+      "secondary_source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-awesome-features",
+      "provider": "Judge.me",
+      "claim": "Features added by the Judge.me Reviews Awesome plan",
+      "value": "Everything in Free plus AI (snippets, summary, responses), social media and Google Shopping, referrals & coupons, all integrations, full customization",
+      "quote": "All in Free plan, plus: AI (snippets, summary, responses) | Social media and Google Shopping | Referrals & coupons | All integrations | Full customization",
+      "source_url": "https://judge.me/pricing",
+      "secondary_source_url": "https://judge.me/help/en/articles/8389728-getting-started-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-free-help-features",
+      "provider": "Judge.me",
+      "claim": "Free plan essentials, CSV import and photo/video review requests",
+      "value": "Free plan includes unlimited review requests, Review Widget, Star Rating Badge, basic customizations, CSV import and photo or video review requests",
+      "quote": "Our Free plan includes all the essential features you need to collect and display product reviews, including unlimited review requests, the Review Widget, Star Rating Badge, and basic customizations. The Free plan also allows you to import reviews easily using a CSV file, and request photo or video reviews from customers.",
+      "source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-awesome-help-features",
+      "provider": "Judge.me",
+      "claim": "Awesome plan advanced features listed in the getting-started guide",
+      "value": "Full widget customization, Google Shopping and Meta syndication, reward coupons, automatic social push, integrations such as Klaviyo, Gorgias and Shopify Flow",
+      "quote": "Full widget customization – Match your branding perfectly. | Google Shopping and Meta Syndication – Get your reviews featured on Google Shopping, Facebook, and Instagram Shops. | Reward Coupons – Reward customers for leaving reviews. | Automatic Social Push – Share new reviews to social media automatically. | Integrations – Connect Judge.me with Klaviyo, Gorgias, Shopify Flow, and more.",
+      "source_url": "https://judge.me/help/en/articles/8389728-getting-started-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-trial",
+      "provider": "Judge.me",
+      "claim": "Awesome plan free trial terms",
+      "value": "15-day free trial of Awesome with full access; $15/month charge starts automatically after the trial unless downgraded; no reminder is currently sent; a new trial can start 3 months after the last trial was due to end",
+      "quote": "Yes, we offer a 15-day free trial of the Awesome plan! During the trial, you'll have full access to all Awesome features. If you don't want to continue with the Awesome plan after the trial, make sure to downgrade to the Free plan before the trial ends. Otherwise, the $15/month charge will automatically begin. We currently do not send a reminder when the trial is about to end. | You can start a new free trial 3 months after your last trial was due to end.",
+      "source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-monthly-only",
+      "provider": "Judge.me",
+      "claim": "No annual plan or discounts for Judge.me Reviews Awesome",
+      "value": "Judge.me says there is no yearly plan and no discounts on Awesome at the moment; monthly subscription at $15/month only",
+      "quote": "Currently, we don't have a yearly plan. Judge.me is available as a monthly subscription at $15/month only. | We don't offer discounts at the moment, but the Awesome plan is designed to be affordable at just $15/month.",
+      "source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-local-currency",
+      "provider": "Judge.me",
+      "claim": "Currency conversion for the $15 Awesome charge",
+      "value": "Shopify converts the $15 USD price into the store's local currency; Judge.me gives around $20 CAD as an example",
+      "quote": "The Awesome plan costs $15 USD per month. If your store is billed in a different currency (for example, CAD, AUD, EUR, etc.), Shopify will convert the $15 USD price into your local currency. This means you might see a different amount (for example, around $20 CAD) due to currency conversion rates.",
+      "source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-cancel-support",
+      "provider": "Judge.me",
+      "claim": "Cancellation keeps reviews and support is the same on every plan",
+      "value": "Cancelling keeps the account on the free plan with existing reviews; Judge.me states support is the same regardless of plan; 24/7 chat and email support listed for both plans",
+      "quote": "You can cancel at any time, and your account will remain on the free plan, so you don't lose any of your existing reviews. | No, we're the only review app that provides the same high-quality support to every user, regardless of the plan. | 24/7 chat and email support",
+      "source_url": "https://judge.me/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-downgrade-reset",
+      "provider": "Judge.me",
+      "claim": "What happens when downgrading from Awesome to Free",
+      "value": "Downgrade applies immediately; after 48 hours Awesome-only features reset (product groups removed, cross-store syndication disconnected, per-product templates removed, custom forms and schedules disabled, All Reviews Widget uninstalled, email templates revert to Free versions, Awesome-only settings reset to defaults)",
+      "quote": "When you downgrade from the Awesome plan to the Free plan, the change applies immediately and you'll no longer have access to all Awesome features, regardless of how much time is left in your billing period. | After 48 hours, Awesome-only features are automatically reset: Product groups are removed | Cross-store syndication (store groups) is disconnected | Per-product email templates are removed | Custom forms and custom schedules are disabled | The All Reviews Widget is uninstalled | Email templates revert to Free plan versions | Awesome-only settings reset to their defaults",
+      "source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-reviews-kept",
+      "provider": "Judge.me",
+      "claim": "Data kept after downgrade",
+      "value": "All existing reviews including imported reviews and review request history are kept after downgrading",
+      "quote": "Here's what's kept: All your existing reviews, including imported reviews | Your review request history",
+      "source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-refunds",
+      "provider": "Judge.me",
+      "claim": "Judge.me refund policy for the Awesome plan",
+      "value": "No general refunds; limited 1-month ($15) refund if downgraded/uninstalled within 5 days of upgrade, within 5 days after trial ended, or within 5 days after a new billing cycle; once per store; not for charges older than 12 months; issued as Shopify app credits only",
+      "quote": "Judge.me doesn't generally issue refunds for app charges. However, we know billing mistakes can happen, and we make limited exceptions in certain cases. | You may be eligible for a 1-month refund of the Awesome plan ($15) if one of the following applies: You upgraded to the Awesome plan and downgraded or uninstalled within 5 days. | Your 15-day free trial ended, and the Awesome plan started automatically. You downgraded or uninstalled within 5 days after the trial ended. | You downgraded or uninstalled within 5 days after the new app billing cycle started. | Repeat refund requests: refunds are available only once per store. | Old charges: we can't issue refunds for charges that are older than 12 months. | We can only issue refunds in the form of Shopify app credits. We can't refund the app charge to the original payment method.",
+      "source_url": "https://judge.me/help/en/articles/8415450-judge-me-reviews-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-default-timing",
+      "provider": "Judge.me",
+      "claim": "Default review request timing and no-code setup",
+      "value": "Default request timing is 14 days after fulfillment; setup takes minutes with no coding required",
+      "quote": "Adjust request timing (default is 14 days after fulfillment). | Easy setup – Install in minutes with no coding required.",
+      "source_url": "https://judge.me/help/en/articles/8389728-getting-started-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-auto-enabled",
+      "provider": "Judge.me",
+      "claim": "Review requests auto-enabled on install",
+      "value": "When Judge.me is installed, review requests are automatically enabled and scheduled based on the Fulfilled trigger",
+      "quote": "When you install Judge.me, review requests are automatically enabled and scheduled based on the Fulfilled trigger.",
+      "source_url": "https://judge.me/help/en/articles/8379844-automatic-review-request-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-order-triggers",
+      "provider": "Judge.me",
+      "claim": "Order triggers for review requests",
+      "value": "Five order triggers: Created, Paid, Fulfilled, Delivered, Archived",
+      "quote": "We support 5 order triggers: Created | Paid | Fulfilled | Delivered | Archived",
+      "source_url": "https://judge.me/help/en/articles/8379844-automatic-review-request-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-order-types",
+      "provider": "Judge.me",
+      "claim": "Order types with separate review request settings",
+      "value": "Domestic orders, international orders, point of sale (POS) orders, and collection orders on Shopify Plus and Enterprise stores",
+      "quote": "You can customize request timing for domestic orders, international orders, point of sale (POS) orders and, on Shopify Plus and Enterprise stores, collection orders.",
+      "source_url": "https://judge.me/help/en/articles/8379844-automatic-review-request-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-multi-product",
+      "provider": "Judge.me",
+      "claim": "Multi-product review request limits and email options",
+      "value": "Collect reviews for 1 to 7 products per order; choose separate emails per product or a single email covering multiple products",
+      "quote": "In the Collect reviews for this many products per order field, enter a number between 1 and 7. | For Review requests for multi-product orders, select one of the following options: Send separate emails for each product in the order | Send a single email with requests for multiple products",
+      "source_url": "https://judge.me/help/en/articles/8379844-automatic-review-request-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-request-link",
+      "provider": "Judge.me",
+      "claim": "Review request link validity and Verified marking",
+      "value": "Each review request contains a unique link valid for 180 days; reviews submitted through the link are marked Verified",
+      "quote": "Each review request contains a unique link that is valid for 180 days. Within that window, customers can submit a review using the link, and any review submitted this way is marked as Verified. After 180 days, the link expires and customers can no longer submit a review through it.",
+      "source_url": "https://judge.me/help/en/articles/8379844-automatic-review-request-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-reminders",
+      "provider": "Judge.me",
+      "claim": "Automatic review request reminder limits and timing",
+      "value": "Available on Awesome; up to 3 reminders per order; delays of 1-10 days or 12-24 hours; skipped by default when the customer did not open or click the first request; Judge.me recommends limiting reminders to 1",
+      "quote": "Available on the Awesome plan | You can add up to 3 reminders. | Days (1–10) | Hours (12–24) | If the customer didn't open or click the request, Judge.me skips the reminder by default. | If you send more than 1 reminder per order, the 2nd and 3rd reminders are more likely to be flagged as spam. To maintain good deliverability and avoid overwhelming your customers, we recommend limiting the number of reminders to 1.",
+      "source_url": "https://judge.me/help/en/articles/11792628-automatic-review-request-reminder-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-request-frequency",
+      "provider": "Judge.me",
+      "claim": "Request frequency limits per customer",
+      "value": "On Awesome, limit requests by number of orders (1-10) or by cooldown period between requests (1-365 days)",
+      "quote": "To set a maximum number of orders a customer can receive requests for (available on the Awesome plan): In the Skip requests after customer places more than field, enter a number between 1 and 10. | To set a cooldown period between requests (in days): In the Skip when a request already sent for another order within field, enter a number between 1 and 365.",
+      "source_url": "https://judge.me/help/en/articles/8379844-automatic-review-request-emails",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-past-orders",
+      "provider": "Judge.me",
+      "claim": "Past orders review request tool limits",
+      "value": "Retrieves up to 5,000 fulfilled orders; one-time import; canceled, refunded and returned orders are skipped",
+      "quote": "We retrieve up to 5,000 orders fulfilled from your selected date to today date. | You can retrieve and schedule review requests for up to 5,000 orders. This 5,000 limit includes both past orders and orders after installing Judge.me. Once the limit is reached, no additional orders will be retrieved — even if you select an earlier date or try again. | Orders that were canceled, refunded, or returned are automatically skipped. | The past orders feature is designed as a one-time import.",
+      "source_url": "https://judge.me/help/en/articles/8380029-sending-review-request-emails-for-past-orders",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-setup-install",
+      "provider": "Judge.me",
+      "claim": "Installation and setup steps",
+      "value": "Install from the Shopify App Store; enable Review Widget and Star Rating Badge; import existing reviews from other apps, platforms or CSV; adjust timing and templates; manage reviews in dashboard; add more widgets",
+      "quote": "Go to Judge.me's listing on the Shopify App Store. Click Install and follow the installation steps. | Enable Review Widget and Star Rating: Judge.me will guide you through adding widgets in just a few clicks, making setup quick and effortless. | Review Widget – Displays customer reviews on product pages. | Star Rating Badge – Shows average star ratings on product and collection pages.",
+      "source_url": "https://judge.me/help/en/articles/8389728-getting-started-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-import-options",
+      "provider": "Judge.me",
+      "claim": "Importing existing reviews",
+      "value": "Import from other review apps (Loox, Yotpo, Stamped, Ali Reviews, Air Reviews and others), e-commerce platforms (AliExpress, Etsy, Amazon) or a CSV file",
+      "quote": "From other review apps – Choose this method if you're switching from Loox, Yotpo, Stamped, Ali Reviews, Air Reviews, or another review app. | From e-commerce platforms – Use this option if you sell on AliExpress, Etsy, or Amazon and want to sync your reviews to your Shopify store. | Using a CSV file – This is the best choice if you have reviews from offline sources, a custom-built store, or another unsupported platform.",
+      "source_url": "https://judge.me/help/en/articles/8389728-getting-started-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-widgets",
+      "provider": "Judge.me",
+      "claim": "Review display widgets named in the getting-started guide",
+      "value": "Review Widget, Star Rating Badge, Reviews Carousel, All Reviews Page, Review Snippets, Customer Account Widget",
+      "quote": "Review Widget – Displays customer reviews on product pages. | Star Rating Badge – Shows average star ratings on product and collection pages. | Reviews Carousel – Highlights top reviews in a sleek carousel format. | All Reviews Page – Creates a dedicated page to display all your product and store reviews. | Review Snippets – Shows key review highlights under the \"Add to Cart\" button. | Customer Account Widget – Allows customers to submit their reviews and get rewards directly from Shopify Customer Accounts.",
+      "source_url": "https://judge.me/help/en/articles/8389728-getting-started-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-widget-matrix",
+      "provider": "Judge.me",
+      "claim": "Additional display, collection and management features on the pricing page",
+      "value": "Pricing page feature matrix lists Questions & Answers, Medals, Trust Badge, Pop-up & Floating Sidebar, Happy Customers Page, Video Carousel, Reviews Grid, UGC Instagram Shopping, SMS, QR codes, review management with tags, spam & profanity filter, AI auto-publish, AI sentiment and topics, 38 languages for widgets and emails",
+      "quote": "Medals | Trust Badge | Pop-up & Floating Sidebar | Happy Customers Page (All Reviews) | Questions & Answers | Video Carousel | Reviews Grid | UGC Instagram Shopping | SMS | Links and QR codes | Review management with tags | Spam & Profanity Filter | AI auto-publish | AI sentiment and topics | Support for widgets and emails in 38 languages",
+      "source_url": "https://judge.me/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-ai-features",
+      "provider": "Judge.me",
+      "claim": "AI features on the Awesome plan",
+      "value": "AI review snippets, summaries and responses; AI review highlights and keywords; AI product review summary",
+      "quote": "All in Free plan, plus: AI (snippets, summary, responses) | Reply with AI | AI Reviews Summary | Review Snippets | AI review highlights and keywords",
+      "source_url": "https://judge.me/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-integrations",
+      "provider": "Judge.me",
+      "claim": "Integrations listed by Judge.me",
+      "value": "Mailchimp, Dotdigital, Klaviyo, Omnisend, Gorgias, Tidio, SMSBump, Reviewbit, Smile, LoyaltyLion, Shopify Flow, PushOwl; OAuth for API access",
+      "quote": "Email & Automation: Mailchimp, Dotdigital, Klaviyo, Omnisend | Customer Support: Gorgias, Tidio | SMS Marketing: SMSBump, Reviewbit | Loyalty & Rewards: Smile, LoyaltyLion | Workflow Automation: Shopify Flow | Push Notification: PushOwl | Yes, Judge.me uses OAuth to grant app developers access to Judge.me's API.",
+      "source_url": "https://judge.me/pricing",
+      "secondary_source_url": "https://judge.me/help/en/articles/8403959-partner-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-exclusive-shopify",
+      "provider": "Judge.me",
+      "claim": "Platform availability",
+      "value": "Judge.me is exclusively available on Shopify; app sunset on WooCommerce, BigCommerce, Squarespace, Square, Duda and PrestaShop; partnership integrations must be built for Shopify stores",
+      "quote": "Judge.me is exclusively available on Shopify. We have sunset our app on WooCommerce, BigCommerce, Squarespace, Square, Duda, and PrestaShop. All partnership integrations must be built for Shopify stores.",
+      "source_url": "https://judge.me/help/en/articles/8403959-partner-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-email-separate",
+      "provider": "Judge.me",
+      "claim": "Judge.me Email is a separate app and plan from Judge.me Reviews",
+      "value": "Judge.me Email has its own plan separate from Judge.me Reviews; installing one does not install the other",
+      "quote": "Judge.me Email has its own plan, separate from your Judge.me Reviews plan. Every plan includes 15,000 free emails per month. Past that, each extra 1,000 emails costs $0.15. | It's a separate app from Judge.me Reviews, so installing one doesn't install the other.",
+      "source_url": "https://judge.me/help/en/articles/16005591-judge-me-email-getting-started",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-email-free",
+      "provider": "Judge.me",
+      "claim": "Judge.me Email free allowance and overage rate",
+      "value": "15,000 emails per billing period free (campaigns and flows combined), then $0.15 per 1,000 emails regardless of list size",
+      "quote": "Email campaigns and all automated flow sends share one free allowance: your first 15,000 emails sent per billing period combined, then $0.15 per 1,000 emails after that. | Get 15,000 emails free every month. Additional emails cost $0.15 per 1,000, regardless of list size.",
+      "source_url": "https://judge.me/help/en/articles/16005599-judge-me-email-plans-and-pricing",
+      "secondary_source_url": "https://judge.me/email",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-email-awesome",
+      "provider": "Judge.me",
+      "claim": "Judge.me Email Awesome plan ($15/month) features",
+      "value": "Adds custom sending domain, custom From address, removing Judge.me branding, importing more than 100 templates from another provider",
+      "quote": "Upgrading to the $15/month plan unlocks: Sending from your own custom domain, which can improve deliverability and brand trust. | A custom \"From\" sender address. | Removing Judge.me branding from your emails. | Importing more than 100 templates from another email provider.",
+      "source_url": "https://judge.me/help/en/articles/16005599-judge-me-email-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-email-examples",
+      "provider": "Judge.me",
+      "claim": "Judge.me Email pricing examples",
+      "value": "10,000 emails $0; 15,000 $0; 25,000 $1.50; 55,999 $6.00 (extra emails round down to nearest 1,000 before billing)",
+      "quote": "10,000 | $0 — under the free 15,000 allowance | 15,000 | $0 — right at the free allowance | 25,000 | $1.50 — 10,000 over, billed at $0.15/1,000 | 55,999 | $6.00 — extra emails round down to the nearest 1,000 before billing",
+      "source_url": "https://judge.me/help/en/articles/16005599-judge-me-email-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-email-dev-store",
+      "provider": "Judge.me",
+      "claim": "Judge.me Email limit on Shopify development stores",
+      "value": "Development stores can send up to 15,000 emails per billing period on any plan; after that new emails are held and kept for 7 days; choosing a plan does not lift the limit",
+      "quote": "Shopify development stores can send up to 15,000 emails per billing period on any plan. After that, new emails are held, and sending resumes when the next billing period starts. Held emails are kept for 7 days. Choosing a plan doesn't lift this limit.",
+      "source_url": "https://judge.me/help/en/articles/16005599-judge-me-email-plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-email-review-emails",
+      "provider": "Judge.me",
+      "claim": "Sending Judge.me Reviews emails through Judge.me Email",
+      "value": "Requires Judge.me Reviews Awesome plus the Judge.me Email app; review emails count toward Judge.me Email allowance; cannot include discounts, sign-up forms or custom HTML; if Judge.me Email is uninstalled or the store leaves Awesome, Judge.me Reviews sends review emails again with its own templates",
+      "quote": "Available on the Awesome plan | This feature is available on the Judge.me Reviews Awesome plan, with any Judge.me Email plan. | Review emails count toward your Judge.me Email plan's emails, like your other emails. | Review emails can't include discounts, sign-up forms or custom HTML. | If Judge.me Email is uninstalled, or your store leaves the Awesome plan, Judge.me Reviews sends your review emails again, with the designs in Email templates.",
+      "source_url": "https://judge.me/help/en/articles/19163771-sending-review-emails-from-judge-me-email",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-email-sending-limits",
+      "provider": "Judge.me",
+      "claim": "Judge.me Email sending limits and pacing",
+      "value": "Sends are paced up to a sending limit; campaigns and automated emails share the limit; new stores start low and increase over time; merchants cannot change the limit themselves and can ask support to review a higher one",
+      "quote": "Judge.me Email sends emails for your store at a steady pace, up to your sending limit. Campaigns and automated emails share this limit, so a large campaign is sent steadily until it's finished. | New stores start with a low sending limit. It increases on its own as your store builds a sending history. | You can't change your sending limit yourself. You can ask our support team to review a higher one.",
+      "source_url": "https://judge.me/help/en/articles/17349568-judge-me-email-sending-limits-and-how-to-ask-for-more",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-partner-program",
+      "provider": "Judge.me",
+      "claim": "Judge.me partner program types",
+      "value": "Partner help article lists tech integrations, co-marketing and special campaigns; no cash commission rate, cookie duration or payout terms are published there",
+      "quote": "How can we partner? 1. Tech integrations ... 2. Co-marketing: Judge.me promotes our completed and verified integration partners across our marketing channels, including our website, blog, monthly newsletter and social media. 3. Special campaigns ...",
+      "source_url": "https://judge.me/help/en/articles/8403959-partner-with-judge-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "jm-agency-partners",
+      "provider": "Judge.me",
+      "claim": "Judge.me agency partner program",
+      "value": "Agency partners page highlights billable client services, an agency directory, one flat price ($0 Free / $15 per month Awesome) and co-marketing; no commission rate or payout terms are published on the page",
+      "quote": "Boost your earnings — Unlock more billable hours by offering extra services like conversion insights, A/B testing for widgets, and audience targeting, saving on their review app. | Expand your network — Feature on our agency directory to connect with new clients, showcase your services and broaden your reach. | Forever Free $0 | Awesome Plan One flat price $15/month",
+      "source_url": "https://judge.me/agency-partners",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "notes": "Judge.me Reviews Free $0/month and Awesome $15 USD/month; separate Judge.me Email app with 15,000 free emails per billing period then $0.15 per 1,000. Judge.me is Shopify-only. Affiliate rail: Judge.me's public partner pages (agency-partners, partner help article) describe agency/tech partnerships and co-marketing but publish no cash commission rate, so the affiliate tokens stay placeholders; Lawrence/Captain must confirm an approved partner or affiliate program before integration replaces tokens. Product CTA points to the Fieldnote Small Business Bookkeeping Starter ($15)."
+}

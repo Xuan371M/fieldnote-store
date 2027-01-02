@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTR Calculator: How to Read Click-Through Rate</title>
+<meta name="description" content="Use a CTR calculator to turn clicks and impressions into click-through rate, compare channels fairly, avoid benchmark traps and track A/B tests.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/ctr-calculator-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="CTR Calculator: How to Read Click-Through Rate">
+<meta property="og:description" content="Use a CTR calculator to turn clicks and impressions into click-through rate, compare channels fairly, avoid benchmark traps and track A/B tests.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/ctr-calculator-guide.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/social-media-template-pack.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CTR Calculator: How to Read Click-Through Rate">
+<meta name="twitter:description" content="Use a CTR calculator to turn clicks and impressions into click-through rate, compare channels fairly, avoid benchmark traps and track A/B tests.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"CTR Calculator: How to Read Click-Through Rate Benchmarks","description":"Use a CTR calculator to turn clicks and impressions into click-through rate, compare channels fairly, avoid benchmark traps and track A/B tests.","image":"https://xuan371m.github.io/fieldnote-store/covers/social-media-template-pack.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/ctr-calculator-guide.html"},"about":"Click-through rate calculation and benchmarks for search, social and email"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate click-through rate with a CTR calculator?","acceptedAnswer":{"@type":"Answer","text":"Divide clicks by impressions, then multiply by 100 to get a percentage. If an ad received 250 clicks from 20,000 impressions, 250 divided by 20,000 equals 0.0125, so the CTR is 1.25%. The same formula works for search results, social posts and email as long as you use the click and impression counts from the same report and date range."}},{"@type":"Question","name":"What is a good click-through rate?","acceptedAnswer":{"@type":"Answer","text":"There is no universal good CTR. Google's Ads Help says a good CTR is relative to what you are advertising and on which networks, and Mailchimp says average open and click rates vary by audience, industry and company size. Compare a campaign with your own baseline for the same channel, placement and audience, and treat published benchmarks as context rather than targets."}},{"@type":"Question","name":"Why does my CTR differ between analytics tools?","acceptedAnswer":{"@type":"Answer","text":"Tools count clicks and impressions differently. Search Console can aggregate chart totals by property and table totals by page, so the two views can disagree. Mailchimp defines email click rate as the percentage of delivered emails that registered at least one click, while an ad platform may count every click divided by every impression. Bot traffic, image blocking and date-range or time-zone settings can also shift the numbers, so compare figures from the same tool and report."}}]}</script>
+<style>
+.article-body .table-wrap { overflow-x: auto; margin: 6px 0 20px; }
+.article-body .table-wrap table { margin: 0; min-width: 560px; }
+.article-body .calc { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 10px 0 20px; }
+.article-body .calc p { margin: 0 0 8px; }
+.article-body .calc p:last-child { margin-bottom: 0; }
+.article-body .calc code { font-size: 14.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>CTR Calculator</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">search, social &amp; email metrics</div>
+      <h1>CTR Calculator: How to Read Click-Through Rate Benchmarks</h1>
+      <p class="dek">A CTR calculator turns clicks and impressions into one comparable percentage. This guide shows the formula, how each channel counts impressions and clicks, what actually moves click-through rate, why benchmarks mislead, and how to track A/B tests without fooling yourself.</p>
+      <p class="byline">By Fieldnote · Last updated: December 31, 2026 · 11 min read</p>
+      <div class="article-body">
+<p>A <strong>CTR calculator</strong> answers a narrow question with wide consequences: of all the times your ad, search result, post or email was shown, what share of those views produced a click? Click-through rate is the first honest signal that your message reached the right person at the right moment. It is also one of the easiest metrics to misread, because every platform defines impressions and clicks a little differently, and a single benchmark number rarely describes your audience, placement or offer. This guide gives you the formula, worked examples you can check on a calculator, a channel-by-channel comparison, the levers that move CTR, the caveats that make benchmarks dangerous, and a repeatable way to track A/B tests.</p>
+
+<h2>CTR formula</h2>
+<p>Click-through rate is clicks divided by impressions, expressed as a percentage. Google's Ads Help states the formula exactly that way: clicks divided by impressions equals CTR, and 5 clicks from 100 impressions gives a 5% CTR. The same arithmetic applies to organic search results, social posts and email campaigns, provided you take both numbers from the same report.</p>
+<div class="calc">
+<p><strong>CTR (%) = (clicks ÷ impressions) × 100</strong></p>
+<p><strong>Clicks = impressions × (CTR ÷ 100)</strong></p>
+<p><strong>Impressions = clicks ÷ (CTR ÷ 100)</strong></p>
+<p><strong>Percentage-point change = new CTR − old CTR</strong></p>
+<p><strong>Relative lift (%) = ((new CTR − old CTR) ÷ old CTR) × 100</strong></p>
+</div>
+
+<h3>Worked examples</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Clicks</th><th>Impressions</th><th>Calculation</th><th>CTR</th></tr>
+</thead>
+<tbody>
+<tr><td>5</td><td>100</td><td>(5 ÷ 100) × 100</td><td>5.00%</td></tr>
+<tr><td>250</td><td>20,000</td><td>(250 ÷ 20,000) × 100</td><td>1.25%</td></tr>
+<tr><td>1,200</td><td>60,000</td><td>(1,200 ÷ 60,000) × 100</td><td>2.00%</td></tr>
+<tr><td>48</td><td>2,400</td><td>(48 ÷ 2,400) × 100</td><td>2.00%</td></tr>
+<tr><td>3</td><td>50</td><td>(3 ÷ 50) × 100</td><td>6.00%</td></tr>
+</tbody>
+</table>
+</div>
+<p>Two rows in that table share the same 2.00% CTR with very different volumes: 1,200 clicks from 60,000 impressions and 48 clicks from 2,400 impressions. That difference matters later when you decide whether a change is real. Notice also the last row: 3 clicks from 50 impressions is 6%, which looks strong next to a 1.25% campaign, but it is built on only three clicks. A CTR without its underlying counts is an incomplete number.</p>
+
+<h3>Working backwards from a target</h3>
+<p>The formula is just as useful in reverse. If you want a 2% CTR on 15,000 impressions, you need 15,000 × 0.02 = 300 clicks. If you already have 180 clicks and want a 2% CTR, you need 180 ÷ 0.02 = 9,000 impressions — and if a campaign is delivering 180 clicks from 12,000 impressions, its CTR is 180 ÷ 12,000 = 1.5%, so you either need 120 more clicks at the same volume or 3,000 fewer impressions to hit the target. Planning backwards keeps a CTR goal tied to the volume you can actually buy, earn or send.</p>
+
+<h3>Which clicks and which impressions?</h3>
+<p>Before comparing any two CTRs, confirm that the numerator and denominator mean the same thing on both sides. An ad platform may count every click on the ad, including clicks on a phone number or a headline that does not leave the page, while an analytics report may count only clicks that loaded your site. An email platform may count a delivered email as clicked once even if the reader clicks three links. And an impression is not always a human view: it may be a search result appearing on a screen, a social post entering a feed, or an email image being loaded. Write down the definition next to the number.</p>
+
+<h2>Impressions and clicks by channel</h2>
+<p>Each channel reports CTR from its own definition. That does not make one channel better than another, but it does mean a 4% figure from one report and a 4% figure from another may describe different events. Here is how the major channels define the pieces, based on each platform's own documentation checked on December 31, 2026.</p>
+
+<h3>Paid search and display ads</h3>
+<p>Google Ads defines CTR as clicks divided by impressions for your ads and free product listings. Each ad, listing and keyword has its own CTR, and Google notes that a high CTR is a good indication that users find your ads and listings helpful and relevant. CTR also contributes to a keyword's expected CTR, which is a component of Ad Rank, so a weak CTR can affect more than your reporting — it can affect how often your ad is eligible to show. Google adds an important caveat: a good CTR is relative to what you are advertising and on which networks. A brand-term search campaign and a broad display campaign should not be judged against the same number. See <a href="https://support.google.com/google-ads/answer/2615875?hl=en" rel="noopener">Google Ads Help: Clickthrough rate (CTR)</a>.</p>
+
+<h3>Organic search results</h3>
+<p>In Google Search Console, the Performance report defines clicks as the number of times a user clicked your site from Google Search results, impressions as how many times your site appeared in search results, and CTR as the click count divided by the impression count. The report groups data by queries, pages, countries, devices, search appearance or dates, and Search Console warns that chart totals can sometimes differ from table totals because the chart aggregates by property while some table views aggregate by page. If you compute CTR from exported rows, make sure the export uses the same aggregation and date range as the figure you are comparing. See <a href="https://support.google.com/webmasters/answer/7576553?hl=en" rel="noopener">Search Console Help: Performance report</a>.</p>
+
+<h3>Email campaigns</h3>
+<p>Email metrics split into opens and clicks, and each has its own denominator. Mailchimp's help page explains that the open rate is the percentage of successfully delivered emails opened by recipients, tracked with a tiny transparent image loaded into each email, and that the click rate is the percentage of delivered emails that registered at least one click. That is a unique-email measure, not total clicks divided by total sends. Mailchimp also notes that bot activity such as Apple's Mail Privacy Protection can falsely inflate open and click metrics, and that open-rate tracking relies on images, so it is not fully accurate. When you compare two email campaigns, use the same report and the same definition; a total-clicks count from a link report will not match the campaign click rate. See <a href="https://mailchimp.com/help/about-open-and-click-rates/" rel="noopener">Mailchimp Help: About Open and Click Rates</a>.</p>
+
+<h3>Social media</h3>
+<p>Social platforms rarely share one definition of an impression or a click. A feed impression may be counted when a post enters the screen, while a view may require a few seconds of playback; a click may mean a link click, a profile click, a hashtag tap or any interaction depending on the report. Reach and impressions are also different: reach counts unique accounts, while impressions count displays, so the same post can have more impressions than reach. Use the platform's own report for its own CTR and do not compare a link CTR from one network with an all-interactions rate from another. If you need a cross-channel view, compare the downstream outcome — a landing page visit or a sale — rather than raw CTR.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Channel</th><th>Typical numerator</th><th>Typical denominator</th><th>What to watch</th></tr>
+</thead>
+<tbody>
+<tr><td>Paid search / display</td><td>Clicks on the ad or listing</td><td>Impressions served</td><td>Per-ad, per-keyword and per-network CTR; expected CTR affects Ad Rank</td></tr>
+<tr><td>Organic search</td><td>Clicks from search results</td><td>Times the site appeared in results</td><td>Chart vs table aggregation; query, page and device splits</td></tr>
+<tr><td>Email</td><td>Delivered emails with at least one click</td><td>Successfully delivered emails</td><td>Unique vs total clicks; bot and privacy-proxy inflation</td></tr>
+<tr><td>Social</td><td>Link clicks or interactions, by platform</td><td>Impressions or reach, by placement</td><td>Definitions vary by platform and placement; avoid cross-network ranking</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>What moves CTR</h2>
+<p>CTR responds to the match between the message, the audience and the moment. Most improvements come from a handful of levers, and they apply across channels even though the surface differs.</p>
+
+<h3>Message-to-audience match</h3>
+<p>The strongest driver is relevance. A search ad whose headline repeats the searcher's exact problem outperforms a generic brand line; an email sent to a segment that asked for that topic outperforms the same email sent to the whole list; a social post that speaks to one specific situation outperforms a broad announcement. Google's guidance makes the same point: the more your keywords, ads and listings relate to each other and to your business, the more likely a user is to click. Tighten targeting and copy before you blame the channel.</p>
+
+<h3>Creative and copy</h3>
+<p>On search, the title and description are the creative. A clear benefit, a specific number or a direct answer in the title tag can lift clicks without changing rank. On social, the first line and the visual do the same job: a scroll-stopper that makes the next sentence worth reading. On email, the subject line and preview text decide whether the message gets opened, and the first screen decides whether the link gets clicked. Test one element at a time so you know what caused the change. Fieldnote's <a href="../blog/social-media-content-calendar-guide.html">social media content calendar guide</a> covers planning posts around a consistent theme, and the <a href="../products/social-media-template-pack.html">Social Media Template Pack</a> provides editable layouts for testing visual hooks.</p>
+
+<h3>Placement, position and audience quality</h3>
+<p>Where a message appears changes who sees it and how likely they are to act. A search result in a higher organic position usually earns more clicks than the same result lower down, though the gap varies by query and result type. A feed post seen by a broad audience will usually have a lower CTR than the same creative shown to a narrow, interested audience — and the narrow audience may be more valuable even if volume is smaller. On paid channels, better targeting can lower impressions while raising CTR, so do not judge a targeting change on CTR alone; check cost per click and conversion quality too.</p>
+
+<h3>Offer and destination page</h3>
+<p>People click because they expect the next screen to deliver something. A specific promise — a checklist, a calculator, a template, a clear price — sets an expectation the landing page must meet. If the page headline repeats the ad or post promise and the offer is easy to understand above the fold, more of the right people click and fewer bounce after they arrive. If you want to estimate whether clicks can pay for themselves after the click, the <a href="../tools/roas-calculator.html">ROAS Calculator</a> helps you work backward from revenue and ad spend, and the <a href="../tools/email-list-growth-calculator.html">Email List Growth Calculator</a> turns traffic and signup rates into subscriber targets.</p>
+
+<h3>Frequency and fatigue</h3>
+<p>Any creative wears out. The same ad shown to the same audience repeatedly can see CTR decline as people recognize it, and an email sent too often to a tired list can see clicks fall even when opens hold steady. Watch CTR over time within a stable audience and refresh the creative or copy when the trend drops. Do not compare a fresh campaign's launch week with a mature campaign's tenth week and call it a strategy problem.</p>
+
+<h3>A CTR improvement checklist</h3>
+<ul>
+<li><strong>Match the query or segment:</strong> use the audience's words in the title, headline or subject line.</li>
+<li><strong>State one benefit:</strong> make the next step obvious in the first visible line.</li>
+<li><strong>Use a concrete detail:</strong> a number, a time frame or a named outcome beats a vague adjective.</li>
+<li><strong>Check the destination:</strong> the landing page should repeat the promise and load quickly on mobile.</li>
+<li><strong>Test on the real placement:</strong> preview how the title truncates in search results or how the first line looks in a feed.</li>
+<li><strong>Watch the counts:</strong> record clicks, impressions and conversions together so a CTR gain that brings worse traffic is visible.</li>
+</ul>
+
+<h2>Benchmark caveats</h2>
+<p>Benchmarks are useful for orientation and dangerous as targets. Three caveats matter most.</p>
+<p><strong>First, context changes the number.</strong> Google says plainly that a good CTR is relative to what you are advertising and on which networks. Mailchimp's help page says average open and click rates can vary from audience to audience and differ by industry, company size and other factors, and points readers to its benchmarks report. That report, checked on December 31, 2026, lists an all-users average open rate of 35.63% and click rate of 2.62%, with industry rows ranging from 1.74% to 3.27% for click rate; the page notes that its data was last updated in December 2023 and that Apple's Mail Privacy Protection can affect open-rate accuracy. Those figures describe Mailchimp's customer base under its own definitions, not your list. See <a href="https://mailchimp.com/resources/email-marketing-benchmarks/" rel="noopener">Mailchimp's Email Marketing Benchmarks report</a>.</p>
+<p><strong>Second, small samples swing wildly.</strong> Three clicks out of 50 impressions is 6%, and one more click makes it 8%. At low volumes, a CTR can double or halve from a handful of events. Before you react to a gap, look at the counts behind each percentage and ask whether the difference is larger than normal week-to-week variation. A rolling average or a simple significance check does more for your decisions than a single-day spike.</p>
+<p><strong>Third, cross-channel comparisons mix definitions.</strong> An email click rate counts delivered emails with at least one click; a search CTR counts clicks divided by impressions; a social link CTR may count only outbound link clicks. Ranking channels by raw CTR tells you which channel defines clicks most generously, not which channel earns the most revenue. Compare within a channel first, then compare channels on cost per click, conversion rate and revenue per visitor.</p>
+<p>Build your own baseline instead. For each channel and placement, record CTR weekly for a few comparable periods, note the campaign type and audience, and treat the median of recent weeks as your reference point. A change is interesting when it beats your own baseline on similar volume, not when it beats a published number from a different audience.</p>
+
+<h2>A/B test tracking</h2>
+<p>A/B testing is how you turn CTR from a scoreboard into a decision tool. The goal is not to prove that one headline is better in general; it is to learn whether a specific change improves results for a specific audience, and to keep a record so the lesson survives staff changes and redesigns.</p>
+
+<h3>Choose one variable and one primary metric</h3>
+<p>Decide what you are changing — subject line, headline, image, call to action, audience segment or landing page — and change only that between variants. Changing the headline and the image at once tells you the combination worked, not which element did. Pick CTR as the primary metric when the goal is getting the click, and pair it with guardrail metrics that catch harm: conversion rate after the click, unsubscribe rate for email, bounce rate for landing pages, cost per acquisition for paid campaigns. A higher CTR with a much lower conversion rate is usually a worse result.</p>
+
+<h3>Decide sample size and run length before launch</h3>
+<p>Before you start, estimate how many impressions and clicks you need to detect the size of change you care about, then commit to running until you reach that volume. Short tests on small lists or low-traffic pages rarely produce a reliable answer. Run for at least one full business cycle — a week is common for email and social because weekday and weekend behavior differ — and avoid stopping the moment one variant pulls ahead. Repeatedly checking a test and stopping when it looks significant inflates false positives. If you lack the traffic to reach a useful sample, test a bigger change or accept that you are making a judgment call rather than proving a result.</p>
+
+<h3>Separate real lift from noise</h3>
+<p>Report both the absolute and the relative difference. Suppose variant A earned 200 clicks from 10,000 impressions (2.00%) and variant B earned 260 clicks from 10,000 impressions (2.60%). The absolute lift is 0.60 percentage points; the relative lift is (2.60 − 2.00) ÷ 2.00 = 30%. Both numbers are useful: the percentage-point gap tells you how much total click volume changes, while the relative lift describes the improvement in rate. Then check whether the gap could plausibly be chance. A significance test or confidence interval on the click counts gives you a defensible answer; without one, say that the result is directional rather than proven.</p>
+
+<h3>Keep a test log</h3>
+<p>Record every test in one table so results are comparable over time. The layout below is a template, not a set of results — fill it with your own numbers.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Test</th><th>Hypothesis</th><th>Variant A</th><th>Variant B</th><th>Primary metric</th><th>Guardrail</th><th>Decision</th></tr>
+</thead>
+<tbody>
+<tr><td>Email subject line</td><td>Naming the outcome raises click rate</td><td>Current subject</td><td>Outcome-led subject</td><td>Click rate</td><td>Unsubscribe rate</td><td>Ship, iterate or stop</td></tr>
+<tr><td>Search headline</td><td>Matching the query phrase raises CTR</td><td>Generic headline</td><td>Query-matched headline</td><td>CTR</td><td>Conversion rate</td><td>Ship, iterate or stop</td></tr>
+<tr><td>Social hook</td><td>A question first line earns more link clicks</td><td>Statement hook</td><td>Question hook</td><td>Link CTR</td><td>Landing page bounce</td><td>Ship, iterate or stop</td></tr>
+</tbody>
+</table>
+</div>
+<p>For each test, also log the start and end dates, the audience or placement, impressions, clicks, CTR and the final decision. When a test loses, write down what you learned; a documented loss saves the next person from repeating it. If a win later stops working, the log shows when the audience or season changed.</p>
+
+<h3>Watch click quality and tracking setup</h3>
+<p>High CTR is only good if the clicks are real and useful. Review the landing page conversion rate, session quality and unsubscribe or complaint trends alongside CTR. For paid traffic, check invalid-traffic reports where your platform provides them; for email, remember that bot activity can register clicks and opens that no person made. Make sure links carry consistent campaign parameters so clicks can be tied back to the variant that produced them — Google's Ads Help and Mailchimp's click-tracking documentation describe how each platform counts clicks in its own reports. Keep one source of truth per test: the platform report that owns the metric, exported and saved with the test record.</p>
+<p>If you are planning content around these tests, the free <a href="../free/index.html">Fieldnote printables and checklists</a> give you a low-cost way to practice landing-page and offer tests before you spend on traffic. The <a href="../products/social-media-template-pack.html">Social Media Template Pack</a> is a practical companion when you need fresh creative to test.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate click-through rate with a CTR calculator?</h3>
+<p>Divide clicks by impressions, then multiply by 100 to get a percentage. If an ad received 250 clicks from 20,000 impressions, 250 divided by 20,000 equals 0.0125, so the CTR is 1.25%. The same formula works for search results, social posts and email as long as you use the click and impression counts from the same report and date range.</p>
+<h3>What is a good click-through rate?</h3>
+<p>There is no universal good CTR. Google's Ads Help says a good CTR is relative to what you are advertising and on which networks, and Mailchimp says average open and click rates vary by audience, industry and company size. Compare a campaign with your own baseline for the same channel, placement and audience, and treat published benchmarks as context rather than targets.</p>
+<h3>Why does my CTR differ between analytics tools?</h3>
+<p>Tools count clicks and impressions differently. Search Console can aggregate chart totals by property and table totals by page, so the two views can disagree. Mailchimp defines email click rate as the percentage of delivered emails that registered at least one click, while an ad platform may count every click divided by every impression. Bot traffic, image blocking and date-range or time-zone settings can also shift the numbers, so compare figures from the same tool and report.</p>
+<p><em>Last updated: December 31, 2026. Third-party definitions and benchmark figures were checked against the linked primary sources on December 31, 2026 and can change; confirm current documentation before relying on them. This article is general information, not professional advice.</em></p>
+      </div>
+      <div class="cta-card">
+        <img src="../covers/social-media-template-pack.png" alt="Social Media Template Pack cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote product</div>
+          <h2>Social Media Template Pack</h2>
+          <p>20 editable SVG templates for Instagram, LinkedIn, X, YouTube, Pinterest and link cards — open in Figma, Illustrator or Inkscape, change the text and colors, and export the creative you want to test.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time</small></div>
+            <button class="btn small" data-product="social-media-template-pack" disabled data-checkout-url="https://buy.stripe.com/7sYdRa4Vbbfv9xy53O3ZL38">Buy now</button>
+            <a class="btn ghost small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Pairs with: <a href="../tools/email-list-growth-calculator.html">Email List Growth Calculator</a> · <a href="../tools/roas-calculator.html">ROAS Calculator</a> · <a href="../products/bundle.html">Everything Bundle</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,862 @@
+{
+  "page": "store/site/reviews/canva-vs-adobe-express.html",
+  "slug": "canva-vs-adobe-express",
+  "primary_keyword": "canva vs adobe express",
+  "checked_date": "2026-12-31",
+  "disclosure": "Visible affiliate disclosure at the top of the article body, before the H1 and first paragraph: Fieldnote does not have live Canva or Adobe Express affiliate links yet; links marked as affiliate use documented placeholder tokens and are not active tracking links; if a program is approved and connected later, Fieldnote may earn a commission at no extra cost to the reader, and that never changes the assessment. Every pricing and feature claim is recorded in canva-vs-adobe-express.sources.json with its source URL, quoted wording and checked date.",
+  "methodology": "Comparison criteria: pricing and free plan limits; templates and brand kits; photo and video editing; export formats and licensing; verdict by business need. Every factual claim below was read from a Canva-owned or Adobe-owned pricing page, help-center article, license agreement or license-information page on the checked date (2026-12-31) and is quoted with its source URL. Where Adobe's own pages disagree (template and font counts on the Free plan), both figures are recorded. Recommendations in the verdict are Fieldnote's assessment of those cited facts; no lab benchmarks, user surveys, star ratings, testimonials or user counts are used.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:canva:pricing}}",
+      "program": "canva",
+      "destination": "pricing",
+      "purpose": "Canva pricing page link in the Pricing and free plan limits section",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    },
+    {
+      "token": "{{AFFILIATE:canva:signup}}",
+      "program": "canva",
+      "destination": "signup",
+      "purpose": "Canva free plan link in the Verdict by business needs section (appears twice)",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:adobe-express:pricing}}",
+      "program": "adobe-express",
+      "destination": "pricing",
+      "purpose": "Adobe Express pricing page link in the Pricing and free plan limits and Verdict sections",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:adobe-express:signup}}",
+      "program": "adobe-express",
+      "destination": "signup",
+      "purpose": "Adobe Express free plan link in the Verdict by business needs section",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    }
+  ],
+  "affiliate_token_rules": "All outbound commercial links use only the placeholder tokens listed above with rel=\"sponsored nofollow\". No live affiliate URLs, tracking IDs or commission figures appear in the page. The integration pass replaces each token with the approved tracking link for the matching program.",
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Canva",
+      "title": "Canva Pricing: Compare Free, Pro, Business and Enterprise plans",
+      "url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S02",
+      "publisher": "Canva Help Center",
+      "title": "Download or save designs to your device",
+      "url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S03",
+      "publisher": "Canva Help Center",
+      "title": "Choose the right download file type for your Canva design",
+      "url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S04",
+      "publisher": "Canva Help Center",
+      "title": "Download design with transparent background",
+      "url": "https://www.canva.com/help/transparent-background/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S05",
+      "publisher": "Canva Help Center",
+      "title": "Use margins, bleed, rulers, and crop marks",
+      "url": "https://www.canva.com/help/margins-bleed-crop-marks/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S06",
+      "publisher": "Canva Help Center",
+      "title": "Set up Brand Kits",
+      "url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S07",
+      "publisher": "Canva Help Center",
+      "title": "Remove photo and video backgrounds",
+      "url": "https://www.canva.com/help/background-remover/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S08",
+      "publisher": "Canva Help Center",
+      "title": "Create and edit videos",
+      "url": "https://www.canva.com/help/creating-and-editing-videos/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S09",
+      "publisher": "Canva",
+      "title": "Canva's Content License Agreement",
+      "url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S10",
+      "publisher": "Adobe",
+      "title": "Pricing: Compare Free & Premium Plans | Adobe Express (Individuals tab and FAQ)",
+      "url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S11",
+      "publisher": "Adobe Help Center",
+      "title": "Adobe Express Free (last updated July 17, 2026)",
+      "url": "https://helpx.adobe.com/express/web/adobe-express-subscription/free.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S12",
+      "publisher": "Adobe Help Center",
+      "title": "Adobe Express Premium plan (last updated July 13, 2026)",
+      "url": "https://helpx.adobe.com/express/web/adobe-express-subscription/premium.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S13",
+      "publisher": "Adobe Help Center",
+      "title": "Adobe Express Premium (mobile feature table)",
+      "url": "https://helpx.adobe.com/express/mobile/get-started/premium-subscription.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S14",
+      "publisher": "Adobe Help Center",
+      "title": "Download print-ready PDFs with CMYK color profile in Adobe Express",
+      "url": "https://helpx.adobe.com/express/web/print-and-export/export-pdfs-with-cmyk-color-profile.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S15",
+      "publisher": "Adobe Help Center",
+      "title": "Fix download and export issues in Adobe Express (last updated October 8, 2026)",
+      "url": "https://helpx.adobe.com/express/web/troubleshoot/performance-issues/download-export-stuck.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S16",
+      "publisher": "Adobe Help Center",
+      "title": "Export Adobe Express files for Adobe Photoshop (last updated November 10, 2026)",
+      "url": "https://helpx.adobe.com/express/web/print-and-export/export-to-photoshop.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S17",
+      "publisher": "Adobe Stock",
+      "title": "Adobe Stock license information and Terms of Use",
+      "url": "https://stock.adobe.com/enterprise-conditions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S18",
+      "publisher": "Adobe Help Center",
+      "title": "Remove background from videos | Adobe Express (last updated April 24, 2026)",
+      "url": "https://helpx.adobe.com/express/web/video-creation-and-editing/edit-videos/remove-background-videos.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S19",
+      "publisher": "Adobe Help Center",
+      "title": "Export Adobe Express designs to Adobe InDesign (last updated November 10, 2026)",
+      "url": "https://helpx.adobe.com/express/web/print-and-export/export-adobe-express-designs-to-adobe-indesign.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S20",
+      "publisher": "Adobe Help Center",
+      "title": "Export formats and limitations for AEM Assets (last updated August 18, 2026)",
+      "url": "https://helpx.adobe.com/express/web/bring-in-assets-from-other-apps/import-files-from-other-apps/export-formats-and-limitations-for-saving-projects-to-aem-assets.html",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C001",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Free is listed at US$0 per month for one person.",
+      "quote": "US$0 /month for one person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C002",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Free includes 1.6M+ templates and 4.7M+ elements.",
+      "quote": "1.6M+ templates and 4.7M+ elements to start fast",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C003",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Free includes 1 Brand Kit limited to a maximum of 3 colors.",
+      "quote": "1 Brand Kit (maximum of 3 colors only)",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C004",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Free has a limited AI allowance and access to Affinity.",
+      "quote": "Limited AI allowance ... Access to Affinity",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C005",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Pro is listed at US$18 per month for one person.",
+      "quote": "US$18 /month for one person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C006",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Pro includes 3.6M+ templates and 141M+ elements, 5 Brand Kits, a high AI allowance, social scheduling and access to Affinity with AI.",
+      "quote": "3.6M+ templates and 141M+ elements ... 5 Brand Kits, components and on-brand AI ... High AI allowance (AI Pass add-on available) ... Create ads with AI and creative insights, plus social scheduling ... Access to Affinity with AI",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C007",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Business is listed at US$25 per month per person with 100 Brand Kits, approvals, a higher AI allowance, team admin tools and a 10% discount on print orders.",
+      "quote": "US$25 /month per person ... 100 Brand Kits, components, approvals, and on-brand AI ... Higher AI allowance ... 10% discount on print orders ... Collaboration and team admin tools",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C008",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva Enterprise is quoted through sales and includes 1000 Brand Kits.",
+      "quote": "Let's talk ... 1000 Brand Kits",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C009",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva's pricing page has a Monthly/Yearly toggle that says Save from 16%, and prices exclude applicable tax.",
+      "quote": "Monthly ... Yearly ... Save from 16% ... Prices exclude applicable tax.",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C010",
+      "product": "canva",
+      "section": "Pricing and free plan limits",
+      "claim": "Canva cloud storage is 5 GB on Free, 100GB on Pro, 500GB on Business and 1TB on Enterprise.",
+      "quote": "Cloud storage | 5 GB | 100GB | 500GB | 1TB",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C011",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free is listed at US$0.00, free to use with no credit card required.",
+      "quote": "US$0.00 ... Free to use. No credit card required.",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C012",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free includes access to 345,000+ static and video templates.",
+      "quote": "Templates: Access to 345,000+ static and video templates",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C013",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free includes 1M+ royalty-free Adobe Stock photos, videos, music tracks and design elements.",
+      "quote": "Assets: 1M+ royalty-free Adobe Stock photos, videos, music tracks, and design elements",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C014",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free includes access to 5,000+ fonts from the Adobe Fonts collection.",
+      "quote": "Fonts: Access to 5,000+ fonts from the Adobe Fonts collection.",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C015",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free includes standard photo, video and document editing tools.",
+      "quote": "Editing tools: Standard photo, video, and document editing tools",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C016",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free lets you plan and schedule posts to 1 account per social network.",
+      "quote": "Content scheduling: Plan and schedule posts to 1 account per social network",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C017",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free includes 10 days of version history and 5GB of storage.",
+      "quote": "Version history: 10 days ... Storage: 5GB",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C018",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Premium is listed at US$9.99 per month with no annual commitment, billed monthly, with a 30-day free trial.",
+      "quote": "US$9.99/mo ... No annual commitment, billed monthly. ... Start 30-day free trial",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C019",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Premium includes 250 generative credits per month per user.",
+      "quote": "Generative AI: 250 generative credits per month per user",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C020",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Premium includes access to all premium static and video templates.",
+      "quote": "Templates: Access to all premium static and video templates",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C021",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Premium includes 430M+ royalty-free Adobe Stock assets.",
+      "quote": "Assets: 430M+ royalty-free Adobe Stock photos, videos, music tracks, and design elements",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C022",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Premium includes the complete Adobe Fonts collection with over 30,000+ fonts.",
+      "quote": "Fonts: Access to the complete Adobe Fonts collection with over 30,000+ fonts.",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C023",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Premium adds Remove Video Background, advanced animation, one-click Resize and brand kits.",
+      "quote": "Editing tools: Additional tools like Remove Video Background, advanced animation, and more ... One-click Resize: Automatically resize assets for multiple channels ... Brand management: Brand kits to maintain consistency across your content",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C024",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Premium lets you schedule posts to 3 accounts per social network, with 30 days of version history and 100GB of storage.",
+      "quote": "Content scheduling: Plan and schedule posts to 3 accounts per social network ... Version history: 30 days ... Storage: 100GB",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C025",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Firefly Pro is listed at US$19.99 per month with a 7-day free trial.",
+      "quote": "US$19.99/mo ... Start 7-day free trial",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C026",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Firefly Pro includes 4,000 monthly generative credits, up to 40 five-second text-to-video clips, video and audio translation up to 13 minutes, up to 400 sound effects and full access to Photoshop on web and mobile.",
+      "quote": "4,000 monthly generative credits for premium AI video and audio features like Text to Video ... Generate up to 40 five-second videos with Firefly creative AI ... Translate up to 13 minutes of video and audio ... Generate up to 400 sound effects ... Adobe Photoshop on web and mobile (full access)",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C027",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe offers three business plan options: Adobe Express for teams, Adobe Express for enterprise, and Adobe Express & Adobe Firefly for enterprise.",
+      "quote": "Adobe offers three Adobe Express plan options for businesses: Adobe Express for teams, Adobe Express for enterprise, and Adobe Express & Adobe Firefly for enterprise.",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C028",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe's pricing comparison table lists 345,000+ templates on Free and 730,000+ on Premium and Firefly Pro.",
+      "quote": "Professionally designed templates ... 345,000+ | 730,000+ | 730,000+",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C029",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe's pricing comparison table lists 510,000+ Adobe Stock photos on Free and 430M+ on Premium and Firefly Pro.",
+      "quote": "Adobe Stock photos | 510,000+ | 430M+ | 430M+",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C030",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe's Free-plan help page (last updated July 17, 2026) lists 100,000+ templates and 4,000+ fonts, which differs from the pricing page.",
+      "quote": "Access to 100,000+ static and video templates ... Access to 4,000+ fonts from the Adobe Fonts collection",
+      "source_url": "https://helpx.adobe.com/express/web/adobe-express-subscription/free.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C031",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "If you sign up for an Adobe free trial, billing begins when the free trial ends and the subscription automatically renews until you cancel.",
+      "quote": "If you have signed up for a free trial, billing begins when free trial ends. Cancel before free trial ends and you won't be charged. Subscription automatically renews until you cancel.",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C032",
+      "product": "adobe-express",
+      "section": "Pricing and free plan limits",
+      "claim": "Adobe Express Free includes free daily generations for some AI tools.",
+      "quote": "Generate images, text effects, templates, webpages & more | Free daily generations",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C033",
+      "product": "canva",
+      "section": "Templates and brand kits",
+      "claim": "Canva Brand Kits hold logos, colors, fonts and assets in one place, and a team can have up to 1,000 Brand Kits depending on subscription with up to 2,000 brand assets per asset category in a Brand Kit.",
+      "quote": "Brand Kits lets you upload and organize your team or organization's official logos, colors, fonts, and assets in one place. ... Up to 1,000 Brand Kits, depending on your subscription. ... Up to 2,000 brand assets per asset category in a Brand Kit",
+      "source_url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C034",
+      "product": "canva",
+      "section": "Templates and brand kits",
+      "claim": "Canva users can create one personal Brand Kit, and admins or brand designers in Canva Pro, Teams, Business or Education can create multiple Brand Kits.",
+      "quote": "You can create one personal Brand Kit. ... People with the admin or brand designer role in Canva Pro, Canva Teams, Canva Business, or Canva for Education can create multiple Brand Kits.",
+      "source_url": "https://www.canva.com/help/brand-kit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C035",
+      "product": "adobe-express",
+      "section": "Templates and brand kits",
+      "claim": "Adobe Express Premium unlocks premium templates, AI-powered design tools, brand kits and generative credits powered by Adobe Firefly.",
+      "quote": "Adobe Express Premium unlocks the full feature set, including premium templates, AI-powered design tools, brand kits, and generative credits powered by Adobe Firefly.",
+      "source_url": "https://helpx.adobe.com/express/web/adobe-express-subscription/premium.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C036",
+      "product": "adobe-express",
+      "section": "Templates and brand kits",
+      "claim": "Premium features and content in Adobe Express are marked with a premium icon and available under a limited license.",
+      "quote": "Premium features and content labeled with the premium icon are available under a limited license.",
+      "source_url": "https://helpx.adobe.com/express/web/adobe-express-subscription/premium.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C037",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva describes its editor as an easy-to-use editor with 1000+ design types.",
+      "quote": "Easy-to-use editor with 1000+ design types",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C038",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva's pricing comparison table lists AI tools including Magic Write, Magic Resize, Magic Edit, Magic Eraser, Magic Expand, Magic Grab, Magic Animate, Magic Charts, Image to Video, AI Voice, Photo Background Remover and Video Background Remover.",
+      "quote": "Magic Write (including at scale) ... Magic Resize (including at scale) ... Magic Edit ... Magic Eraser ... Magic Expand ... Magic Grab ... Magic Animate ... Magic Charts ... Image to Video ... AI Voice ... Photo Background Remover (including at scale) ... Video Background Remover",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C039",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva Background Remover is included with paid plans.",
+      "quote": "Background remover is included with paid plans.",
+      "source_url": "https://www.canva.com/help/background-remover/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C040",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva Background Remover works on photos under 9MB, is not available for vector images, and downscales uploaded photos over 10MP to 10MP.",
+      "quote": "Currently, Background Remover only works for photos under 9MB in size. It's not available for Vector images. Any uploaded photo with a resolution of more than 10MP will also be downscaled to 10MP after removing its background.",
+      "source_url": "https://www.canva.com/help/background-remover/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C041",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva video background removal only works on videos with an original length under 10 minutes.",
+      "quote": "At the moment, you can only remove backgrounds on videos with an original length that's less than 10 minutes.",
+      "source_url": "https://www.canva.com/help/background-remover/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C042",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva folder background removal handles up to 50 images at a time.",
+      "quote": "Up to 50 images at a time: Folders with more than 50 images can't use Background Remover.",
+      "source_url": "https://www.canva.com/help/background-remover/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C043",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva's video editor has a multi-track timeline for video, audio and graphics, direct clip trimming and splitting, visual audio waveforms and zoomable trimming.",
+      "quote": "Multi-track timeline: Layer videos, audio, and graphics on separate tracks ... Direct clip editing: Trim, split, and arrange clips from the timeline ... Visual audio waveforms ... Professional trimming: Zoom into the timeline for accurate trimming",
+      "source_url": "https://www.canva.com/help/creating-and-editing-videos/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C044",
+      "product": "canva",
+      "section": "Photo and video editing",
+      "claim": "Canva Free downloads MP4 at the default 1080p quality and shows an upgrade prompt if you change MP4 quality or resolution.",
+      "quote": "If you're on Canva Free, you'll also see an upgrade prompt if you change the MP4 quality or resolution from the default (1080p), including if you select 480p or 720p.",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C045",
+      "product": "adobe-express",
+      "section": "Photo and video editing",
+      "claim": "Adobe Firefly Pro includes unlimited access to standard image features like Generative Fill in Photoshop.",
+      "quote": "Generative AI for images: Unlimited access to standard image features like Generative Fill in Photoshop",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C046",
+      "product": "adobe-express",
+      "section": "Photo and video editing",
+      "claim": "Adobe's help center documents removing backgrounds from videos, trimming, cropping, resizing, captioning, adjusting layer timing and merging videos.",
+      "quote": "Edit videos: Remove background from videos; Trim videos; Crop videos; Resize videos; Caption videos; Adjust layer timing; Merge videos",
+      "source_url": "https://helpx.adobe.com/express/web/print-and-export/export-pdfs-with-cmyk-color-profile.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C047",
+      "product": "adobe-express",
+      "section": "Photo and video editing",
+      "claim": "Adobe's help center documents image tools for expanding, resizing, cropping and removing backgrounds.",
+      "quote": "Expand images; Resize images using Quick actions; Crop images using Quick actions; Remove background from images",
+      "source_url": "https://helpx.adobe.com/express/web/print-and-export/export-pdfs-with-cmyk-color-profile.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C048",
+      "product": "adobe-express",
+      "section": "Photo and video editing",
+      "claim": "To remove a video background in Adobe Express, select the video and choose Remove background in the Video panel.",
+      "quote": "Select the video and then select Remove background in the Video panel.",
+      "source_url": "https://helpx.adobe.com/express/web/video-creation-and-editing/edit-videos/remove-background-videos.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C049",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva supports JPG, PNG, WebP, SVG, PDF Standard and PDF Print, PPTX for presentations only, DOCX for Canva Docs only, CSV and XLSX for Canva Sheets, GIF and MP4.",
+      "quote": "JPG ... WebP ... PNG ... SVG ... PDF Standard ... PDF Print ... PPTX (Microsoft PowerPoint): For presentations only ... DOCX (Microsoft Word): For Canva Docs only ... CSV ... XLSX (Microsoft Excel) ... GIF ... MP4",
+      "source_url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C050",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva JPG/PNG exports are capped at a maximum of 1,000,000 KB, a minimum of 40 × 40 px and a maximum of 8000 × 3125 px, and designs can have up to 350 pages.",
+      "quote": "Max file size (JPG/PNG): 1,000,000 KB ... Minimum dimensions: 40 × 40 px ... Max dimensions: 8000 × 3125 px ... Designs can have up to 350 pages",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C051",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva PDF Standard is 96 dpi and PDF Print is 300 dpi with bleed, crop marks and an RGB or CMYK color profile selection option.",
+      "quote": "PDF Standard: For illustrations, text, and graphics with a resolution of 96 dpi ... PDF Print: For printing with a resolution of 300 dpi, with bleed, crop marks, and color profile (RGB or CMYK) selection option",
+      "source_url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C052",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva adds 0.125 in (3.175 mm) bleed on all sides for trimmed products, the bleed margin cannot be adjusted, and crop marks are off by default in PDF Print advanced settings.",
+      "quote": "Canva adds 0.125 in (3.175 mm) on all sides for products that are trimmed. ... This bleed margin is fixed based on print production standards and cannot be adjusted. ... Under Presets, select Print. Select Advanced Settings, then turn on Crop marks and bleed (off by default).",
+      "source_url": "https://www.canva.com/help/margins-bleed-crop-marks/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C053",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva limits bulk downloading, compressed files, transparent backgrounds, SVG downloads and CMYK PDF downloads to Pro, Teams, Business, Education or Nonprofit plans, and Free users can download a design as many times as needed.",
+      "quote": "Some download options are limited only to Pro, Teams, Business, Education, or Nonprofit plans. These download options include bulk downloading, downloading a compressed file, downloading with a transparent background, downloading your design as an SVG, and many others. Otherwise, you can download your design as many times as needed. ... More download options are available to Canva Pro, Canva Teams, Canva Business, Canva Education, and Canva for Nonprofits users, including downloading a CMYK PDF.",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C054",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva bulk download supports up to 200 designs at once, or up to 25 designs when exporting as MP4 or GIF.",
+      "quote": "You can download up to 200 designs at once, or up to 25 designs when exporting as MP4 or GIF.",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C055",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva transparent-background downloads are only available on Pro, Teams, Business, Education, Enterprise and Nonprofits plans, and on a computer transparency is only supported for PNG, WebP, SVG and GIF downloads.",
+      "quote": "Downloading with a transparent background is only available to Canva Pro, Canva Teams, Canva Business, Canva Education, Canva Enterprise and Canva for Nonprofits plans. ... On a computer, transparency is only supported for PNG, WebP, SVG, and GIF downloads. It is not available for JPG, PDF, or other formats.",
+      "source_url": "https://www.canva.com/help/transparent-background/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C056",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva Compress PDF is available only to Canva Pro, Teams, Education and Nonprofit plans.",
+      "quote": "Compress PDF: For reduced file size, image quality may be lowered. This feature is available only to Canva Pro, Teams, Education, and Nonprofit.",
+      "source_url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C057",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva says PPTX and DOCX exports may look different in Microsoft Office, and animations and embedded videos are not yet supported in PowerPoint and Word.",
+      "quote": "Designs downloaded as PPTX or DOCX files may look different when opened in Microsoft Powerpoint or Microsoft Word. ... Animations and embedded videos are not yet supported in Microsoft PowerPoint and Microsoft Word.",
+      "source_url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C058",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva paid plans include quality controls, file size export limit, compression options, CMYK color profile options and transparent PNG/SVG.",
+      "quote": "Pro/ paid plans: Quality controls, file size export limit, compression options, CMYK color profile options, and transparent PNG/SVG are available to Canva Pro, Canva for Teams, Canva for Education, and Canva for Nonprofits.",
+      "source_url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C059",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe's pricing comparison table lists Export in JPEG, PNG, PDF, GIF, PPT as a feature row.",
+      "quote": "Export in JPEG, PNG, PDF, GIF, PPT",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C060",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe Express PDF Print defaults to CMYK with an option to switch to RGB, and lets you add crop marks and show bleed before downloading.",
+      "quote": "Select Add crop marks and Show bleed for easier trimming after printing. Select File format, and then select PDF Print (Best for printing). Color mode defaults to CMYK (let Express manage colors). Select RGB (let printer manage color) if required.",
+      "source_url": "https://helpx.adobe.com/express/web/print-and-export/export-pdfs-with-cmyk-color-profile.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C061",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe Express can download a layered Photoshop (PSD) file, and PSD exports include only static visuals because video, audio and animation do not play in the exported file.",
+      "quote": "Download your Adobe Express design as a layered Photoshop (PSD) file ... PSD exports include only static visuals. Video, audio, and animation won't play in the exported file.",
+      "source_url": "https://helpx.adobe.com/express/web/print-and-export/export-to-photoshop.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C062",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe Express export to Adobe InDesign (IDML) is a beta feature.",
+      "quote": "Export to Adobe InDesign is a beta feature in Adobe Express, now available for testing and feedback.",
+      "source_url": "https://helpx.adobe.com/express/web/print-and-export/export-adobe-express-designs-to-adobe-indesign.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C063",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe Express MP4 video exports must be between 146 x 146 px and 4096 x 4096 px, and GIF animation exports between 50 x 50 px and 4096 x 4096 px.",
+      "quote": "MP4 video: between 146 x 146 px and 4096 x 4096 px. ... GIF animation: between 50 x 50 px and 4096 x 4096 px.",
+      "source_url": "https://helpx.adobe.com/express/web/troubleshoot/performance-issues/download-export-stuck.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C064",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Custom fonts uploaded to Adobe Express can block PDF export while PNG or JPG export still works.",
+      "quote": "If PDF export fails but PNG or JPG export works, a font in your design might be the cause. Custom fonts you uploaded can block PDF export.",
+      "source_url": "https://helpx.adobe.com/express/web/troubleshoot/performance-issues/download-export-stuck.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C065",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe Express files can be exported to Adobe Experience Manager Assets in PNG, JPEG, SVG, PDF, MP4, MP4 + PNG and MP4 + JPEG formats.",
+      "quote": "You can export Adobe Express files to Adobe Experience Manager Assets in the PNG, JPEG, SVG, PDF, MP4, MP4 + PNG, and MP4 + JPEG formats.",
+      "source_url": "https://helpx.adobe.com/express/web/bring-in-assets-from-other-apps/import-files-from-other-apps/export-formats-and-limitations-for-saving-projects-to-aem-assets.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C066",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva grants a perpetual, non-exclusive, non-transferable worldwide license to use Free Content for the permitted uses in the Content License Agreement.",
+      "quote": "we grant to you a perpetual, non-exclusive, non-transferable (subject to section 4A below) worldwide license to use the Free Content for the Permitted Uses",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C067",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva permitted uses include advertising and promotional projects, printed materials, product packaging, presentations, social media posts and resale without a reproduction quantity limit.",
+      "quote": "invitations, advertising and promotional projects, including printed materials, product packaging, presentations, film and video presentations, commercials, catalogues, brochures, greeting cards and postcards for promotion and/or resale, without any reproduction quantity limit ... social media post or profile image ... prints, posters (i.e. hardcopies) and other reproductions for personal or promotional purposes, resale, license or other distribution",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C068",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva Pro Content uses a Pro Content License (One Design Use License) for a single Canva Design; a new license is issued per new design including Magic Resized designs, and Pro Content may not be copied, downloaded or distributed as a standalone item.",
+      "quote": "we grant you a perpetual, non-exclusive, non-transferable ... worldwide license to use Pro Content or Pro Template in a single Canva Design ... You may not copy, download or distribute the Pro Content as a standalone item. ... Each Pro Content License allows you to use the Content in one Canva Design, so you must pay to obtain a new license each time you wish to use the same piece of Content in a new Design (including a Design that has been Magic Resized).",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C069",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Unedited Pro Content in online or electronic publications is limited to 480,000 total pixels per content file unless published via Canva's website publish endpoint or embedded from a Canva-hosted design.",
+      "quote": "The use of Pro Content in online or electronic publications, including web pages, blogs e-books and videos, is limited to a maximum of 480,000 total pixels (for example, 600px x 800px) per Content file where un-edited, unless the use is: On a website published via the dedicated Canva Website publish endpoint; or In a Canva-hosted design that is embedded on a third-party website",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C070",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "A Canva Design containing Free or Pro Content can be transferred to a single client under a written agreement.",
+      "quote": "You may transfer a Canva Design containing Content (Free or Pro) to a client for the client's own use ... You will enter into a written agreement with your client ... a Canva Design incorporating Content can only be transferred to a single client.",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C071",
+      "product": "canva",
+      "section": "Export formats and licensing",
+      "claim": "Canva Education Content is non-commercial only and Disney Content is personal or educational use only.",
+      "quote": "Education Content ... is made available for educational, non-commercial use only, and may not be used for any commercial or promotional purpose. ... The Disney Templates and the Disney Elements are for your personal or educational use only and may not be used for any commercial purpose.",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C072",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "The Limited License - Adobe Express lets you use the asset inside Adobe Express and publish or download your project for use outside the app, but not download, export or share the asset as a stand-alone file, use it in a new project after paid membership ends, or incorporate it into merchandise or template files intended for sale unless the final project is an original work of authorship.",
+      "quote": "Use the asset within the Adobe Express app. Incorporate the asset into your Adobe Express project, and publish or download your project for use outside of the Adobe Express app. ... you may not: Download, export, or share the asset as a stand-alone file. Use the asset as a stand-alone file outside of the Adobe Express app. Use the asset in a new Adobe Express project after your paid Adobe Express membership ends. Incorporate the asset into merchandise or template files intended for sale or distribution unless the final project is an original work of authorship.",
+      "source_url": "https://stock.adobe.com/enterprise-conditions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C073",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe Stock's Standard license allows up to 500,000 copies or views, does not allow distributing the stand-alone file or creating merchandise/templates where the asset is the primary value, and Enhanced licenses lift the 500,000-copy restriction.",
+      "quote": "Reproduce up to 500,000 copies of the asset in all media ... With a Standard license, you may not: Distribute the stand-alone file. Create merchandise, templates, or other products for resale or distribution where the primary value of the product is associated with the asset itself. ... Enhanced licenses ... Use the asset with all the rights granted in the Standard license. Reproduce the asset beyond the 500,000 copy/viewer restriction.",
+      "source_url": "https://stock.adobe.com/enterprise-conditions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C074",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe says outputs from generative AI features may generally be used commercially unless a beta feature is designated personal use only, and that the Firefly models were trained on licensed content such as Adobe Stock and public-domain content.",
+      "quote": "In general, you may use outputs from generative AI features commercially. However, if Adobe designates in the product or elsewhere that a beta version of a generative AI feature cannot be used commercially, then the generated outputs from that beta feature are for personal use only and cannot be used commercially. ... the current Firefly generative AI models were trained on a dataset of licensed content, such as Adobe Stock, and public domain content where copyright has expired.",
+      "source_url": "https://www.adobe.com/express/pricing?tab=1",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C075",
+      "product": "adobe-express",
+      "section": "Export formats and licensing",
+      "claim": "Adobe Express Premium is included with Creative Cloud Standard and Creative Cloud Pro, and Adobe Express is included with most Creative Cloud Single App plans (excluding InCopy, Substance and Acrobat Standard).",
+      "quote": "Adobe Express Premium is included with Creative Cloud Standard and Creative Cloud Pro. ... Adobe Express is included with most Creative Cloud Single App plans (excluding InCopy, Substance, and Acrobat Standard).",
+      "source_url": "https://helpx.adobe.com/express/web/adobe-express-subscription/premium.html",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retirement 4% Rule Calculator — Sustainable Withdrawal &amp; Income | Fieldnote</title>
+<meta name="description" content="Free retirement 4% rule calculator: enter your portfolio, withdrawal rate, inflation and years to see your first-year withdrawal, monthly income, an inflation-adjusted income table and a 3%–4.5% sensitivity comparison. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/retirement-4-percent-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Retirement 4% Rule Calculator — Sustainable Withdrawal &amp; Income | Fieldnote">
+<meta property="og:description" content="Free retirement 4% rule calculator: enter your portfolio, withdrawal rate, inflation and years to see your first-year withdrawal, monthly income, an inflation-adjusted income table and a 3%–4.5% sensitivity comparison. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/retirement-4-percent-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Retirement 4% Rule Calculator — Sustainable Withdrawal &amp; Income | Fieldnote">
+<meta name="twitter:description" content="Free retirement 4% rule calculator: enter your portfolio, withdrawal rate, inflation and years to see your first-year withdrawal, monthly income, an inflation-adjusted income table and a 3%–4.5% sensitivity comparison. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+.table-scroll.tall{max-height:380px;overflow-y:auto;border:1px solid var(--line);border-radius:12px}
+.table-scroll.tall table.data th{position:sticky;top:0;z-index:1}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9;font-weight:700}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  .table-scroll.tall{max-height:none;overflow:visible;border:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Retirement 4% Rule Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Retirement withdrawal calculator · No sign-up</div>
+      <h1>Retirement 4% Rule Calculator</h1>
+      <p class="lede">Enter your portfolio size, a withdrawal rate, an inflation rate and a time horizon to see the first-year withdrawal, the monthly income it represents, an inflation-adjusted income table for every year, and how the numbers change at 3%, 3.5%, 4% and 4.5%.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the numbers you type — they are not a guarantee that a portfolio will last, and they are not financial, tax or investment advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your numbers</h2>
+          <p class="panel-sub">Fill in four values. The breakdown updates as you type.</p>
+
+          <div class="field" id="field-portfolio">
+            <label for="portfolio">Portfolio size ($)</label>
+            <input id="portfolio" type="number" inputmode="decimal" step="1000" min="0" value="1000000" placeholder="1000000">
+            <span class="hint">Total invested balance at the start of retirement — retirement accounts, brokerage accounts and cash you plan to draw from.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-rate">
+              <label for="withdrawal-rate">Withdrawal rate (% per year)</label>
+              <input id="withdrawal-rate" type="number" inputmode="decimal" step="0.05" min="0.01" max="100" value="4" placeholder="4">
+              <span class="hint">The share of the starting portfolio taken in year one. The classic starting point is 4%; try 3% or 3.5% for a more cautious plan.</span>
+            </div>
+            <div class="field" id="field-inflation">
+              <label for="inflation">Inflation (% per year)</label>
+              <input id="inflation" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="3" placeholder="3">
+              <span class="hint">How much you expect withdrawals to rise each year to keep the same purchasing power. Enter 0 to see level withdrawals.</span>
+            </div>
+          </div>
+
+          <div class="field" id="field-years">
+            <label for="years">Years in retirement</label>
+            <input id="years" type="number" inputmode="numeric" step="1" min="1" max="100" value="30" placeholder="30">
+            <span class="hint">How many years to project, from 1 to 100. The 4% rule is usually discussed around a 30-year horizon.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="classic">Classic 4% rule: $1,000,000, 4%, 3% inflation, 30 years</button>
+              <button type="button" class="preset-btn" data-preset="cautious">Cautious 3.5%: $750,000, 3.5%, 2.5% inflation, 25 years</button>
+              <button type="button" class="preset-btn" data-preset="early">Early retiree 3.25%: $1,250,000, 3.25%, 3% inflation, 40 years</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The withdrawal breakdown</h2>
+          <p class="panel-sub" id="results-sub">A $1,000,000.00 portfolio at a 4.00% withdrawal rate with 3.00% inflation over 30 years.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">First-year withdrawal</div>
+              <div class="v" id="out-first-year">—</div>
+              <div class="s" id="out-first-year-sub">Portfolio × withdrawal rate</div>
+            </div>
+            <div class="stat">
+              <div class="k">Monthly income (year 1)</div>
+              <div class="v" id="out-monthly">—</div>
+              <div class="s" id="out-monthly-sub">First-year withdrawal ÷ 12</div>
+            </div>
+            <div class="stat">
+              <div class="k">Final-year withdrawal</div>
+              <div class="v" id="out-final-year">—</div>
+              <div class="s" id="out-final-year-sub">Inflation-adjusted annual amount</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total withdrawn</div>
+              <div class="v" id="out-total">—</div>
+              <div class="s" id="out-total-sub">Sum of all inflation-adjusted withdrawals</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Sensitivity: first-year withdrawal at four rates</h3>
+          <div class="table-scroll">
+            <table class="data" id="sensitivity-table">
+              <caption class="visually-hidden">First-year withdrawal and monthly income at 3%, 3.5%, 4% and 4.5% withdrawal rates</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Withdrawal rate</th>
+                  <th scope="col" class="num">First-year withdrawal</th>
+                  <th scope="col" class="num">Monthly income</th>
+                  <th scope="col" class="num">vs. your rate</th>
+                </tr>
+              </thead>
+              <tbody id="sensitivity-body">
+                <tr><td>3.0%</td><td class="num" id="sens-annual-0">—</td><td class="num" id="sens-monthly-0">—</td><td class="num" id="sens-diff-0">—</td></tr>
+                <tr><td>3.5%</td><td class="num" id="sens-annual-1">—</td><td class="num" id="sens-monthly-1">—</td><td class="num" id="sens-diff-1">—</td></tr>
+                <tr><td>4.0%</td><td class="num" id="sens-annual-2">—</td><td class="num" id="sens-monthly-2">—</td><td class="num" id="sens-diff-2">—</td></tr>
+                <tr><td>4.5%</td><td class="num" id="sens-annual-3">—</td><td class="num" id="sens-monthly-3">—</td><td class="num" id="sens-diff-3">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint" style="margin-top:8px">Each rate is applied to the same starting portfolio. The difference column compares the first-year withdrawal with the withdrawal at the rate you entered.</p>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are planning estimates based on the numbers you enter. Market returns, investment fees, taxes, health-care costs and the order of returns are not modeled — treat the result as a starting point, not a promise.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="table-heading">
+      <div class="panel">
+        <h2 id="table-heading">Inflation-adjusted income table</h2>
+        <p class="panel-sub">Year-by-year withdrawals if each year's income rises with the inflation rate you entered. Scroll the table to see the full horizon.</p>
+        <div class="table-scroll tall">
+          <table class="data" id="income-table">
+            <caption class="visually-hidden">Inflation-adjusted annual and monthly withdrawals by year</caption>
+            <thead>
+              <tr>
+                <th scope="col">Year</th>
+                <th scope="col" class="num">Annual withdrawal</th>
+                <th scope="col" class="num">Monthly income</th>
+                <th scope="col" class="num">Cumulative withdrawn</th>
+              </tr>
+            </thead>
+            <tbody id="income-body">
+              <tr><td>1</td><td class="num" id="inc-annual-1">—</td><td class="num" id="inc-monthly-1">—</td><td class="num" id="inc-cum-1">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:8px" id="income-table-note">The table shows every year in the horizon. Year 1 uses the first-year withdrawal; each later year multiplies it by (1 + inflation).</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the 4% rule calculator works</h2><span>Three formulas and one assumption</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: First-year withdrawal</h3>
+          <p>The 4% rule starts with a percentage of the portfolio's value at the beginning of retirement. <code>First-year withdrawal = portfolio × withdrawal rate</code>. On a $1,000,000 portfolio, 4% gives <code>$1,000,000 × 0.04 = $40,000</code> for the first year, or <code>$40,000 ÷ 12 = $3,333.33</code> a month.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Inflation-adjusted income</h3>
+          <p>Each later year's withdrawal is increased by the inflation rate so the income keeps its purchasing power: <code>Year N withdrawal = first-year withdrawal × (1 + inflation)<sup>N − 1</sup></code>. At 3% inflation, the second year is <code>$40,000 × 1.03 = $41,200</code> and the tenth year is <code>$40,000 × 1.03<sup>9</sup> = $52,190.93</code>. The cumulative column adds those withdrawals up over the whole horizon.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Compare withdrawal rates</h3>
+          <p>The sensitivity table applies 3%, 3.5%, 4% and 4.5% to the same portfolio so you can see what a more cautious or more aggressive starting rate does to annual and monthly income. Lower rates leave more of the portfolio invested; higher rates spend it faster.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>The withdrawal rate is applied to the starting portfolio balance, not to a projected future balance.</li>
+            <li>Withdrawals rise by the inflation rate every year and are taken at the start of each year.</li>
+            <li>Investment returns, fees, taxes, sequence-of-returns risk and lump-sum expenses are not modeled.</li>
+            <li>The 4% rule is a rule of thumb popularized by historical US portfolio studies; it is not a guarantee that any specific portfolio will last 30 years.</li>
+            <li>Results are estimates for planning and education only — not financial, investment or tax advice.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: the classic 4% rule</h3>
+          <ul>
+            <li>Portfolio: $1,000,000. Withdrawal rate: 4%. Inflation: 3%. Years: 30.</li>
+            <li>First-year withdrawal: $1,000,000 × 4% = <strong>$40,000.00</strong> ($3,333.33 a month).</li>
+            <li>Year 2: $40,000 × 1.03 = <strong>$41,200.00</strong>. Year 10: $40,000 × 1.03<sup>9</sup> = <strong>$52,190.93</strong>.</li>
+            <li>Year 30: $40,000 × 1.03<sup>29</sup> = <strong>$94,262.62</strong>. Total withdrawn over 30 years: <strong>$1,903,016.63</strong>.</li>
+            <li>Sensitivity on the same $1,000,000: 3% = $30,000 a year, 3.5% = $35,000, 4% = $40,000, 4.5% = $45,000.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: a cautious early retirement</h3>
+          <ul>
+            <li>Portfolio: $1,250,000. Withdrawal rate: 3.25%. Inflation: 3%. Years: 40.</li>
+            <li>First-year withdrawal: $1,250,000 × 3.25% = <strong>$40,625.00</strong> ($3,385.42 a month).</li>
+            <li>Year 2: $40,625 × 1.03 = <strong>$41,843.75</strong>. Year 10: $40,625 × 1.03<sup>9</sup> = <strong>$53,006.41</strong>.</li>
+            <li>Year 40: $40,625 × 1.03<sup>39</sup> = <strong>$128,660.47</strong>.</li>
+            <li>A longer horizon at a slightly lower rate starts from a similar first-year income but leaves a smaller share of the portfolio spent each year.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What the sensitivity table tells you</h3>
+          <p>On a $1,000,000 portfolio, moving from 4% to 3.5% lowers the first-year withdrawal by $5,000 ($416.67 a month); moving from 4% to 4.5% raises it by $5,000. The table makes that trade-off explicit before you pick a spending rate, and the income table shows how inflation compounds the withdrawal over time.</p>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, sensitivity table and income table update together. To plan the spending side of retirement, see the <a href="../products/monthly-budget-debt-payoff.html">Monthly Budget &amp; Debt Payoff Workbook</a> or browse the <a href="../free/index.html">free printables</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn a withdrawal rate into a monthly spending plan</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>Once you know the monthly income a withdrawal rate supports, map it onto a monthly budget: planned versus actual spending, bill tracking, savings goals and debt payoff schedules in one Excel workbook.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Try the <a href="emergency-fund-calculator.html">emergency fund calculator</a> to size a cash buffer, the <a href="inflation-calculator.html">inflation calculator</a> to see how prices change over time, or browse the <a href="../free/index.html">free printables</a> and the full <a href="../index.html">Fieldnote storefront</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var SENSITIVITY_RATES = [3, 3.5, 4, 4.5];
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var portfolio = readNumber("portfolio", {
+    min: 0, max: 1e12,
+    requiredMessage: "Portfolio size is required.",
+    numberMessage: "Portfolio size must be a number.",
+    minMessage: "Portfolio size cannot be negative.",
+    maxMessage: "Portfolio size must be $1,000,000,000,000 or less."
+  });
+  var withdrawalRate = readNumber("withdrawalRate", {
+    min: 0, max: 100,
+    requiredMessage: "Withdrawal rate is required.",
+    numberMessage: "Withdrawal rate must be a number.",
+    minMessage: "Withdrawal rate must be greater than 0%.",
+    maxMessage: "Withdrawal rate must be 100% or less."
+  });
+  if (withdrawalRate === 0) errors.push("Withdrawal rate must be greater than 0%.");
+  var inflation = readNumber("inflation", {
+    min: 0, max: 100,
+    requiredMessage: "Inflation rate is required.",
+    numberMessage: "Inflation rate must be a number.",
+    minMessage: "Inflation rate cannot be negative.",
+    maxMessage: "Inflation rate must be 100% or less."
+  });
+  var years = readNumber("years", {
+    min: 1, max: 100,
+    requiredMessage: "Years in retirement is required.",
+    numberMessage: "Years in retirement must be a number.",
+    minMessage: "Years in retirement must be at least 1.",
+    maxMessage: "Years in retirement must be 100 or less."
+  });
+  if (years !== null && Math.floor(years) !== years) {
+    errors.push("Years in retirement must be a whole number.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var rate = withdrawalRate / 100;
+  var infl = inflation / 100;
+  var firstYearWithdrawal = portfolio * rate;
+  var monthlyIncome = firstYearWithdrawal / 12;
+
+  var incomeTable = [];
+  var cumulative = 0;
+  var annual = firstYearWithdrawal;
+  for (var y = 1; y <= years; y++) {
+    if (y > 1) annual = annual * (1 + infl);
+    cumulative += annual;
+    incomeTable.push({
+      year: y,
+      annualWithdrawal: annual,
+      monthlyIncome: annual / 12,
+      cumulativeWithdrawn: cumulative
+    });
+  }
+  var finalRow = incomeTable[incomeTable.length - 1];
+  var finalYearWithdrawal = finalRow.annualWithdrawal;
+  var monthlyFinalYear = finalRow.monthlyIncome;
+  var totalWithdrawn = cumulative;
+
+  var sensitivity = [];
+  for (var i = 0; i < SENSITIVITY_RATES.length; i++) {
+    var sRate = SENSITIVITY_RATES[i];
+    var sAnnual = portfolio * (sRate / 100);
+    sensitivity.push({
+      rate: sRate,
+      annualWithdrawal: sAnnual,
+      monthlyIncome: sAnnual / 12,
+      differenceFromUserRate: sAnnual - firstYearWithdrawal,
+      isCurrentRate: Math.abs(sRate - withdrawalRate) < 1e-9
+    });
+  }
+
+  if (portfolio === 0) {
+    warnings.push("Portfolio size is $0.00, so every withdrawal in the table is $0.00. Enter a positive balance to see income estimates.");
+  }
+  if (withdrawalRate > 6) {
+    warnings.push("A " + fmtPct(withdrawalRate) + " withdrawal rate is well above the 4% starting point this calculator is built around; a high rate spends the portfolio faster and has less room for a bad market. Stress-test a lower rate and a longer horizon.");
+  }
+  if (years > 40) {
+    warnings.push("A " + years + "-year horizon is longer than the 30 years usually used to describe the 4% rule, so returns and inflation have more time to compound. Treat the projection as a stress test, not a forecast.");
+  }
+
+  var explanation;
+  if (portfolio === 0) {
+    explanation = "With a $0.00 starting portfolio, a " + fmtPct(withdrawalRate) + " withdrawal rate produces a $0.00 first-year withdrawal and $0.00 a month. Enter your invested balance to see the inflation-adjusted income table and the 3%–4.5% sensitivity comparison.";
+  } else {
+    explanation = "At a " + fmtPct(withdrawalRate) + " withdrawal rate, a " + fmtMoney(portfolio) + " portfolio supports a first-year withdrawal of " + fmtMoney(firstYearWithdrawal) + " — about " + fmtMoney(monthlyIncome) + " a month. With " + fmtPct(inflation) + " inflation, the annual withdrawal rises to " + fmtMoney(incomeTable[1] ? incomeTable[1].annualWithdrawal : firstYearWithdrawal) + " in year 2 and " + fmtMoney(finalYearWithdrawal) + " in year " + years + " (" + fmtMoney(monthlyFinalYear) + " a month), and the inflation-adjusted withdrawals total " + fmtMoney(totalWithdrawn) + " over " + years + (years === 1 ? " year." : " years.") + " At 3% the first-year withdrawal would be " + fmtMoney(sensitivity[0].annualWithdrawal) + "; at 4.5% it would be " + fmtMoney(sensitivity[3].annualWithdrawal) + ".";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      portfolio: portfolio,
+      withdrawalRate: withdrawalRate,
+      inflation: inflation,
+      years: years,
+      firstYearWithdrawal: firstYearWithdrawal,
+      monthlyIncome: monthlyIncome,
+      finalYearWithdrawal: finalYearWithdrawal,
+      monthlyFinalYear: monthlyFinalYear,
+      totalWithdrawn: totalWithdrawn,
+      incomeTable: incomeTable,
+      sensitivity: sensitivity,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["portfolio", "withdrawalRate", "inflation", "years"];
+  var FIELD_IDS = { portfolio: "portfolio", withdrawalRate: "withdrawal-rate", inflation: "inflation", years: "years" };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    classic: { portfolio: "1000000", withdrawalRate: "4", inflation: "3", years: "30" },
+    cautious: { portfolio: "750000", withdrawalRate: "3.5", inflation: "2.5", years: "25" },
+    early: { portfolio: "1250000", withdrawalRate: "3.25", inflation: "3", years: "40" }
+  };
+  var DEFAULT_PRESET = PRESETS.classic;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 }).format(x); }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-first-year", "out-first-year-sub", "out-monthly", "out-monthly-sub",
+    "out-final-year", "out-final-year-sub", "out-total", "out-total-sub"
+  ];
+  var sensIds = ["annual", "monthly", "diff"];
+  var incomeBody = $("income-body");
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-first-year-sub").textContent = "Portfolio × withdrawal rate";
+    $("out-monthly-sub").textContent = "First-year withdrawal ÷ 12";
+    $("out-final-year-sub").textContent = "Inflation-adjusted annual amount";
+    $("out-total-sub").textContent = "Sum of all inflation-adjusted withdrawals";
+    for (var i = 0; i < 4; i++) {
+      for (var j = 0; j < sensIds.length; j++) {
+        var el = $("sens-" + sensIds[j] + "-" + i);
+        el.textContent = "—";
+        el.className = "num";
+      }
+    }
+    incomeBody.textContent = "";
+    var row = document.createElement("tr");
+    row.innerHTML = '<td>1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td>';
+    incomeBody.appendChild(row);
+    $("income-table-note").textContent = "Fix the inputs above to see the year-by-year income table.";
+    guidanceEl.textContent = "Fix the inputs above to see the withdrawal breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all four fields to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "A " + fmtUsd(v.portfolio) + " portfolio at a " + fmtPct(v.withdrawalRate) + " withdrawal rate with " + fmtPct(v.inflation) + " inflation over " + v.years + (v.years === 1 ? " year." : " years.");
+
+    $("out-first-year").textContent = fmtUsd(v.firstYearWithdrawal);
+    $("out-first-year-sub").textContent = fmtUsd(v.portfolio) + " × " + fmtPct(v.withdrawalRate) + " withdrawal rate";
+    $("out-monthly").textContent = fmtUsd(v.monthlyIncome);
+    $("out-monthly-sub").textContent = fmtUsd(v.firstYearWithdrawal) + " ÷ 12 months";
+    $("out-final-year").textContent = fmtUsd(v.finalYearWithdrawal);
+    $("out-final-year-sub").textContent = "Year " + v.years + " at " + fmtPct(v.inflation) + " inflation · " + fmtUsd(v.monthlyFinalYear) + "/month";
+    $("out-total").textContent = fmtUsd(v.totalWithdrawn);
+    $("out-total-sub").textContent = "Sum of " + v.years + (v.years === 1 ? " inflation-adjusted withdrawal" : " inflation-adjusted withdrawals");
+
+    for (var i = 0; i < v.sensitivity.length; i++) {
+      var s = v.sensitivity[i];
+      $("sens-annual-" + i).textContent = fmtUsd(s.annualWithdrawal);
+      $("sens-monthly-" + i).textContent = fmtUsd(s.monthlyIncome);
+      var diffEl = $("sens-diff-" + i);
+      if (s.isCurrentRate) {
+        diffEl.textContent = "Your rate";
+        diffEl.className = "num";
+      } else {
+        var diff = s.differenceFromUserRate;
+        diffEl.textContent = (diff > 0 ? "+" : diff < 0 ? "−" : "") + fmtUsd(Math.abs(diff));
+        diffEl.className = "num" + (diff > 0 ? " pos" : diff < 0 ? " neg" : "");
+      }
+      var row = $("sensitivity-body").children[i];
+      if (row) row.className = s.isCurrentRate ? "is-current" : "";
+    }
+
+    incomeBody.textContent = "";
+    var frag = document.createDocumentFragment();
+    for (var y = 0; y < v.incomeTable.length; y++) {
+      var r = v.incomeTable[y];
+      var tr = document.createElement("tr");
+      if (r.year === 1) tr.className = "sub";
+      var tdYear = document.createElement("td");
+      tdYear.textContent = String(r.year);
+      var tdAnnual = document.createElement("td");
+      tdAnnual.className = "num";
+      tdAnnual.textContent = fmtUsd(r.annualWithdrawal);
+      var tdMonthly = document.createElement("td");
+      tdMonthly.className = "num";
+      tdMonthly.textContent = fmtUsd(r.monthlyIncome);
+      var tdCum = document.createElement("td");
+      tdCum.className = "num";
+      tdCum.textContent = fmtUsd(r.cumulativeWithdrawn);
+      tr.appendChild(tdYear);
+      tr.appendChild(tdAnnual);
+      tr.appendChild(tdMonthly);
+      tr.appendChild(tdCum);
+      frag.appendChild(tr);
+    }
+    incomeBody.appendChild(frag);
+    $("income-table-note").textContent = "Showing all " + v.years + (v.years === 1 ? " year" : " years") + ". Year 1 uses the first-year withdrawal; each later year multiplies it by (1 + inflation).";
+
+    guidanceEl.textContent = v.explanation;
+
+    var lines = [
+      "Retirement withdrawal estimate (4% rule calculator)",
+      "Portfolio: " + fmtUsd(v.portfolio),
+      "Withdrawal rate: " + fmtPct(v.withdrawalRate),
+      "Inflation: " + fmtPct(v.inflation),
+      "Years: " + v.years,
+      "First-year withdrawal: " + fmtUsd(v.firstYearWithdrawal),
+      "Monthly income (year 1): " + fmtUsd(v.monthlyIncome),
+      "Final-year withdrawal (year " + v.years + "): " + fmtUsd(v.finalYearWithdrawal) + " (" + fmtUsd(v.monthlyFinalYear) + "/month)",
+      "Total withdrawn over " + v.years + (v.years === 1 ? " year: " : " years: ") + fmtUsd(v.totalWithdrawn),
+      "Sensitivity (first-year withdrawal / monthly income):"
+    ];
+    v.sensitivity.forEach(function (s) {
+      lines.push("  " + fmtPct(s.rate) + ": " + fmtUsd(s.annualWithdrawal) + " / " + fmtUsd(s.monthlyIncome));
+    });
+    lines.push("Estimate only — not financial, tax or investment advice; market returns, fees and taxes are not modeled.");
+    lastSummary = lines.join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(FIELD_IDS[field]).addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

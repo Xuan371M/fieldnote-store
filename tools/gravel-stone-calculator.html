@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravel &amp; Stone Calculator — Tons, Cubic Yards &amp; Bags | Fieldnote</title>
+<meta name="description" content="Free gravel and stone calculator for driveways, paths and drainage: enter area, depth, material density and bag weight to estimate volume in cubic yards, weight in tons and pounds, and bags needed.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/gravel-stone-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Gravel &amp; Stone Calculator — Tons, Cubic Yards &amp; Bags | Fieldnote">
+<meta property="og:description" content="Free gravel and stone calculator for driveways, paths and drainage: enter area, depth, material density and bag weight to estimate volume in cubic yards, weight in tons and pounds, and bags needed.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/gravel-stone-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gravel &amp; Stone Calculator — Tons, Cubic Yards &amp; Bags | Fieldnote">
+<meta name="twitter:description" content="Free gravel and stone calculator for driveways, paths and drainage: enter area, depth, material density and bag weight to estimate volume in cubic yards, weight in tons and pounds, and bags needed.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:6px;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:auto}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:13.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:6px 12px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note ul{margin:4px 0 0 18px;display:grid;gap:3px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.ref-table td:last-child,table.ref-table th:last-child{text-align:right;white-space:nowrap}
+.use-density{font:inherit;font-size:12.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:5px 11px;cursor:pointer;line-height:1.25}
+.use-density:hover{border-color:var(--teal);color:var(--teal-dark)}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.card code{background:#F1EDE5;border-radius:5px;padding:1px 5px;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--muted);margin-top:10px;min-height:20px}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,.cta-grid,.skip-link,.preset-row{display:none!important}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+  .panel,.card{border:1px solid #999;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Gravel &amp; Stone Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Gravel &amp; stone estimator · No sign-up</div>
+      <h1>Gravel &amp; Stone Calculator</h1>
+      <p class="lede">Work out how much gravel, crushed stone or river rock a driveway, path or drainage bed needs. Enter the area, depth, material density and bag weight to get volume in cubic yards, weight in tons and pounds, and the number of bags to buy.</p>
+      <p class="hero-note">Estimates only: gravel settles, compacts and varies with moisture, so check your supplier's product sheet and round up. Runs entirely in your browser and works offline — nothing is uploaded or saved.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your project</h2>
+          <p class="panel-sub">Results update as you type. Enter the area to cover, the depth you want and the material you are buying.</p>
+
+          <div class="form-subhead">Area and depth</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="area">Area to cover</label>
+              <input id="area" type="number" inputmode="decimal" step="0.1" min="0" value="300" placeholder="300">
+            </div>
+            <div class="field">
+              <label for="area-unit">Area unit</label>
+              <select id="area-unit">
+                <option value="sqft" selected>Square feet (sq ft)</option>
+                <option value="sqm">Square meters (m²)</option>
+              </select>
+            </div>
+          </div>
+          <p class="hint" style="margin:-6px 0 14px">For a rectangle, multiply length by width. For an odd shape, split it into rectangles and add them together.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="depth">Depth (<span id="unit-depth">in</span>)</label>
+              <input id="depth" type="number" inputmode="decimal" step="0.1" min="0" value="3" placeholder="3">
+            </div>
+            <div class="field">
+              <label for="depth-unit">Depth unit</label>
+              <select id="depth-unit">
+                <option value="in" selected>Inches (in)</option>
+                <option value="cm">Centimeters (cm)</option>
+              </select>
+            </div>
+          </div>
+          <div class="preset-row" style="margin-top:2px" role="group" aria-label="Depth presets">
+            <button type="button" class="preset-btn" data-depth="2" aria-pressed="false">2 in</button>
+            <button type="button" class="preset-btn" data-depth="3" aria-pressed="true">3 in</button>
+            <button type="button" class="preset-btn" data-depth="4" aria-pressed="false">4 in</button>
+            <button type="button" class="preset-btn" data-depth="6" aria-pressed="false">6 in</button>
+          </div>
+          <p class="hint" style="margin-top:6px">Typical depths: 2–3 in for a decorative path, 3–4 in for a driveway, 4–6 in for a drainage bed or base layer.</p>
+
+          <div class="form-subhead">Material and bags</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="density">Material density</label>
+              <input id="density" type="number" inputmode="decimal" step="1" min="0" value="2700" placeholder="2700">
+            </div>
+            <div class="field">
+              <label for="density-unit">Density unit</label>
+              <select id="density-unit">
+                <option value="lbyd3" selected>lb per cubic yard (lb/yd³)</option>
+                <option value="kgm3">kg per cubic meter (kg/m³)</option>
+              </select>
+            </div>
+          </div>
+          <p class="hint" style="margin:-6px 0 14px">Not sure? Pick a material from the <a href="#density-reference">density reference table</a> below and press <strong>Use this density</strong>.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="bag-size">Bag weight (<span id="unit-bag">lb</span>)</label>
+              <input id="bag-size" type="number" inputmode="decimal" step="0.1" min="0" value="50" placeholder="50">
+            </div>
+            <div class="field">
+              <label for="bag-unit">Bag unit</label>
+              <select id="bag-unit">
+                <option value="lb" selected>Pounds (lb)</option>
+                <option value="kg">Kilograms (kg)</option>
+              </select>
+            </div>
+          </div>
+          <div class="preset-row" style="margin-top:2px" role="group" aria-label="Bag size presets">
+            <button type="button" class="preset-btn" data-bag="40" aria-pressed="false">40 lb bag</button>
+            <button type="button" class="preset-btn" data-bag="50" aria-pressed="true">50 lb bag</button>
+            <button type="button" class="preset-btn" data-bag="60" aria-pressed="false">60 lb bag</button>
+          </div>
+          <p class="hint" style="margin-top:6px">Bulk bags are often sold in 1,000 kg or 1 ton weights — enter the bag weight from the label.</p>
+
+          <div class="field" style="margin-top:14px">
+            <label for="waste-pct">Waste allowance (%)</label>
+            <input id="waste-pct" type="number" inputmode="decimal" step="1" min="0" value="10" placeholder="10">
+            <span class="hint">Extra stone for spillage, settling and uneven depth. 10% is a common starting point.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate gravel</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The estimate</h2>
+          <p class="panel-sub" id="results-sub">For 300 sq ft at 3 in deep with 2,700 lb/yd³ crushed stone.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warn-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Bags needed</div>
+              <div class="v" id="out-bags">—</div>
+              <div class="s" id="out-bags-sub">Includes waste allowance</div>
+            </div>
+            <div class="stat">
+              <div class="k">Volume</div>
+              <div class="v" id="out-volume">—</div>
+              <div class="s" id="out-volume-sub">Cubic yards (and cubic feet)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Weight in tons</div>
+              <div class="v" id="out-weight-tons">—</div>
+              <div class="s" id="out-weight-tons-sub">US short tons (2,000 lb)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Weight in pounds</div>
+              <div class="v" id="out-weight-lb">—</div>
+              <div class="s" id="out-weight-lb-sub">Neat weight before waste</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Gravel and stone estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Area to cover</td><td class="num" id="bd-area">—</td></tr>
+                <tr><td>Depth</td><td class="num" id="bd-depth">—</td></tr>
+                <tr><td>Material density</td><td class="num" id="bd-density">—</td></tr>
+                <tr class="sub"><td>Volume</td><td class="num" id="bd-volume">—</td></tr>
+                <tr><td>Weight (neat)</td><td class="num" id="bd-weight">—</td></tr>
+                <tr><td>Weight with waste allowance</td><td class="num" id="bd-waste-weight">—</td></tr>
+                <tr><td>Bag size</td><td class="num" id="bd-bag-size">—</td></tr>
+                <tr class="total"><td>Bags needed</td><td class="num" id="bd-bags">—</td></tr>
+                <tr><td>Stone left over in full bags</td><td class="num" id="bd-leftover">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <p class="status-line" id="copy-status" role="status"></p>
+          <p class="hint" style="margin-top:6px">Estimates assume a level, even layer at the depth entered. Bulk densities and bag weights vary by supplier and moisture — always check the product sheet and buy a little extra for top-ups.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="density-heading" id="density-reference">
+      <div class="sec-head"><h2 id="density-heading">Material density reference table</h2><span>Typical bulk densities — check your supplier</span></div>
+      <div class="panel">
+        <p class="hint" style="margin-bottom:10px">These are typical loose bulk densities for common landscaping stone and soil. Moisture, gradation and compaction change the number, so use the supplier's product sheet when you have it. Press <strong>Use this density</strong> to copy a value into the calculator above.</p>
+        <div class="table-scroll">
+          <table class="data ref-table" id="density-table">
+            <caption class="visually-hidden">Typical gravel and stone densities</caption>
+            <thead>
+              <tr><th scope="col">Material</th><th scope="col" class="num">lb/yd³</th><th scope="col" class="num">kg/m³</th><th scope="col">Common use</th><th scope="col">Use in calculator</th></tr>
+            </thead>
+            <tbody id="density-ref-body">
+              <tr><td>Pea gravel</td><td class="num">2,360</td><td class="num">1,400</td><td>Paths, playgrounds, drainage edges</td><td><button type="button" class="use-density" data-lbyd3="2360" data-kgm3="1400">Use this density</button></td></tr>
+              <tr><td>Crushed stone (granite)</td><td class="num">2,700</td><td class="num">1,600</td><td>Driveways, base layers, drainage</td><td><button type="button" class="use-density" data-lbyd3="2700" data-kgm3="1600">Use this density</button></td></tr>
+              <tr><td>River rock</td><td class="num">2,530</td><td class="num">1,500</td><td>Decorative beds, dry creek beds</td><td><button type="button" class="use-density" data-lbyd3="2530" data-kgm3="1500">Use this density</button></td></tr>
+              <tr><td>Decomposed granite</td><td class="num">2,780</td><td class="num">1,650</td><td>Paths, patios, compacted driveways</td><td><button type="button" class="use-density" data-lbyd3="2780" data-kgm3="1650">Use this density</button></td></tr>
+              <tr><td>Lava rock</td><td class="num">1,430</td><td class="num">850</td><td>Lightweight mulch and drainage beds</td><td><button type="button" class="use-density" data-lbyd3="1430" data-kgm3="850">Use this density</button></td></tr>
+              <tr><td>Sand</td><td class="num">2,700</td><td class="num">1,600</td><td>Paver base, sandboxes, bedding</td><td><button type="button" class="use-density" data-lbyd3="2700" data-kgm3="1600">Use this density</button></td></tr>
+              <tr><td>Topsoil</td><td class="num">2,190</td><td class="num">1,300</td><td>Lawns, garden beds, fill</td><td><button type="button" class="use-density" data-lbyd3="2190" data-kgm3="1300">Use this density</button></td></tr>
+              <tr><td>Recycled concrete aggregate</td><td class="num">2,610</td><td class="num">1,550</td><td>Driveway base, drainage, fill</td><td><button type="button" class="use-density" data-lbyd3="2610" data-kgm3="1550">Use this density</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the gravel math works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1 — Find the volume</h3>
+          <p>Volume is area multiplied by depth, with both measurements in the same unit. In US customary units, <code>cubic feet = area (sq ft) × depth (in) ÷ 12</code>, then <code>cubic yards = cubic feet ÷ 27</code> because one cubic yard holds 27 cubic feet.</p>
+          <p>In metric, <code>volume (m³) = area (m²) × depth (m)</code>, and one cubic meter is about 1.30795 cubic yards.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2 — Convert volume to weight</h3>
+          <p>Weight is volume multiplied by density: <code>weight (lb) = volume (yd³) × density (lb/yd³)</code>. One US short ton is 2,000 pounds, so <code>tons = pounds ÷ 2,000</code>. Kilograms are pounds × 0.45359237.</p>
+          <p>If density is entered in kg/m³, it is converted with 1 kg/m³ = 1.685555 lb/yd³; if the bag weight is entered in kg, it is converted with 1 kg = 2.204623 lb.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3 — Add waste and count bags</h3>
+          <p>Weight with waste = neat weight × (1 + waste % ÷ 100). Bags needed = ceiling(weight with waste ÷ bag weight), always rounded up to whole bags. The leftover line shows how much stone remains in the last full bag after the waste allowance is covered.</p>
+          <p>If you buy in bulk instead of bags, order at least the weight with waste in tons and round up to the supplier's delivery increment.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 300 sq ft driveway</h3>
+          <p>300 sq ft at 3 in deep: <code>300 × 3 ÷ 12 = 75 ft³</code>, so <code>75 ÷ 27 = 2.778 yd³</code>. At 2,700 lb/yd³ (crushed stone) the neat weight is <code>2.778 × 2,700 = 7,500 lb</code> = <strong>3.75 tons</strong>. With 10% waste: 8,250 lb = <strong>4.125 tons</strong>, which is <strong>165 bags</strong> of 50 lb (150 bags neat).</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — 12 m² path, 8 cm deep</h3>
+          <p>12 m² at 8 cm (0.08 m): <code>12 × 0.08 = 0.96 m³</code> = <code>0.96 ÷ 0.764555 = 1.256 yd³</code>. At 1,600 kg/m³ the neat weight is 1,536 kg = <strong>3,386.3 lb</strong> = <strong>1.693 tons</strong>. With 5% waste: 1,612.8 kg = 1.778 tons, so <strong>65 bags</strong> of 25 kg are needed (62 bags neat, 12.2 kg left over).</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check before buying</h3>
+          <ul>
+            <li>The layer is level and even at the depth entered; a thicker or thinner layer changes the volume in a straight line.</li>
+            <li>Bulk density is for loose material as delivered; wet stone, compacted base and mixed gradation weigh more.</li>
+            <li>Waste % covers spillage, settling and uneven depth; it is applied to weight before counting bags.</li>
+            <li>Bag weights are net weight printed on the bag; bulk bags may be sold by volume or by weight — check the label.</li>
+            <li>Driveways and drainage need the right stone size and sub-base; this calculator only estimates quantity, not structural design.</li>
+            <li>Results are estimates for planning only — confirm quantities with your supplier before ordering.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Planning a whole yard or home project?</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Log materials, tools, fixtures, appliances and warranty dates room by room so future repairs and top-ups are a quick lookup instead of a guessing game.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free printable · No email required</div>
+          <h3>Home Maintenance Checklist</h3>
+          <p>A room-by-room seasonal maintenance checklist to pair with your gravel or drainage project. Print it, tick things off, and keep the home running smoothly.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/home-maintenance-checklist.html">Get the free checklist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-tool">
+(function (root) {
+  "use strict";
+  function toNumber(value) {
+    if (value === null || value === undefined) return NaN;
+    if (typeof value === "string" && value.trim() === "") return NaN;
+    var n = Number(value);
+    return isFinite(n) ? n : NaN;
+  }
+  function ceilSafe(x) { return Math.ceil(x - 1e-9); }
+  function roundTo(x, digits) {
+    var f = Math.pow(10, digits);
+    return Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+  }
+  var SQFT_TO_M2 = 0.09290304;
+  var IN_TO_M = 0.0254;
+  var CM_TO_M = 0.01;
+  var YD3_TO_M3 = 0.764554857984;
+  var FT3_PER_YD3 = 27;
+  var LB_TO_KG = 0.45359237;
+  var KG_M3_TO_LB_YD3 = (1 / LB_TO_KG) * YD3_TO_M3;
+  var LB_PER_TON = 2000;
+
+  function calcTool(inputs) {
+    var src = inputs || {};
+    var areaUnit = src.areaUnit === "sqm" ? "sqm" : "sqft";
+    var depthUnit = src.depthUnit === "cm" ? "cm" : "in";
+    var densityUnit = src.densityUnit === "kgm3" ? "kgm3" : "lbyd3";
+    var bagUnit = src.bagUnit === "kg" ? "kg" : "lb";
+    var errors = [];
+    var notes = [];
+
+    var area = toNumber(src.area);
+    var depth = toNumber(src.depth);
+    var density = toNumber(src.density);
+    var bagSize = toNumber(src.bagSize);
+    var wastePct = toNumber(src.wastePct);
+
+    if (isNaN(area) || area <= 0) errors.push("Enter an area to cover greater than 0.");
+    if (isNaN(depth) || depth <= 0) errors.push("Enter a depth greater than 0.");
+    if (isNaN(density) || density <= 0) errors.push("Enter a material density greater than 0.");
+    if (isNaN(bagSize) || bagSize <= 0) errors.push("Enter a bag weight greater than 0.");
+    if (isNaN(wastePct) || wastePct < 0) errors.push("Enter a waste allowance of 0% or more.");
+
+    var areaM2 = null;
+    var depthM = null;
+    var densityKgM3 = null;
+    var densityLbYd3 = null;
+    var bagSizeLb = null;
+    var bagSizeKg = null;
+    if (!isNaN(area) && area > 0) areaM2 = areaUnit === "sqm" ? area : area * SQFT_TO_M2;
+    if (!isNaN(depth) && depth > 0) depthM = depthUnit === "cm" ? depth * CM_TO_M : depth * IN_TO_M;
+    if (!isNaN(density) && density > 0) {
+      densityKgM3 = densityUnit === "kgm3" ? density : density * (LB_TO_KG / YD3_TO_M3);
+      densityLbYd3 = densityUnit === "lbyd3" ? density : density * KG_M3_TO_LB_YD3;
+    }
+    if (!isNaN(bagSize) && bagSize > 0) {
+      bagSizeKg = bagUnit === "kg" ? bagSize : bagSize * LB_TO_KG;
+      bagSizeLb = bagUnit === "kg" ? bagSize / LB_TO_KG : bagSize;
+    }
+
+    var volumeM3 = null;
+    var volumeYd3 = null;
+    var volumeFt3 = null;
+    var weightLb = null;
+    var weightTons = null;
+    var weightKg = null;
+    var weightWithWasteLb = null;
+    var weightWithWasteTons = null;
+    var weightWithWasteKg = null;
+    var bagsNeeded = null;
+    var bagsNeat = null;
+    var leftoverLb = null;
+    var leftoverKg = null;
+
+    if (errors.length === 0) {
+      volumeM3 = areaM2 * depthM;
+      volumeYd3 = volumeM3 / YD3_TO_M3;
+      volumeFt3 = volumeYd3 * FT3_PER_YD3;
+      weightLb = volumeYd3 * densityLbYd3;
+      weightTons = weightLb / LB_PER_TON;
+      weightKg = weightLb * LB_TO_KG;
+      weightWithWasteLb = weightLb * (1 + wastePct / 100);
+      weightWithWasteTons = weightWithWasteLb / LB_PER_TON;
+      weightWithWasteKg = weightWithWasteLb * LB_TO_KG;
+      bagsNeeded = ceilSafe(weightWithWasteLb / bagSizeLb);
+      bagsNeat = ceilSafe(weightLb / bagSizeLb);
+      leftoverLb = Math.max(0, bagsNeeded * bagSizeLb - weightWithWasteLb);
+      leftoverKg = leftoverLb * LB_TO_KG;
+
+      if (wastePct === 0) {
+        notes.push("Waste allowance is 0%. Most gravel jobs use 5–10% extra for spillage and settling.");
+      }
+      if (bagsNeeded !== null && bagsNeat !== null && bagsNeeded === bagsNeat && wastePct > 0) {
+        notes.push("The waste allowance fits inside the same number of bags at this quantity; the leftover line shows how much of the last bag stays spare.");
+      }
+    }
+
+    var ok = errors.length === 0;
+    return {
+      ok: ok,
+      errors: errors,
+      notes: notes,
+      areaUnit: areaUnit,
+      depthUnit: depthUnit,
+      densityUnit: densityUnit,
+      bagUnit: bagUnit,
+      areaM2: areaM2 === null ? null : roundTo(areaM2, 2),
+      depthM: depthM === null ? null : roundTo(depthM, 4),
+      densityKgM3: densityKgM3 === null ? null : roundTo(densityKgM3, 1),
+      densityLbYd3: densityLbYd3 === null ? null : roundTo(densityLbYd3, 1),
+      bagSizeKg: bagSizeKg === null ? null : roundTo(bagSizeKg, 3),
+      bagSizeLb: bagSizeLb === null ? null : roundTo(bagSizeLb, 3),
+      volumeM3: volumeM3 === null ? null : roundTo(volumeM3, 3),
+      volumeYd3: volumeYd3 === null ? null : roundTo(volumeYd3, 3),
+      volumeFt3: volumeFt3 === null ? null : roundTo(volumeFt3, 2),
+      weightLb: weightLb === null ? null : roundTo(weightLb, 3),
+      weightTons: weightTons === null ? null : roundTo(weightTons, 3),
+      weightKg: weightKg === null ? null : roundTo(weightKg, 3),
+      weightWithWasteLb: weightWithWasteLb === null ? null : roundTo(weightWithWasteLb, 3),
+      weightWithWasteTons: weightWithWasteTons === null ? null : roundTo(weightWithWasteTons, 3),
+      weightWithWasteKg: weightWithWasteKg === null ? null : roundTo(weightWithWasteKg, 3),
+      bagsNeeded: bagsNeeded,
+      bagsNeat: bagsNeat,
+      leftoverLb: leftoverLb === null ? null : roundTo(leftoverLb, 3),
+      leftoverKg: leftoverKg === null ? null : roundTo(leftoverKg, 3)
+    };
+  }
+
+  root.calcTool = calcTool;
+  if (typeof module !== "undefined" && module.exports) module.exports = { calcTool: calcTool };
+})(typeof window !== "undefined" ? window : (typeof globalThis !== "undefined" ? globalThis : this));
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    area: $("area"), areaUnit: $("area-unit"),
+    depth: $("depth"), depthUnit: $("depth-unit"),
+    density: $("density"), densityUnit: $("density-unit"),
+    bagSize: $("bag-size"), bagUnit: $("bag-unit"), wastePct: $("waste-pct")
+  };
+  var lastResult = null;
+
+  function trimNum(x, maxDigits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var d = maxDigits === undefined ? 2 : maxDigits;
+    var f = Math.pow(10, d);
+    var v = Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+    if (Math.abs(v - Math.round(v)) < 1e-9) return String(Math.round(v));
+    return String(v);
+  }
+  function unitLabels() {
+    $("unit-depth").textContent = fields.depthUnit.value;
+    $("unit-bag").textContent = fields.bagUnit.value;
+  }
+  function readInputs() {
+    return {
+      area: fields.area.value,
+      areaUnit: fields.areaUnit.value,
+      depth: fields.depth.value,
+      depthUnit: fields.depthUnit.value,
+      density: fields.density.value,
+      densityUnit: fields.densityUnit.value,
+      bagSize: fields.bagSize.value,
+      bagUnit: fields.bagUnit.value,
+      wastePct: fields.wastePct.value
+    };
+  }
+  function showMessages(el, messages, heading) {
+    el.textContent = "";
+    if (!messages || messages.length === 0) { el.hidden = true; return; }
+    if (heading) {
+      var p = document.createElement("p");
+      var strong = document.createElement("strong");
+      strong.textContent = heading;
+      p.appendChild(strong);
+      el.appendChild(p);
+    }
+    if (messages.length === 1) {
+      var single = document.createElement("p");
+      single.textContent = messages[0];
+      el.appendChild(single);
+    } else {
+      var ul = document.createElement("ul");
+      messages.forEach(function (text) {
+        var li = document.createElement("li");
+        li.textContent = text;
+        ul.appendChild(li);
+      });
+      el.appendChild(ul);
+    }
+    el.hidden = false;
+  }
+  function setStat(id, value) { $(id).textContent = value; }
+  function areaUnitText(unit) { return unit === "sqm" ? "m²" : "sq ft"; }
+  function depthText(value, unit) { return trimNum(Number(value), 2) + " " + unit; }
+
+  function render() {
+    unitLabels();
+    var inputs = readInputs();
+    var r = window.calcTool(inputs);
+    lastResult = r;
+    var errEl = $("result-message"), warnEl = $("warn-note");
+    showMessages(errEl, r.errors, "Check these inputs");
+
+    var statIds = ["out-bags", "out-volume", "out-weight-tons", "out-weight-lb"];
+    var bdIds = ["bd-area", "bd-depth", "bd-density", "bd-volume", "bd-weight", "bd-waste-weight", "bd-bag-size", "bd-bags", "bd-leftover"];
+    if (!r.ok) {
+      statIds.forEach(function (id) { setStat(id, "—"); });
+      bdIds.forEach(function (id) { setStat(id, "—"); });
+      $("out-bags-sub").textContent = "Fix the highlighted inputs to see an estimate";
+      $("out-volume-sub").textContent = "Cubic yards (and cubic feet)";
+      $("out-weight-tons-sub").textContent = "US short tons (2,000 lb)";
+      $("out-weight-lb-sub").textContent = "Neat weight before waste";
+      $("results-sub").textContent = "Enter valid measurements to calculate gravel.";
+      warnEl.hidden = true;
+      $("copy-status").textContent = "";
+      return;
+    }
+
+    var au = areaUnitText(r.areaUnit);
+    $("results-sub").textContent = "For " + trimNum(Number(inputs.area), 2) + " " + au + " at " +
+      depthText(inputs.depth, r.depthUnit) + " deep with " +
+      trimNum(r.densityLbYd3, 1) + " lb/yd³ material.";
+
+    setStat("out-bags", r.bagsNeeded + (r.bagsNeeded === 1 ? " bag" : " bags"));
+    $("out-bags-sub").textContent = trimNum(r.bagSizeLb, 2) + " lb (" + trimNum(r.bagSizeKg, 3) + " kg) bags · " +
+      trimNum(Number(inputs.wastePct), 2) + "% waste · " + trimNum(r.leftoverLb, 2) + " lb left over";
+    setStat("out-volume", trimNum(r.volumeYd3, 3) + " yd³");
+    $("out-volume-sub").textContent = trimNum(r.volumeFt3, 2) + " ft³ · " + trimNum(r.volumeM3, 3) + " m³";
+    setStat("out-weight-tons", trimNum(r.weightTons, 3) + " tons");
+    $("out-weight-tons-sub").textContent = trimNum(r.weightWithWasteTons, 3) + " tons with " + trimNum(Number(inputs.wastePct), 2) + "% waste";
+    setStat("out-weight-lb", trimNum(r.weightLb, 1) + " lb");
+    $("out-weight-lb-sub").textContent = trimNum(r.weightWithWasteLb, 1) + " lb with waste · " + trimNum(r.weightKg, 1) + " kg neat";
+
+    setStat("bd-area", trimNum(Number(inputs.area), 2) + " " + au + " (" + trimNum(r.areaM2, 2) + " m²)");
+    setStat("bd-depth", depthText(inputs.depth, r.depthUnit) + " (" + trimNum(r.depthM, 4) + " m)");
+    setStat("bd-density", trimNum(r.densityLbYd3, 1) + " lb/yd³ (" + trimNum(r.densityKgM3, 1) + " kg/m³)");
+    setStat("bd-volume", trimNum(r.volumeYd3, 3) + " yd³ (" + trimNum(r.volumeFt3, 2) + " ft³ · " + trimNum(r.volumeM3, 3) + " m³)");
+    setStat("bd-weight", trimNum(r.weightLb, 1) + " lb (" + trimNum(r.weightTons, 3) + " tons · " + trimNum(r.weightKg, 1) + " kg)");
+    setStat("bd-waste-weight", trimNum(r.weightWithWasteLb, 1) + " lb (" + trimNum(r.weightWithWasteTons, 3) + " tons · " + trimNum(r.weightWithWasteKg, 1) + " kg)");
+    setStat("bd-bag-size", trimNum(r.bagSizeLb, 2) + " lb (" + trimNum(r.bagSizeKg, 3) + " kg)");
+    setStat("bd-bags", String(r.bagsNeeded) + (r.bagsNeeded === 1 ? " bag" : " bags"));
+    setStat("bd-leftover", trimNum(r.leftoverLb, 2) + " lb (" + trimNum(r.leftoverKg, 2) + " kg)");
+
+    var warnings = [];
+    if (r.densityKgM3 !== null && (r.densityKgM3 < 600 || r.densityKgM3 > 2400)) {
+      warnings.push("Density is " + trimNum(r.densityKgM3, 1) + " kg/m³, outside the usual 600–2,400 kg/m³ range for gravel, stone and soil. Check the product sheet.");
+    }
+    if (r.bagsNeeded !== null && r.bagsNeeded >= 20) {
+      warnings.push("That is a large bag count (" + r.bagsNeeded + " bags). For a big project, compare bulk delivery in tons before buying bags.");
+    }
+    if (r.depthM !== null && r.depthM > 0.6) {
+      warnings.push("Depth is over 24 in (60 cm). That is unusually deep for gravel — double-check the depth and unit.");
+    }
+    r.notes.forEach(function (n) { warnings.push(n); });
+    showMessages(warnEl, warnings, "Worth checking");
+    $("copy-status").textContent = "";
+  }
+
+  function summaryText() {
+    var r = lastResult;
+    if (!r || !r.ok) return "";
+    var lines = [
+      "Gravel & stone estimate — Fieldnote",
+      "Area: " + trimNum(r.areaM2, 2) + " m², depth: " + trimNum(r.depthM, 4) + " m",
+      "Volume: " + trimNum(r.volumeYd3, 3) + " yd³ (" + trimNum(r.volumeFt3, 2) + " ft³, " + trimNum(r.volumeM3, 3) + " m³)",
+      "Density: " + trimNum(r.densityLbYd3, 1) + " lb/yd³ (" + trimNum(r.densityKgM3, 1) + " kg/m³)",
+      "Weight (neat): " + trimNum(r.weightTons, 3) + " tons / " + trimNum(r.weightLb, 1) + " lb / " + trimNum(r.weightKg, 1) + " kg",
+      "Weight with waste: " + trimNum(r.weightWithWasteTons, 3) + " tons / " + trimNum(r.weightWithWasteLb, 1) + " lb",
+      "Bag size: " + trimNum(r.bagSizeLb, 2) + " lb (" + trimNum(r.bagSizeKg, 3) + " kg)",
+      "Bags needed: " + r.bagsNeeded + " (" + trimNum(r.leftoverLb, 2) + " lb left over)",
+      "Estimate only — confirm quantities with your supplier."
+    ];
+    return lines.join("\n");
+  }
+
+  function copyResult() {
+    var text = summaryText();
+    if (!text) { $("copy-status").textContent = "Fix the inputs first, then copy the result."; return; }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var done = false;
+      try { done = document.execCommand("copy"); } catch (e) { done = false; }
+      document.body.removeChild(ta);
+      $("copy-status").textContent = done ? "Copied result to clipboard." : "Copy is not available in this browser — select the breakdown and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        $("copy-status").textContent = "Copied result to clipboard.";
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function setPresetPressed(attr, value) {
+    var buttons = document.querySelectorAll(".preset-btn[" + attr + "]");
+    Array.prototype.forEach.call(buttons, function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute(attr) === String(value) ? "true" : "false");
+    });
+  }
+
+  function reset() {
+    fields.area.value = "300";
+    fields.areaUnit.value = "sqft";
+    fields.depth.value = "3";
+    fields.depthUnit.value = "in";
+    fields.density.value = "2700";
+    fields.densityUnit.value = "lbyd3";
+    fields.bagSize.value = "50";
+    fields.bagUnit.value = "lb";
+    fields.wastePct.value = "10";
+    setPresetPressed("data-depth", 3);
+    setPresetPressed("data-bag", 50);
+    render();
+  }
+
+  Object.keys(fields).forEach(function (key) {
+    fields[key].addEventListener("input", render);
+    fields[key].addEventListener("change", render);
+  });
+  $("calc-btn").addEventListener("click", render);
+  $("reset-btn").addEventListener("click", reset);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  Array.prototype.forEach.call(document.querySelectorAll(".preset-btn[data-depth]"), function (btn) {
+    btn.addEventListener("click", function () {
+      fields.depthUnit.value = "in";
+      fields.depth.value = btn.getAttribute("data-depth");
+      setPresetPressed("data-depth", btn.getAttribute("data-depth"));
+      render();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".preset-btn[data-bag]"), function (btn) {
+    btn.addEventListener("click", function () {
+      fields.bagUnit.value = "lb";
+      fields.bagSize.value = btn.getAttribute("data-bag");
+      setPresetPressed("data-bag", btn.getAttribute("data-bag"));
+      render();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".use-density"), function (btn) {
+    btn.addEventListener("click", function () {
+      if (fields.densityUnit.value === "kgm3") {
+        fields.density.value = btn.getAttribute("data-kgm3");
+      } else {
+        fields.density.value = btn.getAttribute("data-lbyd3");
+      }
+      render();
+      $("results").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  reset();
+})();
+</script>
+</body>
+</html>

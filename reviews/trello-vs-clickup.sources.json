@@ -1,0 +1,426 @@
+{
+  "page": "store/site/reviews/trello-vs-clickup.html",
+  "primary_keyword": "trello vs clickup",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, plan limits, feature labels and product-structure statements were checked against Trello's and ClickUp's official pricing, feature, views and help pages listed in each claim on 2026-12-31 (America/Los_Angeles). Plans, prices, limits and features change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Trello's or ClickUp's official pricing, views, features or help pages are included. Each claim records the provider, the value used on the page, exact quoted wording from the source, the source URL and the checked date. Worked price comparisons are arithmetic using the published annual and monthly rates and are labeled as examples. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, star ratings, user surveys or testimonials. No user counts, revenue figures or review scores are claimed.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:trello:pricing}}",
+      "program": "Trello",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:trello:signup}}",
+      "program": "Trello",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:clickup:pricing}}",
+      "program": "ClickUp",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:clickup:signup}}",
+      "program": "ClickUp",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "sources_checked": [
+    {
+      "provider": "Trello",
+      "title": "Trello pricing",
+      "url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "Trello",
+      "title": "Trello views",
+      "url": "https://trello.com/views",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "Trello / Atlassian",
+      "title": "Atlassian Support — Create a board",
+      "url": "https://support.atlassian.com/trello/docs/creating-a-new-board/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "ClickUp",
+      "title": "ClickUp pricing",
+      "url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "ClickUp",
+      "title": "ClickUp views",
+      "url": "https://clickup.com/features/views",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "ClickUp",
+      "title": "ClickUp features",
+      "url": "https://clickup.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "ClickUp",
+      "title": "ClickUp Help — Intro to Spaces",
+      "url": "https://help.clickup.com/hc/en-us/articles/6309466958103-Intro-to-Spaces",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "ClickUp",
+      "title": "ClickUp Help — Workspace storage limits",
+      "url": "https://help.clickup.com/hc/en-us/articles/33463620625559-Workspace-storage-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "provider": "ClickUp",
+      "title": "ClickUp Help — Lists feature availability and limits",
+      "url": "https://help.clickup.com/hc/en-us/articles/33944609250071-Lists-feature-availability-and-limits",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "claims": [
+    {
+      "id": "tr-free-price",
+      "provider": "Trello",
+      "claim": "Trello Free plan price and collaborator limit",
+      "value": "$0, free for up to 10 collaborators per Workspace",
+      "quote": "Free | $0USD | Free for up to 10 collaborators per Workspace",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-free-boards",
+      "provider": "Trello",
+      "claim": "Trello Free boards limit",
+      "value": "Up to 10 boards per Workspace",
+      "quote": "Up to 10 boards per Workspace",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-free-cards",
+      "provider": "Trello",
+      "claim": "Trello Free cards",
+      "value": "Unlimited cards",
+      "quote": "Unlimited cards",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-free-storage",
+      "provider": "Trello",
+      "claim": "Trello Free storage",
+      "value": "Unlimited storage (10MB/file)",
+      "quote": "Unlimited storage (10MB/file)",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-free-automation",
+      "provider": "Trello",
+      "claim": "Trello Free automation quota",
+      "value": "250 Workspace command runs per month",
+      "quote": "250 Workspace command runs per month",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-free-powerups",
+      "provider": "Trello",
+      "claim": "Trello Free Power-Ups",
+      "value": "Unlimited Power-Ups per board",
+      "quote": "Unlimited Power-Ups per board | Unlimited power-ups | Integrate with more than 200+ apps and tools your team depends on like Slack, Google Drive, Salesforce, and more directly into your Trello boards. (Note: Some Power-Ups by our partners require an additional subscription fee.)",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-free-templates",
+      "provider": "Trello",
+      "claim": "Trello templates on Free and Workspace-level templates on Premium",
+      "value": "Trello templates included on Free; Workspace-level templates on Premium",
+      "quote": "Trello templates | Give your team a blueprint for success with tried-and-true templates from the Trello community. | True | True | True | True | Workspace-level templates | False | False | True | True",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-planner",
+      "provider": "Trello",
+      "claim": "Trello Planner access by plan",
+      "value": "Planner is included on Free in view-only mode; full Planner access is listed as a Standard feature",
+      "quote": "Planner (view-only) | View your scheduled cards on a calendar and synchronize events from your favorite tools. | True | True | True | True | Planner (full access) | Drag and drop cards on a calendar to block any available time. Sync with more events in your favorite tools. | False | True | True | True",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-standard-price",
+      "provider": "Trello",
+      "claim": "Trello Standard price",
+      "value": "Standard: $5 per user/month billed annually ($6 billed monthly)",
+      "quote": "Standard | $5USD | Per user/month if billed annually ($6 billed monthly)",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-standard-features",
+      "provider": "Trello",
+      "claim": "Trello Standard plan features",
+      "value": "Unlimited boards, Custom Fields, advanced checklists, card mirroring, 250MB per file storage, 1,000 Workspace command runs per month, single board guests, saved searches",
+      "quote": "Everything in Free, plus: AI | Unlimited boards | Advanced checklists | Card mirroring | Custom Fields | Unlimited storage (250MB/file) | 1,000 Workspace command runs per month | Single board guests | Saved searches",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-premium-price",
+      "provider": "Trello",
+      "claim": "Trello Premium price",
+      "value": "Premium: $10 per user/month billed annually ($12.50 billed monthly)",
+      "quote": "Premium | $10USD | Per user/month if billed annually ($12.50 billed monthly)",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-premium-views",
+      "provider": "Trello",
+      "claim": "Trello Premium views",
+      "value": "Views: Calendar, Timeline, Table, Dashboard, and Map, plus Workspace views: Table and Calendar",
+      "quote": "Views: Calendar, Timeline, Table, Dashboard, and Map | Workspace views: Table and Calendar",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-premium-automation",
+      "provider": "Trello",
+      "claim": "Trello Premium automation quota",
+      "value": "Unlimited Workspace command runs",
+      "quote": "Unlimited Workspace command runs",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-premium-templates",
+      "provider": "Trello",
+      "claim": "Trello Premium workspace-level templates",
+      "value": "Workspace-level templates",
+      "quote": "Workspace-level templates | False | False | True | True",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-premium-extras",
+      "provider": "Trello",
+      "claim": "Trello Premium admin and export features",
+      "value": "Collections, Observers and simple data export",
+      "quote": "Collections | Observers | Simple data export",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-enterprise-price",
+      "provider": "Trello",
+      "claim": "Trello Enterprise price",
+      "value": "$17.50 per user/month billed annually ($210.00 annual price per user)",
+      "quote": "Enterprise | $17.50USD | Per user/month - billed annually ($210.00 annual price per user)",
+      "source_url": "https://trello.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-views-list",
+      "provider": "Trello",
+      "claim": "Trello view types",
+      "value": "Board, Timeline, Table, Calendar, Dashboard, Map and Workspace views",
+      "quote": "See your projects from every angle with Board, Timeline, Table, Calendar, Dashboard, Map and Workspace views that will bring a fresh perspective to the task at hand.",
+      "source_url": "https://trello.com/views",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-views-boards",
+      "provider": "Trello",
+      "claim": "Trello view availability by plan",
+      "value": "Boards on all plans; additional views require Premium or Enterprise",
+      "quote": "Boards are available to all users. Additional views require a Premium or Enterprise account.",
+      "source_url": "https://trello.com/views",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-kanban",
+      "provider": "Trello",
+      "claim": "Trello board described as similar to a Kanban board",
+      "value": "similar to a Kanban board",
+      "quote": "Similar to a Kanban board, a Trello board is the easiest way to go from idea to action.",
+      "source_url": "https://trello.com/views",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "tr-board-structure",
+      "provider": "Trello",
+      "claim": "Trello board, list and card structure",
+      "value": "Board → lists → cards; cards move between lists and lists can be rearranged",
+      "quote": "A board lets you make lists to organize your to-dos, thoughts, or other concepts. A board can contain multiple lists. Each list can contain cards. | A list can contain cards. Cards can be moved between lists, and the lists themselves can be rearranged for better organization.",
+      "source_url": "https://support.atlassian.com/trello/docs/creating-a-new-board/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-free-price",
+      "provider": "ClickUp",
+      "claim": "ClickUp Free Forever price",
+      "value": "$0 Free Forever, no credit card required",
+      "quote": "Free Forever | $0 | No credit card required",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-free-features",
+      "provider": "ClickUp",
+      "claim": "ClickUp Free Forever key features",
+      "value": "Unlimited Tasks & Subtasks; Unlimited Free Members",
+      "quote": "60 MB Storage | Unlimited Tasks & Subtasks | Unlimited Free Members | Collaborative Docs | Kanban Boards | Calendar View | Sprint Management | Time Tracking (Trial) | SyncUps Video Calls | Two-Factor Authentication | 24/7 Support | 1 Form",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-free-storage",
+      "provider": "ClickUp",
+      "claim": "ClickUp Free Forever storage limit",
+      "value": "60MB workspace storage on Free Forever",
+      "quote": "Free Forever | 60MB | All paid plans | Unlimited",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/33463620625559-Workspace-storage-limits",
+      "checked_date": "2026-12-31",
+      "secondary_source_url": "https://clickup.com/pricing"
+    },
+    {
+      "id": "cu-free-spaces",
+      "provider": "ClickUp",
+      "claim": "ClickUp Free Forever Spaces limit",
+      "value": "5 Spaces on Free Forever",
+      "quote": "Workspaces on our Free Forever Plan have a limit of 5 Spaces. | This limit includes inaccessible Spaces.",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/6309466958103-Intro-to-Spaces",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-free-lists",
+      "provider": "ClickUp",
+      "claim": "ClickUp Free Forever List and Folder limits",
+      "value": "40 Lists per Space and 100 Folders and Subfolders per Space",
+      "quote": "Free Forever Plan: | 40 Lists per Space | 100 total Folders and Subfolders per Space",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/6309466958103-Intro-to-Spaces",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-free-views",
+      "provider": "ClickUp",
+      "claim": "ClickUp Free Forever views and trials",
+      "value": "List, Board, Calendar and Table included; Gantt, Timeline, Workload and Custom Fields marked Trial",
+      "quote": "List view | Included | Included | Included | Included | Included | Board view | Included | Included | Included | Included | Included | Calendar | Included | Included | Included | Included | Included | Table view | Included | Included | Included | Included | Included | Gantt Charts | Trial | Included | Included | Included | Included | Timeline view | Trial | Trial | Included | Included | Included | Workload view | Trial | Trial | Included | Custom capacity & additional groups | Custom capacity & additional groups | Custom Fields | Trial | Included | Included | Included | Included",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-free-trials",
+      "provider": "ClickUp",
+      "claim": "ClickUp Free Forever feature limits",
+      "value": "Whiteboards at 3 max, Activity view at 1 day, Doc Wikis at 1 max, and Time Tracking as Trial",
+      "quote": "Whiteboards | 3 max | 10 max | Included | Included | Included | Activity view | 1 day | 7 days | Included | Included | Included | Doc Wikis | 1 max | 1 max | 1 max | Included | Included | Time Tracking | Trial | Included | Included | Included | Included | Dashboards | Trial | Trial | Included | Included | Included | Goals | Trial | Included | Included | Included | Included",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-free-templates",
+      "provider": "ClickUp",
+      "claim": "ClickUp templates on all plans",
+      "value": "Templates included on all plans including Free Forever",
+      "quote": "Templates | Included | Included | Included | Included | Included",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-core-price",
+      "provider": "ClickUp",
+      "claim": "ClickUp Core price",
+      "value": "Core: $9 per user/month billed yearly (regular price $12)",
+      "quote": "Core | $9 | Regular price $12 | user / mo · billed yearly",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-core-features",
+      "provider": "ClickUp",
+      "claim": "ClickUp Core plan features",
+      "value": "1K Automations / mo",
+      "quote": "Everything in Free Forever, plus: Custom Fields & Task Types | Unlimited Storage and Spaces | Unlimited Forms | Unlimited Gantt Charts | Unlimited ClickUp Chat | 1K Automations / mo $20 value | Goals | Google Drive, Dropbox & Box | Live Chat Support",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-business-price",
+      "provider": "ClickUp",
+      "claim": "ClickUp Business price",
+      "value": "Business: $17 per user/month billed yearly (regular price $25)",
+      "quote": "Business | $17 | Regular price $25 | user / mo · billed yearly",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-business-features",
+      "provider": "ClickUp",
+      "claim": "ClickUp Business plan features",
+      "value": "10K Automations / mo",
+      "quote": "Everything in Core, plus: Advanced Dashboards | Webhooks & Automation Integrations | 10K Automations / mo $100 value | Resource Management | Google SSO + SMS 2FA | Private Views | Private Docs | Timesheets | Time in Status Reports",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-enterprise-max",
+      "provider": "ClickUp",
+      "claim": "ClickUp Enterprise and MAX pricing",
+      "value": "Enterprise: custom pricing; MAX: $100 per user/month billed yearly (regular price $120)",
+      "quote": "Enterprise | Custom | Talk to our team | MAX | $100 | Regular price $120 | user / mo · billed yearly",
+      "source_url": "https://clickup.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-list-first",
+      "provider": "ClickUp",
+      "claim": "ClickUp default List View and optional views",
+      "value": "List-first hierarchy: Workspace → Space → Folder → List → task, with List View as the only required default view",
+      "quote": "By default, List View is the only required view for Spaces, Folders, Subfolders, and Lists. You can choose to add other required views for each of your Spaces. | When creating a Space, you'll be asked if you want to enable other types of views by default. For example: Board, Team, Calendar, or Gantt.",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/6309466958103-Intro-to-Spaces",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-list-limit",
+      "provider": "ClickUp",
+      "claim": "ClickUp List task limits",
+      "value": "each List can have up to 100,000 tasks",
+      "quote": "Each List can have up to 100,000 tasks. | Up to 5,000 tasks can load at a time in one view.",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/33944609250071-Lists-feature-availability-and-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-views-page",
+      "provider": "ClickUp",
+      "claim": "ClickUp views overview",
+      "value": "swap between List View, Board View, Calendar View, and a dozen more",
+      "quote": "Swap between List View, Board View, Calendar View, and a dozen more—with just a click.",
+      "source_url": "https://clickup.com/features/views",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cu-features-page",
+      "provider": "ClickUp",
+      "claim": "ClickUp plan summaries on features page",
+      "value": "Free Forever covers tasks, Docs, core views and capped file storage; Core adds unlimited storage and Spaces, Custom Fields, guests with permissions and pooled AI credits; Business adds Google SSO, SMS two-factor, advanced dashboards, private views and webhooks",
+      "quote": "Free Forever plan | Use ClickUp for free with tasks, Docs, core views and capped file storage. | Core plan | Get unlimited storage and Spaces, Custom Fields, guests with permissions and pooled AI credits for small teams. | Business plan | Add Google SSO, SMS two-factor, advanced dashboards, private views and webhooks for growing businesses.",
+      "source_url": "https://clickup.com/features",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon FBA Fee &amp; Profit Estimator — Free Seller Tool | Fieldnote</title>
+<meta name="description" content="Free Amazon FBA fee estimator: enter sale price, product cost, weight and size tier, referral category, fulfillment fee and storage months to see referral, fulfillment, storage and inbound costs, net profit per unit, ROI, margin and break-even units. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/amazon-fba-fee-estimator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Amazon FBA Fee &amp; Profit Estimator — Free Seller Tool | Fieldnote">
+<meta property="og:description" content="Free Amazon FBA fee estimator: enter sale price, product cost, weight and size tier, referral category, fulfillment fee and storage months to see referral, fulfillment, storage and inbound costs, net profit per unit, ROI, margin and break-even units. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/amazon-fba-fee-estimator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amazon FBA Fee &amp; Profit Estimator — Free Seller Tool | Fieldnote">
+<meta name="twitter:description" content="Free Amazon FBA fee estimator: enter sale price, product cost, weight and size tier, referral category, fulfillment fee and storage months to see referral, fulfillment, storage and inbound costs, net profit per unit, ROI, margin and break-even units. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:900px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary .s strong{color:#fff}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.note ul{margin:4px 0 0 18px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.fees{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+table.fees th,table.fees td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+table.fees th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.fees td.num,table.fees th.num{text-align:right}
+table.fees input{width:110px;padding:6px 8px;font-size:14px;border-radius:8px}
+table.fees input.tier-fee{width:90px}
+table.fees td.tier-name{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  .panel{padding:16px 14px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Amazon FBA Fee Estimator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Amazon FBA unit economics · No sign-up</div>
+      <h1>Amazon FBA Fee Estimator</h1>
+      <p class="lede">Enter your sale price, product cost, weight and size tier, referral category, fulfillment fee and storage months to see a full fee breakdown, net profit per unit, ROI, margin and break-even units — before you order inventory or set a price.</p>
+      <p class="hero-note">Every fee and rate below is an editable sample assumption, not an official Amazon fee quote. Replace the defaults with the current rates from your Amazon seller fee schedule, then model prices, sizes and storage plans as often as you like. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your product</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="price">Sale price ($)</label>
+              <input id="price" type="number" inputmode="decimal" step="0.01" min="0.01" value="39.99" placeholder="39.99">
+              <span class="hint">Your listed price per unit, before any promotions.</span>
+            </div>
+            <div class="field">
+              <label for="cost">Product cost ($)</label>
+              <input id="cost" type="number" inputmode="decimal" step="0.01" min="0" value="12.50" placeholder="12.50">
+              <span class="hint">Landed cost per unit: manufacturing, freight, duties and packaging.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="weight">Weight (lb)</label>
+              <input id="weight" type="number" inputmode="decimal" step="0.01" min="0.01" value="2" placeholder="2">
+              <span class="hint">Shipping weight per unit. Used to check the size tier limit and suggest a tier.</span>
+            </div>
+            <div class="field">
+              <label for="tier">Size tier</label>
+              <select id="tier">
+                <option value="small-standard">Small standard</option>
+                <option value="large-standard" selected>Large standard</option>
+                <option value="small-oversize">Small oversize</option>
+                <option value="large-oversize">Large oversize</option>
+                <option value="special-oversize">Special oversize</option>
+              </select>
+              <span class="hint" id="tier-hint">Large standard: up to 20 lb in the sample table.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="category">Referral category</label>
+              <select id="category">
+                <option value="general" selected>Most categories (general)</option>
+                <option value="electronics">Consumer electronics</option>
+                <option value="apparel">Clothing &amp; accessories</option>
+                <option value="home">Home &amp; kitchen</option>
+                <option value="beauty">Beauty &amp; personal care</option>
+                <option value="books">Books</option>
+                <option value="toys">Toys &amp; games</option>
+                <option value="custom">Custom / other</option>
+              </select>
+              <span class="hint">Sets the referral percentage; you can override it below.</span>
+            </div>
+            <div class="field">
+              <label for="referral-pct">Referral percentage (%)</label>
+              <input id="referral-pct" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="15" placeholder="15">
+              <span class="hint">Amazon's commission on the sale price. 0 to 100.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="fulfillment">Fulfillment fee ($)</label>
+              <input id="fulfillment" type="number" inputmode="decimal" step="0.01" min="0" value="4.15" placeholder="4.15">
+              <span class="hint">Per-unit pick, pack and ship fee. Filled from the size tier; edit if your rate differs.</span>
+            </div>
+            <div class="field">
+              <label for="storage-months">Storage months</label>
+              <input id="storage-months" type="number" inputmode="decimal" step="0.5" min="0" value="2" placeholder="2">
+              <span class="hint">Average months each unit sits in a fulfillment center before it sells.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="standard" aria-pressed="true">Standard 2 lb</button>
+              <button type="button" class="preset-btn" data-preset="oversize">Oversize 25 lb</button>
+              <button type="button" class="preset-btn" data-preset="electronics">Electronics 8%</button>
+              <button type="button" class="preset-btn" data-preset="thin">Thin margin</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate profit</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The unit economics</h2>
+          <p class="panel-sub" id="results-sub">Fee breakdown, net profit, ROI, margin and break-even for one unit.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Net profit per unit</div>
+              <div class="v" id="out-net">—</div>
+              <div class="s" id="out-net-sub">Sale price minus product cost and all fees</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total fees per unit</div>
+              <div class="v" id="out-fees">—</div>
+              <div class="s" id="out-fees-sub">Referral + fulfillment + storage + inbound</div>
+            </div>
+            <div class="stat">
+              <div class="k">ROI</div>
+              <div class="v" id="out-roi">—</div>
+              <div class="s" id="out-roi-sub">Net profit ÷ total cost per unit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit margin</div>
+              <div class="v" id="out-margin">—</div>
+              <div class="s">Net profit ÷ sale price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even sale price</div>
+              <div class="v" id="out-breakeven">—</div>
+              <div class="s" id="out-breakeven-sub">Lowest price with $0 profit per unit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even units</div>
+              <div class="v" id="out-beunits">—</div>
+              <div class="s" id="out-beunits-sub">Units needed to cover fixed costs</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Amazon FBA fee and unit economics breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Sale price</td><td class="num" id="bd-price">—</td></tr>
+                <tr><td>Referral fee <span id="bd-referral-label"></span></td><td class="num" id="bd-referral">—</td></tr>
+                <tr><td>Fulfillment fee <span id="bd-tier-label"></span></td><td class="num" id="bd-fulfillment">—</td></tr>
+                <tr><td>Storage cost <span id="bd-storage-label"></span></td><td class="num" id="bd-storage">—</td></tr>
+                <tr><td>Inbound cost per unit</td><td class="num" id="bd-inbound">—</td></tr>
+                <tr class="sub"><td>Total fees per unit</td><td class="num" id="bd-total-fees">—</td></tr>
+                <tr><td>Product cost per unit</td><td class="num" id="bd-cost">—</td></tr>
+                <tr class="total"><td>Net profit per unit</td><td class="num" id="bd-net">—</td></tr>
+                <tr><td>Effective fee rate (fees ÷ sale price)</td><td class="num" id="bd-eff-rate">—</td></tr>
+                <tr><td>ROI on total cost per unit</td><td class="num" id="bd-roi">—</td></tr>
+                <tr><td>Break-even sale price</td><td class="num" id="bd-breakeven">—</td></tr>
+                <tr><td>Fixed costs to recover</td><td class="num" id="bd-fixed">—</td></tr>
+                <tr><td>Break-even units (rounded up)</td><td class="num" id="bd-beunits">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates based on the fees and assumptions you enter. Amazon FBA fees, referral rates, storage rates and inbound rules are set by Amazon and change over time — confirm the current fee schedule in Seller Central before pricing or ordering inventory.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="fee-table-heading">
+      <div class="sec-head"><h2 id="fee-table-heading">Editable fee table &amp; assumptions</h2><span>Sample starting values — edit to match your seller fee schedule</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Size tiers and fulfillment fees</h3>
+          <p>Change a fee or weight limit and the calculator uses your numbers. Selecting a tier in the form fills the fulfillment fee from this table; the fee field stays editable for one-off quotes.</p>
+          <div class="table-scroll">
+            <table class="fees" id="tier-table">
+              <caption class="visually-hidden">Editable size tier weight limits and fulfillment fees</caption>
+              <thead>
+                <tr><th scope="col">Size tier</th><th scope="col" class="num">Max weight (lb)</th><th scope="col" class="num">Fulfillment fee ($)</th></tr>
+              </thead>
+              <tbody>
+                <tr data-tier="small-standard"><td class="tier-name">Small standard</td><td class="num"><input type="number" class="tier-max" data-tier="small-standard" step="0.01" min="0" value="0.75" aria-label="Small standard max weight in pounds"></td><td class="num"><input type="number" class="tier-fee" data-tier="small-standard" step="0.01" min="0" value="3.06" aria-label="Small standard fulfillment fee in dollars"></td></tr>
+                <tr data-tier="large-standard"><td class="tier-name">Large standard</td><td class="num"><input type="number" class="tier-max" data-tier="large-standard" step="0.01" min="0" value="20" aria-label="Large standard max weight in pounds"></td><td class="num"><input type="number" class="tier-fee" data-tier="large-standard" step="0.01" min="0" value="4.15" aria-label="Large standard fulfillment fee in dollars"></td></tr>
+                <tr data-tier="small-oversize"><td class="tier-name">Small oversize</td><td class="num"><input type="number" class="tier-max" data-tier="small-oversize" step="0.01" min="0" value="70" aria-label="Small oversize max weight in pounds"></td><td class="num"><input type="number" class="tier-fee" data-tier="small-oversize" step="0.01" min="0" value="9.61" aria-label="Small oversize fulfillment fee in dollars"></td></tr>
+                <tr data-tier="large-oversize"><td class="tier-name">Large oversize</td><td class="num"><input type="number" class="tier-max" data-tier="large-oversize" step="0.01" min="0" value="150" aria-label="Large oversize max weight in pounds"></td><td class="num"><input type="number" class="tier-fee" data-tier="large-oversize" step="0.01" min="0" value="26.33" aria-label="Large oversize fulfillment fee in dollars"></td></tr>
+                <tr data-tier="special-oversize"><td class="tier-name">Special oversize</td><td class="num"><input type="number" class="tier-max" data-tier="special-oversize" step="0.01" min="0" value="150" aria-label="Special oversize max weight in pounds"></td><td class="num"><input type="number" class="tier-fee" data-tier="special-oversize" step="0.01" min="0" value="40.00" aria-label="Special oversize fulfillment fee in dollars"></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Referral categories and percentages</h3>
+          <p>These percentages are sample assumptions for modeling. Edit any rate and selecting that category in the form will fill your referral percentage.</p>
+          <div class="table-scroll">
+            <table class="fees" id="category-table">
+              <caption class="visually-hidden">Editable referral categories and percentages</caption>
+              <thead>
+                <tr><th scope="col">Referral category</th><th scope="col" class="num">Referral %</th></tr>
+              </thead>
+              <tbody>
+                <tr data-category="general"><td>Most categories (general)</td><td class="num"><input type="number" class="cat-pct" data-category="general" step="0.1" min="0" max="100" value="15" aria-label="General referral percentage"></td></tr>
+                <tr data-category="electronics"><td>Consumer electronics</td><td class="num"><input type="number" class="cat-pct" data-category="electronics" step="0.1" min="0" max="100" value="8" aria-label="Consumer electronics referral percentage"></td></tr>
+                <tr data-category="apparel"><td>Clothing &amp; accessories</td><td class="num"><input type="number" class="cat-pct" data-category="apparel" step="0.1" min="0" max="100" value="17" aria-label="Clothing and accessories referral percentage"></td></tr>
+                <tr data-category="home"><td>Home &amp; kitchen</td><td class="num"><input type="number" class="cat-pct" data-category="home" step="0.1" min="0" max="100" value="15" aria-label="Home and kitchen referral percentage"></td></tr>
+                <tr data-category="beauty"><td>Beauty &amp; personal care</td><td class="num"><input type="number" class="cat-pct" data-category="beauty" step="0.1" min="0" max="100" value="15" aria-label="Beauty and personal care referral percentage"></td></tr>
+                <tr data-category="books"><td>Books</td><td class="num"><input type="number" class="cat-pct" data-category="books" step="0.1" min="0" max="100" value="15" aria-label="Books referral percentage"></td></tr>
+                <tr data-category="toys"><td>Toys &amp; games</td><td class="num"><input type="number" class="cat-pct" data-category="toys" step="0.1" min="0" max="100" value="15" aria-label="Toys and games referral percentage"></td></tr>
+                <tr data-category="custom"><td>Custom / other</td><td class="num"><input type="number" class="cat-pct" data-category="custom" step="0.1" min="0" max="100" value="15" aria-label="Custom referral percentage"></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Per-unit and fixed assumptions</h3>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="storage-rate">Storage per unit / month ($)</label>
+              <input id="storage-rate" type="number" inputmode="decimal" step="0.01" min="0" value="0.55" placeholder="0.55">
+              <span class="hint">Average monthly storage cost for one unit.</span>
+            </div>
+            <div class="field">
+              <label for="inbound-cost">Inbound cost per unit ($)</label>
+              <input id="inbound-cost" type="number" inputmode="decimal" step="0.01" min="0" value="0.45" placeholder="0.45">
+              <span class="hint">Prep, labeling and freight to the fulfillment center, per unit.</span>
+            </div>
+            <div class="field">
+              <label for="fixed-costs">Fixed costs to recover ($)</label>
+              <input id="fixed-costs" type="number" inputmode="decimal" step="1" min="0" value="0" placeholder="0">
+              <span class="hint">Launch, sampling or tooling costs used for break-even units. Enter 0 to ignore.</span>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="reset-fees-btn">Reset fee table</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>How break-even units work</h3>
+          <p><strong>Break-even units = fixed costs ÷ net profit per unit</strong>, rounded up to the next whole unit. If net profit per unit is zero or negative, no number of units covers fixed costs, so the result shows “Not reachable”.</p>
+          <p>Break-even units are only as honest as your inputs. Include the fixed costs you actually need to recover — product photography, samples, tooling, software subscriptions or launch advertising — and keep per-unit costs in the per-unit fields so they are not counted twice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the Amazon FBA fee estimator works</h2><span>Simple, transparent arithmetic</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The four fee components</h3>
+          <p><strong>Referral fee = sale price × referral percentage ÷ 100.</strong> <strong>Fulfillment fee</strong> comes from the size tier table (or your override). <strong>Storage cost = storage months × storage rate per unit per month.</strong> <strong>Inbound cost</strong> is your per-unit prep and freight estimate. Adding them gives <strong>total fees per unit</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Net profit, margin and ROI</h3>
+          <p><strong>Total cost per unit = product cost + total fees.</strong> <strong>Net profit per unit = sale price − total cost.</strong> <strong>Profit margin = net profit ÷ sale price.</strong> <strong>ROI = net profit ÷ total cost</strong>, shown as “n/a” when total cost is $0 instead of dividing by zero.</p>
+        </div>
+        <div class="card">
+          <h3>Break-even price and units</h3>
+          <p>At a sale price P, profit is P − product cost − fulfillment − storage − inbound − P × referral rate. Setting profit to zero gives <strong>break-even price = (product cost + fulfillment + storage + inbound) ÷ (1 − referral rate)</strong>. At a 100% referral rate there is no break-even price. <strong>Break-even units = fixed costs ÷ net profit per unit</strong>, rounded up.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>All fee tables are editable sample values, not current Amazon quotes. Replace them with the rates that apply to your account, marketplace and product.</li>
+            <li>The model excludes advertising, coupons and promotions, returns and refunds, chargebacks, payment processing, taxes, duties beyond your landed cost, and long-term storage surcharges.</li>
+            <li>Weight is compared with the selected tier's sample limit; if it exceeds the limit the calculator warns you and suggests a larger tier.</li>
+            <li>Storage is modeled as a flat per-unit monthly rate so the arithmetic stays transparent; use your own average if your product size differs.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two cases you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: 2 lb standard product</h3>
+          <p>Sale price $39.99, product cost $12.50, weight 2 lb on the Large standard tier, 15% referral, $4.15 fulfillment, 2 storage months at $0.55 per month, $0.45 inbound, $0 fixed costs.</p>
+          <ul>
+            <li>Referral fee: 15% × $39.99 = <strong>$6.00</strong> ($5.9985 exactly)</li>
+            <li>Storage cost: 2 × $0.55 = <strong>$1.10</strong></li>
+            <li>Total fees: $5.9985 + $4.15 + $1.10 + $0.45 = <strong>$11.70</strong></li>
+            <li>Total cost: $12.50 + $11.6985 = <strong>$24.20</strong></li>
+            <li>Net profit: $39.99 − $24.1985 = <strong>$15.79</strong> per unit</li>
+            <li>Margin: $15.7915 ÷ $39.99 = <strong>39.5%</strong>; ROI: $15.7915 ÷ $24.1985 = <strong>65.3%</strong></li>
+            <li>Break-even price: ($12.50 + $4.15 + $1.10 + $0.45) ÷ 0.85 = <strong>$21.41</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: $25 product with $500 fixed costs</h3>
+          <p>Sale price $25.00, product cost $8.00, weight 1.5 lb on the Large standard tier, 15% referral, $4.15 fulfillment, 1 storage month at $0.55, $0.45 inbound, $500 fixed launch costs.</p>
+          <ul>
+            <li>Referral fee: 15% × $25.00 = <strong>$3.75</strong></li>
+            <li>Total fees: $3.75 + $4.15 + $0.55 + $0.45 = <strong>$8.90</strong></li>
+            <li>Total cost: $8.00 + $8.90 = <strong>$16.90</strong></li>
+            <li>Net profit: $25.00 − $16.90 = <strong>$8.10</strong> per unit</li>
+            <li>Margin: 8.10 ÷ 25 = <strong>32.4%</strong>; ROI: 8.10 ÷ 16.90 = <strong>47.9%</strong></li>
+            <li>Break-even units: $500 ÷ $8.10 = 61.73, rounded up to <strong>62 units</strong></li>
+            <li>Break-even price: ($8.00 + $4.15 + $0.55 + $0.45) ÷ 0.85 = <strong>$15.47</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your seller numbers organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, fees, product costs and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step if you sell on Amazon, Etsy or Shopify and want one place for every order and fee.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and inventory workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+var FBA_TIER_ORDER = ["small-standard", "large-standard", "small-oversize", "large-oversize", "special-oversize"];
+var FBA_TIER_LABELS = {
+  "small-standard": "Small standard",
+  "large-standard": "Large standard",
+  "small-oversize": "Small oversize",
+  "large-oversize": "Large oversize",
+  "special-oversize": "Special oversize"
+};
+var FBA_TIER_LIMITS = {
+  "small-standard": 0.75,
+  "large-standard": 20,
+  "small-oversize": 70,
+  "large-oversize": 150,
+  "special-oversize": 150
+};
+var FBA_CATEGORY_ORDER = ["general", "electronics", "apparel", "home", "beauty", "books", "toys", "custom"];
+var FBA_CATEGORY_LABELS = {
+  "general": "Most categories (general)",
+  "electronics": "Consumer electronics",
+  "apparel": "Clothing & accessories",
+  "home": "Home & kitchen",
+  "beauty": "Beauty & personal care",
+  "books": "Books",
+  "toys": "Toys & games",
+  "custom": "Custom / other"
+};
+
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function parseNumber(value, label, required) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      if (required) {
+        errors.push(label + " is required.");
+        return null;
+      }
+      return 0;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var price = parseNumber(src.salePrice, "Sale price", true);
+  var cost = parseNumber(src.productCost, "Product cost", true);
+  var weight = parseNumber(src.weightLb, "Weight", true);
+  var referralPct = parseNumber(src.referralPercent, "Referral percentage", true);
+  var fulfillment = parseNumber(src.fulfillmentFee, "Fulfillment fee", true);
+  var storageMonths = parseNumber(src.storageMonths, "Storage months", true);
+  var storageRate = parseNumber(src.storageRate, "Storage rate", false);
+  var inbound = parseNumber(src.inboundCost, "Inbound cost", false);
+  var fixedCosts = parseNumber(src.fixedCosts, "Fixed costs", false);
+
+  var tier = src.sizeTier === null || src.sizeTier === undefined ? "" : String(src.sizeTier).trim();
+  if (tier === "") errors.push("Size tier is required.");
+  else if (FBA_TIER_ORDER.indexOf(tier) === -1) errors.push("Choose a valid size tier.");
+  var category = src.referralCategory === null || src.referralCategory === undefined ? "" : String(src.referralCategory).trim();
+  if (category === "") errors.push("Referral category is required.");
+  else if (FBA_CATEGORY_ORDER.indexOf(category) === -1) errors.push("Choose a valid referral category.");
+
+  if (price !== null) {
+    if (price <= 0) errors.push("Sale price must be greater than 0.");
+    else if (price > 10000000) errors.push("Sale price must be $10,000,000 or less.");
+  }
+  if (cost !== null) {
+    if (cost < 0) errors.push("Product cost cannot be negative.");
+    else if (cost > 10000000) errors.push("Product cost must be $10,000,000 or less.");
+  }
+  if (weight !== null) {
+    if (weight <= 0) errors.push("Weight must be greater than 0.");
+    else if (weight > 100000) errors.push("Weight must be 100,000 lb or less.");
+  }
+  if (referralPct !== null) {
+    if (referralPct < 0 || referralPct > 100) errors.push("Referral percentage must be between 0 and 100.");
+  }
+  if (fulfillment !== null) {
+    if (fulfillment < 0) errors.push("Fulfillment fee cannot be negative.");
+    else if (fulfillment > 10000000) errors.push("Fulfillment fee must be $10,000,000 or less.");
+  }
+  if (storageMonths !== null) {
+    if (storageMonths < 0) errors.push("Storage months cannot be negative.");
+    else if (storageMonths > 1200) errors.push("Storage months must be 1,200 or less.");
+  }
+  if (storageRate !== null) {
+    if (storageRate < 0) errors.push("Storage rate cannot be negative.");
+    else if (storageRate > 1000000) errors.push("Storage rate must be $1,000,000 or less.");
+  }
+  if (inbound !== null) {
+    if (inbound < 0) errors.push("Inbound cost cannot be negative.");
+    else if (inbound > 10000000) errors.push("Inbound cost must be $10,000,000 or less.");
+  }
+  if (fixedCosts !== null) {
+    if (fixedCosts < 0) errors.push("Fixed costs cannot be negative.");
+    else if (fixedCosts > 1000000000) errors.push("Fixed costs must be $1,000,000,000 or less.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var limits = src.tierLimits && typeof src.tierLimits === "object" ? src.tierLimits : FBA_TIER_LIMITS;
+  var selectedLimitRaw = src.tierMaxWeight;
+  var selectedLimit = selectedLimitRaw === null || selectedLimitRaw === undefined || String(selectedLimitRaw).trim() === ""
+    ? limits[tier]
+    : Number(selectedLimitRaw);
+  if (!isFinite(selectedLimit) || selectedLimit <= 0) selectedLimit = FBA_TIER_LIMITS[tier];
+
+  var suggestedTier = FBA_TIER_ORDER[FBA_TIER_ORDER.length - 1];
+  for (var i = 0; i < FBA_TIER_ORDER.length; i++) {
+    var id = FBA_TIER_ORDER[i];
+    var limRaw = limits[id];
+    var lim = limRaw === undefined || limRaw === null || limRaw === "" ? FBA_TIER_LIMITS[id] : Number(limRaw);
+    if (!isFinite(lim) || lim <= 0) lim = FBA_TIER_LIMITS[id];
+    if (weight <= lim) {
+      suggestedTier = id;
+      break;
+    }
+  }
+  var weightWithinTier = weight <= selectedLimit;
+
+  var referralRate = referralPct / 100;
+  var referralFee = price * referralRate;
+  var storageCost = storageMonths * storageRate;
+  var totalFees = referralFee + fulfillment + storageCost + inbound;
+  var totalCost = cost + totalFees;
+  var netProfit = price - totalCost;
+  var margin = netProfit / price;
+  var roi = totalCost > 0 ? netProfit / totalCost : null;
+  var effectiveFeeRate = totalFees / price;
+  var breakEvenPrice = referralRate < 1 ? (cost + fulfillment + storageCost + inbound) / (1 - referralRate) : null;
+  var breakEvenUnits;
+  if (fixedCosts <= 0) breakEvenUnits = 0;
+  else if (netProfit > 0) breakEvenUnits = Math.ceil(fixedCosts / netProfit);
+  else breakEvenUnits = null;
+
+  if (!weightWithinTier) {
+    warnings.push("Weight (" + weight + " lb) exceeds the " + FBA_TIER_LABELS[tier] + " tier limit of " + selectedLimit + " lb in your fee table. Suggested tier: " + FBA_TIER_LABELS[suggestedTier] + ".");
+  }
+  if (referralPct >= 100) {
+    warnings.push("A 100% referral rate leaves no sale price that can break even.");
+  }
+  if (netProfit < 0) {
+    warnings.push("This product loses money at the current price. At these settings the break-even sale price is " + (breakEvenPrice === null ? "not reachable" : "$" + breakEvenPrice.toFixed(2)) + ".");
+  } else if (netProfit === 0) {
+    warnings.push("This price breaks even exactly: net profit per unit is $0.00.");
+  }
+
+  var guidance = "At a $" + price.toFixed(2) + " sale price, total fees are $" + totalFees.toFixed(2) + " (" + (effectiveFeeRate * 100).toFixed(1) + "% of the sale price). After $" + cost.toFixed(2) + " product cost, net profit is $" + netProfit.toFixed(2) + " per unit — a " + (margin * 100).toFixed(1) + "% margin" + (roi === null ? " (ROI not applicable at $0 total cost)" : " and " + (roi * 100).toFixed(1) + "% ROI") + ".";
+  if (breakEvenPrice !== null) {
+    guidance += " You reach $0 profit per unit at a sale price of $" + breakEvenPrice.toFixed(2) + ".";
+  } else {
+    guidance += " There is no break-even sale price at a 100% referral rate.";
+  }
+  if (fixedCosts > 0) {
+    if (breakEvenUnits === null) guidance += " Fixed costs of $" + fixedCosts.toFixed(2) + " cannot be recovered at this profit per unit.";
+    else guidance += " Covering $" + fixedCosts.toFixed(2) + " in fixed costs takes " + breakEvenUnits + " unit" + (breakEvenUnits === 1 ? "" : "s") + " at this profit per unit.";
+  } else {
+    guidance += " No fixed costs entered, so break-even units is 0.";
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      salePrice: price,
+      productCost: cost,
+      weightLb: weight,
+      sizeTier: tier,
+      sizeTierLabel: FBA_TIER_LABELS[tier],
+      tierMaxWeight: selectedLimit,
+      weightWithinTier: weightWithinTier,
+      suggestedTier: suggestedTier,
+      suggestedTierLabel: FBA_TIER_LABELS[suggestedTier],
+      referralCategory: category,
+      referralCategoryLabel: FBA_CATEGORY_LABELS[category],
+      referralPercent: referralPct,
+      referralFee: referralFee,
+      fulfillmentFee: fulfillment,
+      storageMonths: storageMonths,
+      storageRate: storageRate,
+      storageCost: storageCost,
+      inboundCost: inbound,
+      totalFees: totalFees,
+      totalCost: totalCost,
+      netProfit: netProfit,
+      margin: margin,
+      roi: roi,
+      effectiveFeeRate: effectiveFeeRate,
+      breakEvenPrice: breakEvenPrice,
+      fixedCosts: fixedCosts,
+      breakEvenUnits: breakEvenUnits,
+      guidance: guidance
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+<script>
+(function () {
+  "use strict";
+  function $(id) { return document.getElementById(id); }
+  var priceEl = $("price");
+  var costEl = $("cost");
+  var weightEl = $("weight");
+  var tierEl = $("tier");
+  var categoryEl = $("category");
+  var pctEl = $("referral-pct");
+  var fulfillmentEl = $("fulfillment");
+  var monthsEl = $("storage-months");
+  var storageRateEl = $("storage-rate");
+  var inboundEl = $("inbound-cost");
+  var fixedEl = $("fixed-costs");
+  var tierHintEl = $("tier-hint");
+
+  var DEFAULT_TIER_FEES = { "small-standard": 3.06, "large-standard": 4.15, "small-oversize": 9.61, "large-oversize": 26.33, "special-oversize": 40.00 };
+  var DEFAULT_TIER_MAX = { "small-standard": 0.75, "large-standard": 20, "small-oversize": 70, "large-oversize": 150, "special-oversize": 150 };
+  var DEFAULT_CAT_PCT = { "general": 15, "electronics": 8, "apparel": 17, "home": 15, "beauty": 15, "books": 15, "toys": 15, "custom": 15 };
+  var DEFAULT_ASSUMPTIONS = { storageRate: 0.55, inbound: 0.45, fixed: 0 };
+  var DEFAULT_INPUTS = { price: 39.99, cost: 12.50, weight: 2, tier: "large-standard", category: "general", pct: 15, fulfillment: 4.15, months: 2 };
+
+  var PRESETS = {
+    standard: { price: 39.99, cost: 12.50, weight: 2, tier: "large-standard", category: "general", pct: 15, fulfillment: 4.15, months: 2, fixed: 0 },
+    oversize: { price: 79.99, cost: 28, weight: 25, tier: "small-oversize", category: "home", pct: 15, fulfillment: 9.61, months: 3, fixed: 250 },
+    electronics: { price: 59.99, cost: 30, weight: 1, tier: "large-standard", category: "electronics", pct: 8, fulfillment: 4.15, months: 1, fixed: 0 },
+    thin: { price: 14.99, cost: 9.50, weight: 0.5, tier: "small-standard", category: "general", pct: 15, fulfillment: 3.06, months: 2, fixed: 100 }
+  };
+
+  function fmtUsd(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var neg = n < 0;
+    var abs = Math.abs(n);
+    var fixed = abs.toFixed(2);
+    var parts = fixed.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "−$" : "$") + parts.join(".");
+  }
+  function fmtPct(frac) {
+    if (frac === null || frac === undefined || !isFinite(frac)) return "n/a";
+    return (frac * 100).toFixed(1) + "%";
+  }
+  function fmtPlain(n, digits) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    return Number(n).toLocaleString("en-US", { maximumFractionDigits: digits === undefined ? 2 : digits });
+  }
+
+  function readFeeTables() {
+    var tierFees = {};
+    var tierMax = {};
+    document.querySelectorAll(".tier-fee").forEach(function (el) {
+      tierFees[el.getAttribute("data-tier")] = el.value;
+    });
+    document.querySelectorAll(".tier-max").forEach(function (el) {
+      tierMax[el.getAttribute("data-tier")] = el.value;
+    });
+    var catPct = {};
+    document.querySelectorAll(".cat-pct").forEach(function (el) {
+      catPct[el.getAttribute("data-category")] = el.value;
+    });
+    return { tierFees: tierFees, tierMax: tierMax, catPct: catPct };
+  }
+
+  function currentInputs() {
+    var tables = readFeeTables();
+    var tier = tierEl.value;
+    var limits = {};
+    Object.keys(DEFAULT_TIER_MAX).forEach(function (id) {
+      var raw = tables.tierMax[id];
+      var n = Number(raw);
+      limits[id] = raw !== "" && isFinite(n) && n > 0 ? n : DEFAULT_TIER_MAX[id];
+    });
+    return {
+      salePrice: priceEl.value,
+      productCost: costEl.value,
+      weightLb: weightEl.value,
+      sizeTier: tier,
+      tierMaxWeight: limits[tier],
+      tierLimits: limits,
+      referralCategory: categoryEl.value,
+      referralPercent: pctEl.value,
+      fulfillmentFee: fulfillmentEl.value,
+      storageMonths: monthsEl.value,
+      storageRate: storageRateEl.value,
+      inboundCost: inboundEl.value,
+      fixedCosts: fixedEl.value
+    };
+  }
+
+  function updateTierHint() {
+    var tables = readFeeTables();
+    var tier = tierEl.value;
+    var max = tables.tierMax[tier] === "" ? DEFAULT_TIER_MAX[tier] : Number(tables.tierMax[tier]);
+    if (!isFinite(max) || max <= 0) max = DEFAULT_TIER_MAX[tier];
+    tierHintEl.textContent = FBA_TIER_LABELS[tier] + ": up to " + max + " lb in your fee table.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var r = window.calcTool(currentInputs());
+    var errBox = $("result-message");
+    var warnBox = $("warning-message");
+    var guidanceBox = $("guidance-note");
+
+    if (!r.ok) {
+      errBox.hidden = false;
+      errBox.innerHTML = "<strong>Check your inputs:</strong><ul>" + r.errors.map(function (e) { return "<li>" + e.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</li>"; }).join("") + "</ul>";
+      warnBox.hidden = true;
+      guidanceBox.hidden = true;
+      lastSummary = "";
+      ["out-net", "out-fees", "out-roi", "out-margin", "out-breakeven", "out-beunits"].forEach(function (id) { $(id).textContent = "—"; });
+      ["bd-price", "bd-referral", "bd-fulfillment", "bd-storage", "bd-inbound", "bd-total-fees", "bd-cost", "bd-net", "bd-eff-rate", "bd-roi", "bd-breakeven", "bd-fixed", "bd-beunits"].forEach(function (id) { $(id).textContent = "—"; });
+      $("out-net-sub").textContent = "Fix the highlighted inputs to see a result";
+      $("results-sub").textContent = "Enter valid values to see the fee breakdown and unit economics.";
+      return;
+    }
+
+    var v = r.values;
+    errBox.hidden = true;
+    if (r.warnings.length) {
+      warnBox.hidden = false;
+      warnBox.innerHTML = r.warnings.map(function (w) { return "<p>" + w.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</p>"; }).join("");
+    } else {
+      warnBox.hidden = true;
+    }
+
+    $("results-sub").textContent = "One unit at " + fmtUsd(v.salePrice) + " on the " + v.sizeTierLabel + " tier (" + fmtPlain(v.weightLb, 2) + " lb), " + v.referralCategoryLabel + " referral at " + fmtPlain(v.referralPercent, 2) + "%, " + fmtPlain(v.storageMonths, 2) + " storage month" + (v.storageMonths === 1 ? "" : "s") + ".";
+
+    $("out-net").textContent = fmtUsd(v.netProfit);
+    $("out-net-sub").textContent = "Sale price " + fmtUsd(v.salePrice) + " minus " + fmtUsd(v.totalCost) + " total cost per unit";
+    $("out-fees").textContent = fmtUsd(v.totalFees);
+    $("out-fees-sub").textContent = fmtPct(v.effectiveFeeRate) + " of the sale price";
+    $("out-roi").textContent = v.roi === null ? "n/a ($0 cost)" : fmtPct(v.roi);
+    $("out-roi-sub").textContent = "Net profit ÷ " + fmtUsd(v.totalCost) + " total cost";
+    $("out-margin").textContent = fmtPct(v.margin);
+    $("out-breakeven").textContent = v.breakEvenPrice === null ? "Not reachable" : fmtUsd(v.breakEvenPrice);
+    $("out-breakeven-sub").textContent = v.breakEvenPrice === null ? "A 100% referral rate leaves no break-even price" : "Lowest price with $0 profit per unit";
+    if (v.fixedCosts > 0) {
+      $("out-beunits").textContent = v.breakEvenUnits === null ? "Not reachable" : fmtPlain(v.breakEvenUnits, 0);
+      $("out-beunits-sub").textContent = v.breakEvenUnits === null ? "Profit per unit is zero or negative" : "Units to recover " + fmtUsd(v.fixedCosts) + " in fixed costs";
+    } else {
+      $("out-beunits").textContent = "0";
+      $("out-beunits-sub").textContent = "No fixed costs entered";
+    }
+
+    guidanceBox.hidden = false;
+    guidanceBox.textContent = v.guidance;
+
+    $("bd-price").textContent = fmtUsd(v.salePrice);
+    $("bd-referral-label").textContent = "(" + fmtPlain(v.referralPercent, 2) + "% × sale price)";
+    $("bd-referral").textContent = fmtUsd(v.referralFee);
+    $("bd-tier-label").textContent = "(" + v.sizeTierLabel + " tier, " + fmtPlain(v.weightLb, 2) + " lb)";
+    $("bd-fulfillment").textContent = fmtUsd(v.fulfillmentFee);
+    $("bd-storage-label").textContent = "(" + fmtPlain(v.storageMonths, 2) + " month" + (v.storageMonths === 1 ? "" : "s") + " × " + fmtUsd(v.storageRate) + ")";
+    $("bd-storage").textContent = fmtUsd(v.storageCost);
+    $("bd-inbound").textContent = fmtUsd(v.inboundCost);
+    $("bd-total-fees").textContent = fmtUsd(v.totalFees);
+    $("bd-cost").textContent = fmtUsd(v.productCost);
+    $("bd-net").textContent = fmtUsd(v.netProfit);
+    $("bd-eff-rate").textContent = fmtPct(v.effectiveFeeRate);
+    $("bd-roi").textContent = v.roi === null ? "n/a ($0 cost)" : fmtPct(v.roi);
+    $("bd-breakeven").textContent = v.breakEvenPrice === null ? "Not reachable" : fmtUsd(v.breakEvenPrice);
+    $("bd-fixed").textContent = fmtUsd(v.fixedCosts);
+    $("bd-beunits").textContent = v.breakEvenUnits === null ? "Not reachable" : fmtPlain(v.breakEvenUnits, 0) + (v.fixedCosts > 0 ? " units" : "");
+
+    lastSummary = [
+      "Amazon FBA fee estimate",
+      "Sale price: " + fmtUsd(v.salePrice),
+      "Product cost: " + fmtUsd(v.productCost),
+      "Size tier: " + v.sizeTierLabel + " (" + fmtPlain(v.weightLb, 2) + " lb, limit " + fmtPlain(v.tierMaxWeight, 2) + " lb)",
+      "Referral category: " + v.referralCategoryLabel + " at " + fmtPlain(v.referralPercent, 2) + "%",
+      "Referral fee: " + fmtUsd(v.referralFee),
+      "Fulfillment fee: " + fmtUsd(v.fulfillmentFee),
+      "Storage cost: " + fmtUsd(v.storageCost) + " (" + fmtPlain(v.storageMonths, 2) + " months × " + fmtUsd(v.storageRate) + ")",
+      "Inbound cost: " + fmtUsd(v.inboundCost),
+      "Total fees per unit: " + fmtUsd(v.totalFees) + " (" + fmtPct(v.effectiveFeeRate) + " of sale price)",
+      "Total cost per unit: " + fmtUsd(v.totalCost),
+      "Net profit per unit: " + fmtUsd(v.netProfit),
+      "Profit margin: " + fmtPct(v.margin),
+      "ROI: " + (v.roi === null ? "n/a ($0 total cost)" : fmtPct(v.roi)),
+      "Break-even sale price: " + (v.breakEvenPrice === null ? "not reachable" : fmtUsd(v.breakEvenPrice)),
+      "Fixed costs to recover: " + fmtUsd(v.fixedCosts),
+      "Break-even units: " + (v.breakEvenUnits === null ? "not reachable" : fmtPlain(v.breakEvenUnits, 0)),
+      "Estimate only — confirm current Amazon fees in Seller Central."
+    ].join("\n");
+  }
+
+  function clearPressed() {
+    document.querySelectorAll(".preset-btn").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+  }
+
+  function applyPreset(name) {
+    var p = PRESETS[name];
+    if (!p) return;
+    priceEl.value = p.price;
+    costEl.value = p.cost;
+    weightEl.value = p.weight;
+    tierEl.value = p.tier;
+    categoryEl.value = p.category;
+    pctEl.value = p.pct;
+    fulfillmentEl.value = p.fulfillment;
+    monthsEl.value = p.months;
+    fixedEl.value = p.fixed;
+    clearPressed();
+    var btn = document.querySelector('.preset-btn[data-preset="' + name + '"]');
+    if (btn) btn.setAttribute("aria-pressed", "true");
+    updateTierHint();
+  }
+
+  function resetFeeTable() {
+    document.querySelectorAll(".tier-fee").forEach(function (el) { el.value = DEFAULT_TIER_FEES[el.getAttribute("data-tier")]; });
+    document.querySelectorAll(".tier-max").forEach(function (el) { el.value = DEFAULT_TIER_MAX[el.getAttribute("data-tier")]; });
+    document.querySelectorAll(".cat-pct").forEach(function (el) { el.value = DEFAULT_CAT_PCT[el.getAttribute("data-category")]; });
+    storageRateEl.value = DEFAULT_ASSUMPTIONS.storageRate;
+    inboundEl.value = DEFAULT_ASSUMPTIONS.inbound;
+    fixedEl.value = DEFAULT_ASSUMPTIONS.fixed;
+    var tables = readFeeTables();
+    var tierRaw = tables.tierFees[tierEl.value];
+    if (tierRaw !== "" && isFinite(Number(tierRaw))) fulfillmentEl.value = Number(tierRaw);
+    var catRaw = tables.catPct[categoryEl.value];
+    if (catRaw !== "" && isFinite(Number(catRaw))) pctEl.value = Number(catRaw);
+  }
+
+  tierEl.addEventListener("change", function () {
+    var tables = readFeeTables();
+    var raw = tables.tierFees[tierEl.value];
+    if (raw !== "" && isFinite(Number(raw))) fulfillmentEl.value = Number(raw);
+    updateTierHint();
+    calculate();
+  });
+  categoryEl.addEventListener("change", function () {
+    var tables = readFeeTables();
+    var raw = tables.catPct[categoryEl.value];
+    if (raw !== "" && isFinite(Number(raw))) pctEl.value = Number(raw);
+    calculate();
+  });
+
+  document.querySelectorAll(".tier-fee").forEach(function (el) {
+    el.addEventListener("input", function () {
+      if (el.getAttribute("data-tier") === tierEl.value) {
+        var raw = el.value;
+        if (raw !== "" && isFinite(Number(raw))) fulfillmentEl.value = Number(raw);
+      }
+      calculate();
+    });
+  });
+  document.querySelectorAll(".tier-max").forEach(function (el) {
+    el.addEventListener("input", function () { updateTierHint(); calculate(); });
+  });
+  document.querySelectorAll(".cat-pct").forEach(function (el) {
+    el.addEventListener("input", function () {
+      if (el.getAttribute("data-category") === categoryEl.value) {
+        var raw = el.value;
+        if (raw !== "" && isFinite(Number(raw))) pctEl.value = Number(raw);
+      }
+      calculate();
+    });
+  });
+
+  [priceEl, costEl, weightEl, pctEl, fulfillmentEl, monthsEl, storageRateEl, inboundEl, fixedEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      if (el !== fixedEl) clearPressed();
+      calculate();
+    });
+  });
+
+  document.querySelectorAll(".preset-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPreset(btn.getAttribute("data-preset"));
+      $("copy-status").textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    $("copy-status").textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset("standard");
+    resetFeeTable();
+    $("copy-status").textContent = "";
+    updateTierHint();
+    calculate();
+  });
+  $("reset-fees-btn").addEventListener("click", function () {
+    resetFeeTable();
+    updateTierHint();
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    var status = $("copy-status");
+    if (!lastSummary) {
+      status.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      status.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (status.textContent === "Result copied to clipboard.") status.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { status.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        status.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  updateTierHint();
+  calculate();
+})();
+</script>
+</body>
+</html>

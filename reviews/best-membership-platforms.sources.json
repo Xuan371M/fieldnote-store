@@ -1,0 +1,1652 @@
+{
+  "page": "store/site/reviews/best-membership-platforms.html",
+  "slug": "best-membership-platforms",
+  "title": "Best Membership Platform for Creators: 5 Options Compared (2026) | Fieldnote",
+  "primary_keyword": "best membership platform for creators",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Source-verified comparison of Patreon, Memberful, Ghost(Pro), Circle and Substack for creators, based only on each vendor's official pricing, help and documentation pages checked on 2026-12-31. Prices are standard displayed US prices in USD; Circle prices are based on annual billing and exclude taxes; Ghost(Pro) prices are the rendered yearly-billing prices at an audience of up to 1,000 members; Memberful and Substack list prices in USD. Worked examples are simple arithmetic from published rates for a US card and USD payout, excluding sales tax and international payout or currency conversion fees. Feature descriptions are quoted from the vendors' official pages. Pros, cons and best-pick verdicts are Fieldnote editorial assessment based on the cited facts. The reviewer did not create accounts or test the products hands-on. No star ratings, customer reviews, testimonials, user counts or revenue statistics are used.",
+  "checked_date_note": "All pricing, fee, plan-limit and feature claims were checked against the official pages listed in sources on 2026-12-31 (America/Los_Angeles). The Ghost(Pro) pricing page was rendered in headless Chrome at an audience of up to 1,000 members with yearly billing; the Patreon support articles and Substack support articles were read through the web fetch tool because direct curl/headless requests hit a bot-verification page. Prices and plans change frequently; re-verify before publishing or purchasing.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate program is connected). If you sign up or buy through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Patreon, Memberful, Ghost, Circle or Substack, and our assessment is based on the official pricing and documentation cited on this page, checked December 31, 2026.'",
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:patreon:https://www.patreon.com/}}",
+      "program": "patreon",
+      "program_name": "Patreon",
+      "destination": "https://www.patreon.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Patreon)",
+        "verdict CTA row (Start on Patreon)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:memberful:https://memberful.com/}}",
+      "program": "memberful",
+      "program_name": "Memberful",
+      "destination": "https://memberful.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Memberful)",
+        "verdict CTA row (Explore Memberful)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:ghost:https://ghost.org/}}",
+      "program": "ghost",
+      "program_name": "Ghost",
+      "destination": "https://ghost.org/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Ghost)",
+        "verdict CTA row (Try Ghost)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:circle:https://circle.so/}}",
+      "program": "circle",
+      "program_name": "Circle",
+      "destination": "https://circle.so/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Circle)",
+        "verdict CTA row (Explore Circle)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:substack:https://substack.com/}}",
+      "program": "substack",
+      "program_name": "Substack",
+      "destination": "https://substack.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Substack)",
+        "verdict CTA row (Start on Substack)"
+      ]
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing and documentation pages in the source notes are plain citation links with rel='nofollow noopener' and are not affiliate links.",
+  "notes": "Every pricing, fee, plan-limit and feature statement on the page is mapped to a claim below with its official source URL, checked date (2026-12-31) and exact quote. Worked examples ($10/month membership) are arithmetic illustrations from the published rates, not income guarantees. Opinions, pros/cons and best-pick verdicts are clearly framed as Fieldnote editorial assessment based on the cited facts.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Patreon Pricing",
+      "url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Patreon Help Center — Creator fees overview",
+      "url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article (fees, processing rates, currency conversion and payout fees)"
+    },
+    {
+      "id": "S3",
+      "name": "Patreon Help Center — How payments reach you",
+      "url": "https://support.patreon.com/hc/en-us/articles/15458893135501-How-payments-reach-you",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article (fees, iOS in-app purchases, payouts)"
+    },
+    {
+      "id": "S4",
+      "name": "Memberful Pricing",
+      "url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S5",
+      "name": "Memberful Docs — Memberful payment processing",
+      "url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation (Stripe processing, transaction fees, payouts)"
+    },
+    {
+      "id": "S6",
+      "name": "Memberful Docs — Collect taxes",
+      "url": "https://memberful.com/docs/configuration/taxes/collect-taxes",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation (tax collection regions and remittance)"
+    },
+    {
+      "id": "S7",
+      "name": "Ghost(Pro) Plans & Pricing",
+      "url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page (rendered at an audience of up to 1,000 members with yearly billing)"
+    },
+    {
+      "id": "S8",
+      "name": "Ghost Help — Are there any transaction fees?",
+      "url": "https://ghost.org/help/are-there-really-no-transaction-fees/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S9",
+      "name": "Ghost Integrations — Official Ghost + Stripe Integration",
+      "url": "https://ghost.org/integrations/stripe/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor integration page"
+    },
+    {
+      "id": "S10",
+      "name": "Ghost Help — Stripe Tax Integration (Beta)",
+      "url": "https://ghost.org/help/stripe-tax/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S11",
+      "name": "Circle Pricing",
+      "url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S12",
+      "name": "Circle Knowledge Base — Paywall transaction fees",
+      "url": "https://help.circle.so/p/payments/paywall-setup/paywall-transaction-fees",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S13",
+      "name": "Circle Knowledge Base — Receiving Stripe payouts",
+      "url": "https://help.circle.so/p/payments/paywall-setup/receiving-stripe-payouts",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S14",
+      "name": "Circle Knowledge Base — Understanding Stripe Tax integration with Circle paywalls",
+      "url": "https://help.circle.so/p/payments/taxes/understanding-stripe-tax-integration-with-circle-paywalls",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S15",
+      "name": "Substack Pricing and Fees",
+      "url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page (last updated November 19, 2026)"
+    },
+    {
+      "id": "S16",
+      "name": "Substack Support — How much does Substack cost?",
+      "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+      "checked_date": "2026-12-31",
+      "type": "official vendor support article (updated October 29, 2026)"
+    },
+    {
+      "id": "S17",
+      "name": "Substack Support — How do payouts work on Substack?",
+      "url": "https://support.substack.com/hc/en-us/articles/360037833691-How-do-payouts-work-on-Substack",
+      "checked_date": "2026-12-31",
+      "type": "official vendor support article"
+    },
+    {
+      "id": "S18",
+      "name": "Substack Support — How do I set up a paid publication on Substack?",
+      "url": "https://support.substack.com/hc/en-us/articles/360037459952-How-do-I-set-up-a-paid-publication-on-Substack",
+      "checked_date": "2026-12-31",
+      "type": "official vendor support article (updated November 2, 2026)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "topic": "Patreon free to start",
+      "claim": "Patreon is free to start; creators only pay when they start earning.",
+      "source_id": "S1",
+      "quote": "Patreon is free to start. You only pay when you start earning.",
+      "page_mentions": [
+        "Free to start; no monthly fee to start",
+        "free to start with a 10% platform fee"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C02",
+      "topic": "Patreon platform fee",
+      "claim": "Patreon charges a 10% platform fee on the income you earn on Patreon.",
+      "source_id": "S1",
+      "quote": "10% of the income you earn on Patreon",
+      "page_mentions": [
+        "10% of the income you earn on Patreon",
+        "10% platform fee"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C03",
+      "topic": "Patreon fee add-ons",
+      "claim": "Patreon's 10% platform fee is plus payment processing, currency conversion and payout fees, and applicable taxes.",
+      "source_id": "S1",
+      "quote": "Plus payment processing, currency conversion, and payout fees, and applicable taxes.",
+      "page_mentions": [
+        "2.9% + $0.30 for cards and Apple Pay and for US PayPal/Venmo",
+        "2.5% currency conversion fee where applicable and payout fees"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C04",
+      "topic": "Patreon standard vs legacy plan",
+      "claim": "Creators who published their page after August 4, 2025 are on Patreon's standard 10% pricing plan; pages published on or before August 4, 2025 may stay on legacy pricing.",
+      "source_id": "S2",
+      "quote": "If you published your creator page after August 4, 2025, please note that you are on our standard 10% pricing plan.",
+      "page_mentions": [
+        "pages published on or before August 4, 2025 may stay on legacy plans",
+        "new creator pages published after August 4, 2025 are on the standard 10% plan",
+        "pages published after August 4, 2025 are on the standard 10% plan"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — Creator fees overview"
+    },
+    {
+      "id": "C05",
+      "topic": "Patreon processing — US cards and US PayPal/Venmo",
+      "claim": "Patreon's standard 10% plan charges 2.9% + $0.30 payment processing on credit card/Apple Pay and US PayPal/Venmo payments.",
+      "source_id": "S2",
+      "quote": "2.9% + $0.30",
+      "page_mentions": [
+        "2.9% + $0.30 for cards and Apple Pay and for US PayPal/Venmo",
+        "2.9% + $0.30 processing"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — Creator fees overview"
+    },
+    {
+      "id": "C06",
+      "topic": "Patreon processing — non-US PayPal/Venmo",
+      "claim": "PayPal/Venmo payments from outside the US are charged 3.9% + $0.30.",
+      "source_id": "S2",
+      "quote": "3.9% + $0.30",
+      "page_mentions": [
+        "3.9% + $0.30 for non-US PayPal/Venmo"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — Creator fees overview"
+    },
+    {
+      "id": "C07",
+      "topic": "Patreon currency conversion fee",
+      "claim": "Patreon applies a 2.5% currency conversion fee when a member pays in a currency different from the creator's payout currency.",
+      "source_id": "S2",
+      "quote": "a 2.5% currency conversion fee applies when a member pays in a currency different from your payout currency.",
+      "page_mentions": [
+        "2.5% currency conversion fee"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — Creator fees overview"
+    },
+    {
+      "id": "C08",
+      "topic": "Patreon payout fee — direct deposit",
+      "claim": "Patreon charges $0.25 per payout for US direct deposit processed by Stripe.",
+      "source_id": "S2",
+      "quote": "$0.25 USD per payout",
+      "page_mentions": [
+        "$0.25 per payout for US direct deposit via Stripe"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — Creator fees overview"
+    },
+    {
+      "id": "C09",
+      "topic": "Patreon payout fee — bank transfer",
+      "claim": "Patreon charges $0.50 per payout for Payoneer bank transfer in USD.",
+      "source_id": "S2",
+      "quote": "$0.50 per payout",
+      "page_mentions": [
+        "$0.50 per payout for Payoneer bank transfer"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — Creator fees overview"
+    },
+    {
+      "id": "C10",
+      "topic": "Patreon tax handling",
+      "claim": "Patreon takes care of most applicable tax collections and remittance for creators.",
+      "source_id": "S1",
+      "quote": "We take care of most applicable tax collections and remittance for you, so don’t have to add accounting to your to-do list.",
+      "page_mentions": [
+        "takes care of most applicable tax collections and remittance"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C11",
+      "topic": "Patreon currencies",
+      "claim": "Patreon supports 16+ currencies for both payouts and pay-ins.",
+      "source_id": "S1",
+      "quote": "We support 16+ currencies for both payouts and pay-ins",
+      "page_mentions": [
+        "16+ currencies for payouts and pay-ins"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C12",
+      "topic": "Patreon earning features",
+      "claim": "Patreon supports monthly and annual subscriptions, membership tiers and one-time payments.",
+      "source_id": "S1",
+      "quote": "Monthly and annual subscriptions Membership tiers One-time payments",
+      "page_mentions": [
+        "monthly and annual subscriptions",
+        "Membership tiers",
+        "one-time payments"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C13",
+      "topic": "Patreon content features",
+      "claim": "Patreon includes audio, images and rich text editing, native video and livestreaming, and email newsletters.",
+      "source_id": "S1",
+      "quote": "Audio, images and rich text editing Native video and livestreaming Email newsletters",
+      "page_mentions": [
+        "audio, images and rich text editing",
+        "native video and livestreaming",
+        "email newsletters"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C14",
+      "topic": "Patreon community features",
+      "claim": "Patreon includes chats, DMs and comments, and exportable email lists.",
+      "source_id": "S1",
+      "quote": "Chats, DMs and comments Exportable email lists",
+      "page_mentions": [
+        "chats, DMs and comments",
+        "exportable email lists"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C15",
+      "topic": "Patreon growth features",
+      "claim": "Patreon includes automated growth tools, member analytics and insights, free trials, discounts and sales, and creator-first discovery.",
+      "source_id": "S1",
+      "quote": "Automated growth tools Member analytics and insights Free trials, discounts and sales Creator-first discovery",
+      "page_mentions": [
+        "automated growth tools",
+        "member analytics and insights",
+        "free trials, discounts and sales",
+        "creator-first discovery"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C16",
+      "topic": "Patreon podcast features",
+      "claim": "Patreon includes podcast importing and syncing, support for multiple podcasts, Spotify integration and Synced Feeds, and RSS distribution.",
+      "source_id": "S1",
+      "quote": "Podcast importing and syncing Support for multiple podcasts Spotify integration and Synced Feeds Distribute your episodes via RSS",
+      "page_mentions": [
+        "podcast importing and syncing",
+        "multiple podcasts",
+        "Spotify integration and Synced Feeds",
+        "RSS distribution"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C17",
+      "topic": "Patreon video hosting limit",
+      "claim": "Patreon includes video hosting up to 100 hours/month if you have paying fans.",
+      "source_id": "S2",
+      "quote": "up to 100 hours/month if you have paying fans",
+      "page_mentions": [
+        "up to 100 hours/month if you have paying fans"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/11111747095181-Creator-fees-overview",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — Creator fees overview"
+    },
+    {
+      "id": "C18",
+      "topic": "Patreon iOS App Store fee",
+      "claim": "Apple takes 30% of the iOS sale price for memberships made on the Patreon iOS app.",
+      "source_id": "S3",
+      "quote": "Apple takes 30% of the iOS sale price for memberships made on the iOS app.",
+      "page_mentions": [
+        "Apple takes 30% of the iOS sale price for memberships made on the iOS app"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/15458893135501-How-payments-reach-you",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — How payments reach you"
+    },
+    {
+      "id": "C19",
+      "topic": "Patreon iOS payout timing",
+      "claim": "Funds from Patreon iOS in-app purchases can be pending for up to 75 days before they are available for payout.",
+      "source_id": "S3",
+      "quote": "Funds from product sales made via iOS in-app purchases will remain pending for up to 75 days before they will be available for payout",
+      "page_mentions": [
+        "iOS in-app purchase funds can be pending for up to 75 days",
+        "iOS funds can be pending for up to 75 days"
+      ],
+      "source_url": "https://support.patreon.com/hc/en-us/articles/15458893135501-How-payments-reach-you",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Help Center — How payments reach you"
+    },
+    {
+      "id": "C20",
+      "topic": "Patreon no Stripe setup",
+      "claim": "Patreon says creators do not need to set up Stripe or deal with tax paperwork.",
+      "source_id": "S1",
+      "quote": "No need to set up Stripe or deal with tax paperwork. We manage all of it behind the scenes so you don’t have to.",
+      "page_mentions": [
+        "no need to set up Stripe"
+      ],
+      "source_url": "https://www.patreon.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Patreon Pricing"
+    },
+    {
+      "id": "C21",
+      "topic": "Memberful pricing",
+      "claim": "Memberful Standard costs $49/month plus a 4.9% transaction fee.",
+      "source_id": "S4",
+      "quote": "$49 / month + 4.9% transaction fee",
+      "page_mentions": [
+        "$49/mo",
+        "4.9% transaction fee"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C22",
+      "topic": "Memberful Enterprise pricing",
+      "claim": "Memberful Enterprise pricing is custom.",
+      "source_id": "S4",
+      "quote": "Enterprise Custom Pricing",
+      "page_mentions": [
+        "Enterprise pricing is custom"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C23",
+      "topic": "Memberful free until live",
+      "claim": "Memberful is free until you go live and start accepting payments.",
+      "source_id": "S4",
+      "quote": "Try it for free for as long as you like. You'll only be charged when you go live and start accepting payments.",
+      "page_mentions": [
+        "no charge until you go live",
+        "the $49 monthly plan applies once you go live"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C24",
+      "topic": "Memberful Stripe processing fee",
+      "claim": "Stripe charges an additional credit card processing fee that varies by country.",
+      "source_id": "S5",
+      "quote": "Stripe charges you an additional credit card processing fee that varies by country.",
+      "page_mentions": [
+        "Stripe charges an additional credit card processing fee that varies by country",
+        "Stripe's additional card processing fee"
+      ],
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Docs — Memberful payment processing"
+    },
+    {
+      "id": "C25",
+      "topic": "Memberful Stripe only",
+      "claim": "Memberful supports Stripe as its only payment processor.",
+      "source_id": "S5",
+      "quote": "We don’t support any other payment processors at this time.",
+      "page_mentions": [
+        "Stripe is the only supported payment processor"
+      ],
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Docs — Memberful payment processing"
+    },
+    {
+      "id": "C26",
+      "topic": "Memberful payouts",
+      "claim": "Stripe automatically deposits Memberful payments directly to your bank account.",
+      "source_id": "S5",
+      "quote": "They automatically deposit any payments you receive through Memberful directly to your bank account.",
+      "page_mentions": [
+        "Stripe automatically deposits payments directly to your bank account"
+      ],
+      "source_url": "https://memberful.com/docs/overview/getting-started/payment-processing",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Docs — Memberful payment processing"
+    },
+    {
+      "id": "C27",
+      "topic": "Memberful tax collection regions",
+      "claim": "Memberful can calculate and collect taxes in the United States, European Union, United Kingdom, Canada and Australia.",
+      "source_id": "S6",
+      "quote": "Tax collection is available in the United States, European Union, United Kingdom, Canada, and Australia.",
+      "page_mentions": [
+        "Tax collection in the United States, European Union, United Kingdom, Canada and Australia",
+        "tax collection in the United States, European Union, United Kingdom, Canada and Australia"
+      ],
+      "source_url": "https://memberful.com/docs/configuration/taxes/collect-taxes",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Docs — Collect taxes"
+    },
+    {
+      "id": "C28",
+      "topic": "Memberful tax remittance",
+      "claim": "Memberful does not file or remit collected taxes for you; you must remit them yourself.",
+      "source_id": "S6",
+      "quote": "it doesn’t file or remit those taxes to the government on your behalf. You’ll still need to remit the collected taxes yourself.",
+      "page_mentions": [
+        "Memberful does not file or remit those taxes for you",
+        "does not file or remit the taxes it collects for you",
+        "does not file or remit them for you"
+      ],
+      "source_url": "https://memberful.com/docs/configuration/taxes/collect-taxes",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Docs — Collect taxes"
+    },
+    {
+      "id": "C29",
+      "topic": "Memberful checkout features",
+      "claim": "Memberful includes coupons and discounts, custom fields, 15 language translations, global tax collection and gift purchases.",
+      "source_id": "S4",
+      "quote": "Apple Pay and Google Pay Coupons and discounts Custom fields 15 language translations Global tax collection Gift purchases",
+      "page_mentions": [
+        "coupons and discounts",
+        "custom fields",
+        "15 language translations",
+        "gift purchases"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C30",
+      "topic": "Memberful subscription options",
+      "claim": "Memberful supports free and paid trials, free registration, group plans, one-time payments, monthly, annual and weekly billing, and choose what to pay.",
+      "source_id": "S4",
+      "quote": "Free and paid trials Free registration Group plans One-time payments Monthly, annual, weekly Choose what to pay",
+      "page_mentions": [
+        "free and paid trials",
+        "group plans",
+        "one-time payments",
+        "monthly, annual and weekly billing",
+        "choose what to pay"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C31",
+      "topic": "Memberful member management",
+      "claim": "Memberful includes growth metrics and reporting, a built-in referral program, automated retention discounts, cancellation surveys, custom transactional emails and staff accounts.",
+      "source_id": "S4",
+      "quote": "Growth metrics and reporting Built-in referral program Automated retention discounts Cancellation surveys Custom transactional emails Staff accounts",
+      "page_mentions": [
+        "growth metrics and reporting",
+        "built-in referral program",
+        "automated retention discounts",
+        "cancellation surveys",
+        "custom transactional emails",
+        "staff accounts"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C32",
+      "topic": "Memberful content types",
+      "claim": "Memberful supports podcasts, newsletters, communities, courses and downloads.",
+      "source_id": "S4",
+      "quote": "Podcasts Newsletters Communities Courses Downloads",
+      "page_mentions": [
+        "podcasts, newsletters, communities, courses and downloads"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C33",
+      "topic": "Memberful website builder",
+      "claim": "Memberful includes a landing page builder, custom domains, dynamic paywalls, custom themes and branding, and integrated comments.",
+      "source_id": "S4",
+      "quote": "Landing page builder Custom domains Dynamic paywalls Custom themes and branding Integrated comments",
+      "page_mentions": [
+        "landing page builder",
+        "custom domains",
+        "dynamic paywalls",
+        "custom themes and branding",
+        "integrated comments"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C34",
+      "topic": "Memberful integrations",
+      "claim": "Memberful lists managed integrations with WordPress, Mailchimp, Discord and Kit.",
+      "source_id": "S4",
+      "quote": "WordPress Mailchimp Discord Kit",
+      "page_mentions": [
+        "WordPress, Mailchimp, Discord and Kit"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C35",
+      "topic": "Memberful unlimited members",
+      "claim": "Memberful includes unlimited members, SSL security and high-availability backups.",
+      "source_id": "S4",
+      "quote": "Unlimited members, SSL security, and high-availability backups.",
+      "page_mentions": [
+        "Unlimited members"
+      ],
+      "source_url": "https://memberful.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Memberful Pricing"
+    },
+    {
+      "id": "C36",
+      "topic": "Ghost Starter price",
+      "claim": "Ghost(Pro) Starter costs $15/mo billed yearly.",
+      "source_id": "S7",
+      "quote": "$ 15 USD / mo Billed yearly",
+      "page_mentions": [
+        "Starter $15/mo",
+        "from $15/mo billed yearly",
+        "Ghost(Pro) Starter is $15/mo billed yearly"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C37",
+      "topic": "Ghost Publisher price",
+      "claim": "Ghost(Pro) Publisher costs $29/mo billed yearly.",
+      "source_id": "S7",
+      "quote": "$ 29 USD / mo Billed yearly",
+      "page_mentions": [
+        "Publisher $29/mo",
+        "Publisher at $29/mo billed yearly"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C38",
+      "topic": "Ghost Business price",
+      "claim": "Ghost(Pro) Business costs $199/mo billed yearly.",
+      "source_id": "S7",
+      "quote": "$ 199 USD / mo Billed yearly",
+      "page_mentions": [
+        "Business $199/mo"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C39",
+      "topic": "Ghost Custom plan",
+      "claim": "Ghost(Pro) Custom pricing is available for more complex needs, with unlimited members and a 99.9% uptime SLA.",
+      "source_id": "S7",
+      "quote": "99.9% uptime SLA",
+      "page_mentions": [
+        "and Custom pricing",
+        "unlimited on Custom"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C40",
+      "topic": "Ghost audience-based pricing",
+      "claim": "Ghost(Pro) pricing is based on an audience up to a selected member count, from 0 to 100k+ members.",
+      "source_id": "S7",
+      "quote": "Based on an audience up to",
+      "page_mentions": [
+        "hosting prices rise with audience size"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C41",
+      "topic": "Ghost transaction fees",
+      "claim": "Ghost charges 0% transaction fees; the only fees are Stripe's own processing fees (2.9% + 30¢).",
+      "source_id": "S8",
+      "quote": "Ghost charges 0% transaction fees. Your Ghost site is connected directly to your own Stripe account and we don't charge any extra transaction fees. The only fees you'll need to pay are Stripe's own processing fees (2.9% + 30¢).",
+      "page_mentions": [
+        "0% transaction fees",
+        "Stripe's own processing fees (2.9% + 30¢)"
+      ],
+      "source_url": "https://ghost.org/help/are-there-really-no-transaction-fees/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost Help — Are there any transaction fees?"
+    },
+    {
+      "id": "C42",
+      "topic": "Ghost Stripe revenue",
+      "claim": "Ghost does not take a transaction fee, commission or cut of payments; all revenue is paid directly to the creator from Stripe.",
+      "source_id": "S9",
+      "quote": "Ghost does not take a transaction fee, commission, or cut of your payments. All revenue that you generate is paid directly to you, from Stripe.",
+      "page_mentions": [
+        "all revenue is paid directly to you from Stripe",
+        "revenue paid directly to you from Stripe"
+      ],
+      "source_url": "https://ghost.org/integrations/stripe/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost Integrations — Official Ghost + Stripe Integration"
+    },
+    {
+      "id": "C43",
+      "topic": "Ghost member limits",
+      "claim": "Ghost(Pro) includes 1,000 members on Starter and Publisher, 10,000 on Business and unlimited on Custom.",
+      "source_id": "S7",
+      "quote": "Members are any users who have either a free or paid account on your site with which they can subscribe or log-in, using Ghost's memberships & subscriptions feature.",
+      "page_mentions": [
+        "1,000 members on Starter and Publisher, 10,000 on Business and unlimited on Custom",
+        "1,000 members"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C44",
+      "topic": "Ghost paid subscriptions availability",
+      "claim": "Ghost(Pro) paid subscriptions are not included on Starter and start on Publisher.",
+      "source_id": "S7",
+      "quote": "Accept payments from members using Stripe integration.",
+      "page_mentions": [
+        "Paid subscriptions are not included on Starter",
+        "paid subscriptions are not included on Starter",
+        "Paid subscriptions are not included on Starter and start on Publisher"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C45",
+      "topic": "Ghost premium tiers",
+      "claim": "Ghost(Pro) includes 3 premium tiers on Publisher, 10 on Business and unlimited on Custom.",
+      "source_id": "S7",
+      "quote": "Ghost allows you to offer multiple membership products, each with unique prices, benefits, and content access levels.",
+      "page_mentions": [
+        "3 premium tiers on Publisher, 10 on Business and unlimited on Custom"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C46",
+      "topic": "Ghost special offers",
+      "claim": "Ghost(Pro) includes 15 special offers on Publisher, 50 on Business and unlimited on Custom.",
+      "source_id": "S7",
+      "quote": "Create special discounts for Black Friday sales or special events to drive upgrades and premium subscriptions.",
+      "page_mentions": [
+        "15 special offers on Publisher, 50 on Business and unlimited on Custom"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C47",
+      "topic": "Ghost tips and donations",
+      "claim": "Ghost(Pro) includes tips and donations on Publisher and above.",
+      "source_id": "S7",
+      "quote": "Collect one-time payments as tips to support your work or donations.",
+      "page_mentions": [
+        "tips and donations on Publisher and above"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C48",
+      "topic": "Ghost email sends",
+      "claim": "Ghost(Pro) includes unlimited email sends on all plans.",
+      "source_id": "S7",
+      "quote": "All plans include unlimited email sends with no restrictions.",
+      "page_mentions": [
+        "unlimited email sends on all plans"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C49",
+      "topic": "Ghost newsletters count",
+      "claim": "Ghost(Pro) includes 1 newsletter on Starter, 3 on Publisher, 10 on Business and unlimited on Custom.",
+      "source_id": "S7",
+      "quote": "Multiple newsletters in Ghost allow you to create more than one newsletter, each with its own subscriptions and design settings.",
+      "page_mentions": [
+        "1 newsletter on Starter, 3 on Publisher, 10 on Business and unlimited on Custom"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C50",
+      "topic": "Ghost custom sending domain",
+      "claim": "Ghost(Pro) includes a custom sending domain from Publisher.",
+      "source_id": "S7",
+      "quote": "Send emails from your own domain for better deliverability and brand consistency.",
+      "page_mentions": [
+        "custom sending domain from Publisher"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C51",
+      "topic": "Ghost managed deliverability",
+      "claim": "Ghost(Pro) includes managed deliverability on all plans.",
+      "source_id": "S7",
+      "quote": "Professional email infrastructure with high deliverability rates, bounce management, and reputation monitoring.",
+      "page_mentions": [
+        "managed deliverability on all plans"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C52",
+      "topic": "Ghost community comments",
+      "claim": "Ghost(Pro) has community comments on all plans, with options to restrict to members only or paid members only.",
+      "source_id": "S7",
+      "quote": "Enable commenting on your posts with options to restrict to members only or paid members only, fostering a healthy community of people who subscribe to your work.",
+      "page_mentions": [
+        "Community comments are on all plans, with options to restrict to members only or paid members only"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C53",
+      "topic": "Ghost member tagging and import/export",
+      "claim": "Ghost(Pro) includes member tagging and import/export on all plans.",
+      "source_id": "S7",
+      "quote": "Organize and segment your members with tags.",
+      "page_mentions": [
+        "member tagging and import/export are on all plans"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C54",
+      "topic": "Ghost growth tools",
+      "claim": "Ghost(Pro) includes ActivityPub social web distribution, the Ghost Explore network, recommendations, a First Promoter referral program, advanced SEO tools and RSS feeds.",
+      "source_id": "S7",
+      "quote": "Connect your publication to the social web with ActivityPub integration, allowing readers to discover, follow and interact with your content across Ghost, WordPress, BlueSky, Threads, Flipboard, Mastodon, and more.",
+      "page_mentions": [
+        "ActivityPub social web distribution",
+        "Ghost Explore network",
+        "First Promoter referral program",
+        "advanced SEO tools and RSS feeds"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C55",
+      "topic": "Ghost integrations",
+      "claim": "Ghost(Pro) lists 8,000+ integrations; Slack and Content API are on all plans, with Zapier, n8n, custom integrations, Admin API and webhooks from Publisher.",
+      "source_id": "S7",
+      "quote": "8,000+ integrations",
+      "page_mentions": [
+        "8,000+ integrations",
+        "Slack and Content API on all plans and Zapier, n8n, custom integrations, Admin API and webhooks from Publisher"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C56",
+      "topic": "Ghost custom fields",
+      "claim": "Ghost(Pro) includes custom fields from Publisher.",
+      "source_id": "S7",
+      "quote": "Store your own details about each member, like their company or location. Filter by them, import them from a CSV, and let members fill them in from their account.",
+      "page_mentions": [
+        "custom fields from Publisher"
+      ],
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost(Pro) Plans & Pricing"
+    },
+    {
+      "id": "C57",
+      "topic": "Ghost Stripe Tax add-on",
+      "claim": "Stripe Tax is a paid add-on for Stripe; Ghost offers a Stripe Tax integration (beta).",
+      "source_id": "S10",
+      "quote": "Stripe Tax is a paid add-on for Stripe that helps you automatically calculate and collect the correct amount of tax when your subscribers checkout, and access the reporting you need to file returns.",
+      "page_mentions": [
+        "Stripe Tax is a paid add-on for Stripe, with a Stripe Tax integration (beta) in Ghost",
+        "Stripe Tax is a paid add-on for Stripe"
+      ],
+      "source_url": "https://ghost.org/help/stripe-tax/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost Help — Stripe Tax Integration (Beta)"
+    },
+    {
+      "id": "C58",
+      "topic": "Ghost Stripe Tax remittance",
+      "claim": "Stripe does not remit taxes for you.",
+      "source_id": "S10",
+      "quote": "No, Stripe does not remit your taxes for you.",
+      "page_mentions": [
+        "Stripe does not remit your taxes for you",
+        "Stripe does not remit taxes for you"
+      ],
+      "source_url": "https://ghost.org/help/stripe-tax/",
+      "checked_date": "2026-12-31",
+      "source_name": "Ghost Help — Stripe Tax Integration (Beta)"
+    },
+    {
+      "id": "C59",
+      "topic": "Circle Professional price",
+      "claim": "Circle Professional costs $89/mo.",
+      "source_id": "S11",
+      "quote": "$89 /mo*",
+      "page_mentions": [
+        "Professional $89/mo"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C60",
+      "topic": "Circle Business price",
+      "claim": "Circle Business costs $199/mo.",
+      "source_id": "S11",
+      "quote": "$199 /mo*",
+      "page_mentions": [
+        "Business $199/mo"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C61",
+      "topic": "Circle Scale price",
+      "claim": "Circle Scale costs $419/mo.",
+      "source_id": "S11",
+      "quote": "$419 /mo*",
+      "page_mentions": [
+        "Scale $419/mo"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C62",
+      "topic": "Circle Plus price",
+      "claim": "Circle Plus has custom pricing.",
+      "source_id": "S11",
+      "quote": "Circle Plus Custom pricing",
+      "page_mentions": [
+        "Circle Plus custom pricing"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C63",
+      "topic": "Circle billing basis",
+      "claim": "Circle prices are displayed in USD, based on annual billing and do not include applicable taxes.",
+      "source_id": "S11",
+      "quote": "*Prices displayed in USD, based on annual billing and do not include applicable taxes.",
+      "page_mentions": [
+        "in USD based on annual billing",
+        "$89–$419/mo in USD based on annual billing"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C64",
+      "topic": "Circle free trial",
+      "claim": "Circle offers a 14-day free trial with no credit card required.",
+      "source_id": "S11",
+      "quote": "Start your free 14-day trial today. No credit card required.",
+      "page_mentions": [
+        "14-day free trial with no credit card required"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C65",
+      "topic": "Circle transaction fees",
+      "claim": "Circle's paywall transaction fees are 2% on Professional, 1% on Business and Scale and 0.5% on Circle Plus.",
+      "source_id": "S12",
+      "quote": "Here are the Circle’s paywall transaction fees for current billing plans: Professional - 2% Business - 1% Scale - 1% Circle Plus - 0.5%",
+      "page_mentions": [
+        "2% on Professional, 1% on Business and Scale and 0.5% on Circle Plus",
+        "2% transaction fee on Professional"
+      ],
+      "source_url": "https://help.circle.so/p/payments/paywall-setup/paywall-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Paywall transaction fees"
+    },
+    {
+      "id": "C66",
+      "topic": "Circle Stripe processing fee",
+      "claim": "Circle paywalls are also charged Stripe's standard payment processing fee, which typically starts at 2.9% + $0.30 for cards and supported wallets.",
+      "source_id": "S12",
+      "quote": "Stripe’s standard payment processing fee for cards and supported wallets typically starts at 2.9% + $0.30.",
+      "page_mentions": [
+        "Stripe's standard payment processing fee typically starts at 2.9% + $0.30"
+      ],
+      "source_url": "https://help.circle.so/p/payments/paywall-setup/paywall-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Paywall transaction fees"
+    },
+    {
+      "id": "C67",
+      "topic": "Circle fees plus Stripe fees",
+      "claim": "Circle's transaction fees are charged in addition to Stripe's processing fees on every paywall payment.",
+      "source_id": "S12",
+      "quote": "For every paywall payment, your community is charged with both Stripe’s processing fees and Circle's transaction fees.",
+      "page_mentions": [
+        "Stripe's standard payment processing fee typically starts at 2.9% + $0.30"
+      ],
+      "source_url": "https://help.circle.so/p/payments/paywall-setup/paywall-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Paywall transaction fees"
+    },
+    {
+      "id": "C68",
+      "topic": "Circle Stripe Billing fee",
+      "claim": "Subscription payments processed through Circle paywalls include Stripe Billing's 0.7% fee.",
+      "source_id": "S12",
+      "quote": "For instance, if a community is on a Business plan and a member purchases a paywall subscription, the total fees would be: 1% (Circle) + 2.9% (Stripe Payments) + $0.30 (Stripe Payments) + 0.7% (Stripe Billing).",
+      "page_mentions": [
+        "0.7% Stripe Billing fee on subscription payments",
+        "0.7% Stripe Billing fee"
+      ],
+      "source_url": "https://help.circle.so/p/payments/paywall-setup/paywall-transaction-fees",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Paywall transaction fees"
+    },
+    {
+      "id": "C69",
+      "topic": "Circle payouts",
+      "claim": "Stripe handles payments and transfers membership earnings directly to your bank account.",
+      "source_id": "S13",
+      "quote": "When you use our Circle paywalls feature, Stripe handles the payments and transfers the money you earn from membership payments directly to your bank account.",
+      "page_mentions": [
+        "Stripe handles payments and transfers membership earnings directly to your bank account"
+      ],
+      "source_url": "https://help.circle.so/p/payments/paywall-setup/receiving-stripe-payouts",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Receiving Stripe payouts"
+    },
+    {
+      "id": "C70",
+      "topic": "Circle payout flow",
+      "claim": "Circle paywall payments first go to your connected Stripe account; Stripe pays out minus transaction fees and refunds on its payout schedule.",
+      "source_id": "S13",
+      "quote": "Whenever someone buys a membership through one of your Circle paywalls, the payment first goes to your connected Stripe account.",
+      "page_mentions": [
+        "the payment first goes to your connected Stripe account, then Stripe pays out minus transaction fees and refunds on Stripe's payout schedule"
+      ],
+      "source_url": "https://help.circle.so/p/payments/paywall-setup/receiving-stripe-payouts",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Receiving Stripe payouts"
+    },
+    {
+      "id": "C71",
+      "topic": "Circle Stripe Tax integration",
+      "claim": "Circle offers a Stripe Tax integration to configure tax collection.",
+      "source_id": "S14",
+      "quote": "With Stripe Tax, you can configure the pricing method for tax collection using the tax settings in your community.",
+      "page_mentions": [
+        "Stripe Tax integration"
+      ],
+      "source_url": "https://help.circle.so/p/payments/taxes/understanding-stripe-tax-integration-with-circle-paywalls",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Understanding Stripe Tax integration with Circle paywalls"
+    },
+    {
+      "id": "C72",
+      "topic": "Circle tax filing responsibility",
+      "claim": "With Circle, you are responsible for filing and remitting taxes using a Stripe Tax partner such as TaxJar's AutoFile (US) or Taxually (EU and APAC).",
+      "source_id": "S14",
+      "quote": "While Stripe Tax can help you collect and report on taxes, you’re responsible for filing and remitting these taxes using a Stripe Tax partner such as TaxJar’s AutoFile solution (US) or Taxually (EU and APAC).",
+      "page_mentions": [
+        "you are responsible for filing and remitting taxes using a Stripe Tax partner such as TaxJar's AutoFile (US) or Taxually (EU and APAC)"
+      ],
+      "source_url": "https://help.circle.so/p/payments/taxes/understanding-stripe-tax-integration-with-circle-paywalls",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Understanding Stripe Tax integration with Circle paywalls"
+    },
+    {
+      "id": "C73",
+      "topic": "Circle Stripe Tax extra fee",
+      "claim": "Transactions processed with Stripe Tax incur an additional Stripe fee.",
+      "source_id": "S14",
+      "quote": "Transactions processed with Stripe Tax incur an additional fee from Stripe under their Low-code and no-code integration categories.",
+      "page_mentions": [
+        "transactions processed with Stripe Tax incur an additional Stripe fee"
+      ],
+      "source_url": "https://help.circle.so/p/payments/taxes/understanding-stripe-tax-integration-with-circle-paywalls",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Knowledge Base — Understanding Stripe Tax integration with Circle paywalls"
+    },
+    {
+      "id": "C74",
+      "topic": "Circle Professional features",
+      "claim": "Circle Professional includes Circle AI, Admin API & Circle MCP, unlimited members, Community, Courses, Live events, Website, Member directory, Rich member profiles, Reporting & analytics, Payments, Gamification, a custom domain and iOS, Android & desktop apps.",
+      "source_id": "S11",
+      "quote": "Circle AI Admin API & Circle MCP Unlimited members Community Courses Live events Website Member directory Rich member profiles Reporting & analytics Payments Gamification Custom domain iOS, Android & desktop apps",
+      "page_mentions": [
+        "Circle AI, Admin API & Circle MCP, unlimited members, Community, Courses, Live events, Website, Member directory, Rich member profiles, Reporting & analytics, Payments, Gamification, a custom domain and iOS, Android & desktop apps"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C75",
+      "topic": "Circle Business features",
+      "claim": "Circle Business adds bots, workflows, custom profile fields, a headless API, higher API limits, webhooks, branded email notifications, standard migration services and the option to remove Circle branding.",
+      "source_id": "S11",
+      "quote": "Bots Workflows Custom profile fields Headless API Higher API limits Webhooks Branded email notifications Standard migration services Remove Circle branding",
+      "page_mentions": [
+        "Business adds bots, workflows, custom profile fields, a headless API, higher API limits, webhooks, branded email notifications, standard migration services and the option to remove Circle branding",
+        "Business adds bots, workflows, custom profile fields and branded email notifications"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C76",
+      "topic": "Circle Scale features",
+      "claim": "Circle Scale adds avatars, AI inbox, AI workflows, unlimited workflows, custom single sign-on (SSO) and higher limits.",
+      "source_id": "S11",
+      "quote": "Avatars AI inbox AI workflows Unlimited workflows Custom single sign-on (SSO) Higher limits",
+      "page_mentions": [
+        "Scale adds avatars, AI inbox, AI workflows, unlimited workflows, custom single sign-on (SSO) and higher limits"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C77",
+      "topic": "Circle Plus features",
+      "claim": "Circle Plus adds custom branded mobile apps, customizable app screens, branded push notifications, unlimited admins, moderators & spaces, Email Hub with 10,000 contacts and negotiable limits.",
+      "source_id": "S11",
+      "quote": "Custom branded mobile apps Customizable app screens Branded push notifications Unlimited admins, moderators & spaces Email Hub with 10,000 contacts Negotiable limits",
+      "page_mentions": [
+        "Circle Plus adds custom branded mobile apps, unlimited admins, moderators & spaces and Email Hub with 10,000 contacts"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C78",
+      "topic": "Circle admin limits",
+      "claim": "Circle includes 3 admins on Professional, 5 on Business, 10 on Scale and unlimited on Circle Plus.",
+      "source_id": "S11",
+      "quote": "Professional: 3 Business: 5 Scale: 10 Circle Plus: Unlimited",
+      "page_mentions": [
+        "Circle's Professional plan includes 3 admins, 10 moderators and 20 spaces, while Business adds 5 admins, 15 moderators, 30 spaces"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C79",
+      "topic": "Circle moderator limits",
+      "claim": "Circle includes 10 moderators on Professional, 15 on Business, 100 on Scale and unlimited on Circle Plus.",
+      "source_id": "S11",
+      "quote": "Professional: 10 Business: 15 Scale: 100 Circle Plus: Unlimited",
+      "page_mentions": [
+        "10 moderators on Professional, 15 on Business, 100 on Scale and unlimited on Circle Plus"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C80",
+      "topic": "Circle space limits",
+      "claim": "Circle includes 20 spaces on Professional, 30 on Business, 100 on Scale and flexible on Circle Plus.",
+      "source_id": "S11",
+      "quote": "Professional: 20 Business: 30 Scale: 100 Circle Plus: Flexible",
+      "page_mentions": [
+        "20 spaces on Professional, 30 on Business, 100 on Scale and flexible on Circle Plus"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C81",
+      "topic": "Circle storage limits",
+      "claim": "Circle includes 200GB on Professional, 500GB on Business and 1TB on Scale and Circle Plus.",
+      "source_id": "S11",
+      "quote": "Professional: 200GB Business: 500GB Scale: 1TB Circle Plus: 1TB",
+      "page_mentions": [
+        "200GB on Professional, 500GB on Business and 1TB on Scale and Circle Plus"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C82",
+      "topic": "Circle AI credits",
+      "claim": "Circle includes 2,500 AI credits/mo on Professional and Business and 5,000/mo on Scale.",
+      "source_id": "S11",
+      "quote": "Professional: 2,500/mo Business: 2,500/mo Scale: 5,000/mo Circle Plus: Negotiable",
+      "page_mentions": [
+        "2,500 AI credits/mo on Professional and Business and 5,000/mo on Scale"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C83",
+      "topic": "Circle live stream limits",
+      "claim": "Circle includes live streams for 100, 200 or 500 attendees on Professional, Business and Scale.",
+      "source_id": "S11",
+      "quote": "Professional: 100 Business: 200 Scale: 500 Circle Plus: Flexible",
+      "page_mentions": [
+        "live streams for 100, 200 or 500 attendees on Professional, Business and Scale"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C84",
+      "topic": "Circle live room limits",
+      "claim": "Circle includes live rooms for 15, 20 or 50 participants on Professional, Business and Scale.",
+      "source_id": "S11",
+      "quote": "Professional: 15 Business: 20 Scale: 50 Circle Plus: Flexible",
+      "page_mentions": [
+        "live rooms for 15, 20 or 50 participants"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C85",
+      "topic": "Circle automations",
+      "claim": "Circle automations are not included on Professional, 20 on Business and unlimited on Scale.",
+      "source_id": "S11",
+      "quote": "Professional: Not included Business: 20 Scale: Unlimited Circle Plus: Unlimited",
+      "page_mentions": [
+        "Automations are not included on Professional, 20 on Business and unlimited on Scale"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C86",
+      "topic": "Circle Email Hub features",
+      "claim": "Circle's optional Email Hub add-on covers broadcasts, forms, marketing workflows, campaigns and segments.",
+      "source_id": "S11",
+      "quote": "Send email broadcasts Capture contacts with forms Automate marketing workflows Manage contacts and members Schedule email campaigns Track performance with analytics Create custom contact segments Personalize emails based on actions",
+      "page_mentions": [
+        "Email Hub add-on covers broadcasts, forms, marketing workflows, campaigns and segments"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C87",
+      "topic": "Circle Email Hub pricing",
+      "claim": "Circle's Email Hub starts at $0/mo for fewer than 100 contacts, charged on top of the community plan with the first 30 days free.",
+      "source_id": "S11",
+      "quote": "Charged on top of community plan, first 30 days are free",
+      "page_mentions": [
+        "starting at $0/mo for fewer than 100 contacts, charged on top of the community plan with the first 30 days free"
+      ],
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Circle Pricing"
+    },
+    {
+      "id": "C88",
+      "topic": "Substack free publishing",
+      "claim": "Substack is free to publish with no subscriber limit; there is no monthly fee, setup fee or hosting fee.",
+      "source_id": "S15",
+      "quote": "Yes, Substack is free. Publishing on Substack costs nothing, no matter how many subscribers you have. There's no monthly fee, no setup fee and no hosting fee.",
+      "page_mentions": [
+        "Free to publish with no subscriber limit",
+        "free to publish with no subscriber limit"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C89",
+      "topic": "Substack revenue share",
+      "claim": "When paid subscriptions are turned on, creators keep 90% of what they earn from paid subscriptions, minus credit card fees.",
+      "source_id": "S15",
+      "quote": "When you turn on paid subscriptions, you keep 90% of what you earn, minus credit card fees. Readers pay the price you set.",
+      "page_mentions": [
+        "you keep 90% of what you earn from paid subscriptions",
+        "keep 90% of what you earn from paid subscriptions"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C90",
+      "topic": "Substack platform fee",
+      "claim": "Substack keeps 10% of subscription revenue.",
+      "source_id": "S16",
+      "quote": "If you turn on paid subscriptions, Substack keeps 10% of subscription revenue, and Stripe charges its own payment processing fees.",
+      "page_mentions": [
+        "Substack keeps 10% of subscription revenue"
+      ],
+      "source_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Support — How much does Substack cost?"
+    },
+    {
+      "id": "C91",
+      "topic": "Substack card processing",
+      "claim": "Stripe card processing on Substack is 2.9% + $0.30 per payment for US cards.",
+      "source_id": "S15",
+      "quote": "2.9% plus 30 cents per payment, for US cards",
+      "page_mentions": [
+        "2.9% + $0.30 per payment for US cards",
+        "Stripe 2.9% + $0.30"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C92",
+      "topic": "Substack Stripe Billing fee",
+      "claim": "Stripe Billing adds a 0.7% fee for recurring payments on Substack.",
+      "source_id": "S15",
+      "quote": "Stripe Billing, for recurring payments 0.7%",
+      "page_mentions": [
+        "0.7% Stripe Billing fee on recurring payments",
+        "0.7% Stripe Billing"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C93",
+      "topic": "Substack tax handling",
+      "claim": "As of December 1, 2026, Substack calculates, collects and remits sales tax and VAT on paid subscriptions for creators at no extra cost.",
+      "source_id": "S15",
+      "quote": "As of December 1, 2026, Substack calculates, collects and remits sales tax and VAT on paid subscriptions for you, at no extra cost.",
+      "page_mentions": [
+        "As of December 1, 2026 Substack calculates, collects and remits sales tax and VAT on paid subscriptions at no extra cost",
+        "sales tax and VAT are calculated, collected and remitted for you as of December 1, 2026"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C94",
+      "topic": "Substack excluded countries",
+      "claim": "Some countries are excluded from Substack's sales tax and VAT handling.",
+      "source_id": "S15",
+      "quote": "Some countries are excluded; see Taxes.",
+      "page_mentions": [
+        "some countries are excluded",
+        "though some countries are excluded"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C95",
+      "topic": "Substack custom domain",
+      "claim": "A custom domain on Substack is optional and costs $50 one-time.",
+      "source_id": "S15",
+      "quote": "Custom domain Optional, one-time $50",
+      "page_mentions": [
+        "$50 one-time custom domain",
+        "A custom domain is optional at $50 one-time"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C96",
+      "topic": "Substack plans",
+      "claim": "Writers can offer three plans: monthly, annual and founding.",
+      "source_id": "S15",
+      "quote": "Writers can offer three plans: monthly, annual and founding.",
+      "page_mentions": [
+        "monthly, annual and founding plans",
+        "monthly, annual and founding"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C97",
+      "topic": "Substack gating",
+      "claim": "Substack lets writers make each post free or paid or put the paywall partway through a post, give podcast listeners a preview of a paid episode, and offer free trials, discounts and group subscriptions.",
+      "source_id": "S15",
+      "quote": "A writer can make each post free or paid, or put the paywall part of the way through a post. Podcasters can give free listeners a preview of a paid episode. Writers can also offer free trials, discounts and group subscriptions.",
+      "page_mentions": [
+        "free or paid posts, paywalls partway through a post, podcast previews, free trials, discounts and group subscriptions",
+        "give podcast listeners a preview of a paid episode, and offer free trials, discounts and group subscriptions"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C98",
+      "topic": "Substack free features",
+      "claim": "Substack includes publishing posts, newsletters, podcasts and video, hosting with no limit on subscribers or email sends, the Substack app on iPhone and Android, and growth tools Notes, Recommendations, Chat and livestreams.",
+      "source_id": "S15",
+      "quote": "Publishing posts, newsletters, podcasts and video. Hosting, with no limit on subscribers or email sends. The Substack app on iPhone and Android, for you and your readers. Growth tools: Notes, Recommendations, Chat and livestreams.",
+      "page_mentions": [
+        "publishing posts, newsletters, podcasts and video",
+        "hosting with no limit on subscribers or email sends",
+        "Substack app on iPhone and Android",
+        "Notes, Recommendations, Chat and livestreams"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C99",
+      "topic": "Substack minimum price",
+      "claim": "Substack's minimum subscription price is $5 per month and $30 per year for US-dollar Stripe accounts.",
+      "source_id": "S18",
+      "quote": "The minimum subscription price on Substack is $5 per month and $30 per year. These minimums apply to US-dollar Stripe accounts; pricing in other currencies may vary.",
+      "page_mentions": [
+        "$5 per month and $30 per year minimum for US-dollar Stripe accounts"
+      ],
+      "source_url": "https://support.substack.com/hc/en-us/articles/360037459952-How-do-I-set-up-a-paid-publication-on-Substack",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Support — How do I set up a paid publication on Substack?"
+    },
+    {
+      "id": "C100",
+      "topic": "Substack Stripe requirement",
+      "claim": "To charge for subscriptions on Substack, you create and connect a Stripe account; Stripe processes each payment.",
+      "source_id": "S15",
+      "quote": "To charge for subscriptions, create and connect a Stripe account. Stripe processes each payment.",
+      "page_mentions": [
+        "connect a Stripe account",
+        "Substack asks you to create and connect a Stripe account to charge for subscriptions"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C101",
+      "topic": "Substack payout timing",
+      "claim": "Substack payments usually arrive in your bank account within 48 hours of each transaction.",
+      "source_id": "S17",
+      "quote": "Payments usually arrive in your bank account within 48 hours of each transaction",
+      "page_mentions": [
+        "payments usually arrive in your bank account within 48 hours",
+        "payouts usually arrive within 48 hours"
+      ],
+      "source_url": "https://support.substack.com/hc/en-us/articles/360037833691-How-do-payouts-work-on-Substack",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Support — How do payouts work on Substack?"
+    },
+    {
+      "id": "C102",
+      "topic": "Substack payouts on Stripe",
+      "claim": "All payouts for paid subscriptions can be viewed on your Stripe account.",
+      "source_id": "S17",
+      "quote": "All payouts for paid subscriptions can be viewed on your Stripe account.",
+      "page_mentions": [
+        "all payouts can be viewed on your Stripe account"
+      ],
+      "source_url": "https://support.substack.com/hc/en-us/articles/360037833691-How-do-payouts-work-on-Substack",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Support — How do payouts work on Substack?"
+    },
+    {
+      "id": "C103",
+      "topic": "Substack iOS pricing",
+      "claim": "Readers who buy a subscription in the Substack iOS app may pay more to cover Apple's fees.",
+      "source_id": "S15",
+      "quote": "Readers who buy a subscription in the Substack iOS app may pay more, to cover Apple's fees.",
+      "page_mentions": [
+        "readers who buy in the Substack iOS app may pay more to cover Apple's fees"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C104",
+      "topic": "Substack in-app fee basis",
+      "claim": "The Substack fee on in-app purchases is based on your web price.",
+      "source_id": "S15",
+      "quote": "Either way, the Substack fee is based on your web price.",
+      "page_mentions": [
+        "the Substack fee is based on your web price"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C105",
+      "topic": "Substack $8 example",
+      "claim": "Substack's own $8/month example shows a creator keeping $6.61 per paid subscriber after fees.",
+      "source_id": "S15",
+      "quote": "At $8 a month, you keep $6.61 from each paid subscriber after all fees, for US card payments.",
+      "page_mentions": [
+        "Substack's own $8/month example lands at $6.61 after fees"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    },
+    {
+      "id": "C106",
+      "topic": "Typical US card processing rate",
+      "claim": "Several platforms' published standard US card processing rate is 2.9% + $0.30 per payment.",
+      "source_id": "S15",
+      "quote": "2.9% plus 30 cents per payment, for US cards",
+      "page_mentions": [
+        "roughly 2.9% + $0.30 per US card payment"
+      ],
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "Substack Pricing and Fees"
+    }
+  ]
+}

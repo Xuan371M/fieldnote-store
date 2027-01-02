@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Influencer Engagement Rate Calculator — by Followers and Reach | Fieldnote</title>
+<meta name="description" content="Free engagement rate calculator for Instagram, TikTok, YouTube and Pinterest: enter followers, reach, likes, comments, saves and shares to see engagement rate by followers and by reach, a benchmark table and a plain-language rating. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/engagement-rate-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Influencer Engagement Rate Calculator — by Followers and Reach | Fieldnote">
+<meta property="og:description" content="Calculate engagement rate by followers and by reach for Instagram, TikTok, YouTube and Pinterest, with benchmark ranges and a plain-language rating.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/engagement-rate-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Influencer Engagement Rate Calculator | Fieldnote">
+<meta name="twitter:description" content="Calculate engagement rate by followers and by reach for Instagram, TikTok, YouTube and Pinterest, with benchmark ranges and a plain-language rating.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px;overflow-wrap:anywhere}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:38px}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"],select[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data caption{text-align:left;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:700;padding:0 0 6px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.current td{background:var(--teal-soft);font-weight:600}
+table.data td:first-child,table.data th:first-child{white-space:nowrap}
+.badge{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--teal-soft);color:var(--teal-dark);white-space:nowrap}
+.badge.strong{background:#D1FAE5;color:#065F46}
+.badge.exceptional{background:#FEF3C7;color:#7A4A06}
+.badge.below{background:#FEE2E2;color:#991B1B}
+.badge.none{background:#E5E7EB;color:#374151}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:5px;padding:1px 5px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--teal-dark);font-weight:600;min-height:1.4em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  h1{font-size:29px}
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:22px}
+  .stat .v{overflow-wrap:anywhere}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.crumbs,.tool-inputs,.btn-row,.explain,.cta,.site-footer,.skip-link,.status-line{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .tool-grid{display:block}
+  .panel{border:none;padding:0}
+  .note{break-inside:avoid}
+  .table-scroll{overflow:visible}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Influencer Engagement Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Engagement rate calculator · No sign-up</div>
+      <h1>Influencer Engagement Rate Calculator</h1>
+      <p class="lede">Enter followers, reach, likes, comments, saves and shares to see your engagement rate by followers and by reach across Instagram, TikTok, YouTube and Pinterest — with a benchmark reference table and a plain-language rating.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline. Nothing is uploaded, stored or shared.</p>
+    </section>
+
+    <section aria-label="Engagement rate calculator">
+      <div class="tool-grid">
+        <div class="panel tool-inputs">
+          <h2>Your numbers</h2>
+          <p class="panel-sub">Use the totals for one post or one campaign window. Followers and reach are required; engagement fields left blank count as 0.</p>
+
+          <div class="form-subhead">Platform and audience</div>
+          <div class="field">
+            <label for="platform">Platform</label>
+            <select id="platform" aria-describedby="platform-hint">
+              <option value="instagram" selected>Instagram</option>
+              <option value="tiktok">TikTok</option>
+              <option value="youtube">YouTube</option>
+              <option value="pinterest">Pinterest</option>
+            </select>
+            <span class="hint" id="platform-hint">Sets the benchmark ranges and rating thresholds used below.</span>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="followers">Followers</label>
+              <input id="followers" type="number" inputmode="numeric" min="0" step="1" value="10000" placeholder="10000" aria-describedby="followers-hint">
+              <span class="hint" id="followers-hint">Total followers or subscribers at the time of the post.</span>
+            </div>
+            <div class="field">
+              <label for="reach">Reach (accounts or viewers reached)</label>
+              <input id="reach" type="number" inputmode="numeric" min="0" step="1" value="6000" placeholder="6000" aria-describedby="reach-hint">
+              <span class="hint" id="reach-hint">Unique accounts or viewers reached. Use views for YouTube.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Engagements</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="likes">Likes</label>
+              <input id="likes" type="number" inputmode="numeric" min="0" step="1" value="400" placeholder="0">
+              <span class="hint">Hearts, likes or thumbs up.</span>
+            </div>
+            <div class="field">
+              <label for="comments">Comments</label>
+              <input id="comments" type="number" inputmode="numeric" min="0" step="1" value="50" placeholder="0">
+              <span class="hint">Comments and replies.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="saves">Saves</label>
+              <input id="saves" type="number" inputmode="numeric" min="0" step="1" value="40" placeholder="0">
+              <span class="hint">Saves, bookmarks or pins.</span>
+            </div>
+            <div class="field">
+              <label for="shares">Shares</label>
+              <input id="shares" type="number" inputmode="numeric" min="0" step="1" value="50" placeholder="0">
+              <span class="hint">Shares, reposts or sends.</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate engagement rate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Engagement results</h2>
+          <p class="panel-sub" id="results-sub">For 10,000 followers and 6,000 reach on Instagram with 540 total engagements.</p>
+
+          <div class="note error" id="result-message" role="alert" hidden></div>
+          <div class="note" id="warning-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Engagement rate by followers</div>
+              <div class="v" id="out-er-followers">5.40%</div>
+              <div class="s" id="out-er-followers-sub">540 engagements ÷ 10,000 followers × 100</div>
+            </div>
+            <div class="stat">
+              <div class="k">Engagement rate by reach</div>
+              <div class="v" id="out-er-reach">9.00%</div>
+              <div class="s" id="out-er-reach-sub">540 engagements ÷ 6,000 reach × 100</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total engagements</div>
+              <div class="v" id="out-engagements">540</div>
+              <div class="s" id="out-engagements-sub">400 likes + 50 comments + 40 saves + 50 shares</div>
+            </div>
+            <div class="stat">
+              <div class="k">Plain-language rating</div>
+              <div class="v" id="out-rating">Strong</div>
+              <div class="s" id="out-rating-sub">By followers, against the Instagram reference range</div>
+            </div>
+          </div>
+
+          <div class="note" id="rating-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption>Result breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Platform</td><td class="num" id="bd-platform">Instagram</td></tr>
+                <tr><td>Followers</td><td class="num" id="bd-followers">10,000</td></tr>
+                <tr><td>Reach</td><td class="num" id="bd-reach">6,000</td></tr>
+                <tr><td>Likes</td><td class="num" id="bd-likes">400</td></tr>
+                <tr><td>Comments</td><td class="num" id="bd-comments">50</td></tr>
+                <tr><td>Saves</td><td class="num" id="bd-saves">40</td></tr>
+                <tr><td>Shares</td><td class="num" id="bd-shares">50</td></tr>
+                <tr class="sub"><td>Total engagements</td><td class="num" id="bd-engagements">540</td></tr>
+                <tr class="sub"><td>Engagement rate by followers</td><td class="num" id="bd-er-followers">5.40%</td></tr>
+                <tr class="sub"><td>Engagement rate by reach</td><td class="num" id="bd-er-reach">9.00%</td></tr>
+                <tr><td>Reference range (typical)</td><td class="num" id="bd-typical">1% – 3%</td></tr>
+                <tr><td>Reference range (strong)</td><td class="num" id="bd-strong">3% – 6%</td></tr>
+                <tr><td>Reference range (exceptional)</td><td class="num" id="bd-exceptional">6% and above</td></tr>
+                <tr class="total"><td>Rating (by followers)</td><td class="num" id="bd-rating">Strong</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="benchmark-table">
+              <caption>Benchmark reference table — engagement rate by followers</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Platform</th>
+                  <th scope="col" class="num">Below typical</th>
+                  <th scope="col" class="num">Typical</th>
+                  <th scope="col" class="num">Strong</th>
+                  <th scope="col" class="num">Exceptional</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="bench-instagram"><td>Instagram</td><td class="num">under 1%</td><td class="num">1% – 3%</td><td class="num">3% – 6%</td><td class="num">6% and above</td></tr>
+                <tr id="bench-tiktok"><td>TikTok</td><td class="num">under 2%</td><td class="num">2% – 5%</td><td class="num">5% – 10%</td><td class="num">10% and above</td></tr>
+                <tr id="bench-youtube"><td>YouTube</td><td class="num">under 1.5%</td><td class="num">1.5% – 4%</td><td class="num">4% – 8%</td><td class="num">8% and above</td></tr>
+                <tr id="bench-pinterest"><td>Pinterest</td><td class="num">under 0.5%</td><td class="num">0.5% – 2%</td><td class="num">2% – 5%</td><td class="num">5% and above</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint" style="margin-top:8px">These ranges are Fieldnote planning rules of thumb for a quick read on one post — not survey data, and not a guarantee. Niche, post format, follower count and paid reach move the number a lot, so compare posts on the same account over time.</p>
+
+          <div class="note warn" id="caveat-note">
+            <strong>Engagement rate is a snapshot, not a verdict.</strong> Reach depends on how the platform distributes a post, and followers include accounts that may never see it. Saves and shares count as engagement here because they signal intent, but platforms report metrics differently — use the same definition every time you compare posts or creators.
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print / save PDF</button>
+            <span class="status-line" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explain" aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the engagement rate calculator works</h2><span>Formulas, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formulas</h3>
+          <ul>
+            <li><strong>Total engagements</strong> = likes + comments + saves + shares.</li>
+            <li><strong>Engagement rate by followers</strong> = total engagements ÷ followers × 100.</li>
+            <li><strong>Engagement rate by reach</strong> = total engagements ÷ reach × 100. It answers a different question: how many of the people who actually saw the post engaged with it.</li>
+            <li><strong>Rating</strong> compares engagement rate by followers with the selected platform&rsquo;s reference range: below typical, typical, strong or exceptional.</li>
+            <li><strong>Blank engagement fields</strong> count as 0. Followers and reach must be entered, and 0 is allowed as an edge case with a warning.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>Every number is a total for one post or one campaign window. Do not mix a single post&rsquo;s likes with a month of followers.</li>
+            <li>Each engagement is counted once and weighted equally. Some platforms count a save, share or comment more than a like; this tool does not.</li>
+            <li>If followers is 0, engagement rate by followers is shown as 0.00% and no rating is given because the rate is undefined. If reach is 0, engagement rate by reach is shown as 0.00% with a warning.</li>
+            <li>Results are estimates for planning and reporting only, not a guarantee of reach, sponsorship value or income.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1: Instagram post</h3>
+          <p>10,000 followers, 6,000 reach, 400 likes, 50 comments, 40 saves and 50 shares.</p>
+          <p>Engagements: 400 + 50 + 40 + 50 = <strong>540</strong>. Engagement rate by followers: 540 ÷ 10,000 × 100 = <strong>5.40%</strong>. Engagement rate by reach: 540 ÷ 6,000 × 100 = <strong>9.00%</strong>. Against the Instagram reference range, 5.40% sits between 3% and 6%, so the rating is <strong>Strong</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2: TikTok video</h3>
+          <p>25,000 followers, 40,000 reach, 3,000 likes, 150 comments, 400 saves and 450 shares.</p>
+          <p>Engagements: 3,000 + 150 + 400 + 450 = <strong>4,000</strong>. Engagement rate by followers: 4,000 ÷ 25,000 × 100 = <strong>16.00%</strong>. Engagement rate by reach: 4,000 ÷ 40,000 × 100 = <strong>10.00%</strong>. Against the TikTok reference range, 16.00% is above 10%, so the rating is <strong>Exceptional</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn your engagement numbers into content that looks the part</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote pack · $12</div>
+          <h3>Social Media Template Pack</h3>
+          <p>20 editable SVG templates for Instagram, LinkedIn, X, YouTube, Pinterest and link cards — change the text and colors in Figma, Illustrator or Inkscape. Use them for post announcements, media kits and engagement recaps without starting from a blank canvas.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · 20 SVG templates</small></div>
+            <a class="btn small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote shelf · $79</div>
+          <h3>Everything Bundle</h3>
+          <p>All twelve Fieldnote tools in one download: six Excel workbooks, three printable PDF packs, four editable Word templates, an Obsidian vault, the social media templates and 72 SVG icons — $57 less than buying them separately.</p>
+          <div class="buy-row">
+            <div class="price">$79<small>one-time · 12 products</small></div>
+            <a class="btn ghost small" href="../products/bundle.html">See the bundle</a>
+            <a class="btn ghost small" href="../index.html">Browse the storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var errorFields = [];
+
+  var PLATFORMS = {
+    instagram: { key: "instagram", label: "Instagram", typicalLow: 1, strongLow: 3, exceptionalLow: 6 },
+    tiktok: { key: "tiktok", label: "TikTok", typicalLow: 2, strongLow: 5, exceptionalLow: 10 },
+    youtube: { key: "youtube", label: "YouTube", typicalLow: 1.5, strongLow: 4, exceptionalLow: 8 },
+    pinterest: { key: "pinterest", label: "Pinterest", typicalLow: 0.5, strongLow: 2, exceptionalLow: 5 }
+  };
+  var platformOrder = ["instagram", "tiktok", "youtube", "pinterest"];
+
+  function parseField(raw, field, label, required) {
+    var text = (raw === null || raw === undefined) ? "" : String(raw).trim();
+    if (text === "") {
+      if (required) {
+        errors.push(label + " is required — enter a number.");
+        errorFields.push(field);
+      }
+      return 0;
+    }
+    if (!/^[+-]?(\d+(\.\d*)?|\.\d+)$/.test(text)) {
+      errors.push(label + " must be a number without commas or symbols (for example 10000 or 2.5).");
+      errorFields.push(field);
+      return 0;
+    }
+    var n = Number(text);
+    if (!isFinite(n)) {
+      errors.push(label + " is too large to calculate — use a smaller number.");
+      errorFields.push(field);
+      return 0;
+    }
+    if (n < 0) {
+      errors.push(label + " cannot be negative — enter 0 or more.");
+      errorFields.push(field);
+      return 0;
+    }
+    return n;
+  }
+
+  function round2(x) {
+    return Math.round((x + Number.EPSILON) * 100) / 100;
+  }
+
+  var platformRaw = (inputs.platform === null || inputs.platform === undefined) ? "instagram" : String(inputs.platform).trim().toLowerCase();
+  var platformKey = PLATFORMS[platformRaw] ? platformRaw : "instagram";
+  if (!PLATFORMS[platformRaw]) {
+    errors.push("Platform must be instagram, tiktok, youtube or pinterest.");
+    errorFields.push("platform");
+  }
+  var platform = PLATFORMS[platformKey];
+
+  var followers = parseField(inputs.followers, "followers", "Followers", true);
+  var reach = parseField(inputs.reach, "reach", "Reach", true);
+  var likes = parseField(inputs.likes, "likes", "Likes", false);
+  var comments = parseField(inputs.comments, "comments", "Comments", false);
+  var saves = parseField(inputs.saves, "saves", "Saves", false);
+  var shares = parseField(inputs.shares, "shares", "Shares", false);
+
+  var result = {
+    ok: false,
+    errors: errors,
+    errorFields: errorFields,
+    warnings: [],
+    values: {
+      platform: platformKey,
+      followers: followers,
+      reach: reach,
+      likes: likes,
+      comments: comments,
+      saves: saves,
+      shares: shares
+    },
+    platformLabel: platform.label,
+    benchmark: {
+      typicalLow: platform.typicalLow,
+      strongLow: platform.strongLow,
+      exceptionalLow: platform.exceptionalLow
+    },
+    benchmarks: platformOrder.map(function (key) {
+      var p = PLATFORMS[key];
+      return { key: p.key, label: p.label, typicalLow: p.typicalLow, strongLow: p.strongLow, exceptionalLow: p.exceptionalLow };
+    }),
+    engagements: 0,
+    erByFollowers: 0,
+    erByReach: 0,
+    followersDefined: followers > 0,
+    reachDefined: reach > 0,
+    rating: { key: "none", label: "Not enough data", note: "Enter followers above 0 to get a rating." }
+  };
+
+  if (errors.length > 0) return result;
+
+  var engagementsRaw = likes + comments + saves + shares;
+  var erFollowersRaw = followers > 0 ? (engagementsRaw / followers) * 100 : 0;
+  var erReachRaw = reach > 0 ? (engagementsRaw / reach) * 100 : 0;
+
+  if (!isFinite(engagementsRaw) || !isFinite(erFollowersRaw) || !isFinite(erReachRaw)) {
+    result.errors.push("These numbers are too large to calculate — reduce followers, reach or the engagement counts.");
+    return result;
+  }
+
+  result.ok = true;
+  result.engagements = round2(engagementsRaw);
+  result.erByFollowers = round2(erFollowersRaw);
+  result.erByReach = round2(erReachRaw);
+
+  if (followers === 0) {
+    result.warnings.push("Followers is 0, so engagement rate by followers is shown as 0.00% and no rating is given — the rate is undefined without followers.");
+  }
+  if (reach === 0) {
+    result.warnings.push("Reach is 0, so engagement rate by reach is shown as 0.00% — the rate is undefined without reach.");
+  }
+  if (followers > 0 && reach > followers) {
+    result.warnings.push("Reach is higher than followers. That happens with shares, ads or a viral post — the calculator uses the numbers exactly as entered.");
+  }
+
+  if (followers > 0) {
+    if (erFollowersRaw < platform.typicalLow) {
+      result.rating = {
+        key: "below",
+        label: "Below typical range",
+        note: "Engagement rate by followers is below the " + platform.label + " typical range of " + platform.typicalLow + "%–" + platform.strongLow + "%. Check whether reach was unusually low, whether the post was paid, and how it compares with your other posts before changing strategy."
+      };
+    } else if (erFollowersRaw < platform.strongLow) {
+      result.rating = {
+        key: "typical",
+        label: "Within typical range",
+        note: "Engagement rate by followers is inside the " + platform.label + " typical range of " + platform.typicalLow + "%–" + platform.strongLow + "%. That is a normal result — look at saves, shares and reach to see what made this post land."
+      };
+    } else if (erFollowersRaw < platform.exceptionalLow) {
+      result.rating = {
+        key: "strong",
+        label: "Strong",
+        note: "Engagement rate by followers is above the " + platform.label + " typical range — strong territory between " + platform.strongLow + "% and " + platform.exceptionalLow + "%. Worth noting the format, hook and posting time so you can repeat it."
+      };
+    } else {
+      result.rating = {
+        key: "exceptional",
+        label: "Exceptional",
+        note: "Engagement rate by followers is at or above the " + platform.label + " exceptional threshold of " + platform.exceptionalLow + "%. Double-check the counts are for a single post and the same time window — spikes like this are rare and worth verifying."
+      };
+    }
+  }
+
+  return result;
+}
+window.calcTool = calcTool;
+</script>
+<script>
+(function () {
+  "use strict";
+  var intFmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
+  function pctText(x) { return Number(x).toFixed(2) + "%"; }
+  function rangeText(lo, hi) { return lo + "% – " + hi + "%"; }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    platform: $("platform"),
+    followers: $("followers"),
+    reach: $("reach"),
+    likes: $("likes"),
+    comments: $("comments"),
+    saves: $("saves"),
+    shares: $("shares")
+  };
+  var fieldKeys = ["platform", "followers", "reach", "likes", "comments", "saves", "shares"];
+  var msgEl = $("result-message");
+  var warnEl = $("warning-note");
+  var ratingEl = $("rating-note");
+  var copyStatus = $("copy-status");
+  var lastResult = null;
+
+  function readInputs() {
+    return {
+      platform: fields.platform.value,
+      followers: fields.followers.value,
+      reach: fields.reach.value,
+      likes: fields.likes.value,
+      comments: fields.comments.value,
+      saves: fields.saves.value,
+      shares: fields.shares.value
+    };
+  }
+
+  function setInvalid(fieldsWithErrors) {
+    fieldKeys.forEach(function (key) {
+      var el = fields[key];
+      if (!el) return;
+      if (fieldsWithErrors.indexOf(key) !== -1) el.setAttribute("aria-invalid", "true");
+      else el.removeAttribute("aria-invalid");
+    });
+  }
+
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+
+  function setDash(ids) {
+    ids.forEach(function (id) { $(id).textContent = "—"; });
+  }
+
+  var valueIds = [
+    "out-er-followers", "out-er-followers-sub", "out-er-reach", "out-er-reach-sub",
+    "out-engagements", "out-engagements-sub", "out-rating", "out-rating-sub",
+    "bd-platform", "bd-followers", "bd-reach", "bd-likes", "bd-comments", "bd-saves", "bd-shares",
+    "bd-engagements", "bd-er-followers", "bd-er-reach", "bd-typical", "bd-strong", "bd-exceptional", "bd-rating"
+  ];
+
+  function highlightBenchmark(platformKey) {
+    ["instagram", "tiktok", "youtube", "pinterest"].forEach(function (key) {
+      var row = $("bench-" + key);
+      if (!row) return;
+      if (key === platformKey) row.classList.add("current");
+      else row.classList.remove("current");
+    });
+  }
+
+  function render(result) {
+    lastResult = result;
+    setInvalid(result.errorFields || []);
+    showErrors(result.errors || []);
+    highlightBenchmark(result.values.platform);
+
+    if (!result.ok) {
+      setDash(valueIds);
+      $("results-sub").textContent = "Fix the highlighted inputs to see your engagement rates.";
+      warnEl.hidden = true;
+      ratingEl.hidden = true;
+      return;
+    }
+
+    var v = result.values;
+    var b = result.benchmark;
+    $("out-er-followers").textContent = pctText(result.erByFollowers);
+    $("out-er-followers-sub").textContent = intFmt.format(result.engagements) + " engagements ÷ " + intFmt.format(v.followers) + " followers × 100";
+    $("out-er-reach").textContent = pctText(result.erByReach);
+    $("out-er-reach-sub").textContent = intFmt.format(result.engagements) + " engagements ÷ " + intFmt.format(v.reach) + " reach × 100";
+    $("out-engagements").textContent = intFmt.format(result.engagements);
+    $("out-engagements-sub").textContent = intFmt.format(v.likes) + " likes + " + intFmt.format(v.comments) + " comments + " + intFmt.format(v.saves) + " saves + " + intFmt.format(v.shares) + " shares";
+    $("out-rating").textContent = result.rating.label;
+    $("out-rating-sub").textContent = v.followers > 0
+      ? "By followers, against the " + result.platformLabel + " reference range"
+      : "Needs followers above 0";
+
+    $("bd-platform").textContent = result.platformLabel;
+    $("bd-followers").textContent = intFmt.format(v.followers);
+    $("bd-reach").textContent = intFmt.format(v.reach);
+    $("bd-likes").textContent = intFmt.format(v.likes);
+    $("bd-comments").textContent = intFmt.format(v.comments);
+    $("bd-saves").textContent = intFmt.format(v.saves);
+    $("bd-shares").textContent = intFmt.format(v.shares);
+    $("bd-engagements").textContent = intFmt.format(result.engagements);
+    $("bd-er-followers").textContent = pctText(result.erByFollowers);
+    $("bd-er-reach").textContent = pctText(result.erByReach);
+    $("bd-typical").textContent = rangeText(b.typicalLow, b.strongLow);
+    $("bd-strong").textContent = rangeText(b.strongLow, b.exceptionalLow);
+    $("bd-exceptional").textContent = b.exceptionalLow + "% and above";
+    $("bd-rating").textContent = result.rating.label;
+
+    $("results-sub").textContent = "For " + intFmt.format(v.followers) + " followers and " + intFmt.format(v.reach) + " reach on " + result.platformLabel + " with " + intFmt.format(result.engagements) + " total engagements.";
+
+    if (result.warnings && result.warnings.length) {
+      warnEl.textContent = result.warnings.join(" ");
+      warnEl.hidden = false;
+    } else {
+      warnEl.hidden = true;
+      warnEl.textContent = "";
+    }
+
+    ratingEl.textContent = result.rating.note;
+    ratingEl.hidden = false;
+  }
+
+  function calculate() {
+    render(window.calcTool(readInputs()));
+  }
+
+  function summaryText(result) {
+    var v = result.values;
+    var b = result.benchmark;
+    var lines = [];
+    lines.push("Influencer Engagement Rate Calculator — Fieldnote");
+    lines.push("Platform: " + result.platformLabel);
+    lines.push("Followers: " + intFmt.format(v.followers) + " | Reach: " + intFmt.format(v.reach));
+    lines.push("Engagements: " + intFmt.format(v.likes) + " likes + " + intFmt.format(v.comments) + " comments + " + intFmt.format(v.saves) + " saves + " + intFmt.format(v.shares) + " shares = " + intFmt.format(result.engagements));
+    lines.push("Engagement rate by followers: " + pctText(result.erByFollowers));
+    lines.push("Engagement rate by reach: " + pctText(result.erByReach));
+    lines.push("Rating (by followers): " + result.rating.label);
+    lines.push("Reference range (" + result.platformLabel + "): typical " + rangeText(b.typicalLow, b.strongLow) + ", strong " + rangeText(b.strongLow, b.exceptionalLow) + ", exceptional " + b.exceptionalLow + "% and above");
+    lines.push("");
+    lines.push("Ranges are Fieldnote planning rules of thumb, not survey data. Engagement rate is a snapshot for one post or campaign window — compare posts on the same account over time.");
+    return lines.join("\n");
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "readonly");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    ta.style.top = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyResult() {
+    if (!lastResult || !lastResult.ok) {
+      copyStatus.textContent = "Fix the inputs first, then copy the result.";
+      return;
+    }
+    var text = summaryText(lastResult);
+    function done(ok) {
+      copyStatus.textContent = ok ? "Result copied to clipboard." : "Copy is blocked in this browser — select the table text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  }
+
+  function resetExample() {
+    fields.platform.value = "instagram";
+    fields.followers.value = "10000";
+    fields.reach.value = "6000";
+    fields.likes.value = "400";
+    fields.comments.value = "50";
+    fields.saves.value = "40";
+    fields.shares.value = "50";
+    copyStatus.textContent = "";
+    calculate();
+  }
+
+  fieldKeys.forEach(function (key) {
+    var evt = key === "platform" ? "change" : "input";
+    fields[key].addEventListener(evt, function () {
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", resetExample);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabric Yardage Calculator — Free Quilting &amp; Sewing Tool | Fieldnote</title>
+<meta name="description" content="Free fabric yardage calculator: enter fabric width, piece size, quantity, seam allowance and waste to get total area, yards needed and a layout estimate by width. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/fabric-yardage-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Fabric Yardage Calculator — Free Quilting &amp; Sewing Tool | Fieldnote">
+<meta property="og:description" content="Free fabric yardage calculator: enter fabric width, piece size, quantity, seam allowance and waste to get total area, yards needed and a layout estimate by width. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/fabric-yardage-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fabric Yardage Calculator — Free Quilting &amp; Sewing Tool | Fieldnote">
+<meta name="twitter:description" content="Free fabric yardage calculator: enter fabric width, piece size, quantity, seam allowance and waste to get total area, yards needed and a layout estimate by width. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.check-field{display:flex;align-items:flex-start;gap:10px;margin-top:14px;padding:11px 13px;border:1.5px solid #CFC8BA;border-radius:12px;background:#fff}
+.check-field input[type="checkbox"]{width:18px;height:18px;margin-top:3px;accent-color:var(--teal-dark);flex:none}
+.check-field label{font-size:14px;font-weight:700;line-height:1.4;cursor:pointer}
+.check-field .hint{display:block;font-weight:400;margin-top:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:7px 13px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-size:13px;background:#F1EDE5;padding:1px 5px;border-radius:5px;color:var(--ink)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Fabric Yardage Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Quilting &amp; sewing calculator · No sign-up</div>
+      <h1>Fabric Yardage Calculator</h1>
+      <p class="lede">Work out how much fabric a sewing or quilting project needs: enter your fabric width, finished piece size, quantity, seam allowance and waste to see total area, yards needed and how the pieces pack across the bolt.</p>
+      <p class="hero-note">Enter the fabric width selvedge to selvedge, the finished size of one piece, how many you need, your seam allowance per side and a waste percentage. The calculator returns total cut area, fabric area, base length, yards needed, a rounded-up purchase amount and a layout estimate by width, with notes for directional prints. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your fabric &amp; pieces</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="field">
+            <label for="fabric-width">Fabric width (inches, selvedge to selvedge)</label>
+            <input id="fabric-width" type="number" inputmode="decimal" step="0.5" min="6" max="200" value="44" placeholder="44">
+            <span class="hint">Typical quilting cotton is 44/45 in wide, home decor 54 in, wide backing 108 in. The calculator reserves 1 in for the selvedges (0.5 in each side).</span>
+          </div>
+          <div class="field">
+            <span class="field-label" id="width-presets-label">Fabric width presets</span>
+            <div class="preset-row" role="group" aria-labelledby="width-presets-label">
+              <button type="button" class="preset-btn" data-width="44" aria-pressed="true">44/45 in quilting cotton</button>
+              <button type="button" class="preset-btn" data-width="54" aria-pressed="false">54 in home decor</button>
+              <button type="button" class="preset-btn" data-width="60" aria-pressed="false">60 in wide cotton</button>
+              <button type="button" class="preset-btn" data-width="108" aria-pressed="false">108 in wide back</button>
+            </div>
+          </div>
+
+          <div class="form-subhead">Finished piece size</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="piece-length">Piece length (inches)</label>
+              <input id="piece-length" type="number" inputmode="decimal" step="0.125" min="0.5" max="200" value="12" placeholder="12">
+            </div>
+            <div class="field">
+              <label for="piece-width">Piece width (inches)</label>
+              <input id="piece-width" type="number" inputmode="decimal" step="0.125" min="0.5" max="200" value="12" placeholder="12">
+            </div>
+          </div>
+          <p class="hint" style="margin-top:-8px;margin-bottom:14px">Finished size after sewing — the size the piece will be in the quilt or project. Seam allowance is added to both dimensions below.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="quantity">Quantity (pieces)</label>
+              <input id="quantity" type="number" inputmode="numeric" step="1" min="1" max="1000" value="30" placeholder="30">
+            </div>
+            <div class="field">
+              <label for="seam-allowance">Seam allowance per side (in)</label>
+              <input id="seam-allowance" type="number" inputmode="decimal" step="0.05" min="0" max="2" value="0.25" placeholder="0.25">
+              <span class="hint">0.25 in is a standard 1/4 in piecing seam.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="waste">Waste allowance (%)</label>
+            <input id="waste" type="number" inputmode="decimal" step="1" min="0" max="50" value="15" placeholder="15">
+            <span class="hint">Extra fabric for squaring up, trimming, miscuts and motif matching. 10–15% is a common cushion for clean fabric; directional prints and loose weaves often want more.</span>
+          </div>
+
+          <div class="check-field">
+            <input id="directional" type="checkbox">
+            <label for="directional">Directional print — keep every piece in the same orientation
+              <span class="hint">Tick this for one-way prints, stripes, plaids or motifs with a top and bottom. The calculator will not rotate pieces to save length.</span>
+            </label>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate yardage</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset worked example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your fabric estimate</h2>
+          <p class="panel-sub" id="results-sub">For 30 pieces finished at 12 × 12 in from 44 in wide fabric with a 0.25 in seam allowance and 15% waste.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Yards needed (with waste)</div>
+              <div class="v" id="out-yards">—</div>
+              <div class="s" id="out-yards-sub">Includes waste allowance</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Buy (rounded up to 1/8 yd)</div>
+              <div class="v" id="out-buy">—</div>
+              <div class="s" id="out-buy-sub">Nearest 1/8 yard</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total cut area of pieces</div>
+              <div class="v" id="out-piece-area">—</div>
+              <div class="s" id="out-piece-area-sub">Pieces × cut length × cut width</div>
+            </div>
+            <div class="stat">
+              <div class="k">Fabric area needed</div>
+              <div class="v" id="out-fabric-area">—</div>
+              <div class="s" id="out-fabric-area-sub">Usable width × total length</div>
+            </div>
+            <div class="stat">
+              <div class="k">Base fabric length</div>
+              <div class="v" id="out-base">—</div>
+              <div class="s" id="out-base-sub">Rows × cut length, before waste</div>
+            </div>
+            <div class="stat">
+              <div class="k">Pieces across the width</div>
+              <div class="v" id="out-across">—</div>
+              <div class="s" id="out-across-sub">Per row across usable width</div>
+            </div>
+          </div>
+
+          <div class="note" id="layout-note"></div>
+          <div class="note" id="directional-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Fabric yardage estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Fabric width (selvedge to selvedge)</td><td class="num" id="bd-width">—</td></tr>
+                <tr><td>Usable width (after 1 in selvedge allowance)</td><td class="num" id="bd-usable">—</td></tr>
+                <tr><td>Finished piece size</td><td class="num" id="bd-finished">—</td></tr>
+                <tr><td>Seam allowance per side</td><td class="num" id="bd-seam">—</td></tr>
+                <tr class="sub"><td>Cut size per piece</td><td class="num" id="bd-cut">—</td></tr>
+                <tr><td>Quantity</td><td class="num" id="bd-quantity">—</td></tr>
+                <tr><td>Pieces across usable width</td><td class="num" id="bd-across">—</td></tr>
+                <tr><td>Rows needed</td><td class="num" id="bd-rows">—</td></tr>
+                <tr><td>Layout orientation</td><td class="num" id="bd-orientation">—</td></tr>
+                <tr><td>Strip left over beside each row</td><td class="num" id="bd-remainder">—</td></tr>
+                <tr><td>Base fabric length (no waste)</td><td class="num" id="bd-base">—</td></tr>
+                <tr><td>Waste allowance</td><td class="num" id="bd-waste">—</td></tr>
+                <tr class="sub"><td>Total fabric length</td><td class="num" id="bd-total-length">—</td></tr>
+                <tr><td>Total cut area of pieces</td><td class="num" id="bd-piece-area">—</td></tr>
+                <tr><td>Fabric area needed (incl. waste)</td><td class="num" id="bd-fabric-area">—</td></tr>
+                <tr><td>Yards needed</td><td class="num" id="bd-yards">—</td></tr>
+                <tr class="total"><td>Buy (rounded up to 1/8 yd)</td><td class="num" id="bd-buy">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates, not a guarantee. Real yardage varies with fabric width, shrinkage, print repeat, seam allowance and how you lay out the pieces. Measure your fabric after prewashing and cut a test piece before cutting the whole project. Backing, batting and binding are not included — calculate those separately.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the fabric yardage calculator works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>First add seam allowance to the finished piece: <code>cut length = finished length + 2 × seam allowance</code> and <code>cut width = finished width + 2 × seam allowance</code>. Next reserve 1 inch for the selvedges: <code>usable width = fabric width − 1</code>.</p>
+          <p>Pieces across one row: <code>floor(usable width ÷ cut width)</code>. Rows needed: <code>ceil(quantity ÷ pieces across)</code>. Base length: <code>rows × cut length</code>. Add waste: <code>total length = base length × (1 + waste % ÷ 100)</code>. Yards needed: <code>total length ÷ 36</code>, then rounded up to the nearest 1/8 yard to buy.</p>
+          <p>For rectangular pieces the tool also tries rotating every piece 90° (cut length across the fabric width) and keeps whichever orientation uses less fabric, unless the directional print box is ticked.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1: 30 quilt squares</h3>
+          <p><strong>30 pieces finished at 12 × 12 in, 44 in wide fabric, 0.25 in seam allowance per side, 15% waste.</strong></p>
+          <ul>
+            <li>Cut size = 12 + 2 × 0.25 = 12.5 in square; usable width = 44 − 1 = 43 in.</li>
+            <li>Pieces across = ⌊43 ÷ 12.5⌋ = 3; 3 × 12.5 = 37.5 in used, 5.5 in left beside each row.</li>
+            <li>Rows = ⌈30 ÷ 3⌉ = 10; base length = 10 × 12.5 = 125 in.</li>
+            <li>Waste = 125 × 0.15 = 18.75 in; total length = 143.75 in.</li>
+            <li>Yards needed = 143.75 ÷ 36 = 3.99 yd → buy 4 yd (nearest 1/8 yd up).</li>
+            <li>Total cut area = 30 × 12.5 × 12.5 = 4,687.5 sq in; fabric area = 143.75 × 43 = 6,181.25 sq in.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2: 40 charm squares</h3>
+          <p><strong>40 pieces finished at 5 × 5 in, 44 in wide fabric, 0.25 in seam allowance per side, 15% waste.</strong></p>
+          <ul>
+            <li>Cut size = 5 + 0.5 = 5.5 in square; usable width = 43 in.</li>
+            <li>Pieces across = ⌊43 ÷ 5.5⌋ = 7; 7 × 5.5 = 38.5 in used, 4.5 in left beside each row.</li>
+            <li>Rows = ⌈40 ÷ 7⌉ = 6; base length = 6 × 5.5 = 33 in.</li>
+            <li>Waste = 33 × 0.15 = 4.95 in; total length = 37.95 in.</li>
+            <li>Yards needed = 37.95 ÷ 36 = 1.054 yd → buy 1-1/8 yd (1.125 yd).</li>
+            <li>Total cut area = 40 × 5.5 × 5.5 = 1,210 sq in; fabric area = 37.95 × 43 = 1,631.85 sq in.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Notes on directional prints</h3>
+          <ul>
+            <li>One-way prints, stripes, plaids and motifs with a clear top and bottom cannot be rotated. Tick the directional print box so every piece stays in the orientation you entered.</li>
+            <li>When directional prints are allowed to rotate, the layout estimate may turn pieces 90° to save fabric. Check the layout note: if it says rotated, a directional fabric needs the unrotated length instead.</li>
+            <li>Add 10–20% waste for motif matching and trimming on directional or large-repeat prints, and sketch the layout before cutting.</li>
+            <li>Stripes and borders sometimes need to be cut lengthwise along the fabric rather than across the width. If so, enter the fabric width as the lengthwise measurement you can cut from, or plan those strips separately.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Fabric width is measured selvedge to selvedge and the tool reserves 1 inch total for the selvedges. If your selvedges are wider or you have already trimmed them, adjust the width you enter.</li>
+            <li>Seam allowance is added to both sides of both dimensions: a 1/4 in seam allowance adds 1/2 in to length and 1/2 in to width.</li>
+            <li>All pieces are assumed identical rectangles or squares laid out in straight rows on a single fabric. Shaped pieces, fussy cutting, pattern repeats and pieced backings need extra fabric.</li>
+            <li>Waste covers trimming, squaring up and miscuts; it is not a substitute for a layout sketch on directional or large-print fabric.</li>
+            <li>Backing, batting, binding, thread and notions are not included.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Edge cases and validation</h3>
+          <ul>
+            <li><strong>0% waste:</strong> valid — the estimate equals the base length with no cushion.</li>
+            <li><strong>Zero seam allowance:</strong> valid, but most pieced quilts use a 1/4 in seam; the tool warns when seam allowance is 0.</li>
+            <li><strong>Piece too wide for the fabric:</strong> rejected with a clear message if neither orientation fits across the usable width.</li>
+            <li><strong>Blank, negative, zero, fractional quantity or non-numeric inputs:</strong> rejected with a message instead of returning NaN or Infinity.</li>
+            <li><strong>Rounding:</strong> yards needed is shown to two decimals; the buy amount rounds up to the nearest 1/8 yard (0.125 yd).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your stash and projects organized</h2><span>Fieldnote tools</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote product</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Know what you own, what it cost and when each warranty runs out. A formula-driven Excel workbook with room-by-room totals — useful for cataloguing fabric, machines, tools and appliances alike.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free Fieldnote resources</div>
+          <h3>More free tools &amp; cheat sheets</h3>
+          <p>Browse the rest of the free Fieldnote calculators and printable cheat sheets, or read the <a href="../blog/quilting-cutting-plan-guide.html">quilting cutting plan guide</a> for block math, cutting diagrams and project cost tracking.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free resources</a>
+            <a class="btn ghost small" href="../index.html">Storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+(function () {
+  function isBlank(v) {
+    return v === undefined || v === null || (typeof v === "string" && v.trim() === "");
+  }
+  function parseNumber(v) {
+    if (typeof v === "number") return Number.isFinite(v) ? v : NaN;
+    if (typeof v === "string") {
+      var t = v.trim();
+      if (t === "") return NaN;
+      var n = Number(t);
+      return Number.isFinite(n) ? n : NaN;
+    }
+    return NaN;
+  }
+  function round(n, places) {
+    var f = Math.pow(10, places);
+    return Math.round((n + Number.EPSILON) * f) / f;
+  }
+
+  var SELVEDGE_ALLOWANCE = 1;
+
+  function calcTool(inputs) {
+    inputs = inputs || {};
+    var errors = [];
+    var warnings = [];
+
+    function readField(key, label, min, max, required, integer) {
+      var raw = inputs[key];
+      if (isBlank(raw)) {
+        if (required) errors.push(label + " is required.");
+        return null;
+      }
+      var n = parseNumber(raw);
+      if (!Number.isFinite(n)) {
+        errors.push(label + " must be a number.");
+        return null;
+      }
+      if (n < 0) {
+        errors.push(label + " cannot be negative.");
+        return null;
+      }
+      if (n < min) {
+        errors.push(label + " must be at least " + min + ".");
+        return null;
+      }
+      if (n > max) {
+        errors.push(label + " must be " + max + " or less.");
+        return null;
+      }
+      if (integer && Math.abs(n - Math.round(n)) > 1e-9) {
+        errors.push(label + " must be a whole number.");
+        return null;
+      }
+      return n;
+    }
+
+    var fabricWidth = readField("fabricWidth", "Fabric width", 6, 200, true, false);
+    var pieceLength = readField("pieceLength", "Piece length", 0.5, 200, true, false);
+    var pieceWidth = readField("pieceWidth", "Piece width", 0.5, 200, true, false);
+    var quantity = readField("quantity", "Quantity", 1, 1000, true, true);
+    var seamAllowance = readField("seamAllowance", "Seam allowance", 0, 2, true, false);
+    var wastePct = readField("wastePct", "Waste", 0, 50, true, false);
+    var directional = inputs.directional === true || inputs.directional === "true" || inputs.directional === 1;
+
+    if (errors.length > 0) {
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+
+    var usableWidth = fabricWidth - SELVEDGE_ALLOWANCE;
+    if (!(usableWidth > 0)) {
+      errors.push("Fabric width is too narrow after the 1 in selvedge allowance.");
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+
+    var cutLength = pieceLength + 2 * seamAllowance;
+    var cutWidth = pieceWidth + 2 * seamAllowance;
+
+    function layoutFor(acrossDim, alongDim) {
+      var across = Math.floor((usableWidth + 1e-9) / acrossDim);
+      if (across < 1) {
+        return { valid: false, across: 0, rows: null, lengthIn: null, remainderIn: null, acrossDim: acrossDim, alongDim: alongDim };
+      }
+      var rows = Math.ceil(quantity / across);
+      var lengthIn = rows * alongDim;
+      return {
+        valid: true,
+        across: across,
+        rows: rows,
+        lengthIn: lengthIn,
+        remainderIn: usableWidth - across * acrossDim,
+        acrossDim: acrossDim,
+        alongDim: alongDim
+      };
+    }
+
+    var layoutA = layoutFor(cutWidth, cutLength);
+    var layoutB = layoutFor(cutLength, cutWidth);
+
+    if (!layoutA.valid && !layoutB.valid) {
+      errors.push("The cut piece (" + round(cutLength, 2) + " × " + round(cutWidth, 2) + " in) does not fit across the " + round(usableWidth, 2) + " in usable fabric width. Use wider fabric or split the piece.");
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+    if (directional && !layoutA.valid) {
+      errors.push("Directional print: the cut width (" + round(cutWidth, 2) + " in) does not fit across the " + round(usableWidth, 2) + " in usable fabric width, and pieces cannot be rotated. Use wider fabric or split the piece.");
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+
+    var rotated = false;
+    var chosen;
+    if (directional) {
+      chosen = layoutA;
+    } else if (!layoutA.valid) {
+      chosen = layoutB;
+      rotated = true;
+    } else if (!layoutB.valid) {
+      chosen = layoutA;
+    } else if (layoutB.lengthIn < layoutA.lengthIn - 1e-9) {
+      chosen = layoutB;
+      rotated = true;
+    } else {
+      chosen = layoutA;
+    }
+
+    var piecesPerRow = chosen.across;
+    var rows = chosen.rows;
+    var remainderAcrossIn = chosen.remainderIn;
+    var baseLengthIn = chosen.lengthIn;
+    var wasteIn = baseLengthIn * (wastePct / 100);
+    var totalLengthIn = baseLengthIn + wasteIn;
+    var yardsNeeded = totalLengthIn / 36;
+    var yardsToBuy = Math.ceil((yardsNeeded - 1e-9) * 8) / 8;
+    if (yardsToBuy < 0.125) yardsToBuy = 0.125;
+    var totalPieceAreaSqIn = quantity * cutLength * cutWidth;
+    var fabricAreaSqIn = totalLengthIn * usableWidth;
+    var wasteAreaSqIn = wasteIn * usableWidth;
+
+    var orientation = rotated ? "Rotated 90°" : "As entered";
+    var orientationLong = rotated
+      ? "Rotated 90° (piece length across the fabric width)"
+      : "As entered (piece width across the fabric width)";
+
+    var layoutNote;
+    if (rotated) {
+      layoutNote = "Layout by width: the pieces are rotated 90° so the " + round(cutLength, 2) + " in cut length runs across the " + round(usableWidth, 2) + " in usable width. That fits " + piecesPerRow + " piece(s) per row and needs " + rows + " row(s) × " + round(cutWidth, 2) + " in = " + round(baseLengthIn, 2) + " in of fabric. ";
+      if (layoutA.valid) {
+        layoutNote += "Unrotated, the layout would need " + round(layoutA.lengthIn, 2) + " in.";
+      } else {
+        layoutNote += "Unrotated, the pieces would not fit across the width at all.";
+      }
+    } else {
+      layoutNote = "Layout by width: " + piecesPerRow + " piece(s) fit across the " + round(usableWidth, 2) + " in usable width (" + round(cutWidth, 2) + " in each), leaving " + round(remainderAcrossIn, 2) + " in beside each row. " + quantity + " piece(s) need " + rows + " row(s) × " + round(cutLength, 2) + " in = " + round(baseLengthIn, 2) + " in of fabric. ";
+      if (directional) {
+        layoutNote += "Directional print: pieces are not rotated.";
+      } else if (layoutB.valid) {
+        layoutNote += "Rotating the pieces 90° would need " + round(layoutB.lengthIn, 2) + " in.";
+      } else {
+        layoutNote += "Rotating the pieces 90° does not fit across this width.";
+      }
+    }
+
+    var directionalNote;
+    if (directional) {
+      directionalNote = "Directional print: every piece stays in the orientation you entered and none are rotated. Check the print repeat before cutting and add 10–20% waste if you need to match motifs; one-way prints, stripes and borders may also need to be cut lengthwise.";
+    } else {
+      directionalNote = "Directional prints: this estimate assumes pieces may be rotated 90° to fit the fabric width. For one-way prints, stripes, plaids or motifs with a top and bottom, tick the directional print box so every piece stays in the same orientation, and add extra waste for motif matching.";
+    }
+
+    if (wastePct === 0) {
+      warnings.push("Waste is 0%. Add 10–15% for squaring up, trimming and miscuts unless you have already allowed for them.");
+    }
+    if (directional && wastePct < 10) {
+      warnings.push("Directional print with " + wastePct + "% waste: add 10–20% for motif matching and trimming.");
+    }
+    if (seamAllowance === 0) {
+      warnings.push("Seam allowance is 0: cut sizes equal finished sizes. Most pieced quilts use a 1/4 in seam allowance per side.");
+    }
+    if (wastePct > 30) {
+      warnings.push("Waste is " + wastePct + "%, which is generous. Double-check whether the extra is for a large print repeat or fussy cutting.");
+    }
+    if (yardsToBuy >= 20) {
+      warnings.push("This estimate needs " + yardsToBuy + " yards. Double-check the piece size, quantity and fabric width before buying.");
+    }
+
+    var values = {
+      fabricWidth: fabricWidth,
+      selvedgeAllowance: SELVEDGE_ALLOWANCE,
+      usableWidth: usableWidth,
+      pieceLength: pieceLength,
+      pieceWidth: pieceWidth,
+      cutLength: cutLength,
+      cutWidth: cutWidth,
+      quantity: quantity,
+      seamAllowance: seamAllowance,
+      wastePct: wastePct,
+      directional: directional,
+      piecesPerRow: piecesPerRow,
+      rows: rows,
+      rotated: rotated,
+      orientation: orientation,
+      orientationLong: orientationLong,
+      remainderAcrossIn: remainderAcrossIn,
+      baseLengthIn: baseLengthIn,
+      wasteIn: wasteIn,
+      totalLengthIn: totalLengthIn,
+      yardsNeeded: yardsNeeded,
+      yardsToBuy: yardsToBuy,
+      totalPieceAreaSqIn: totalPieceAreaSqIn,
+      fabricAreaSqIn: fabricAreaSqIn,
+      wasteAreaSqIn: wasteAreaSqIn,
+      layoutA: layoutA,
+      layoutB: layoutB,
+      layoutNote: layoutNote,
+      directionalNote: directionalNote
+    };
+
+    var summary = [
+      "Fabric yardage estimate",
+      "Fabric: " + fabricWidth + " in wide (" + round(usableWidth, 2) + " in usable after 1 in selvedge allowance)",
+      "Piece: " + pieceLength + " × " + pieceWidth + " in finished → " + round(cutLength, 2) + " × " + round(cutWidth, 2) + " in cut (" + seamAllowance + " in seam allowance per side)",
+      "Quantity: " + quantity + " piece(s)",
+      "Layout: " + piecesPerRow + " per row × " + rows + " row(s), " + orientationLong,
+      "Base fabric length: " + round(baseLengthIn, 2) + " in",
+      "Waste (" + wastePct + "%): " + round(wasteIn, 2) + " in",
+      "Total fabric length: " + round(totalLengthIn, 2) + " in",
+      "Yards needed: " + round(yardsNeeded, 2) + " yd",
+      "Buy (rounded up to 1/8 yd): " + round(yardsToBuy, 3) + " yd",
+      "Total cut area of pieces: " + round(totalPieceAreaSqIn, 2) + " sq in",
+      "Fabric area needed: " + round(fabricAreaSqIn, 2) + " sq in",
+      "Layout note: " + layoutNote,
+      "Directional prints: " + directionalNote,
+      "Estimate only — measure your fabric and test your seam allowance before cutting. Backing, batting and binding are not included."
+    ].join("\n");
+
+    return { ok: true, errors: errors, warnings: warnings, values: values, summary: summary };
+  }
+
+  if (typeof window !== "undefined") {
+    window.calcTool = calcTool;
+  }
+})();
+</script>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var widthEl = $("fabric-width");
+  var lengthEl = $("piece-length"), pieceWidthEl = $("piece-width");
+  var quantityEl = $("quantity"), seamEl = $("seam-allowance"), wasteEl = $("waste");
+  var directionalEl = $("directional");
+  var copyStatus = $("copy-status");
+  var lastSummary = "";
+  var lastResult = null;
+
+  var DEFAULTS = {
+    fabricWidth: "44",
+    pieceLength: "12",
+    pieceWidth: "12",
+    quantity: "30",
+    seamAllowance: "0.25",
+    waste: "15",
+    directional: false
+  };
+
+  function fmt(n, places) {
+    if (!Number.isFinite(n)) return "—";
+    return n.toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
+  }
+  function fmtInt(n) { return Number.isFinite(n) ? Math.round(n).toLocaleString("en-US") : "—"; }
+  function esc(s) {
+    return String(s).replace(/[<>&]/g, function (c) { return { "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]; });
+  }
+
+  function syncPresets() {
+    var w = parseFloat(widthEl.value);
+    document.querySelectorAll(".preset-btn").forEach(function (btn) {
+      var match = parseFloat(btn.getAttribute("data-width")) === w;
+      btn.setAttribute("aria-pressed", match ? "true" : "false");
+    });
+  }
+
+  function readInputs() {
+    return {
+      fabricWidth: widthEl.value,
+      pieceLength: lengthEl.value,
+      pieceWidth: pieceWidthEl.value,
+      quantity: quantityEl.value,
+      seamAllowance: seamEl.value,
+      wastePct: wasteEl.value,
+      directional: directionalEl.checked
+    };
+  }
+
+  function clearOutputs() {
+    ["out-yards", "out-buy", "out-piece-area", "out-fabric-area", "out-base", "out-across"].forEach(function (id) { $(id).textContent = "—"; });
+    ["out-yards-sub", "out-buy-sub", "out-piece-area-sub", "out-fabric-area-sub", "out-base-sub", "out-across-sub"].forEach(function (id) { $(id).textContent = "—"; });
+    ["bd-width", "bd-usable", "bd-finished", "bd-seam", "bd-cut", "bd-quantity", "bd-across", "bd-rows", "bd-orientation", "bd-remainder", "bd-base", "bd-waste", "bd-total-length", "bd-piece-area", "bd-fabric-area", "bd-yards", "bd-buy"].forEach(function (id) { $(id).textContent = "—"; });
+  }
+
+  function calculate() {
+    var result = window.calcTool(readInputs());
+    lastResult = result;
+    var msgEl = $("result-message");
+    var warnEl = $("warning-message");
+    var v = result.values;
+
+    if (!result.ok) {
+      msgEl.hidden = false;
+      msgEl.innerHTML = "<strong>Check your inputs:</strong> " + result.errors.map(function (e) { return "<span>" + esc(e) + "</span>"; }).join(" ");
+      warnEl.hidden = true;
+      $("results-sub").textContent = "Fix the highlighted inputs to see a fabric estimate.";
+      $("layout-note").textContent = "Enter valid fabric, piece, quantity, seam allowance and waste values to see the layout estimate.";
+      $("directional-note").textContent = "Directional print notes appear here once the inputs are valid.";
+      clearOutputs();
+      lastSummary = "";
+      return;
+    }
+
+    msgEl.hidden = true;
+    if (result.warnings.length) {
+      warnEl.hidden = false;
+      warnEl.innerHTML = "<strong>Worth a look:</strong> " + result.warnings.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ");
+    } else {
+      warnEl.hidden = true;
+    }
+
+    $("results-sub").textContent = "For " + v.quantity + " piece(s) finished at " + v.pieceLength + " × " + v.pieceWidth + " in from " + v.fabricWidth + " in wide fabric with a " + v.seamAllowance + " in seam allowance and " + v.wastePct + "% waste.";
+
+    $("out-yards").textContent = fmt(v.yardsNeeded, 2) + " yd";
+    $("out-yards-sub").textContent = "Total length " + fmt(v.totalLengthIn, 2) + " in ÷ 36";
+    $("out-buy").textContent = fmt(v.yardsToBuy, 3).replace(/0+$/, "").replace(/\.$/, "") + " yd";
+    $("out-buy-sub").textContent = "Rounded up from " + fmt(v.yardsNeeded, 2) + " yd to the nearest 1/8 yd";
+    $("out-piece-area").textContent = fmt(v.totalPieceAreaSqIn, 1) + " sq in";
+    $("out-piece-area-sub").textContent = v.quantity + " × " + fmt(v.cutLength, 2) + " × " + fmt(v.cutWidth, 2) + " in cut size";
+    $("out-fabric-area").textContent = fmt(v.fabricAreaSqIn, 1) + " sq in";
+    $("out-fabric-area-sub").textContent = fmt(v.usableWidth, 2) + " in usable × " + fmt(v.totalLengthIn, 2) + " in";
+    $("out-base").textContent = fmt(v.baseLengthIn, 2) + " in";
+    $("out-base-sub").textContent = v.rows + " row(s) × " + fmt(v.rotated ? v.cutWidth : v.cutLength, 2) + " in, before waste";
+    $("out-across").textContent = String(v.piecesPerRow);
+    $("out-across-sub").textContent = fmt(v.usableWidth, 2) + " in usable ÷ " + fmt(v.rotated ? v.cutLength : v.cutWidth, 2) + " in = " + v.piecesPerRow + " across, " + fmt(v.remainderAcrossIn, 2) + " in left";
+
+    $("layout-note").textContent = v.layoutNote;
+    $("directional-note").textContent = v.directionalNote;
+
+    $("bd-width").textContent = fmt(v.fabricWidth, 2) + " in";
+    $("bd-usable").textContent = fmt(v.usableWidth, 2) + " in";
+    $("bd-finished").textContent = fmt(v.pieceLength, 2) + " × " + fmt(v.pieceWidth, 2) + " in";
+    $("bd-seam").textContent = fmt(v.seamAllowance, 2) + " in per side";
+    $("bd-cut").textContent = fmt(v.cutLength, 2) + " × " + fmt(v.cutWidth, 2) + " in";
+    $("bd-quantity").textContent = String(v.quantity);
+    $("bd-across").textContent = String(v.piecesPerRow);
+    $("bd-rows").textContent = String(v.rows);
+    $("bd-orientation").textContent = v.orientation;
+    $("bd-remainder").textContent = fmt(v.remainderAcrossIn, 2) + " in";
+    $("bd-base").textContent = fmt(v.baseLengthIn, 2) + " in";
+    $("bd-waste").textContent = fmt(v.wastePct, 1) + "% = " + fmt(v.wasteIn, 2) + " in";
+    $("bd-total-length").textContent = fmt(v.totalLengthIn, 2) + " in";
+    $("bd-piece-area").textContent = fmt(v.totalPieceAreaSqIn, 2) + " sq in";
+    $("bd-fabric-area").textContent = fmt(v.fabricAreaSqIn, 2) + " sq in";
+    $("bd-yards").textContent = fmt(v.yardsNeeded, 3) + " yd";
+    $("bd-buy").textContent = fmt(v.yardsToBuy, 3).replace(/0+$/, "").replace(/\.$/, "") + " yd";
+
+    lastSummary = result.summary;
+  }
+
+  document.querySelectorAll(".preset-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      widthEl.value = btn.getAttribute("data-width");
+      syncPresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  [widthEl, lengthEl, pieceWidthEl, quantityEl, seamEl, wasteEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      if (el === widthEl) syncPresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+  directionalEl.addEventListener("change", function () {
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("reset-btn").addEventListener("click", function () {
+    widthEl.value = DEFAULTS.fabricWidth;
+    lengthEl.value = DEFAULTS.pieceLength;
+    pieceWidthEl.value = DEFAULTS.pieceWidth;
+    quantityEl.value = DEFAULTS.quantity;
+    seamEl.value = DEFAULTS.seamAllowance;
+    wasteEl.value = DEFAULTS.waste;
+    directionalEl.checked = DEFAULTS.directional;
+    syncPresets();
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  syncPresets();
+  calculate();
+})();
+</script>
+</body>
+</html>

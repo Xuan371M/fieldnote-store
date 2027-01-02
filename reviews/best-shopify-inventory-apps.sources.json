@@ -1,0 +1,575 @@
+{
+  "page": "store/site/reviews/best-shopify-inventory-apps.html",
+  "primary_keyword": "best shopify inventory apps",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, feature and policy claims were checked against the providers' official pricing, product, help and Shopify App Store pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans and features change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on official Shopify (shopify.com, help.shopify.com, apps.shopify.com), Inventory Planner, Cin7 and ShipBob pages are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or feature names from the source. Where official pages disagree (Inventory Planner onboarding time: 'Go live in 4 weeks (on average)' in the pricing body vs 'Live in 5-6 weeks' in the site header), the discrepancy is recorded. Pros, cons and verdicts are editorial assessments based on these cited facts, not hands-on lab scores, user surveys or ratings. Stocky is covered because the brief asks about it, but official Shopify help pages state it was retired on August 31, 2026 and delisted from the App Store on February 2, 2026, so it is not recommended as a current option.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:shopify:pricing}}",
+      "program": "Shopify",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "Shopify plan pricing links in the comparison intro, pricing section and verdict CTA row",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:shopify:inventory}}",
+      "program": "Shopify",
+      "destination": "inventory",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "Shopify native inventory management link in the stock sync and purchase order sections",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:shopify:pos}}",
+      "program": "Shopify",
+      "destination": "pos",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "Shopify POS Pro link in the barcode/reporting section and verdict CTA row",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:inventoryplanner:demo}}",
+      "program": "Inventory Planner",
+      "destination": "demo",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "Inventory Planner demo/quote link in the pricing section, verdict and CTA row",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:inventoryplanner:pricing}}",
+      "program": "Inventory Planner",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "Inventory Planner pricing link in the comparison table intro and pricing section",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:cin7:pricing}}",
+      "program": "Cin7 Core",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "Cin7 Core pricing link in the pricing section, verdict and CTA row",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:cin7:trial}}",
+      "program": "Cin7 Core",
+      "destination": "trial",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "Cin7 Core free-trial link in the verdict CTA row",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:shipbob:quote}}",
+      "program": "ShipBob",
+      "destination": "quote",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "ShipBob quote link in the pricing section, verdict and CTA row",
+      "rel": "sponsored nofollow"
+    },
+    {
+      "token": "{{AFFILIATE:shipbob:inventory}}",
+      "program": "ShipBob",
+      "destination": "inventory",
+      "status": "placeholder — affiliate account/tracking link not connected",
+      "purpose": "ShipBob inventory management link in the stock sync section",
+      "rel": "sponsored nofollow"
+    }
+  ],
+  "claims": [
+    {
+      "id": "sh-native-overview",
+      "provider": "Shopify",
+      "claim": "Shopify includes built-in inventory management on its plans",
+      "value": "Built-in inventory management for stock across locations, purchase orders, transfers, marketplace sync and ABC analysis",
+      "quote": "Master your inventory, right here on Shopify — Meet demand, tackle complexity, and reduce costs with Shopify's built-in inventory solutions.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-stock-levels",
+      "provider": "Shopify",
+      "claim": "Shopify shows stock status across locations",
+      "value": "On hand, damaged, reserved, committed to orders and incoming stock are visible across locations",
+      "quote": "See what's on hand and ready to sell across locations, as well as what inventory is damaged, reserved, committed to orders, or incoming.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-po-transfers",
+      "provider": "Shopify",
+      "claim": "Shopify admin supports supplier purchase orders and location transfers",
+      "value": "Supplier purchase orders and transfers across locations update stock levels",
+      "quote": "Keep track of supplier purchase orders and move inventory across locations with transfers to automatically update stock levels.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-order-types",
+      "provider": "Shopify",
+      "claim": "Shopify tracks inventory across order types",
+      "value": "In-person, B2B, bundles, subscriptions, drafts and pre-orders",
+      "quote": "Manage and track inventory for all types of orders, such as in-person sales, B2B, bundles, subscriptions, drafts, and pre-orders.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-abc",
+      "provider": "Shopify",
+      "claim": "Shopify offers ABC inventory analysis reporting",
+      "value": "ABC inventory analysis report for reorder decisions",
+      "quote": "Reports like ABC inventory analysis offer clear metrics to help you make smarter purchasing decisions as you reorder.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-marketplace-sync",
+      "provider": "Shopify",
+      "claim": "Shopify syncs inventory across sales channels and marketplaces",
+      "value": "Real-time sync across TikTok, YouTube, Facebook, Instagram, Amazon, Target, Walmart and eBay",
+      "quote": "Effortlessly sync your inventory in real-time across top social channels and marketplaces like TikTok, YouTube, Facebook, Instagram, Amazon, Target, Walmart, and eBay.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-pos-pro-features",
+      "provider": "Shopify",
+      "claim": "Shopify POS Pro adds receiving, sales suggestions, advanced forecasts and barcode stock counts",
+      "value": "POS Pro: receive stock transfers/orders on POS; sales suggestion page; advanced POS reports; barcode scanning for physical stock counts",
+      "quote": "Receive directly on POS — Enable staff to quickly receive stock transfers and orders from suppliers directly from the POS interface. ... Move stale inventory — Use the sales suggestion page to identify non-selling products and free up cash and inventory. ... Get advanced forecasts — Identify trends and confidently reorder the right products with advanced POS reports. ... Keep counts accurate — Use barcode scanning to perform physical stock counts and accurately track what's in store.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-flow",
+      "provider": "Shopify",
+      "claim": "Shopify Flow can automate inventory tasks",
+      "value": "Automatic inventory workflows such as restocking alerts or hiding out-of-stock products",
+      "quote": "Automate inventory tasks — Set up automatic inventory workflows based on your business needs, like restocking alerts or hiding out-of-stock products.",
+      "source_url": "https://www.shopify.com/inventory-management",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-pricing",
+      "provider": "Shopify",
+      "claim": "Shopify plan prices (monthly and yearly billing)",
+      "value": "Basic $39/mo monthly or $29/mo billed yearly; Grow $105/mo monthly or $79/mo yearly; Advanced $399/mo monthly or $299/mo yearly; Plus starts at $2,300/mo",
+      "quote": "Pay monthly $39 USD/mo $105 USD/mo $399 USD/mo Starts at $2,300 USD/mo · Pay yearly $29 USD/mo $79 USD/mo $299 USD/mo",
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-trial",
+      "provider": "Shopify",
+      "claim": "Shopify trial offer",
+      "value": "3-day free trial, then $1/month for 3 months",
+      "quote": "Try 3 days free, then $1/month for 3 months.",
+      "source_url": "https://www.shopify.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-pos-pro-price",
+      "provider": "Shopify",
+      "claim": "Shopify POS Pro price",
+      "value": "$89 USD/month per location, billed yearly",
+      "quote": "Shopify POS Pro is an additional $89 USD/month billed yearly for each location.",
+      "source_url": "https://www.shopify.com/pos/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-pos-plans",
+      "provider": "Shopify",
+      "claim": "Shopify POS casual features are included with paid plans; POS Pro is the upgrade",
+      "value": "Every paid plan location includes casual in-person selling features; POS Pro adds advanced staff, inventory and CRM features",
+      "quote": "Every paid plan location comes with casual in-person selling features—upgrade to POS Pro to get a more powerful, enhanced feature set.",
+      "source_url": "https://www.shopify.com/pos/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-po-help",
+      "provider": "Shopify",
+      "claim": "Purchase orders can be created in the Shopify admin",
+      "value": "Purchase orders list products, quantities, costs, payment terms and supplier details",
+      "quote": "You can create purchase orders in your Shopify admin to record the commercial agreements that you make with your suppliers. A purchase order lists the products, quantities, costs, payment terms, and supplier details for an order.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/purchase-orders",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-po-draft",
+      "provider": "Shopify",
+      "claim": "Shopify purchase orders can be saved as drafts and linked to transfers",
+      "value": "Save as draft or mark as Ordered; after Ordered, create an inventory transfer to track shipments and receive inventory",
+      "quote": "You can save a purchase order as a draft to work on later, or mark it as Ordered after your supplier confirms. After the purchase order is marked as Ordered, you can create an inventory transfer for your purchase order to track shipments, receive inventory, and add cost adjustments.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/purchase-orders",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-po-limits",
+      "provider": "Shopify",
+      "claim": "Limitations of Shopify native purchase orders and costing",
+      "value": "No emailing a PO from admin (download PDF and send separately); no dedicated native report for total PO spend by supplier; single static Cost per item field per variant",
+      "quote": "You can't email a purchase order from your Shopify admin. Download a purchase order as a PDF and send it by email or procurement tools. ... There isn't a dedicated native report for total purchase order spend by supplier. ... Each product variant has a single static Cost per item field.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-stock-counts",
+      "provider": "Shopify",
+      "claim": "Stock counts and cycle counts in Shopify admin, with POS Pro counting",
+      "value": "Plan and approve stock counts in admin; at POS Pro locations staff can count in the Shopify POS app; Quick count supports up to 1,000 items per session",
+      "quote": "To run a full-location stocktake or a cycle count, use stock counts in your Shopify admin. You plan the count, staff count in parallel, and a manager can review and approve the results before your inventory levels change. At locations with a Shopify POS Pro subscription, staff can also count in the Shopify POS app.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sh-sidekick",
+      "provider": "Shopify",
+      "claim": "Sidekick can suggest reorders and draft purchase orders or transfers",
+      "value": "Sidekick recommends items from sales data and drafts a purchase order or transfer",
+      "quote": "Smarter reordering and rebalancing with Sidekick: Ask Sidekick, the Shopify AI-powered commerce assistant, questions such as What should I reorder? or Analyze my current inventory levels across locations and suggest how to rebalance stock based on my sales data. Sidekick recommends items based on sales data and drafts the purchase order or transfer for you.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stocky-retired",
+      "provider": "Stocky",
+      "claim": "Stocky has been retired and is no longer available",
+      "value": "Retired August 31, 2026; no longer available",
+      "quote": "The Stocky app was retired on August 31, 2026, and is no longer available. Transition to the inventory management features in Shopify to continue managing your inventory.",
+      "source_url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/inventory-management/stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stocky-delisted",
+      "provider": "Stocky",
+      "claim": "Stocky was delisted from the Shopify App Store",
+      "value": "Delisted February 2, 2026; cannot be reinstalled",
+      "quote": "On February 2, 2026, Stocky was delisted from the Shopify App Store. This means you can't reinstall Stocky.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stocky-export",
+      "provider": "Stocky",
+      "claim": "Data export window after Stocky retirement",
+      "value": "No longer usable to manage inventory after August 31, 2026; read-only access to export data for at least 90 days after that date",
+      "quote": "As of August 31, 2026, you can no longer use the Stocky app to manage inventory. You'll have read-only access to export your data for at least 90 days after that date.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stocky-migration-limits",
+      "provider": "Stocky",
+      "claim": "Migration limits from Stocky to Shopify",
+      "value": "Historical POs and stocktakes do not move automatically; some Stocky-specific features may differ or not yet be available; Stocky APIs stopped August 31, 2026",
+      "quote": "Your historical data in Stocky, such as old purchase orders and stocktakes, doesn't automatically move into Shopify. ... Some Stocky-specific features might work differently or might not yet be available in Shopify. ... Stocky APIs stopped working on August 31, 2026.",
+      "source_url": "https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stocky-pos-pro",
+      "provider": "Stocky",
+      "claim": "Stocky was included with Shopify POS Pro subscriptions before retirement",
+      "value": "Included with Shopify POS Pro subscriptions; no longer installable from the App Store",
+      "quote": "Stocky by Shopify is an inventory management app that's included with Shopify POS Pro subscriptions. ... Stocky is no longer available to install from the Shopify App Store.",
+      "source_url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/inventory-management/stocky",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stocky-appstore",
+      "provider": "Stocky",
+      "claim": "Stocky App Store listing status and pricing line",
+      "value": "Listed as 'Free to install. Additional charges may apply.'; positioned as 'Inventory Management for Shopify POS Pro'",
+      "quote": "Free to install. Additional charges may apply. ... Inventory Management for Shopify POS Pro",
+      "source_url": "https://apps.shopify.com/stocky",
+      "checked_date": "2026-12-31",
+      "note": "The App Store page was still reachable on 2026-12-31 but official help pages state the app was retired on August 31, 2026 and delisted on February 2, 2026."
+    },
+    {
+      "id": "ip-pricing",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner pricing is quote-based and priced on inventory volume with unlimited users",
+      "value": "No public price list; pricing based on inventory volume, given upfront; unlimited users at no extra cost",
+      "quote": "We'll never charge you for more than you need. Our pricing is based on the volume of inventory you manage – with no nasty surprises. ... Pricing is given upfront, and you'll always get unlimited users at no extra cost. ... Request pricing now",
+      "source_url": "https://www.inventory-planner.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ip-appstore-pricing",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner App Store pricing line",
+      "value": "Free to install; additional charges may apply; pricing adapts to business needs and is quote-based",
+      "quote": "Free to install. Additional charges may apply. ... Pricing adapts to your business needs. Contact us to get a quote.",
+      "source_url": "https://apps.shopify.com/inventory-planner",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ip-forecasting",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner demand forecasting features",
+      "value": "Configurable forecasting models; automated adjustments to new trends; safety-stock/stock-coverage tuning from SKU to supplier",
+      "quote": "Configurable forecasting models — Seasonal, non-seasonal, retail and wholesale products all sell differently. Select the most suitable forecasting model for each product to guarantee accuracy. ... Automated adjustments to new trends — Inventory Planner constantly monitors your sales patterns and adjusts demand forecasts accordingly ... Optimize 'safety stock' — Tweak your 'stock coverage days' at every level, from SKU to supplier",
+      "source_url": "https://www.inventory-planner.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ip-multi-location",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner multi-location planning",
+      "value": "Tracks inventory across all warehouses and stores",
+      "quote": "Multi-location planning — Avoid overordering with tracking across all warehouses and stores.",
+      "source_url": "https://www.inventory-planner.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ip-po",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner replenishment and purchase order planning",
+      "value": "Replenishment and purchase order recommendations; purchase orders, stock replenishment, stock transfer, low stock alerts, custom reports and vendor notifications listed in the App Store feature list",
+      "quote": "Replenishment & POs — Know what to order, when and where ... Purchase orders ... Stock replenishment ... Stock transfer ... Low stock alerts ... Custom reports ... Vendor notifications",
+      "source_url": "https://apps.shopify.com/inventory-planner",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ip-integrations",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner integrations include Shopify, Amazon, WooCommerce, eBay, BigCommerce, Cin7, ShipBob and ShipStation",
+      "value": "Integrations: Shopify & Shopify Plus, Amazon, WooCommerce, eBay, BigCommerce, Brightpearl, Cin7, Quickbooks, Linnworks, Netsuite, ShipHero, ShipBob, ShipStation",
+      "quote": "E-COMMERCE AND MARKETPLACES: Shopify & Shopify Plus, Amazon, WooCommerce, Ebay, BigCommerce ... INVENTORY MANAGEMENT & ERP: Brightpearl, Cin7, Quickbooks, Linnworks, Netsuite ... SHIPPING & FULFILLMENT: ShipHero, ShipBob, ShipStation",
+      "source_url": "https://www.inventory-planner.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ip-onboarding",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner go-live timeline claims differ across its own pages",
+      "value": "Pricing page says 'Go live in 4 weeks (on average)'; site header says 'Live in 5-6 weeks'",
+      "quote": "Go live in 4 weeks (on average) so you can keep up with demand and avoid delays. ... Live in 5-6 weeks",
+      "source_url": "https://www.inventory-planner.com/pricing/",
+      "checked_date": "2026-12-31",
+      "note": "Both figures appear on the same pricing page; the page states a range of onboarding timelines rather than one exact figure."
+    },
+    {
+      "id": "ip-planning-budgets",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner buying budget planning",
+      "value": "Plan buying budgets by month or retail weeks",
+      "quote": "Plan beyond your next PO — Plan buying budgets by month or retail weeks to suit your goals",
+      "source_url": "https://www.inventory-planner.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ip-features-list",
+      "provider": "Inventory Planner",
+      "claim": "Inventory Planner App Store feature list includes barcodes, scanners, forecasting and multi-location",
+      "value": "Inventory tracking, inventory sync, barcodes, forecasting, multi-location, SKUs, stock replenishment, stock transfer, purchase orders, low stock alerts, custom reports, vendor notifications, scanners",
+      "quote": "Inventory tracking ... Inventory sync ... Barcodes ... Forecasting ... Multi-location ... SKUs ... Stock replenishment ... Stock transfer ... Purchase orders ... Low stock alerts ... Custom reports ... Vendor notifications ... Scanners",
+      "source_url": "https://apps.shopify.com/inventory-planner",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-pricing",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core plan prices and billing note",
+      "value": "Standard $349/month; Pro $599/month; Advanced $1,199/month (USD, exclude taxes, new customers); Omni custom-priced",
+      "quote": "Standard ... $349 /month ... *Prices are in USD and exclude taxes. Pricing shown is for new customers. ... Pro ... $599 /month ... Advanced ... $1,199 /month ... Cin7 Omni is a custom solution designed for larger enterprises with advanced needs. Pricing is tailored to your specific requirements",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-trial",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 offers a free trial",
+      "value": "Free 14-day trial",
+      "quote": "Free 14 Day Trial",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-standard",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core Standard plan limits",
+      "value": "5 users; 2 e-commerce/app integrations; 6,000 sale orders/year; unlimited inventory locations",
+      "quote": "Access for 5 users ... 2 e-commerce and app integrations (more available for purchase) ... Sale order volume of 6,000/year ... Unlimited inventory locations",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-pro",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core Pro plan limits and MRP",
+      "value": "10 users; 4 integrations; 24,000 sale orders/year; Material requirements planning included",
+      "quote": "Access for 10 users ... 4 e-commerce and app integrations (more available for purchase) ... Sale order volume of 24,000/year ... Material requirements planning",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-advanced",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core Advanced plan limits and WMS",
+      "value": "15 users; 6 integrations; 120,000 sale orders/year; advanced warehouse management included",
+      "quote": "Access for 15 users ... 6 e-commerce and app integrations (more available for purchase) ... Sale order volume of 120,000/year (more available for purchase) ... Advanced warehouse management",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-included",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core features included on plans",
+      "value": "Purchase order management, barcode scanning, reporting and analytics, product management and standard warehouse management are included",
+      "quote": "Purchase Order Management — Included ... Barcode scanning — Included ... Reporting & Analytics — Included ... Standard Warehouse Management ... Included ... One warehouse location supported",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-foresight",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 ForesightAI forecasting is an add-on on all Core plans",
+      "value": "ForesightAI forecasting listed as Add-on for Standard, Pro, Advanced and Omni",
+      "quote": "Cin7 ForesightAI Forecasting ... Add-on Add-on Add-on Add-on",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-mrp",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core MRP availability by plan",
+      "value": "MRP is an add-on on Standard and included on Pro and Advanced",
+      "quote": "Material Requirements Planning (MRP) ... Add-on Included Included N/A",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-awm",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core Advanced Warehouse Management availability by plan",
+      "value": "Advanced WMS: not on Standard, add-on on Pro, included on Advanced",
+      "quote": "Advanced Warehouse Management ... X Add-on Included N/A",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-integrations",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core integrations and Shopify support",
+      "value": "Over 700 platforms including QuickBooks, Shopify, Amazon; e-commerce/app integrations limited by plan (2/4/6)",
+      "quote": "Cin7 integrates seamlessly with over 700 platforms, including QuickBooks, Shopify, Amazon, and more. ... E-commerce and App Integrations ... 2 4 6 5",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "c7-support",
+      "provider": "Cin7 Core",
+      "claim": "Cin7 Core support included on all plans",
+      "value": "24/7 global support included",
+      "quote": "24/7 Global Support — Included",
+      "source_url": "https://www.cin7.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sb-software-free",
+      "provider": "ShipBob",
+      "claim": "ShipBob software is free for ShipBob customers",
+      "value": "ShipBob software free for all customers, including turnkey integrations",
+      "quote": "ShipBob's software is completely free for all customers, as well as connecting all turnkey integrations. As a ShipBob customer, you will use the dashboard to connect your ecommerce store(s) and manage your inventory, orders, shipments, and more.",
+      "source_url": "https://www.shipbob.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sb-pricing-quote",
+      "provider": "ShipBob",
+      "claim": "ShipBob fulfillment pricing is quote-based and includes implementation, receiving, warehousing and pick/pack/ship",
+      "value": "Custom quote; standard fees include implementation, receiving inventory, warehousing products, picking/packing/shipping each order",
+      "quote": "ShipBob's pricing is reflective of a total fulfillment cost for direct-to-consumer order fulfillment, so you'll know exactly what your costs will be. Standard fees for ShipBob include: Implementation; Receiving your inventory; Warehousing your products; Picking, packing, and shipping each order ... All quotes are customized for each customer.",
+      "source_url": "https://www.shipbob.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sb-inventory-locations",
+      "provider": "ShipBob",
+      "claim": "ShipBob inventory management shows stock across locations",
+      "value": "View status and quantity on hand across locations; identify slow-moving inventory; insights by channel",
+      "quote": "It's easy to view the status of inventory and quantity on hand across locations at any point in time, identify slow-moving inventory with high storage costs, and gain insights into the performance of units sold over time by channel.",
+      "source_url": "https://www.shipbob.com/product/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sb-reorder",
+      "provider": "ShipBob",
+      "claim": "ShipBob offers reorder notifications and transfer requests",
+      "value": "Reorder notifications, bundle products, inventory transfer requests; built-in inventory tools at no extra cost; automatic reorder points",
+      "quote": "Our inventory management software helps you set reminders to proactively replenish inventory with reorder notifications, bundle your products for promotions, make inventory transfer requests, and much more. ... ShipBob offers built-in inventory management tools that can be accessed from your ShipBob dashboard at no extra costs. With ShipBob, you can track inventory levels in real time, set automatic reorder points, and manage orders all from one place.",
+      "source_url": "https://www.shipbob.com/product/",
+      "checked_date": "2026-12-31",
+      "secondary_source_url": "https://www.shipbob.com/ecommerce-inventory/"
+    },
+    {
+      "id": "sb-distributed",
+      "provider": "ShipBob",
+      "claim": "ShipBob distributed inventory across fulfillment centers",
+      "value": "Split inventory across ShipBob fulfillment centers; algorithm selects warehouse and carrier",
+      "quote": "With ShipBob's network of fulfillment centers, you can strategically split your inventory across our locations to get your products from point A to point B more quickly and affordably. ... ShipBob's algorithm automatically selects the warehouse and carrier that will give you the quickest turnaround at the best price.",
+      "source_url": "https://www.shipbob.com/product/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sb-analytics",
+      "provider": "ShipBob",
+      "claim": "ShipBob analytics and reporting",
+      "value": "Free analytics tool with days of inventory left, impact of promotions, shipping cost and days in transit, fulfillment cost per order, storage cost per unit",
+      "quote": "ShipBob's free analytics tool is packed with charts ... reports show an analysis of which fulfillment centers you should stock, days of inventory left before you run out, impact of promotions on stock levels, each shipping method's average cart value, shipping cost, and days in transit, your fulfillment cost per order, storage cost per unit, and much more.",
+      "source_url": "https://www.shipbob.com/product/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sb-integrations",
+      "provider": "ShipBob",
+      "claim": "ShipBob integrations include Shopify, BigCommerce, Amazon and Walmart",
+      "value": "Turnkey integrations with Shopify, BigCommerce, Amazon and Walmart",
+      "quote": "ShipBob's turnkey integrations with all major ecommerce platforms and marketplaces – including Shopify, BigCommerce, Amazon, and Walmart – let you import orders and send data back and forth for a two-way flow of information.",
+      "source_url": "https://www.shipbob.com/product/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sb-wms",
+      "provider": "ShipBob",
+      "claim": "ShipBob WMS availability and users",
+      "value": "WMS available for merchants with US-based warehouses; cloud WMS supports one or multiple warehouses with unlimited users; WMS pricing on request",
+      "quote": "Yes, ShipBob's WMS is available for merchants with US-based warehouse(s). ... ShipBob's cloud-based WMS can power operations at one or multiple warehouses with unlimited users, making remote access easy regardless of where they are located.",
+      "source_url": "https://www.shipbob.com/pricing/",
+      "checked_date": "2026-12-31",
+      "secondary_source_url": "https://www.shipbob.com/product/wms/"
+    },
+    {
+      "id": "sb-po-barcode-not-documented",
+      "provider": "ShipBob",
+      "claim": "Purchase order creation and merchant-facing barcode scanning are not documented on the official pages checked",
+      "value": "Not documented on ShipBob's pricing, product, ecommerce inventory and WMS pages checked 2026-12-31; those pages describe receiving, warehousing, picking, packing, shipping, inventory tracking, reorder notifications, transfer requests and analytics",
+      "quote": "No merchant-facing purchase-order creation or barcode-scanning feature is described on the official pages checked; the pages describe fulfillment services (implementation, receiving, warehousing, picking, packing, shipping) and built-in inventory management (tracking across locations, reorder notifications, transfer requests, analytics).",
+      "source_url": "https://www.shipbob.com/product/",
+      "checked_date": "2026-12-31",
+      "note": "Unverified / not documented — the review does not claim ShipBob offers these features."
+    }
+  ],
+  "unverified_or_excluded": [
+    {
+      "item": "Stocky as a current recommendation",
+      "reason": "Official Shopify help pages state Stocky was retired on August 31, 2026 and delisted on February 2, 2026; covered as a retired option only."
+    },
+    {
+      "item": "ShipBob merchant-facing purchase order creation and barcode scanning",
+      "reason": "Not documented on the official ShipBob pricing, product, ecommerce inventory or WMS pages checked on 2026-12-31; the page does not claim these features."
+    },
+    {
+      "item": "Star ratings, review counts, customer counts and testimonial quotes",
+      "reason": "Not used in the page; the review is an editorial assessment based on cited official facts."
+    },
+    {
+      "item": "Inventory Planner public prices",
+      "reason": "Inventory Planner does not publish prices on its pricing page or App Store listing; pricing is quote-based, which the page states explicitly."
+    }
+  ]
+}

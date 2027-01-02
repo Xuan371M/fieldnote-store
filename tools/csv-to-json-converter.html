@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>CSV to JSON Converter — Free Offline Tool with Type Inference | Fieldnote</title>
+<meta name="description" content="Free offline CSV to JSON converter: paste or upload CSV, pick the delimiter, toggle header row and type inference, preview the parsed table, copy or download JSON, and see ragged-row errors.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/csv-to-json-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="CSV to JSON Converter — Free Offline Tool with Type Inference | Fieldnote">
+<meta property="og:description" content="Free offline CSV to JSON converter: paste or upload CSV, pick the delimiter, toggle header row and type inference, preview the parsed table, copy or download JSON, and see ragged-row errors.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/csv-to-json-converter.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CSV to JSON Converter — Free Offline Tool with Type Inference | Fieldnote">
+<meta name="twitter:description" content="Free offline CSV to JSON converter: paste or upload CSV, pick the delimiter, toggle header row and type inference, preview the parsed table, copy or download JSON, and see ragged-row errors.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px;overflow-wrap:anywhere}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label,.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+textarea{width:100%;min-width:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.55;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:12px;padding:12px 13px;resize:vertical;tab-size:2}
+textarea:focus{outline:2px solid rgba(15,118,110,.28);outline-offset:1px;border-color:var(--teal)}
+#csv-input{min-height:260px}
+#json-output{min-height:230px;background:#F8FAFC}
+select{width:100%;min-width:0;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 11px;line-height:1.4}
+select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[type="file"]{width:100%;min-width:0;font:inherit;font-size:13.5px;color:var(--muted);background:#fff;border:1.5px dashed #CFC8BA;border-radius:12px;padding:10px 12px}
+.control-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:end}
+.check{display:flex;align-items:flex-start;gap:9px;font-size:14px;font-weight:600;color:var(--ink);padding:9px 0 3px;cursor:pointer}
+.check input{width:18px;height:18px;margin-top:2px;accent-color:var(--teal);flex:none}
+.check .hint{display:block;font-weight:400;margin-top:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note ul{margin:6px 0 0 18px;display:grid;gap:3px}
+.note[hidden]{display:none}
+.note code,.card code,.inline-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:5px;padding:1px 5px;color:var(--ink);overflow-wrap:anywhere}
+.note.error code{background:#FADCDC}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data caption{text-align:left;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:700;padding:0 0 6px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.status-line{font-size:13px;color:var(--teal-dark);font-weight:600;min-height:1.4em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  h1{font-size:29px}
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .control-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:22px;overflow-wrap:anywhere}
+  .btn{padding:11px 16px;font-size:14px}
+  .panel{padding:18px 14px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.crumbs,.tool-inputs .btn-row,.explain,.cta,.site-footer,.skip-link,.status-line,.no-print{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .tool-grid{display:block}
+  .panel{border:none;padding:0}
+  .note{break-inside:avoid}
+  .table-scroll{overflow:visible}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>CSV to JSON Converter</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · CSV to JSON converter · No sign-up</div>
+      <h1>CSV to JSON Converter</h1>
+      <p class="lede">Paste or upload a CSV file, choose the delimiter and header row, turn on type inference, preview the parsed table, and copy or download clean JSON — with plain-language errors for ragged rows.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline from a saved file. Nothing is uploaded, stored or shared.</p>
+    </section>
+
+    <section aria-label="CSV to JSON converter">
+      <div class="tool-grid">
+        <div class="panel tool-inputs">
+          <h2>CSV input</h2>
+          <p class="panel-sub">Paste CSV text or upload a .csv file. The table preview and JSON update as you type and when you press Convert.</p>
+
+          <div class="field">
+            <label for="csv-input">CSV text</label>
+            <textarea id="csv-input" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="input-hint csv-status" placeholder="name,age,member&#10;Ada Lovelace,36,true&#10;Grace Hopper,85,false"></textarea>
+            <span class="hint" id="input-hint">Standard CSV: the first row is used as column names when Header row is on. Quoted fields may contain delimiters, newlines and doubled quotes. Your text never leaves this page.</span>
+          </div>
+
+          <div class="field">
+            <label for="file-input">Upload a CSV file (optional)</label>
+            <input type="file" id="file-input" accept=".csv,text/csv,text/plain">
+            <span class="hint">The file is read locally in your browser. Nothing is sent anywhere.</span>
+          </div>
+
+          <div class="form-subhead">Parsing options</div>
+          <div class="control-row">
+            <div class="field">
+              <label for="delimiter-select">Delimiter</label>
+              <select id="delimiter-select">
+                <option value="auto" selected>Auto-detect</option>
+                <option value=",">Comma (,)</option>
+                <option value=";">Semicolon (;)</option>
+                <option value="&#9;">Tab</option>
+                <option value="|">Pipe (|)</option>
+              </select>
+              <span class="hint">Auto-detect counts delimiters outside quotes on the first lines.</span>
+            </div>
+            <div class="field">
+              <label for="indent-select">JSON indent</label>
+              <select id="indent-select">
+                <option value="2" selected>2 spaces</option>
+                <option value="4">4 spaces</option>
+                <option value="0">Compact (no spaces)</option>
+              </select>
+              <span class="hint">Used for the JSON output and download.</span>
+            </div>
+          </div>
+          <div class="control-row">
+            <div class="field">
+              <label class="check" for="header-toggle">
+                <input type="checkbox" id="header-toggle" checked>
+                <span>First row is a header<span class="hint">Off: columns become column_1, column_2, … and the output is an array of arrays.</span></span>
+              </label>
+            </div>
+            <div class="field">
+              <label class="check" for="infer-toggle">
+                <input type="checkbox" id="infer-toggle" checked>
+                <span>Infer types<span class="hint">Numbers and true/false become JSON numbers and booleans; everything else stays a string.</span></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="convert-btn">Convert</button>
+            <button type="button" class="btn ghost" id="sample-btn">Load sample CSV</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Result</h2>
+          <p class="panel-sub" id="results-sub">Paste CSV on the left. The table preview, JSON and stats update automatically.</p>
+
+          <div class="note error" id="error-note" role="alert" hidden></div>
+          <div class="note" id="status-note" hidden></div>
+          <div class="note warn" id="warning-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Status</div>
+              <div class="v" id="out-status">Waiting for input</div>
+              <div class="s" id="out-status-sub">Valid CSV will show a preview and JSON</div>
+            </div>
+            <div class="stat">
+              <div class="k">Data rows</div>
+              <div class="v" id="out-rows">–</div>
+              <div class="s">Excluding the header row</div>
+            </div>
+            <div class="stat">
+              <div class="k">Columns</div>
+              <div class="v" id="out-cols">–</div>
+              <div class="s">Expected fields per row</div>
+            </div>
+            <div class="stat">
+              <div class="k">Numbers</div>
+              <div class="v" id="out-numbers">–</div>
+              <div class="s">Cells inferred as JSON numbers</div>
+            </div>
+            <div class="stat">
+              <div class="k">Booleans</div>
+              <div class="v" id="out-booleans">–</div>
+              <div class="s">Cells inferred as true / false</div>
+            </div>
+            <div class="stat">
+              <div class="k">Strings</div>
+              <div class="v" id="out-strings">–</div>
+              <div class="s">Cells kept as text</div>
+            </div>
+            <div class="stat">
+              <div class="k">Ragged rows</div>
+              <div class="v" id="out-ragged">–</div>
+              <div class="s">Rows with the wrong field count</div>
+            </div>
+            <div class="stat">
+              <div class="k">JSON size</div>
+              <div class="v" id="out-size">–</div>
+              <div class="s">UTF-8 bytes of the output</div>
+            </div>
+          </div>
+
+          <div class="table-scroll" id="preview-wrap" hidden>
+            <table class="data" aria-describedby="preview-caption">
+              <caption id="preview-caption">Parsed table preview</caption>
+              <thead><tr id="preview-head"></tr></thead>
+              <tbody id="preview-body"></tbody>
+            </table>
+          </div>
+          <p class="hint" id="preview-note" hidden></p>
+
+          <div class="form-subhead">JSON output</div>
+          <div class="field">
+            <label for="json-output">JSON text</label>
+            <textarea id="json-output" spellcheck="false" readonly aria-describedby="output-hint"></textarea>
+            <span class="hint" id="output-hint">Copy or download this text. It matches the preview and the stats above.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="copy-btn">Copy JSON</button>
+            <button type="button" class="btn ghost" id="download-btn">Download .json</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+          </div>
+          <div class="btn-row"><span class="status-line" id="copy-status" role="status" aria-live="polite"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explain" aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the CSV to JSON converter works</h2><span>Rules, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step by step</h3>
+          <ol>
+            <li><strong>Read the text:</strong> a UTF-8 byte-order mark is stripped and Windows or old Mac line endings are converted to standard newlines. Completely blank lines are skipped.</li>
+            <li><strong>Find the delimiter:</strong> in Auto-detect mode the tool counts commas, semicolons, tabs and pipes outside quotes on the first non-empty lines and picks the one that appears consistently on every sampled line. Ties go to comma, then semicolon, tab and pipe.</li>
+            <li><strong>Split records:</strong> quoted fields can contain delimiters, newlines and doubled quotes (<code>""</code> becomes <code>"</code>). A quote inside an unquoted field, text after a closing quote or an unterminated quote is reported as an error with the line number.</li>
+            <li><strong>Check the shape:</strong> every data row must have the same number of fields as the header row (or the first row when Header row is off). Any row with too few or too many fields is listed as a ragged-row error and no JSON is produced.</li>
+            <li><strong>Name the columns:</strong> with Header row on, header cells are trimmed; blank headers become <code>column_N</code> and duplicate headers get a <code>_2</code>, <code>_3</code> suffix. With Header row off, columns are <code>column_1</code>, <code>column_2</code>, … and the output is an array of arrays.</li>
+            <li><strong>Infer types:</strong> with type inference on, trimmed cells that read as a finite number become JSON numbers, <code>true</code> and <code>false</code> (any case) become booleans, and everything else stays a string. Empty cells stay empty strings.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Assumptions and edge cases</h3>
+          <ul>
+            <li><strong>Numbers:</strong> optional minus sign, digits, optional decimal part and optional exponent — for example <code>42</code>, <code>-2.5</code>, <code>19.99</code> or <code>1e3</code>. Leading zeros such as <code>007</code>, trailing dots such as <code>1.</code> and values that would overflow to Infinity stay strings.</li>
+            <li><strong>Zero and negatives:</strong> <code>0</code> becomes <code>0</code> and <code>-2.5</code> becomes <code>-2.5</code>; a negative zero is normalised to <code>0</code>.</li>
+            <li><strong>Booleans:</strong> only <code>true</code> and <code>false</code>, case-insensitive, become JSON booleans. <code>yes</code>, <code>no</code>, <code>1</code> and <code>0</code> keep their own types.</li>
+            <li><strong>Strings:</strong> a cell that is not converted keeps its original characters, including surrounding spaces. Converted numbers and booleans ignore surrounding spaces.</li>
+            <li><strong>Dates and IDs:</strong> dates like <code>2026-12-31</code> and IDs like <code>007</code> stay strings, so they are never altered by a numeric conversion.</li>
+            <li><strong>No NaN or Infinity:</strong> every inferred number is checked with a finite-number test before it is used, so the JSON output never contains <code>NaN</code> or <code>Infinity</code>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1: header, numbers and booleans</h3>
+          <p>Input: <code>name;price;active</code> then <code>Notebook;8.5;true</code> and <code>Pencil;0;false</code>, with Auto-detect and type inference on.</p>
+          <p>Auto-detect chooses the semicolon. Output: <code>[{"name":"Notebook","price":8.5,"active":true},{"name":"Pencil","price":0,"active":false}]</code> — 2 data rows, 3 columns, 2 numbers, 2 booleans, 2 strings, 0 ragged rows.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2: quoted fields and ragged rows</h3>
+          <p>Input: <code>"Doe, Jane","She said ""hi""",007</code> with Header row off and type inference off. The comma inside the first quoted field is kept, <code>""</code> becomes one quote, and <code>007</code> stays a string: <code>[["Doe, Jane","She said \"hi\"","007"]]</code>.</p>
+          <p>Input: <code>a,b,c</code> then <code>1,2,3</code> then <code>4,5</code> reports <strong>Line 3: found 2 fields; expected 3.</strong> Fix the short row (or remove it) and the converter produces JSON again.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your structured notes in plain text</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote vault · $15</div>
+          <h3>Obsidian Life OS Vault</h3>
+          <p>A calm plain-text system for your days, weeks, projects and goals. 21 markdown files and 6 templates that open in Obsidian with zero plugins — easy to back up, diff and keep forever.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · 21 files + 6 templates</small></div>
+            <a class="btn small" href="../products/obsidian-life-os-vault.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote shelf · $79</div>
+          <h3>Everything Bundle</h3>
+          <p>All twelve Fieldnote tools in one download: Excel workbooks, printable PDF packs, editable Word templates, the Obsidian vault, social media templates and SVG icons — less than buying them separately.</p>
+          <div class="buy-row">
+            <div class="price">$79<small>one-time · 12 products</small></div>
+            <a class="btn ghost small" href="../products/bundle.html">See the bundle</a>
+            <a class="btn ghost small" href="../index.html">Browse the storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+function calcTool(inputs) {
+  var opts = inputs || {};
+  var rawText = opts.text == null ? "" : String(opts.text);
+  var delimiter = opts.delimiter == null ? "auto" : String(opts.delimiter);
+  var hasHeader = opts.hasHeader === undefined ? true : !!opts.hasHeader;
+  var inferTypes = opts.inferTypes === undefined ? true : !!opts.inferTypes;
+  var indent = opts.indent === undefined ? 2 : Number(opts.indent);
+  var CANDIDATES = [",", ";", "\t", "|"];
+  var errors = [];
+  var warnings = [];
+  var stats = { dataRows: 0, columns: 0, raggedRows: 0, blankLines: 0, numbers: 0, booleans: 0, strings: 0, nulls: 0, jsonBytes: 0 };
+
+  function fail(message) {
+    errors.push({ message: message });
+    return { ok: false, errors: errors, warnings: warnings, delimiter: "", headers: [], rows: [], objects: [], json: "", stats: stats };
+  }
+
+  if (indent !== 0 && indent !== 2 && indent !== 4) return fail("Indent must be 0 (compact), 2 or 4 spaces.");
+  if (delimiter !== "auto" && CANDIDATES.indexOf(delimiter) === -1) return fail("Unsupported delimiter. Choose auto-detect, comma, semicolon, tab or pipe.");
+
+  var text = rawText.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+  if (!text.trim()) return fail("Paste or upload CSV text first — the input is empty.");
+
+  function countOutsideQuotes(line, delim) {
+    var count = 0, inQ = false;
+    for (var i = 0; i < line.length; i++) {
+      var ch = line.charAt(i);
+      if (ch === '"') {
+        if (inQ && line.charAt(i + 1) === '"') { i++; continue; }
+        inQ = !inQ;
+      } else if (!inQ && ch === delim) {
+        count++;
+      }
+    }
+    return count;
+  }
+
+  function detectDelimiter(src) {
+    var lines = src.split("\n");
+    var sample = [];
+    for (var i = 0; i < lines.length && sample.length < 5; i++) {
+      if (lines[i].trim() !== "") sample.push(lines[i]);
+    }
+    var best = ",", bestScore = 0;
+    for (var c = 0; c < CANDIDATES.length; c++) {
+      var d = CANDIDATES[c], min = Infinity, sum = 0;
+      for (var s = 0; s < sample.length; s++) {
+        var n = countOutsideQuotes(sample[s], d);
+        if (n < min) min = n;
+        sum += n;
+      }
+      var score = min > 0 ? min * 1000 + sum : 0;
+      if (score > bestScore) { bestScore = score; best = d; }
+    }
+    return best;
+  }
+
+  function parseCsv(src, delim) {
+    var records = [], row = [], field = "", inQuotes = false, quotedField = false;
+    var line = 1, recordLine = 1, i = 0, len = src.length;
+    while (i < len) {
+      var ch = src.charAt(i);
+      if (inQuotes) {
+        if (ch === '"') {
+          if (src.charAt(i + 1) === '"') { field += '"'; i += 2; continue; }
+          inQuotes = false; i++;
+          var after = i < len ? src.charAt(i) : "";
+          if (after !== "" && after !== delim && after !== "\n") {
+            return { error: "Unexpected character after a closing quote on line " + line + "." };
+          }
+          continue;
+        }
+        if (ch === "\n") line++;
+        field += ch; i++; continue;
+      }
+      if (ch === '"' && field === "" && !quotedField) { inQuotes = true; quotedField = true; i++; continue; }
+      if (ch === '"') return { error: "Unexpected quote inside an unquoted field on line " + line + "." };
+      if (ch === delim) { row.push(field); field = ""; quotedField = false; i++; continue; }
+      if (ch === "\n") {
+        row.push(field); field = ""; quotedField = false;
+        records.push({ line: recordLine, fields: row });
+        row = []; line++; recordLine = line; i++; continue;
+      }
+      field += ch; i++;
+    }
+    if (inQuotes) return { error: "Unterminated quoted field starting on line " + recordLine + "." };
+    if (field !== "" || row.length > 0 || quotedField) {
+      row.push(field);
+      records.push({ line: recordLine, fields: row });
+    }
+    return { records: records };
+  }
+
+  function inferValue(raw) {
+    var s = raw.trim();
+    if (s === "") return raw;
+    var lower = s.toLowerCase();
+    if (lower === "true") return true;
+    if (lower === "false") return false;
+    if (/^-?(?:0|[1-9][0-9]*)(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?$/.test(s)) {
+      var n = Number(s);
+      if (isFinite(n)) return n === 0 ? 0 : n;
+    }
+    return raw;
+  }
+
+  function utf8Length(str) {
+    var len = 0;
+    for (var i = 0; i < str.length; i++) {
+      var code = str.charCodeAt(i);
+      if (code < 0x80) len += 1;
+      else if (code < 0x800) len += 2;
+      else if (code >= 0xd800 && code <= 0xdbff && i + 1 < str.length) { len += 4; i++; }
+      else len += 3;
+    }
+    return len;
+  }
+
+  var usedDelimiter = delimiter === "auto" ? detectDelimiter(text) : delimiter;
+  var parsed = parseCsv(text, usedDelimiter);
+  if (parsed.error) return fail(parsed.error);
+
+  var records = [];
+  for (var r = 0; r < parsed.records.length; r++) {
+    var rec = parsed.records[r];
+    if (rec.fields.length === 1 && rec.fields[0] === "") { stats.blankLines++; continue; }
+    records.push(rec);
+  }
+  if (records.length === 0) return fail("CSV contains no data records.");
+
+  var headers;
+  var dataRecords;
+  var expectedCols = records[0].fields.length;
+  if (hasHeader) {
+    var seen = {};
+    headers = records[0].fields.map(function (raw, idx) {
+      var name = raw.trim();
+      if (name === "") {
+        name = "column_" + (idx + 1);
+        warnings.push("Column " + (idx + 1) + " had a blank header and was named \"" + name + "\".");
+      }
+      var base = name, n = 1;
+      while (Object.prototype.hasOwnProperty.call(seen, name)) {
+        n++;
+        name = base + "_" + n;
+      }
+      if (n > 1) warnings.push("Duplicate header \"" + base + "\" was renamed to \"" + name + "\".");
+      seen[name] = true;
+      return name;
+    });
+    dataRecords = records.slice(1);
+  } else {
+    headers = [];
+    for (var h = 0; h < expectedCols; h++) headers.push("column_" + (h + 1));
+    dataRecords = records;
+  }
+
+  stats.columns = headers.length;
+  stats.dataRows = dataRecords.length;
+
+  for (var d = 0; d < dataRecords.length; d++) {
+    var fields = dataRecords[d].fields;
+    if (fields.length !== expectedCols) {
+      stats.raggedRows++;
+      errors.push({
+        row: d + 1,
+        line: dataRecords[d].line,
+        message: "Line " + dataRecords[d].line + ": found " + fields.length + " fields; expected " + expectedCols + "."
+      });
+    }
+  }
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, delimiter: usedDelimiter, headers: headers, rows: [], objects: [], json: "", stats: stats };
+  }
+
+  var rows = [];
+  var objects = [];
+  for (var i = 0; i < dataRecords.length; i++) {
+    var cells = dataRecords[i].fields;
+    var typedRow = [];
+    for (var j = 0; j < cells.length; j++) {
+      var value = inferTypes ? inferValue(cells[j]) : cells[j];
+      typedRow.push(value);
+      if (typeof value === "number") stats.numbers++;
+      else if (typeof value === "boolean") stats.booleans++;
+      else if (value === null) stats.nulls++;
+      else stats.strings++;
+    }
+    rows.push(typedRow);
+    if (hasHeader) {
+      var obj = {};
+      for (var k = 0; k < headers.length; k++) obj[headers[k]] = typedRow[k];
+      objects.push(obj);
+    } else {
+      objects.push(typedRow);
+    }
+  }
+
+  var json = JSON.stringify(objects, null, indent === 0 ? 0 : indent);
+  stats.jsonBytes = utf8Length(json);
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    delimiter: usedDelimiter,
+    headers: headers,
+    rows: rows,
+    objects: objects,
+    json: json,
+    stats: stats
+  };
+}
+window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var SAMPLE = "name;price;active;sku\nNotebook;8.5;true;007\nPencil;0;false;042\n\"Desk lamp, brass\";24;true;113";
+  var lastResult = null;
+  var lastOk = false;
+  var debounceTimer = null;
+
+  function currentInputs() {
+    return {
+      text: $("csv-input").value,
+      delimiter: $("delimiter-select").value,
+      hasHeader: $("header-toggle").checked,
+      inferTypes: $("infer-toggle").checked,
+      indent: Number($("indent-select").value)
+    };
+  }
+
+  function delimiterLabel(d) {
+    if (d === ",") return "comma (,)";
+    if (d === ";") return "semicolon (;)";
+    if (d === "\t") return "tab";
+    if (d === "|") return "pipe (|)";
+    return d;
+  }
+
+  function clearChildren(el) {
+    while (el.firstChild) el.removeChild(el.firstChild);
+  }
+
+  function setNote(el, text, lines) {
+    clearChildren(el);
+    if (!text && (!lines || !lines.length)) { el.hidden = true; return; }
+    var p = document.createElement("p");
+    var strong = document.createElement("strong");
+    strong.textContent = text;
+    p.appendChild(strong);
+    el.appendChild(p);
+    if (lines && lines.length) {
+      var ul = document.createElement("ul");
+      lines.forEach(function (line) {
+        var li = document.createElement("li");
+        li.textContent = line;
+        ul.appendChild(li);
+      });
+      el.appendChild(ul);
+    }
+    el.hidden = false;
+  }
+
+  function renderPreview(result) {
+    var wrap = $("preview-wrap");
+    var head = $("preview-head");
+    var body = $("preview-body");
+    var note = $("preview-note");
+    clearChildren(head);
+    clearChildren(body);
+    if (!result.ok) { wrap.hidden = true; note.hidden = true; return; }
+    result.headers.forEach(function (h) {
+      var th = document.createElement("th");
+      th.scope = "col";
+      th.textContent = h;
+      head.appendChild(th);
+    });
+    var limit = Math.min(result.rows.length, 50);
+    for (var r = 0; r < limit; r++) {
+      var tr = document.createElement("tr");
+      result.rows[r].forEach(function (cell) {
+        var td = document.createElement("td");
+        if (typeof cell === "number" || typeof cell === "boolean") td.className = "num";
+        td.textContent = cell === "" ? "—" : String(cell);
+        tr.appendChild(td);
+      });
+      body.appendChild(tr);
+    }
+    wrap.hidden = false;
+    note.hidden = false;
+    note.textContent = result.rows.length > limit
+      ? "Showing the first " + limit + " of " + result.rows.length + " data rows. The JSON output includes every row."
+      : "Showing all " + result.rows.length + " data row" + (result.rows.length === 1 ? "" : "s") + ". The JSON output matches this preview.";
+  }
+
+  function render() {
+    var inputs = currentInputs();
+    var result = window.calcTool(inputs);
+    lastResult = result;
+    lastOk = result.ok;
+
+    $("error-note").hidden = true;
+    $("status-note").hidden = true;
+    $("warning-note").hidden = true;
+
+    if (result.ok) {
+      $("out-status").textContent = "Converted";
+      $("out-status-sub").textContent = result.headers.length + " columns · delimiter: " + delimiterLabel(result.delimiter) + (inputs.hasHeader ? " · header row used" : " · no header row");
+      $("status-note").hidden = false;
+      setNote($("status-note"), "Valid CSV: " + result.stats.dataRows + " data row" + (result.stats.dataRows === 1 ? "" : "s") + " converted to JSON with delimiter " + delimiterLabel(result.delimiter) + ".");
+      $("json-output").value = result.json;
+      if (result.warnings.length) setNote($("warning-note"), "Warnings", result.warnings);
+    } else {
+      $("out-status").textContent = result.errors.length > 1 ? "Fix " + result.errors.length + " errors" : "Check input";
+      $("out-status-sub").textContent = result.errors[0] ? result.errors[0].message : "Input could not be converted";
+      setNote($("error-note"), "Could not convert this CSV", result.errors.map(function (e) { return e.message; }));
+      $("json-output").value = "";
+      if (result.warnings.length) setNote($("warning-note"), "Warnings", result.warnings);
+    }
+
+    $("out-rows").textContent = result.ok || result.stats.dataRows ? String(result.stats.dataRows) : "–";
+    $("out-cols").textContent = result.stats.columns ? String(result.stats.columns) : "–";
+    $("out-numbers").textContent = result.ok ? String(result.stats.numbers) : "–";
+    $("out-booleans").textContent = result.ok ? String(result.stats.booleans) : "–";
+    $("out-strings").textContent = result.ok ? String(result.stats.strings) : "–";
+    $("out-ragged").textContent = result.ok || result.stats.raggedRows ? String(result.stats.raggedRows) : "–";
+    $("out-size").textContent = result.ok ? result.stats.jsonBytes + " B" : "–";
+    renderPreview(result);
+  }
+
+  function scheduleRender() {
+    if (debounceTimer) clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(render, 120);
+  }
+
+  $("csv-input").addEventListener("input", scheduleRender);
+  $("delimiter-select").addEventListener("change", render);
+  $("header-toggle").addEventListener("change", render);
+  $("infer-toggle").addEventListener("change", render);
+  $("indent-select").addEventListener("change", render);
+  $("convert-btn").addEventListener("click", render);
+
+  $("sample-btn").addEventListener("click", function () {
+    $("csv-input").value = SAMPLE;
+    $("delimiter-select").value = "auto";
+    $("header-toggle").checked = true;
+    $("infer-toggle").checked = true;
+    render();
+  });
+
+  $("reset-btn").addEventListener("click", function () {
+    $("csv-input").value = "";
+    $("file-input").value = "";
+    $("delimiter-select").value = "auto";
+    $("header-toggle").checked = true;
+    $("infer-toggle").checked = true;
+    $("indent-select").value = "2";
+    $("copy-status").textContent = "";
+    render();
+  });
+
+  $("file-input").addEventListener("change", function () {
+    var file = $("file-input").files && $("file-input").files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      $("csv-input").value = String(reader.result || "");
+      $("copy-status").textContent = "Loaded " + file.name + " (" + file.size + " bytes) locally.";
+      render();
+    };
+    reader.onerror = function () {
+      $("copy-status").textContent = "Could not read that file. Paste the CSV text instead.";
+    };
+    reader.readAsText(file);
+  });
+
+  $("copy-btn").addEventListener("click", function () {
+    var text = $("json-output").value;
+    if (!text) { $("copy-status").textContent = "Nothing to copy yet — fix the input first."; return; }
+    function done() { $("copy-status").textContent = "JSON copied to the clipboard."; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text); });
+    } else {
+      fallbackCopy(text);
+    }
+  });
+
+  function fallbackCopy(text) {
+    var ta = $("json-output");
+    ta.focus();
+    ta.select();
+    try {
+      document.execCommand("copy");
+      $("copy-status").textContent = "JSON copied to the clipboard.";
+    } catch (err) {
+      $("copy-status").textContent = "Select the JSON text and copy it manually.";
+    }
+  }
+
+  $("download-btn").addEventListener("click", function () {
+    if (!lastOk || !lastResult) { $("copy-status").textContent = "Nothing to download yet — fix the input first."; return; }
+    var blob = new Blob([lastResult.json], { type: "application/json" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "converted.json";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    $("copy-status").textContent = "Downloaded converted.json (" + lastResult.stats.jsonBytes + " bytes).";
+  });
+
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  render();
+})();
+</script>
+</body>
+</html>

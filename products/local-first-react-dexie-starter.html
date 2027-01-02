@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local-First React + Dexie Starter — Digital Download | Fieldnote</title>
+<meta name="description" content="A minimal, tested local-first data layer for React: typed CRUD on IndexedDB with Dexie 4, real three-version schema migrations, live queries and a sync-ready outbox — plus a small working task app and 93 passing tests.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/local-first-react-dexie-starter.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Local-First React + Dexie Starter — Digital Download | Fieldnote">
+<meta property="og:description" content="A minimal, tested local-first data layer for React: typed CRUD on IndexedDB with Dexie 4, real three-version schema migrations, live queries and a sync-ready outbox — plus a small working task app and 93 passing tests.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/local-first-react-dexie-starter.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/local-first-react-dexie-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Local-First React + Dexie Starter — Digital Download | Fieldnote">
+<meta name="twitter:description" content="A minimal, tested local-first data layer for React: typed CRUD on IndexedDB with Dexie 4, real three-version schema migrations, live queries and a sync-ready outbox — plus a small working task app and 93 passing tests.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Local-First React + Dexie Starter","description":"A minimal, tested local-first data layer for React: typed CRUD on IndexedDB with Dexie 4, real three-version schema migrations, live queries and a sync-ready outbox — plus a small working task app and 93 passing tests.","image":"https://xuan371m.github.io/fieldnote-store/covers/local-first-react-dexie-starter.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/local-first-react-dexie-starter.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/local-first-react-dexie-starter.html","price":"39.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a backend?","acceptedAnswer":{"@type":"Answer","text":"No. Data lives in IndexedDB, and the default transport is an in-memory demo server so the outbox and Sync button work immediately. The HTTP transport and the server contract (`POST /sync/push`, `GET /sync/pull?cursor=…`) are included for when you connect your own API."}},{"@type":"Question","name":"How do migrations work in practice?","acceptedAnswer":{"@type":"Answer","text":"Each schema change adds a new `database.version(n).stores({...}).upgrade(tx => ...)` — shipped versions are never edited. The starter shows three versions, including one that backfills columns and seeds a new table, and `docs/MIGRATIONS.md` walks through adding version 4. Tests open seeded v1 and v2 databases to prove the upgrades run in order."}},{"@type":"Question","name":"How is this different from the Offline-First PWA Starter?","acceptedAnswer":{"@type":"Answer","text":"This is the focused data layer: schema versions, repository, outbox internals and live-query hooks with a small task demo. The PWA starter is the full app shell — service worker, manifest, install prompt, Capacitor packaging and a complete notes app. They share the same architecture and complement each other."}},{"@type":"Question","name":"Does it work with Capacitor or React Native?","acceptedAnswer":{"@type":"Answer","text":"The data layer is platform-agnostic React + Dexie; it runs in any WebView with IndexedDB, including Capacitor apps. Only the demo UI is web-specific."}},{"@type":"Question","name":"How does sync handle conflicts?","acceptedAnswer":{"@type":"Answer","text":"Local pending edits win and are pushed on the next drain; stale remote rows (server revision not newer than the local one) are skipped; everything else is applied as synced. `docs/SYNC.md` documents the policy and how to replace it with your own merge strategy."}},{"@type":"Question","name":"Can I use it in client work and commercial apps?","acceptedAnswer":{"@type":"Answer","text":"Yes. The license covers unlimited personal and commercial projects for one buyer, including client projects and paid apps. You may not resell or redistribute the source as a starter kit or template."}},{"@type":"Question","name":"What was verified before release?","acceptedAnswer":{"@type":"Answer","text":"`npm install` (226 packages), `npm run build` (`tsc -b && vite build`), `npm run lint` (0 warnings) and `npm test` (11 files, 93 tests passed) all ran clean on Node 26.13.1."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Local-First React + Dexie Starter</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Digital download · instant download</div>
+        <h1>Local-First React + Dexie Starter</h1>
+        <p class="lede">A minimal, tested local-first data layer for React: typed CRUD on IndexedDB with Dexie 4, real three-version schema migrations, live queries and a sync-ready outbox — plus a small working task app and 93 passing tests.</p>
+        <ul class="checks">
+          <li>Complete React 19 + TypeScript 6 + Vite 8 + Dexie 4 source starter with 93 passing Vitest tests across 11 files</li>
+          <li>Three real schema versions with `.upgrade()` functions: v1 → v2 transforms rows, v2 → v3 adds sync fields, creates the outbox and queues existing tasks</li>
+          <li>Migration tests seed raw v1 and v2 Dexie databases, reopen them at v3 and assert upgraded rows, outbox entries and reopen safety</li>
+          <li>Typed repository: create, get, list with filters/search/tag/sort, count, update with rev bumps and no-op detection, soft delete, restore, hard delete, purge trash, meta</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$39<small>one-time · one .zip download</small></div>
+          <button class="btn" data-product="local-first-react-dexie-starter" disabled data-checkout-url="https://buy.stripe.com/14A6oIafv4R74dedAk3ZL07">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/local-first-react-dexie-starter.png" alt="Local-First React + Dexie Starter cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>React and TypeScript developers who want a clean local-first data layer without a backend, a state-management library or a heavy framework; teams adding offline support and sync to an IndexedDB app; and developers who want a small, readable reference for Dexie migrations, live queries and outbox sync.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>Complete source starter (.zip) · React 19 + TypeScript 6 + Vite 8 + Dexie 4 · 93 Vitest tests · 3 docs</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Typed schema and database factory</h3>
+          <p>`Task`, `NewTask`, `TaskPatch`, `OutboxEntry`, `RemoteTask`, normalisers for titles and tags, and `createDatabase()` with versions 1, 2 and 3</p>
+        </div>
+        <div class="card">
+          <h3>Three-version migration history</h3>
+          <p>v1 → v2 (richer task model: `done` becomes `status`, adds priority, tags, trash, rev) → v3 (sync fields + outbox, backfills every row and queues it as a create); covered by migration tests from seeded legacy databases</p>
+        </div>
+        <div class="card">
+          <h3>Repository with CRUD and queries</h3>
+          <p>create, get, list (filter by status, search title/notes/tags, filter by tag, sort by updated/created/priority), count, update with rev bumps and no-op detection, soft delete, restore, hard delete, empty trash, meta reads</p>
+        </div>
+        <div class="card">
+          <h3>Sync-ready outbox</h3>
+          <p>coalescing rules (`create + update → create`, `create + delete → nothing`, `update + update → update`, `update + delete → delete`), exponential backoff (`min(5 min, 5 s × 2^attempts)`), due-entry queries, injectable transport</p>
+        </div>
+        <div class="card">
+          <h3>Sync engine</h3>
+          <p>`drainOutbox`, `applyRemoteTask`, `pullRemote` with cursor persistence, and `syncNow`; conflict policy: local pending edits win, stale remote rows are skipped, everything else applies as synced</p>
+        </div>
+        <div class="card">
+          <h3>Reference transports</h3>
+          <p>HTTP transport (`POST /sync/push`, `GET /sync/pull?cursor=…`) with defensive response parsing, and an in-memory demo transport with `failNext(n)` for testing outages</p>
+        </div>
+        <div class="card">
+          <h3>Live-query hooks</h3>
+          <p>`useLiveQuery` (30 lines over Dexie&#39;s `liveQuery`, zero extra dependencies) and `useTasks` (queries, mutations, pending count, last sync time, sync summary and error state)</p>
+        </div>
+        <div class="card">
+          <h3>Working demo app (Task Deck)</h3>
+          <p>add tasks with notes, priority and tags; complete, reopen, archive, trash, restore and delete forever; search; tag filters; sort; sync bar with pending count and Sync now; empty trash</p>
+        </div>
+        <div class="card">
+          <h3>Config placeholders</h3>
+          <p>`.env.example` for app name, sync endpoint, sync toggle and a dev-only token</p>
+        </div>
+        <div class="card">
+          <h3>Documentation</h3>
+          <p>`README.md`, `docs/MIGRATIONS.md` (how versions and upgrades work, how to add v4, rules of thumb) and `docs/SYNC.md` (outbox lifecycle, coalescing table, backoff, transport contract, conflict policy, server checklist)</p>
+        </div>
+        <div class="card">
+          <h3>License and attribution</h3>
+          <p>commercial single-buyer license plus attribution and dependency notes</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>If you want your React app to work offline and keep data on the device, the hard parts are rarely the UI. They are the data layer: a typed schema that can evolve without losing user data, writes that stay consistent with a sync queue, queries that update the UI without a state library, and a conflict policy you can reason about. This starter is that layer, kept small and fully tested.</p>
+<p><strong>Local-First React + Dexie Starter</strong> gives you a production-shaped Dexie setup with a real migration history: version 1 is a simple local-only task table, version 2 introduces status, priority, tags and trash with an upgrade that transforms existing rows, and version 3 adds sync fields and an outbox table while queueing every existing task for its first sync. Tests seed raw v1 and v2 databases and assert the upgrades, so you can see exactly how to add version 4.</p>
+<p>On top of the schema sits a repository where every write runs in one transaction with its outbox entry, an outbox that coalesces consecutive mutations and retries with exponential backoff, a deterministic remote-apply policy, and two small hooks — <code>useLiveQuery</code> and <code>useTasks</code> — that wire queries, mutations and sync into the included <strong>Task Deck</strong> demo app. No backend, no accounts, no state-management library: React 19, TypeScript, Vite and Dexie.</p>
+<h3>How it works</h3>
+<p>Reads go through <code>listTasks</code> / <code>getTask</code> wrapped in <code>liveQuery</code>, so any write to the <code>tasks</code> table re-emits and the UI updates without manual refreshes. Writes go through the repository only; each write runs in one Dexie <code>rw</code> transaction that updates the task and collapses a matching outbox entry. <code>drainOutbox(transport)</code> pushes due entries oldest-first, deletes them on success, marks the task synced with the server revision, or records <code>attempts</code>, <code>lastError</code> and <code>nextAttemptAt</code> on failure. <code>pullRemote(transport)</code> fetches newer server rows, applies them with the documented policy and stores the cursor in <code>meta.syncCursor</code>.</p>
+<p>Every function accepts an injectable <code>{ db }</code> (and writes accept <code>{ now }</code>) so tests run against isolated <code>fake-indexeddb</code> databases with deterministic timestamps. Swapping in your API means implementing one <code>SyncTransport</code> type.</p>
+<h3>Good for</h3>
+<p>React and TypeScript developers who want a clean local-first data layer without a backend, a state-management library or a heavy framework; teams adding offline support and sync to an IndexedDB app; and developers who want a small, readable reference for Dexie migrations, live queries and outbox sync.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need a backend?</h3>
+          <p>No. Data lives in IndexedDB, and the default transport is an in-memory demo server so the outbox and Sync button work immediately. The HTTP transport and the server contract (`POST /sync/push`, `GET /sync/pull?cursor=…`) are included for when you connect your own API.</p>
+        </div>
+        <div class="qa">
+          <h3>How do migrations work in practice?</h3>
+          <p>Each schema change adds a new `database.version(n).stores({...}).upgrade(tx =&gt; ...)` — shipped versions are never edited. The starter shows three versions, including one that backfills columns and seeds a new table, and `docs/MIGRATIONS.md` walks through adding version 4. Tests open seeded v1 and v2 databases to prove the upgrades run in order.</p>
+        </div>
+        <div class="qa">
+          <h3>How is this different from the Offline-First PWA Starter?</h3>
+          <p>This is the focused data layer: schema versions, repository, outbox internals and live-query hooks with a small task demo. The PWA starter is the full app shell — service worker, manifest, install prompt, Capacitor packaging and a complete notes app. They share the same architecture and complement each other.</p>
+        </div>
+        <div class="qa">
+          <h3>Does it work with Capacitor or React Native?</h3>
+          <p>The data layer is platform-agnostic React + Dexie; it runs in any WebView with IndexedDB, including Capacitor apps. Only the demo UI is web-specific.</p>
+        </div>
+        <div class="qa">
+          <h3>How does sync handle conflicts?</h3>
+          <p>Local pending edits win and are pushed on the next drain; stale remote rows (server revision not newer than the local one) are skipped; everything else is applied as synced. `docs/SYNC.md` documents the policy and how to replace it with your own merge strategy.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it in client work and commercial apps?</h3>
+          <p>Yes. The license covers unlimited personal and commercial projects for one buyer, including client projects and paid apps. You may not resell or redistribute the source as a starter kit or template.</p>
+        </div>
+        <div class="qa">
+          <h3>What was verified before release?</h3>
+          <p>`npm install` (226 packages), `npm run build` (`tsc -b &amp;&amp; vite build`), `npm run lint` (0 warnings) and `npm test` (11 files, 93 tests passed) all ran clean on Node 26.13.1.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/home-inventory-tracker.html">
+          <img src="../covers/home-inventory-tracker.png" alt="Home Inventory &amp; Warranty Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Home Inventory &amp; Warranty Tracker</h3>
+            <p>Know what you own, what it cost and exactly when each warranty runs out — a formula-driven Excel workbook with an insurance-ready dashboard.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/obsidian-life-os-vault.html">
+          <img src="../covers/obsidian-life-os-vault.png" alt="Obsidian Life OS Vault cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Obsidian Life OS Vault</h3>
+            <p>A calm, plain-text system for running your days, weeks, projects and goals in Obsidian. 21 files, 6 templates, zero plugins required.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/adhd-daily-planner.html">
+          <img src="../covers/adhd-daily-planner.png" alt="ADHD-Friendly Daily Planner cover" loading="lazy">
+          <div class="rc-body">
+            <h3>ADHD-Friendly Daily Planner</h3>
+            <p>A calm, low-clutter daily page with brain dump, top 3 priorities, time blocks, habit anchors, medication and water tracking — 14 printable pages made for ADHD brains.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

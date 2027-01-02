@@ -1,0 +1,1823 @@
+{
+ "page": "store/site/reviews/best-social-media-schedulers.html",
+ "primary_keyword": "best social media scheduler small business",
+ "checked_date": "2026-12-31",
+ "checked_date_note": "All prices, plan limits, platform support, scheduling and bulk-upload, analytics, inbox, team and trial claims were checked against the official vendor pages listed in each claim on 2026-12-31 (America/Los_Angeles; captured 2027-01-01T04:50Z-05:20Z UTC). Prices, promotions, plan names and regional availability change frequently; re-verify on the vendor's official page before buying.",
+ "methodology": "Only facts appearing on the vendors' official pricing, plans, integrations and help pages are included. Each claim records the source URL, checked date, the displayed value and the quoted wording from the source. Derived monthly equivalents and multi-user totals are marked with derived=true and are arithmetic from the quoted official prices. Absence statements (features not listed on an official pricing page) are marked absence=true. Pros, cons, best-pick-by-platform-mix framing and the verdict are Fieldnote's editorial assessment based on the cited facts; no accounts were created and no products were tested hands-on.",
+ "affiliate_disclosure": "Shown at the top of the page before the article body: \"This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate accounts are connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you.\" No live affiliate IDs, tracking links or commission amounts are included in this page or this sources file.",
+ "affiliate_tokens": [
+  {
+   "token": "{{AFFILIATE:buffer:pricing}}",
+   "program": "Buffer",
+   "destination": "pricing",
+   "rel": "sponsored nofollow noopener",
+   "placements": [
+    "Buffer pricing section link",
+    "Verdict CTA row"
+   ],
+   "status": "placeholder — affiliate account/tracking link not connected"
+  },
+  {
+   "token": "{{AFFILIATE:later:pricing}}",
+   "program": "Later",
+   "destination": "pricing",
+   "rel": "sponsored nofollow noopener",
+   "placements": [
+    "Later pricing section link",
+    "Verdict CTA row"
+   ],
+   "status": "placeholder — affiliate account/tracking link not connected"
+  },
+  {
+   "token": "{{AFFILIATE:hootsuite:plans}}",
+   "program": "Hootsuite",
+   "destination": "plans",
+   "rel": "sponsored nofollow noopener",
+   "placements": [
+    "Hootsuite pricing section link",
+    "Verdict CTA row"
+   ],
+   "status": "placeholder — affiliate account/tracking link not connected"
+  },
+  {
+   "token": "{{AFFILIATE:metricool:pricing}}",
+   "program": "Metricool",
+   "destination": "pricing",
+   "rel": "sponsored nofollow noopener",
+   "placements": [
+    "Metricool pricing section link",
+    "Verdict CTA row"
+   ],
+   "status": "placeholder — affiliate account/tracking link not connected"
+  },
+  {
+   "token": "{{AFFILIATE:publer:plans}}",
+   "program": "Publer",
+   "destination": "plans",
+   "rel": "sponsored nofollow noopener",
+   "placements": [
+    "Publer pricing section link",
+    "Verdict CTA row"
+   ],
+   "status": "placeholder — affiliate account/tracking link not connected"
+  }
+ ],
+ "editorial_notes": "Pros, cons, best-pick-by-platform-mix framing and the verdict are Fieldnote's editorial assessment based on the cited official prices, features, limits and terms. We publish no star ratings, customer testimonials, user counts or invented reviews. All dollar figures are USD as displayed on the official pages on 2026-12-31; taxes, regional pricing and promotions can change. Later's pricing page displays yearly-billed prices with a Bill Monthly toggle and a 25% annual saving; derived monthly equivalents are arithmetic. Hootsuite displays annual-billed USD prices and notes that monthly billing is also available. Metricool shows Annual and Monthly USD tabs; both sets are recorded separately. Publer prices are for the base configuration of 1 social account, 1 user and 0 additional members, with pricing customizable by accounts and members.",
+ "derived_calculations_note": "Claims with derived=true are simple arithmetic from the quoted official prices for comparison only. Later monthly equivalents are the yearly-billed price divided by 0.75, using Later's FAQ statement that annual billing saves 25% compared with monthly billing; they exclude taxes and optional extras. No other derived totals are used on the page except those explicitly marked derived=true in the text and in this file.",
+ "sources_checked": [
+  {
+   "tool": "Buffer",
+   "url": "https://buffer.com/pricing",
+   "page": "Pricing page",
+   "checked_date": "2026-12-31",
+   "note": "Quotes taken from the official machine-readable version at https://buffer.com/pricing.md, linked from the pricing page as \"See machine-readable pricing (for AI agents)\"."
+  },
+  {
+   "tool": "Later",
+   "url": "https://later.com/pricing/",
+   "page": "Pricing page",
+   "checked_date": "2026-12-31",
+   "note": "Pricing page defaulted to the yearly billing view (Bill Monthly / Bill Yearly toggle, \"3 months free | 25% off\")."
+  },
+  {
+   "tool": "Hootsuite",
+   "url": "https://www.hootsuite.com/plans",
+   "page": "Plans page",
+   "checked_date": "2026-12-31",
+   "note": "Prices displayed in USD based on annual billing, excluding taxes; monthly and annual billing options stated in FAQ."
+  },
+  {
+   "tool": "Hootsuite",
+   "url": "https://www.hootsuite.com/platform/integrations",
+   "page": "Integrations page",
+   "checked_date": "2026-12-31",
+   "note": "Used for supported social networks and TikTok Business account requirement."
+  },
+  {
+   "tool": "Metricool",
+   "url": "https://metricool.com/pricing/",
+   "page": "Pricing page",
+   "checked_date": "2026-12-31",
+   "note": "USD prices recorded from both the Annual (save up to 24%) and Monthly tabs; VAT excluded."
+  },
+  {
+   "tool": "Publer",
+   "url": "https://publer.com/plans",
+   "page": "Plans page",
+   "checked_date": "2026-12-31",
+   "note": "Rendered in headless Chrome to read client-side plan prices; USD, VAT not included."
+  },
+  {
+   "tool": "Publer",
+   "url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "page": "Help center: What are Publer's Plans and Pricing?",
+   "checked_date": "2026-12-31",
+   "note": "Used for base configuration pricing, free-account rule, yearly discount and plan feature lists."
+  }
+ ],
+ "unverified_or_not_stated": [
+  "Later monthly-billing prices are not present in the fetched page HTML; monthly equivalents in the page are derived from the displayed yearly prices and the FAQ 25% saving and marked derived=true.",
+  "Later FAQ says additional users cost $5 per additional user, while the Growth and Scale plan cards list extra users at $3.75 USD/month each; both are recorded and the page tells readers to confirm at checkout.",
+  "Publer per-account and per-member rates beyond the base 1 account / 1 user / 0 additional members configuration are loaded dynamically on the pricing page and are not quoted; the page records the official base prices and the 10th-free rule only.",
+  "Hootsuite per-plan monthly-billing prices are not displayed; the page records the displayed annual-billed USD prices and notes monthly billing is available at a higher per-user monthly rate.",
+  "Buffer, Later and Metricool do not list a CSV bulk-upload feature on their official pricing pages checked; the page says so explicitly rather than inferring absence of the capability."
+ ],
+ "claims": [
+  {
+   "id": "buf-free-price",
+   "provider": "Buffer",
+   "claim": "Free plan price and channel allowance",
+   "value": "$0/month; up to 3 channels",
+   "quote": "### Free — $0/month Up to 3 channels.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-free-posts",
+   "provider": "Buffer",
+   "claim": "Free plan scheduled post limit",
+   "value": "10 scheduled posts per channel at a time, refillable as posts publish",
+   "quote": "10 scheduled posts per channel - refill anytime: If you have 3 connected channels, you can schedule 30 posts (10 for each channel) at any one time.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-free-ideas",
+   "provider": "Buffer",
+   "claim": "Free plan content ideas limit",
+   "value": "100 ideas",
+   "quote": "100 ideas: Capture and store up to 100 content ideas in Buffer.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-free-users",
+   "provider": "Buffer",
+   "claim": "Free plan user accounts",
+   "value": "1 user account",
+   "quote": "1 user account: The number of users who can access and create content in your Buffer account.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-free-ai",
+   "provider": "Buffer",
+   "claim": "AI Assistant on Free plan",
+   "value": "Unlimited use of AI Assistant",
+   "quote": "AI Assistant: Unlimited use of our AI to create, refine, and repurpose content (optional).",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-free-insights",
+   "provider": "Buffer",
+   "claim": "Free plan Insights history",
+   "value": "30 days of history",
+   "quote": "Insights: Follower growth, engagement, impressions, and post performance — with 30 days of history.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-free-api",
+   "provider": "Buffer",
+   "claim": "Free plan API access limits",
+   "value": "5 API keys; 1,000 requests per channel/month up to 3,000",
+   "quote": "API access: Build custom integrations with Buffer's API. Limits are shared by all of your API keys, not applied per key. 5 API keys 1,000 requests per channel/month, up to 3,000",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-free-community",
+   "provider": "Buffer",
+   "claim": "Community inbox on Free plan",
+   "value": "Manage and reply to comments",
+   "quote": "Community inbox: Manage and reply to comments.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-essentials-price",
+   "provider": "Buffer",
+   "claim": "Essentials entry price",
+   "value": "From $6/month per channel (monthly billing)",
+   "quote": "### Essentials — from $6/month per channel Connect unlimited channels. Price per channel decreases with volume.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-essentials-posts",
+   "provider": "Buffer",
+   "claim": "Essentials scheduled post limit",
+   "value": "Unlimited scheduled posts per channel (fair use applies)",
+   "quote": "Unlimited scheduled posts per channel: Schedule unlimited posts across all channels. Subject to our fair use policy.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-essentials-features",
+   "provider": "Buffer",
+   "claim": "Essentials hashtag manager and first comment scheduling",
+   "value": "Hashtag manager and first comment scheduling included",
+   "quote": "Hashtag manager: Save and reuse hashtags easily. First comment scheduling: Schedule a first comment with your Instagram or LinkedIn posts.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-essentials-analytics",
+   "provider": "Buffer",
+   "claim": "Essentials analytics",
+   "value": "Advanced analytics: unlimited engagement data on posts and channel performance",
+   "quote": "Advanced analytics: Unlimited engagement data on posts and channel performance.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-essentials-api",
+   "provider": "Buffer",
+   "claim": "Essentials API request limit",
+   "value": "3,000 requests per channel/month up to 30,000",
+   "quote": "3,000 requests per channel/month, up to 30,000",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-fair-use",
+   "provider": "Buffer",
+   "claim": "Fair use cap on unlimited scheduling",
+   "value": "5,000 posts per channel",
+   "quote": "Unlimited scheduling is subject to our fair use policy, which caps usage to 5000 posts per channel.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-team-price",
+   "provider": "Buffer",
+   "claim": "Team entry price and included collaboration",
+   "value": "From $12/month per channel; unlimited team members, approval workflows, access controls",
+   "quote": "### Team — from $12/month per channel Everything in Essentials plus unlimited team members, approval workflows, and access controls.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-team-users",
+   "provider": "Buffer",
+   "claim": "Team plan user allowance",
+   "value": "Unlimited team members",
+   "quote": "Unlimited team members: The number of users who can access and contribute content to your Buffer account.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-team-access",
+   "provider": "Buffer",
+   "claim": "Team plan access levels",
+   "value": "Access levels manage which channels each team member can use",
+   "quote": "Access levels: Manage which channels each team member is invited to use.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-team-approvals",
+   "provider": "Buffer",
+   "claim": "Team plan approval workflows",
+   "value": "Content approval workflows included",
+   "quote": "Content approval workflows: Manage who can draft and approve posts across your team.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-team-api",
+   "provider": "Buffer",
+   "claim": "Team plan API request limit",
+   "value": "10,000 requests per channel/month up to 100,000",
+   "quote": "10,000 requests per channel/month, up to 100,000",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-volume",
+   "provider": "Buffer",
+   "claim": "Per-channel volume rates on monthly billing",
+   "value": "1–10 channels $6 Essentials/$12 Team; 11–25 $4/$4; 26–50 $3/$3; 51+ $1/$2",
+   "quote": "| 1–10 | $6/channel | $12/channel | | 11–25 | $4/channel | $4/channel | | 26–50 | $3/channel | $3/channel | | 51+ | $1/channel | $2/channel |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-examples",
+   "provider": "Buffer",
+   "claim": "Official example monthly costs by channel count",
+   "value": "1: $6/$5 Essentials, $12/$10 Team; 3: $18/$15, $36/$30; 5: $30/$25, $60/$50; 10: $60/$50, $120/$100; 25: $120/$100, $180/$150; 50: $195/$163, $255/$213 (monthly/yearly)",
+   "quote": "| 1 | $6/mo | $5/mo | $12/mo | $10/mo | | 3 | $18/mo | $15/mo | $36/mo | $30/mo | | 5 | $30/mo | $25/mo | $60/mo | $50/mo | | 10 | $60/mo | $50/mo | $120/mo | $100/mo | | 25 | $120/mo | $100/mo | $180/mo | $150/mo | | 50 | $195/mo | $163/mo | $255/mo | $213/mo |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-annual",
+   "provider": "Buffer",
+   "claim": "Annual billing discount",
+   "value": "20% discount with annual billing",
+   "quote": "By selecting annual billing, you'll receive a 20% discount.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-annual-note",
+   "provider": "Buffer",
+   "claim": "Yearly billing saving note",
+   "value": "Saves approximately 2 months, billed annually",
+   "quote": "Yearly billing saves approximately 2 months (billed annually).",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-trial",
+   "provider": "Buffer",
+   "claim": "Paid plan trial length",
+   "value": "14-day free trial",
+   "quote": "Yes, we offer a 14-day free trial for our paid plans.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-platforms",
+   "provider": "Buffer",
+   "claim": "Supported channels and publishing mode",
+   "value": "Bluesky, Facebook pages and groups, Google Business Profiles, Instagram business/creator/personal, LinkedIn pages and profiles, Mastodon, Pinterest business/personal, Threads, TikTok business, YouTube Shorts, X free and premium; Instagram personal profiles and Facebook groups are notification publishing only",
+   "quote": "Supported channelsChannelAutomatic PublishingNotification Publishing (Reminders to post)Basic AnalyticsAdvanced AnalyticsCommunity Engagement Bluesky profilesIncludedNot includedIncludedNot includedIncludedFacebook pagesIncludedNot includedIncludedIncludedIncludedFacebook groupsNot includedIncludedIncludedNot includedNot includedGoogle Business ProfilesIncludedNot includedNot includedNot includedIncludedInstagram business accountsIncludedIncludedIncludedIncludedIncludedInstagram creator accountsIncludedIncludedIncludedIncludedIncludedInstagram personal profilesNot includedIncludedNot includedNot includedNot includedLinkedIn pagesIncludedNot includedIncludedIncludedIncludedLinkedIn profilesIncludedNot includedIncludedNot includedIncludedMastodon profilesIncludedNot includedIncludedNot includedIncludedPinterest business accountsIncludedNot includedIncludedNot includedNot includedPinterest personal accountsIncludedNot includedNot includedNot includedNot includedThreads profilesIncludedNot includedIncludedNot includedIncludedTikTok business profilesIncludedIncludedIncludedNot includedIncludedYouTube (Shorts)IncludedIncludedIncludedNot includedIncludedX / Twitter free profilesIncludedNot includedNot includedIncludedIncludedX / Twitter premium profilesIncludedNot includedIncludedIncludedIncluded",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-publishing-all",
+   "provider": "Buffer",
+   "claim": "Publishing features included on all plans",
+   "value": "Queue, visual content calendar, reminder notifications, duplicate posts and link shortening on Free, Essentials and Team",
+   "quote": "| Queue | Yes | Yes | Yes | | Visual content calendar | Yes | Yes | Yes | | Reminder notifications | Yes | Yes | Yes | | Duplicate posts | Yes | Yes | Yes | | Link shortening | Yes | Yes | Yes |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-threads",
+   "provider": "Buffer",
+   "claim": "Threaded posts by plan",
+   "value": "Free: 1 threaded post; Essentials and Team: unlimited",
+   "quote": "| Threaded posts | 1 | Unlimited | Unlimited |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-publishing-paid",
+   "provider": "Buffer",
+   "claim": "Paid publishing features",
+   "value": "First comment scheduling, channel groups, hashtag manager and custom video covers on Essentials and Team",
+   "quote": "| First comment scheduling | No | Yes | Yes | | Channel groups | No | Yes | Yes | | Hashtag manager | No | Yes | Yes | | Custom video covers | No | Yes | Yes |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-community-features",
+   "provider": "Buffer",
+   "claim": "Community features by plan",
+   "value": "Reply to comments, comment score, comment insights and turn comments into posts on all plans; AI replies 5/week on Free vs unlimited paid; saved replies 1 on Free vs unlimited paid",
+   "quote": "| Reply to comments | Yes | Yes | Yes | | Comment score | Yes | Yes | Yes | | AI replies | 5 suggestions per week | Unlimited | Unlimited | | Saved replies | 1 saved reply | Unlimited | Unlimited | | Comment insights | Yes | Yes | Yes | | Turn comments into posts | Yes | Yes | Yes |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-analytics-tiers",
+   "provider": "Buffer",
+   "claim": "Analytics features by plan",
+   "value": "Insights 30-day history on Free, 2-year on paid; performance overview, custom analytics, reports and custom UTM on Essentials and Team; branded reports on Team only",
+   "quote": "| Insights | 30-day history | 2-year history | 2-year history | | Performance overview | No | Yes | Yes | | Custom analytics | No | Yes | Yes | | Takeaways | Yes | Yes | Yes | | Reports | No | Yes | Yes | | Custom UTM parameters | No | Yes | Yes | | Branded reports | No | No | Yes |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-collab-tiers",
+   "provider": "Buffer",
+   "claim": "Collaboration features by plan",
+   "value": "1 user on Free and Essentials, unlimited on Team; notes on Essentials and Team; approval workflows and custom access on Team only",
+   "quote": "| Included users | 1 | 1 | Unlimited | | Two-factor authentication | Yes | Yes | Yes | | Notes | No | Yes | Yes | | Approval workflows | No | No | Yes | | Custom access and permissions | No | No | Yes |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-integrations",
+   "provider": "Buffer",
+   "claim": "Integrations available on all plans",
+   "value": "Bitly, Canva, ChatGPT, Claude, Cursor, Dropbox, Google Drive and Photos, IFTTT, Make, n8n, OneDrive, Perplexity Web, Raycast, Unsplash, WordPress and Zapier",
+   "quote": "| Bitly | Yes | Yes | Yes | | Canva | Yes | Yes | Yes | | ChatGPT | Yes | Yes | Yes | | Claude | Yes | Yes | Yes | | Cursor | Yes | Yes | Yes | | Dropbox | Yes | Yes | Yes | | Google Drive and Photos | Yes | Yes | Yes | | IFTTT | Yes | Yes | Yes | | Make | Yes | Yes | Yes | | n8n | Yes | Yes | Yes | | One Drive | Yes | Yes | Yes | | Perplexity Web | Yes | Yes | Yes | | Raycast | Yes | Yes | Yes | | Unsplash | Yes | Yes | Yes | | WordPress | Yes | Yes | Yes | | Zapier | Yes | Yes | Yes |",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-nonprofit",
+   "provider": "Buffer",
+   "claim": "Nonprofit discount",
+   "value": "50% discount on paid plans for nonprofits and charities",
+   "quote": "Yes, Buffer proudly offers a 50% discount on paid plans for nonprofit and charity organizations.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "buf-bulk-absence",
+   "provider": "Buffer",
+   "claim": "CSV bulk upload listing on the pricing page",
+   "value": "No CSV bulk-upload feature is listed in Buffer's pricing page or feature comparison",
+   "quote": "No CSV or bulk-upload feature appears in the pricing page or feature comparison (checked 2026-12-31); bulk workflows are supported through the API and Zapier/Make/n8n integrations listed on the page.",
+   "source_url": "https://buffer.com/pricing.md",
+   "checked_date": "2026-12-31",
+   "absence": true
+  },
+  {
+   "id": "later-trial",
+   "provider": "Later",
+   "claim": "Free trial",
+   "value": "14-day free trial",
+   "quote": "Manage your entire social media strategy. Free for 14 days.",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-plans",
+   "provider": "Later",
+   "claim": "Plans shown on pricing page",
+   "value": "Starter, Growth and Scale paid plans",
+   "quote": "Starter For casual scheduling $ 18.75 USD/month* Billed yearly 3 months free | 25% off Starter Plan Details Start 14-day free trial 1 social set ( 8 profiles total) ( 1 of each ) 1 user",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-starter-price",
+   "provider": "Later",
+   "claim": "Starter price as displayed (billed yearly)",
+   "value": "$18.75 USD/month billed yearly",
+   "quote": "$ 18.75 USD/month* Billed yearly",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-growth-price",
+   "provider": "Later",
+   "claim": "Growth price as displayed (billed yearly)",
+   "value": "$37.50 USD/month billed yearly",
+   "quote": "$ 37.50 USD/month* Billed yearly",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-scale-price",
+   "provider": "Later",
+   "claim": "Scale price as displayed (billed yearly)",
+   "value": "$82.50 USD/month billed yearly",
+   "quote": "$ 82.50 USD/month* Billed yearly",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-yearly-promo",
+   "provider": "Later",
+   "claim": "Yearly billing promo shown on plan cards",
+   "value": "3 months free | 25% off",
+   "quote": "3 months free | 25% off",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-annual",
+   "provider": "Later",
+   "claim": "Annual billing discount and renewal",
+   "value": "Save 25% vs monthly; billed once per year and renewed automatically",
+   "quote": "Save 25% when you choose an annual subscription instead of a monthly subscription. Annual plans are billed once per year and renewed automatically.",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-tax",
+   "provider": "Later",
+   "claim": "Tax note",
+   "value": "Prices are billed in USD; applicable taxes are extra",
+   "quote": "*Prices are billed in USD, applicable taxes are extra",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-derived-monthly",
+   "provider": "Later",
+   "claim": "Derived monthly-billing equivalents (arithmetic from yearly prices and 25% annual saving)",
+   "value": "Starter $25.00/month; Growth $50.00/month; Scale $110.00/month (monthly equivalents)",
+   "quote": "Derived: 18.75 / 0.75 = $25.00; 37.50 / 0.75 = $50.00; 82.50 / 0.75 = $110.00",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31",
+   "derived": true
+  },
+  {
+   "id": "later-social-set",
+   "provider": "Later",
+   "claim": "Social set definition and size",
+   "value": "One profile from each of 8 supported platforms; 8 profiles per set",
+   "quote": "Social sets include one profile from each of Later's supported social platforms. 1 (8 social profiles) 2 (16 social profiles) 6 (48 social profiles)",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-platforms",
+   "provider": "Later",
+   "claim": "Supported platforms",
+   "value": "Instagram, Facebook, TikTok, Threads, YouTube, Pinterest, LinkedIn and Snapchat (8 platforms)",
+   "quote": "Later supports Instagram, Facebook, TikTok, Threads, YouTube, Pinterest, LinkedIn and Snapchat",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-starter-seats",
+   "provider": "Later",
+   "claim": "Starter capacity and seats",
+   "value": "1 social set (8 profiles total), 1 user",
+   "quote": "1 social set ( 8 profiles total) ( 1 of each ) 1 user",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-starter-posts",
+   "provider": "Later",
+   "claim": "Starter post cap",
+   "value": "Up to 30 posts per profile",
+   "quote": "Schedule up to 30 posts per profile",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-starter-ai",
+   "provider": "Later",
+   "claim": "Starter AI credits",
+   "value": "5 AI credits/month",
+   "quote": "AI content tools (5 AI credits /month)",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-starter-analytics",
+   "provider": "Later",
+   "claim": "Starter analytics history",
+   "value": "Up to 3 months",
+   "quote": "Platform analytics (Up to 3 months)",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-starter-limits",
+   "provider": "Later",
+   "claim": "Starter add-on limits",
+   "value": "Extra social sets, users and AI credits not available",
+   "quote": "Extra Social Sets, users and AI credits not available",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-growth-seats",
+   "provider": "Later",
+   "claim": "Growth capacity and seats",
+   "value": "2 social sets (16 profiles total), 2 users",
+   "quote": "2 social sets ( 16 profiles total) ( 2 of each ) 2 users",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-growth-posts",
+   "provider": "Later",
+   "claim": "Growth post cap",
+   "value": "Up to 180 posts per profile",
+   "quote": "Schedule up to 180 posts per profile",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-growth-ai",
+   "provider": "Later",
+   "claim": "Growth AI credits",
+   "value": "50 AI credits/month",
+   "quote": "AI content tools (50 AI credits /month)",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-growth-analytics",
+   "provider": "Later",
+   "claim": "Growth analytics history",
+   "value": "Up to 1 year",
+   "quote": "Platform analytics (up to 1 year)",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-growth-features",
+   "provider": "Later",
+   "claim": "Growth features",
+   "value": "Multi-profile Best Times to Post, Smart Scheduling with Future Trends, internal and external collaboration and approvals, social inbox, UGC collection, custom roles and permissions",
+   "quote": "Everything in Starter plus: Multi-profile Best Times to Post New Smart Scheduling with Future Trends Internal & External collaboration and approvals Social inbox Schedule up to 180 posts per profile AI content tools (50 AI credits /month) Platform analytics (up to 1 year) UGC collection Custom roles and permissions",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-growth-extras",
+   "provider": "Later",
+   "claim": "Growth extra sets, users and AI credits prices",
+   "value": "Extra social sets $11.25/month each; extra users $3.75/month each; extra AI credits $3.75/month per 100",
+   "quote": "Extra Social Sets ( $11.25 USD/month each) Extra users ( $3.75 USD/month each) Extra AI credits ( $3.75 USD/month for 100 credits/month)",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-faq-extra-users",
+   "provider": "Later",
+   "claim": "FAQ statement on additional users",
+   "value": "$5 per additional user; Starter limited to 1 user",
+   "quote": "You can add additional users to each paid plan for $5 per additional user. Note: Starter plans are limited to 1 user.",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-scale-seats",
+   "provider": "Later",
+   "claim": "Scale capacity and seats",
+   "value": "6 social sets (48 profiles total), 4 users",
+   "quote": "6 social sets ( 48 profiles total) ( 6 of each ) 4 users",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-scale-features",
+   "provider": "Later",
+   "claim": "Scale features",
+   "value": "Meta Ads Analytics, custom analytics, competitive benchmarking, future industry insights, Brand Health, Brand Mentions, unlimited posts, 100 AI credits/month, analytics up to 2 years, priority support",
+   "quote": "Everything in Growth plus: Meta Ads Analytics New Custom analytics Competitive benchmarking Future industry insights Brand Health Brand Mentions Unlimited posts AI content tools (100 AI credits /month) Platform analytics (up to 2 years) Priority support",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-scale-posts",
+   "provider": "Later",
+   "claim": "Scale post cap",
+   "value": "Unlimited posts",
+   "quote": "Unlimited posts",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-post-count",
+   "provider": "Later",
+   "claim": "How post counts are measured",
+   "value": "Per social profile per month, not per social set",
+   "quote": "Your post count is the number of scheduled posts you can create per month per social profile — not per Social Set.",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-auto-publish",
+   "provider": "Later",
+   "claim": "Auto Publish supported networks and notification publishing",
+   "value": "Instagram business and creator accounts, Facebook, TikTok business account, LinkedIn, Pinterest, YouTube, Threads and Snapchat; notification publishing for Instagram and TikTok",
+   "quote": "Auto Publish works for Instagram (business + creator accounts), Facebook, TikTok (business account), LinkedIn, Pinterest, YouTube, Threads and Snapchat. We offer notification publishing for Instagram and TikTok.",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-visual-planner",
+   "provider": "Later",
+   "claim": "Visual Planner",
+   "value": "Drag-and-drop planning across all platforms on one visual calendar; included on all plans",
+   "quote": "Visual Planner Drag and drop media or text-only posts to plan out your entire social media schedule across all platforms on one visual calendar. Yes Yes Yes",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-multi-profile",
+   "provider": "Later",
+   "claim": "Multi-profile scheduling",
+   "value": "Schedule one post to multiple social profiles on the web; included on all plans",
+   "quote": "Multi-Profile Scheduling Schedule one post to multiple social profiles from Later on the web. Yes Yes Yes",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-best-times",
+   "provider": "Later",
+   "claim": "Best Time to Post availability",
+   "value": "Instagram, TikTok and Facebook Best Time to Post on all plans; multi-profile Best Times to Post on Growth and Scale",
+   "quote": "Multi-profile Best Times to Post View your optimal posting times (all at once!) for Instagram, Facebook, and TikTok profiles on your calendar and when scheduling across multiple profiles. No Yes Yes",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-approvals",
+   "provider": "Later",
+   "claim": "Approvals and external feedback",
+   "value": "Content Approval Workflow and External Comment Workflow on Growth and Scale only",
+   "quote": "Content Approval Workflow Collaborate with your team to submit and approve posts, or request post approval within Later Social on the web. No Yes Yes External Comment Workflow Gather feedback from stakeholders who don't have a Later account. Share posts via a link and stay updated through in-app notifications. No Yes Yes",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-social-inbox",
+   "provider": "Later",
+   "claim": "Social inbox availability and networks",
+   "value": "Instagram, Facebook and TikTok conversations on Growth and Scale only",
+   "quote": "Social Inbox Instagram Conversations Manage and reply to your Instagram DMs, comments, and post mentions or tags directly in Later Social on the web. No Yes Yes Facebook Conversations Manage and reply to your Facebook DMs and comments directly in Later Social on the web. No Yes Yes TikTok Conversations Manage and reply to your TikTok comments directly in Later Social on the web. No Yes Yes",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-analytics-tiers",
+   "provider": "Later",
+   "claim": "Analytics history by plan",
+   "value": "Up to 3 months Starter, 1 year Growth, 2 years Scale",
+   "quote": "Instagram Analytics Get Instagram audience insights, track and measure your weekly and monthly growth, and see which posts are driving the most engagement. Up to 3 months Up to 1 year Up to 2 years",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-custom-analytics",
+   "provider": "Later",
+   "claim": "Custom Analytics and Meta Ads Analytics",
+   "value": "Scale only",
+   "quote": "Custom Analytics View performance across all your connected social profiles in one place, with filters, and shareable reports. No No Yes Meta Ads Analytics Connect your Meta Ad accounts to view paid and organic performance together in Custom Analytics. No No Yes",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-benchmarking",
+   "provider": "Later",
+   "claim": "Competitive benchmarking",
+   "value": "Scale only, up to 20 competitors",
+   "quote": "Competitive Benchmarking Track key social media performance metrics for up to 20 competitors so you can easily compare performance. No No Yes",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-link-in-bio",
+   "provider": "Later",
+   "claim": "Link in Bio and Link in Bio Analytics",
+   "value": "Link in Bio on all plans; Link in Bio Analytics up to 1 year on Starter and Growth, up to 2 years on Scale",
+   "quote": "Link in Bio Analytics See how people are interacting with your Link in Bio page. Up to 1 year Up to 1 year Up to 2 years",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-link-in-bio-faq",
+   "provider": "Later",
+   "claim": "What Link in Bio by Later is",
+   "value": "A mini website built into an Instagram or TikTok profile",
+   "quote": "Later Link in Bio is a mini website, built right into your Instagram or TikTok profile, that helps turn followers into customers.",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-ugc",
+   "provider": "Later",
+   "claim": "UGC collection and custom roles availability",
+   "value": "Included in Growth (and Scale includes everything in Growth plus more)",
+   "quote": "UGC collection Custom roles and permissions",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "later-derived-growth-3users",
+   "provider": "Later",
+   "claim": "Derived Growth cost with one extra user (arithmetic from displayed yearly-billed prices)",
+   "value": "$41.25/month billed yearly ($37.50 + $3.75)",
+   "quote": "Derived: $37.50 + $3.75 = $41.25/month billed yearly",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31",
+   "derived": true
+  },
+  {
+   "id": "later-bulk-absence",
+   "provider": "Later",
+   "claim": "CSV bulk upload listing on the pricing page",
+   "value": "No CSV bulk-upload feature is listed on Later's pricing page",
+   "quote": "No bulk-upload or CSV feature appears on Later's pricing page or feature comparison (checked 2026-12-31).",
+   "source_url": "https://later.com/pricing/",
+   "checked_date": "2026-12-31",
+   "absence": true
+  },
+  {
+   "id": "hoot-essentials-price",
+   "provider": "Hootsuite",
+   "claim": "Essentials price",
+   "value": "$69 per user/month billed annually",
+   "quote": "Essentials $ 69 per user/month, billed annually",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-standard-price",
+   "provider": "Hootsuite",
+   "claim": "Standard price",
+   "value": "$99 per user/month billed annually",
+   "quote": "Standard $ 99 per user/month, billed annually",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-professional-price",
+   "provider": "Hootsuite",
+   "claim": "Professional price",
+   "value": "$199 per user/month billed annually",
+   "quote": "Professional $ 199 per user/month, billed annually",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-advanced-price",
+   "provider": "Hootsuite",
+   "claim": "Advanced price",
+   "value": "$399 per user/month billed annually",
+   "quote": "Advanced $ 399 per user/month, billed annually",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-billing-footnote",
+   "provider": "Hootsuite",
+   "claim": "Pricing currency, billing basis and taxes",
+   "value": "USD, based on annual billing, taxes excluded",
+   "quote": "Prices displayed in USD, based on annual billing, but do not include applicable taxes.",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-trial",
+   "provider": "Hootsuite",
+   "claim": "Free trial",
+   "value": "14-day free trial",
+   "quote": "Free 14-day trial",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-trial-limits",
+   "provider": "Hootsuite",
+   "claim": "Trial posting limits and bulk scheduling restriction",
+   "value": "Trial accounts 10–20 posts per organization per day; bulk scheduling not available during trial",
+   "quote": "Trial accounts have daily posting limits (10-20 posts per organization, depending on plan). Bulk scheduling is not available during trial.",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-annual-billing",
+   "provider": "Hootsuite",
+   "claim": "Monthly and annual billing options",
+   "value": "Both available; annual billing provides a lower per-user monthly rate",
+   "quote": "Hootsuite offers both monthly and annual billing options for Essentials, Standard, Professional, and Advanced plans. Annual billing provides a lower per-user monthly rate compared to month-to-month billing.",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-accounts-seats",
+   "provider": "Hootsuite",
+   "claim": "Social accounts and user seats by plan",
+   "value": "Accounts: 5 Essentials, 10 Standard, Unlimited Professional/Advanced/Enterprise; seats: 1 Essentials, 1+ Standard/Professional/Advanced, Custom Enterprise",
+   "quote": "Social media accounts : Connect accounts to publish, schedule, and manage all your content in one place. 5 10 Unlimited Unlimited Unlimited User seats : The number of users that can collaborate within your Hootsuite account. 1 1+ 1+ 1+ Custom",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-essentials-features",
+   "provider": "Hootsuite",
+   "claim": "Essentials plan features",
+   "value": "Up to 5 accounts, unlimited scheduling, AI captions/hashtags, Canva and Adobe Express, core performance reports, 1 user seat",
+   "quote": "Essentials includes up to five social media social accounts, unlimited post scheduling, AI-generated captions and hashtags, Canva and Adobe Express integrations, and core performance reports, all for a single user seat.",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-standard-features",
+   "provider": "Hootsuite",
+   "claim": "Standard plan additions",
+   "value": "Up to 10 accounts, more user seats, content library, unified inbox, social listening",
+   "quote": "Standard includes everything in Essentials, then expands what you can do and who you can do it with. With Standard, you get: More accounts and users : Manage up to 10 social media accounts instead of five, and purchase as many user seats as your team needs. Essentials is limited to one user seat. Content library : Reuse approved templates and images across your posts. Customer care : Respond to messages from one unified inbox. Social listening : Monitor your brand and competitors.",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-professional-features",
+   "provider": "Hootsuite",
+   "claim": "Professional plan features",
+   "value": "Unlimited social accounts, automate inbox replies and workflows, forecast trends up to 90 days, custom performance reports",
+   "quote": "Everything in Standard, plus: Manage unlimited social media accounts Automate inbox replies and workflows Forecast social trends up to 90 days ahead Build custom performance reports",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-advanced-features",
+   "provider": "Hootsuite",
+   "claim": "Advanced plan features",
+   "value": "Review and approve content, assign and auto-route messages, measure team performance",
+   "quote": "Everything in Professional, plus: Review and approve content with your team Assign and auto-route messages to the right team members Coordinate content and customer care Measure team performance and efficiency",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-enterprise-features",
+   "provider": "Hootsuite",
+   "claim": "Enterprise plan features",
+   "value": "Advanced analytics, advanced listening, SSO, custom compliance",
+   "quote": "Everything in Advanced, plus: Prove the impact of social with advanced analytics Uncover trends across social, digital, and AI with advanced listening Secure access with single sign-on (SSO) Stay compliant with custom compliance solutions",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-ai-credits",
+   "provider": "Hootsuite",
+   "claim": "AI credits by plan",
+   "value": "100 AI credits/month on Essentials through Advanced; Custom on Enterprise",
+   "quote": "AI credits : Your plan includes monthly AI credits for Wisdom, Hootsuite's AI teammate. Generate images, brainstorm ideas, and create social content faster with AI. 100 AI credits/mo 100 AI credits/mo 100 AI credits/mo 100 AI credits/mo Custom",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-unlimited-posts",
+   "provider": "Hootsuite",
+   "claim": "Unlimited posts on all plans",
+   "value": "Draft, schedule and publish unlimited posts included on all five plans",
+   "quote": "Draft, schedule, and publish unlimited posts : Draft, schedule, and publish posts to keep your content flowing. Includes draft, schedule, and publish unlimited posts Includes draft, schedule, and publish unlimited posts Includes draft, schedule, and publish unlimited posts Includes draft, schedule, and publish unlimited posts Includes draft, schedule, and publish unlimited posts",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-calendar",
+   "provider": "Hootsuite",
+   "claim": "Social content calendar on all plans",
+   "value": "Calendar and list view included on all plans",
+   "quote": "Social content calendar : See all your scheduled posts in one place, and add or edit posts as needed. See and edit your posts in a calendar or list view. Includes social content calendar Includes social content calendar Includes social content calendar Includes social content calendar Includes social content calendar",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-recommended-times",
+   "provider": "Hootsuite",
+   "claim": "Recommended times to publish",
+   "value": "Facebook, LinkedIn, Instagram, X and TikTok; included on all plans",
+   "quote": "Recommended times to publish : See when to post on Facebook, LinkedIn, Instagram, X, and TikTok based on your audience data or, if absent, industry-standard analytics. Includes recommended times to publish Includes recommended times to publish Includes recommended times to publish Includes recommended times to publish Includes recommended times to publish",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-best-times",
+   "provider": "Hootsuite",
+   "claim": "Best times to publish charts",
+   "value": "Facebook, LinkedIn, Instagram, X, TikTok, Pinterest and YouTube; included on all plans",
+   "quote": "Best times to publish charts : See when to post on Facebook, LinkedIn, Instagram, X, TikTok, Pinterest, and YouTube based on your audience data and goal. Includes best times to publish charts Includes best times to publish charts Includes best times to publish charts Includes best times to publish charts Includes best times to publish charts",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-bulk",
+   "provider": "Hootsuite",
+   "claim": "Bulk scheduling with Bulk Composer",
+   "value": "Up to 350 posts at once via .csv upload; included on all plans",
+   "quote": "Bulk scheduling : Use Bulk Composer to schedule and publish up to 350 posts at once by uploading a .csv file. Includes bulk scheduling Includes bulk scheduling Includes bulk scheduling Includes bulk scheduling Includes bulk scheduling",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-link-shortening",
+   "provider": "Hootsuite",
+   "claim": "Link shortening on all plans",
+   "value": "Ow.ly link shortening included on all plans",
+   "quote": "Link shortening : Shorten links (Ow.ly links) to keep posts tidy and save on your caption character count. Includes link shortening Includes link shortening Includes link shortening Includes link shortening Includes link shortening",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-vanity",
+   "provider": "Hootsuite",
+   "claim": "Custom-branded URLs availability",
+   "value": "Professional, Advanced and Enterprise only; not Essentials or Standard",
+   "quote": "Custom-branded URLs (vanity URLs) : Use unlimited vanity URLs (sold separately) in your posts to brand your links and track metrics. Does not include custom-branded urls (vanity urls) Does not include custom-branded urls (vanity urls) Includes custom-branded urls (vanity urls) Includes custom-branded urls (vanity urls) Includes custom-branded urls (vanity urls)",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-approvals",
+   "provider": "Hootsuite",
+   "claim": "Post approval workflows availability",
+   "value": "Advanced and Enterprise only",
+   "quote": "Post approval workflows : Keep your brand voice consistent by allowing team members to approve posts before publishing. Does not include post approval workflows Does not include post approval workflows Does not include post approval workflows Includes post approval workflows Includes post approval workflows",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-internal-comments",
+   "provider": "Hootsuite",
+   "claim": "Internal comments availability",
+   "value": "Advanced and Enterprise only",
+   "quote": "Internal comments : Empower collaboration through conversation, mentions, and notifications on your social posts. Does not include internal comments Does not include internal comments Does not include internal comments Includes internal comments Includes internal comments",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-hootbio",
+   "provider": "Hootsuite",
+   "claim": "Link in bio tool (Hootbio)",
+   "value": "Included on all plans",
+   "quote": "Link in bio tool (Hootbio) : Create a custom link in bio page to drive traffic from social to your websites. Includes link in bio tool (hootbio) Includes link in bio tool (hootbio) Includes link in bio tool (hootbio) Includes link in bio tool (hootbio) Includes link in bio tool (hootbio)",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-inbox-search",
+   "provider": "Hootsuite",
+   "claim": "Inbox search availability",
+   "value": "Standard and above; not Essentials",
+   "quote": "Inbox search : Easily search to find conversations, keywords in messages, or contacts. Does not include inbox search Includes inbox search Includes inbox search Includes inbox search Includes inbox search",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-message-masking",
+   "provider": "Hootsuite",
+   "claim": "Message masking availability",
+   "value": "Standard and above; not Essentials",
+   "quote": "Message masking : Automatically or manually conceal sensitive information, including a customer's personally identifiable information (PII), in Inbox. Does not include message masking Includes message masking Includes message masking Includes message masking Includes message masking",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-saved-replies",
+   "provider": "Hootsuite",
+   "claim": "Saved replies availability",
+   "value": "Standard and above; not Essentials",
+   "quote": "Saved replies : Use saved replies to quickly respond to common customer messages. Does not include saved replies Includes saved replies Includes saved replies Includes saved replies Includes saved replies",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-automated-responses",
+   "provider": "Hootsuite",
+   "claim": "Automated message responses availability",
+   "value": "Professional, Advanced and Enterprise; not Essentials or Standard",
+   "quote": "Automated message responses : Set up auto-responses based on keywords and your business hours to save time and keep your inbox tidy. Does not include automated message responses Does not include automated message responses Includes automated message responses Includes automated message responses Includes automated message responses",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-teams-settings",
+   "provider": "Hootsuite",
+   "claim": "Teams settings availability",
+   "value": "Advanced and Enterprise only",
+   "quote": "Teams settings : Control the conversations that teams have access to so that team members can resolve conversations more efficiently. Does not include teams settings Does not include teams settings Does not include teams settings Includes teams settings Includes teams settings",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-report-templates",
+   "provider": "Hootsuite",
+   "claim": "Select report templates availability",
+   "value": "Included on all plans",
+   "quote": "Select report templates : Track social performance across networks with pre-designed report templates including audience growth and post engagement reports. Includes select report templates Includes select report templates Includes select report templates Includes select report templates Includes select report templates",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-post-performance",
+   "provider": "Hootsuite",
+   "claim": "Post performance reports availability",
+   "value": "Included on all plans",
+   "quote": "Post performance reports : Find out how every post is performing with detailed metrics. View and sort posts by performance to easily see what's performing best. Includes post performance reports Includes post performance reports Includes post performance reports Includes post performance reports Includes post performance reports",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-multiple-networks",
+   "provider": "Hootsuite",
+   "claim": "Multiple networks reporting availability",
+   "value": "Included on all plans",
+   "quote": "Multiple networks reporting : A side-by-side comparison of the most important metrics for all your social networks. Includes multiple networks reporting Includes multiple networks reporting Includes multiple networks reporting Includes multiple networks reporting Includes multiple networks reporting",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-industry-benchmarking",
+   "provider": "Hootsuite",
+   "claim": "Industry benchmarking availability",
+   "value": "Included on all plans",
+   "quote": "Industry benchmarking : Discover how you compare with others in your industry and find smart new ways to improve. Includes industry benchmarking Includes industry benchmarking Includes industry benchmarking Includes industry benchmarking Includes industry benchmarking",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-custom-reports",
+   "provider": "Hootsuite",
+   "claim": "Customizable reports and templates availability",
+   "value": "Professional, Advanced and Enterprise; not Essentials or Standard",
+   "quote": "Customizable reports and templates : Pick and choose from hundreds of metrics across your networks and easily display them in ways that matter most to your team. Does not include customizable reports and templates Does not include customizable reports and templates Includes customizable reports and templates Includes customizable reports and templates Includes customizable reports and templates",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-report-export",
+   "provider": "Hootsuite",
+   "claim": "Basic report exporting availability",
+   "value": "Professional and above (.pdf or .ppt export or email)",
+   "quote": "Basic report exporting : Export your analytics reports in .pdf or .ppt or email them to team member with a Hootsuite account. Does not include basic report exporting Does not include basic report exporting Includes basic report exporting Includes basic report exporting Includes basic report exporting",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-report-schedule",
+   "provider": "Hootsuite",
+   "claim": "Basic report scheduling availability",
+   "value": "Professional and above",
+   "quote": "Basic report scheduling : Automatically set up an emailed report schedule to keep track of important metrics. Does not include basic report scheduling Does not include basic report scheduling Includes basic report scheduling Includes basic report scheduling Includes basic report scheduling",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-advanced-export",
+   "provider": "Hootsuite",
+   "claim": "Advanced report exporting availability",
+   "value": "Advanced and Enterprise (.csv or .xlsx)",
+   "quote": "Advanced report exporting : Export your analytics reports in .csv or .xlsx. Does not include advanced report exporting Does not include advanced report exporting Does not include advanced report exporting Includes advanced report exporting Includes advanced report exporting",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-listening-quick-search",
+   "provider": "Hootsuite",
+   "claim": "Social listening Quick Search availability",
+   "value": "7 days on Standard and above; 30 days on Professional and above",
+   "quote": "Quick Search (30 days) : Search trends and mentions from the past 30 days across select websites and social media channels. Does not include quick search (30 days) Does not include quick search (30 days) Includes quick search (30 days) Includes quick search (30 days) Includes quick search (30 days)",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-listening-7day",
+   "provider": "Hootsuite",
+   "claim": "Social listening Quick Search 7-day availability",
+   "value": "Standard and above; not Essentials",
+   "quote": "Quick Search (7 days) : Search trends and mentions from the past 7 days across select websites and social media channels. Does not include quick search (7 days) Includes quick search (7 days) Includes quick search (7 days) Includes quick search (7 days) Includes quick search (7 days)",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-scheduled-reports",
+   "provider": "Hootsuite",
+   "claim": "Scheduled reports for saved searches",
+   "value": "Enterprise only",
+   "quote": "Scheduled reports : Schedule reports for your saved searches. Does not include scheduled reports Does not include scheduled reports Does not include scheduled reports Does not include scheduled reports Includes scheduled reports",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-competitors",
+   "provider": "Hootsuite",
+   "claim": "Competitive benchmarking competitor limits",
+   "value": "5 on Essentials and Standard, 20 on Professional and Advanced, Custom on Enterprise",
+   "quote": "Competitive benchmarking (number of competitors) : Compare your social media performance against your competitors. Choose your own watchlist to track follower growth, posting frequency, and more. 5 5 20 20 Custom",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-sso",
+   "provider": "Hootsuite",
+   "claim": "Single sign-on availability",
+   "value": "Enterprise only",
+   "quote": "Single sign-on (SSO) : Get access to all your Hootsuite products with one username and password. Does not include single sign-on (sso) Does not include single sign-on (sso) Does not include single sign-on (sso) Does not include single sign-on (sso) Includes single sign-on (sso)",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-networks",
+   "provider": "Hootsuite",
+   "claim": "Supported social networks",
+   "value": "Facebook, Instagram, X (Twitter), LinkedIn, TikTok, YouTube, Threads, WhatsApp and Pinterest",
+   "quote": "We support Facebook, Instagram, X (Twitter), LinkedIn, TikTok, YouTube, Threads, WhatsApp, and Pinterest.",
+   "source_url": "https://www.hootsuite.com/platform/integrations",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-tiktok-business",
+   "provider": "Hootsuite",
+   "claim": "TikTok Business account requirement",
+   "value": "TikTok Business account required to schedule TikToks",
+   "quote": "To schedule TikToks with Hootsuite, you'll need to have a TikTok Business account.",
+   "source_url": "https://www.hootsuite.com/platform/integrations",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "hoot-derived-2users",
+   "provider": "Hootsuite",
+   "claim": "Derived cost for two seats on Standard or Advanced (arithmetic from annual-billed per-user prices, tax excluded)",
+   "value": "2 Standard seats $198/month; 2 Advanced seats $798/month billed annually",
+   "quote": "Derived: 2 x $99 = $198/month; 2 x $399 = $798/month (billed annually, excluding taxes)",
+   "source_url": "https://www.hootsuite.com/plans",
+   "checked_date": "2026-12-31",
+   "derived": true
+  },
+  {
+   "id": "metric-free-price",
+   "provider": "Metricool",
+   "claim": "Free plan price and limits",
+   "value": "$0/month; 1 brand; all networks except LinkedIn and Twitter; 20 posts/month; 5 competitor profiles; 30 days analytics; AI assistant; Metricool MCP",
+   "quote": "Free $0/month Start now Manage 1 brand Manage all your brands' social networks (except LinkedIn and Twitter) Schedule up to 20 posts per month Analyze 5 competitor profiles Access 30 days of analytics AI social media assistant Metricool MCP",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-tabs",
+   "provider": "Metricool",
+   "claim": "Pricing tabs and currency options",
+   "value": "Annual (save up to 24%) and Monthly tabs; EUR and USD selector",
+   "quote": "Annual (save up to 24%) Monthly Add-ons EUR USD",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-starter-annual",
+   "provider": "Metricool",
+   "claim": "Starter annual price",
+   "value": "From $20/month",
+   "quote": "Starter From $20/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-starter-annual-5",
+   "provider": "Metricool",
+   "claim": "Starter annual price for 5 brands",
+   "value": "Up to 5 brands for $20/month",
+   "quote": "Up to 5 brands for $20/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-starter-annual-10",
+   "provider": "Metricool",
+   "claim": "Starter annual price for 10 brands",
+   "value": "Up to 10 brands for $36/month",
+   "quote": "Up to 10 brands for $36/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-starter-monthly",
+   "provider": "Metricool",
+   "claim": "Starter monthly price",
+   "value": "From $25/month",
+   "quote": "Starter From $25/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-starter-monthly-5",
+   "provider": "Metricool",
+   "claim": "Starter monthly price for 5 brands",
+   "value": "Up to 5 brands for $25/month",
+   "quote": "Up to 5 brands for $25/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-starter-monthly-10",
+   "provider": "Metricool",
+   "claim": "Starter monthly price for 10 brands",
+   "value": "Up to 10 brands for $45/month",
+   "quote": "Up to 10 brands for $45/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-annual",
+   "provider": "Metricool",
+   "claim": "Advanced annual price",
+   "value": "From $53/month",
+   "quote": "Advanced From $53/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-annual-15",
+   "provider": "Metricool",
+   "claim": "Advanced annual price for 15 brands",
+   "value": "Up to 15 brands for $53/month",
+   "quote": "Up to 15 brands for $53/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-annual-25",
+   "provider": "Metricool",
+   "claim": "Advanced annual price for 25 brands",
+   "value": "Up to 25 brands for $85/month",
+   "quote": "Up to 25 brands for $85/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-annual-50",
+   "provider": "Metricool",
+   "claim": "Advanced annual price for 50 brands",
+   "value": "Manage up to 50 brands for $159/month",
+   "quote": "Manage up to 50 brands for $159/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-monthly",
+   "provider": "Metricool",
+   "claim": "Advanced monthly price",
+   "value": "From $67/month",
+   "quote": "Advanced From $67/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-monthly-15",
+   "provider": "Metricool",
+   "claim": "Advanced monthly price for 15 brands",
+   "value": "Up to 15 brands for $67/month",
+   "quote": "Up to 15 brands for $67/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-monthly-25",
+   "provider": "Metricool",
+   "claim": "Advanced monthly price for 25 brands",
+   "value": "Up to 25 brands for $107/month",
+   "quote": "Up to 25 brands for $107/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-monthly-50",
+   "provider": "Metricool",
+   "claim": "Advanced monthly price for 50 brands",
+   "value": "Manage up to 50 brands for $210/month",
+   "quote": "Manage up to 50 brands for $210/month",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-vat",
+   "provider": "Metricool",
+   "claim": "Tax note",
+   "value": "Prices exclude applicable VAT",
+   "quote": "The prices indicated do not include any applicable VAT. The corresponding VAT will be calculated before signing.",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-fair-use",
+   "provider": "Metricool",
+   "claim": "Fair use note on unlimited scheduling",
+   "value": "Unlimited scheduling may be limited by the Fair Use Policy",
+   "quote": "Unlimited scheduling may be limited by our Fair Use Policy",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-starter-features",
+   "provider": "Metricool",
+   "claim": "Starter plan features",
+   "value": "Up to 10 brands, unlimited content publishing*, 100 competitors, X add-on access, Advanced Analytics add-on, LinkedIn connection, limited Campaign Dashboards and Metricool Studio, PDF and PPT reports, multiple link-in-bio, unlimited analytics history, Flows add-on, Google Drive and Canva, tag system",
+   "quote": "Includes everything in the FREE plan, plus: Manage up to 10 brands Unlimited content publishing* Analyze up to 100 competitors Access to the X add-on Access to the Advanced Analytics add-on LinkedIn connection Limited access to Campaign Dashboards and Metricool Studio PDF and PPT reports Multiple link-in-bio Analytics with unlimited history Access to the Flows add-on Google Drive and Canva integration Tag system",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-advanced-features",
+   "provider": "Metricool",
+   "claim": "Advanced plan features",
+   "value": "Up to 50 brands, team and client management, role management, post approval system, complete Twitter/X analytics, customizable report templates, Data Studio connector, Metricool API (Zapier, Make)",
+   "quote": "Includes everything in FREE and STARTER plans, plus: Manage up to 50 brands Team and client management Role management Post approval system Complete Twitter/X analytics Customizable report templates Data Studio connector Metricool API (Zapier, Make)",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-custom-features",
+   "provider": "Metricool",
+   "claim": "Custom plan features",
+   "value": "Custom number of brands, Metricool integration in your business, White Label, dedicated account manager, custom AI assistant credits",
+   "quote": "Includes everything in FREE, STARTER, and ADVANCED plans, plus: Custom number of brands Metricool integration in your business White Label Dedicated account manager Custom AI assistant credits",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-platforms-list",
+   "provider": "Metricool",
+   "claim": "Social networks listed",
+   "value": "Instagram, TikTok, YouTube, Threads, Twitter, Twitch, Google Business Profile, Bluesky, Facebook, Pinterest and LinkedIn",
+   "quote": "Social Media Instagram TikTok YouTube Threads Twitter Twitch Google Business Profile Bluesky Facebook Pinterest LinkedIn",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-connect-table",
+   "provider": "Metricool",
+   "claim": "Brand and network connection limits by plan",
+   "value": "Brands 1 Free / 10 Starter / 50 Advanced / +50 Custom; Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok, YouTube, Twitch, Google Business Profile 1/10/50/+50; Twitter/X add-on on paid plans; LinkedIn 10/50/+50 (not on Free)",
+   "quote": "Social Media Connect up to… Brands 1 10 50 +50 Web/Blog 1 10 50 +50 Facebook 1 10 50 +50 Instagram 1 10 50 +50 Threads 1 10 50 +50 Twitter/X Add-on Add-on Add-on Bluesky 1 10 50 +50 Pinterest 1 10 50 +50 TikTok 1 10 50 +50 YouTube 1 10 50 +50 Twitch 1 10 50 +50 LinkedIn 10 50 +50 Google Business Profile 1 10 50 +50",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-linkedin-x-faq",
+   "provider": "Metricool",
+   "claim": "LinkedIn and X availability",
+   "value": "No per-network charge; X needs an add-on; LinkedIn only available on Starter and Advanced plans",
+   "quote": "No. Metricool doesn't charge per network, so you can connect as many as you like. The only exceptions are X, which needs an add-on, and LinkedIn, which is only available on Starter and Advanced plans.",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-x-addon",
+   "provider": "Metricool",
+   "claim": "X/Twitter add-on price",
+   "value": "$10/month per connected account on Starter, Advanced and Custom",
+   "quote": "Twitter/X Add-on $10/month per connected account $10/month per connected account $10/month per connected account",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-planner",
+   "provider": "Metricool",
+   "claim": "Planner post limits and Best Times",
+   "value": "Best Times included on all plans; post limit 20/month Free, Unlimited* Starter, Advanced and Custom",
+   "quote": "Planner Much more than a calendar Planner Best Times Post Limit per month 20 Unlimited* Unlimited* Unlimited*",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-auto-publish-faq",
+   "provider": "Metricool",
+   "claim": "Free plan auto-publishing and messages",
+   "value": "Plan content, publish content automatically and manage messages from your networks",
+   "quote": "With our Free plan, you can connect 1 brand associated to a profile for each social network, plan your content, publish content automatically, manage messages from your networks, and more.",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-approval",
+   "provider": "Metricool",
+   "claim": "Post approval system availability",
+   "value": "Advanced and Custom only; not included on Free or Starter",
+   "quote": "Post approval system",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31",
+   "icon_table": true,
+   "verified_from": "Pricing comparison table: Post approval system marked not included on Free and Starter and included on Advanced and Custom (icon alt text no, no, sí, sí); also listed on the Advanced plan card."
+  },
+  {
+   "id": "metric-analytics-history",
+   "provider": "Metricool",
+   "claim": "Analytics history on paid plans",
+   "value": "Unlimited analytics history on Starter and above",
+   "quote": "Analytics with unlimited history",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-reports",
+   "provider": "Metricool",
+   "claim": "PDF and PPT reports availability",
+   "value": "PDF and PPT reports on Starter and above",
+   "quote": "PDF and PPT reports Multiple link-in-bio Analytics with unlimited history Access to the Flows add-on Google Drive and Canva integration Tag system",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-custom-reports",
+   "provider": "Metricool",
+   "claim": "Customizable report templates and Data Studio connector",
+   "value": "Customizable report templates and Data Studio connector on Advanced and Custom",
+   "quote": "Customizable report templates Data Studio connector Metricool API (Zapier, Make)",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-inbox",
+   "provider": "Metricool",
+   "claim": "Inbox networks and add-on requirement",
+   "value": "Instagram, Facebook, Twitter/X (add-on required), Google Business Profile, TikTok, YouTube and LinkedIn",
+   "quote": "Inbox All your messages in one place Instagram Facebook Twitter * * * Google Business Profile TikTok YouTube LinkedIn Start for free Sign-up to Starter Sign-up to Advanced Sign-up to Custom * Twitter/X add-on required",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-inbox-plans",
+   "provider": "Metricool",
+   "claim": "Inbox plan availability",
+   "value": "Instagram, Facebook, Google Business Profile, TikTok, YouTube and LinkedIn included on Free, Starter, Advanced and Custom; Twitter/X not included on Free and included with the add-on on paid plans",
+   "quote": "Inbox All your messages in one place Instagram Facebook Twitter * * * Google Business Profile TikTok YouTube LinkedIn",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31",
+   "icon_table": true,
+   "verified_from": "Inbox rows in the pricing comparison table: Instagram, Facebook, Google Business Profile, TikTok, YouTube and LinkedIn marked included on all four plans (icon alt text sí); Twitter marked not included on Free and included with * on Starter, Advanced and Custom; footnote says * Twitter/X add-on required."
+  },
+  {
+   "id": "metric-team",
+   "provider": "Metricool",
+   "claim": "Team members allowance",
+   "value": "Unlimited team members on Advanced and Custom; not included on Free or Starter",
+   "quote": "Team Members Unlimited Unlimited",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31",
+   "icon_table": true,
+   "verified_from": "Pricing comparison table: Team Members marked not included on Free and Starter and Unlimited on Advanced and Custom."
+  },
+  {
+   "id": "metric-ai-assistant",
+   "provider": "Metricool",
+   "claim": "AI social media assistant on Free plan",
+   "value": "AI social media assistant listed on the Free plan",
+   "quote": "AI social media assistant",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "metric-bulk-absence",
+   "provider": "Metricool",
+   "claim": "CSV bulk upload listing on the pricing page",
+   "value": "No CSV bulk-upload feature is listed on Metricool's pricing page",
+   "quote": "No bulk-upload or CSV feature appears on Metricool's pricing page or feature comparison (checked 2026-12-31).",
+   "source_url": "https://metricool.com/pricing/",
+   "checked_date": "2026-12-31",
+   "absence": true
+  },
+  {
+   "id": "publer-free",
+   "provider": "Publer",
+   "claim": "Free plan price and limits",
+   "value": "$0.00 free forever; 1 user, 1 workspace, 3 social accounts (except X), 10 scheduled posts per account, 25 saved drafts, 24-hour post history, free trials on paid features, Linkie integration",
+   "quote": "Free Best for individuals getting started Free forever $0.00 Sign up for free Included: 1 user 1 workspace 3 social accounts (except 𝕏) 10 scheduled posts per account 25 saved drafts 24-hour post history Free trials on paid features Linkie integration",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-professional-price",
+   "provider": "Publer",
+   "claim": "Professional price",
+   "value": "$5.00/month monthly; $4.00/month billed yearly; 7-day trial",
+   "quote": "Professional Best for solopreneurs and creators $5.00 / month $4.00 / month billed yearly Start a free 7-day trial",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-professional-features",
+   "provider": "Publer",
+   "claim": "Professional features",
+   "value": "Unlimited scheduling and drafts, 1st comments and threads, unlimited media storage, unlimited workspaces, unlimited RSS automations, eternal post history, trending posts and news, X/Twitter integration",
+   "quote": "Included: Unlimited scheduling & drafts Schedule 1st comments & threads Unlimited media storage Unlimited workspaces Unlimited RSS automations Eternal posts history Trending posts & news Twitter / X integration",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-business-price",
+   "provider": "Publer",
+   "claim": "Business price",
+   "value": "$10.00/month monthly; $8.00/month billed yearly; 14-day trial",
+   "quote": "business Best for SME and agencies $10.00 / month $8.00 / month billed yearly Start a free 14-day trial",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-business-features",
+   "provider": "Publer",
+   "claim": "Business features",
+   "value": "All in Professional, unlimited AI prompts, analytics insights and reports, best times to post, competitor analysis, hashtag suggestions and analytics, spintax-powered post recycling, Publer API and MCP",
+   "quote": "Included: All in Professional Unlimited AI prompts Analytics insights & reports Best times to post Competitor analysis Hashtag suggestions & analytics Spintax-powered post recycling Access to Publer API & MCP",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-enterprise",
+   "provider": "Publer",
+   "claim": "Enterprise plan",
+   "value": "Custom pricing; all in Business plus higher volume discounts, 1:1 onboarding, prioritized support, unlimited daily posting, early access, expedited feature requests, bank/wire transfer",
+   "quote": "Enterprise Best for large organizations Billed yearly Custom Get a quote Included: All in Business Higher volume discounts 1:1 onboarding Prioritized support Unlimited daily posting Early access to new features Expedited feature requests Bank/wire transfer payments",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-yearly-promo",
+   "provider": "Publer",
+   "claim": "Yearly billing promo shown on pricing page",
+   "value": "Yearly: 2 months free",
+   "quote": "Billing Frequency Monthly Yearly 2 months free",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-vat",
+   "provider": "Publer",
+   "claim": "Tax and refund notes",
+   "value": "VAT not included; 14 days money back guarantee",
+   "quote": "Payments handled securely by PayPro Global and Paddle. VAT not included. 14 days money back guarantee!",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-platforms-1",
+   "provider": "Publer",
+   "claim": "Supported platforms: Meta, TikTok and X",
+   "value": "Facebook (Profiles, Pages, Locations, Groups), Instagram (Business and Creator), TikTok (Personal and Business), Premium X (Twitter) Accounts",
+   "quote": "Facebook Profiles, Pages, Locations, Groups Instagram Business and Creator TikTok Personal and Business Premium X (Twitter) Accounts",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-platforms-2",
+   "provider": "Publer",
+   "claim": "Supported platforms: Threads through Bluesky",
+   "value": "Threads Accounts, LinkedIn (Profiles and Pages), Pinterest (Personal and Business), Mastodon Accounts, Google Business Profiles, YouTube Channels, Telegram (Groups and Channels), Bluesky Accounts",
+   "quote": "Threads Accounts LinkedIn Profiles and Pages Pinterest Personal and Business Mastodon Accounts Google Business Profiles YouTube Channels Telegram Groups and Channels Bluesky Accounts",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-platforms-3",
+   "provider": "Publer",
+   "claim": "Supported platform: WordPress",
+   "value": "WordPress (Hosted and Self-hosted)",
+   "quote": "WordPress Hosted and Self-hosted",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-all-plans-features",
+   "provider": "Publer",
+   "claim": "Features included in all plans",
+   "value": "Post scheduling, drafts, queue, post preview, calendar view, feed preview, Linkie integration, OpenAI integration, mobile app, browser extension, Canva, photo editor, Drive/Unsplash import, shortcodes, link shortening, 2FA",
+   "quote": "Included In All Post scheduling Draft ideas & posts Add to queue(auto-schedule) Post curation Post preview Calendar view Feed preview Linkie integration OpenAI integration Mobile app Browser extension Canva integration Built-in photo editor Import from Drive, Unsplash Shortcodes Link shortening Two-Factor Authentication",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-free-limits-table",
+   "provider": "Publer",
+   "claim": "Free plan scheduling and drafts limits in feature table",
+   "value": "Post scheduling 10 per social account; drafts 25",
+   "quote": "Post scheduling 10 per social account Draft ideas & posts 25",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-paid-features-list",
+   "provider": "Publer",
+   "claim": "Paid features list on pricing page",
+   "value": "Approval workflows, bulk scheduling, media library, Link in Bio for IG, analytics, best times, hashtag analysis, competitor analysis, AI prompts, post recycling, API and MCP are listed as paid features",
+   "quote": "Paid Features Twitter / X integration Unlimited workspaces Approval workflows Bulk scheduling Media library Link in Bio for IG(unbranded) Trending social media posts Trending industry news Automatic RSS posting Watermark photos Automatic signatures Schedule comments & threads Auto-share & auto-delete Eternal post history(autosync) Analytics insights & reports Best times to post Hashtag analysis Competitor analysis Unlimited AI prompts Hashtag suggestions Post recycling Recurring posts Spintax support Design videos(VistaCreate) Watermark videos Publer API Publer MCP",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-pricing-model",
+   "provider": "Publer",
+   "claim": "How Publer pricing scales with accounts and members",
+   "value": "Paid plans are customizable by number of social accounts and additional members; base prices start with 1 social account, 1 user, 0 additional members",
+   "quote": "Publer's paid plans are customizable based on the number of social accounts and additional members you need.",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-professional-base",
+   "provider": "Publer",
+   "claim": "Professional base price and inclusions",
+   "value": "Starts at $5/month with 1 social account, 1 user, 0 additional members",
+   "quote": "The Professional Plan starts at $5/month with 1 social account, 1 user, 0 additional members",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-business-base",
+   "provider": "Publer",
+   "claim": "Business base price and inclusions",
+   "value": "Starts at $10/month with 1 social account, 1 user, 0 additional members",
+   "quote": "The Business Plan starts at $10/month with 1 social account, 1 user, 0 additional members",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-10th-free",
+   "provider": "Publer",
+   "claim": "Free account/member rule",
+   "value": "For every 9 social accounts or additional members, the 10th is free",
+   "quote": "For every 9 social accounts or additional members, the 10th one is free.",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-owner-not-member",
+   "provider": "Publer",
+   "claim": "Account owner seat treatment",
+   "value": "The account owner is included in the subscription and does not count as an additional member",
+   "quote": "The account owner is already included in the subscription and does not count as an additional member.",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-yearly-discount",
+   "provider": "Publer",
+   "claim": "Yearly billing discount",
+   "value": "20% discount compared with monthly billing",
+   "quote": "Yearly billing includes a 20% discount compared to paying monthly.",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-free-help",
+   "provider": "Publer",
+   "claim": "Free plan limits in help article",
+   "value": "Free forever; up to 3 social accounts excluding X/Twitter; 10 scheduled posts at a time per account; 25 drafts; 24-hour post history",
+   "quote": "The Free Plan is free forever and includes up to 3 social accounts, excluding X/Twitter",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-free-help-limits",
+   "provider": "Publer",
+   "claim": "Free plan scheduling, drafts and history",
+   "value": "Up to 10 scheduled posts at a time per social account; up to 25 saved drafts; 24-hour published post history",
+   "quote": "Up to 10 scheduled posts at a time per social account Up to 25 saved drafts 24-hour published post history",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-professional-bulk",
+   "provider": "Publer",
+   "claim": "Bulk scheduling in Professional",
+   "value": "Bulk scheduling for large amounts of content included in Professional",
+   "quote": "Bulk scheduling for large amounts of content",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-professional-help-features",
+   "provider": "Publer",
+   "claim": "Professional features in help article",
+   "value": "Unlimited scheduling and drafts, unlimited workspaces, unlimited media storage, eternal post history, unlimited RSS automations, follow-up comments, threads, team collaboration with additional members",
+   "quote": "Support for X/Twitter accounts Unlimited scheduling and drafts Unlimited Workspaces Unlimited storage in the Media Library Bulk scheduling for large amounts of content Eternal published post history Unlimited RSS Feed automations The option to auto-schedule or auto-post RSS Feed articles Content recommendations and trending news through the Explore section Follow-up comments for supported social networks Threads for supported social networks Team collaboration with additional members",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-professional-trial",
+   "provider": "Publer",
+   "claim": "Professional trial",
+   "value": "7-day free trial",
+   "quote": "The Professional Plan comes with a 7-day free trial.",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-business-trial",
+   "provider": "Publer",
+   "claim": "Business trial",
+   "value": "14-day free trial",
+   "quote": "The Business Plan comes with a 14-day free trial.",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-business-help-features",
+   "provider": "Publer",
+   "claim": "Business features in help article",
+   "value": "Unlimited AI prompts, advanced analytics, downloadable analytics reports, best times to post, competitor analysis, hashtag suggestions and analytics, automatic post recycling, recurring posts, spintax, approval workflows, API and MCP",
+   "quote": "Unlimited AI Assist prompts Advanced Publer Analytics Downloadable Analytics reports Best times to post The option to create a posting schedule using your best times to post Competitor Analysis Hashtag suggestions and analytics Automatic post recycling Recurring posts Spintax for creating different variations of evergreen content Advanced team collaboration and approval workflows Access to the Publer API for Business customers in good standing Access to Publer's MCP Server for eligible customers to connect Publer with supported AI tools and MCP-compatible clients",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-enterprise-help",
+   "provider": "Publer",
+   "claim": "Enterprise additions",
+   "value": "Higher volume discounts, 1:1 onboarding, prioritized support, unlimited daily posting, early access, expedited feature requests, purchase order or wire transfer",
+   "quote": "Higher discounts for a large volume of social accounts Dedicated 1:1 onboarding Prioritized support Unlimited daily posting from Publer's side Early access to new features Expedited and prioritized feature requests The option to pay by purchase order or wire transfer",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-api-note",
+   "provider": "Publer",
+   "claim": "API availability note",
+   "value": "API access limited to eligible Business and Enterprise customers",
+   "quote": "Publer does not offer a public API that is available to everyone. API access is limited to eligible Business and Enterprise customers.",
+   "source_url": "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "publer-inbox-absence",
+   "provider": "Publer",
+   "claim": "Unified social inbox listing on the pricing page",
+   "value": "No unified social inbox feature is listed on Publer's pricing page or paid features list",
+   "quote": "No unified social inbox feature appears in Publer's pricing page or paid features list (checked 2026-12-31); the only 'inbox' match on the page is newsletter signup copy.",
+   "source_url": "https://publer.com/plans",
+   "checked_date": "2026-12-31",
+   "absence": true
+  }
+ ]
+}

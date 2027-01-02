@@ -1,0 +1,637 @@
+{
+ "page": "store/site/reviews/best-vpns-remote-workers.html",
+ "primary_keyword": "best vpn for remote workers",
+ "checked_date": "2026-12-31",
+ "checked_date_note": "All pricing, plan limits, feature availability, server counts and logging claims were checked against the official pages listed in each claim on 2026-12-31 (America/Los_Angeles). VPN prices, offers and server counts change frequently; re-verify before publishing or buying.",
+ "methodology": "Only claims appearing on the providers' official pricing, feature, server, help-center or protocol pages are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or feature names from the source. Prices are reported in the currency displayed on the page at check time (Mullvad in euros with its displayed US-dollar equivalent; Proton VPN, NordVPN and Surfshark in US dollars). Promotional offers with extra months are labeled as displayed and renewal prices are reported where the page states them. Pros, cons, use-case picks and the verdict are editorial assessments based on these cited facts, not hands-on speed tests, lab benchmarks, user surveys or star ratings.",
+ "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+ "affiliate_tokens": [
+  {
+   "token": "{{AFFILIATE:mullvad:website}}",
+   "program": "Mullvad",
+   "destination": "website",
+   "status": "placeholder — affiliate account/tracking link not connected"
+  },
+  {
+   "token": "{{AFFILIATE:protonvpn:website}}",
+   "program": "Proton VPN",
+   "destination": "website",
+   "status": "placeholder — affiliate account/tracking link not connected"
+  },
+  {
+   "token": "{{AFFILIATE:nordvpn:website}}",
+   "program": "NordVPN",
+   "destination": "website",
+   "status": "placeholder — affiliate account/tracking link not connected"
+  },
+  {
+   "token": "{{AFFILIATE:surfshark:website}}",
+   "program": "Surfshark",
+   "destination": "website",
+   "status": "placeholder — affiliate account/tracking link not connected"
+  }
+ ],
+ "non_affiliate_links": [
+  {
+   "url": "https://www.wireguard.com/",
+   "label": "WireGuard official site",
+   "reason": "WireGuard is free open-source software with no affiliate program; the page links to the official project site with rel=\"noopener\"."
+  }
+ ],
+ "claims": [
+  {
+   "id": "mullvad-price",
+   "provider": "Mullvad",
+   "claim": "Mullvad pricing is one flat rate across 1 month, 1 year and 1 decade",
+   "value": "€5 per month including VAT (page shows €5 equivalent to $5.27)",
+   "quote": "It's not an optical illusion. It's one flat monthly rate for ultimate flexibility. Including VAT. 1 month €5 per month 1 year €5 per month 1 decade €5 per month ... €5 is equivalent to $5.27",
+   "source_url": "https://mullvad.net/en/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-refund",
+   "provider": "Mullvad",
+   "claim": "Mullvad money-back guarantee",
+   "value": "14-day money-back guarantee, except cash payments (FAQ also lists crypto payments as excluded)",
+   "quote": "But if you're not satisfied with our VPN service, we offer a 14-day money back guarantee (except for cash payments due to anti-money laundering regulations).",
+   "source_url": "https://mullvad.net/en/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-refund-faq",
+   "provider": "Mullvad",
+   "claim": "Mullvad FAQ money-back guarantee exclusions",
+   "value": "14-day money-back guarantee except cash and crypto payments",
+   "quote": "Yes, we offer a 14 day money back guarantee, except for cash payments due to anti-money laundering regulations, as well as crypto payments.",
+   "source_url": "https://mullvad.net/en/help/faq",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-payment",
+   "provider": "Mullvad",
+   "claim": "Mullvad accepted payment methods",
+   "value": "Cash, Bitcoin, Bitcoin Cash, Monero, bank wire, credit card, PayPal, Swish, Eps transfer, Bancontact, iDEAL | Wero, Przelewy24",
+   "quote": "We accept cash, Bitcoin, Bitcoin Cash, Monero, bank wire, credit card, PayPal, Swish, Eps transfer, Bancontact, iDEAL | Wero, and Przelewy24.",
+   "source_url": "https://mullvad.net/en/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-nologs",
+   "provider": "Mullvad",
+   "claim": "Mullvad no-logging policy statement",
+   "value": "No activity logs of any kind (policy last updated June 17, 2026)",
+   "quote": "We do not keep activity logs of any kind.",
+   "source_url": "https://mullvad.net/en/help/no-logging-data-policy",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-whatnotlog",
+   "provider": "Mullvad",
+   "claim": "Mullvad lists what it does not log",
+   "value": "No traffic, DNS, connection timestamps, IP addresses or bandwidth logging; account activity limited to total simultaneous connections and payment information",
+   "quote": "We log nothing whatsoever that can be connected to a numbered account's activity: no logging of traffic no logging of DNS requests no logging of connections, including when one is made, when it disconnects, for how long, or any kind of timestamp no logging of IP addresses no logging of user bandwidth no logging of account activity except total simultaneous connections (explained below) and the payment information detailed in this post.",
+   "source_url": "https://mullvad.net/en/help/no-logging-data-policy",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-account",
+   "provider": "Mullvad",
+   "claim": "Mullvad account model",
+   "value": "Anonymous numbered account; no username, password or email address requested",
+   "quote": "When you sign up for Mullvad, we do not ask for any personal information – no username, no password, no email address. Instead, a random account number is generated, a so-called numbered account.",
+   "source_url": "https://mullvad.net/en/help/no-logging-data-policy",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-sweden",
+   "provider": "Mullvad",
+   "claim": "Mullvad policy references Swedish legislation",
+   "value": "No-logging policy cites the Swedish Accounting Act for payment record retention",
+   "quote": "The data must be kept for the statutory retention period described in applicable local laws such as the Swedish Accounting Act (some information must be stored for seven years from the end of the fiscal year).",
+   "source_url": "https://mullvad.net/en/help/no-logging-data-policy",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-servers",
+   "provider": "Mullvad",
+   "claim": "Mullvad server and country coverage shown on the live servers page",
+   "value": "569 servers in 50 countries, 93 cities and 15 providers listed; 532 servers online and 37 offline at check time",
+   "quote": "569 / 569 servers 50 / 50 countries 93 / 93 cities 15 / 15 providers ... 532 servers are online 37 servers are offline",
+   "source_url": "https://mullvad.net/en/servers",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-devices",
+   "provider": "Mullvad",
+   "claim": "Mullvad simultaneous device limit",
+   "value": "Up to 5 devices per account",
+   "quote": "You can use your account on up to 5 devices.",
+   "source_url": "https://mullvad.net/en/help/faq",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-killswitch",
+   "provider": "Mullvad",
+   "claim": "Mullvad kill switch behaviour",
+   "value": "Built-in kill switch enabled by default and cannot be disabled",
+   "quote": "The app has a built in kill switch that is enabled by default and cannot be disabled.",
+   "source_url": "https://mullvad.net/en/help/faq",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-split",
+   "provider": "Mullvad",
+   "claim": "Mullvad split tunneling platforms",
+   "value": "Included in the Mullvad VPN app for Windows, Linux, macOS and Android",
+   "quote": "Split tunneling is included in the Mullvad VPN app for Windows, Linux, macOS and Android.",
+   "source_url": "https://mullvad.net/en/help/split-tunneling-with-the-mullvad-app",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "mullvad-wireguard",
+   "provider": "Mullvad",
+   "claim": "Mullvad WireGuard support",
+   "value": "Mullvad app uses WireGuard; WireGuard config files can be downloaded for the WireGuard app",
+   "quote": "The Mullvad VPN app makes it easy to use WireGuard . If you prefer to use the WireGuard app download configuration files (requires login).",
+   "source_url": "https://mullvad.net/en/help/faq",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-plus-price",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN Plus price displayed on the 2-year plan",
+   "value": "$9.99 list price; $3.49/month on the 2-year plan, billed $83.76 for the first 24 months, then renews at $83.88 every 12 months",
+   "quote": "VPN Plus $9.99 $3.49 /month ... Billed at $83.76 for the first 24 months, then renews at $83.88 every 12 months.",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-unlimited-price",
+   "provider": "Proton VPN",
+   "claim": "Proton Unlimited price displayed on the 2-year plan",
+   "value": "$12.99 list price; $7.99/month on the 2-year plan, billed $191.76 for the first 24 months, then renews at $119.88 every 12 months",
+   "quote": "Proton Unlimited $12.99 $7.99 /month ... Billed at $191.76 for the first 24 months, then renews at $119.88 every 12 months.",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-free-price",
+   "provider": "Proton VPN",
+   "claim": "Proton Free plan price and limits",
+   "value": "$0.00/month; 1 device at a time; medium VPN speed; servers in 10 countries randomly selected",
+   "quote": "Proton Free $0.00 /month ... Security and privacy for everyone Secure 1 device at a time Medium VPN speed Connect to servers in 10 countries (randomly selected)",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-free-limits",
+   "provider": "Proton VPN",
+   "claim": "Proton Free plan exclusions in the plan comparison",
+   "value": "Streaming and P2P/BitTorrent not included on Free; protects 1 device at a time",
+   "quote": "Streaming Not included ... P2P/BitTorrent Not included ... Protect 1 device at a time",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-plus-devices",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN Plus device limit",
+   "value": "Secure 10 devices at a time",
+   "quote": "Secure 10 devices at a time",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-servers",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN server and country coverage",
+   "value": "20,000+ servers in 140+ countries",
+   "quote": "Choose from 20,000+ servers in 140+ countries",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-refund",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN money-back guarantee",
+   "value": "30-day money-back guarantee on all subscriptions if requested within the first 30 days",
+   "quote": "We provide a money-back guarantee for all subscriptions if requested within the first 30 days.",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-nologs",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN no-logs policy statement",
+   "value": "No logs of online activity and no metadata: no visited pages, no session lengths, no IP monitoring",
+   "quote": "We do not keep any logs of your online activity and do not store any metadata. No logs of the web pages you visited No recording session lengths No monitoring of your IP address",
+   "source_url": "https://protonvpn.com/features/no-logs-policy",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-audit",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN no-logs audit",
+   "value": "Policy verified by an audit by independent security experts at Securitum",
+   "quote": "This policy has been verified by an audit by independent security experts at Securitum.",
+   "source_url": "https://protonvpn.com/features/no-logs-policy",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-switzerland",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN jurisdiction",
+   "value": "Based in Switzerland; states Swiss law does not obligate it to retain data logs",
+   "quote": "Proton VPN is based in Switzerland, a country with some of the strongest data protection and privacy laws in the world. Under Swiss law, we are not obligated to retain data logs",
+   "source_url": "https://protonvpn.com/features/no-logs-policy",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-killswitch",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN kill switch behaviour",
+   "value": "Blocks network traffic if the VPN connection is lost; can be turned on permanently",
+   "quote": "Immediately block all network traffic if your VPN connection is lost Protect your IP address and DNS queries from being exposed Choose when you want the kill switch to apply or turn it on permanently",
+   "source_url": "https://protonvpn.com/features/kill-switch",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-split",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN split tunneling platforms",
+   "value": "Windows, macOS, Linux, Android, Android TV and browser extension",
+   "quote": "Use split tunneling on Windows, macOS, Linux, Android, Android TV and our browser extension to route some apps or IP addresses through the VPN tunnel while excluding others.",
+   "source_url": "https://protonvpn.com/features",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-split-killswitch",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN split tunneling and kill switch compatibility",
+   "value": "On most platforms split tunneling is not compatible with Advanced or Standard kill switch; on Windows both can be used together",
+   "quote": "On most platforms, split tunneling is not compatible kill switch (Advanced or Standard). If you have split tunneling enabled, you'll need to turn it off to use a kill switch. However, on Windows, you can use either the Advanced or Standard kill switch with split tunneling.",
+   "source_url": "https://protonvpn.com/support/protonvpn-split-tunneling",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-wireguard",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN WireGuard availability",
+   "value": "WireGuard UDP available on Windows, macOS, Android, iOS and iPadOS, Android TV, Linux",
+   "quote": "WireGuard UDP: Available on Windows, macOS, Android, iOS and iPadOS, Android TV, Linux.",
+   "source_url": "https://protonvpn.com/support/how-to-change-vpn-protocols",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-securecore",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN Secure Core feature",
+   "value": "Double VPN routing where the first server is in a privacy-friendly country",
+   "quote": "Prevent MITM and timing attacks with our high-security double VPN implementation where the first server is located only in a privacy-friendly country.",
+   "source_url": "https://protonvpn.com/features",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-netshield",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN NetShield feature",
+   "value": "DNS filtering that blocks ads, trackers and malicious scripts",
+   "quote": "Block ads, trackers, and malicious scripts with NetShield Ad-blocker, our DNS filtering feature that prevents connections to unwanted domains.",
+   "source_url": "https://protonvpn.com/features",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "proton-accelerator",
+   "provider": "Proton VPN",
+   "claim": "Proton VPN VPN Accelerator vendor claim",
+   "value": "Vendor claims VPN Accelerator can accelerate VPN speed by up to 400% (vendor claim, not independently tested for this review)",
+   "quote": "VPN Accelerator Our unique technologies can accelerate your VPN speed by up to 400%.",
+   "source_url": "https://protonvpn.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-basic-price",
+   "provider": "NordVPN",
+   "claim": "NordVPN Basic price displayed on the 27-month offer",
+   "value": "$2.99/month for the first 27 months ($80.73); renews at $139.08/year",
+   "quote": "Basic Save 74% $2.99 per month /mo + 3 EXTRA months $312.93 $80.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $139.08/year.",
+   "source_url": "https://nordvpn.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-complete-price",
+   "provider": "NordVPN",
+   "claim": "NordVPN Complete price displayed on the 27-month offer",
+   "value": "$3.99/month for the first 27 months ($107.73); renews at $219.48/year",
+   "quote": "Complete Save 78% $3.99 per month /mo + 3 EXTRA months $493.83 $107.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $219.48/year.",
+   "source_url": "https://nordvpn.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-prime-price",
+   "provider": "NordVPN",
+   "claim": "NordVPN Prime price displayed on the 27-month offer",
+   "value": "$6.99/month for the first 27 months ($188.73); renews at $296.28/year",
+   "quote": "Prime Save 71% $6.99 per month /mo + 3 EXTRA months $666.63 $188.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $296.28/year.",
+   "source_url": "https://nordvpn.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-refund",
+   "provider": "NordVPN",
+   "claim": "NordVPN money-back guarantee",
+   "value": "30-day money-back guarantee",
+   "quote": "30-day money-back guarantee",
+   "source_url": "https://nordvpn.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-devices",
+   "provider": "NordVPN",
+   "claim": "NordVPN device limit",
+   "value": "Up to 10 devices with a single account",
+   "quote": "Multiple devices Secure up to 10 devices with a single account — get VPN protection to cover all your gadgets.",
+   "source_url": "https://nordvpn.com/features/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-locations",
+   "provider": "NordVPN",
+   "claim": "NordVPN server coverage",
+   "value": "225+ locations worldwide; thousands of servers",
+   "quote": "Global coverage Connect to super-fast VPN servers across 225+ locations worldwide.",
+   "source_url": "https://nordvpn.com/features/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-servers",
+   "provider": "NordVPN",
+   "claim": "NordVPN servers page coverage statement",
+   "value": "Thousands of ultra-fast VPN servers across 225 locations",
+   "quote": "Thousands of ultra-fast VPN servers across 225 locations",
+   "source_url": "https://nordvpn.com/servers/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-nologs",
+   "provider": "NordVPN",
+   "claim": "NordVPN no-logs reviews and auditors",
+   "value": "First two reviews by PricewaterhouseCoopers AG Switzerland; fourth (2023), fifth (2024) and sixth (2025) by Deloitte; NordVPN states it passed all six",
+   "quote": "NordVPN was the first major service to submit its VPN no-log practices for a detailed independent review — the first two were conducted by PricewaterhouseCoopers AG Switzerland, while subsequent examinations (including the fourth review in 2023, the fifth review in 2024, and the sixth review in 2025) were carried out by Deloitte. In all six cases, we passed the review with flying colors.",
+   "source_url": "https://nordvpn.com/features/no-log-vpn/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-panama",
+   "provider": "NordVPN",
+   "claim": "NordVPN jurisdiction and logging statement",
+   "value": "Operates under Panama jurisdiction; states Panama has no mandatory data retention law and it does not need to store logs",
+   "quote": "NordVPN is based and operates under the jurisdiction of Panama, meanwhile Nord Security, parent company of NordVPN is based in Europe, in the Netherlands. Since NordVPN operates under Panama's jurisdiction and there is no mandatory data retention law in Panama, we do not need to store logs, which ensures that our VPN provider does not track user data.",
+   "source_url": "https://support.nordvpn.com/hc/en-us/articles/19441152966161-Where-is-NordVPN-based",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-killswitch",
+   "provider": "NordVPN",
+   "claim": "NordVPN kill switch platform support",
+   "value": "Available on Windows, macOS, Android, iOS and Linux",
+   "quote": "The VPN Kill Switch feature is available on Windows, macOS, Android, iOS, and Linux.",
+   "source_url": "https://nordvpn.com/features/vpn-kill-switch/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-split",
+   "provider": "NordVPN",
+   "claim": "NordVPN split tunneling platform support",
+   "value": "Android, Android TV and Windows devices; websites can be excluded in browser extensions",
+   "quote": "Split tunneling is available with NordVPN on Android, Android TV, and Windows devices. You can also decide which websites to exclude from a VPN proxy connection on browser extensions.",
+   "source_url": "https://nordvpn.com/features/split-tunneling/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-doublevpn",
+   "provider": "NordVPN",
+   "claim": "NordVPN Double VPN feature",
+   "value": "Routes traffic through Double VPN servers for an extra layer of encryption",
+   "quote": "Double VPN Add another layer of encryption with our Double VPN servers for extra peace of mind.",
+   "source_url": "https://nordvpn.com/features/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-nordlynx",
+   "provider": "NordVPN",
+   "claim": "NordVPN protocol built on WireGuard",
+   "value": "NordLynx is built around the WireGuard VPN protocol",
+   "quote": "NordLynx is NordVPN's revolutionary technology built around the WireGuard® VPN protocol.",
+   "source_url": "https://support.nordvpn.com/hc/en-us/articles/19564565879441-What-is-NordLynx",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "nord-threat",
+   "provider": "NordVPN",
+   "claim": "NordVPN Complete/Prime plan extras shown on the pricing page",
+   "value": "Complete adds anti-malware and browsing protection, bank transaction monitoring, email/phone/credit card monitoring, call and message protection, password manager; Prime adds Coveron identity protection",
+   "quote": "Complete ... Anti-malware & browsing protection powered by next‑gen antivirus Bank transaction monitoring New Email, phone, credit card, and national ID/SSN monitoring Call & message protection Password manager ... Prime ... Coveron: Advanced identity protection against cyber crimes.",
+   "source_url": "https://nordvpn.com/pricing/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-starter-price",
+   "provider": "Surfshark",
+   "claim": "Surfshark Starter price displayed on the 27-month offer",
+   "value": "$2.09/month for the first 27 months ($56.43; page shows old price $511.65); VAT may apply",
+   "quote": "Surfshark Starter $2.09 /mo. + 3 EXTRA months old price $511.65 sale price $56.43 for the first 27 months (VAT may apply).",
+   "source_url": "https://surfshark.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-one-price",
+   "provider": "Surfshark",
+   "claim": "Surfshark One price displayed on the 27-month offer",
+   "value": "$2.39/month for the first 27 months ($64.53; page shows old price $538.65); VAT may apply",
+   "quote": "Surfshark One $2.39 /mo. + 3 EXTRA months old price $538.65 sale price $64.53 for the first 27 months (VAT may apply).",
+   "source_url": "https://surfshark.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-oneplus-price",
+   "provider": "Surfshark",
+   "claim": "Surfshark One+ price displayed on the 27-month offer",
+   "value": "$3.99/month for the first 27 months ($107.73; page shows old price $616.95); VAT may apply",
+   "quote": "Surfshark One+ $3.99 /mo. + 3 EXTRA months old price $616.95 sale price $107.73 for the first 27 months (VAT may apply).",
+   "source_url": "https://surfshark.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-refund",
+   "provider": "Surfshark",
+   "claim": "Surfshark money-back guarantee",
+   "value": "30-day money-back guarantee; refund can be requested within 30 days of signing up",
+   "quote": "If you decide our service isn’t for you, you can ask for a refund within 30 days of signing up.",
+   "source_url": "https://surfshark.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-renewal",
+   "provider": "Surfshark",
+   "claim": "Surfshark renewal pricing statement",
+   "value": "Renewal is charged at the applicable renewal price (no renewal figure stated in the FAQ text)",
+   "quote": "Upon renewal, you will be charged the applicable renewal price.",
+   "source_url": "https://surfshark.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-devices",
+   "provider": "Surfshark",
+   "claim": "Surfshark device limit",
+   "value": "Unlimited simultaneous connections",
+   "quote": "Unlimited simultaneous connections to secure all your devices",
+   "source_url": "https://surfshark.com/features",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-devices-faq",
+   "provider": "Surfshark",
+   "claim": "Surfshark FAQ on unlimited devices",
+   "value": "Unlimited simultaneous device connections",
+   "quote": "Surfshark offers unlimited simultaneous device connections, which means you can protect your whole house",
+   "source_url": "https://surfshark.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-servers",
+   "provider": "Surfshark",
+   "claim": "Surfshark server and country coverage",
+   "value": "4,500+ servers in 100 countries, all upgraded to 10Gbps",
+   "quote": "Connect to 4500+ servers in 100 countries — all upgraded to 10Gbps to keep things running smoothly and quickly.",
+   "source_url": "https://surfshark.com/pricing",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-servers-features",
+   "provider": "Surfshark",
+   "claim": "Surfshark features page server statement",
+   "value": "4,500+ VPN servers worldwide",
+   "quote": "Connect to 4,500+ VPN servers worldwide",
+   "source_url": "https://surfshark.com/features",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-nologs",
+   "provider": "Surfshark",
+   "claim": "Surfshark no-logs audits",
+   "value": "No-logs policy assessed by Deloitte in 2023 and 2025 and by KPMG in 2026; uses RAM-only servers",
+   "quote": "Our no-logs policy has been independently assessed by Deloitte in 2023 and 2025, and by KPMG in 2026. ... We run RAM-only servers",
+   "source_url": "https://surfshark.com/features/no-logs",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-netherlands",
+   "provider": "Surfshark",
+   "claim": "Surfshark jurisdiction",
+   "value": "Based in the Netherlands; states Dutch law does not require storing or reporting user data",
+   "quote": "We are based in the Netherlands Surfshark is based in the Netherlands, a country that does not require companies to store or report user data.",
+   "source_url": "https://surfshark.com/features/no-logs",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-killswitch",
+   "provider": "Surfshark",
+   "claim": "Surfshark kill switch platform support",
+   "value": "System-level kill switch protection across Windows, macOS, iOS, Android and Linux",
+   "quote": "Surfshark uses system-level kill switch protection across Windows, macOS, iOS, Android, and Linux.",
+   "source_url": "https://surfshark.com/features/kill-switch",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-bypasser",
+   "provider": "Surfshark",
+   "claim": "Surfshark split tunneling (Bypasser) platform support",
+   "value": "Bypasser enables split tunneling on Windows, macOS, Android and iOS",
+   "quote": "Surfshark’s Bypasser enables split tunneling on Windows , macOS , Android , and iOS operating systems, allowing you to block selected apps or websites from your VPN connection.",
+   "source_url": "https://surfshark.com/features/bypasser",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-doublevpn",
+   "provider": "Surfshark",
+   "claim": "Surfshark Double VPN feature",
+   "value": "Dynamic MultiHop routes traffic through two VPN servers",
+   "quote": "Double VPN Route your internet traffic through two different VPN (Virtual Private Network) servers with Surfshark’s Dynamic MultiHop (double VPN)",
+   "source_url": "https://surfshark.com/features",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-cleanweb",
+   "provider": "Surfshark",
+   "claim": "Surfshark CleanWeb feature",
+   "value": "Blocks ads, banners, pop-ups, trackers and malicious sites",
+   "quote": "CleanWeb Surf the web without distractions — Surfshark’s CleanWeb blocks ads, banners, and pop-ups, as well as trackers and access to malicious websites",
+   "source_url": "https://surfshark.com/features",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "surf-protocols",
+   "provider": "Surfshark",
+   "claim": "Surfshark supported protocols",
+   "value": "Lists WireGuard, OpenVPN and IKEv2 among its protocols",
+   "quote": "Choose between the most secure, industry-leading protocols — Dausos , WireGuard, OpenVPN, and IKEv2 — to ensure your connection is always optimized for speed and safety.",
+   "source_url": "https://surfshark.com/features/kill-switch",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "wg-what",
+   "provider": "WireGuard (self-hosted)",
+   "claim": "What WireGuard is",
+   "value": "Open-source VPN protocol/software using state-of-the-art cryptography, positioned as faster, simpler and leaner than IPsec",
+   "quote": "WireGuard® is an extremely simple yet fast and modern VPN that utilizes state-of-the-art cryptography . It aims to be faster , simpler , leaner, and more useful than IPsec, while avoiding the massive headache.",
+   "source_url": "https://www.wireguard.com/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "wg-crossplatform",
+   "provider": "WireGuard (self-hosted)",
+   "claim": "WireGuard platform support",
+   "value": "Cross-platform: Windows, macOS, BSD, iOS, Android",
+   "quote": "Initially released for the Linux kernel, it is now cross-platform (Windows, macOS, BSD, iOS, Android) and widely deployable.",
+   "source_url": "https://www.wireguard.com/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "wg-keys",
+   "provider": "WireGuard (self-hosted)",
+   "claim": "How WireGuard connections are configured",
+   "value": "Connections are made by exchanging public keys, similar to SSH keys",
+   "quote": "WireGuard aims to be as easy to configure and deploy as SSH. A VPN connection is made simply by exchanging very simple public keys – exactly like exchanging SSH keys – and all the rest is transparently handled by WireGuard.",
+   "source_url": "https://www.wireguard.com/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "wg-install",
+   "provider": "WireGuard (self-hosted)",
+   "claim": "WireGuard official installation targets",
+   "value": "Official installation page lists Windows, macOS, Linux distributions, Android and iOS",
+   "quote": "Installation Windows [10, 11, 2016, 2019, 2022, 2025] macOS [app store] Ubuntu [module & tools] Android [play store & direct apk file] iOS [app store]",
+   "source_url": "https://www.wireguard.com/install/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "wg-quickstart",
+   "provider": "WireGuard (self-hosted)",
+   "claim": "WireGuard requires an interface and peer configuration that you set up yourself",
+   "value": "Quick start shows creating an interface (wg0) and assigning IP addresses and peers manually",
+   "quote": "A new interface can be added via ip-link(8) , which should automatically handle module loading: # ip link add dev wg0 type wireguard",
+   "source_url": "https://www.wireguard.com/quickstart/",
+   "checked_date": "2026-12-31"
+  },
+  {
+   "id": "wg-vendor",
+   "provider": "WireGuard (self-hosted)",
+   "claim": "WireGuard is software/protocol, not a hosted VPN subscription",
+   "value": "The official site documents installing and configuring WireGuard interfaces and peers; there is no vendor-operated server network or account in the official documentation",
+   "quote": "WireGuard is designed as a general purpose VPN for running on embedded interfaces and super computers alike, fit for many different circumstances. Initially released for the Linux kernel, it is now cross-platform (Windows, macOS, BSD, iOS, Android) and widely deployable.",
+   "source_url": "https://www.wireguard.com/",
+   "checked_date": "2026-12-31"
+  }
+ ]
+}

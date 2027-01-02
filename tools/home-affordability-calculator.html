@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Home Affordability Calculator — Estimate a Home Price | Fieldnote</title>
+<meta name="description" content="Free home affordability calculator: enter annual income, monthly debts, down payment, mortgage rate, term, property tax, insurance and a DTI target to estimate an affordable home price and monthly payment breakdown. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/home-affordability-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Home Affordability Calculator — Estimate a Home Price | Fieldnote">
+<meta property="og:description" content="Free home affordability calculator: enter annual income, monthly debts, down payment, mortgage rate, term, property tax, insurance and a DTI target to estimate an affordable home price and monthly payment breakdown. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/home-affordability-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home Affordability Calculator — Estimate a Home Price | Fieldnote">
+<meta name="twitter:description" content="Free home affordability calculator: enter annual income, monthly debts, down payment, mortgage rate, term, property tax, insurance and a DTI target to estimate an affordable home price and monthly payment breakdown. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+.field-error{font-size:12.5px;color:var(--err);font-weight:600;min-height:0}
+.field-error[hidden]{display:none}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:13.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 13px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.note ul{margin:6px 0 0 18px;display:grid;gap:3px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:1fr}
+  h1{font-size:34px}
+  .wrap{padding:0 20px}
+}
+@media (max-width:480px){
+  .input-row{grid-template-columns:1fr}
+  .result-cards{grid-template-columns:1fr}
+  .panel{padding:20px 18px}
+  h1{font-size:30px}
+  .btn{width:100%}
+  .btn-row .btn{width:auto;flex:1 1 auto}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status,.cta-grid,.explain-grid{display:none!important}
+  body{background:#fff}
+  .wrap{padding:0}
+  .panel{border:none;padding:0}
+  .tool-grid{display:block}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Home Affordability Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Home affordability calculator · No sign-up</div>
+      <h1>Home Affordability Calculator</h1>
+      <p class="lede">Enter your household income, monthly debts, down payment, mortgage rate, loan term, property tax, insurance and a DTI target. See an estimated affordable home price, the full monthly payment breakdown and your resulting debt-to-income ratio.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the numbers you type — they are not a loan offer, approval or financial advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your numbers</h2>
+          <p class="panel-sub">Fill in the fields. The estimate updates as you type.</p>
+
+          <div class="field" id="field-income">
+            <label for="annual-income">Annual household income ($)</label>
+            <input id="annual-income" type="number" inputmode="decimal" step="100" min="1" value="120000" placeholder="120000" aria-describedby="income-hint income-error">
+            <span class="hint" id="income-hint">Gross income before taxes, from all household earners.</span>
+            <span class="field-error" id="income-error" hidden></span>
+          </div>
+
+          <div class="field" id="field-debts">
+            <label for="monthly-debts">Monthly debt payments ($)</label>
+            <input id="monthly-debts" type="number" inputmode="decimal" step="10" min="0" value="500" placeholder="500" aria-describedby="debts-hint debts-error">
+            <span class="hint" id="debts-hint">Car loans, student loans, credit card minimums, personal loans and other recurring debt. Do not include rent or living expenses.</span>
+            <span class="field-error" id="debts-error" hidden></span>
+          </div>
+
+          <div class="field" id="field-down">
+            <label for="down-payment">Down payment ($)</label>
+            <input id="down-payment" type="number" inputmode="decimal" step="1000" min="0" value="40000" placeholder="40000" aria-describedby="down-hint down-error">
+            <span class="hint" id="down-hint">Cash you will put toward the purchase price. Closing costs are not included in this estimate.</span>
+            <span class="field-error" id="down-error" hidden></span>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-rate">
+              <label for="interest-rate">Mortgage rate (% per year)</label>
+              <input id="interest-rate" type="number" inputmode="decimal" step="0.01" min="0" max="30" value="6.5" placeholder="6.5" aria-describedby="rate-hint rate-error">
+              <span class="hint" id="rate-hint">Annual interest rate. Enter 0 to test a zero-interest loan.</span>
+              <span class="field-error" id="rate-error" hidden></span>
+            </div>
+            <div class="field" id="field-term">
+              <label for="loan-term">Loan term (years)</label>
+              <input id="loan-term" type="number" inputmode="numeric" step="1" min="1" max="50" value="30" placeholder="30" aria-describedby="term-hint term-error">
+              <span class="hint" id="term-hint">Typical fixed-rate loans run 15 or 30 years.</span>
+              <span class="field-error" id="term-error" hidden></span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-tax">
+              <label for="property-tax">Property tax (% of price / year)</label>
+              <input id="property-tax" type="number" inputmode="decimal" step="0.01" min="0" max="5" value="1.2" placeholder="1.2" aria-describedby="tax-hint tax-error">
+              <span class="hint" id="tax-hint">Annual property tax as a share of home price. Enter 0 if not applicable.</span>
+              <span class="field-error" id="tax-error" hidden></span>
+            </div>
+            <div class="field" id="field-insurance">
+              <label for="annual-insurance">Homeowners insurance ($ / year)</label>
+              <input id="annual-insurance" type="number" inputmode="decimal" step="50" min="0" value="1800" placeholder="1800" aria-describedby="insurance-hint insurance-error">
+              <span class="hint" id="insurance-hint">Annual premium estimate. Flood, earthquake and HOA costs are not included.</span>
+              <span class="field-error" id="insurance-error" hidden></span>
+            </div>
+          </div>
+
+          <div class="field" id="field-dti">
+            <label for="dti-target">DTI target (% of gross monthly income)</label>
+            <input id="dti-target" type="number" inputmode="decimal" step="1" min="1" max="100" value="36" placeholder="36" aria-describedby="dti-hint dti-error">
+            <span class="hint" id="dti-hint">Total monthly debt (housing payment plus other debts) as a share of gross monthly income. Edit it to test a stricter or looser budget.</span>
+            <span class="field-error" id="dti-error" hidden></span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="standard">Standard: $120k income, 36% DTI, 6.5% rate</button>
+              <button type="button" class="preset-btn" data-preset="conservative">Conservative: $84k income, 28% DTI, 5% rate</button>
+              <button type="button" class="preset-btn" data-preset="cash">Cash-heavy: $150k income, $120k down, 40% DTI</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The affordability breakdown</h2>
+          <p class="panel-sub" id="results-sub">A 36% DTI target for a $120,000.00 annual income.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Estimated affordable price</div>
+              <div class="v" id="out-price">—</div>
+              <div class="s" id="out-price-sub">Purchase price supported by your DTI target</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total monthly debt (DTI)</div>
+              <div class="v" id="out-dti">—</div>
+              <div class="s" id="out-dti-sub">Housing payment plus other monthly debts</div>
+            </div>
+            <div class="stat">
+              <div class="k">Monthly housing budget</div>
+              <div class="v" id="out-budget">—</div>
+              <div class="s" id="out-budget-sub">Principal, interest, taxes and insurance</div>
+            </div>
+            <div class="stat">
+              <div class="k">Loan amount</div>
+              <div class="v" id="out-loan">—</div>
+              <div class="s" id="out-loan-sub">Estimated price minus down payment used</div>
+            </div>
+            <div class="stat">
+              <div class="k">Down payment used</div>
+              <div class="v" id="out-down">—</div>
+              <div class="s" id="out-down-sub">Share of estimated purchase price</div>
+            </div>
+            <div class="stat">
+              <div class="k">DTI headroom</div>
+              <div class="v" id="out-headroom">—</div>
+              <div class="s" id="out-headroom-sub">Room left under your DTI target each month</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Monthly payment breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Monthly payment breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Monthly</th><th scope="col" class="num">Share of income</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Principal &amp; interest</td><td class="num" id="bd-pi">—</td><td class="num" id="bd-pi-share">—</td></tr>
+                <tr><td>Property tax</td><td class="num" id="bd-tax">—</td><td class="num" id="bd-tax-share">—</td></tr>
+                <tr><td>Homeowners insurance</td><td class="num" id="bd-ins">—</td><td class="num" id="bd-ins-share">—</td></tr>
+                <tr class="sub"><td>Total monthly housing payment (PITI)</td><td class="num" id="bd-housing">—</td><td class="num" id="bd-housing-share">—</td></tr>
+                <tr><td>Other monthly debts</td><td class="num" id="bd-debts">—</td><td class="num" id="bd-debts-share">—</td></tr>
+                <tr class="total"><td>Total monthly debt</td><td class="num" id="bd-total">—</td><td class="num" id="bd-total-share">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="sub-head">Loan and price details</h3>
+          <div class="table-scroll">
+            <table class="data" id="details-table">
+              <caption class="visually-hidden">Loan and price details</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Gross monthly income</td><td class="num" id="bd-income">—</td></tr>
+                <tr><td>Maximum total monthly debt at target DTI</td><td class="num" id="bd-maxdti">—</td></tr>
+                <tr><td>Estimated affordable purchase price</td><td class="num" id="bd-price">—</td></tr>
+                <tr><td>Down payment used</td><td class="num" id="bd-down">—</td></tr>
+                <tr><td>Down payment share of price</td><td class="num" id="bd-downpct">—</td></tr>
+                <tr><td>Loan amount</td><td class="num" id="bd-loan">—</td></tr>
+                <tr><td>Loan-to-value (LTV)</td><td class="num" id="bd-ltv">—</td></tr>
+                <tr><td>Loan term</td><td class="num" id="bd-term">—</td></tr>
+                <tr><td>Interest rate (annual)</td><td class="num" id="bd-rate">—</td></tr>
+                <tr><td>Total interest over the loan term</td><td class="num" id="bd-interest">—</td></tr>
+                <tr><td>Total of loan payments over the term</td><td class="num" id="bd-totalpaid">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="explain-heading">
+      <div class="sec-head">
+        <h2 id="explain-heading">How the estimate works</h2>
+        <span>Formula, assumptions and two worked examples</span>
+      </div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>The calculator starts from the monthly debt budget your DTI target allows, then works backward from the monthly payment to a purchase price.</p>
+          <ol>
+            <li><strong>Monthly income</strong> = annual income ÷ 12.</li>
+            <li><strong>Maximum total monthly debt</strong> = monthly income × DTI target %.</li>
+            <li><strong>Housing budget (PITI)</strong> = maximum total monthly debt − other monthly debts.</li>
+            <li><strong>Payment factor</strong> = <code>r ÷ (1 − (1 + r)^−n)</code>, where <code>r</code> is the monthly interest rate (annual rate ÷ 12 ÷ 100) and <code>n</code> is the number of monthly payments (term years × 12). At 0% interest the factor is <code>1 ÷ n</code>.</li>
+            <li><strong>Affordable price</strong> = <code>(housing budget + down payment × factor − monthly insurance) ÷ (factor + monthly tax rate)</code>, where the monthly tax rate is the annual property tax % ÷ 12 ÷ 100.</li>
+            <li>If the down payment is larger than the calculated price, the loan is $0 and the price is limited to what the housing budget covers after taxes and insurance.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>Principal and interest are calculated as a fixed-rate, fully amortizing loan with equal monthly payments.</li>
+            <li>Property tax is treated as a flat percentage of the purchase price, and insurance as a fixed annual amount — both are simplified estimates, not a quote.</li>
+            <li>Private mortgage insurance (PMI), HOA dues, closing costs, maintenance, utilities, flood or earthquake insurance and local fees are <strong>not</strong> included.</li>
+            <li>DTI guidelines vary by lender, loan program and location; a lender may approve a different amount. This tool does not check credit or underwriting rules.</li>
+            <li>It is a planning estimate, not a loan offer, financial advice or a guarantee that you will qualify for a particular price or payment.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — standard 36% DTI</h3>
+          <p>$120,000 income, $500 monthly debts, $40,000 down, 6.5% rate, 30-year term, 1.2% property tax, $1,800 insurance, 36% DTI target.</p>
+          <ul>
+            <li>Monthly income: $10,000.00; maximum total debt: $3,600.00; housing budget: $3,100.00.</li>
+            <li>Monthly payment factor at 6.5% for 360 months: 0.00632068.</li>
+            <li>Monthly insurance: $150.00; monthly tax rate: 0.001.</li>
+            <li>Affordable price: ($3,100 + $40,000 × 0.00632068 − $150) ÷ (0.00632068 + 0.001) ≈ <strong>$437,504.04</strong>.</li>
+            <li>Loan: $397,504.04; payment: $2,512.50 principal &amp; interest + $437.50 tax + $150.00 insurance = $3,100.00; total debt $3,600.00 = 36.0% DTI.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — zero-interest loan</h3>
+          <p>$84,000 income, $300 monthly debts, $20,000 down, 0% rate, 15-year term, 1.0% property tax, $1,200 insurance, 30% DTI target.</p>
+          <ul>
+            <li>Monthly income: $7,000.00; maximum total debt: $2,100.00; housing budget: $1,800.00.</li>
+            <li>Payment factor at 0% for 180 months: 1 ÷ 180 = 0.00555556.</li>
+            <li>Monthly insurance: $100.00; monthly tax rate: 0.00083333.</li>
+            <li>Affordable price: ($1,800 + $20,000 × 0.00555556 − $100) ÷ (0.00555556 + 0.00083333) ≈ <strong>$283,478.26</strong>.</li>
+            <li>Loan: $263,478.26; payment: $1,463.77 principal &amp; interest + $236.23 tax + $100.00 insurance = $1,800.00; total debt $2,100.00 = 30.0% DTI.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head">
+        <h2 id="cta-heading">Keep planning</h2>
+        <span>Related Fieldnote tools and printables</span>
+      </div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote tool</div>
+          <h3>Rental Property Income &amp; Expense Tracker</h3>
+          <p>Once you own the home, track rent, expenses, mileage and per-property profit in a 9-sheet Excel workbook with a full-year P&amp;L, loan amortization schedule and portfolio dashboard.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time</small></div>
+            <a class="btn small" href="../products/rental-property-tracker.html">View the tracker</a>
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free Fieldnote tools</div>
+          <h3>Plan the rest of the purchase</h3>
+          <p>Set aside your cash cushion with the free Emergency Fund Calculator, map a monthly spending plan with the Monthly Budget Quickstart, and log what you own with the Home Inventory &amp; Warranty Tracker.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/emergency-fund-calculator.html">Emergency Fund Calculator</a>
+            <a class="btn ghost small" href="../free/monthly-budget-quickstart.html">Monthly Budget Quickstart</a>
+            <a class="btn ghost small" href="../products/home-inventory-tracker.html">Home Inventory Tracker</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var income = readNumber("annualIncome", {
+    min: 0, max: 1e9,
+    requiredMessage: "Annual household income is required.",
+    numberMessage: "Annual household income must be a number.",
+    minMessage: "Annual household income must be greater than 0.",
+    maxMessage: "Annual household income must be $1,000,000,000 or less."
+  });
+  if (income === 0) errors.push("Annual household income must be greater than 0.");
+
+  var debts = readNumber("monthlyDebts", {
+    min: 0, max: 1e8,
+    requiredMessage: "Monthly debt payments are required.",
+    numberMessage: "Monthly debt payments must be a number.",
+    minMessage: "Monthly debt payments cannot be negative.",
+    maxMessage: "Monthly debt payments must be $100,000,000 or less."
+  });
+
+  var down = readNumber("downPayment", {
+    min: 0, max: 1e9,
+    requiredMessage: "Down payment is required.",
+    numberMessage: "Down payment must be a number.",
+    minMessage: "Down payment cannot be negative.",
+    maxMessage: "Down payment must be $1,000,000,000 or less."
+  });
+
+  var rate = readNumber("interestRatePct", {
+    min: 0, max: 30,
+    requiredMessage: "Mortgage rate is required.",
+    numberMessage: "Mortgage rate must be a number.",
+    minMessage: "Mortgage rate cannot be negative.",
+    maxMessage: "Mortgage rate must be 30% or less."
+  });
+
+  var term = readNumber("termYears", {
+    min: 1, max: 50,
+    requiredMessage: "Loan term is required.",
+    numberMessage: "Loan term must be a number.",
+    minMessage: "Loan term must be at least 1 year.",
+    maxMessage: "Loan term must be 50 years or less."
+  });
+
+  var taxPct = readNumber("propertyTaxPct", {
+    min: 0, max: 5,
+    requiredMessage: "Property tax rate is required.",
+    numberMessage: "Property tax rate must be a number.",
+    minMessage: "Property tax rate cannot be negative.",
+    maxMessage: "Property tax rate must be 5% or less."
+  });
+
+  var insurance = readNumber("annualInsurance", {
+    min: 0, max: 1e8,
+    requiredMessage: "Annual homeowners insurance is required.",
+    numberMessage: "Annual homeowners insurance must be a number.",
+    minMessage: "Annual homeowners insurance cannot be negative.",
+    maxMessage: "Annual homeowners insurance must be $100,000,000 or less."
+  });
+
+  var dti = readNumber("dtiTargetPct", {
+    min: 0, max: 100,
+    requiredMessage: "DTI target is required.",
+    numberMessage: "DTI target must be a number.",
+    minMessage: "DTI target must be greater than 0%.",
+    maxMessage: "DTI target must be 100% or less."
+  });
+  if (dti === 0) errors.push("DTI target must be greater than 0%.");
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  function round2(x) {
+    return Math.round((x + Number.EPSILON) * 100) / 100;
+  }
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+
+  var monthlyIncome = income / 12;
+  var maxTotalDebt = monthlyIncome * (dti / 100);
+  var housingBudget = Math.max(0, maxTotalDebt - debts);
+  var monthlyRate = rate / 100 / 12;
+  var n = Math.round(term * 12);
+  var factor = monthlyRate > 0 ? monthlyRate / (1 - Math.pow(1 + monthlyRate, -n)) : 1 / n;
+  var taxMonthlyRate = taxPct / 100 / 12;
+  var insuranceMonthly = insurance / 12;
+
+  var affordablePrice = 0;
+  var downUsed = 0;
+  var loanAmount = 0;
+  if (housingBudget > insuranceMonthly) {
+    var candidate = (housingBudget + down * factor - insuranceMonthly) / (factor + taxMonthlyRate);
+    if (candidate >= down) {
+      affordablePrice = candidate;
+      downUsed = down;
+      loanAmount = candidate - down;
+    } else {
+      var cashMax = taxMonthlyRate > 0 ? (housingBudget - insuranceMonthly) / taxMonthlyRate : candidate;
+      affordablePrice = Math.max(0, Math.min(down, cashMax));
+      downUsed = affordablePrice;
+      loanAmount = 0;
+    }
+  }
+
+  var monthlyPI = loanAmount * factor;
+  var monthlyTax = affordablePrice * taxMonthlyRate;
+  var monthlyInsurance = affordablePrice > 0 ? insuranceMonthly : 0;
+  var totalMonthlyHousing = affordablePrice > 0 ? monthlyPI + monthlyTax + monthlyInsurance : 0;
+  var totalMonthlyDebt = totalMonthlyHousing + debts;
+  var actualDti = monthlyIncome > 0 ? (totalMonthlyDebt / monthlyIncome) * 100 : 0;
+  var dtiHeadroom = maxTotalDebt - totalMonthlyDebt;
+  var downPct = affordablePrice > 0 ? (downUsed / affordablePrice) * 100 : 0;
+  var ltv = affordablePrice > 0 ? (loanAmount / affordablePrice) * 100 : 0;
+  var totalLoanPayments = monthlyPI * n;
+  var totalInterest = totalLoanPayments - loanAmount;
+
+  if (affordablePrice <= 0.005) {
+    warnings.push("At this DTI target, your monthly debts leave no room for a mortgage payment plus taxes and insurance. Lower your monthly debts, raise your down payment, or test a different DTI target.");
+  } else if (downPct < 20) {
+    warnings.push("The down payment is less than 20% of the estimated price. Many loans require private mortgage insurance (PMI) in that case, which is not included in this estimate.");
+  }
+  if (dti > 43) {
+    warnings.push("A DTI target above 43% is higher than many lenders' typical guideline. This calculator does not decide loan approval — confirm what a lender will accept.");
+  }
+  if (rate === 0) {
+    warnings.push("A 0% interest rate is assumed. The payment factor is 1 ÷ number of payments and total interest is $0.");
+  }
+  if (taxPct === 0 && insurance === 0) {
+    warnings.push("Property tax and homeowners insurance are both $0 in this estimate. In practice both are usually required and reduce the affordable price.");
+  }
+  if (term < 10) {
+    warnings.push("A loan term under 10 years makes the monthly payment much higher; confirm the term fits your budget.");
+  }
+
+  var explanation = "With " + fmtMoney(income) + " of annual income (" + fmtMoney(monthlyIncome) + " per month) and a " + dti.toFixed(1) + "% DTI target, your maximum total monthly debt is " + fmtMoney(maxTotalDebt) + ". After " + fmtMoney(debts) + " of other monthly debts, " + fmtMoney(housingBudget) + " is available for principal, interest, property tax and insurance. ";
+  if (affordablePrice <= 0.005) {
+    explanation += "That budget does not cover the estimated insurance and taxes on a purchase, so the estimated affordable price is $0.00.";
+  } else {
+    explanation += "At a " + rate.toFixed(2) + "% rate over " + term + " years with " + fmtMoney(down) + " down and " + fmtMoney(insurance) + " annual insurance, the estimated affordable price is " + fmtMoney(affordablePrice) + " with a " + fmtMoney(loanAmount) + " loan. The monthly housing payment is " + fmtMoney(totalMonthlyHousing) + " and total monthly debt is " + fmtMoney(totalMonthlyDebt) + ", or " + actualDti.toFixed(1) + "% of gross monthly income.";
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      annualIncome: income,
+      monthlyDebts: debts,
+      downPayment: down,
+      interestRatePct: rate,
+      termYears: term,
+      propertyTaxPct: taxPct,
+      annualInsurance: insurance,
+      dtiTargetPct: dti,
+      monthlyIncome: monthlyIncome,
+      maxTotalDebtPayment: maxTotalDebt,
+      housingBudget: housingBudget,
+      affordablePrice: round2(affordablePrice),
+      loanAmount: round2(loanAmount),
+      downPaymentUsed: round2(downUsed),
+      downPaymentPct: round2(downPct),
+      loanToValuePct: round2(ltv),
+      monthlyPrincipalInterest: round2(monthlyPI),
+      monthlyPropertyTax: round2(monthlyTax),
+      monthlyInsurance: round2(monthlyInsurance),
+      totalMonthlyHousing: round2(totalMonthlyHousing),
+      totalMonthlyDebt: round2(totalMonthlyDebt),
+      actualDtiPct: round2(actualDti),
+      dtiHeadroom: round2(dtiHeadroom),
+      totalLoanPayments: round2(totalLoanPayments),
+      totalInterest: round2(totalInterest),
+      explanation: explanation
+    }
+  };
+}
+window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = [
+    { input: "annual-income", error: "income-error", field: "annualIncome", match: ["annual household income"] },
+    { input: "monthly-debts", error: "debts-error", field: "monthlyDebts", match: ["monthly debt payments"] },
+    { input: "down-payment", error: "down-error", field: "downPayment", match: ["down payment"] },
+    { input: "interest-rate", error: "rate-error", field: "interestRatePct", match: ["mortgage rate"] },
+    { input: "loan-term", error: "term-error", field: "termYears", match: ["loan term"] },
+    { input: "property-tax", error: "tax-error", field: "propertyTaxPct", match: ["property tax"] },
+    { input: "annual-insurance", error: "insurance-error", field: "annualInsurance", match: ["homeowners insurance"] },
+    { input: "dti-target", error: "dti-error", field: "dtiTargetPct", match: ["dti target"] }
+  ];
+  var PRESETS = {
+    standard: { "annual-income": "120000", "monthly-debts": "500", "down-payment": "40000", "interest-rate": "6.5", "loan-term": "30", "property-tax": "1.2", "annual-insurance": "1800", "dti-target": "36" },
+    conservative: { "annual-income": "84000", "monthly-debts": "250", "down-payment": "25000", "interest-rate": "5", "loan-term": "30", "property-tax": "1", "annual-insurance": "1500", "dti-target": "28" },
+    cash: { "annual-income": "150000", "monthly-debts": "600", "down-payment": "120000", "interest-rate": "6.25", "loan-term": "30", "property-tax": "1.1", "annual-insurance": "2100", "dti-target": "40" }
+  };
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) { return x.toFixed(1) + "%"; }
+  function fmtNum(x, d) { return Number(x).toFixed(d); }
+
+  function readInputs() {
+    var out = {};
+    FIELDS.forEach(function (f) { out[f.field] = $(f.input).value; });
+    return out;
+  }
+
+  function showErrors(errors) {
+    FIELDS.forEach(function (f) {
+      var el = $(f.error);
+      var input = $(f.input);
+      el.hidden = true;
+      el.textContent = "";
+      input.removeAttribute("aria-invalid");
+    });
+    if (!errors || !errors.length) return;
+    var messages = errors.slice();
+    FIELDS.forEach(function (f) {
+      var match = null;
+      for (var i = 0; i < messages.length; i++) {
+        if (messages[i] && messages[i].length > 0) {
+          var lower = messages[i].toLowerCase();
+          if (f.match.some(function (token) { return lower.indexOf(token) >= 0; })) {
+            match = messages[i];
+            break;
+          }
+        }
+      }
+      if (match) {
+        var el = $(f.error);
+        el.textContent = match;
+        el.hidden = false;
+        $(f.input).setAttribute("aria-invalid", "true");
+        messages.splice(messages.indexOf(match), 1);
+      }
+    });
+    var leftover = messages.filter(function (m) { return m && m.length; });
+    if (leftover.length) {
+      var first = FIELDS.find(function (f) { return !$(f.error).hidden; });
+      if (!first) {
+        $("income-error").textContent = leftover[0];
+        $("income-error").hidden = false;
+        $("annual-income").setAttribute("aria-invalid", "true");
+      }
+    }
+  }
+
+  function setText(id, text) { $(id).textContent = text; }
+
+  function render(result) {
+    var msg = $("result-message");
+    var warn = $("warning-message");
+    var note = $("guidance-note");
+    if (!result.ok) {
+      msg.hidden = false;
+      msg.innerHTML = "<strong>Check your inputs.</strong><ul>" + result.errors.map(function (e) { return "<li>" + e + "</li>"; }).join("") + "</ul>";
+      warn.hidden = true;
+      note.hidden = true;
+      $("results-sub").textContent = "Fix the highlighted fields to see an estimate.";
+      ["out-price", "out-dti", "out-budget", "out-loan", "out-down", "out-headroom"].forEach(function (id) { setText(id, "—"); });
+      ["out-price-sub", "out-dti-sub", "out-budget-sub", "out-loan-sub", "out-down-sub", "out-headroom-sub"].forEach(function (id) { setText(id, ""); });
+      ["bd-pi", "bd-tax", "bd-ins", "bd-housing", "bd-debts", "bd-total", "bd-pi-share", "bd-tax-share", "bd-ins-share", "bd-housing-share", "bd-debts-share", "bd-total-share", "bd-income", "bd-maxdti", "bd-price", "bd-down", "bd-downpct", "bd-loan", "bd-ltv", "bd-term", "bd-rate", "bd-interest", "bd-totalpaid"].forEach(function (id) { setText(id, "—"); });
+      return;
+    }
+    var v = result.values;
+    msg.hidden = true;
+    $("results-sub").textContent = "A " + v.dtiTargetPct + "% DTI target for a " + fmtMoney(v.annualIncome) + " annual income.";
+    setText("out-price", fmtMoney(v.affordablePrice));
+    setText("out-price-sub", v.affordablePrice > 0 ? "Estimated purchase price at your DTI target" : "No purchase price fits this DTI target");
+    setText("out-dti", fmtPct(v.actualDtiPct));
+    setText("out-dti-sub", "Total monthly debt " + fmtMoney(v.totalMonthlyDebt) + " vs target " + v.dtiTargetPct + "%");
+    setText("out-budget", fmtMoney(v.housingBudget));
+    setText("out-budget-sub", "Available for principal, interest, tax and insurance");
+    setText("out-loan", fmtMoney(v.loanAmount));
+    setText("out-loan-sub", "Estimated price minus down payment used");
+    setText("out-down", fmtMoney(v.downPaymentUsed));
+    setText("out-down-sub", fmtPct(v.downPaymentPct) + " of the estimated price");
+    setText("out-headroom", fmtMoney(v.dtiHeadroom));
+    setText("out-headroom-sub", v.dtiHeadroom >= -0.005 ? "Room left under your DTI target each month" : "Over your DTI target by " + fmtMoney(-v.dtiHeadroom));
+
+    if (result.warnings && result.warnings.length) {
+      warn.hidden = false;
+      warn.innerHTML = "<strong>Notes on this estimate.</strong><ul>" + result.warnings.map(function (w) { return "<li>" + w + "</li>"; }).join("") + "</ul>";
+    } else {
+      warn.hidden = true;
+    }
+    note.hidden = false;
+    note.innerHTML = "<strong>Result in plain language.</strong> " + v.explanation;
+
+    setText("bd-pi", fmtMoney(v.monthlyPrincipalInterest));
+    setText("bd-tax", fmtMoney(v.monthlyPropertyTax));
+    setText("bd-ins", fmtMoney(v.monthlyInsurance));
+    setText("bd-housing", fmtMoney(v.totalMonthlyHousing));
+    setText("bd-debts", fmtMoney(v.monthlyDebts));
+    setText("bd-total", fmtMoney(v.totalMonthlyDebt));
+    function share(x) { return v.monthlyIncome > 0 ? fmtPct((x / v.monthlyIncome) * 100) : "—"; }
+    setText("bd-pi-share", share(v.monthlyPrincipalInterest));
+    setText("bd-tax-share", share(v.monthlyPropertyTax));
+    setText("bd-ins-share", share(v.monthlyInsurance));
+    setText("bd-housing-share", share(v.totalMonthlyHousing));
+    setText("bd-debts-share", share(v.monthlyDebts));
+    setText("bd-total-share", share(v.totalMonthlyDebt));
+
+    setText("bd-income", fmtMoney(v.monthlyIncome));
+    setText("bd-maxdti", fmtMoney(v.maxTotalDebtPayment));
+    setText("bd-price", fmtMoney(v.affordablePrice));
+    setText("bd-down", fmtMoney(v.downPaymentUsed));
+    setText("bd-downpct", fmtPct(v.downPaymentPct));
+    setText("bd-loan", fmtMoney(v.loanAmount));
+    setText("bd-ltv", fmtPct(v.loanToValuePct));
+    setText("bd-term", v.termYears + " years (" + Math.round(v.termYears * 12) + " payments)");
+    setText("bd-rate", fmtNum(v.interestRatePct, 2) + "%");
+    setText("bd-interest", fmtMoney(v.totalInterest));
+    setText("bd-totalpaid", fmtMoney(v.totalLoanPayments));
+  }
+
+  var lastResult = null;
+  function calculate() {
+    var result = window.calcTool(readInputs());
+    lastResult = result;
+    showErrors(result.ok ? [] : result.errors);
+    render(result);
+    return result;
+  }
+
+  function applyPreset(name) {
+    var preset = PRESETS[name] || PRESETS.standard;
+    Object.keys(preset).forEach(function (id) { $(id).value = preset[id]; });
+    document.querySelectorAll(".preset-btn").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-preset") === name ? "true" : "false");
+    });
+    calculate();
+  }
+
+  function buildSummaryText() {
+    if (!lastResult || !lastResult.ok) return "";
+    var v = lastResult.values;
+    return [
+      "Home Affordability Estimate — Fieldnote",
+      "Inputs: annual income " + fmtMoney(v.annualIncome) + ", monthly debts " + fmtMoney(v.monthlyDebts) + ", down payment " + fmtMoney(v.downPayment) + ", rate " + fmtNum(v.interestRatePct, 2) + "%, term " + v.termYears + " years, property tax " + fmtNum(v.propertyTaxPct, 2) + "%, insurance " + fmtMoney(v.annualInsurance) + "/yr, DTI target " + v.dtiTargetPct + "%",
+      "Estimated affordable price: " + fmtMoney(v.affordablePrice),
+      "Loan amount: " + fmtMoney(v.loanAmount) + " · Down payment used: " + fmtMoney(v.downPaymentUsed) + " (" + fmtPct(v.downPaymentPct) + ")",
+      "Monthly payment: principal & interest " + fmtMoney(v.monthlyPrincipalInterest) + " + property tax " + fmtMoney(v.monthlyPropertyTax) + " + insurance " + fmtMoney(v.monthlyInsurance) + " = " + fmtMoney(v.totalMonthlyHousing),
+      "Other monthly debts: " + fmtMoney(v.monthlyDebts) + " · Total monthly debt: " + fmtMoney(v.totalMonthlyDebt) + " · DTI: " + fmtPct(v.actualDtiPct),
+      "DTI headroom: " + fmtMoney(v.dtiHeadroom),
+      "Total interest over term: " + fmtMoney(v.totalInterest),
+      "Planning estimate only — not a loan offer, approval or financial advice."
+    ].join("\n");
+  }
+
+  function copyResult() {
+    var status = $("copy-status");
+    var text = buildSummaryText();
+    if (!text) {
+      status.textContent = "Fix the input errors first, then copy the result.";
+      return;
+    }
+    function done(ok) {
+      status.textContent = ok ? "Result copied to clipboard." : "Copy is unavailable in this browser. Select the breakdown text to copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  FIELDS.forEach(function (f) {
+    $(f.input).addEventListener("input", calculate);
+    $(f.input).addEventListener("change", calculate);
+  });
+  document.querySelectorAll(".preset-btn").forEach(function (b) {
+    b.addEventListener("click", function () { applyPreset(b.getAttribute("data-preset")); });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () { applyPreset("standard"); });
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  applyPreset("standard");
+})();
+</script>
+</body>
+</html>

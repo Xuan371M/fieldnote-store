@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bakery Recipe Cost Calculator — Cost Per Batch &amp; Per Item | Fieldnote</title>
+<meta name="description" content="Free bakery recipe cost calculator: enter ingredient quantities and costs, batch yield, packaging cost and target margin to see cost per batch, cost per item, suggested price and profit. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/bakery-recipe-cost-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Bakery Recipe Cost Calculator — Cost Per Batch &amp; Per Item | Fieldnote">
+<meta property="og:description" content="Free bakery recipe cost calculator: enter ingredient quantities and costs, batch yield, packaging cost and target margin to see cost per batch, cost per item, suggested price and profit. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/bakery-recipe-cost-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bakery Recipe Cost Calculator — Cost Per Batch &amp; Per Item | Fieldnote">
+<meta name="twitter:description" content="Free bakery recipe cost calculator: enter ingredient quantities and costs, batch yield, packaging cost and target margin to see cost per batch, cost per item, suggested price and profit. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;--good-bg:#E6F6EE;--good:#0B6B43;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.section-label{font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin:6px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+.section-label:first-of-type{border-top:none;padding-top:0}
+.ing-table{display:grid;gap:8px}
+.ing-head,.ing-row{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr) minmax(0,.78fr) minmax(0,1fr);gap:8px;align-items:center}
+.ing-head span{font-size:11px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted);font-weight:700;line-height:1.3}
+.ing-row input,.ing-row select{font-size:15px;padding:8px 10px;line-height:1.35}
+.ing-row select{padding:8px 6px}
+.ing-head,.ing-row{padding:0}
+.ing-mobile-hint{display:none;margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tfoot td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.sens-caption{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.45}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:620px){
+  .ing-head{display:none}
+  .ing-mobile-hint{display:block}
+  .ing-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+  .ing-name,.ing-cost{grid-column:1 / -1}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../tools/index.html">Free tools</a><span>/</span><span>Bakery Recipe Cost Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Bakery costing calculator · No sign-up</div>
+      <h1>Bakery Recipe Cost Calculator</h1>
+      <p class="lede">Turn ingredient quantities and costs into a real cost per batch and cost per item. Add your batch yield, packaging cost and a target margin to see what each bake costs you and what to charge for it.</p>
+      <p class="hero-note">Enter each ingredient's quantity and its price per kg, per L or per each. Everything runs in your browser and works offline — nothing is saved or sent anywhere.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your recipe</h2>
+          <p class="panel-sub">Enter the batch details and ingredient lines below. Results update as you type.</p>
+
+          <div class="section-label">Batch &amp; yield</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="yield-count">Batch yield (items per batch)</label>
+              <input id="yield-count" type="number" inputmode="numeric" step="1" min="1" max="10000" value="24" placeholder="24">
+              <span class="hint">How many finished items one batch makes — muffins, loaves, cookies or slices (1–10,000).</span>
+            </div>
+            <div class="field">
+              <label for="packaging-per-item">Packaging cost per item ($)</label>
+              <input id="packaging-per-item" type="number" inputmode="decimal" step="0.01" min="0" value="0.45" placeholder="0.45">
+              <span class="hint">Bag, box, label, sticker or wrap for one item. Enter 0 if you sell unpackaged.</span>
+            </div>
+          </div>
+
+          <div class="section-label">Ingredients</div>
+          <div class="ing-table">
+            <p class="hint ing-mobile-hint">Each card is one ingredient: name, quantity used, unit, then cost per kg / L / each ($).</p>
+            <div class="ing-head" aria-hidden="true">
+              <span>Ingredient</span>
+              <span>Qty used</span>
+              <span>Unit</span>
+              <span>Cost per kg / L / each ($)</span>
+            </div>
+            <div class="ing-row">
+              <input class="ing-name" id="ing-1-name" type="text" value="Bread flour" placeholder="Ingredient name" aria-label="Ingredient 1 name">
+              <input class="ing-qty" id="ing-1-qty" type="number" inputmode="decimal" step="1" min="0" value="300" placeholder="Qty" aria-label="Ingredient 1 quantity">
+              <select class="ing-unit" id="ing-1-unit" aria-label="Ingredient 1 unit">
+                <option value="g" selected>g</option>
+                <option value="kg">kg</option>
+                <option value="ml">ml</option>
+                <option value="L">L</option>
+                <option value="oz">oz</option>
+                <option value="lb">lb</option>
+                <option value="each">each</option>
+              </select>
+              <input class="ing-cost" id="ing-1-cost" type="number" inputmode="decimal" step="0.01" min="0" value="1.20" placeholder="1.20" aria-label="Ingredient 1 cost per kg, L or each in dollars">
+            </div>
+            <div class="ing-row">
+              <input class="ing-name" id="ing-2-name" type="text" value="Cane sugar" placeholder="Ingredient name" aria-label="Ingredient 2 name">
+              <input class="ing-qty" id="ing-2-qty" type="number" inputmode="decimal" step="1" min="0" value="200" placeholder="Qty" aria-label="Ingredient 2 quantity">
+              <select class="ing-unit" id="ing-2-unit" aria-label="Ingredient 2 unit">
+                <option value="g" selected>g</option>
+                <option value="kg">kg</option>
+                <option value="ml">ml</option>
+                <option value="L">L</option>
+                <option value="oz">oz</option>
+                <option value="lb">lb</option>
+                <option value="each">each</option>
+              </select>
+              <input class="ing-cost" id="ing-2-cost" type="number" inputmode="decimal" step="0.01" min="0" value="1.60" placeholder="1.60" aria-label="Ingredient 2 cost per kg, L or each in dollars">
+            </div>
+            <div class="ing-row">
+              <input class="ing-name" id="ing-3-name" type="text" value="Butter" placeholder="Ingredient name" aria-label="Ingredient 3 name">
+              <input class="ing-qty" id="ing-3-qty" type="number" inputmode="decimal" step="1" min="0" value="150" placeholder="Qty" aria-label="Ingredient 3 quantity">
+              <select class="ing-unit" id="ing-3-unit" aria-label="Ingredient 3 unit">
+                <option value="g" selected>g</option>
+                <option value="kg">kg</option>
+                <option value="ml">ml</option>
+                <option value="L">L</option>
+                <option value="oz">oz</option>
+                <option value="lb">lb</option>
+                <option value="each">each</option>
+              </select>
+              <input class="ing-cost" id="ing-3-cost" type="number" inputmode="decimal" step="0.01" min="0" value="9.50" placeholder="9.50" aria-label="Ingredient 3 cost per kg, L or each in dollars">
+            </div>
+            <div class="ing-row">
+              <input class="ing-name" id="ing-4-name" type="text" value="Eggs" placeholder="Ingredient name" aria-label="Ingredient 4 name">
+              <input class="ing-qty" id="ing-4-qty" type="number" inputmode="decimal" step="1" min="0" value="4" placeholder="Qty" aria-label="Ingredient 4 quantity">
+              <select class="ing-unit" id="ing-4-unit" aria-label="Ingredient 4 unit">
+                <option value="g">g</option>
+                <option value="kg">kg</option>
+                <option value="ml">ml</option>
+                <option value="L">L</option>
+                <option value="oz">oz</option>
+                <option value="lb">lb</option>
+                <option value="each" selected>each</option>
+              </select>
+              <input class="ing-cost" id="ing-4-cost" type="number" inputmode="decimal" step="0.01" min="0" value="0.35" placeholder="0.35" aria-label="Ingredient 4 cost per kg, L or each in dollars">
+            </div>
+            <div class="ing-row">
+              <input class="ing-name" id="ing-5-name" type="text" value="Bananas" placeholder="Ingredient name" aria-label="Ingredient 5 name">
+              <input class="ing-qty" id="ing-5-qty" type="number" inputmode="decimal" step="1" min="0" value="3" placeholder="Qty" aria-label="Ingredient 5 quantity">
+              <select class="ing-unit" id="ing-5-unit" aria-label="Ingredient 5 unit">
+                <option value="g">g</option>
+                <option value="kg">kg</option>
+                <option value="ml">ml</option>
+                <option value="L">L</option>
+                <option value="oz">oz</option>
+                <option value="lb">lb</option>
+                <option value="each" selected>each</option>
+              </select>
+              <input class="ing-cost" id="ing-5-cost" type="number" inputmode="decimal" step="0.01" min="0" value="0.40" placeholder="0.40" aria-label="Ingredient 5 cost per kg, L or each in dollars">
+            </div>
+            <div class="ing-row">
+              <input class="ing-name" id="ing-6-name" type="text" value="Baking soda" placeholder="Ingredient name" aria-label="Ingredient 6 name">
+              <input class="ing-qty" id="ing-6-qty" type="number" inputmode="decimal" step="1" min="0" value="10" placeholder="Qty" aria-label="Ingredient 6 quantity">
+              <select class="ing-unit" id="ing-6-unit" aria-label="Ingredient 6 unit">
+                <option value="g" selected>g</option>
+                <option value="kg">kg</option>
+                <option value="ml">ml</option>
+                <option value="L">L</option>
+                <option value="oz">oz</option>
+                <option value="lb">lb</option>
+                <option value="each">each</option>
+              </select>
+              <input class="ing-cost" id="ing-6-cost" type="number" inputmode="decimal" step="0.01" min="0" value="2.50" placeholder="2.50" aria-label="Ingredient 6 cost per kg, L or each in dollars">
+            </div>
+          </div>
+          <p class="hint" style="margin-top:8px">Costs are always entered per <strong>kg</strong> for g / kg / oz / lb, per <strong>L</strong> for ml / L, and per <strong>each</strong> for each. Leave a row blank if you do not need it — blank rows are ignored.</p>
+
+          <div class="section-label">Pricing</div>
+          <div class="field">
+            <label for="target-margin">Target margin (% of selling price)</label>
+            <input id="target-margin" type="number" inputmode="decimal" step="1" min="0" max="99" value="60" placeholder="60">
+            <span class="hint">The share of the selling price you want to keep as profit. Suggested price = cost per item ÷ (1 − margin). Enter 60 for 60%.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="muffins" aria-pressed="true">Banana muffins: 24 muffins, 6 ingredients, $0.45 packaging, 60% margin</button>
+              <button type="button" class="preset-btn" data-preset="sourdough" aria-pressed="false">Sourdough loaves: 2 loaves, 4 ingredients, $0.50 packaging, 65% margin</button>
+              <button type="button" class="preset-btn" data-preset="cookies" aria-pressed="false">Chocolate chip cookies: 36 cookies, 6 ingredients, $0.15 packaging, 60% margin</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The cost breakdown</h2>
+          <p class="panel-sub" id="results-sub">Banana muffins · 24 items per batch · 6 ingredients · 60% target margin.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary" id="cost-card">
+              <div class="k">Cost per item</div>
+              <div class="v" id="out-cost-per-item">—</div>
+              <div class="s" id="out-cost-sub">Ingredients + packaging</div>
+            </div>
+            <div class="stat">
+              <div class="k">Suggested price</div>
+              <div class="v" id="out-suggested-price">—</div>
+              <div class="s" id="out-suggested-sub">Cost per item ÷ (1 − target margin)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Rounded shelf price</div>
+              <div class="v" id="out-rounded-price">—</div>
+              <div class="s" id="out-rounded-sub">Rounded up to the nearest $0.25</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit per item</div>
+              <div class="v" id="out-profit-per-item">—</div>
+              <div class="s" id="out-profit-per-item-sub">At the suggested price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total batch cost</div>
+              <div class="v" id="out-batch-cost">—</div>
+              <div class="s" id="out-batch-cost-sub">Ingredients + packaging for the whole batch</div>
+            </div>
+            <div class="stat">
+              <div class="k">Ingredient cost per batch</div>
+              <div class="v" id="out-ingredient-batch">—</div>
+              <div class="s" id="out-ingredient-batch-sub">All ingredient lines added up</div>
+            </div>
+            <div class="stat">
+              <div class="k">Packaging cost per batch</div>
+              <div class="v" id="out-packaging-batch">—</div>
+              <div class="s" id="out-packaging-batch-sub">Packaging per item × batch yield</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit per batch</div>
+              <div class="v" id="out-profit-batch">—</div>
+              <div class="s" id="out-profit-batch-sub">Profit per item × batch yield</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="ingredient-table">
+              <caption class="visually-hidden">Ingredient cost breakdown</caption>
+              <thead>
+                <tr><th scope="col">Ingredient</th><th scope="col" class="num">Qty</th><th scope="col" class="num">Cost basis</th><th scope="col" class="num">Line cost</th><th scope="col" class="num">Share</th></tr>
+              </thead>
+              <tbody id="ingredient-rows">
+                <tr><td colspan="5">Enter at least one ingredient to see the breakdown.</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><td>Total ingredient cost</td><td class="num" id="ing-total-qty">—</td><td></td><td class="num" id="ing-total-cost">—</td><td class="num" id="ing-total-share">—</td></tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:20px">Batch summary</h3>
+          <div class="table-scroll">
+            <table class="data" id="summary-table">
+              <caption class="visually-hidden">Batch cost and suggested price summary</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Total ingredient cost (batch)</td><td class="num" id="sum-ingredient-cost">—</td></tr>
+                <tr><td>Packaging cost per item</td><td class="num" id="sum-packaging-item">—</td></tr>
+                <tr><td>Batch yield (items per batch)</td><td class="num" id="sum-yield">—</td></tr>
+                <tr><td>Packaging cost (batch) = packaging per item × yield</td><td class="num" id="sum-packaging-batch">—</td></tr>
+                <tr class="total"><td>Total batch cost</td><td class="num" id="sum-batch-cost">—</td></tr>
+                <tr><td>Ingredient cost per item</td><td class="num" id="sum-ingredient-item">—</td></tr>
+                <tr class="total"><td>Cost per item = total batch cost ÷ yield</td><td class="num" id="sum-cost-item">—</td></tr>
+                <tr><td>Target margin (% of selling price)</td><td class="num" id="sum-margin">—</td></tr>
+                <tr><td>Suggested price = cost per item ÷ (1 − margin)</td><td class="num" id="sum-suggested">—</td></tr>
+                <tr><td>Rounded shelf price (nearest $0.25 up)</td><td class="num" id="sum-rounded">—</td></tr>
+                <tr><td>Profit per item at suggested price</td><td class="num" id="sum-profit-item">—</td></tr>
+                <tr><td>Profit per batch at suggested price</td><td class="num" id="sum-profit-batch">—</td></tr>
+                <tr><td>Ingredient share of batch cost</td><td class="num" id="sum-ingredient-share">—</td></tr>
+                <tr><td>Packaging share of batch cost</td><td class="num" id="sum-packaging-share">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sens-caption">Costs are based only on the numbers you enter. The calculator excludes labor, oven energy, rent, unsold waste, delivery, card fees and taxes — add those as extra lines or raise your target margin if you need them covered. This tool is general information, not accounting, tax or pricing advice.</p>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the bakery recipe cost calculator works</h2><span>Four formulas and one unit rule</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Ingredient costs use a per-kg, per-L or per-each price</h3>
+          <p>Enter each ingredient's quantity in the unit you weighed or measured it in — <code>g</code>, <code>kg</code>, <code>ml</code>, <code>L</code>, <code>oz</code>, <code>lb</code> or <code>each</code> — and enter the price you pay per <strong>kg</strong> (for g, kg, oz and lb), per <strong>L</strong> (for ml and L) or per <strong>each</strong>. The calculator converts the quantity to the matching basis first: <code>line cost = quantity × conversion factor × price per kg / L / each</code>. For example, 500 g of flour at $1.20 per kg costs 0.5 × $1.20 = $0.60.</p>
+        </div>
+        <div class="card">
+          <h3>Batch cost adds packaging across the whole batch</h3>
+          <p><code>Batch ingredient cost = sum of every ingredient line cost</code>. <code>Packaging cost (batch) = packaging cost per item × batch yield</code>. <code>Total batch cost = batch ingredient cost + packaging cost (batch)</code>. Packaging is counted per finished item, so a 24-muffin batch with $0.45 boxes adds 24 × $0.45 = $10.80.</p>
+        </div>
+        <div class="card">
+          <h3>Cost per item divides the batch by its yield</h3>
+          <p><code>Cost per item = total batch cost ÷ batch yield</code>. <code>Ingredient cost per item = batch ingredient cost ÷ batch yield</code>. The batch yield is the number of finished items the recipe makes — 24 muffins, 2 loaves, 36 cookies — so the same recipe can be costed at any scale.</p>
+        </div>
+        <div class="card">
+          <h3>Suggested price works back from your target margin</h3>
+          <p><code>Suggested price = cost per item ÷ (1 − target margin %)</code>. A 60% margin means 60% of the selling price is profit and 40% covers cost, so a $0.65 item needs a $1.62 price. The rounded shelf price steps up to the nearest $0.25. <code>Profit per item = suggested price − cost per item</code>, and <code>profit per batch = profit per item × batch yield</code>. Margin is not the same as markup: a 60% margin equals a 150% markup on cost.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Prices are per kg, per L or per each exactly as labelled — if your supplier invoice is for a 5 kg bag, divide the bag price by 5 before entering it.</li>
+            <li>Conversion factors: 1 oz = 28.349523125 g, 1 lb = 0.45359237 kg, 1 ml = 0.001 L.</li>
+            <li>Every ingredient in the batch is used in full; trim, spillage and bowl waste are not modelled unless you add a waste line.</li>
+            <li>Labor, oven energy, rent, packaging design, delivery, payment fees and sales tax are not included.</li>
+            <li>Blank ingredient rows are ignored. A row with a quantity but no cost (or a cost but no quantity) is flagged as an error.</li>
+            <li>Cost shares are shown as not defined when the total batch cost is $0.00.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two cases you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: banana muffins (24 muffins)</h3>
+          <p>Batch yield 24, packaging $0.45 per muffin, target margin 60%. Ingredients: bread flour 300 g at $1.20/kg, cane sugar 200 g at $1.60/kg, butter 150 g at $9.50/kg, 4 eggs at $0.35 each, 3 bananas at $0.40 each, baking soda 10 g at $2.50/kg.</p>
+          <ul>
+            <li>Flour: 300 × 0.001 × $1.20 = <strong>$0.36</strong>; sugar: 200 × 0.001 × $1.60 = <strong>$0.32</strong>; butter: 150 × 0.001 × $9.50 = <strong>$1.425</strong></li>
+            <li>Eggs: 4 × $0.35 = <strong>$1.40</strong>; bananas: 3 × $0.40 = <strong>$1.20</strong>; baking soda: 10 × 0.001 × $2.50 = <strong>$0.025</strong></li>
+            <li>Batch ingredient cost = $0.36 + $0.32 + $1.425 + $1.40 + $1.20 + $0.025 = <strong>$4.73</strong>; packaging = 24 × $0.45 = <strong>$10.80</strong>; total batch cost = <strong>$15.53</strong></li>
+            <li>Cost per muffin = $15.53 ÷ 24 = <strong>$0.6471</strong> (about <strong>$0.65</strong>); ingredient cost per muffin = $4.73 ÷ 24 = <strong>$0.1971</strong></li>
+            <li>Suggested price at 60% margin = $0.6471 ÷ 0.40 = <strong>$1.6177</strong>; rounded shelf price = <strong>$1.75</strong>; profit per muffin = <strong>$0.9706</strong>; profit per batch = <strong>$23.30</strong></li>
+          </ul>
+          <p>Check: packaging is 69.5% of batch cost here ($10.80 of $15.53), which is why a single muffin still costs about $0.65 even though its ingredients are only $0.20.</p>
+        </div>
+        <div class="card">
+          <h3>Example 2: sourdough loaves (2 loaves)</h3>
+          <p>Batch yield 2, packaging $0.50 per loaf, target margin 65%. Ingredients: bread flour 1000 g at $1.20/kg, water 700 ml at $0.002/L, salt 20 g at $1.00/kg, starter 200 g at $2.00/kg.</p>
+          <ul>
+            <li>Flour: 1000 × 0.001 × $1.20 = <strong>$1.20</strong>; water: 700 × 0.001 × $0.002 = <strong>$0.0014</strong>; salt: 20 × 0.001 × $1.00 = <strong>$0.02</strong>; starter: 200 × 0.001 × $2.00 = <strong>$0.40</strong></li>
+            <li>Batch ingredient cost = <strong>$1.6214</strong>; packaging = 2 × $0.50 = <strong>$1.00</strong>; total batch cost = <strong>$2.6214</strong></li>
+            <li>Cost per loaf = $2.6214 ÷ 2 = <strong>$1.3107</strong>; ingredient cost per loaf = <strong>$0.8107</strong></li>
+            <li>Suggested price at 65% margin = $1.3107 ÷ 0.35 = <strong>$3.7449</strong>; rounded shelf price = <strong>$3.75</strong>; profit per loaf = <strong>$2.4342</strong>; profit per batch = <strong>$4.87</strong></li>
+          </ul>
+          <p>Check: flour is 74.0% of ingredient cost, so a 10% flour price rise adds about $0.12 to the batch. Water is nearly free — if you leave it out entirely the cost per loaf barely changes.</p>
+        </div>
+        <div class="card">
+          <h3>Try the numbers above</h3>
+          <p>Use the quick-example buttons to load the banana muffins, sourdough loaves and chocolate chip cookies, then change any quantity, unit, cost, packaging or margin to see the cost per item, suggested price, profit and batch summary update live. Copy the result for a pricing sheet or print the page for your recipe binder.</p>
+        </div>
+        <div class="card">
+          <h3>Reading the result honestly</h3>
+          <p>A suggested price is only a starting point. Most bakeries also cover labor, energy, rent, card fees, unsold stock and taxes — none of which are in this calculation. If your margin feels thin after those costs, raise the target margin or reduce packaging cost per item and compare the rounded shelf price against what your market will pay.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep the business side as tidy as the recipe</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>An Excel workbook for small businesses: one transactions ledger turns into a 12-month profit &amp; loss, cash flow, sales tax log, balance sheet snapshot and dashboard — so the cost per batch you work out here turns into a clean record of what your bakery actually earns.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · one .xlsx workbook</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/index.html">All free tools</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var MAX_ROWS = 12;
+  var UNITS = {
+    g: { factor: 0.001, basis: "kg" },
+    kg: { factor: 1, basis: "kg" },
+    oz: { factor: 0.028349523125, basis: "kg" },
+    lb: { factor: 0.45359237, basis: "kg" },
+    ml: { factor: 0.001, basis: "L" },
+    L: { factor: 1, basis: "L" },
+    each: { factor: 1, basis: "each" }
+  };
+
+  function raw(value) {
+    return value === null || value === undefined ? "" : String(value).trim();
+  }
+
+  var yieldRaw = raw(src.yieldCount);
+  var yieldCount = null;
+  if (yieldRaw === "") {
+    errors.push("Batch yield is required.");
+  } else {
+    var yv = Number(yieldRaw);
+    if (!isFinite(yv)) {
+      errors.push("Batch yield must be a number.");
+    } else if (Math.floor(yv) !== yv) {
+      errors.push("Batch yield must be a whole number.");
+    } else if (yv < 1 || yv > 10000) {
+      errors.push("Batch yield must be between 1 and 10,000.");
+    } else {
+      yieldCount = yv;
+    }
+  }
+
+  var packRaw = raw(src.packagingPerItem);
+  var packagingPerItem = null;
+  if (packRaw === "") {
+    errors.push("Packaging cost per item is required.");
+  } else {
+    var pv = Number(packRaw);
+    if (!isFinite(pv)) {
+      errors.push("Packaging cost must be a number.");
+    } else if (pv < 0) {
+      errors.push("Packaging cost cannot be negative.");
+    } else if (pv > 1000000) {
+      errors.push("Packaging cost must be $1,000,000 or less.");
+    } else {
+      packagingPerItem = pv;
+    }
+  }
+
+  var marginRaw = raw(src.targetMarginPct);
+  var targetMarginPct = null;
+  if (marginRaw === "") {
+    errors.push("Target margin is required.");
+  } else {
+    var mv = Number(marginRaw);
+    if (!isFinite(mv)) {
+      errors.push("Target margin must be a number.");
+    } else if (mv < 0) {
+      errors.push("Target margin cannot be negative.");
+    } else if (mv >= 100) {
+      errors.push("Target margin must be less than 100%.");
+    } else {
+      targetMarginPct = mv;
+    }
+  }
+
+  var list = Array.isArray(src.ingredients) ? src.ingredients : [];
+  if (src.ingredients !== undefined && src.ingredients !== null && !Array.isArray(src.ingredients)) {
+    errors.push("Ingredients must be a list.");
+  }
+  if (list.length > MAX_ROWS) {
+    errors.push("Use 12 ingredients or fewer.");
+  }
+  var active = [];
+  var limit = Math.min(list.length, MAX_ROWS);
+  for (var i = 0; i < limit; i++) {
+    var row = list[i] || {};
+    var nameRaw = raw(row.name);
+    var qtyRaw = raw(row.qty);
+    var costRaw = raw(row.cost);
+    var unitRaw = raw(row.unit);
+    var label = "Ingredient " + (i + 1) + (nameRaw ? " (" + nameRaw + ")" : "");
+    if (qtyRaw === "" && costRaw === "") {
+      continue;
+    }
+    if (qtyRaw === "" || costRaw === "") {
+      errors.push(label + ": enter both a quantity and a cost.");
+      continue;
+    }
+    var qty = Number(qtyRaw);
+    var cost = Number(costRaw);
+    var qtyOk = true;
+    var costOk = true;
+    if (!isFinite(qty)) {
+      errors.push(label + ": quantity must be a number.");
+      qtyOk = false;
+    } else if (qty <= 0) {
+      errors.push(label + ": quantity must be greater than 0.");
+      qtyOk = false;
+    } else if (qty > 1000000) {
+      errors.push(label + ": quantity must be 1,000,000 or less.");
+      qtyOk = false;
+    }
+    if (!isFinite(cost)) {
+      errors.push(label + ": cost must be a number.");
+      costOk = false;
+    } else if (cost < 0) {
+      errors.push(label + ": cost cannot be negative.");
+      costOk = false;
+    } else if (cost > 1000000) {
+      errors.push(label + ": cost must be $1,000,000 or less.");
+      costOk = false;
+    }
+    var unitKey = unitRaw === "" ? "g" : unitRaw;
+    if (unitKey.toLowerCase() === "l") {
+      unitKey = "L";
+    }
+    var unitInfo = UNITS[unitKey];
+    if (!unitInfo) {
+      errors.push(label + ": choose a unit from g, kg, ml, L, oz, lb or each.");
+      continue;
+    }
+    if (!qtyOk || !costOk) {
+      continue;
+    }
+    active.push({
+      name: nameRaw || ("Ingredient " + (i + 1)),
+      qty: qty,
+      unit: unitKey,
+      cost: cost,
+      factor: unitInfo.factor,
+      basis: unitInfo.basis
+    });
+  }
+  if (list.length === 0) {
+    errors.push("Add at least one ingredient with a quantity and cost.");
+  } else if (active.length === 0 && errors.length === 0) {
+    errors.push("Add at least one ingredient with a quantity and cost.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var rows = [];
+  var batchIngredientCost = 0;
+  for (var j = 0; j < active.length; j++) {
+    var item = active[j];
+    var lineCost = item.qty * item.factor * item.cost;
+    batchIngredientCost += lineCost;
+    rows.push({
+      name: item.name,
+      qty: item.qty,
+      unit: item.unit,
+      basis: item.basis,
+      cost: item.cost,
+      lineCost: lineCost,
+      sharePct: 0
+    });
+  }
+  var topIngredient = null;
+  for (var k = 0; k < rows.length; k++) {
+    rows[k].sharePct = batchIngredientCost > 0 ? (rows[k].lineCost / batchIngredientCost) * 100 : 0;
+    if (batchIngredientCost > 0 && (topIngredient === null || rows[k].lineCost > topIngredient.cost)) {
+      topIngredient = { name: rows[k].name, cost: rows[k].lineCost, sharePct: rows[k].sharePct };
+    }
+  }
+
+  var packagingTotal = packagingPerItem * yieldCount;
+  var batchCost = batchIngredientCost + packagingTotal;
+  var costPerItem = batchCost / yieldCount;
+  var ingredientCostPerItem = batchIngredientCost / yieldCount;
+  var marginFactor = 1 - targetMarginPct / 100;
+  var suggestedPrice = costPerItem / marginFactor;
+  var roundedSuggestedPrice = Math.ceil(suggestedPrice * 4 - 1e-9) / 4;
+  var profitPerItem = suggestedPrice - costPerItem;
+  var profitPerBatch = profitPerItem * yieldCount;
+  var ingredientSharePct = batchCost > 0 ? (batchIngredientCost / batchCost) * 100 : null;
+  var packagingSharePct = batchCost > 0 ? (packagingTotal / batchCost) * 100 : null;
+
+  if (batchCost === 0) {
+    warnings.push("Total batch cost is $0.00 — check that ingredient costs and packaging cost are filled in.");
+  }
+  if (targetMarginPct === 0) {
+    warnings.push("Target margin is 0%, so the suggested price equals cost — no profit is included.");
+  }
+  if (targetMarginPct > 90) {
+    warnings.push("A target margin above 90% makes the suggested price many times the cost — check that you entered a margin, not a markup.");
+  }
+  if (batchCost > 0 && packagingTotal > batchIngredientCost) {
+    warnings.push("Packaging is a larger share of batch cost than the ingredients.");
+  }
+  if (topIngredient && topIngredient.sharePct >= 60) {
+    warnings.push(topIngredient.name + " is " + topIngredient.sharePct.toFixed(1) + "% of ingredient cost — small price changes there move your cost the most.");
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      yieldCount: yieldCount,
+      ingredientCount: rows.length,
+      batchIngredientCost: batchIngredientCost,
+      packagingPerItem: packagingPerItem,
+      packagingTotal: packagingTotal,
+      batchCost: batchCost,
+      ingredientCostPerItem: ingredientCostPerItem,
+      costPerItem: costPerItem,
+      targetMarginPct: targetMarginPct,
+      suggestedPrice: suggestedPrice,
+      roundedSuggestedPrice: roundedSuggestedPrice,
+      profitPerItem: profitPerItem,
+      profitPerBatch: profitPerBatch,
+      ingredientSharePct: ingredientSharePct,
+      packagingSharePct: packagingSharePct,
+      topIngredient: topIngredient,
+      rows: rows
+    }
+  };
+}
+window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var ROW_COUNT = 6;
+  var PRESETS = {
+    muffins: {
+      label: "Banana muffins",
+      yieldCount: "24",
+      packaging: "0.45",
+      margin: "60",
+      ingredients: [
+        { name: "Bread flour", qty: "300", unit: "g", cost: "1.20" },
+        { name: "Cane sugar", qty: "200", unit: "g", cost: "1.60" },
+        { name: "Butter", qty: "150", unit: "g", cost: "9.50" },
+        { name: "Eggs", qty: "4", unit: "each", cost: "0.35" },
+        { name: "Bananas", qty: "3", unit: "each", cost: "0.40" },
+        { name: "Baking soda", qty: "10", unit: "g", cost: "2.50" }
+      ]
+    },
+    sourdough: {
+      label: "Sourdough loaves",
+      yieldCount: "2",
+      packaging: "0.50",
+      margin: "65",
+      ingredients: [
+        { name: "Bread flour", qty: "1000", unit: "g", cost: "1.20" },
+        { name: "Water", qty: "700", unit: "ml", cost: "0.002" },
+        { name: "Salt", qty: "20", unit: "g", cost: "1.00" },
+        { name: "Starter", qty: "200", unit: "g", cost: "2.00" },
+        { name: "", qty: "", unit: "g", cost: "" },
+        { name: "", qty: "", unit: "g", cost: "" }
+      ]
+    },
+    cookies: {
+      label: "Chocolate chip cookies",
+      yieldCount: "36",
+      packaging: "0.15",
+      margin: "60",
+      ingredients: [
+        { name: "Butter", qty: "250", unit: "g", cost: "9.50" },
+        { name: "Cane sugar", qty: "200", unit: "g", cost: "1.60" },
+        { name: "Brown sugar", qty: "200", unit: "g", cost: "2.20" },
+        { name: "Bread flour", qty: "400", unit: "g", cost: "1.20" },
+        { name: "Chocolate chips", qty: "300", unit: "g", cost: "8.00" },
+        { name: "Eggs", qty: "2", unit: "each", cost: "0.35" }
+      ]
+    }
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function money(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var rounded = Math.round(Math.abs(v) * 100 + 1e-7) / 100;
+    var parts = rounded.toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function pct1(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(1) + "%";
+  }
+  function pct2(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function qtyText(x) {
+    var v = Math.round(x * 1000) / 1000;
+    return String(v);
+  }
+  function basisText(basis) {
+    return basis === "each" ? "each" : "per " + basis;
+  }
+
+  function collectInputs() {
+    var ingredients = [];
+    for (var i = 1; i <= ROW_COUNT; i++) {
+      ingredients.push({
+        name: $("ing-" + i + "-name").value,
+        qty: $("ing-" + i + "-qty").value,
+        unit: $("ing-" + i + "-unit").value,
+        cost: $("ing-" + i + "-cost").value
+      });
+    }
+    return {
+      yieldCount: $("yield-count").value,
+      ingredients: ingredients,
+      packagingPerItem: $("packaging-per-item").value,
+      targetMarginPct: $("target-margin").value
+    };
+  }
+
+  var CLEAR_IDS = [
+    "out-cost-per-item", "out-cost-sub", "out-suggested-price", "out-suggested-sub",
+    "out-rounded-price", "out-rounded-sub", "out-profit-per-item", "out-profit-per-item-sub",
+    "out-batch-cost", "out-batch-cost-sub", "out-ingredient-batch", "out-ingredient-batch-sub",
+    "out-packaging-batch", "out-packaging-batch-sub", "out-profit-batch", "out-profit-batch-sub",
+    "ing-total-qty", "ing-total-cost", "ing-total-share",
+    "sum-ingredient-cost", "sum-packaging-item", "sum-yield", "sum-packaging-batch",
+    "sum-batch-cost", "sum-ingredient-item", "sum-cost-item", "sum-margin",
+    "sum-suggested", "sum-rounded", "sum-profit-item", "sum-profit-batch",
+    "sum-ingredient-share", "sum-packaging-share"
+  ];
+
+  function clearResults(message) {
+    for (var i = 0; i < CLEAR_IDS.length; i++) {
+      $(CLEAR_IDS[i]).textContent = "—";
+    }
+    var rowsEl = $("ingredient-rows");
+    rowsEl.textContent = "";
+    var tr = document.createElement("tr");
+    var td = document.createElement("td");
+    td.colSpan = 5;
+    td.textContent = "Fix the inputs to see the ingredient breakdown.";
+    tr.appendChild(td);
+    rowsEl.appendChild(tr);
+    $("guidance-note").textContent = message || "Fix the highlighted inputs to see your cost breakdown.";
+  }
+
+  function renderIngredientRows(rows) {
+    var tbody = $("ingredient-rows");
+    tbody.textContent = "";
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      var tr = document.createElement("tr");
+      var cells = [
+        r.name,
+        qtyText(r.qty) + " " + r.unit,
+        money(r.cost) + " " + basisText(r.basis),
+        money(r.lineCost),
+        pct1(r.sharePct)
+      ];
+      for (var c = 0; c < cells.length; c++) {
+        var td = document.createElement("td");
+        if (c > 0) td.className = "num";
+        td.textContent = cells[c];
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+  }
+
+  function render(result) {
+    var errEl = $("result-message");
+    var warnEl = $("warning-message");
+    if (!result.ok) {
+      errEl.textContent = result.errors.join(" ");
+      errEl.hidden = false;
+      warnEl.textContent = "";
+      warnEl.hidden = true;
+      clearResults("Fix the highlighted inputs to see your cost breakdown.");
+      return;
+    }
+    errEl.textContent = "";
+    errEl.hidden = true;
+    if (result.warnings.length > 0) {
+      warnEl.textContent = result.warnings.join(" ");
+      warnEl.hidden = false;
+    } else {
+      warnEl.textContent = "";
+      warnEl.hidden = true;
+    }
+
+    var v = result.values;
+    $("out-cost-per-item").textContent = money(v.costPerItem);
+    $("out-cost-sub").textContent = "Ingredients " + money(v.ingredientCostPerItem) + " + packaging " + money(v.packagingPerItem);
+    $("out-suggested-price").textContent = money(v.suggestedPrice);
+    $("out-suggested-sub").textContent = "Cost per item ÷ (1 − " + pct1(v.targetMarginPct) + ")";
+    $("out-rounded-price").textContent = money(v.roundedSuggestedPrice);
+    $("out-rounded-sub").textContent = "Rounded up to the nearest $0.25";
+    $("out-profit-per-item").textContent = money(v.profitPerItem);
+    $("out-profit-per-item-sub").textContent = v.profitPerItem === 0 ? "At the suggested price (no profit at 0% margin)" : "At the suggested price";
+    $("out-batch-cost").textContent = money(v.batchCost);
+    $("out-batch-cost-sub").textContent = "Ingredients + packaging for the whole batch";
+    $("out-ingredient-batch").textContent = money(v.batchIngredientCost);
+    $("out-ingredient-batch-sub").textContent = v.ingredientCount + " ingredient" + (v.ingredientCount === 1 ? "" : "s") + " added up";
+    $("out-packaging-batch").textContent = money(v.packagingTotal);
+    $("out-packaging-batch-sub").textContent = money(v.packagingPerItem) + " × " + v.yieldCount + " items";
+    $("out-profit-batch").textContent = money(v.profitPerBatch);
+    $("out-profit-batch-sub").textContent = "Profit per item × " + v.yieldCount + " items";
+
+    var guidance = "Each item costs " + money(v.costPerItem) + " to make: " + money(v.ingredientCostPerItem) +
+      " of ingredients and " + money(v.packagingPerItem) + " of packaging. ";
+    if (v.targetMarginPct === 0) {
+      guidance += "At a 0% target margin the suggested price equals cost (" + money(v.suggestedPrice) + "), so no profit is included. ";
+    } else {
+      guidance += "At a " + pct1(v.targetMarginPct) + " target margin the suggested price is " + money(v.suggestedPrice) +
+        " per item — " + money(v.profitPerItem) + " profit per item, or " + money(v.profitPerBatch) + " across a batch of " + v.yieldCount + ". ";
+    }
+    guidance += "Rounding up to the nearest $0.25 gives a shelf price of " + money(v.roundedSuggestedPrice) + ".";
+    $("guidance-note").textContent = guidance;
+
+    renderIngredientRows(v.rows);
+    $("ing-total-qty").textContent = v.ingredientCount + " line" + (v.ingredientCount === 1 ? "" : "s");
+    $("ing-total-cost").textContent = money(v.batchIngredientCost);
+    $("ing-total-share").textContent = "100.0%";
+
+    $("sum-ingredient-cost").textContent = money(v.batchIngredientCost);
+    $("sum-packaging-item").textContent = money(v.packagingPerItem);
+    $("sum-yield").textContent = String(v.yieldCount);
+    $("sum-packaging-batch").textContent = money(v.packagingTotal);
+    $("sum-batch-cost").textContent = money(v.batchCost);
+    $("sum-ingredient-item").textContent = money(v.ingredientCostPerItem);
+    $("sum-cost-item").textContent = money(v.costPerItem);
+    $("sum-margin").textContent = pct1(v.targetMarginPct);
+    $("sum-suggested").textContent = money(v.suggestedPrice);
+    $("sum-rounded").textContent = money(v.roundedSuggestedPrice);
+    $("sum-profit-item").textContent = money(v.profitPerItem);
+    $("sum-profit-batch").textContent = money(v.profitPerBatch);
+    $("sum-ingredient-share").textContent = v.ingredientSharePct === null ? "Not defined" : pct1(v.ingredientSharePct);
+    $("sum-packaging-share").textContent = v.packagingSharePct === null ? "Not defined" : pct1(v.packagingSharePct);
+  }
+
+  var lastResult = null;
+
+  function recalc() {
+    var result = window.calcTool(collectInputs());
+    lastResult = result;
+    render(result);
+  }
+
+  function setPreset(key) {
+    var preset = PRESETS[key];
+    if (!preset) return;
+    $("yield-count").value = preset.yieldCount;
+    $("packaging-per-item").value = preset.packaging;
+    $("target-margin").value = preset.margin;
+    for (var i = 1; i <= ROW_COUNT; i++) {
+      var item = preset.ingredients[i - 1] || { name: "", qty: "", unit: "g", cost: "" };
+      $("ing-" + i + "-name").value = item.name;
+      $("ing-" + i + "-qty").value = item.qty;
+      $("ing-" + i + "-unit").value = item.unit;
+      $("ing-" + i + "-cost").value = item.cost;
+    }
+    var buttons = document.querySelectorAll(".preset-btn");
+    for (var b = 0; b < buttons.length; b++) {
+      buttons[b].setAttribute("aria-pressed", buttons[b].getAttribute("data-preset") === key ? "true" : "false");
+    }
+    $("results-sub").textContent = preset.label + " · " + preset.yieldCount + " items per batch · " + preset.margin + "% target margin.";
+    recalc();
+  }
+
+  function clearPresetPressed() {
+    var buttons = document.querySelectorAll(".preset-btn");
+    for (var b = 0; b < buttons.length; b++) {
+      buttons[b].setAttribute("aria-pressed", "false");
+    }
+  }
+
+  function copyResult() {
+    var status = $("copy-status");
+    if (!lastResult || !lastResult.ok) {
+      status.textContent = "Fix the inputs before copying.";
+      return;
+    }
+    var v = lastResult.values;
+    var lines = [
+      "Bakery Recipe Cost Calculator",
+      "Batch yield: " + v.yieldCount + " items",
+      "Total ingredient cost (batch): " + money(v.batchIngredientCost),
+      "Packaging cost (batch): " + money(v.packagingTotal),
+      "Total batch cost: " + money(v.batchCost),
+      "Cost per item: " + money(v.costPerItem),
+      "Target margin: " + pct1(v.targetMarginPct),
+      "Suggested price: " + money(v.suggestedPrice),
+      "Rounded shelf price: " + money(v.roundedSuggestedPrice),
+      "Profit per item: " + money(v.profitPerItem),
+      "Profit per batch: " + money(v.profitPerBatch)
+    ];
+    var text = lines.join("\n");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        status.textContent = "Result copied to the clipboard.";
+      }).catch(function () {
+        status.textContent = "Copy is not available here — use Print result instead.";
+      });
+    } else {
+      status.textContent = "Copy is not available here — use Print result instead.";
+    }
+  }
+
+  function bind() {
+    var inputs = document.querySelectorAll("#yield-count, #packaging-per-item, #target-margin, .ing-row input, .ing-row select");
+    for (var i = 0; i < inputs.length; i++) {
+      inputs[i].addEventListener("input", function () { clearPresetPressed(); recalc(); });
+      inputs[i].addEventListener("change", function () { clearPresetPressed(); recalc(); });
+    }
+    var buttons = document.querySelectorAll(".preset-btn");
+    for (var b = 0; b < buttons.length; b++) {
+      buttons[b].addEventListener("click", function () { setPreset(this.getAttribute("data-preset")); });
+    }
+    $("calc-btn").addEventListener("click", recalc);
+    $("reset-btn").addEventListener("click", function () { setPreset("muffins"); });
+    $("copy-btn").addEventListener("click", copyResult);
+    $("print-btn").addEventListener("click", function () { window.print(); });
+  }
+
+  bind();
+  recalc();
+})();
+</script>
+</body>
+</html>

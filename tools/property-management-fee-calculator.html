@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property Management Fee Calculator — Fees, Leasing &amp; Reserves | Fieldnote</title>
+<meta name="description" content="Free property management fee calculator: enter monthly rent, management percent, vacancy, leasing and renewal fees and monthly reserves to see first-year and renewal-year costs, cost as a share of collected rent and cash left after fees. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/property-management-fee-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Property Management Fee Calculator — Fees, Leasing &amp; Reserves | Fieldnote">
+<meta property="og:description" content="Free property management fee calculator: enter monthly rent, management percent, vacancy, leasing and renewal fees and monthly reserves to see first-year and renewal-year costs, cost as a share of collected rent and cash left after fees. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/property-management-fee-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Property Management Fee Calculator — Fees, Leasing &amp; Reserves | Fieldnote">
+<meta name="twitter:description" content="Free property management fee calculator: enter monthly rent, management percent, vacancy, leasing and renewal fees and monthly reserves to see first-year and renewal-year costs, cost as a share of collected rent and cash left after fees. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;--good-bg:#E6F6EE;--good:#0B6B43;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.section-label{font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin:6px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+.section-label:first-of-type{border-top:none;padding-top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary.is-loss{background:#7F1D1D;border-color:#7F1D1D}
+.stat.primary.is-loss .k{color:#FECACA}
+.stat.primary.is-loss .s{color:#FEE2E2}
+.stat.is-loss{background:#FEF2F2;border-color:#FECACA}
+.stat.is-loss .v{color:#991B1B}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data td.is-negative{color:#991B1B}
+.sens-caption{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.45}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Property Management Fee Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Rental property calculator · No sign-up</div>
+      <h1>Property Management Fee Calculator</h1>
+      <p class="lede">Estimate what a property manager costs you: enter monthly rent, the management percent, vacancy, the leasing fee for a new tenant, the renewal fee and a monthly reserve. See the first-year total, the renewal-year total and what share of collected rent the fees take.</p>
+      <p class="hero-note">Management fees are calculated on collected rent (after vacancy). Leasing and renewal fees are one-time charges based on one month's rent. Everything runs in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your property numbers</h2>
+          <p class="panel-sub">Enter the rent, units and fee terms below. Results update as you type.</p>
+
+          <div class="section-label">Rent &amp; occupancy</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="monthly-rent">Monthly rent per unit ($)</label>
+              <input id="monthly-rent" type="number" inputmode="decimal" step="50" min="1" value="2400" placeholder="2400">
+              <span class="hint">Scheduled rent for one unit for one month, before vacancy.</span>
+            </div>
+            <div class="field">
+              <label for="units">Number of units</label>
+              <input id="units" type="number" inputmode="numeric" step="1" min="1" max="500" value="1" placeholder="1">
+              <span class="hint">Whole units under management (1–500).</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="vacancy-pct">Vacancy rate (% of year)</label>
+            <input id="vacancy-pct" type="number" inputmode="decimal" step="0.5" min="0" max="100" value="5" placeholder="5">
+            <span class="hint">Share of the year units sit empty or rent-free. Enter 5 for 5%. Management fees are charged on collected rent, so vacancy lowers both rent and the management fee.</span>
+          </div>
+
+          <div class="section-label">Management &amp; leasing fees</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="management-pct">Management fee (% of collected rent)</label>
+              <input id="management-pct" type="number" inputmode="decimal" step="0.5" min="0" max="100" value="10" placeholder="10">
+              <span class="hint">The manager's recurring percentage, typically 8–12%. Enter 10 for 10%.</span>
+            </div>
+            <div class="field">
+              <label for="leasing-fee-pct">Leasing fee (% of one month's rent)</label>
+              <input id="leasing-fee-pct" type="number" inputmode="decimal" step="5" min="0" max="200" value="50" placeholder="50">
+              <span class="hint">One-time fee when a new tenant signs, per unit. 50–100% of one month's rent is common.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="renewal-fee-pct">Renewal fee (% of one month's rent)</label>
+              <input id="renewal-fee-pct" type="number" inputmode="decimal" step="5" min="0" max="200" value="25" placeholder="25">
+              <span class="hint">One-time fee when an existing tenant renews, per unit. Enter 0 if renewals are free.</span>
+            </div>
+            <div class="field">
+              <label for="lease-term">Lease term (months)</label>
+              <input id="lease-term" type="number" inputmode="numeric" step="1" min="1" max="60" value="12" placeholder="12">
+              <span class="hint">Typical lease length (1–60 months). Shown for context; the fee totals assume one new lease or one renewal per unit.</span>
+            </div>
+          </div>
+
+          <div class="section-label">Reserves</div>
+          <div class="field">
+            <label for="monthly-reserve">Monthly reserve per unit ($)</label>
+            <input id="monthly-reserve" type="number" inputmode="decimal" step="10" min="0" value="50" placeholder="50">
+            <span class="hint">Cash set aside each month for repairs, turnover and capital work. A reserve is a set-aside, not a management fee — it is included in the total cost view because it still leaves your account.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="single">Single condo: $2,400 rent, 10% management, 50% leasing, 25% renewal, $50 reserve</button>
+              <button type="button" class="preset-btn" data-preset="building">4-unit building: $1,800 rent each, 8% management, 7% vacancy, 100% leasing, $75 reserve</button>
+              <button type="button" class="preset-btn" data-preset="highfee">High-fee lease: $3,000 rent, 12% management, 100% leasing, 50% renewal, $100 reserve</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The fee breakdown</h2>
+          <p class="panel-sub" id="results-sub">Monthly rent $2,400.00 · 1 unit · 10.00% management · 5.00% vacancy.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary" id="first-card">
+              <div class="k">First-year total cost (new tenant)</div>
+              <div class="v" id="out-first-year-total">—</div>
+              <div class="s" id="out-first-year-total-sub">Management fees + leasing fee + reserves</div>
+            </div>
+            <div class="stat" id="renew-card">
+              <div class="k">Renewal-year total cost (same tenant)</div>
+              <div class="v" id="out-renewal-year-total">—</div>
+              <div class="s" id="out-renewal-year-total-sub">Management fees + renewal fee + reserves</div>
+            </div>
+            <div class="stat">
+              <div class="k">Monthly management fee</div>
+              <div class="v" id="out-monthly-management">—</div>
+              <div class="s" id="out-monthly-management-sub">Collected rent × management %</div>
+            </div>
+            <div class="stat">
+              <div class="k">Leasing fee (new tenant)</div>
+              <div class="v" id="out-leasing-fee">—</div>
+              <div class="s" id="out-leasing-fee-sub">One-time per unit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Renewal fee</div>
+              <div class="v" id="out-renewal-fee">—</div>
+              <div class="s" id="out-renewal-fee-sub">One-time per unit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Annual reserves</div>
+              <div class="v" id="out-annual-reserve">—</div>
+              <div class="s" id="out-annual-reserve-sub">Monthly reserve × units × 12</div>
+            </div>
+            <div class="stat">
+              <div class="k">First-year cost share of collected rent</div>
+              <div class="v" id="out-first-year-pct">—</div>
+              <div class="s" id="out-first-year-pct-sub">First-year total ÷ collected rent</div>
+            </div>
+            <div class="stat">
+              <div class="k">Renewal-year cost share of collected rent</div>
+              <div class="v" id="out-renewal-year-pct">—</div>
+              <div class="s" id="out-renewal-year-pct-sub">Renewal-year total ÷ collected rent</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Property management fee breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Gross scheduled annual rent (rent × units × 12)</td><td class="num" id="bd-gross-rent">—</td></tr>
+                <tr><td>Vacancy loss</td><td class="num" id="bd-vacancy-loss">—</td></tr>
+                <tr class="total"><td>Collected annual rent</td><td class="num" id="bd-collected-rent">—</td></tr>
+                <tr><td>Monthly collected rent</td><td class="num" id="bd-monthly-collected">—</td></tr>
+                <tr><td>Monthly management fee</td><td class="num" id="bd-monthly-mgmt">—</td></tr>
+                <tr><td>Annual management fees</td><td class="num" id="bd-annual-mgmt">—</td></tr>
+                <tr><td>Leasing fee per unit (one-time)</td><td class="num" id="bd-leasing-unit">—</td></tr>
+                <tr><td>Total leasing fees, all units (one new tenant each)</td><td class="num" id="bd-leasing-total">—</td></tr>
+                <tr><td>Renewal fee per unit (one-time)</td><td class="num" id="bd-renewal-unit">—</td></tr>
+                <tr><td>Total renewal fees, all units (one renewal each)</td><td class="num" id="bd-renewal-total">—</td></tr>
+                <tr><td>Annual reserves (all units)</td><td class="num" id="bd-annual-reserve">—</td></tr>
+                <tr class="total"><td>First-year total cost (management + leasing + reserves)</td><td class="num" id="bd-first-total">—</td></tr>
+                <tr class="total"><td>Renewal-year total cost (management + renewal + reserves)</td><td class="num" id="bd-renewal-total-cost">—</td></tr>
+                <tr><td>First-year monthly equivalent</td><td class="num" id="bd-first-monthly">—</td></tr>
+                <tr><td>Renewal-year monthly equivalent</td><td class="num" id="bd-renewal-monthly">—</td></tr>
+                <tr><td>First-year cost as % of collected rent</td><td class="num" id="bd-first-pct">—</td></tr>
+                <tr><td>Renewal-year cost as % of collected rent</td><td class="num" id="bd-renewal-pct">—</td></tr>
+                <tr><td>Collected rent left after first-year fees and reserves</td><td class="num" id="bd-first-cash">—</td></tr>
+                <tr><td>Collected rent left after renewal-year fees and reserves</td><td class="num" id="bd-renewal-cash">—</td></tr>
+                <tr><td>Saving when a tenant renews instead of turning over (all units)</td><td class="num" id="bd-renewal-saving">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:20px">New-tenant year vs renewal year</h3>
+          <div class="table-scroll">
+            <table class="data" id="compare-table">
+              <caption class="visually-hidden">Comparison of new-tenant year and renewal year costs</caption>
+              <thead>
+                <tr><th scope="col">Cost line</th><th scope="col" class="num">New-tenant year</th><th scope="col" class="num">Renewal year</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Management fees</td><td class="num" id="cmp-mgmt-new">—</td><td class="num" id="cmp-mgmt-renew">—</td></tr>
+                <tr><td>Leasing or renewal fee</td><td class="num" id="cmp-event-new">—</td><td class="num" id="cmp-event-renew">—</td></tr>
+                <tr><td>Reserves</td><td class="num" id="cmp-reserve-new">—</td><td class="num" id="cmp-reserve-renew">—</td></tr>
+                <tr class="total"><td>Total cost</td><td class="num" id="cmp-total-new">—</td><td class="num" id="cmp-total-renew">—</td></tr>
+                <tr><td>Share of collected rent</td><td class="num" id="cmp-pct-new">—</td><td class="num" id="cmp-pct-renew">—</td></tr>
+                <tr><td>Collected rent left after costs</td><td class="num" id="cmp-cash-new">—</td><td class="num" id="cmp-cash-renew">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sens-caption">The new-tenant year assumes one new lease per unit; the renewal year assumes the same tenants renew once and no new leasing fee is charged. Reserves are a set-aside for future repairs and turnover, not a fee paid to the manager.</p>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates based on the numbers you enter. They exclude property tax, insurance, utilities, HOA dues, mortgage payments, income tax and capital improvements. Management fee quotes vary by market and contract — this tool is general information, not financial, legal or tax advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the property management fee calculator works</h2><span>Three formulas and a reserve rule</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Management fees follow collected rent</h3>
+          <p><code>Gross scheduled rent = monthly rent × units × 12</code>. <code>Vacancy loss = gross scheduled rent × vacancy %</code>, and <code>collected rent = gross scheduled rent − vacancy loss</code>. Most management agreements charge a percentage of rent actually collected, so <code>monthly management fee = (collected rent ÷ 12) × management %</code> and <code>annual management fees = collected rent × management %</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Leasing and renewal fees are one-time charges</h3>
+          <p><code>Leasing fee per unit = monthly rent × leasing %</code>, charged once when a new tenant signs. <code>Renewal fee per unit = monthly rent × renewal %</code>, charged once when the existing tenant renews. The first-year total assumes one new tenant per unit; the renewal-year total assumes the same tenant renews once and no leasing fee applies. Multiply by the number of units to get the all-unit total.</p>
+        </div>
+        <div class="card">
+          <h3>Reserves are a monthly set-aside</h3>
+          <p><code>Annual reserves = monthly reserve × units × 12</code>. A reserve is cash you keep for repairs, turnover, appliances and capital work rather than a fee the manager invoices. It is included in the total cost view because it still leaves your operating account, and it is shown as its own line so you can compare it separately from management and leasing fees.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Rent is the same for every unit and every month; use the average rent if units differ, or run the calculator per unit.</li>
+            <li>Vacancy is spread evenly across the year and reduces collected rent before the management percentage is applied.</li>
+            <li>One new lease or one renewal per unit per year; a lease term shorter than 12 months means more frequent leasing fees in practice.</li>
+            <li>Leasing and renewal fees are percentages of one month's rent — if your contract uses a flat dollar fee, enter the equivalent percentage (flat fee ÷ monthly rent × 100).</li>
+            <li>Reserves are a planning set-aside, not a tax deduction or an accounting expense; confirm treatment with a qualified professional.</li>
+            <li>Cost share of collected rent is shown as not defined when collected rent is $0.00 (for example at 100% vacancy).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three cases you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: single condo with a new tenant</h3>
+          <p>Monthly rent $2,400, 1 unit, 10% management, 5% vacancy, 50% leasing fee, 25% renewal fee, 12-month lease, $50 monthly reserve.</p>
+          <ul>
+            <li>Gross scheduled rent: $2,400 × 1 × 12 = <strong>$28,800.00</strong>; vacancy loss: $28,800 × 5% = <strong>$1,440.00</strong>; collected rent = <strong>$27,360.00</strong></li>
+            <li>Monthly management fee: $27,360 ÷ 12 × 10% = <strong>$228.00</strong>; annual management fees = <strong>$2,736.00</strong></li>
+            <li>Leasing fee: $2,400 × 50% = <strong>$1,200.00</strong>; renewal fee: $2,400 × 25% = <strong>$600.00</strong>; annual reserves: $50 × 1 × 12 = <strong>$600.00</strong></li>
+            <li>First-year total: $2,736 + $1,200 + $600 = <strong>$4,536.00</strong> (16.58% of collected rent); renewal-year total: $2,736 + $600 + $600 = <strong>$3,936.00</strong> (14.39%)</li>
+            <li>Collected rent left after first-year costs: $27,360 − $4,536 = <strong>$22,824.00</strong>; renewing instead of turning over saves <strong>$600.00</strong></li>
+          </ul>
+          <p>Check: the leasing fee adds $600 more than a renewal, so the first-year cost share is about 2.2 percentage points higher.</p>
+        </div>
+        <div class="card">
+          <h3>Example 2: 4-unit building</h3>
+          <p>Monthly rent $1,800 per unit, 4 units, 8% management, 7% vacancy, 100% leasing fee, 0% renewal fee, 12-month lease, $75 monthly reserve per unit.</p>
+          <ul>
+            <li>Gross scheduled rent: $1,800 × 4 × 12 = <strong>$86,400.00</strong>; vacancy loss: $86,400 × 7% = <strong>$6,048.00</strong>; collected rent = <strong>$80,352.00</strong></li>
+            <li>Monthly management fee: $80,352 ÷ 12 × 8% = <strong>$535.68</strong>; annual management fees = <strong>$6,428.16</strong></li>
+            <li>Leasing fees: $1,800 × 100% × 4 = <strong>$7,200.00</strong>; renewal fees: <strong>$0.00</strong>; annual reserves: $75 × 4 × 12 = <strong>$3,600.00</strong></li>
+            <li>First-year total: $6,428.16 + $7,200 + $3,600 = <strong>$17,228.16</strong> (21.44% of collected rent); renewal-year total: $6,428.16 + $0 + $3,600 = <strong>$10,028.16</strong> (12.48%)</li>
+            <li>Renewal saves <strong>$7,200.00</strong> compared with placing four new tenants.</li>
+          </ul>
+          <p>Check: with free renewals, the renewal-year cost is just management fees plus reserves — 12.48% of collected rent.</p>
+        </div>
+        <div class="card">
+          <h3>Example 3: zero vacancy, higher fee rates</h3>
+          <p>Monthly rent $3,000, 1 unit, 12% management, 0% vacancy, 100% leasing fee, 50% renewal fee, 24-month lease, $100 monthly reserve.</p>
+          <ul>
+            <li>Gross scheduled rent = collected rent = <strong>$36,000.00</strong>; vacancy loss = <strong>$0.00</strong></li>
+            <li>Monthly management fee: $3,000 × 12% = <strong>$360.00</strong>; annual management fees = <strong>$4,320.00</strong></li>
+            <li>Leasing fee: <strong>$3,000.00</strong>; renewal fee: <strong>$1,500.00</strong>; annual reserves: <strong>$1,200.00</strong></li>
+            <li>First-year total: $4,320 + $3,000 + $1,200 = <strong>$8,520.00</strong> (23.67% of collected rent); renewal-year total: $4,320 + $1,500 + $1,200 = <strong>$7,020.00</strong> (19.50%)</li>
+            <li>Collected rent left after first-year costs: <strong>$27,480.00</strong>; after renewal-year costs: <strong>$28,980.00</strong></li>
+          </ul>
+          <p>Check: even with a 24-month lease, the calculator counts one leasing fee for the first year — halve the annualized leasing cost if the tenant stays two years.</p>
+        </div>
+        <div class="card">
+          <h3>Try the numbers above</h3>
+          <p>Use the quick-example buttons to load the single condo, 4-unit building and high-fee lease, then change any value to see the first-year total, renewal-year total, cost share and the comparison table update live. Copy the result for a management-agreement review or print the page for a conversation with a prospective property manager.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Track the property after you hire a manager</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Rental Property Income &amp; Expense Tracker</h3>
+          <p>An Excel workbook for up to 6 rental properties: rent, expenses, mileage, per-property profit &amp; loss, a 5-year loan amortization schedule and a dashboard — so the management fees you estimate here turn into a clean record of what each property actually earned.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · one .xlsx workbook</small></div>
+            <a class="btn small" href="../products/rental-property-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var FIELDS = ["monthlyRent", "units", "managementPct", "vacancyPct", "leasingFeePct", "renewalFeePct", "leaseTermMonths", "monthlyReserve"];
+  var LABELS = {
+    monthlyRent: "Monthly rent",
+    units: "Number of units",
+    managementPct: "Management fee",
+    vacancyPct: "Vacancy rate",
+    leasingFeePct: "Leasing fee",
+    renewalFeePct: "Renewal fee",
+    leaseTermMonths: "Lease term",
+    monthlyReserve: "Monthly reserve"
+  };
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var abs = Math.abs(v);
+    var fixed = abs.toFixed(2);
+    var parts = fixed.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  var raw = {};
+  FIELDS.forEach(function (field) { raw[field] = rawOf(field); });
+
+  var PLURAL = { units: true };
+  var nums = {};
+  FIELDS.forEach(function (field) {
+    if (raw[field] === "") {
+      errors.push(LABELS[field] + (PLURAL[field] ? " are required." : " is required."));
+      nums[field] = null;
+      return;
+    }
+    var n = Number(raw[field]);
+    if (!isFinite(n)) {
+      errors.push(LABELS[field] + " must be a number.");
+      nums[field] = null;
+      return;
+    }
+    nums[field] = n;
+  });
+
+  var MAX_MONEY = 1000000000000;
+  if (typeof nums.monthlyRent === "number") {
+    if (nums.monthlyRent < 0) errors.push("Monthly rent cannot be negative.");
+    else if (nums.monthlyRent === 0) errors.push("Monthly rent must be greater than 0.");
+    else if (nums.monthlyRent > MAX_MONEY) errors.push("Monthly rent must be $1,000,000,000,000 or less.");
+  }
+  if (typeof nums.units === "number") {
+    if (Math.floor(nums.units) !== nums.units || nums.units < 1 || nums.units > 500) errors.push("Number of units must be a whole number between 1 and 500.");
+  }
+  if (typeof nums.managementPct === "number") {
+    if (nums.managementPct < 0) errors.push("Management fee cannot be negative.");
+    else if (nums.managementPct > 100) errors.push("Management fee cannot be greater than 100%.");
+  }
+  if (typeof nums.vacancyPct === "number") {
+    if (nums.vacancyPct < 0) errors.push("Vacancy rate cannot be negative.");
+    else if (nums.vacancyPct > 100) errors.push("Vacancy rate cannot be greater than 100%.");
+  }
+  if (typeof nums.leasingFeePct === "number") {
+    if (nums.leasingFeePct < 0) errors.push("Leasing fee cannot be negative.");
+    else if (nums.leasingFeePct > 200) errors.push("Leasing fee cannot be greater than 200%.");
+  }
+  if (typeof nums.renewalFeePct === "number") {
+    if (nums.renewalFeePct < 0) errors.push("Renewal fee cannot be negative.");
+    else if (nums.renewalFeePct > 200) errors.push("Renewal fee cannot be greater than 200%.");
+  }
+  if (typeof nums.leaseTermMonths === "number") {
+    if (nums.leaseTermMonths < 1 || nums.leaseTermMonths > 60) errors.push("Lease term must be between 1 and 60 months.");
+  }
+  if (typeof nums.monthlyReserve === "number") {
+    if (nums.monthlyReserve < 0) errors.push("Monthly reserve cannot be negative.");
+    else if (nums.monthlyReserve > MAX_MONEY) errors.push("Monthly reserve must be $1,000,000,000,000 or less.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var monthlyRent = nums.monthlyRent;
+  var units = nums.units;
+  var managementPct = nums.managementPct;
+  var vacancyPct = nums.vacancyPct;
+  var leasingFeePct = nums.leasingFeePct;
+  var renewalFeePct = nums.renewalFeePct;
+  var leaseTermMonths = nums.leaseTermMonths;
+  var monthlyReserve = nums.monthlyReserve;
+
+  var grossAnnualRent = monthlyRent * units * 12;
+  var vacancyLoss = grossAnnualRent * (vacancyPct / 100);
+  var collectedAnnualRent = grossAnnualRent - vacancyLoss;
+  var monthlyCollectedRent = collectedAnnualRent / 12;
+  var monthlyManagementFee = monthlyCollectedRent * (managementPct / 100);
+  var annualManagementFee = monthlyManagementFee * 12;
+  var leasingFeePerUnit = monthlyRent * (leasingFeePct / 100);
+  var leasingFeeTotal = leasingFeePerUnit * units;
+  var renewalFeePerUnit = monthlyRent * (renewalFeePct / 100);
+  var renewalFeeTotal = renewalFeePerUnit * units;
+  var annualReserves = monthlyReserve * units * 12;
+  var firstYearTotal = annualManagementFee + leasingFeeTotal + annualReserves;
+  var renewalYearTotal = annualManagementFee + renewalFeeTotal + annualReserves;
+  var firstYearMonthlyEquivalent = firstYearTotal / 12;
+  var renewalYearMonthlyEquivalent = renewalYearTotal / 12;
+  var firstYearCostPct = collectedAnnualRent > 0 ? (firstYearTotal / collectedAnnualRent) * 100 : null;
+  var renewalYearCostPct = collectedAnnualRent > 0 ? (renewalYearTotal / collectedAnnualRent) * 100 : null;
+  var firstYearCashAfterFees = collectedAnnualRent - firstYearTotal;
+  var renewalYearCashAfterFees = collectedAnnualRent - renewalYearTotal;
+  var renewalSaving = leasingFeeTotal - renewalFeeTotal;
+
+  var checkList = [grossAnnualRent, vacancyLoss, collectedAnnualRent, monthlyCollectedRent, monthlyManagementFee, annualManagementFee, leasingFeePerUnit, leasingFeeTotal, renewalFeePerUnit, renewalFeeTotal, annualReserves, firstYearTotal, renewalYearTotal, firstYearMonthlyEquivalent, renewalYearMonthlyEquivalent, firstYearCashAfterFees, renewalYearCashAfterFees, renewalSaving];
+  if (firstYearCostPct !== null) checkList.push(firstYearCostPct);
+  if (renewalYearCostPct !== null) checkList.push(renewalYearCostPct);
+  for (var i = 0; i < checkList.length; i++) {
+    if (!isFinite(checkList[i])) {
+      return { ok: false, errors: ["These values do not produce a finite result. Check the inputs and try again."], warnings: warnings, values: null };
+    }
+  }
+
+  if (collectedAnnualRent === 0) {
+    warnings.push("Collected rent is $0.00 at this vacancy rate, so cost share of collected rent is not defined and management fees on collected rent are $0.00.");
+  }
+  if (firstYearTotal > collectedAnnualRent) {
+    warnings.push("First-year management fees, leasing fees and reserves (" + fmtMoney(firstYearTotal) + ") exceed collected rent of " + fmtMoney(collectedAnnualRent) + ".");
+  }
+  if (renewalYearTotal > collectedAnnualRent) {
+    warnings.push("Renewal-year management fees, renewal fees and reserves (" + fmtMoney(renewalYearTotal) + ") exceed collected rent of " + fmtMoney(collectedAnnualRent) + ".");
+  }
+  if (leasingFeeTotal < renewalFeeTotal) {
+    warnings.push("Renewal fee is higher than the leasing fee in this scenario, so a renewal year costs more than a new-tenant year.");
+  }
+
+  var explanation;
+  if (collectedAnnualRent === 0) {
+    explanation = "With " + fmtPct(vacancyPct) + " vacancy, collected rent is $0.00, so the management fee on collected rent is $0.00. The first-year total is " + fmtMoney(firstYearTotal) + " (leasing fee " + fmtMoney(leasingFeeTotal) + " plus reserves " + fmtMoney(annualReserves) + ") and the renewal-year total is " + fmtMoney(renewalYearTotal) + " (renewal fee " + fmtMoney(renewalFeeTotal) + " plus reserves " + fmtMoney(annualReserves) + "). Cost as a share of collected rent is not defined when no rent is collected.";
+  } else {
+    explanation = "Gross scheduled rent of " + fmtMoney(grossAnnualRent) + " (" + fmtMoney(monthlyRent) + " × " + units + " unit" + (units === 1 ? "" : "s") + " × 12) minus " + fmtMoney(vacancyLoss) + " vacancy loss leaves " + fmtMoney(collectedAnnualRent) + " of collected rent. Management fees at " + fmtPct(managementPct) + " of collected rent are " + fmtMoney(monthlyManagementFee) + " per month (" + fmtMoney(annualManagementFee) + " per year). The first-year total — management fees, a " + fmtMoney(leasingFeePerUnit) + " leasing fee per unit and " + fmtMoney(annualReserves) + " of reserves — is " + fmtMoney(firstYearTotal) + ", or " + fmtPct(firstYearCostPct) + " of collected rent. In a renewal year the fee is " + fmtMoney(renewalFeePerUnit) + " per unit instead, so the total is " + fmtMoney(renewalYearTotal) + " (" + fmtPct(renewalYearCostPct) + "), leaving " + fmtMoney(renewalYearCashAfterFees) + " of collected rent before other operating costs and debt service.";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      monthlyRent: monthlyRent,
+      units: units,
+      managementPct: managementPct,
+      vacancyPct: vacancyPct,
+      leasingFeePct: leasingFeePct,
+      renewalFeePct: renewalFeePct,
+      leaseTermMonths: leaseTermMonths,
+      monthlyReserve: monthlyReserve,
+      grossAnnualRent: grossAnnualRent,
+      vacancyLoss: vacancyLoss,
+      collectedAnnualRent: collectedAnnualRent,
+      monthlyCollectedRent: monthlyCollectedRent,
+      monthlyManagementFee: monthlyManagementFee,
+      annualManagementFee: annualManagementFee,
+      leasingFeePerUnit: leasingFeePerUnit,
+      leasingFeeTotal: leasingFeeTotal,
+      renewalFeePerUnit: renewalFeePerUnit,
+      renewalFeeTotal: renewalFeeTotal,
+      annualReserves: annualReserves,
+      firstYearTotal: firstYearTotal,
+      renewalYearTotal: renewalYearTotal,
+      firstYearMonthlyEquivalent: firstYearMonthlyEquivalent,
+      renewalYearMonthlyEquivalent: renewalYearMonthlyEquivalent,
+      firstYearCostPct: firstYearCostPct,
+      renewalYearCostPct: renewalYearCostPct,
+      firstYearCashAfterFees: firstYearCashAfterFees,
+      renewalYearCashAfterFees: renewalYearCashAfterFees,
+      renewalSaving: renewalSaving,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["monthlyRent", "units", "managementPct", "vacancyPct", "leasingFeePct", "renewalFeePct", "leaseTermMonths", "monthlyReserve"];
+  var FIELD_IDS = {
+    monthlyRent: "monthly-rent",
+    units: "units",
+    managementPct: "management-pct",
+    vacancyPct: "vacancy-pct",
+    leasingFeePct: "leasing-fee-pct",
+    renewalFeePct: "renewal-fee-pct",
+    leaseTermMonths: "lease-term",
+    monthlyReserve: "monthly-reserve"
+  };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+  var firstCard = $("first-card"), renewCard = $("renew-card");
+
+  var PRESETS = {
+    single: { monthlyRent: "2400", units: "1", managementPct: "10", vacancyPct: "5", leasingFeePct: "50", renewalFeePct: "25", leaseTermMonths: "12", monthlyReserve: "50" },
+    building: { monthlyRent: "1800", units: "4", managementPct: "8", vacancyPct: "7", leasingFeePct: "100", renewalFeePct: "0", leaseTermMonths: "12", monthlyReserve: "75" },
+    highfee: { monthlyRent: "3000", units: "1", managementPct: "12", vacancyPct: "0", leasingFeePct: "100", renewalFeePct: "50", leaseTermMonths: "24", monthlyReserve: "100" }
+  };
+  var DEFAULT_PRESET = PRESETS.single;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtPctOrNA(x) { return x === null ? "Not defined" : fmtPct(x); }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) {
+      $(FIELD_IDS[field]).value = typeof preset[field] === "string" ? preset[field] : "";
+    });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-first-year-total", "out-first-year-total-sub", "out-renewal-year-total", "out-renewal-year-total-sub",
+    "out-monthly-management", "out-monthly-management-sub", "out-leasing-fee", "out-leasing-fee-sub",
+    "out-renewal-fee", "out-renewal-fee-sub", "out-annual-reserve", "out-annual-reserve-sub",
+    "out-first-year-pct", "out-first-year-pct-sub", "out-renewal-year-pct", "out-renewal-year-pct-sub",
+    "bd-gross-rent", "bd-vacancy-loss", "bd-collected-rent", "bd-monthly-collected", "bd-monthly-mgmt", "bd-annual-mgmt",
+    "bd-leasing-unit", "bd-leasing-total", "bd-renewal-unit", "bd-renewal-total", "bd-annual-reserve",
+    "bd-first-total", "bd-renewal-total-cost", "bd-first-monthly", "bd-renewal-monthly", "bd-first-pct", "bd-renewal-pct",
+    "bd-first-cash", "bd-renewal-cash", "bd-renewal-saving",
+    "cmp-mgmt-new", "cmp-mgmt-renew", "cmp-event-new", "cmp-event-renew", "cmp-reserve-new", "cmp-reserve-renew",
+    "cmp-total-new", "cmp-total-renew", "cmp-pct-new", "cmp-pct-renew", "cmp-cash-new", "cmp-cash-renew"
+  ];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-first-year-total-sub").textContent = "Management fees + leasing fee + reserves";
+    $("out-renewal-year-total-sub").textContent = "Management fees + renewal fee + reserves";
+    $("out-monthly-management-sub").textContent = "Collected rent × management %";
+    $("out-leasing-fee-sub").textContent = "One-time per unit";
+    $("out-renewal-fee-sub").textContent = "One-time per unit";
+    $("out-annual-reserve-sub").textContent = "Monthly reserve × units × 12";
+    $("out-first-year-pct-sub").textContent = "First-year total ÷ collected rent";
+    $("out-renewal-year-pct-sub").textContent = "Renewal-year total ÷ collected rent";
+    firstCard.classList.remove("is-loss");
+    renewCard.classList.remove("is-loss");
+    ["bd-first-cash", "bd-renewal-cash", "cmp-cash-new", "cmp-cash-renew"].forEach(function (id) { $(id).classList.remove("is-negative"); });
+    guidanceEl.textContent = "Fix the inputs above to see the management fee breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all eight fields to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "Monthly rent " + fmtUsd(v.monthlyRent) + " · " + v.units + " unit" + (v.units === 1 ? "" : "s") + " · " + fmtPct(v.managementPct) + " management · " + fmtPct(v.vacancyPct) + " vacancy.";
+
+    $("out-first-year-total").textContent = fmtUsd(v.firstYearTotal);
+    firstCard.classList.toggle("is-loss", v.firstYearTotal > v.collectedAnnualRent);
+    $("out-first-year-total-sub").textContent = fmtUsd(v.annualManagementFee) + " management + " + fmtUsd(v.leasingFeeTotal) + " leasing + " + fmtUsd(v.annualReserves) + " reserves";
+    $("out-renewal-year-total").textContent = fmtUsd(v.renewalYearTotal);
+    renewCard.classList.toggle("is-loss", v.renewalYearTotal > v.collectedAnnualRent);
+    $("out-renewal-year-total-sub").textContent = fmtUsd(v.annualManagementFee) + " management + " + fmtUsd(v.renewalFeeTotal) + " renewal + " + fmtUsd(v.annualReserves) + " reserves";
+    $("out-monthly-management").textContent = fmtUsd(v.monthlyManagementFee);
+    $("out-monthly-management-sub").textContent = fmtUsd(v.monthlyCollectedRent) + " collected rent × " + fmtPct(v.managementPct);
+    $("out-leasing-fee").textContent = fmtUsd(v.leasingFeeTotal);
+    $("out-leasing-fee-sub").textContent = fmtUsd(v.leasingFeePerUnit) + " per unit × " + v.units + " unit" + (v.units === 1 ? "" : "s");
+    $("out-renewal-fee").textContent = fmtUsd(v.renewalFeeTotal);
+    $("out-renewal-fee-sub").textContent = fmtUsd(v.renewalFeePerUnit) + " per unit × " + v.units + " unit" + (v.units === 1 ? "" : "s");
+    $("out-annual-reserve").textContent = fmtUsd(v.annualReserves);
+    $("out-annual-reserve-sub").textContent = fmtUsd(v.monthlyReserve) + " × " + v.units + " unit" + (v.units === 1 ? "" : "s") + " × 12 months";
+    $("out-first-year-pct").textContent = fmtPctOrNA(v.firstYearCostPct);
+    $("out-first-year-pct-sub").textContent = v.firstYearCostPct === null ? "Collected rent is $0.00" : fmtUsd(v.firstYearTotal) + " ÷ " + fmtUsd(v.collectedAnnualRent) + " collected rent";
+    $("out-renewal-year-pct").textContent = fmtPctOrNA(v.renewalYearCostPct);
+    $("out-renewal-year-pct-sub").textContent = v.renewalYearCostPct === null ? "Collected rent is $0.00" : fmtUsd(v.renewalYearTotal) + " ÷ " + fmtUsd(v.collectedAnnualRent) + " collected rent";
+
+    $("bd-gross-rent").textContent = fmtUsd(v.grossAnnualRent);
+    $("bd-vacancy-loss").textContent = fmtUsd(v.vacancyLoss);
+    $("bd-collected-rent").textContent = fmtUsd(v.collectedAnnualRent);
+    $("bd-monthly-collected").textContent = fmtUsd(v.monthlyCollectedRent);
+    $("bd-monthly-mgmt").textContent = fmtUsd(v.monthlyManagementFee);
+    $("bd-annual-mgmt").textContent = fmtUsd(v.annualManagementFee);
+    $("bd-leasing-unit").textContent = fmtUsd(v.leasingFeePerUnit);
+    $("bd-leasing-total").textContent = fmtUsd(v.leasingFeeTotal);
+    $("bd-renewal-unit").textContent = fmtUsd(v.renewalFeePerUnit);
+    $("bd-renewal-total").textContent = fmtUsd(v.renewalFeeTotal);
+    $("bd-annual-reserve").textContent = fmtUsd(v.annualReserves);
+    $("bd-first-total").textContent = fmtUsd(v.firstYearTotal);
+    $("bd-renewal-total-cost").textContent = fmtUsd(v.renewalYearTotal);
+    $("bd-first-monthly").textContent = fmtUsd(v.firstYearMonthlyEquivalent);
+    $("bd-renewal-monthly").textContent = fmtUsd(v.renewalYearMonthlyEquivalent);
+    $("bd-first-pct").textContent = fmtPctOrNA(v.firstYearCostPct);
+    $("bd-renewal-pct").textContent = fmtPctOrNA(v.renewalYearCostPct);
+    $("bd-first-cash").textContent = fmtUsd(v.firstYearCashAfterFees);
+    $("bd-renewal-cash").textContent = fmtUsd(v.renewalYearCashAfterFees);
+    $("bd-renewal-saving").textContent = fmtUsd(v.renewalSaving);
+    $("bd-first-cash").classList.toggle("is-negative", v.firstYearCashAfterFees < 0);
+    $("bd-renewal-cash").classList.toggle("is-negative", v.renewalYearCashAfterFees < 0);
+
+    $("cmp-mgmt-new").textContent = fmtUsd(v.annualManagementFee);
+    $("cmp-mgmt-renew").textContent = fmtUsd(v.annualManagementFee);
+    $("cmp-event-new").textContent = fmtUsd(v.leasingFeeTotal);
+    $("cmp-event-renew").textContent = fmtUsd(v.renewalFeeTotal);
+    $("cmp-reserve-new").textContent = fmtUsd(v.annualReserves);
+    $("cmp-reserve-renew").textContent = fmtUsd(v.annualReserves);
+    $("cmp-total-new").textContent = fmtUsd(v.firstYearTotal);
+    $("cmp-total-renew").textContent = fmtUsd(v.renewalYearTotal);
+    $("cmp-pct-new").textContent = fmtPctOrNA(v.firstYearCostPct);
+    $("cmp-pct-renew").textContent = fmtPctOrNA(v.renewalYearCostPct);
+    $("cmp-cash-new").textContent = fmtUsd(v.firstYearCashAfterFees);
+    $("cmp-cash-renew").textContent = fmtUsd(v.renewalYearCashAfterFees);
+    $("cmp-cash-new").classList.toggle("is-negative", v.firstYearCashAfterFees < 0);
+    $("cmp-cash-renew").classList.toggle("is-negative", v.renewalYearCashAfterFees < 0);
+
+    guidanceEl.textContent = v.explanation;
+
+    lastSummary = [
+      "Property management fee estimate",
+      "Monthly rent: " + fmtUsd(v.monthlyRent) + " × " + v.units + " unit" + (v.units === 1 ? "" : "s"),
+      "Management fee: " + fmtPct(v.managementPct) + " of collected rent",
+      "Vacancy: " + fmtPct(v.vacancyPct),
+      "Collected annual rent: " + fmtUsd(v.collectedAnnualRent),
+      "Monthly management fee: " + fmtUsd(v.monthlyManagementFee),
+      "Annual management fees: " + fmtUsd(v.annualManagementFee),
+      "Leasing fee (new tenant): " + fmtUsd(v.leasingFeeTotal),
+      "Renewal fee: " + fmtUsd(v.renewalFeeTotal),
+      "Annual reserves: " + fmtUsd(v.annualReserves),
+      "First-year total cost: " + fmtUsd(v.firstYearTotal) + " (" + fmtPctOrNA(v.firstYearCostPct) + " of collected rent)",
+      "Renewal-year total cost: " + fmtUsd(v.renewalYearTotal) + " (" + fmtPctOrNA(v.renewalYearCostPct) + " of collected rent)",
+      "Collected rent left after first-year costs: " + fmtUsd(v.firstYearCashAfterFees),
+      "Estimate only — excludes property tax, insurance, utilities, mortgage, income tax and capital improvements."
+    ].join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(FIELD_IDS[field]).addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

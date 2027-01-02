@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embroidery Stitch Count &amp; Cost Estimator — Free Offline Tool | Fieldnote</title>
+<meta name="description" content="Free embroidery stitch count and cost estimator: enter design size, fabric count, stitch density, thread colors and color changes to estimate stitches, floss length, skeins and cost. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/embroidery-stitch-count-estimator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Embroidery Stitch Count &amp; Cost Estimator — Free Offline Tool | Fieldnote">
+<meta property="og:description" content="Free embroidery stitch count and cost estimator: enter design size, fabric count, stitch density, thread colors and color changes to estimate stitches, floss length, skeins and cost. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/embroidery-stitch-count-estimator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Embroidery Stitch Count &amp; Cost Estimator — Free Offline Tool | Fieldnote">
+<meta name="twitter:description" content="Free embroidery stitch count and cost estimator: enter design size, fabric count, stitch density, thread colors and color changes to estimate stitches, floss length, skeins and cost. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Embroidery Stitch Count Estimator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Embroidery stitch estimator · No sign-up</div>
+      <h1>Embroidery Stitch Count &amp; Cost Estimator</h1>
+      <p class="lede">Estimate how many stitches, how much floss and how many skeins an embroidery or cross-stitch design needs — from the design size, fabric count, stitch density, thread colors and color changes — and see the floss cost before you start stitching.</p>
+      <p class="hero-note">Enter dimensions in inches or centimetres, fabric count in stitches per inch, the share of the grid you plan to stitch and how many colors you are using. Everything runs in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your design</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead" style="margin-top:0;padding-top:0;border-top:none">Design dimensions</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="design-width">Design width</label>
+              <input id="design-width" type="number" inputmode="decimal" step="0.1" min="0" value="8" placeholder="8">
+            </div>
+            <div class="field">
+              <label for="design-height">Design height</label>
+              <input id="design-height" type="number" inputmode="decimal" step="0.1" min="0" value="10" placeholder="10">
+            </div>
+            <div class="field">
+              <label for="design-unit">Unit</label>
+              <select id="design-unit">
+                <option value="in" selected>Inches</option>
+                <option value="cm">Centimetres</option>
+              </select>
+            </div>
+          </div>
+          <p class="hint" style="margin-top:-8px;margin-bottom:14px">Measure the stitched area of the design, not the hoop. 1 inch = 2.54 cm.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="fabric-count">Fabric count (stitches per inch)</label>
+              <input id="fabric-count" type="number" inputmode="numeric" step="1" min="5" max="40" value="14" placeholder="14">
+              <span class="hint">Common Aida counts: 11, 14, 16, 18. Evenweave is often 25 or 28.</span>
+            </div>
+            <div class="field">
+              <label for="strands">Strands per stitch</label>
+              <input id="strands" type="number" inputmode="numeric" step="1" min="1" max="6" value="2" placeholder="2">
+              <span class="hint">Floss is usually 2 strands on 14-count Aida, 1–2 on 18-count.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Stitch density</div>
+          <div class="field">
+            <label for="coverage">Stitch density — share of grid filled (%)</label>
+            <input id="coverage" type="number" inputmode="decimal" step="1" min="1" max="100" value="65" placeholder="65">
+            <span class="hint">How much of the design's grid is actually stitched. A solid block is 100%; a motif with open fabric around it is often 50–75%.</span>
+          </div>
+
+          <div class="form-subhead">Color changes &amp; thread</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="colors">Thread colors</label>
+              <input id="colors" type="number" inputmode="numeric" step="1" min="1" max="60" value="6" placeholder="6">
+            </div>
+            <div class="field">
+              <label for="color-changes">Color changes</label>
+              <input id="color-changes" type="number" inputmode="numeric" step="1" min="0" max="500" value="12" placeholder="12">
+              <span class="hint">Each change adds a 6 in working tail per strand.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="waste">Thread waste (%)</label>
+              <input id="waste" type="number" inputmode="decimal" step="1" min="0" max="50" value="15" placeholder="15">
+            </div>
+            <div class="field">
+              <label for="skein-length">Skein length (yards)</label>
+              <input id="skein-length" type="number" inputmode="decimal" step="0.1" min="1" max="100" value="8.7" placeholder="8.7">
+              <span class="hint">Standard six-strand cotton floss is 8.7 yd (8 m) per skein.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="skein-price">Skein price ($ each)</label>
+            <input id="skein-price" type="number" inputmode="decimal" step="0.01" min="0" max="50" value="1.20" placeholder="1.20">
+            <span class="hint">Use the price you pay per skein, including tax or shipping if you want a landed cost.</span>
+          </div>
+
+          <div class="field">
+            <span class="field-label" id="preset-label">Example designs</span>
+            <div class="preset-row" role="group" aria-labelledby="preset-label">
+              <button type="button" class="preset-btn" data-preset="hoop" aria-pressed="true">Hoop portrait · 8 × 10 in</button>
+              <button type="button" class="preset-btn" data-preset="bookmark" aria-pressed="false">Bookmark · 2 × 7 in</button>
+              <button type="button" class="preset-btn" data-preset="sampler" aria-pressed="false">Sampler · 5 × 7 in</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate estimate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The estimate</h2>
+          <p class="panel-sub" id="results-sub">For an 8 × 10 in design on 14-count fabric at 65% stitch density.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Stitch count</div>
+              <div class="v" id="out-stitches">—</div>
+              <div class="s" id="out-stitches-sub">Whole stitches</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Estimated floss cost</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">Skeins across colors</div>
+            </div>
+            <div class="stat">
+              <div class="k">Grid size</div>
+              <div class="v" id="out-grid">—</div>
+              <div class="s" id="out-grid-sub">Stitches wide × high</div>
+            </div>
+            <div class="stat">
+              <div class="k">Stitches per sq in</div>
+              <div class="v" id="out-density">—</div>
+              <div class="s" id="out-density-sub">At this stitch density</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total floss</div>
+              <div class="v" id="out-thread">—</div>
+              <div class="s" id="out-thread-sub">Single-strand length</div>
+            </div>
+            <div class="stat">
+              <div class="k">Color changes</div>
+              <div class="v" id="out-changes">—</div>
+              <div class="s" id="out-changes-sub">Tails included</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Embroidery stitch count and floss cost breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Design width × height (in)</td><td class="num" id="bd-size-in">—</td></tr>
+                <tr><td>Grid width (stitches)</td><td class="num" id="bd-grid-w">—</td></tr>
+                <tr><td>Grid height (stitches)</td><td class="num" id="bd-grid-h">—</td></tr>
+                <tr><td>Grid squares</td><td class="num" id="bd-squares">—</td></tr>
+                <tr><td>Stitch density</td><td class="num" id="bd-density">—</td></tr>
+                <tr class="sub"><td>Stitch count</td><td class="num" id="bd-stitches">—</td></tr>
+                <tr><td>Stitches per square inch</td><td class="num" id="bd-stitches-per-sqin">—</td></tr>
+                <tr><td>Floss per stitch (single-strand in)</td><td class="num" id="bd-thread-per-stitch">—</td></tr>
+                <tr><td>Stitches thread (yd)</td><td class="num" id="bd-stitch-thread-yd">—</td></tr>
+                <tr><td>Color-change tails (yd)</td><td class="num" id="bd-tails-yd">—</td></tr>
+                <tr><td>Thread waste (yd)</td><td class="num" id="bd-waste-yd">—</td></tr>
+                <tr class="sub"><td>Total floss (yd)</td><td class="num" id="bd-total-thread-yd">—</td></tr>
+                <tr><td>Total floss (m)</td><td class="num" id="bd-total-thread-m">—</td></tr>
+                <tr><td>Skeins per color</td><td class="num" id="bd-skeins-per-color">—</td></tr>
+                <tr class="total"><td>Total skeins</td><td class="num" id="bd-total-skeins">—</td></tr>
+                <tr class="total"><td>Estimated floss cost</td><td class="num" id="bd-cost">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">This is a planning estimate, not a stitch chart. Real floss use varies with stitch type (full cross, half stitch, backstitch, French knots), how tightly you tension the thread and how many tails you trim. Buy one extra skein of each color for a larger piece.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the estimator works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Stitch count from the grid</h3>
+          <p>The design size is converted to inches (cm ÷ 2.54), then multiplied by the fabric count to get the grid: <strong>grid width = width (in) × fabric count</strong>, rounded to the nearest whole stitch. Grid squares = width × height. The stitch count multiplies the grid by your stitch density: <strong>stitches = grid squares × density ÷ 100</strong>. Stitches per square inch = fabric count² × density ÷ 100.</p>
+        </div>
+        <div class="card">
+          <h3>Floss length</h3>
+          <p>Each full cross stitch is two diagonal legs across one grid square. One leg = √2 ÷ fabric count inches, so <strong>floss per stitch = strands × 2 × √2 ÷ fabric count</strong> single-strand inches. Each color change adds a 6-inch working tail per strand (6 × strands single-strand inches). Thread waste is added as a percentage of stitches plus tails.</p>
+        </div>
+        <div class="card">
+          <h3>Skeins and cost</h3>
+          <p>A six-strand skein of length L yards holds <strong>L × 36 × 6 single-strand inches</strong> — for a standard 8.7 yd skein that is 1,879.2 in (52.2 yd) of single-strand floss. Total floss is split evenly across your colors, rounded up to whole skeins per color (at least one per color), then multiplied by the skein price.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and edge cases</h3>
+          <ul>
+            <li>Assumes full cross stitches only — half stitches, backstitch, French knots and metallic thread are not modelled.</li>
+            <li>Floss is split evenly across colors; a color-heavy design may need more skeins of one shade.</li>
+            <li>Blank, negative, out-of-range or non-numeric inputs are rejected with a clear message instead of returning NaN or Infinity.</li>
+            <li>More color changes than stitches, density above 90% or waste above 30% shows a warning to double-check your plan.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two designs you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: 8 × 10 in hoop portrait</h3>
+          <p>8 × 10 in on 14-count Aida, 2 strands, 65% stitch density, 6 colors, 12 color changes, 15% waste, 8.7 yd skein at $1.20.</p>
+          <ul>
+            <li>Grid: 8 × 14 = <strong>112</strong> wide, 10 × 14 = <strong>140</strong> high → 15,680 squares</li>
+            <li>Stitches: 15,680 × 65% = <strong>10,192</strong></li>
+            <li>Floss per stitch: 2 × 2 × √2 ÷ 14 = <strong>0.4041 in</strong></li>
+            <li>Stitches thread: 10,192 × 0.4041 = 4,118.19 in = 114.39 yd</li>
+            <li>Tails: 12 × 6 × 2 = 144 in = 4.00 yd; waste 15% → total <strong>136.15 yd</strong></li>
+            <li>Skeins: 136.15 ÷ 6 colors = 22.69 yd per color; 22.69 ÷ 52.2 = 0.43 → 1 skein per color → <strong>6 skeins, $7.20</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: 20 × 25 cm sampler</h3>
+          <p>20 × 25 cm (7.87 × 9.84 in) on 16-count evenweave, 2 strands, 50% density, 4 colors, 8 changes, 10% waste, 8.7 yd skein at $1.50.</p>
+          <ul>
+            <li>Grid: round(7.874 × 16) = <strong>126</strong> wide, round(9.843 × 16) = <strong>157</strong> high → 19,782 squares</li>
+            <li>Stitches: 19,782 × 50% = <strong>9,891</strong></li>
+            <li>Floss per stitch: 2 × 2 × √2 ÷ 16 = 0.3536 in; stitches thread 3,497.00 in; tails 8 × 6 × 2 = 96 in</li>
+            <li>With 10% waste: (3,496.997 + 96) × 1.10 = 3,952.30 in = <strong>109.79 yd</strong></li>
+            <li>Skeins: 109.79 ÷ 4 = 27.45 yd per color; 27.45 ÷ 52.2 = 0.53 → 1 per color → <strong>4 skeins, $6.00</strong></li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn your stitching into a tidy side business</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter</h3>
+          <p>Sell patterns, finished hoops or custom commissions? Keep income, expenses, invoices and tax set-asides in one live Excel workbook that turns a single transactions ledger into profit and loss, cash flow and balance reports.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for invoicing, pricing and home record workbooks. If you sell supplies, the <a href="../blog/cross-stitch-thread-inventory.html">cross-stitch thread inventory guide</a> pairs with this estimator.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var CM_PER_INCH = 2.54;
+  var TAIL_INCHES = 6;
+  var SKEIN_STRANDS = 6;
+
+  function parseNumber(value, label) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      errors.push(label + " is required.");
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  function isWhole(n) {
+    return Math.abs(n - Math.round(n)) < 1e-9;
+  }
+
+  var unit = src.unit === "cm" ? "cm" : "in";
+  var width = parseNumber(src.width, "Design width");
+  var height = parseNumber(src.height, "Design height");
+  var count = parseNumber(src.fabricCount, "Fabric count");
+  var strands = parseNumber(src.strands, "Strands per stitch");
+  var coverage = parseNumber(src.coverage, "Stitch density");
+  var colors = parseNumber(src.colors, "Thread colors");
+  var changes = parseNumber(src.colorChanges, "Color changes");
+  var waste = parseNumber(src.wastePct, "Thread waste");
+  var skeinLength = parseNumber(src.skeinLength, "Skein length");
+  var skeinPrice = parseNumber(src.skeinPrice, "Skein price");
+
+  var maxSize = unit === "cm" ? 254 : 100;
+  var unitLabel = unit === "cm" ? "cm" : "inches";
+  if (width !== null) {
+    if (width <= 0) errors.push("Design width must be greater than 0.");
+    else if (width > maxSize) errors.push("Design width must be " + maxSize + " " + unitLabel + " or less.");
+  }
+  if (height !== null) {
+    if (height <= 0) errors.push("Design height must be greater than 0.");
+    else if (height > maxSize) errors.push("Design height must be " + maxSize + " " + unitLabel + " or less.");
+  }
+  if (count !== null) {
+    if (count < 5 || count > 40) errors.push("Fabric count must be between 5 and 40 stitches per inch.");
+  }
+  if (strands !== null) {
+    if (!isWhole(strands) || strands < 1 || strands > 6) errors.push("Strands per stitch must be a whole number between 1 and 6.");
+  }
+  if (coverage !== null) {
+    if (coverage <= 0) errors.push("Stitch density must be greater than 0%.");
+    else if (coverage > 100) errors.push("Stitch density must be 100% or less.");
+  }
+  if (colors !== null) {
+    if (!isWhole(colors) || colors < 1 || colors > 60) errors.push("Thread colors must be a whole number between 1 and 60.");
+  }
+  if (changes !== null) {
+    if (!isWhole(changes) || changes < 0 || changes > 500) errors.push("Color changes must be a whole number between 0 and 500.");
+  }
+  if (waste !== null) {
+    if (waste < 0) errors.push("Thread waste cannot be negative.");
+    else if (waste > 50) errors.push("Thread waste must be 50% or less.");
+  }
+  if (skeinLength !== null) {
+    if (skeinLength < 1 || skeinLength > 100) errors.push("Skein length must be between 1 and 100 yards.");
+  }
+  if (skeinPrice !== null) {
+    if (skeinPrice < 0) errors.push("Skein price cannot be negative.");
+    else if (skeinPrice > 50) errors.push("Skein price must be $50 or less.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var widthIn = unit === "cm" ? width / CM_PER_INCH : width;
+  var heightIn = unit === "cm" ? height / CM_PER_INCH : height;
+  var gridW = Math.max(1, Math.round(widthIn * count));
+  var gridH = Math.max(1, Math.round(heightIn * count));
+  var gridArea = gridW * gridH;
+  var stitchCount = Math.max(1, Math.round(gridArea * coverage / 100));
+  var stitchesPerSqIn = count * count * coverage / 100;
+  var threadPerStitchIn = strands * 2 * Math.SQRT2 / count;
+  var stitchThreadIn = stitchCount * threadPerStitchIn;
+  var tailThreadIn = changes * TAIL_INCHES * strands;
+  var wasteIn = (stitchThreadIn + tailThreadIn) * waste / 100;
+  var totalThreadIn = stitchThreadIn + tailThreadIn + wasteIn;
+  var totalThreadYd = totalThreadIn / 36;
+  var totalThreadM = totalThreadIn * 0.0254;
+  var skeinCapacityIn = skeinLength * 36 * SKEIN_STRANDS;
+  var threadPerColorIn = totalThreadIn / colors;
+  var skeinsPerColor = Math.max(1, Math.ceil(threadPerColorIn / skeinCapacityIn));
+  var totalSkeins = skeinsPerColor * colors;
+  var estimatedCost = totalSkeins * skeinPrice;
+
+  if (coverage > 90) warnings.push("Stitch density is above 90%. Double-check the design: nearly every grid square is counted as stitched.");
+  if (changes > stitchCount) warnings.push("More color changes than stitches. Check the color-change count or the design size — every change adds a 6-inch tail per strand.");
+  if (waste > 30) warnings.push("Thread waste above 30% is high. Check the waste percentage; 10–20% is typical for most projects.");
+  if (colors > 20) warnings.push("More than 20 colors means at least one skein per color. Confirm the palette before buying floss.");
+
+  var guidance = "For a " + width + " × " + height + " " + unitLabel + " design on " + count + "-count fabric at " + coverage + "% density, expect about " + stitchCount.toLocaleString("en-US") + " stitches and " + totalThreadYd.toFixed(1) + " yd (" + totalThreadM.toFixed(1) + " m) of floss. Buying " + skeinsPerColor + " skein" + (skeinsPerColor === 1 ? "" : "s") + " per color across " + colors + " color" + (colors === 1 ? "" : "s") + " gives " + totalSkeins + " skein" + (totalSkeins === 1 ? "" : "s") + " and an estimated floss cost of $" + estimatedCost.toFixed(2) + ".";
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      widthIn: widthIn,
+      heightIn: heightIn,
+      gridW: gridW,
+      gridH: gridH,
+      gridArea: gridArea,
+      stitchCount: stitchCount,
+      stitchesPerSqIn: stitchesPerSqIn,
+      threadPerStitchIn: threadPerStitchIn,
+      stitchThreadIn: stitchThreadIn,
+      tailThreadIn: tailThreadIn,
+      wasteIn: wasteIn,
+      totalThreadIn: totalThreadIn,
+      totalThreadYd: totalThreadYd,
+      totalThreadM: totalThreadM,
+      skeinCapacityIn: skeinCapacityIn,
+      threadPerColorIn: threadPerColorIn,
+      skeinsPerColor: skeinsPerColor,
+      totalSkeins: totalSkeins,
+      estimatedCost: estimatedCost,
+      colors: colors,
+      colorChanges: changes,
+      guidance: guidance
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num2 = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num1 = new Intl.NumberFormat("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  var num0 = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  var $ = function (id) { return document.getElementById(id); };
+
+  var widthEl = $("design-width"), heightEl = $("design-height"), unitEl = $("design-unit");
+  var countEl = $("fabric-count"), strandsEl = $("strands"), coverageEl = $("coverage");
+  var colorsEl = $("colors"), changesEl = $("color-changes"), wasteEl = $("waste");
+  var skeinLengthEl = $("skein-length"), skeinPriceEl = $("skein-price");
+  var inputs = [widthEl, heightEl, countEl, strandsEl, coverageEl, colorsEl, changesEl, wasteEl, skeinLengthEl, skeinPriceEl];
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    hoop: { width: "8", height: "10", unit: "in", fabricCount: "14", strands: "2", coverage: "65", colors: "6", colorChanges: "12", wastePct: "15", skeinLength: "8.7", skeinPrice: "1.20" },
+    bookmark: { width: "2", height: "7", unit: "in", fabricCount: "14", strands: "2", coverage: "70", colors: "2", colorChanges: "4", wastePct: "15", skeinLength: "8.7", skeinPrice: "1.20" },
+    sampler: { width: "5", height: "7", unit: "in", fabricCount: "18", strands: "1", coverage: "100", colors: "1", colorChanges: "0", wastePct: "10", skeinLength: "8.7", skeinPrice: "1.20" }
+  };
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmt2(x) { return num2.format(x); }
+  function fmt1(x) { return num1.format(x); }
+  function fmt0(x) { return num0.format(x); }
+
+  function setActivePreset(name) {
+    presets.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === name ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var OUT_IDS = ["out-stitches", "out-cost", "out-grid", "out-density", "out-thread", "out-changes"];
+  var BD_IDS = ["bd-size-in", "bd-grid-w", "bd-grid-h", "bd-squares", "bd-density", "bd-stitches", "bd-stitches-per-sqin", "bd-thread-per-stitch", "bd-stitch-thread-yd", "bd-tails-yd", "bd-waste-yd", "bd-total-thread-yd", "bd-total-thread-m", "bd-skeins-per-color", "bd-total-skeins", "bd-cost"];
+
+  function clearOutputs() {
+    OUT_IDS.forEach(function (id) { $(id).textContent = "—"; });
+    BD_IDS.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-stitches-sub").textContent = "Whole stitches";
+    $("out-cost-sub").textContent = "Skeins across colors";
+    $("out-grid-sub").textContent = "Stitches wide × high";
+    $("out-density-sub").textContent = "At this stitch density";
+    $("out-thread-sub").textContent = "Single-strand length";
+    $("out-changes-sub").textContent = "Tails included";
+    guidanceEl.textContent = "Fix the inputs above to see an estimate.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var result = window.calcTool({
+      width: widthEl.value,
+      height: heightEl.value,
+      unit: unitEl.value,
+      fabricCount: countEl.value,
+      strands: strandsEl.value,
+      coverage: coverageEl.value,
+      colors: colorsEl.value,
+      colorChanges: changesEl.value,
+      wastePct: wasteEl.value,
+      skeinLength: skeinLengthEl.value,
+      skeinPrice: skeinPriceEl.value
+    });
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid design details to see the estimate.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    var unitLabel = unitEl.value === "cm" ? "cm" : "in";
+    $("results-sub").textContent = "For a " + widthEl.value + " × " + heightEl.value + " " + unitLabel + " design on " + countEl.value + "-count fabric at " + coverageEl.value + "% stitch density.";
+
+    $("out-stitches").textContent = fmt0(v.stitchCount) + " stitches";
+    $("out-stitches-sub").textContent = fmt0(v.gridW) + " × " + fmt0(v.gridH) + " grid · " + fmt0(v.gridArea) + " squares";
+    $("out-cost").textContent = fmtUsd(v.estimatedCost);
+    $("out-cost-sub").textContent = v.totalSkeins + " skein" + (v.totalSkeins === 1 ? "" : "s") + " · " + v.skeinsPerColor + " per color × " + v.colors + " colors";
+    $("out-grid").textContent = fmt0(v.gridW) + " × " + fmt0(v.gridH);
+    $("out-grid-sub").textContent = "Stitches wide × high";
+    $("out-density").textContent = fmt2(v.stitchesPerSqIn);
+    $("out-density-sub").textContent = "Per square inch at " + coverageEl.value + "% density";
+    $("out-thread").textContent = fmt1(v.totalThreadYd) + " yd";
+    $("out-thread-sub").textContent = fmt0(v.totalThreadIn) + " in · " + fmt1(v.totalThreadM) + " m single-strand";
+    $("out-changes").textContent = v.colorChanges + " change" + (v.colorChanges === 1 ? "" : "s");
+    $("out-changes-sub").textContent = v.colors + " color" + (v.colors === 1 ? "" : "s") + " · " + fmt1(v.tailThreadIn / 36) + " yd tails";
+    guidanceEl.textContent = v.guidance;
+
+    $("bd-size-in").textContent = fmt2(v.widthIn) + " × " + fmt2(v.heightIn) + " in";
+    $("bd-grid-w").textContent = fmt0(v.gridW);
+    $("bd-grid-h").textContent = fmt0(v.gridH);
+    $("bd-squares").textContent = fmt0(v.gridArea);
+    $("bd-density").textContent = fmt1(parseFloat(coverageEl.value)) + "%";
+    $("bd-stitches").textContent = fmt0(v.stitchCount);
+    $("bd-stitches-per-sqin").textContent = fmt2(v.stitchesPerSqIn);
+    $("bd-thread-per-stitch").textContent = v.threadPerStitchIn.toFixed(4);
+    $("bd-stitch-thread-yd").textContent = fmt2(v.stitchThreadIn / 36);
+    $("bd-tails-yd").textContent = fmt2(v.tailThreadIn / 36);
+    $("bd-waste-yd").textContent = fmt2(v.wasteIn / 36);
+    $("bd-total-thread-yd").textContent = fmt2(v.totalThreadYd);
+    $("bd-total-thread-m").textContent = fmt2(v.totalThreadM);
+    $("bd-skeins-per-color").textContent = String(v.skeinsPerColor);
+    $("bd-total-skeins").textContent = String(v.totalSkeins);
+    $("bd-cost").textContent = fmtUsd(v.estimatedCost);
+
+    lastSummary = [
+      "Embroidery stitch count estimate",
+      "Design: " + widthEl.value + " × " + heightEl.value + " " + unitLabel + " on " + countEl.value + "-count fabric, " + strandsEl.value + " strand(s), " + coverageEl.value + "% stitch density",
+      "Grid: " + fmt0(v.gridW) + " × " + fmt0(v.gridH) + " = " + fmt0(v.gridArea) + " squares",
+      "Stitch count: " + fmt0(v.stitchCount),
+      "Stitches per square inch: " + fmt2(v.stitchesPerSqIn),
+      "Floss per stitch: " + v.threadPerStitchIn.toFixed(4) + " single-strand in",
+      "Colors: " + v.colors + ", color changes: " + v.colorChanges,
+      "Total floss: " + fmt2(v.totalThreadYd) + " yd (" + fmt2(v.totalThreadM) + " m)",
+      "Skeins: " + v.skeinsPerColor + " per color × " + v.colors + " colors = " + v.totalSkeins,
+      "Estimated floss cost: " + fmtUsd(v.estimatedCost),
+      "Guidance: " + v.guidance,
+      "Estimate only — verify floss use on a test stitch and buy an extra skein for larger projects."
+    ].join("\n");
+  }
+
+  function readPreset(name) {
+    var p = PRESETS[name];
+    widthEl.value = p.width;
+    heightEl.value = p.height;
+    unitEl.value = p.unit;
+    countEl.value = p.fabricCount;
+    strandsEl.value = p.strands;
+    coverageEl.value = p.coverage;
+    colorsEl.value = p.colors;
+    changesEl.value = p.colorChanges;
+    wasteEl.value = p.wastePct;
+    skeinLengthEl.value = p.skeinLength;
+    skeinPriceEl.value = p.skeinPrice;
+    setActivePreset(name);
+    copyStatus.textContent = "";
+    calculate();
+  }
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      readPreset(btn.getAttribute("data-preset"));
+    });
+  });
+
+  inputs.forEach(function (el) {
+    el.addEventListener("input", function () {
+      setActivePreset(null);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+  unitEl.addEventListener("change", function () {
+    setActivePreset(null);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    readPreset("hoop");
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  setActivePreset("hoop");
+  calculate();
+})();
+</script>
+</body>
+</html>

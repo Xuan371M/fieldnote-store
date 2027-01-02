@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumber Service Call &amp; Parts Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A service call and parts tracker for plumbers: log dispatch and completed calls, track parts stock and markup, turn calls into quotes and invoices, record trip fees, and see monthly profit — with automatic lookups, totals and payment status in one formula-driven workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/plumber-service-call-parts-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Plumber Service Call &amp; Parts Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A service call and parts tracker for plumbers: log dispatch and completed calls, track parts stock and markup, turn calls into quotes and invoices, record trip fees, and see monthly profit — with automatic lookups, totals and payment status in one formula-driven workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/plumber-service-call-parts-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/plumber-service-call-parts-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plumber Service Call &amp; Parts Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A service call and parts tracker for plumbers: log dispatch and completed calls, track parts stock and markup, turn calls into quotes and invoices, record trip fees, and see monthly profit — with automatic lookups, totals and payment status in one formula-driven workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Plumber Service Call & Parts Tracker","description":"A service call and parts tracker for plumbers: log dispatch and completed calls, track parts stock and markup, turn calls into quotes and invoices, record trip fees, and see monthly profit — with automatic lookups, totals and payment status in one formula-driven workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/plumber-service-call-parts-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/plumber-service-call-parts-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/plumber-service-call-parts-tracker.html","price":"14.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Excel to use it?","acceptedAnswer":{"@type":"Answer","text":"It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins."}},{"@type":"Question","name":"How do parts costs reach the call and the invoice?","acceptedAnswer":{"@type":"Answer","text":"Enter the Call ID and quantity used on Parts inventory. That part's used cost and used billed are summed into the call's Parts cost and Parts billed on Service call log, and Quotes & invoices pulls both in when you pick the same Call ID."}},{"@type":"Question","name":"How does the parts markup work?","acceptedAnswer":{"@type":"Answer","text":"Enter a unit cost and an optional markup % on Parts inventory. Sell price = unit cost × (1 + markup %). Leave Markup % blank and the line uses the default parts markup on Instructions. Used billed = quantity used × sell price."}},{"@type":"Question","name":"How does the trip fee get onto the invoice?","acceptedAnswer":{"@type":"Answer","text":"Log a trip fee on Trip fees with the same Call ID as the invoice. Standard, After-hours, Weekend and Emergency use your default trip fee as the base; Waived sets it to zero. Add any surcharge and mileage charge and the total flows into the invoice for that call."}},{"@type":"Question","name":"How is payment status decided?","acceptedAnswer":{"@type":"Answer","text":"Quotes & invoices compares the balance due and due date with the as-of date on Instructions. A zero balance shows Paid; a due date before the as-of date shows Overdue; a part payment before the due date shows Partial; otherwise Unpaid. Update the as-of date whenever you review the workbook."}},{"@type":"Question","name":"Can I change my hourly rate or tax rate without editing formulas?","acceptedAnswer":{"@type":"Answer","text":"Yes. Instructions has editable settings for the hourly labor rate, trip fee, default parts markup, sales tax rate, payment terms and as-of date. Each call can still override the hourly rate, each part can override the markup, and each invoice can override the tax rate."}},{"@type":"Question","name":"Why does the example year show a loss on Monthly profit?","acceptedAnswer":{"@type":"Answer","text":"The three example invoices are dated December 2026, so only December shows revenue while the example operating costs apply to all twelve months. Replace the examples with your own invoices across the year and the table updates automatically."}},{"@type":"Question","name":"Is this accounting or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook is a job-costing, invoicing and planning aid, not professional accounting, tax, legal or licensing advice. Check your tax treatment, invoice requirements and record-keeping rules with a qualified professional in your area."}},{"@type":"Question","name":"Are the example rows real data?","acceptedAnswer":{"@type":"Answer","text":"No. All example customers, phone numbers, addresses, parts, prices, hours, invoices and dates are fictional sample data for illustration. Replace them with your own records."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Plumber Service Call &amp; Parts Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Plumber Service Call &amp; Parts Tracker</h1>
+        <p class="lede">A service call and parts tracker for plumbers: log dispatch and completed calls, track parts stock and markup, turn calls into quotes and invoices, record trip fees, and see monthly profit — with automatic lookups, totals and payment status in one formula-driven workbook.</p>
+        <ul class="checks">
+          <li>6 sheets: Instructions, Service call log, Parts inventory, Quotes &amp; invoices, Trip fees, Monthly profit</li>
+          <li>Six editable shop settings on Instructions: hourly rate, trip fee, default parts markup, sales tax rate, payment terms and as-of date</li>
+          <li>Automatic Call, Part, Trip and Invoice IDs built from ROW()</li>
+          <li>Call lookups: pick a Call ID and customer, job type, labor, parts and trip fees fill in on the invoice</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$14<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="plumber-service-call-parts-tracker" disabled data-checkout-url="https://buy.stripe.com/aFafZi4VberH7pqeEo3ZL2c">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/plumber-service-call-parts-tracker.png" alt="Plumber Service Call &amp; Parts Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Plumbers and drain-cleaning technicians, solo owner-operators and two-truck shops, plumbing and heating service businesses, property maintenance teams that handle plumbing in-house, and anyone who wants calls, parts, invoices and monthly profit in one place instead of a paper ticket book and a shoebox of receipts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, dropdowns, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>what the workbook does, six editable shop settings, quick start, sheet guide, every input explained, formula notes, example-row notes, assumptions and limits, and a plain-language not-professional-advice note</p>
+        </div>
+        <div class="card">
+          <h3>Service call log</h3>
+          <p>up to 40 calls with automatic Call ID (SC-001 …), date received, customer, phone, service address, job type dropdown, priority dropdown, status dropdown, technician, scheduled and completed dates, labor hours, optional rate override, billing rate, labor charge, parts cost, parts billed, call total and notes, plus eight summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Parts inventory</h3>
+          <p>up to 40 parts with automatic Part ID (P-001 …), part name, category dropdown, supplier, stock on hand, reorder level, unit cost, optional markup %, sell price, stock value, used on Call ID dropdown, quantity used, used cost, used billed, stock after use, stock status and notes, plus seven summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Quotes &amp; invoices</h3>
+          <p>up to 40 invoices with automatic Invoice ID (INV-001 …), invoice date, Call ID dropdown, looked-up customer and job type, labor charge, parts cost, parts billed, trip fee, subtotal, discount, taxable subtotal, optional tax-rate override, effective tax rate, tax, total, amount paid, balance due, due date, payment status and notes, plus seven summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Trip fees</h3>
+          <p>up to 30 trip fees with automatic Trip ID (TR-001 …), date, Call ID dropdown, looked-up customer, fee type dropdown, base fee, surcharge, mileage charge, total trip fee, credited-to-repair flag, collected status and notes, plus six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Monthly profit</h3>
+          <p>reporting year, six monthly operating-cost inputs, a year-at-a-glance panel and a January–December table with labor revenue, parts revenue, trip fee revenue, discounts, total revenue, parts cost, operating costs, total costs, net profit and margin</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A plumbing business runs on small numbers that are easy to lose track of: which call the expansion tank went out on, what a fitting actually costs after markup, whether the after-hours trip fee was billed, who still owes on a net-14 invoice, and what the month really earned after parts and the van. This workbook keeps all of it in one connected Excel file so nothing gets re-entered twice and every total updates as you type.</p>
+<p>Start on <strong>Instructions</strong> and set your shop defaults once — hourly labor rate, trip fee, default parts markup, sales tax rate, payment terms and the as-of date. Every sheet reads from those six cells, and you can still override the rate, markup or tax on any individual row.</p>
+<p>Then log each call on <strong>Service call log</strong>: date received, customer, phone, service address, job type, priority, status, technician, scheduled and completed dates and labor hours. Pick a rate override only when a call bills above or below your default; the billing rate, labor charge, parts cost, parts billed and call total calculate automatically from the call&#39;s labor and the parts assigned to it. Eight summary tiles total calls logged, completed, open calls, labor hours, labor billed, parts billed, call value and average ticket.</p>
+<p><strong>Parts inventory</strong> keeps stock honest. List each part with category, supplier, stock on hand, reorder level, unit cost and an optional markup % (leave it blank to use your default). Sell price, stock value, used cost, used billed, stock after use and a stock status of OK, Reorder or Out of stock calculate per line. When a part goes out on a call, pick the Call ID from the dropdown and enter the quantity used — those figures roll up to that call and to the invoice.</p>
+<p><strong>Quotes &amp; invoices</strong> turns a call into a bill. Pick the Call ID and the customer, job type, labor charge, parts cost, parts billed and trip fee fill in. Add any discount, a tax-rate override and the amount paid, and the sheet calculates the subtotal, taxable subtotal, effective tax rate, tax, total, balance due, due date and a live payment status — Paid, Overdue, Partial or Unpaid — compared with your as-of date.</p>
+<p><strong>Trip fees</strong> records standard, after-hours, weekend, emergency and waived trip fees by call, with an optional surcharge and mileage charge. The total trip fee flows into the invoice for that call, and the summary shows fees logged, total fees, average fee, surcharges, waived fees and uncollected trip fees.</p>
+<p>Finally, <strong>Monthly profit</strong> pulls the invoiced labor, parts revenue, trip fee revenue, discounts and parts cost from Quotes &amp; invoices into a January–December statement for your reporting year, alongside six monthly operating costs. The year-at-a-glance panel totals revenue, costs, net profit, margin, average monthly profit and the best month.</p>
+<h3>How it works</h3>
+<p>Each working sheet starts with three fictional example rows shaded in yellow and marked &quot;(example)&quot; in the name or notes column, so every lookup, total and status is alive on day one. Delete those rows and add your own data; the blank rows below them already contain the formulas, number formats and dropdown validation.</p>
+<p>Dropdowns keep entries consistent across sheets: job type, priority and call status on Service call log; part category and the Call ID on Parts inventory; the Call ID on Quotes &amp; invoices and Trip fees; fee type, credited and collected flags on Trip fees. Cross-sheet lookups use INDEX/MATCH and SUMIFS wrapped in IFERROR so an unrecognised Call ID shows a clear message or blank instead of an error. Every calculated cell is a live formula, not a pasted number. No macros, no external links, no add-ins.</p>
+<h3>Good for</h3>
+<p>Plumbers and drain-cleaning technicians, solo owner-operators and two-truck shops, plumbing and heating service businesses, property maintenance teams that handle plumbing in-house, and anyone who wants calls, parts, invoices and monthly profit in one place instead of a paper ticket book and a shoebox of receipts.</p>
+<p><strong>A note on the sample data:</strong> the example shop, customers, phone numbers, addresses, parts, prices, hours, invoices and dates are fictional sample data for illustration only. Replace them with your own records. This workbook is a job-costing, invoicing and planning aid, not professional accounting, tax, legal or licensing advice; confirm tax rates, invoice requirements, warranty terms and record-keeping rules with a qualified professional in your area.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Excel to use it?</h3>
+          <p>It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins.</p>
+        </div>
+        <div class="qa">
+          <h3>How do parts costs reach the call and the invoice?</h3>
+          <p>Enter the Call ID and quantity used on Parts inventory. That part&#39;s used cost and used billed are summed into the call&#39;s Parts cost and Parts billed on Service call log, and Quotes &amp; invoices pulls both in when you pick the same Call ID.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the parts markup work?</h3>
+          <p>Enter a unit cost and an optional markup % on Parts inventory. Sell price = unit cost × (1 + markup %). Leave Markup % blank and the line uses the default parts markup on Instructions. Used billed = quantity used × sell price.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the trip fee get onto the invoice?</h3>
+          <p>Log a trip fee on Trip fees with the same Call ID as the invoice. Standard, After-hours, Weekend and Emergency use your default trip fee as the base; Waived sets it to zero. Add any surcharge and mileage charge and the total flows into the invoice for that call.</p>
+        </div>
+        <div class="qa">
+          <h3>How is payment status decided?</h3>
+          <p>Quotes &amp; invoices compares the balance due and due date with the as-of date on Instructions. A zero balance shows Paid; a due date before the as-of date shows Overdue; a part payment before the due date shows Partial; otherwise Unpaid. Update the as-of date whenever you review the workbook.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I change my hourly rate or tax rate without editing formulas?</h3>
+          <p>Yes. Instructions has editable settings for the hourly labor rate, trip fee, default parts markup, sales tax rate, payment terms and as-of date. Each call can still override the hourly rate, each part can override the markup, and each invoice can override the tax rate.</p>
+        </div>
+        <div class="qa">
+          <h3>Why does the example year show a loss on Monthly profit?</h3>
+          <p>The three example invoices are dated December 2026, so only December shows revenue while the example operating costs apply to all twelve months. Replace the examples with your own invoices across the year and the table updates automatically.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or tax advice?</h3>
+          <p>No. The workbook is a job-costing, invoicing and planning aid, not professional accounting, tax, legal or licensing advice. Check your tax treatment, invoice requirements and record-keeping rules with a qualified professional in your area.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the example rows real data?</h3>
+          <p>No. All example customers, phone numbers, addresses, parts, prices, hours, invoices and dates are fictional sample data for illustration. Replace them with your own records.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

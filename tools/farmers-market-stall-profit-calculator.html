@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farmers Market Stall Profit Calculator — Free Seller Tool | Fieldnote</title>
+<meta name="description" content="Free farmers market stall profit calculator: enter stall and travel fees, product cost and price, spoilage and an estimated units sold per market day to see profit per market day, monthly profit, margin and break-even units and price. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/farmers-market-stall-profit-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Farmers Market Stall Profit Calculator — Free Seller Tool | Fieldnote">
+<meta property="og:description" content="Free farmers market stall profit calculator: enter stall and travel fees, product cost and price, spoilage and an estimated units sold per market day to see profit per market day, monthly profit, margin and break-even units and price. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/farmers-market-stall-profit-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Farmers Market Stall Profit Calculator — Free Seller Tool | Fieldnote">
+<meta name="twitter:description" content="Free farmers market stall profit calculator: enter stall and travel fees, product cost and price, spoilage and an estimated units sold per market day to see profit per market day, monthly profit, margin and break-even units and price. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:14px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary .s strong{color:#fff}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-size:13px;background:#F1EDE5;padding:1px 5px;border-radius:5px;color:var(--ink)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .card,.cta-card2{padding:16px 14px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Free tools</a><span>/</span><span>Farmers Market Stall Profit Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Farmers market stall calculator · No sign-up</div>
+      <h1>Farmers Market Stall Profit Calculator</h1>
+      <p class="lede">Enter your stall and travel fees, product cost and selling price, spoilage and an estimate of how many units you will sell to see profit per market day, monthly profit, profit margin, break-even units per market day and the break-even price for your estimated volume.</p>
+      <p class="hero-note">Every input is editable and the defaults are a common starting point, not a quote: a $35 stall fee, $12 travel, $5 parking or permit, $6 setup supplies and $25 in monthly fixed costs; an $8.50 average selling price, $3.20 cost per unit, 2.9% selling fees and 5% spoilage; and 60 customers per market day, 25% conversion and 1.4 units per buyer. Market stall fees, pitch rules, payment fees and ingredient costs vary by market and season — enter the numbers from your own market agreement and receipts. The tool runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your market day</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Stall and travel fees</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="stall-fee">Stall fee per market day ($)</label>
+              <input id="stall-fee" type="number" inputmode="decimal" step="0.01" min="0" value="35" placeholder="35.00">
+              <span class="hint">What the market charges for your pitch or table for one market day.</span>
+            </div>
+            <div class="field">
+              <label for="market-days">Market days per month</label>
+              <input id="market-days" type="number" inputmode="numeric" step="1" min="1" value="4" placeholder="4">
+              <span class="hint">How many markets or market days you attend in a typical month.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="travel-cost">Travel / fuel per market day ($)</label>
+              <input id="travel-cost" type="number" inputmode="decimal" step="0.01" min="0" value="12" placeholder="12.00">
+              <span class="hint">Fuel, tolls, public transport or delivery of stock and equipment.</span>
+            </div>
+            <div class="field">
+              <label for="parking-permit">Parking / permit per market day ($)</label>
+              <input id="parking-permit" type="number" inputmode="decimal" step="0.01" min="0" value="5" placeholder="5.00">
+              <span class="hint">Parking, loading-zone fees, temporary permits or pitch insurance per day. Enter 0 if none.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="setup-supplies">Setup supplies per market day ($)</label>
+              <input id="setup-supplies" type="number" inputmode="decimal" step="0.01" min="0" value="6" placeholder="6.00">
+              <span class="hint">Bags, labels, table cover, ice packs, sample cups and other consumables you use each day.</span>
+            </div>
+            <div class="field">
+              <label for="monthly-fixed">Monthly fixed costs ($/mo)</label>
+              <input id="monthly-fixed" type="number" inputmode="decimal" step="0.01" min="0" value="25" placeholder="25.00">
+              <span class="hint">Insurance, licenses, website or card reader subscription, storage and other costs that recur every month. Enter 0 if none.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Product cost and price</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="price">Average selling price per unit ($)</label>
+              <input id="price" type="number" inputmode="decimal" step="0.01" min="0.01" value="8.50" placeholder="8.50">
+              <span class="hint">What one unit sells for. If you sell several sizes or products, use a weighted average price.</span>
+            </div>
+            <div class="field">
+              <label for="cost-per-unit">Cost per unit to make ($)</label>
+              <input id="cost-per-unit" type="number" inputmode="decimal" step="0.01" min="0" value="3.20" placeholder="3.20">
+              <span class="hint">Ingredients, packaging and label for one unit — your landed or batch cost per unit.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="fee-pct">Selling fees (%)</label>
+              <input id="fee-pct" type="number" inputmode="decimal" step="0.05" min="0" max="100" value="2.9" placeholder="2.9">
+              <span class="hint">Card reader fees or the market's commission on sales. Enter 0 if you take cash only or pay no percentage fee.</span>
+            </div>
+            <div class="field">
+              <label for="waste-pct">Spoilage / unsold waste (%)</label>
+              <input id="waste-pct" type="number" inputmode="decimal" step="0.5" min="0" max="99.9" value="5" placeholder="5">
+              <span class="hint">Share of what you make that does not sell and cannot be sold next time. Enter 0 if nothing is wasted.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Units sold estimate</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="customers">Customers per market day</label>
+              <input id="customers" type="number" inputmode="numeric" step="1" min="0" value="60" placeholder="60">
+              <span class="hint">People who stop at or pass your stall on a typical market day.</span>
+            </div>
+            <div class="field">
+              <label for="conversion">Conversion rate (% who buy)</label>
+              <input id="conversion" type="number" inputmode="decimal" step="1" min="0" max="100" value="25" placeholder="25">
+              <span class="hint">Share of those customers who buy something. Enter 0 to see your fixed costs only.</span>
+            </div>
+            <div class="field">
+              <label for="units-per-buyer">Units per buyer</label>
+              <input id="units-per-buyer" type="number" inputmode="decimal" step="0.1" min="0" value="1.4" placeholder="1.4">
+              <span class="hint">Average number of units each buying customer takes home.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:14px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="typical" aria-pressed="true">Typical Saturday stall</button>
+              <button type="button" class="preset-btn" data-preset="weekday">Small weekday market</button>
+              <button type="button" class="preset-btn" data-preset="highvolume">High-traffic market</button>
+              <button type="button" class="preset-btn" data-preset="zero">Zero-customer day</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate profit</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The stall profit breakdown</h2>
+          <p class="panel-sub" id="results-sub">For a $35.00 stall fee, $12.00 travel, $5.00 parking/permit and $6.00 setup supplies per market day over 4 market days a month, $25.00 monthly fixed costs, an $8.50 average price, $3.20 cost per unit, 2.9% selling fees, 5% spoilage, and 60 customers × 25% conversion × 1.4 units per buyer.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Profit per market day</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">Revenue minus product cost, fees and stall/travel costs</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Monthly profit</div>
+              <div class="v" id="out-monthly">—</div>
+              <div class="s" id="out-monthly-sub">After every stall, travel and monthly cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit margin</div>
+              <div class="v" id="out-margin">—</div>
+              <div class="s" id="out-margin-sub">Monthly profit ÷ monthly revenue</div>
+            </div>
+            <div class="stat">
+              <div class="k">Units sold per market day</div>
+              <div class="v" id="out-units">—</div>
+              <div class="s" id="out-units-sub">Customers × conversion × units per buyer</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even units per market day</div>
+              <div class="v" id="out-breakeven-units">—</div>
+              <div class="s" id="out-breakeven-units-sub">Units per day needed for $0 monthly profit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even price per unit</div>
+              <div class="v" id="out-breakeven-price">—</div>
+              <div class="s" id="out-breakeven-price-sub">Price for $0 profit at the estimated volume</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Farmers market stall profit breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Average selling price per unit</td><td class="num" id="bd-price">—</td></tr>
+                <tr><td>Cost per unit to make</td><td class="num" id="bd-cost">—</td></tr>
+                <tr><td>Spoilage / unsold waste <span id="bd-waste-rate"></span></td><td class="num" id="bd-waste">—</td></tr>
+                <tr class="sub"><td>Effective cost per sold unit</td><td class="num" id="bd-effective-cost">—</td></tr>
+                <tr><td>Selling fee per unit <span id="bd-fee-rate"></span></td><td class="num" id="bd-fee-unit">—</td></tr>
+                <tr class="sub"><td>Contribution per unit (price − fee − effective cost)</td><td class="num" id="bd-contribution">—</td></tr>
+                <tr><td>Customers per market day</td><td class="num" id="bd-customers">—</td></tr>
+                <tr><td>Conversion rate</td><td class="num" id="bd-conversion">—</td></tr>
+                <tr><td>Units per buyer</td><td class="num" id="bd-units-buyer">—</td></tr>
+                <tr class="sub"><td>Units sold per market day</td><td class="num" id="bd-units-day">—</td></tr>
+                <tr><td>Market days per month</td><td class="num" id="bd-days">—</td></tr>
+                <tr class="sub"><td>Units sold per month</td><td class="num" id="bd-units-month">—</td></tr>
+                <tr><td>Revenue per market day</td><td class="num" id="bd-revenue-day">—</td></tr>
+                <tr><td>Revenue per month</td><td class="num" id="bd-revenue-month">—</td></tr>
+                <tr><td>Product cost per market day</td><td class="num" id="bd-product-cost">—</td></tr>
+                <tr><td>Selling fees per market day</td><td class="num" id="bd-fees-day">—</td></tr>
+                <tr><td>Stall and travel fees per market day <span id="bd-stall-rate"></span></td><td class="num" id="bd-stall-travel">—</td></tr>
+                <tr class="sub"><td>Total costs per market day</td><td class="num" id="bd-costs-day">—</td></tr>
+                <tr class="total"><td>Profit per market day (revenue − costs)</td><td class="num" id="bd-profit-day">—</td></tr>
+                <tr><td>Monthly fixed costs</td><td class="num" id="bd-fixed-month">—</td></tr>
+                <tr><td>Total monthly costs</td><td class="num" id="bd-costs-month">—</td></tr>
+                <tr class="total"><td>Monthly profit (monthly revenue − total monthly costs)</td><td class="num" id="bd-profit-month">—</td></tr>
+                <tr><td>Profit margin (monthly profit ÷ monthly revenue)</td><td class="num" id="bd-margin">—</td></tr>
+                <tr><td>Break-even units per market day</td><td class="num" id="bd-breakeven-units">—</td></tr>
+                <tr><td>Break-even units per month</td><td class="num" id="bd-breakeven-units-month">—</td></tr>
+                <tr><td>Break-even price per unit at estimated volume</td><td class="num" id="bd-breakeven-price">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates based on the settings you enter. Stall fees, market commission, card processing rates, ingredient costs and waste vary by market, season and product — check your market agreement and receipts before setting prices or committing to a season. This tool is general information, not financial, tax or legal advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the farmers market stall profit calculator works</h2><span>Formulas, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Stall and travel fees</h3>
+          <p><strong>Stall and travel fees per market day = stall fee + travel / fuel + parking / permit + setup supplies.</strong> These are the costs you pay to set up and open the stall, whether or not you sell a single unit.</p>
+          <p><code>Fixed cost per market day = stall and travel fees + monthly fixed costs ÷ market days per month</code></p>
+          <p><code>Total monthly fixed costs = stall and travel fees × market days + monthly fixed costs</code></p>
+          <p>Spreading monthly fixed costs (insurance, licenses, subscriptions, storage) across your market days shows the true cost of each day at the stall.</p>
+        </div>
+        <div class="card">
+          <h3>Product cost, price and fees</h3>
+          <p><code>Effective cost per sold unit = cost per unit ÷ (1 − spoilage rate)</code> — if 5% of what you make is wasted, you need to make about 1.053 units to sell one, so each sale carries the cost of the waste.</p>
+          <p><code>Selling fee per unit = price × selling fee %</code></p>
+          <p><code>Contribution per unit = price − selling fee per unit − effective cost per sold unit</code></p>
+          <p>Contribution per unit is what each sale puts toward stall fees, travel and monthly fixed costs. Once those are covered, every additional unit sold adds contribution per unit to profit.</p>
+        </div>
+        <div class="card">
+          <h3>Units sold estimate and break-even</h3>
+          <p><code>Units sold per market day = customers × conversion % × units per buyer</code></p>
+          <p><code>Units sold per month = units sold per market day × market days per month</code></p>
+          <p><code>Revenue per month = units sold per month × price</code></p>
+          <p><code>Monthly profit = units sold per month × contribution per unit − total monthly fixed costs</code></p>
+          <p><code>Profit per market day = monthly profit ÷ market days per month</code></p>
+          <p><code>Profit margin = monthly profit ÷ monthly revenue</code> (shown as — when revenue is 0)</p>
+          <p><code>Break-even units per market day = fixed cost per market day ÷ contribution per unit</code> — only possible when contribution per unit is positive.</p>
+          <p><code>Break-even price per unit = (total monthly fixed costs + units sold per month × effective cost per sold unit) ÷ (units sold per month × (1 − selling fee %))</code> — the price at which your estimated volume covers every cost.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li><strong>Your numbers, not ours.</strong> Defaults are an editable example: $35 stall fee, $12 travel, $5 parking/permit, $6 setup supplies, $25 monthly fixed costs, $8.50 price, $3.20 cost per unit, 2.9% fees, 5% spoilage, 60 customers, 25% conversion and 1.4 units per buyer. Market fees, pitch rules and ingredient costs differ by market, region and season.</li>
+            <li><strong>One average product.</strong> The calculator models a single average unit. If you sell several products with different prices and margins, use a weighted average price and a weighted average cost, or run the calculator once per product.</li>
+            <li><strong>Spoilage is modeled on what you make.</strong> Waste % raises the effective cost per sold unit; it does not assign a value to unsold stock you keep for later. If you can preserve, freeze or sell leftovers later, lower the waste % to match.</li>
+            <li><strong>Fees apply to the sale price.</strong> Percentage fees are charged on revenue; flat per-transaction card fees are not modeled separately — fold an estimate of them into the selling fee % if your reader charges a fixed amount per sale.</li>
+            <li><strong>Not modeled:</strong> your own labor or time, stall equipment purchases (canopy, tables, scales), sales tax or VAT remittance, market-day discounts, wholesale or pre-orders, weather-driven demand swings and income tax. Use a conservative conversion rate for planning and check your market agreement for the real fees.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two market days you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: typical Saturday stall</h3>
+          <p>Stall fee $35.00, 4 market days a month, travel $12.00, parking/permit $5.00, setup supplies $6.00, monthly fixed costs $25.00; average price $8.50, cost per unit $3.20, selling fees 2.9%, spoilage 5%; 60 customers per day, 25% conversion, 1.4 units per buyer.</p>
+          <ul>
+            <li>Stall and travel fees per day: $35.00 + $12.00 + $5.00 + $6.00 = <strong>$58.00</strong></li>
+            <li>Fixed cost per market day: $58.00 + $25.00 ÷ 4 = <strong>$64.25</strong></li>
+            <li>Effective cost per sold unit: $3.20 ÷ 0.95 = <strong>$3.3684</strong></li>
+            <li>Selling fee per unit: $8.50 × 2.9% = <strong>$0.2465</strong></li>
+            <li>Contribution per unit: $8.50 − $0.2465 − $3.3684 = <strong>$4.8851</strong></li>
+            <li>Units sold per market day: 60 × 25% × 1.4 = <strong>21 units</strong></li>
+            <li>Revenue per market day: 21 × $8.50 = <strong>$178.50</strong>; per month 4 × $178.50 = <strong>$714.00</strong></li>
+            <li>Product cost per day: 21 × $3.3684 = <strong>$70.7368</strong>; selling fees per day: 21 × $0.2465 = <strong>$5.1765</strong></li>
+            <li>Total costs per market day: $70.7368 + $5.1765 + $58.00 = <strong>$133.9133</strong></li>
+            <li>Profit per market day: $178.50 − $133.9133 = <strong>$44.5867</strong> (about $44.59)</li>
+            <li>Monthly profit: 4 × $44.5867 − $25.00 = <strong>$153.35</strong>; profit margin: $153.35 ÷ $714.00 = <strong>21.48%</strong></li>
+            <li>Break-even units per market day: $64.25 ÷ $4.8851 = <strong>13.15 units</strong> (13.2 if you round up to whole units)</li>
+            <li>Break-even price at 21 units per day: ($257.00 + 84 × $3.3684) ÷ (84 × 0.971) = $539.9474 ÷ $81.564 = <strong>$6.62</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: small weekday market (loss)</h3>
+          <p>Stall fee $25.00, 2 market days a month, travel $10.00, parking/permit $0.00, setup supplies $4.00, monthly fixed costs $15.00; average price $6.00, cost per unit $2.50, selling fees 2.5%, spoilage 8%; 35 customers per day, 20% conversion, 1.2 units per buyer.</p>
+          <ul>
+            <li>Stall and travel fees per day: $25.00 + $10.00 + $0.00 + $4.00 = <strong>$39.00</strong></li>
+            <li>Fixed cost per market day: $39.00 + $15.00 ÷ 2 = <strong>$46.50</strong></li>
+            <li>Effective cost per sold unit: $2.50 ÷ 0.92 = <strong>$2.7174</strong></li>
+            <li>Selling fee per unit: $6.00 × 2.5% = <strong>$0.15</strong></li>
+            <li>Contribution per unit: $6.00 − $0.15 − $2.7174 = <strong>$3.1326</strong></li>
+            <li>Units sold per market day: 35 × 20% × 1.2 = <strong>8.4 units</strong></li>
+            <li>Revenue per market day: 8.4 × $6.00 = <strong>$50.40</strong>; per month 2 × $50.40 = <strong>$100.80</strong></li>
+            <li>Product cost per day: 8.4 × $2.7174 = <strong>$22.8261</strong>; selling fees per day: 8.4 × $0.15 = <strong>$1.26</strong></li>
+            <li>Total costs per market day: $22.8261 + $1.26 + $39.00 = <strong>$63.0861</strong></li>
+            <li>Profit per market day: $50.40 − $63.0861 = <strong>−$12.6861</strong> (a loss of about $12.69 per day)</li>
+            <li>Monthly profit: 2 × (−$12.6861) − $15.00 = <strong>−$40.37</strong>; profit margin: −$40.37 ÷ $100.80 = <strong>−40.05%</strong></li>
+            <li>Break-even units per market day: $46.50 ÷ $3.1326 = <strong>14.84 units</strong> — more than double the 8.4 units estimated</li>
+            <li>Break-even price at 8.4 units per day: ($93.00 + 16.8 × $2.7174) ÷ (16.8 × 0.975) = $138.6522 ÷ $16.38 = <strong>$8.46</strong></li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your market numbers organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track market sales, stall fees, travel, ingredient costs and monthly fixed costs in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step if you sell at farmers markets, craft fairs or online and want one place for every sale and expense.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function parseNumber(value, label, required) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      if (required) {
+        errors.push(label + " is required.");
+        return null;
+      }
+      return 0;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var stallFee = parseNumber(src.stallFee, "Stall fee per market day", false);
+  var marketDays = parseNumber(src.marketDays, "Market days per month", true);
+  var travelCost = parseNumber(src.travelCost, "Travel / fuel per market day", false);
+  var parkingPermit = parseNumber(src.parkingPermit, "Parking / permit per market day", false);
+  var setupSupplies = parseNumber(src.setupSupplies, "Setup supplies per market day", false);
+  var monthlyFixed = parseNumber(src.monthlyFixed, "Monthly fixed costs", false);
+  var price = parseNumber(src.price, "Average selling price per unit", true);
+  var costPerUnit = parseNumber(src.costPerUnit, "Cost per unit to make", true);
+  var feePct = parseNumber(src.feePct, "Selling fee %", false);
+  var wastePct = parseNumber(src.wastePct, "Spoilage / unsold waste %", false);
+  var customers = parseNumber(src.customers, "Customers per market day", false);
+  var conversionPct = parseNumber(src.conversionPct, "Conversion rate %", false);
+  var unitsPerBuyer = parseNumber(src.unitsPerBuyer, "Units per buyer", false);
+
+  if (price !== null) {
+    if (price <= 0) errors.push("Average selling price must be greater than 0.");
+    else if (price > 1000000) errors.push("Average selling price must be $1,000,000 or less.");
+  }
+  if (costPerUnit !== null) {
+    if (costPerUnit < 0) errors.push("Cost per unit cannot be negative.");
+    else if (costPerUnit > 1000000) errors.push("Cost per unit must be $1,000,000 or less.");
+  }
+  if (marketDays !== null) {
+    if (marketDays < 1) errors.push("Market days per month must be at least 1.");
+    else if (marketDays > 100) errors.push("Market days per month must be 100 or less.");
+  }
+  if (stallFee !== null) {
+    if (stallFee < 0) errors.push("Stall fee cannot be negative.");
+    else if (stallFee > 1000000) errors.push("Stall fee must be $1,000,000 or less.");
+  }
+  if (travelCost !== null) {
+    if (travelCost < 0) errors.push("Travel / fuel cannot be negative.");
+    else if (travelCost > 1000000) errors.push("Travel / fuel must be $1,000,000 or less.");
+  }
+  if (parkingPermit !== null) {
+    if (parkingPermit < 0) errors.push("Parking / permit cannot be negative.");
+    else if (parkingPermit > 1000000) errors.push("Parking / permit must be $1,000,000 or less.");
+  }
+  if (setupSupplies !== null) {
+    if (setupSupplies < 0) errors.push("Setup supplies cannot be negative.");
+    else if (setupSupplies > 1000000) errors.push("Setup supplies must be $1,000,000 or less.");
+  }
+  if (monthlyFixed !== null) {
+    if (monthlyFixed < 0) errors.push("Monthly fixed costs cannot be negative.");
+    else if (monthlyFixed > 10000000) errors.push("Monthly fixed costs must be $10,000,000 or less.");
+  }
+  if (feePct !== null) {
+    if (feePct < 0) errors.push("Selling fee % cannot be negative.");
+    else if (feePct > 100) errors.push("Selling fee % must be between 0 and 100.");
+  }
+  if (wastePct !== null) {
+    if (wastePct < 0) errors.push("Spoilage / unsold waste % cannot be negative.");
+    else if (wastePct >= 100) errors.push("Spoilage / unsold waste % must be less than 100.");
+  }
+  if (customers !== null) {
+    if (customers < 0) errors.push("Customers per market day cannot be negative.");
+    else if (customers > 1000000) errors.push("Customers per market day must be 1,000,000 or less.");
+  }
+  if (conversionPct !== null) {
+    if (conversionPct < 0) errors.push("Conversion rate % cannot be negative.");
+    else if (conversionPct > 100) errors.push("Conversion rate % must be between 0 and 100.");
+  }
+  if (unitsPerBuyer !== null) {
+    if (unitsPerBuyer < 0) errors.push("Units per buyer cannot be negative.");
+    else if (unitsPerBuyer > 1000) errors.push("Units per buyer must be 1,000 or less.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var feeRate = feePct / 100;
+  var wasteRate = wastePct / 100;
+  var conversionRate = conversionPct / 100;
+
+  var effectiveCostPerUnit = costPerUnit / (1 - wasteRate);
+  var sellingFeePerUnit = price * feeRate;
+  var contributionPerUnit = price - sellingFeePerUnit - effectiveCostPerUnit;
+
+  var unitsPerDay = customers * conversionRate * unitsPerBuyer;
+  var unitsPerMonth = unitsPerDay * marketDays;
+  var revenuePerDay = unitsPerDay * price;
+  var revenuePerMonth = unitsPerMonth * price;
+  var productCostPerDay = unitsPerDay * effectiveCostPerUnit;
+  var sellingFeesPerDay = unitsPerDay * sellingFeePerUnit;
+
+  var stallTravelPerDay = stallFee + travelCost + parkingPermit + setupSupplies;
+  var fixedPerDay = stallTravelPerDay + monthlyFixed / marketDays;
+  var totalCostsPerDay = productCostPerDay + sellingFeesPerDay + fixedPerDay;
+  var profitPerDay = revenuePerDay - totalCostsPerDay;
+
+  var totalMonthlyFixedCosts = stallTravelPerDay * marketDays + monthlyFixed;
+  var totalMonthlyCosts = productCostPerDay * marketDays + sellingFeesPerDay * marketDays + totalMonthlyFixedCosts;
+  var monthlyProfit = revenuePerMonth - totalMonthlyCosts;
+  var profitMargin = revenuePerMonth > 0 ? monthlyProfit / revenuePerMonth : null;
+  var contributionMarginRatio = price > 0 ? contributionPerUnit / price : null;
+
+  var breakEvenUnitsPerDay = contributionPerUnit > 0 ? fixedPerDay / contributionPerUnit : null;
+  var breakEvenUnitsPerMonth = breakEvenUnitsPerDay === null ? null : breakEvenUnitsPerDay * marketDays;
+  var breakEvenPrice = null;
+  if (unitsPerMonth > 0 && feeRate < 1) {
+    breakEvenPrice = (totalMonthlyFixedCosts + unitsPerMonth * effectiveCostPerUnit) / (unitsPerMonth * (1 - feeRate));
+  }
+
+  function money(n) {
+    return (n < 0 ? "-$" : "$") + Math.abs(n).toFixed(2);
+  }
+  var guidance = "At an estimated " + unitsPerDay.toFixed(1) + " units sold per market day (" + unitsPerMonth.toFixed(1) + " units a month across " + marketDays + " market days), revenue is $" + revenuePerMonth.toFixed(2) + " a month and " + (profitMargin === null ? "profit margin cannot be calculated" : "profit margin is " + (profitMargin * 100).toFixed(1) + "%") + ". ";
+  guidance += "Stall and travel fees are $" + stallTravelPerDay.toFixed(2) + " per market day ($" + (stallTravelPerDay * marketDays).toFixed(2) + " a month), plus $" + monthlyFixed.toFixed(2) + " in monthly fixed costs. ";
+  guidance += "After $" + (productCostPerDay * marketDays).toFixed(2) + " in product cost and $" + (sellingFeesPerDay * marketDays).toFixed(2) + " in selling fees, monthly profit is " + money(monthlyProfit) + " — about " + money(profitPerDay) + " per market day. ";
+  if (breakEvenUnitsPerDay === null) {
+    guidance += "Each unit contributes $" + contributionPerUnit.toFixed(2) + " toward stall and travel fees, so no sales volume can break even at this price and cost — raise the price or lower the unit cost.";
+  } else {
+    guidance += "You need about " + breakEvenUnitsPerDay.toFixed(1) + " units per market day (" + breakEvenUnitsPerMonth.toFixed(1) + " a month) to cover every cost.";
+    if (breakEvenPrice !== null) {
+      guidance += " At the estimated " + unitsPerMonth.toFixed(1) + " units a month, the break-even price is $" + breakEvenPrice.toFixed(2) + " per unit.";
+    } else {
+      guidance += " With zero estimated sales there is no break-even price at this volume.";
+    }
+  }
+
+  if (unitsPerDay === 0) {
+    warnings.push("Estimated units sold is 0, so the stall only carries its costs. Enter customers, conversion and units per buyer to estimate sales.");
+  }
+  if (contributionPerUnit <= 0) {
+    warnings.push("After product cost and selling fees, each unit contributes $" + contributionPerUnit.toFixed(2) + " toward stall and travel fees — selling more cannot cover the stall at this price and cost.");
+  }
+  if (monthlyProfit < 0) {
+    if (breakEvenUnitsPerDay === null) {
+      warnings.push("This stall loses $" + Math.abs(monthlyProfit).toFixed(2) + " a month at these numbers, and no sales volume can break even while each unit contributes $" + contributionPerUnit.toFixed(2) + ".");
+    } else {
+      warnings.push("This stall loses $" + Math.abs(monthlyProfit).toFixed(2) + " a month at these numbers. At the current price you need about " + breakEvenUnitsPerDay.toFixed(1) + " units per market day to break even.");
+    }
+  }
+  if (monthlyProfit >= 0 && profitMargin !== null && profitMargin < 0.1) {
+    warnings.push("This is a thin margin (" + (profitMargin * 100).toFixed(1) + "% of revenue). Check stall fees, spoilage and conversion assumptions before committing to more market days.");
+  }
+  if (marketDays < 2 && monthlyFixed > 0) {
+    warnings.push("Monthly fixed costs are spread over only " + marketDays + " market day(s), so each market day carries a large share of them.");
+  }
+  if (wastePct >= 15) {
+    warnings.push("Spoilage is " + wastePct + "% of what you make, so each sold unit effectively costs $" + effectiveCostPerUnit.toFixed(2) + " instead of $" + costPerUnit.toFixed(2) + ".");
+  }
+
+  var summary = [
+    "Farmers market stall profit estimate",
+    "Stall fee per market day: $" + stallFee.toFixed(2),
+    "Market days per month: " + marketDays,
+    "Travel / fuel per market day: $" + travelCost.toFixed(2),
+    "Parking / permit per market day: $" + parkingPermit.toFixed(2),
+    "Setup supplies per market day: $" + setupSupplies.toFixed(2),
+    "Stall and travel fees per market day: $" + stallTravelPerDay.toFixed(2),
+    "Monthly fixed costs: $" + monthlyFixed.toFixed(2),
+    "Average selling price per unit: $" + price.toFixed(2),
+    "Cost per unit to make: $" + costPerUnit.toFixed(2),
+    "Selling fee %: " + feePct + "%",
+    "Spoilage / unsold waste %: " + wastePct + "%",
+    "Effective cost per sold unit: $" + effectiveCostPerUnit.toFixed(4),
+    "Selling fee per unit: $" + sellingFeePerUnit.toFixed(4),
+    "Contribution per unit: $" + contributionPerUnit.toFixed(4),
+    "Customers per market day: " + customers,
+    "Conversion rate: " + conversionPct + "%",
+    "Units per buyer: " + unitsPerBuyer,
+    "Units sold per market day: " + unitsPerDay.toFixed(2),
+    "Units sold per month: " + unitsPerMonth.toFixed(2),
+    "Revenue per market day: $" + revenuePerDay.toFixed(2),
+    "Revenue per month: $" + revenuePerMonth.toFixed(2),
+    "Product cost per market day: $" + productCostPerDay.toFixed(2),
+    "Selling fees per market day: $" + sellingFeesPerDay.toFixed(2),
+    "Total costs per market day: $" + totalCostsPerDay.toFixed(2),
+    "Profit per market day: " + money(profitPerDay),
+    "Total monthly costs: $" + totalMonthlyCosts.toFixed(2),
+    "Monthly profit: " + money(monthlyProfit),
+    "Profit margin: " + (profitMargin === null ? "not available (no revenue)" : (profitMargin * 100).toFixed(2) + "%"),
+    "Break-even units per market day: " + (breakEvenUnitsPerDay === null ? "not reachable (contribution per unit is $0 or less)" : breakEvenUnitsPerDay.toFixed(2)),
+    "Break-even price per unit at estimated volume: " + (breakEvenPrice === null ? "not available (zero estimated units)" : "$" + breakEvenPrice.toFixed(2)),
+    "Estimate only — check your market agreement, card fees and receipts before setting prices."
+  ].join("\n");
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      stallFee: stallFee,
+      marketDays: marketDays,
+      travelCost: travelCost,
+      parkingPermit: parkingPermit,
+      setupSupplies: setupSupplies,
+      monthlyFixed: monthlyFixed,
+      price: price,
+      costPerUnit: costPerUnit,
+      feePct: feePct,
+      wastePct: wastePct,
+      customers: customers,
+      conversionPct: conversionPct,
+      unitsPerBuyer: unitsPerBuyer,
+      feeRate: feeRate,
+      wasteRate: wasteRate,
+      effectiveCostPerUnit: effectiveCostPerUnit,
+      sellingFeePerUnit: sellingFeePerUnit,
+      contributionPerUnit: contributionPerUnit,
+      contributionMarginRatio: contributionMarginRatio,
+      unitsPerDay: unitsPerDay,
+      unitsPerMonth: unitsPerMonth,
+      revenuePerDay: revenuePerDay,
+      revenuePerMonth: revenuePerMonth,
+      productCostPerDay: productCostPerDay,
+      sellingFeesPerDay: sellingFeesPerDay,
+      stallTravelPerDay: stallTravelPerDay,
+      fixedPerDay: fixedPerDay,
+      totalCostsPerDay: totalCostsPerDay,
+      profitPerDay: profitPerDay,
+      totalMonthlyFixedCosts: totalMonthlyFixedCosts,
+      totalMonthlyCosts: totalMonthlyCosts,
+      monthlyProfit: monthlyProfit,
+      profitMargin: profitMargin,
+      breakEvenUnitsPerDay: breakEvenUnitsPerDay,
+      breakEvenUnitsPerMonth: breakEvenUnitsPerMonth,
+      breakEvenPrice: breakEvenPrice,
+      breakEvenPossible: breakEvenUnitsPerDay !== null,
+      breakEvenPricePossible: breakEvenPrice !== null,
+      guidance: guidance,
+      summary: summary
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var stallEl = $("stall-fee"), daysEl = $("market-days"), travelEl = $("travel-cost"), parkingEl = $("parking-permit"), setupEl = $("setup-supplies"), fixedEl = $("monthly-fixed");
+  var priceEl = $("price"), costEl = $("cost-per-unit"), feeEl = $("fee-pct"), wasteEl = $("waste-pct");
+  var customersEl = $("customers"), conversionEl = $("conversion"), unitsBuyerEl = $("units-per-buyer");
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var guidanceEl = $("guidance-note"), msgEl = $("result-message"), warnEl = $("warning-message"), copyStatus = $("copy-status");
+  var fields = [stallEl, daysEl, travelEl, parkingEl, setupEl, fixedEl, priceEl, costEl, feeEl, wasteEl, customersEl, conversionEl, unitsBuyerEl];
+
+  var PRESETS = {
+    typical: { stallFee: "35", marketDays: "4", travelCost: "12", parkingPermit: "5", setupSupplies: "6", monthlyFixed: "25", price: "8.50", costPerUnit: "3.20", feePct: "2.9", wastePct: "5", customers: "60", conversionPct: "25", unitsPerBuyer: "1.4" },
+    weekday: { stallFee: "25", marketDays: "2", travelCost: "10", parkingPermit: "0", setupSupplies: "4", monthlyFixed: "15", price: "6.00", costPerUnit: "2.50", feePct: "2.5", wastePct: "8", customers: "35", conversionPct: "20", unitsPerBuyer: "1.2" },
+    highvolume: { stallFee: "50", marketDays: "5", travelCost: "15", parkingPermit: "8", setupSupplies: "7", monthlyFixed: "40", price: "12.00", costPerUnit: "4.00", feePct: "3", wastePct: "4", customers: "120", conversionPct: "30", unitsPerBuyer: "1.5" },
+    zero: { stallFee: "35", marketDays: "4", travelCost: "12", parkingPermit: "5", setupSupplies: "6", monthlyFixed: "25", price: "8.50", costPerUnit: "3.20", feePct: "2.9", wastePct: "5", customers: "0", conversionPct: "25", unitsPerBuyer: "1.4" }
+  };
+
+  function fmtUsd(n) {
+    var neg = n < 0;
+    var abs = Math.abs(n);
+    var s = abs.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return (neg ? "-$" : "$") + s;
+  }
+  function fmtPct(n) { return (n * 100).toFixed(2) + "%"; }
+  function fmtUnits(n) { return n.toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 2 }); }
+
+  function applyPreset(name) {
+    var p = PRESETS[name] || PRESETS.typical;
+    stallEl.value = p.stallFee; daysEl.value = p.marketDays; travelEl.value = p.travelCost; parkingEl.value = p.parkingPermit; setupEl.value = p.setupSupplies; fixedEl.value = p.monthlyFixed;
+    priceEl.value = p.price; costEl.value = p.costPerUnit; feeEl.value = p.feePct; wasteEl.value = p.wastePct;
+    customersEl.value = p.customers; conversionEl.value = p.conversionPct; unitsBuyerEl.value = p.unitsPerBuyer;
+    presets.forEach(function (btn) { btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === name ? "true" : "false"); });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.innerHTML = "";
+    msgEl.hidden = errors.length === 0;
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    warnEl.innerHTML = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = ["out-profit", "out-profit-sub", "out-monthly", "out-monthly-sub", "out-margin", "out-margin-sub", "out-units", "out-units-sub", "out-breakeven-units", "out-breakeven-units-sub", "out-breakeven-price", "out-breakeven-price-sub",
+    "bd-price", "bd-cost", "bd-waste-rate", "bd-waste", "bd-effective-cost", "bd-fee-rate", "bd-fee-unit", "bd-contribution", "bd-customers", "bd-conversion", "bd-units-buyer", "bd-units-day", "bd-days", "bd-units-month", "bd-revenue-day", "bd-revenue-month", "bd-product-cost", "bd-fees-day", "bd-stall-rate", "bd-stall-travel", "bd-costs-day", "bd-profit-day", "bd-fixed-month", "bd-costs-month", "bd-profit-month", "bd-margin", "bd-breakeven-units", "bd-breakeven-units-month", "bd-breakeven-price"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-profit-sub").textContent = "Revenue minus product cost, fees and stall/travel costs";
+    $("out-monthly-sub").textContent = "After every stall, travel and monthly cost";
+    $("out-margin-sub").textContent = "Monthly profit ÷ monthly revenue";
+    $("out-units-sub").textContent = "Customers × conversion × units per buyer";
+    $("out-breakeven-units-sub").textContent = "Units per day needed for $0 monthly profit";
+    $("out-breakeven-price-sub").textContent = "Price for $0 profit at the estimated volume";
+    guidanceEl.textContent = "Fix the inputs above to see the stall profit breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var result = window.calcTool({
+      stallFee: stallEl.value,
+      marketDays: daysEl.value,
+      travelCost: travelEl.value,
+      parkingPermit: parkingEl.value,
+      setupSupplies: setupEl.value,
+      monthlyFixed: fixedEl.value,
+      price: priceEl.value,
+      costPerUnit: costEl.value,
+      feePct: feeEl.value,
+      wastePct: wasteEl.value,
+      customers: customersEl.value,
+      conversionPct: conversionEl.value,
+      unitsPerBuyer: unitsBuyerEl.value
+    });
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid stall details to see the profit breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "For a " + fmtUsd(v.stallFee) + " stall fee, " + fmtUsd(v.travelCost) + " travel, " + fmtUsd(v.parkingPermit) + " parking/permit and " + fmtUsd(v.setupSupplies) + " setup supplies per market day over " + v.marketDays + " market days a month, " + fmtUsd(v.monthlyFixed) + " monthly fixed costs, an " + fmtUsd(v.price) + " average price, " + fmtUsd(v.costPerUnit) + " cost per unit, " + v.feePct + "% selling fees, " + v.wastePct + "% spoilage, and " + v.customers + " customers × " + v.conversionPct + "% conversion × " + v.unitsPerBuyer + " units per buyer.";
+
+    $("out-profit").textContent = fmtUsd(v.profitPerDay);
+    $("out-profit-sub").textContent = v.profitPerDay < 0 ? "Loss per market day after product cost, fees and stall/travel costs" : "Revenue per market day minus product cost, fees and stall/travel costs";
+    $("out-monthly").textContent = fmtUsd(v.monthlyProfit);
+    $("out-monthly-sub").textContent = v.monthlyProfit < 0 ? "Loss per month after every stall, travel and monthly cost" : "After every stall, travel and monthly cost";
+    $("out-margin").textContent = v.profitMargin === null ? "—" : fmtPct(v.profitMargin);
+    $("out-margin-sub").textContent = v.profitMargin === null ? "No revenue at zero estimated sales" : "Monthly profit ÷ monthly revenue of " + fmtUsd(v.revenuePerMonth);
+    $("out-units").textContent = fmtUnits(v.unitsPerDay);
+    $("out-units-sub").textContent = v.customers + " customers × " + v.conversionPct + "% × " + v.unitsPerBuyer + " units per buyer";
+    $("out-breakeven-units").textContent = v.breakEvenUnitsPerDay === null ? "Not reachable" : fmtUnits(v.breakEvenUnitsPerDay);
+    $("out-breakeven-units-sub").textContent = v.breakEvenUnitsPerDay === null ? "Each unit contributes $0 or less toward stall fees" : "Units per day needed for $0 monthly profit";
+    $("out-breakeven-price").textContent = v.breakEvenPrice === null ? "Not available" : fmtUsd(v.breakEvenPrice);
+    $("out-breakeven-price-sub").textContent = v.breakEvenPrice === null ? "Enter estimated sales above 0 to see a break-even price" : "Price for $0 profit at " + fmtUnits(v.unitsPerMonth) + " units a month";
+    guidanceEl.textContent = v.guidance;
+
+    $("bd-price").textContent = fmtUsd(v.price);
+    $("bd-cost").textContent = fmtUsd(v.costPerUnit);
+    $("bd-waste-rate").textContent = "— " + v.wastePct + "% of units made";
+    $("bd-waste").textContent = fmtUsd(v.effectiveCostPerUnit - v.costPerUnit);
+    $("bd-effective-cost").textContent = fmtUsd(v.effectiveCostPerUnit);
+    $("bd-fee-rate").textContent = "— " + v.feePct + "% of price";
+    $("bd-fee-unit").textContent = fmtUsd(v.sellingFeePerUnit);
+    $("bd-contribution").textContent = fmtUsd(v.contributionPerUnit);
+    $("bd-customers").textContent = String(v.customers);
+    $("bd-conversion").textContent = v.conversionPct + "%";
+    $("bd-units-buyer").textContent = String(v.unitsPerBuyer);
+    $("bd-units-day").textContent = fmtUnits(v.unitsPerDay);
+    $("bd-days").textContent = String(v.marketDays);
+    $("bd-units-month").textContent = fmtUnits(v.unitsPerMonth);
+    $("bd-revenue-day").textContent = fmtUsd(v.revenuePerDay);
+    $("bd-revenue-month").textContent = fmtUsd(v.revenuePerMonth);
+    $("bd-product-cost").textContent = fmtUsd(v.productCostPerDay);
+    $("bd-fees-day").textContent = fmtUsd(v.sellingFeesPerDay);
+    $("bd-stall-rate").textContent = "— " + fmtUsd(v.stallFee) + " + " + fmtUsd(v.travelCost) + " + " + fmtUsd(v.parkingPermit) + " + " + fmtUsd(v.setupSupplies);
+    $("bd-stall-travel").textContent = fmtUsd(v.stallTravelPerDay);
+    $("bd-costs-day").textContent = fmtUsd(v.totalCostsPerDay);
+    $("bd-profit-day").textContent = fmtUsd(v.profitPerDay);
+    $("bd-fixed-month").textContent = fmtUsd(v.monthlyFixed);
+    $("bd-costs-month").textContent = fmtUsd(v.totalMonthlyCosts);
+    $("bd-profit-month").textContent = fmtUsd(v.monthlyProfit);
+    $("bd-margin").textContent = v.profitMargin === null ? "—" : fmtPct(v.profitMargin);
+    $("bd-breakeven-units").textContent = v.breakEvenUnitsPerDay === null ? "Not reachable" : fmtUnits(v.breakEvenUnitsPerDay);
+    $("bd-breakeven-units-month").textContent = v.breakEvenUnitsPerMonth === null ? "Not reachable" : fmtUnits(v.breakEvenUnitsPerMonth);
+    $("bd-breakeven-price").textContent = v.breakEvenPrice === null ? "Not available" : fmtUsd(v.breakEvenPrice);
+
+    lastSummary = v.summary;
+    copyStatus.textContent = "";
+  }
+
+  fields.forEach(function (el) {
+    el.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+  });
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () { applyPreset(btn.getAttribute("data-preset")); calculate(); });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () { applyPreset("typical"); calculate(); copyStatus.textContent = ""; });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) { copyStatus.textContent = "Nothing to copy yet — fix the inputs first."; return; }
+    function done() { copyStatus.textContent = "Result copied to clipboard."; }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { copyStatus.textContent = "Copy failed — select the numbers and copy manually."; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  applyPreset("typical");
+  calculate();
+})();
+</script>
+</body>
+</html>

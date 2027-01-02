@@ -1,0 +1,378 @@
+{
+  "page": "store/site/reviews/ghost-vs-substack.html",
+  "primary_keyword": "ghost vs substack",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, fees, domain, design, membership, migration and export facts were checked against Ghost's and Substack's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans and fees change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Ghost's or Substack's official pricing, comparison, help and documentation pages are included. Each claim records the source URL, checked date, the value displayed on the page and quoted wording or values from the source. Ghost(Pro) prices are quoted from ghost.org/pricing/ at the 1,000-member base shown on the page; the Starter toggle script on that page shows '15' for annual billing and '18' for monthly billing. Substack figures are quoted from substack.com/pricing (last updated November 19, 2026) and substack.com/compare/substack-vs-ghost (last updated November 23, 2026). Where a page states a vendor's own characterization (for example support response claims or discovery-network share), the claim is attributed to that page and labelled as the provider's statement. Pros, cons and verdicts are editorial assessments based on these cited facts, not hands-on lab scores, user surveys or ratings.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:ghost:pricing}}",
+      "program": "Ghost",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:ghost:signup}}",
+      "program": "Ghost",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:substack:pricing}}",
+      "program": "Substack",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:substack:signup}}",
+      "program": "Substack",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "g-starter-price",
+      "provider": "Ghost",
+      "claim": "Ghost(Pro) Starter plan price",
+      "value": "$15/month billed yearly; $18/month billed monthly, at the 1,000-member base",
+      "quote": "Starter — $15 USD / mo (Billed yearly). The page's price element is data-price=\"starter\" x-text=\"showAnnual ? '15' : '18'\".",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-publisher-price",
+      "provider": "Ghost",
+      "claim": "Ghost(Pro) Publisher plan price",
+      "value": "$29/month billed yearly, at the 1,000-member base",
+      "quote": "Publisher — $29 USD / mo (Billed yearly).",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-business-price",
+      "provider": "Ghost",
+      "claim": "Ghost(Pro) Business plan price",
+      "value": "$199/month billed yearly, at the 1,000-member base",
+      "quote": "Business — $199 USD / mo (Billed yearly).",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-no-payment-fees",
+      "provider": "Ghost",
+      "claim": "Ghost(Pro) payment-fee positioning",
+      "value": "No payment fees; upgrade, downgrade or cancel anytime",
+      "quote": "No payment fees — upgrade, downgrade, or cancel anytime.",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-zero-transaction-fees",
+      "provider": "Ghost",
+      "claim": "Ghost platform transaction fee",
+      "value": "0% transaction fees; only Stripe's own processing fees (2.9% + 30¢) apply",
+      "quote": "Ghost charges 0% transaction fees. Your Ghost site is connected directly to your own Stripe account and we don't charge any extra transaction fees. The only fees you'll need to pay are Stripe's own processing fees (2.9% + 30¢). Beyond that, all of your revenue is yours to keep.",
+      "source_url": "https://ghost.org/help/are-there-really-no-transaction-fees/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-starter-features",
+      "provider": "Ghost",
+      "claim": "Features included on Ghost(Pro) Starter",
+      "value": "Own website, free custom domain, email newsletter, simple design settings, 1,000 members (paid subscriptions and custom themes are not listed)",
+      "quote": "Starter — For solo blogs & newsletters — Features: Your own website; Free custom domain [NEW]; Email newsletter; Simple design settings; 1,000 members.",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-publisher-features",
+      "provider": "Ghost",
+      "claim": "Features included on Ghost(Pro) Publisher",
+      "value": "3 staff users, custom themes, 8,000+ integrations, paid subscriptions, advanced analytics, custom fields, 1,000 members",
+      "quote": "Publisher — For custom publications — Features: 3 staff users; Custom themes; 8,000+ integrations; Paid subscriptions; Advanced analytics; Custom fields; 1,000 members.",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-business-features",
+      "provider": "Ghost",
+      "claim": "Features included on Ghost(Pro) Business",
+      "value": "15 staff users, priority support, higher usage limits, early access to features, 1,000 members",
+      "quote": "Business — For teams scaling up — Features: 15 staff users; Priority support; Higher usage limits; Early access to features; 1,000 members.",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-staff-users",
+      "provider": "Ghost",
+      "claim": "Staff users included by Ghost(Pro) plan",
+      "value": "Starter 1; Publisher 3; Business 15; Custom Unlimited",
+      "quote": "Staff users: 1 | 3 | 15 | Unlimited.",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-marketplace-themes",
+      "provider": "Ghost",
+      "claim": "Marketplace theme access by Ghost(Pro) plan",
+      "value": "Marketplace themes not included on Starter; included on Publisher, Business and Custom",
+      "quote": "Marketplace themes: Starter – No; Publisher, Business, Custom – Yes.",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-custom-domain-free",
+      "provider": "Ghost",
+      "claim": "Custom domain inclusion on Ghost(Pro)",
+      "value": "Free custom domain on all Ghost(Pro) plans, plus a free ghost.io subdomain by default",
+      "quote": "Free custom domain [NEW] ... All Ghost(Pro) sites come with a free ghost.io subdomain by default, and also support the use of any custom domain name via a CNAME DNS record.",
+      "source_url": "https://ghost.org/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-custom-domain-setup",
+      "provider": "Ghost",
+      "claim": "How a custom domain is connected on Ghost(Pro)",
+      "value": "Map any domain you own by adding CNAME and A DNS records; SSL certificate provided automatically",
+      "quote": "If you would like to make your site memorable and easy to find with a branded custom domain, then you can map any domain you own directly to your Ghost(Pro) publication. This is done by adding CNAME and A records within your domain's DNS settings. ... All Ghost(Pro) sites will automatically be provided with an SSL certificate by default, which simplifies the process and ensures you site is secure.",
+      "source_url": "https://ghost.org/help/using-custom-domains/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-tiers",
+      "provider": "Ghost",
+      "claim": "Paid membership tiers in Ghost",
+      "value": "Multiple tiers, each with its own name, description, monthly and yearly prices, benefits and an optional free trial",
+      "quote": "Each tier can have its own name, description, monthly and yearly prices, and list of benefits. Tiers can also optionally include a free trial to help entice potential members to try out a paid plan.",
+      "source_url": "https://ghost.org/help/tiers/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-free-trials",
+      "provider": "Ghost",
+      "claim": "Native free trial methods in Ghost",
+      "value": "Three native methods: free trials on paid tiers, free trials as special offers, and uncarded free trials via complimentary plans",
+      "quote": "There are three ways to offer free trials natively in Ghost, depending on what you are hoping to achieve. #1 - Free trials on paid tiers ... #2 - Free trials as special offers ... #3 - Uncarded free trials.",
+      "source_url": "https://ghost.org/help/free-trials/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-exports",
+      "provider": "Ghost",
+      "claim": "Data exports available from Ghost Admin",
+      "value": "Content & settings (JSON), members (CSV), post analytics (CSV), themes (zip per theme), redirects & routes, media files (Ghost(Pro)) as a single zip",
+      "quote": "Publishing with Ghost gives you full ownership of your content and data, with JSON and CSV exports available at any time from Ghost Admin. ... Content & settings — posts, pages, tags, tiers, and settings (JSON); Members — all members with their labels, custom field data, and subscription status (CSV); Post analytics — sends, opens, clicks, and conversions per post (CSV); Themes — every installed theme, including custom code (one zip per theme); Redirects & routes — your routes.yaml and redirects.yaml files; Media files — all images, video, and audio. Available on Ghost(Pro).",
+      "source_url": "https://ghost.org/help/exports/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-export-media-link",
+      "provider": "Ghost",
+      "claim": "Media export delivery on Ghost(Pro)",
+      "value": "Exports with media are prepared in the background and emailed as a download link valid for 7 days",
+      "quote": "On Ghost(Pro), exports with media are prepared in the background and a download link is emailed to you when it's ready. The link is valid for 7 days.",
+      "source_url": "https://ghost.org/help/exports/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-migrate-substack",
+      "provider": "Ghost",
+      "claim": "Built-in Substack-to-Ghost migration path",
+      "value": "Substack migrator in Settings > Advanced > Import/Export: enter Substack URL, create/download a Substack export zip, upload it, download free and paid subscriber CSVs from Substack, upload them, review, import; paid memberships require the same Stripe account",
+      "quote": "The Substack migrator allows you to quickly import content and members from your Substack to your Ghost publication. You can access the migrator tool from the Settings → Advanced → Import/Export area of Ghost Admin. ... Click Create new export, and then download the zip file that's generated after the export is completed in Substack. ... Click Download free subscribers from Substack ... Click Download paid subscribers from Substack ... Ghost will confirm the number of posts and members that will be imported to your publication. If satisfied, click Import content and subscribers ... Make sure to use the same Stripe account that is connected to your Substack.",
+      "source_url": "https://docs.ghost.org/migration/substack",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-imports",
+      "provider": "Ghost",
+      "claim": "Ghost importer platforms and access path",
+      "value": "Importer in Settings > Advanced > Import/Export accepts content and images from Substack, Medium, MailChimp and other platforms",
+      "quote": "The Ghost importer allows you to import content and images directly to your new publication from Substack, Medium, MailChimp and other platforms. Access the importer from the Settings → Advanced → Import/Export area in Ghost Admin.",
+      "source_url": "https://ghost.org/help/imports/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-open-source",
+      "provider": "Ghost",
+      "claim": "Ghost is open source and self-hostable",
+      "value": "Ghost is open-source software; you can run it on your own server or pay Ghost(Pro) to host it; self-hosting means paying for a server, email delivery and other services",
+      "quote": "Ghost is open-source software that you either run on your own server or pay Ghost to host for you. ... Self-hosting means paying for a server, email delivery, and other services.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "g-theme-code",
+      "provider": "Substack (comparison page describing Ghost)",
+      "claim": "How Ghost theme customization works",
+      "value": "Ghost themes are code (Handlebars, HTML, CSS); Starter cannot upload a custom theme; Publisher and above can upload custom themes, which are changed by editing code",
+      "quote": "Ghost themes are code. They're written in Handlebars, a templating language, with HTML and CSS. On Ghost(Pro) Starter, you can't upload a custom theme. On Publisher and up, you can upload custom themes, but changing one means editing its code.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-free",
+      "provider": "Substack",
+      "claim": "Cost to publish on Substack",
+      "value": "Free to publish with no monthly fee, setup fee or hosting fee, no matter how many subscribers",
+      "quote": "Yes, Substack is free. Publishing on Substack costs nothing, no matter how many subscribers you have. There's no monthly fee, no setup fee and no hosting fee.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-free-includes",
+      "provider": "Substack",
+      "claim": "What is free on Substack",
+      "value": "Publishing posts, newsletters, podcasts and video; hosting with no subscriber or email-send limit; app; Notes, Recommendations, Chat and livestreams; paid subscriptions",
+      "quote": "Publishing posts, newsletters, podcasts and video. Hosting, with no limit on subscribers or email sends. The Substack app on iPhone and Android, for you and your readers. Growth tools: Notes, Recommendations, Chat and livestreams. Paid subscriptions. You pay nothing until a reader pays you.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-revshare",
+      "provider": "Substack",
+      "claim": "Substack revenue share on paid subscriptions",
+      "value": "Creator keeps 90% of paid subscription earnings, minus credit card fees",
+      "quote": "Substack earns money only when you do. When you turn on paid subscriptions, you keep 90% of what you earn, minus credit card fees. Readers pay the price you set.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-fees-table",
+      "provider": "Substack",
+      "claim": "Substack fee table (processing, billing, tax, custom domain)",
+      "value": "Stripe card processing 2.9% + 30 cents per payment for US cards; Stripe Billing 0.7% for recurring payments; sales tax and VAT handling free as of December 1, 2026; custom domain optional one-time $50",
+      "quote": "Publishing, hosting and email sends | Free, with no subscriber limit; Podcast and video hosting | Free; Substack fee on paid subscriptions | You keep 90% of each subscription payment; Stripe card processing | 2.9% plus 30 cents per payment, for US cards; Stripe Billing, for recurring payments | 0.7%; Sales tax and VAT handling | Free. As of December 1, 2026, Substack calculates, collects and remits it for you; Custom domain | Optional, one-time $50.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-custom-domain",
+      "provider": "Substack",
+      "claim": "Substack custom domain cost",
+      "value": "Optional custom domain at a one-time $50 fee",
+      "quote": "Custom domain | Optional, one-time $50.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-usd8-example",
+      "provider": "Substack",
+      "claim": "Substack's published $8/month net example",
+      "value": "At $8/month, creator keeps $6.61 per paid subscriber after all fees for US card payments; 100 subscribers = $661/month ($7,934/year); 1,000 = $6,612/month ($79,344/year)",
+      "quote": "At $8 a month, you keep $6.61 from each paid subscriber after all fees, for US card payments. With 1,000 paid subscribers, that's $79,344 a year. ... 100 | $9,600 | $661 | $7,934; 1,000 | $96,000 | $6,612 | $79,344; 5,000 | $480,000 | $33,060 | $396,720.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-plans",
+      "provider": "Substack",
+      "claim": "Substack paid plan structure and promotions",
+      "value": "Three plans: monthly, annual and founding; writers set each price; free trials, discounts and group subscriptions are available",
+      "quote": "Writers can offer three plans: monthly, annual and founding. The founding member plan is for readers who want to pay more to support the writer. Writers set the price of each plan separately. ... Writers can also offer free trials, discounts and group subscriptions.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-tax",
+      "provider": "Substack",
+      "claim": "Substack sales tax and VAT handling",
+      "value": "Since December 1, 2026 Substack calculates, collects and remits sales tax and VAT on paid subscriptions at no extra cost; some countries excluded",
+      "quote": "As of December 1, 2026, Substack calculates, collects and remits sales tax and VAT on paid subscriptions for you, at no extra cost. You don't need to register with tax authorities or turn anything on. Some countries are excluded; see Taxes.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-ios",
+      "provider": "Substack",
+      "claim": "Substack iOS in-app pricing",
+      "value": "Readers buying in the Substack iOS app may pay more to cover Apple's fees; writers can adjust in-app prices or keep them the same; Substack's fee is based on the web price",
+      "quote": "Readers who buy a subscription in the Substack iOS app may pay more, to cover Apple's fees. You choose how in-app prices work. Select Adjust prices for in-app purchases to raise the in-app price, or Keep prices the same. Either way, the Substack fee is based on your web price.",
+      "source_url": "https://substack.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-design-themes",
+      "provider": "Substack",
+      "claim": "Substack website editor theme choices",
+      "value": "Seven themes (for example Classic, Letter, Cinema) stepped through with arrows",
+      "quote": "Themes. Pick one of seven themes, such as Classic, Letter, or Cinema, and step through layouts with arrows.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-design-palettes",
+      "provider": "Substack",
+      "claim": "Substack colors and fonts options",
+      "value": "Ready-made color palettes and font pairings, or set each one yourself",
+      "quote": "Colors and fonts. Choose from ready-made color palettes and font pairings, or set each one yourself.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-design-blocks",
+      "provider": "Substack",
+      "claim": "Substack homepage layout blocks",
+      "value": "Up to 10 blocks of posts or promotions that can be dragged into order",
+      "quote": "Homepage layout. Add up to 10 blocks of posts or promotions, and drag them into order.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-design-no-code",
+      "provider": "Substack",
+      "claim": "Substack design requires no code",
+      "value": "Every design option on Substack is a setting with no technical skills needed",
+      "quote": "Every design option on Substack is a setting anyone can use, with no technical skills needed.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-support",
+      "provider": "Substack (comparison page, provider's statement)",
+      "claim": "Substack's description of support on Substack and Ghost",
+      "value": "Substack says its support chatbot answers immediately and resolves about 90% of issues, and its in-house team replies to paid creators within 24 hours including weekends and holidays; it says Ghost(Pro) offers email support for publishers only with no published response time, Business adds priority support, and self-hosted Ghost has only a community forum",
+      "quote": "Substack's support chatbot answers right away and resolves about 90% of issues. When it can't, Substack's in-house team replies to creators with paid subscriptions within 24 hours, including weekends and holidays. ... Ghost(Pro) offers email support for publishers only, with no published response time. Its Business plan, at $2,388 a year or $239 a month, adds priority support. Self-hosted Ghost has only a community forum for support.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-discovery",
+      "provider": "Substack (comparison page, provider's statement)",
+      "claim": "Substack's description of discovery networks",
+      "value": "Substack says its network drives more than 50% of all subscriptions on Substack through the app, Notes and Recommendations; it says Ghost has Recommendations and Ghost Explore but no reader app",
+      "quote": "Discovery network | Drives more than 50% of all subscriptions on Substack, through the Substack app, Notes, and Recommendations | No app. Recommendations and Ghost Explore, a directory of Ghost sites.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-own-content",
+      "provider": "Substack",
+      "claim": "Substack's ownership statement",
+      "value": "Substack says writers own their content and subscriber list and keep 90% of revenue",
+      "quote": "Own all your content. Own your subscriber list. Build a community. Keep 90% of the revenue.",
+      "source_url": "https://substack.com/switch",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-switch-import",
+      "provider": "Substack",
+      "claim": "Platforms Substack can import from",
+      "value": "Substack supports imports from Mailchimp, beehiiv, Ghost, WordPress, Medium, Tumblr and some custom web pages, and says switching takes less than five minutes",
+      "quote": "We support imports from Mailchimp, beehiiv, Ghost, WordPress, Medium, Tumblr, and even some custom web pages. ... Switching takes less than five minutes. Import your mailing lists and writing archives from beehiiv, WordPress, Medium, Tumblr, Mailchimp, Ghost, and even some custom websites.",
+      "source_url": "https://substack.com/switch",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "s-move-from-ghost",
+      "provider": "Substack",
+      "claim": "Steps to move from Ghost to Substack",
+      "value": "Export members and content from Ghost, import emails CSV and posts by Ghost URL in Substack Settings > Import/Export, connect the same Stripe account to transfer paid members",
+      "quote": "1. Export your members. In Ghost, select Members, click the settings icon, and choose Export all members. 2. Export your content. In Ghost's settings, go to Import/Export and click Export content. 3. Import your members. In your Substack Settings, go to Import/Export, click Import emails, and upload the CSV file. 4. Import your posts. Select Import posts, enter your Ghost URL, and select Import. 5. Connect your Stripe account. In Settings > Payments, click Connect with Stripe. Sign in with the Stripe login you use for Ghost to transfer your paid members.",
+      "source_url": "https://substack.com/compare/substack-vs-ghost",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

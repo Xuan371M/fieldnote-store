@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deck Stain Calculator — Gallons, Coats &amp; Area Estimate | Fieldnote</title>
+<meta name="description" content="Free deck stain calculator: enter deck length and width, board width and gap, railing length, coats and stain coverage to get stainable deck area, railing area, gallons per coat, total gallons and a purchase estimate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/deck-stain-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Deck Stain Calculator — Gallons, Coats &amp; Area Estimate | Fieldnote">
+<meta property="og:description" content="Free deck stain calculator: enter deck length and width, board width and gap, railing length, coats and stain coverage to get stainable deck area, railing area, gallons per coat, total gallons and a purchase estimate. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/deck-stain-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deck Stain Calculator — Gallons, Coats &amp; Area Estimate | Fieldnote">
+<meta name="twitter:description" content="Free deck stain calculator: enter deck length and width, board width and gap, railing length, coats and stain coverage to get stainable deck area, railing area, gallons per coat, total gallons and a purchase estimate. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[type="number"]:disabled{background:#F1EDE5;color:var(--muted);cursor:not-allowed}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 15px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.preset-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Deck Stain Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Deck stain calculator · No sign-up</div>
+      <h1>Deck Stain Calculator</h1>
+      <p class="lede">Work out how much deck stain you need before you buy a can. Enter your deck length and width, board width and gap, railing length, number of coats and the coverage printed on the stain label to get the stainable deck area, railing area, gallons per coat, total gallons and a purchase estimate.</p>
+      <p class="hero-note">Estimates only: coverage varies with wood species, age, porosity, color and how you apply it, so check the stain label and round up. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your deck</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Deck size</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="length">Deck length (ft)</label>
+              <input id="length" type="number" inputmode="decimal" step="0.1" min="0" value="12" placeholder="12">
+            </div>
+            <div class="field">
+              <label for="width">Deck width (ft)</label>
+              <input id="width" type="number" inputmode="decimal" step="0.1" min="0" value="16" placeholder="16">
+            </div>
+          </div>
+          <p class="hint">Measure the full rectangular footprint of the deck floor. For an L-shaped deck, split it into rectangles and add the results together.</p>
+
+          <div class="form-subhead">Boards and gaps</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="board-width">Board width (in)</label>
+              <input id="board-width" type="number" inputmode="decimal" step="0.05" min="0" value="5.5" placeholder="5.5">
+              <span class="hint">Typical deck boards: 5.5 in (5/4×6) or 3.5 in (1×4).</span>
+            </div>
+            <div class="field">
+              <label for="gap">Gap between boards (in)</label>
+              <input id="gap" type="number" inputmode="decimal" step="0.05" min="0" value="0.25" placeholder="0.25">
+              <span class="hint">Common gaps are 1/8–3/8 in. Enter 0 for tight boards.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Railing, coats and coverage</div>
+          <div class="field">
+            <label for="railing-length">Railing length (ft)</label>
+            <input id="railing-length" type="number" inputmode="decimal" step="0.5" min="0" value="32" placeholder="32">
+            <span class="hint">Total length of railing to stain, measured along the top rail. Railing is estimated at 3 sq ft per linear foot (rails plus balusters). Enter 0 if there is no railing.</span>
+          </div>
+          <div class="field">
+            <label for="coats">Number of coats</label>
+            <input id="coats" type="number" inputmode="numeric" step="1" min="1" max="10" value="2" placeholder="2">
+            <div class="preset-row" style="margin-top:6px" role="group" aria-label="Coat presets">
+              <button type="button" class="preset-btn" data-coats="1" aria-pressed="false">1 coat</button>
+              <button type="button" class="preset-btn" data-coats="2" aria-pressed="true">2 coats</button>
+              <button type="button" class="preset-btn" data-coats="3" aria-pressed="false">3 coats</button>
+            </div>
+            <span class="hint">Two coats is typical for bare or weathered wood; one coat can work for a light refresh on a solid stain.</span>
+          </div>
+          <div class="field">
+            <label for="coverage">Coverage (sq ft per gallon, per coat)</label>
+            <input id="coverage" type="number" inputmode="decimal" step="10" min="1" value="250" placeholder="250">
+            <div class="preset-row" style="margin-top:6px" role="group" aria-label="Coverage presets">
+              <button type="button" class="preset-btn" data-coverage="200" aria-pressed="false">200 sq ft</button>
+              <button type="button" class="preset-btn" data-coverage="250" aria-pressed="true">250 sq ft</button>
+              <button type="button" class="preset-btn" data-coverage="300" aria-pressed="false">300 sq ft</button>
+            </div>
+            <span class="hint">Use the per-coat coverage on your stain label — deck stains commonly list 200–350 sq ft per gallon per coat. Rough or weathered wood lands near the low end.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 12 ft × 16 ft deck with 5.5 in boards and 0.25 in gaps, 32 ft of railing, 2 coats at 250 sq ft/gal.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat">
+              <div class="k">Deck area</div>
+              <div class="v" id="out-deck">—</div>
+              <div class="s" id="out-deck-sub">stainable board surface, square feet</div>
+            </div>
+            <div class="stat">
+              <div class="k">Railing area</div>
+              <div class="v" id="out-railing">—</div>
+              <div class="s" id="out-railing-sub">square feet</div>
+            </div>
+            <div class="stat">
+              <div class="k">Gallons per coat</div>
+              <div class="v" id="out-per-coat">—</div>
+              <div class="s" id="out-per-coat-sub">gallons</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Total for <span id="out-coats-label">2</span> coats</div>
+              <div class="v" id="out-total">—</div>
+              <div class="s" id="out-total-sub">gallons</div>
+            </div>
+          </div>
+
+          <div class="note" id="purchase-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Deck stain calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Deck dimensions</td><td class="num" id="bd-dims">—</td></tr>
+                <tr><td>Nominal deck area (length × width)</td><td class="num" id="bd-nominal">—</td></tr>
+                <tr><td>Board width / gap</td><td class="num" id="bd-boards">—</td></tr>
+                <tr><td>Stainable board share</td><td class="num" id="bd-share">—</td></tr>
+                <tr><td>Stainable deck area</td><td class="num" id="bd-deck">—</td></tr>
+                <tr><td>Railing length / area</td><td class="num" id="bd-railing">—</td></tr>
+                <tr><td>Total area to stain</td><td class="num" id="bd-total-area">—</td></tr>
+                <tr><td>Coats</td><td class="num" id="bd-coats">—</td></tr>
+                <tr><td>Coverage (per coat)</td><td class="num" id="bd-coverage">—</td></tr>
+                <tr><td>Gallons per coat</td><td class="num" id="bd-per-coat">—</td></tr>
+                <tr><td>Total gallons</td><td class="num" id="bd-total-gallons">—</td></tr>
+                <tr class="total"><td>Purchase estimate (rounded up)</td><td class="num" id="bd-purchase">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="worked-note" hidden></div>
+          <p class="hint" style="margin-top:10px">Coverage and railing factors are estimates, not professional painting or contracting advice. Wood condition, stain type, temperature and application method all change how far a gallon goes — check the stain label and buy a little extra for touch-ups.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the deck stain math works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Deck area and board gaps</h3>
+          <p>Nominal deck area (sq ft) = deck length × deck width.</p>
+          <p>Stain goes on the boards, not in the gaps between them, so the stainable deck area is the nominal area multiplied by the board share: <strong>board width ÷ (board width + gap)</strong>. A 5.5 in board with a 0.25 in gap covers 5.5 ÷ 5.75 = 95.7% of the footprint.</p>
+        </div>
+        <div class="card">
+          <h3>Railing area</h3>
+          <p>Railing area (sq ft) = railing length (ft) × <strong>3 sq ft per linear foot</strong>. That rule of thumb covers a typical top rail, bottom rail and balusters on both faces.</p>
+          <p>Baluster style changes the surface a lot: flat balusters or a privacy lattice can need more, while a simple post-and-rail with no balusters needs less. When in doubt, add a little to the railing length.</p>
+        </div>
+        <div class="card">
+          <h3>Gallons per coat and total</h3>
+          <p>Total area (sq ft) = stainable deck area + railing area.</p>
+          <p>Gallons per coat = total area ÷ coverage (sq ft per gallon, per coat). Total gallons = gallons per coat × number of coats.</p>
+        </div>
+        <div class="card">
+          <h3>Purchase estimate</h3>
+          <p>Stain is sold in whole cans, so the purchase estimate rounds <em>up</em>: total gallons ÷ 1 gallon per can, rounded up to the next whole can. Very small jobs (0.25 gallons or less) show one quart can instead, since a quart is a quarter gallon.</p>
+          <p>The decimal amount is shown in the breakdown so you can see how much the rounding adds for touch-ups.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 12 ft × 16 ft deck with railing</h3>
+          <p>A 12 ft × 16 ft deck with 5.5 in boards and 0.25 in gaps, 32 ft of railing, 2 coats at 250 sq ft/gal:</p>
+          <ul>
+            <li>Nominal deck area = 12 × 16 = <strong>192.00 sq ft</strong></li>
+            <li>Board share = 5.5 ÷ (5.5 + 0.25) = <strong>0.9565</strong> → stainable deck area = 192 × 0.9565 = <strong>183.65 sq ft</strong></li>
+            <li>Railing area = 32 × 3 = <strong>96.00 sq ft</strong></li>
+            <li>Total area = 183.65 + 96.00 = <strong>279.65 sq ft</strong></li>
+            <li>Per coat = 279.65 ÷ 250 = <strong>1.12 gal</strong>; two coats = <strong>2.24 gal</strong> → buy <strong>3 one-gallon cans</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — 10 ft × 10 ft deck, no railing</h3>
+          <p>A 10 ft × 10 ft deck with 5.5 in boards and 0.25 in gaps, no railing, 2 coats at 300 sq ft/gal:</p>
+          <ul>
+            <li>Nominal deck area = 10 × 10 = <strong>100.00 sq ft</strong></li>
+            <li>Stainable deck area = 100 × 0.9565 = <strong>95.65 sq ft</strong></li>
+            <li>Railing area = 0 × 3 = <strong>0.00 sq ft</strong>; total = <strong>95.65 sq ft</strong></li>
+            <li>Per coat = 95.65 ÷ 300 = <strong>0.32 gal</strong>; two coats = <strong>0.64 gal</strong> → buy <strong>1 one-gallon can</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep the job paperwork as tidy as the deck</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Keep receipts, purchase dates and warranty dates for your tools, appliances and outdoor gear in one formula-driven Excel workbook — handy when a warranty claim or insurance list comes up.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote free tools</div>
+          <h3>More project calculators</h3>
+          <p>Planning the rest of the yard? Browse the other free Fieldnote calculators and printables, or see every workbook in the storefront.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var RAILING_SQFT_PER_LF = 3;
+  var MAX_COATS = 10;
+
+  function parseNumber(raw, label, allowZero) {
+    if (raw === null || raw === undefined) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be a number.");
+      return null;
+    }
+    if (value < 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      return null;
+    }
+    if (!allowZero && value === 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be greater than 0.");
+      return null;
+    }
+    return value;
+  }
+
+  var length = parseNumber(inputs.length, "deck length in feet", true);
+  var width = parseNumber(inputs.width, "deck width in feet", true);
+  var boardWidth = parseNumber(inputs.boardWidth, "board width in inches", false);
+  var gap = parseNumber(inputs.gap, "gap between boards in inches", true);
+  var railingLength = parseNumber(inputs.railingLength, "railing length in feet", true);
+  var coats = parseNumber(inputs.coats, "number of coats", false);
+  if (coats !== null && (Math.floor(coats) !== coats || coats < 1 || coats > MAX_COATS)) {
+    errors.push("Number of coats must be a whole number between 1 and " + MAX_COATS + ".");
+  }
+  var coverage = parseNumber(inputs.coverage, "coverage in square feet per gallon", false);
+
+  if (errors.length) {
+    return {
+      ok: false,
+      errors: errors,
+      lengthFt: null,
+      widthFt: null,
+      boardWidthIn: null,
+      gapIn: null,
+      railingLengthFt: null,
+      coats: null,
+      coverageSqFtPerGal: null,
+      railingSqFtPerLf: RAILING_SQFT_PER_LF,
+      nominalDeckAreaSqFt: null,
+      boardShare: null,
+      boardSharePct: null,
+      stainableDeckAreaSqFt: null,
+      railingAreaSqFt: null,
+      totalAreaSqFt: null,
+      gallonsPerCoat: null,
+      totalGallons: null,
+      purchaseGallons: null,
+      purchaseQuarts: null,
+      purchasedGallons: null,
+      leftoverGallons: null,
+      purchaseLabel: null
+    };
+  }
+
+  var nominalDeckArea = length * width;
+  var boardShare = boardWidth / (boardWidth + gap);
+  var stainableDeckArea = nominalDeckArea * boardShare;
+  var railingArea = railingLength * RAILING_SQFT_PER_LF;
+  var totalArea = stainableDeckArea + railingArea;
+  var gallonsPerCoat = totalArea / coverage;
+  var totalGallons = gallonsPerCoat * coats;
+
+  var purchaseGallons = 0;
+  var purchaseQuarts = 0;
+  if (totalGallons > 0) {
+    if (totalGallons <= 0.25) {
+      purchaseQuarts = 1;
+    } else {
+      purchaseGallons = Math.ceil(totalGallons - 1e-9);
+    }
+  }
+  var purchasedGallons = purchaseQuarts > 0 ? purchaseQuarts * 0.25 : purchaseGallons;
+  var leftoverGallons = totalGallons > 0 ? purchasedGallons - totalGallons : 0;
+  var purchaseLabel;
+  if (totalGallons === 0) {
+    purchaseLabel = "No stain needed";
+  } else if (purchaseQuarts > 0) {
+    purchaseLabel = "1 quart can";
+  } else {
+    purchaseLabel = purchaseGallons + (purchaseGallons === 1 ? " one-gallon can" : " one-gallon cans");
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    lengthFt: length,
+    widthFt: width,
+    boardWidthIn: boardWidth,
+    gapIn: gap,
+    railingLengthFt: railingLength,
+    coats: coats,
+    coverageSqFtPerGal: coverage,
+    railingSqFtPerLf: RAILING_SQFT_PER_LF,
+    nominalDeckAreaSqFt: nominalDeckArea,
+    boardShare: boardShare,
+    boardSharePct: boardShare * 100,
+    stainableDeckAreaSqFt: stainableDeckArea,
+    railingAreaSqFt: railingArea,
+    totalAreaSqFt: totalArea,
+    gallonsPerCoat: gallonsPerCoat,
+    totalGallons: totalGallons,
+    purchaseGallons: purchaseGallons,
+    purchaseQuarts: purchaseQuarts,
+    purchasedGallons: purchasedGallons,
+    leftoverGallons: leftoverGallons,
+    purchaseLabel: purchaseLabel
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function fmtNum(x, digits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+  function fmtTrim(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var r = Math.round(x * 100) / 100;
+    return String(r);
+  }
+
+  var coatPresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-coats]"));
+  var coveragePresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-coverage]"));
+  var lengthEl = $("length"), widthEl = $("width"), boardEl = $("board-width"), gapEl = $("gap");
+  var railingEl = $("railing-length"), coatsEl = $("coats"), coverageEl = $("coverage");
+  var msgEl = $("result-message"), purchaseNote = $("purchase-note"), workedNote = $("worked-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function setPressed(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+  function setBlankResults() {
+    ["out-deck", "out-railing", "out-per-coat", "out-total", "bd-dims", "bd-nominal", "bd-boards", "bd-share", "bd-deck", "bd-railing", "bd-total-area", "bd-coats", "bd-coverage", "bd-per-coat", "bd-total-gallons", "bd-purchase"].forEach(function (id) {
+      $(id).textContent = "—";
+    });
+    $("out-deck-sub").textContent = "stainable board surface, square feet";
+    $("out-railing-sub").textContent = "square feet";
+    $("out-per-coat-sub").textContent = "gallons";
+    $("out-total-sub").textContent = "gallons";
+    purchaseNote.hidden = true;
+    workedNote.hidden = true;
+  }
+
+  function calculate() {
+    var inputs = {
+      length: lengthEl.value,
+      width: widthEl.value,
+      boardWidth: boardEl.value,
+      gap: gapEl.value,
+      railingLength: railingEl.value,
+      coats: coatsEl.value,
+      coverage: coverageEl.value
+    };
+
+    var coatsVal = parseFloat(coatsEl.value);
+    setPressed(coatPresets, "data-coats", isFinite(coatsVal) ? coatsVal : -1);
+    var coverageVal = parseFloat(coverageEl.value);
+    setPressed(coveragePresets, "data-coverage", isFinite(coverageVal) ? coverageVal : -1);
+
+    var result = calcTool(inputs);
+    lastResult = result;
+
+    if (!result.ok) {
+      showErrors(result.errors);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your estimate.";
+      return;
+    }
+    showErrors([]);
+
+    var r = result;
+    $("out-deck").textContent = fmtNum(r.stainableDeckAreaSqFt, 2);
+    $("out-deck-sub").textContent = "sq ft of board surface (nominal " + fmtNum(r.nominalDeckAreaSqFt, 2) + " sq ft, " + fmtNum(r.boardSharePct, 1) + "% boards)";
+    $("out-railing").textContent = fmtNum(r.railingAreaSqFt, 2);
+    $("out-railing-sub").textContent = r.railingLengthFt > 0
+      ? "sq ft (" + fmtTrim(r.railingLengthFt) + " ft × " + r.railingSqFtPerLf + " sq ft per ft)"
+      : "no railing included";
+    $("out-per-coat").textContent = fmtNum(r.gallonsPerCoat, 2);
+    $("out-per-coat-sub").textContent = "gallons (" + fmtNum(r.totalAreaSqFt, 2) + " sq ft ÷ " + fmtTrim(r.coverageSqFtPerGal) + " sq ft/gal)";
+    $("out-coats-label").textContent = fmtTrim(r.coats);
+    $("out-total").textContent = fmtNum(r.totalGallons, 2);
+    $("out-total-sub").textContent = "gallons (" + fmtNum(r.gallonsPerCoat, 2) + " × " + fmtTrim(r.coats) + " coats)";
+
+    $("results-sub").textContent = "For a " + fmtTrim(r.lengthFt) + " ft × " + fmtTrim(r.widthFt) + " ft deck with " + fmtTrim(r.boardWidthIn) + " in boards and " + fmtTrim(r.gapIn) + " in gaps, " + fmtTrim(r.railingLengthFt) + " ft of railing, " + fmtTrim(r.coats) + " coats at " + fmtTrim(r.coverageSqFtPerGal) + " sq ft/gal.";
+
+    $("bd-dims").textContent = fmtTrim(r.lengthFt) + " ft × " + fmtTrim(r.widthFt) + " ft";
+    $("bd-nominal").textContent = fmtNum(r.nominalDeckAreaSqFt, 2) + " sq ft";
+    $("bd-boards").textContent = fmtTrim(r.boardWidthIn) + " in board / " + fmtTrim(r.gapIn) + " in gap";
+    $("bd-share").textContent = fmtNum(r.boardSharePct, 2) + "%";
+    $("bd-deck").textContent = fmtNum(r.stainableDeckAreaSqFt, 2) + " sq ft";
+    $("bd-railing").textContent = fmtTrim(r.railingLengthFt) + " ft → " + fmtNum(r.railingAreaSqFt, 2) + " sq ft";
+    $("bd-total-area").textContent = fmtNum(r.totalAreaSqFt, 2) + " sq ft";
+    $("bd-coats").textContent = fmtTrim(r.coats);
+    $("bd-coverage").textContent = fmtTrim(r.coverageSqFtPerGal) + " sq ft/gal";
+    $("bd-per-coat").textContent = fmtNum(r.gallonsPerCoat, 2) + " gal";
+    $("bd-total-gallons").textContent = fmtNum(r.totalGallons, 2) + " gal";
+    $("bd-purchase").textContent = r.purchaseLabel;
+
+    purchaseNote.textContent = "";
+    var pp = document.createElement("p");
+    var ps = document.createElement("strong");
+    ps.textContent = "Purchase estimate: ";
+    pp.appendChild(ps);
+    var purchaseText;
+    if (r.totalGallons === 0) {
+      purchaseText = "no stain needed — the area to stain is zero.";
+    } else if (r.purchaseQuarts > 0) {
+      purchaseText = "buy 1 quart can (0.25 gal). You need " + fmtNum(r.totalGallons, 2) + " gal, leaving " + fmtNum(r.leftoverGallons, 2) + " gal for touch-ups. A quart covers about " + fmtNum(r.coverageSqFtPerGal / 4, 1) + " sq ft per coat.";
+    } else {
+      purchaseText = "buy " + r.purchaseLabel + ". You need " + fmtNum(r.totalGallons, 2) + " gal, leaving " + fmtNum(r.leftoverGallons, 2) + " gal for touch-ups.";
+    }
+    pp.appendChild(document.createTextNode(purchaseText));
+    purchaseNote.appendChild(pp);
+    purchaseNote.hidden = false;
+
+    var step = [];
+    step.push("Deck area: " + fmtTrim(r.lengthFt) + " ft × " + fmtTrim(r.widthFt) + " ft = " + fmtNum(r.nominalDeckAreaSqFt, 2) + " sq ft.");
+    step.push("Board share: " + fmtTrim(r.boardWidthIn) + " in ÷ (" + fmtTrim(r.boardWidthIn) + " + " + fmtTrim(r.gapIn) + ") in = " + fmtNum(r.boardShare, 4) + " → " + fmtNum(r.stainableDeckAreaSqFt, 2) + " sq ft of board surface.");
+    step.push("Railing: " + fmtTrim(r.railingLengthFt) + " ft × " + r.railingSqFtPerLf + " sq ft per ft = " + fmtNum(r.railingAreaSqFt, 2) + " sq ft.");
+    step.push("Total area: " + fmtNum(r.stainableDeckAreaSqFt, 2) + " + " + fmtNum(r.railingAreaSqFt, 2) + " = " + fmtNum(r.totalAreaSqFt, 2) + " sq ft.");
+    step.push("Per coat: " + fmtNum(r.totalAreaSqFt, 2) + " sq ft ÷ " + fmtTrim(r.coverageSqFtPerGal) + " sq ft/gal = " + fmtNum(r.gallonsPerCoat, 2) + " gal.");
+    if (r.totalGallons === 0) {
+      step.push("Total: " + fmtTrim(r.coats) + " coat(s) × 0.00 gal = 0.00 gal → no stain needed.");
+    } else if (r.purchaseQuarts > 0) {
+      step.push("Total: " + fmtNum(r.gallonsPerCoat, 2) + " gal × " + fmtTrim(r.coats) + " coats = " + fmtNum(r.totalGallons, 2) + " gal → buy 1 quart can (0.25 gal).");
+    } else {
+      step.push("Total: " + fmtNum(r.gallonsPerCoat, 2) + " gal × " + fmtTrim(r.coats) + " coats = " + fmtNum(r.totalGallons, 2) + " gal → buy " + r.purchaseLabel + " (" + fmtNum(r.leftoverGallons, 2) + " gal left for touch-ups).");
+    }
+    workedNote.textContent = "";
+    var wp = document.createElement("p");
+    var ws = document.createElement("strong");
+    ws.textContent = "Worked calculation: ";
+    wp.appendChild(ws);
+    wp.appendChild(document.createTextNode(step.join(" ")));
+    workedNote.appendChild(wp);
+    workedNote.hidden = false;
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Deck Stain Calculator — enter valid deck dimensions to calculate an estimate.";
+    } else {
+      var r = lastResult;
+      text = [
+        "Deck Stain Calculator",
+        "Deck: " + fmtTrim(r.lengthFt) + " ft × " + fmtTrim(r.widthFt) + " ft with " + fmtTrim(r.boardWidthIn) + " in boards and " + fmtTrim(r.gapIn) + " in gaps",
+        "Railing: " + fmtTrim(r.railingLengthFt) + " ft",
+        "Nominal deck area: " + fmtNum(r.nominalDeckAreaSqFt, 2) + " sq ft",
+        "Stainable deck area: " + fmtNum(r.stainableDeckAreaSqFt, 2) + " sq ft (" + fmtNum(r.boardSharePct, 1) + "% board share)",
+        "Railing area: " + fmtNum(r.railingAreaSqFt, 2) + " sq ft",
+        "Total area: " + fmtNum(r.totalAreaSqFt, 2) + " sq ft",
+        "Coats: " + fmtTrim(r.coats) + " at " + fmtTrim(r.coverageSqFtPerGal) + " sq ft/gal per coat",
+        "Gallons per coat: " + fmtNum(r.gallonsPerCoat, 2) + " gal",
+        "Total gallons: " + fmtNum(r.totalGallons, 2) + " gal",
+        "Purchase estimate: " + r.purchaseLabel
+      ].join("\n");
+    }
+    function done(ok) {
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  coatPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      coatsEl.value = btn.getAttribute("data-coats");
+      calculate();
+    });
+  });
+  coveragePresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      coverageEl.value = btn.getAttribute("data-coverage");
+      calculate();
+    });
+  });
+  [lengthEl, widthEl, boardEl, gapEl, railingEl, coatsEl, coverageEl].forEach(function (el) { el.addEventListener("input", calculate); });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    lengthEl.value = "12";
+    widthEl.value = "16";
+    boardEl.value = "5.5";
+    gapEl.value = "0.25";
+    railingEl.value = "32";
+    coatsEl.value = "2";
+    coverageEl.value = "250";
+    copyNote.hidden = true;
+    calculate();
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

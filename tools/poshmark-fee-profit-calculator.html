@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poshmark Fee &amp; Profit Calculator — Free Seller Tool | Fieldnote</title>
+<meta name="description" content="Free Poshmark profit calculator: enter sale price, item cost, shipping discount and packaging to see Poshmark fees (flat or 20% tier), net earnings, ROI and break-even price. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/poshmark-fee-profit-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Poshmark Fee &amp; Profit Calculator — Free Seller Tool | Fieldnote">
+<meta property="og:description" content="Free Poshmark profit calculator: enter sale price, item cost, shipping discount and packaging to see Poshmark fees (flat or 20% tier), net earnings, ROI and break-even price. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/poshmark-fee-profit-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poshmark Fee &amp; Profit Calculator — Free Seller Tool | Fieldnote">
+<meta name="twitter:description" content="Free Poshmark profit calculator: enter sale price, item cost, shipping discount and packaging to see Poshmark fees (flat or 20% tier), net earnings, ROI and break-even price. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary .s strong{color:#fff}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Poshmark Fee &amp; Profit Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Poshmark reseller calculator · No sign-up</div>
+      <h1>Poshmark Fee &amp; Profit Calculator</h1>
+      <p class="lede">Enter a sale price, what the item cost you, any shipping discount you are offering and your packaging spend to see the Poshmark fee, your net earnings, ROI and the break-even price — before you accept the offer.</p>
+      <p class="hero-note">Defaults follow the US Poshmark seller fee schedule: a $2.95 flat fee on sales under $15 and a 20% commission on sales of $15 or more. The threshold, flat fee and percentage are all editable if your fee schedule differs. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your sale</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="price">Sale price ($)</label>
+              <input id="price" type="number" inputmode="decimal" step="0.01" min="0.01" value="32" placeholder="32.00">
+            </div>
+            <div class="field">
+              <label for="cost">Item cost ($)</label>
+              <input id="cost" type="number" inputmode="decimal" step="0.01" min="0" value="8" placeholder="8.00">
+              <span class="hint">What you paid to source or make the item.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="shipping">Shipping discount offered ($)</label>
+              <input id="shipping" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0.00">
+              <span class="hint">The part of the buyer's shipping label you absorb. Enter 0 if the buyer pays full shipping.</span>
+            </div>
+            <div class="field">
+              <label for="packaging">Packaging ($)</label>
+              <input id="packaging" type="number" inputmode="decimal" step="0.01" min="0" value="1.5" placeholder="1.50">
+              <span class="hint">Tissue, poly mailer, box, tape, label and any thank-you card.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Fee tier settings</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="threshold">Threshold ($)</label>
+              <input id="threshold" type="number" inputmode="decimal" step="0.01" min="0.01" value="15" placeholder="15.00">
+              <span class="hint">At or above this price the percentage fee applies.</span>
+            </div>
+            <div class="field">
+              <label for="flat-fee">Flat fee ($)</label>
+              <input id="flat-fee" type="number" inputmode="decimal" step="0.01" min="0" value="2.95" placeholder="2.95">
+              <span class="hint">Charged when the sale price is below the threshold.</span>
+            </div>
+            <div class="field">
+              <label for="percent-fee">Percentage (%)</label>
+              <input id="percent-fee" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="20" placeholder="20">
+              <span class="hint">Commission on the sale price at or above the threshold.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:14px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="flat">Under-$15 flat fee</button>
+              <button type="button" class="preset-btn" data-preset="percent" aria-pressed="true">20% tier sale</button>
+              <button type="button" class="preset-btn" data-preset="shipping">Shipping discount offer</button>
+              <button type="button" class="preset-btn" data-preset="breakeven">Break-even check</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate profit</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The profit breakdown</h2>
+          <p class="panel-sub" id="results-sub">For a $32 sale with an $8 item cost, $0 shipping discount and $1.50 packaging.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Net earnings</div>
+              <div class="v" id="out-net">—</div>
+              <div class="s" id="out-net-sub">After Poshmark fee and all costs</div>
+            </div>
+            <div class="stat">
+              <div class="k">Poshmark fee</div>
+              <div class="v" id="out-fee">—</div>
+              <div class="s" id="out-fee-sub">Fee tier</div>
+            </div>
+            <div class="stat">
+              <div class="k">ROI</div>
+              <div class="v" id="out-roi">—</div>
+              <div class="s" id="out-roi-sub">Net earnings ÷ your costs</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even price</div>
+              <div class="v" id="out-breakeven">—</div>
+              <div class="s" id="out-breakeven-sub">Lowest sale price with $0 profit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total costs</div>
+              <div class="v" id="out-costs">—</div>
+              <div class="s" id="out-costs-sub">Item + shipping discount + packaging + fee</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit margin</div>
+              <div class="v" id="out-margin">—</div>
+              <div class="s">Net earnings ÷ sale price</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Poshmark sale fee and profit breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Sale price</td><td class="num" id="bd-price">—</td></tr>
+                <tr><td>Poshmark fee <span id="bd-fee-tier"></span></td><td class="num" id="bd-fee">—</td></tr>
+                <tr><td>Shipping discount offered</td><td class="num" id="bd-shipping">—</td></tr>
+                <tr><td>Packaging</td><td class="num" id="bd-packaging">—</td></tr>
+                <tr><td>Item cost</td><td class="num" id="bd-cost">—</td></tr>
+                <tr class="sub"><td>Total costs (fee + shipping + packaging + item)</td><td class="num" id="bd-total-costs">—</td></tr>
+                <tr class="total"><td>Net earnings</td><td class="num" id="bd-net">—</td></tr>
+                <tr><td>Effective fee rate (fee ÷ sale price)</td><td class="num" id="bd-eff-rate">—</td></tr>
+                <tr><td>ROI on item, shipping discount and packaging</td><td class="num" id="bd-roi">—</td></tr>
+                <tr><td>Break-even sale price</td><td class="num" id="bd-breakeven">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates based on the fee settings you enter. Poshmark fees, shipping discounts and taxes are set by Poshmark and can change — confirm the current seller fee schedule in the app before pricing an item.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the Poshmark fee calculator works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The fee tier logic</h3>
+          <p>Poshmark's US seller fee has two tiers. If the <strong>sale price is below the threshold</strong> (default $15), the fee is the flat amount (default $2.95). If the <strong>sale price is at or above the threshold</strong>, the fee is the percentage (default 20%) of the sale price. Both the threshold and the fee amounts are editable, so you can model a different schedule or test a price change. The fee is calculated on the item's sale price only — shipping paid by the buyer is not part of the fee base.</p>
+        </div>
+        <div class="card">
+          <h3>Net earnings and ROI</h3>
+          <p><strong>Net earnings = sale price − Poshmark fee − shipping discount − packaging − item cost.</strong> Your cost basis for ROI is item cost + shipping discount + packaging (the money you put into the sale, excluding the platform fee). <strong>ROI = net earnings ÷ cost basis</strong>, shown as a percentage. If the cost basis is $0, ROI is shown as "n/a" instead of dividing by zero.</p>
+        </div>
+        <div class="card">
+          <h3>Break-even price</h3>
+          <p>The break-even price is the lowest sale price where net earnings reach $0 with the same item cost, shipping discount, packaging and fee settings. The calculator checks both fee tiers: in the flat tier, break-even = item cost + shipping discount + packaging + flat fee; in the percentage tier, break-even = costs ÷ (1 − percentage ÷ 100). It returns the lowest valid price across the tiers, or shows "not reachable" when a 100% fee leaves no break-even point.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>The fee is charged on the item sale price, not on shipping or sales tax.</li>
+            <li>Shipping discount is the dollar amount you absorb per sale; enter 0 if the buyer pays full shipping.</li>
+            <li>Packaging covers mailer, box, tape, label and any insert; it does not include gas or your time.</li>
+            <li>No Poshmark taxes, promoted closet fees, bundle discounts or returns are modeled — add them to your costs if they apply.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two sales you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: $40 sale in the 20% tier</h3>
+          <p>Sale price $40, item cost $12, shipping discount $4.99, packaging $2, with the default $15 threshold, $2.95 flat fee and 20% commission.</p>
+          <ul>
+            <li>Poshmark fee: 20% × $40 = <strong>$8.00</strong> (percentage tier)</li>
+            <li>Your costs: $12.00 + $4.99 + $2.00 = <strong>$18.99</strong></li>
+            <li>Total costs including fee: <strong>$26.99</strong></li>
+            <li>Net earnings: $40.00 − $26.99 = <strong>$13.01</strong></li>
+            <li>ROI: $13.01 ÷ $18.99 = <strong>68.5%</strong></li>
+            <li>Break-even: $18.99 ÷ (1 − 0.20) = <strong>$23.74</strong> (the flat-tier break-even of $21.94 is above $15, so it does not apply)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: $10 sale in the flat tier</h3>
+          <p>Sale price $10, item cost $3, no shipping discount, packaging $1, with the default fee settings.</p>
+          <ul>
+            <li>Poshmark fee: <strong>$2.95</strong> flat (sale is under $15)</li>
+            <li>Your costs: $3.00 + $0.00 + $1.00 = <strong>$4.00</strong></li>
+            <li>Net earnings: $10.00 − $2.95 − $4.00 = <strong>$3.05</strong></li>
+            <li>ROI: $3.05 ÷ $4.00 = <strong>76.25%</strong></li>
+            <li>Break-even: $4.00 + $2.95 = <strong>$6.95</strong></li>
+            <li>Effective fee rate: $2.95 ÷ $10.00 = <strong>29.5%</strong> — the flat fee takes a bigger share of small sales</li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your reseller numbers organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, fees, sourcing costs and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step if you are selling on Poshmark, eBay or Etsy and want one place for every sale.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function parseNumber(value, label, required) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      if (required) {
+        errors.push(label + " is required.");
+        return null;
+      }
+      return 0;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var price = parseNumber(src.salePrice, "Sale price", true);
+  var cost = parseNumber(src.itemCost, "Item cost", true);
+  var shipping = parseNumber(src.shippingDiscount, "Shipping discount", false);
+  var packaging = parseNumber(src.packaging, "Packaging", false);
+  var threshold = parseNumber(src.feeThreshold, "Fee threshold", true);
+  var flatFee = parseNumber(src.flatFee, "Flat fee", true);
+  var percentFee = parseNumber(src.percentFee, "Percentage fee", true);
+
+  if (price !== null) {
+    if (price <= 0) errors.push("Sale price must be greater than 0.");
+    else if (price > 1000000) errors.push("Sale price must be $1,000,000 or less.");
+  }
+  if (cost !== null) {
+    if (cost < 0) errors.push("Item cost cannot be negative.");
+    else if (cost > 1000000) errors.push("Item cost must be $1,000,000 or less.");
+  }
+  if (shipping !== null) {
+    if (shipping < 0) errors.push("Shipping discount cannot be negative.");
+    else if (shipping > 1000000) errors.push("Shipping discount must be $1,000,000 or less.");
+  }
+  if (packaging !== null) {
+    if (packaging < 0) errors.push("Packaging cannot be negative.");
+    else if (packaging > 1000000) errors.push("Packaging must be $1,000,000 or less.");
+  }
+  if (threshold !== null) {
+    if (threshold <= 0) errors.push("Fee threshold must be greater than 0.");
+    else if (threshold > 1000000) errors.push("Fee threshold must be $1,000,000 or less.");
+  }
+  if (flatFee !== null) {
+    if (flatFee < 0) errors.push("Flat fee cannot be negative.");
+    else if (flatFee > 1000000) errors.push("Flat fee must be $1,000,000 or less.");
+  }
+  if (percentFee !== null) {
+    if (percentFee < 0) errors.push("Percentage fee cannot be negative.");
+    else if (percentFee > 100) errors.push("Percentage fee must be between 0 and 100.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var rate = percentFee / 100;
+  var feeTier = price < threshold ? "flat" : "percent";
+  var fee = feeTier === "flat" ? flatFee : price * rate;
+  var costBasis = cost + shipping + packaging;
+  var totalCosts = costBasis + fee;
+  var netEarnings = price - totalCosts;
+  var roi = costBasis > 0 ? netEarnings / costBasis : null;
+  var profitMargin = netEarnings / price;
+  var effectiveFeeRate = fee / price;
+
+  var flatBreakEven = costBasis + flatFee;
+  var flatCandidate = flatBreakEven < threshold ? flatBreakEven : null;
+  var percentCandidate = rate < 1 ? costBasis / (1 - rate) : null;
+  if (percentCandidate !== null && percentCandidate < threshold) percentCandidate = null;
+  var breakEvenPrice = null;
+  var breakEvenTier = null;
+  if (flatCandidate !== null && percentCandidate !== null) {
+    if (flatCandidate <= percentCandidate) {
+      breakEvenPrice = flatCandidate;
+      breakEvenTier = "flat";
+    } else {
+      breakEvenPrice = percentCandidate;
+      breakEvenTier = "percent";
+    }
+  } else if (flatCandidate !== null) {
+    breakEvenPrice = flatCandidate;
+    breakEvenTier = "flat";
+  } else if (percentCandidate !== null) {
+    breakEvenPrice = percentCandidate;
+    breakEvenTier = "percent";
+  }
+
+  if (netEarnings < 0) {
+    if (breakEvenPrice === null) {
+      warnings.push("This sale loses money, and with a 100% fee there is no break-even price at these settings.");
+    } else {
+      warnings.push("This sale loses money after fees and costs. At these settings the break-even price is $" + breakEvenPrice.toFixed(2) + " (" + breakEvenTier + " fee tier).");
+    }
+  }
+
+  var guidance;
+  if (feeTier === "flat") {
+    guidance = "The sale price is below the $" + threshold.toFixed(2) + " threshold, so the $" + flatFee.toFixed(2) + " flat fee applies. That is " + (effectiveFeeRate * 100).toFixed(1) + "% of the sale price.";
+  } else {
+    guidance = "The sale price is at or above the $" + threshold.toFixed(2) + " threshold, so the " + percentFee + "% fee applies: " + (effectiveFeeRate * 100).toFixed(1) + "% of the sale price.";
+  }
+  if (netEarnings >= 0 && breakEvenPrice !== null) {
+    guidance += " You reach $0 profit at a sale price of $" + breakEvenPrice.toFixed(2) + ".";
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      salePrice: price,
+      fee: fee,
+      feeTier: feeTier,
+      effectiveFeeRate: effectiveFeeRate,
+      itemCost: cost,
+      shippingDiscount: shipping,
+      packaging: packaging,
+      costBasis: costBasis,
+      totalCosts: totalCosts,
+      netEarnings: netEarnings,
+      roi: roi,
+      profitMargin: profitMargin,
+      breakEvenPrice: breakEvenPrice,
+      breakEvenTier: breakEvenTier,
+      guidance: guidance
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  var $ = function (id) { return document.getElementById(id); };
+
+  var priceEl = $("price"), costEl = $("cost"), shippingEl = $("shipping"), packagingEl = $("packaging");
+  var thresholdEl = $("threshold"), flatEl = $("flat-fee"), percentEl = $("percent-fee");
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    flat: { price: "10", cost: "3", shipping: "0", packaging: "1", threshold: "15", flat: "2.95", percent: "20" },
+    percent: { price: "32", cost: "8", shipping: "0", packaging: "1.5", threshold: "15", flat: "2.95", percent: "20" },
+    shipping: { price: "40", cost: "12", shipping: "4.99", packaging: "2", threshold: "15", flat: "2.95", percent: "20" },
+    breakeven: { price: "9.95", cost: "6", shipping: "0", packaging: "1", threshold: "15", flat: "2.95", percent: "20" }
+  };
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(x * 100) + "%"; }
+
+  function applyPreset(name) {
+    var p = PRESETS[name];
+    if (!p) return;
+    priceEl.value = p.price;
+    costEl.value = p.cost;
+    shippingEl.value = p.shipping;
+    packagingEl.value = p.packaging;
+    thresholdEl.value = p.threshold;
+    flatEl.value = p.flat;
+    percentEl.value = p.percent;
+    presets.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === name ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = ["out-net", "out-net-sub", "out-fee", "out-fee-sub", "out-roi", "out-roi-sub", "out-breakeven", "out-breakeven-sub", "out-costs", "out-costs-sub", "out-margin", "bd-price", "bd-fee", "bd-fee-tier", "bd-shipping", "bd-packaging", "bd-cost", "bd-total-costs", "bd-net", "bd-eff-rate", "bd-roi", "bd-breakeven"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-net-sub").textContent = "After Poshmark fee and all costs";
+    $("out-fee-sub").textContent = "Fee tier";
+    $("out-roi-sub").textContent = "Net earnings ÷ your costs";
+    $("out-breakeven-sub").textContent = "Lowest sale price with $0 profit";
+    $("out-costs-sub").textContent = "Item + shipping discount + packaging + fee";
+    guidanceEl.textContent = "Fix the inputs above to see which fee tier applies.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var result = window.calcTool({
+      salePrice: priceEl.value,
+      itemCost: costEl.value,
+      shippingDiscount: shippingEl.value,
+      packaging: packagingEl.value,
+      feeThreshold: thresholdEl.value,
+      flatFee: flatEl.value,
+      percentFee: percentEl.value
+    });
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid sale details to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    var tierLabel = v.feeTier === "flat" ? "Flat fee (under threshold)" : "Percentage fee (at or above threshold)";
+    var shortTier = v.feeTier === "flat" ? "flat tier" : "percentage tier";
+
+    $("results-sub").textContent = "For a " + fmtUsd(v.salePrice) + " sale with a " + fmtUsd(v.itemCost) + " item cost, " + fmtUsd(v.shippingDiscount) + " shipping discount and " + fmtUsd(v.packaging) + " packaging.";
+
+    $("out-net").textContent = fmtUsd(v.netEarnings);
+    $("out-net-sub").textContent = v.netEarnings < 0 ? "Loss after fee and all costs" : "After Poshmark fee and all costs";
+    $("out-fee").textContent = fmtUsd(v.fee);
+    $("out-fee-sub").textContent = tierLabel + " · " + fmtPct(v.effectiveFeeRate) + " of sale price";
+    $("out-roi").textContent = v.roi === null ? "n/a" : fmtPct(v.roi);
+    $("out-roi-sub").textContent = v.roi === null ? "No cost basis to divide by" : fmtUsd(v.netEarnings) + " ÷ " + fmtUsd(v.costBasis) + " costs";
+    $("out-breakeven").textContent = v.breakEvenPrice === null ? "Not reachable" : fmtUsd(v.breakEvenPrice);
+    $("out-breakeven-sub").textContent = v.breakEvenPrice === null ? "A 100% fee leaves no break-even point" : (v.breakEvenTier === "flat" ? "Flat fee tier" : "Percentage fee tier");
+    $("out-costs").textContent = fmtUsd(v.totalCosts);
+    $("out-costs-sub").textContent = "Item + shipping discount + packaging + fee";
+    $("out-margin").textContent = fmtPct(v.profitMargin);
+    guidanceEl.textContent = v.guidance;
+
+    $("bd-price").textContent = fmtUsd(v.salePrice);
+    $("bd-fee").textContent = fmtUsd(v.fee);
+    $("bd-fee-tier").textContent = "— " + tierLabel;
+    $("bd-shipping").textContent = fmtUsd(v.shippingDiscount);
+    $("bd-packaging").textContent = fmtUsd(v.packaging);
+    $("bd-cost").textContent = fmtUsd(v.itemCost);
+    $("bd-total-costs").textContent = fmtUsd(v.totalCosts);
+    $("bd-net").textContent = fmtUsd(v.netEarnings);
+    $("bd-eff-rate").textContent = fmtPct(v.effectiveFeeRate);
+    $("bd-roi").textContent = v.roi === null ? "n/a (no cost basis)" : fmtPct(v.roi);
+    $("bd-breakeven").textContent = v.breakEvenPrice === null ? "Not reachable" : fmtUsd(v.breakEvenPrice);
+
+    lastSummary = [
+      "Poshmark sale estimate",
+      "Sale price: " + fmtUsd(v.salePrice),
+      "Poshmark fee: " + fmtUsd(v.fee) + " (" + shortTier + ", " + fmtPct(v.effectiveFeeRate) + " of sale price)",
+      "Shipping discount offered: " + fmtUsd(v.shippingDiscount),
+      "Packaging: " + fmtUsd(v.packaging),
+      "Item cost: " + fmtUsd(v.itemCost),
+      "Total costs: " + fmtUsd(v.totalCosts),
+      "Net earnings: " + fmtUsd(v.netEarnings),
+      "ROI: " + (v.roi === null ? "n/a (no cost basis)" : fmtPct(v.roi)),
+      "Profit margin: " + fmtPct(v.profitMargin),
+      "Break-even price: " + (v.breakEvenPrice === null ? "not reachable" : fmtUsd(v.breakEvenPrice) + " (" + v.breakEvenTier + " tier)"),
+      "Estimate only — confirm current Poshmark seller fees in the app."
+    ].join("\n");
+  }
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPreset(btn.getAttribute("data-preset"));
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  [priceEl, costEl, shippingEl, packagingEl, thresholdEl, flatEl, percentEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset("percent");
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset("percent");
+  calculate();
+})();
+</script>
+</body>
+</html>

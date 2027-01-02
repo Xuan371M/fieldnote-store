@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poshmark Profit Workbook — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Price Poshmark items with flat and percentage fees in mind: enter sale price, item cost, shipping discount and packaging to see the Poshmark fee, net profit, ROI and break-even price update instantly.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/poshmark-profit-workbook.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Poshmark Profit Workbook — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Price Poshmark items with flat and percentage fees in mind: enter sale price, item cost, shipping discount and packaging to see the Poshmark fee, net profit, ROI and break-even price update instantly.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/poshmark-profit-workbook.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/poshmark-profit-workbook.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poshmark Profit Workbook — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Price Poshmark items with flat and percentage fees in mind: enter sale price, item cost, shipping discount and packaging to see the Poshmark fee, net profit, ROI and break-even price update instantly.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Poshmark Profit Workbook","description":"Price Poshmark items with flat and percentage fees in mind: enter sale price, item cost, shipping discount and packaging to see the Poshmark fee, net profit, ROI and break-even price update instantly.","image":"https://xuan371m.github.io/fieldnote-store/covers/poshmark-profit-workbook.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/poshmark-profit-workbook.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/poshmark-profit-workbook.html","price":"5.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Microsoft Excel, Apple Numbers and LibreOffice Calc, and imports into Google Sheets. It uses plain formulas only — no macros, add-ins, external links or accounts."}},{"@type":"Question","name":"Where do the fee settings come from?","acceptedAnswer":{"@type":"Answer","text":"The defaults follow the US Poshmark seller fee schedule: a $2.95 flat fee on sales under $15 and a 20% commission on sales of $15 or more. The three fee cells on Inputs are editable, so you can match a different marketplace, a changed schedule or a hypothetical fee. Canadian and other marketplaces have different fees."}},{"@type":"Question","name":"How is the Poshmark fee calculated?","acceptedAnswer":{"@type":"Answer","text":"If the sale price is below the fee threshold, the fee is the flat fee. If the sale price is at or above the threshold, the fee is the percentage of the sale price. The fee is charged on the item sale price only, not on shipping or sales tax."}},{"@type":"Question","name":"What is the cost basis and how is ROI calculated?","acceptedAnswer":{"@type":"Answer","text":"Cost basis is item cost + shipping discount + packaging — the money you put into the sale, excluding the platform fee. ROI is net profit ÷ cost basis, shown as a percentage. If cost basis is $0, ROI shows n/a instead of dividing by zero."}},{"@type":"Question","name":"How is the break-even price calculated?","acceptedAnswer":{"@type":"Answer","text":"The break-even price is the lowest sale price where net profit reaches $0 with the same costs and fee settings. The workbook checks both tiers: costs + flat fee when that price is below the threshold, otherwise MAX(threshold, costs ÷ (1 − percentage)). It returns the lowest valid price, or Not reachable when a 100% fee leaves no break-even point."}},{"@type":"Question","name":"Why did my break-even price jump above the flat-tier number?","acceptedAnswer":{"@type":"Answer","text":"Because the flat fee only applies below the threshold. For example, with a $14.00 cost basis the flat-tier break-even of $16.95 is above the $15.00 threshold, where the 20% fee applies instead — so the lowest valid break-even price is $17.50."}},{"@type":"Question","name":"Can I test my own prices without changing the main Inputs?","acceptedAnswer":{"@type":"Answer","text":"Yes. On Results, type your own sale price, item cost, shipping discount and packaging into columns B–E of any worked-example row; the outputs in columns F–L recalculate. The fee settings still come from Inputs."}},{"@type":"Question","name":"Is this financial or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a pricing and record-keeping workbook and general information, not financial, tax, legal or accounting advice. Confirm the current Poshmark fee schedule and how fees, shipping discounts and taxes apply to your sales, and talk to a qualified professional for tax questions."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Poshmark Profit Workbook</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Poshmark Profit Workbook</h1>
+        <p class="lede">Price Poshmark items with flat and percentage fees in mind: enter sale price, item cost, shipping discount and packaging to see the Poshmark fee, net profit, ROI and break-even price update instantly.</p>
+        <ul class="checks">
+          <li>4 focused sheets: Instructions, Inputs, Calculations and Results</li>
+          <li>Highlighted yellow input cells for item name, sale price, item cost, shipping discount and packaging cost</li>
+          <li>Editable fee tier logic: fee threshold, flat fee below the threshold and percentage fee at or above it</li>
+          <li>Default US fee schedule of $2.95 flat under $15 and 20% at $15 or more, checked against Poshmark&#39;s Fee Policy on 2026-12-31</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$5<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="poshmark-profit-workbook" disabled data-checkout-url="https://buy.stripe.com/14AaEY4Vbcjz4de0Ny3ZL2l">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/poshmark-profit-workbook.png" alt="Poshmark Profit Workbook cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Casual and full-time Poshmark sellers pricing a closet, resellers comparing sourcing costs before buying inventory, flippers testing whether a shipping discount still leaves a profit, and anyone who wants a clear break-even number before accepting an offer.</li>
+          <li>Also useful for checking a bundle price or a price drop without rebuilding a spreadsheet.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>4 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>how to use the workbook, a sheet guide, every input explained, formula notes, assumptions and limits, three worked test cases with inputs and expected outputs so you can self-check the math, and a plain-language &quot;not professional advice&quot; note</p>
+        </div>
+        <div class="card">
+          <h3>Inputs</h3>
+          <p>highlighted yellow cells for the item name, sale price, item cost, shipping discount and packaging cost, plus editable fee settings: fee threshold ($15.00 default), flat fee below the threshold ($2.95 default) and percentage fee at or above it (20% default)</p>
+        </div>
+        <div class="card">
+          <h3>Calculations</h3>
+          <p>formulas only, with no hardcoded numbers: cost basis, fee threshold, flat fee, percentage fee, fee tier, Poshmark fee, net payout, total costs including fee, net profit, ROI, profit margin on sale price, effective fee rate, flat-tier break-even candidate, percentage-tier break-even candidate, lowest valid break-even price, profit at the break-even price (self-check), cushion above break-even and a Profitable / Break-even / Loss status</p>
+        </div>
+        <div class="card">
+          <h3>Results</h3>
+          <p>a one-glance summary of the current item (sale price, Poshmark fee, net profit, ROI, cost basis, break-even price, fee tier and status) plus three fictional worked examples with inputs in columns B–E and live formula outputs in columns F–L</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Pricing a Poshmark item is not just &quot;what did I pay for it plus a markup.&quot; The fee changes shape at the $15 threshold, a shipping discount comes straight out of your payout, packaging eats a dollar or two per sale, and a price that looks profitable at a glance can be a loss once everything is counted. This compact workbook puts those numbers in one place and lets plain formulas do the arithmetic, so you can price an item before you list it and check a real offer before you accept it.</p>
+<h3>How the fee logic works</h3>
+<p>The default fee settings follow the US Poshmark seller fee schedule: a flat $2.95 fee on sales under $15 and a 20% commission on sales of $15 or more (checked 2026-12-31 against Poshmark&#39;s Fee Policy at poshmark.com/fee_policy). Both tiers are driven by the three editable fee cells on Inputs, so if your fee schedule differs — or you want to test a change — edit the threshold, flat fee or percentage and the whole workbook updates.</p>
+<ul><li><strong>Cost basis</strong> = item cost + shipping discount + packaging. This is the money you put into the sale, excluding the platform fee.</li><li><strong>Fee tier</strong> = Flat fee when the sale price is below the threshold; Percentage when the sale price is at or above it.</li><li><strong>Poshmark fee</strong> = flat fee if the sale is below the threshold, otherwise sale price × percentage fee.</li><li><strong>Net payout</strong> = sale price − Poshmark fee.</li><li><strong>Net profit</strong> = net payout − cost basis (same as sale price − fee − cost − shipping discount − packaging).</li><li><strong>ROI</strong> = net profit ÷ cost basis, shown as n/a when cost basis is $0 instead of dividing by zero.</li><li><strong>Break-even price</strong> = the lowest sale price where net profit reaches $0 with the same costs and fee settings. The workbook checks both tiers: in the flat tier, break-even = cost basis + flat fee, valid only while that price is below the threshold; in the percentage tier, break-even = cost basis ÷ (1 − percentage fee), never lower than the threshold. It returns the lowest valid price, or &quot;Not reachable&quot; when a 100% fee leaves no break-even point.</li><li><strong>Effective fee rate</strong> = Poshmark fee ÷ sale price, so you can see how much of a small sale the flat fee takes.</li></ul>
+<h3>Three worked examples (fictional sample sales)</h3>
+<p>With the default $15.00 threshold, $2.95 flat fee and 20% commission:</p>
+<ol><li><strong>Flat-fee tier:</strong> $12.00 sale, $6.00 item cost, $0.00 shipping discount, $1.00 packaging → flat $2.95 fee, $7.00 cost basis, $2.05 net profit, 29.29% ROI, break-even price $9.95.</li><li><strong>Realistic 20% tier:</strong> $48.00 sale, $18.00 item cost, $4.00 shipping discount, $2.00 packaging → $9.60 fee, $24.00 cost basis, $14.40 net profit, 60.00% ROI, break-even price $30.00.</li><li><strong>Break-even boundary:</strong> $30.00 sale, $18.00 item cost, $4.00 shipping discount, $2.00 packaging → $6.00 fee, $24.00 cost basis, $0.00 net profit, 0.00% ROI, break-even price $30.00.</li></ol>
+<p>There is also a tier-cliff check on Instructions: with a $14.00 cost basis, the flat-tier break-even ($16.95) is above the $15.00 threshold, so the lowest break-even price is $14.00 ÷ (1 − 20%) = $17.50. At $15.00 the fee switches to 20% ($3.00) and net profit is −$2.00; at $17.50 the fee is $3.50 and net profit is $0.00.</p>
+<h3>Good for</h3>
+<p>Casual and full-time Poshmark sellers pricing a closet, resellers comparing sourcing costs before buying inventory, flippers testing whether a shipping discount still leaves a profit, and anyone who wants a clear break-even number before accepting an offer. Also useful for checking a bundle price or a price drop without rebuilding a spreadsheet.</p>
+<p><strong>Note:</strong> This workbook is a pricing and record-keeping tool and general information, not financial, tax, legal or accounting advice. Poshmark fees, shipping discounts, taxes and policies are set by Poshmark and can change — confirm the current seller fee schedule in the app or on Poshmark&#39;s Fee Policy page before pricing an item. The worked examples use fictional sample sales and prices; they are illustrations, not current offers or real sales.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Microsoft Excel, Apple Numbers and LibreOffice Calc, and imports into Google Sheets. It uses plain formulas only — no macros, add-ins, external links or accounts.</p>
+        </div>
+        <div class="qa">
+          <h3>Where do the fee settings come from?</h3>
+          <p>The defaults follow the US Poshmark seller fee schedule: a $2.95 flat fee on sales under $15 and a 20% commission on sales of $15 or more. The three fee cells on Inputs are editable, so you can match a different marketplace, a changed schedule or a hypothetical fee. Canadian and other marketplaces have different fees.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the Poshmark fee calculated?</h3>
+          <p>If the sale price is below the fee threshold, the fee is the flat fee. If the sale price is at or above the threshold, the fee is the percentage of the sale price. The fee is charged on the item sale price only, not on shipping or sales tax.</p>
+        </div>
+        <div class="qa">
+          <h3>What is the cost basis and how is ROI calculated?</h3>
+          <p>Cost basis is item cost + shipping discount + packaging — the money you put into the sale, excluding the platform fee. ROI is net profit ÷ cost basis, shown as a percentage. If cost basis is $0, ROI shows n/a instead of dividing by zero.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the break-even price calculated?</h3>
+          <p>The break-even price is the lowest sale price where net profit reaches $0 with the same costs and fee settings. The workbook checks both tiers: costs + flat fee when that price is below the threshold, otherwise MAX(threshold, costs ÷ (1 − percentage)). It returns the lowest valid price, or Not reachable when a 100% fee leaves no break-even point.</p>
+        </div>
+        <div class="qa">
+          <h3>Why did my break-even price jump above the flat-tier number?</h3>
+          <p>Because the flat fee only applies below the threshold. For example, with a $14.00 cost basis the flat-tier break-even of $16.95 is above the $15.00 threshold, where the 20% fee applies instead — so the lowest valid break-even price is $17.50.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I test my own prices without changing the main Inputs?</h3>
+          <p>Yes. On Results, type your own sale price, item cost, shipping discount and packaging into columns B–E of any worked-example row; the outputs in columns F–L recalculate. The fee settings still come from Inputs.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this financial or tax advice?</h3>
+          <p>No. It is a pricing and record-keeping workbook and general information, not financial, tax, legal or accounting advice. Confirm the current Poshmark fee schedule and how fees, shipping discounts and taxes apply to your sales, and talk to a qualified professional for tax questions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/freelance-income-tax-tracker.html">
+          <img src="../covers/freelance-income-tax-tracker.png" alt="Freelance Income &amp; Tax Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Freelance Income &amp; Tax Tracker</h3>
+            <p>A clean, formula-driven Excel workbook to track freelance income, business expenses, invoices and quarterly tax set-asides — without touching a formula.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/small-business-bookkeeping-starter.html">
+          <img src="../covers/small-business-bookkeeping-starter.png" alt="Small Business Bookkeeping Starter Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Small Business Bookkeeping Starter Workbook</h3>
+            <p>A clean cash-basis bookkeeping workbook for small businesses: one transactions ledger turns into a 12-month profit &amp; loss, cash flow, sales tax log, balance sheet snapshot and dashboard.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/craft-business-pricing-inventory-calculator.html">
+          <img src="../covers/craft-business-pricing-inventory-calculator.png" alt="Craft Business Pricing &amp; Inventory Calculator cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Craft Business Pricing &amp; Inventory Calculator</h3>
+            <p>Price handmade products for real profit and track the whole business in one Excel workbook — materials, recipes, labor, overhead, fees, inventory, sales and net profit.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

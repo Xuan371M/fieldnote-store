@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline Utility Suite Starter — Source Code Starter | Fieldnote</title>
+<meta name="description" content="A production-shaped npm workspaces monorepo for shipping multiple offline-first utility PWAs from shared packages, tests, build scripts and deployment docs — four complete installable apps included.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/offline-utility-suite-starter.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Offline Utility Suite Starter — Source Code Starter | Fieldnote">
+<meta property="og:description" content="A production-shaped npm workspaces monorepo for shipping multiple offline-first utility PWAs from shared packages, tests, build scripts and deployment docs — four complete installable apps included.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/offline-utility-suite-starter.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/offline-utility-suite-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Offline Utility Suite Starter — Source Code Starter | Fieldnote">
+<meta name="twitter:description" content="A production-shaped npm workspaces monorepo for shipping multiple offline-first utility PWAs from shared packages, tests, build scripts and deployment docs — four complete installable apps included.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Offline Utility Suite Starter","description":"A production-shaped npm workspaces monorepo for shipping multiple offline-first utility PWAs from shared packages, tests, build scripts and deployment docs — four complete installable apps included.","image":"https://xuan371m.github.io/fieldnote-store/covers/offline-utility-suite-starter.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/offline-utility-suite-starter.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/offline-utility-suite-starter.html","price":"59.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I add my own app to the suite?","acceptedAnswer":{"@type":"Answer","text":"Yes. `ARCHITECTURE.md` walks through adding a fifth app: copy an existing app folder, edit `app.config.json`, register it in the build script and root scripts, and `npm run build` picks up its base path, hub link and verification checks."}},{"@type":"Question","name":"Does the Currency Converter require an API key?","acceptedAnswer":{"@type":"Answer","text":"No. It ships with a bundled reference rate snapshot (dated and labelled) so it works fully offline. A live-refresh client with an 8-second timeout is included as an optional extra; the bundled snapshot is a reference, not financial advice — replace it with a licensed feed for production financial use."}},{"@type":"Question","name":"Where can I deploy the built suite?","acceptedAnswer":{"@type":"Answer","text":"Any static host. `npm run build` produces a `dist/` folder with a hub page and the four apps under their own sub-paths; build with `--base=/your-path/` for project-site hosting. `DEPLOYMENT.md` covers GitHub Pages (workflow included), Netlify, Cloudflare Pages, Vercel and S3."}},{"@type":"Question","name":"Which parts are tested?","acceptedAnswer":{"@type":"Answer","text":"176 Vitest tests across 21 files cover pure logic in every app, the shared storage and formatting helpers, shared components and hooks, the currency fetch client and cache, World Clock time-zone math with fake timers, and UI smoke tests for all four apps."}},{"@type":"Question","name":"Can I use it for paid client apps or commercial products?","acceptedAnswer":{"@type":"Answer","text":"Yes. The included template license allows unlimited personal and commercial applications, including paid apps with ads or in-app purchases. You may not resell or redistribute the template source itself."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Offline Utility Suite Starter</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Source code starter · instant download</div>
+        <h1>Offline Utility Suite Starter</h1>
+        <p class="lede">A production-shaped npm workspaces monorepo for shipping multiple offline-first utility PWAs from shared packages, tests, build scripts and deployment docs — four complete installable apps included.</p>
+        <ul class="checks">
+          <li>npm workspaces monorepo: 4 complete PWAs, 2 shared packages (`@utility-suite/core`, `@utility-suite/ui`), root scripts and one lockfile</li>
+          <li>Four working apps: Tip Splitter, Unit Converter, Currency Converter and World Clock — each with its own theme, icons, manifest and tests</li>
+          <li>Every app is a real installable PWA: `vite-plugin-pwa` generates a web app manifest and Workbox service worker that precaches the app shell</li>
+          <li>Shared design system: `AppShell`, `SegmentedControl`, `Stepper`, `ToggleRow`, `PromoSlot`, `useJsonStore`, `useInterval` and CSS tokens</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$59<small>one-time · one .zip source code</small></div>
+          <button class="btn" data-product="offline-utility-suite-starter" disabled data-checkout-url="https://buy.stripe.com/cNi6oIgDT5Vb112gMw3ZL1Y">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/offline-utility-suite-starter.png" alt="Offline Utility Suite Starter cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Developers and small studios who want to launch a set of focused utility apps — calculators, converters, trackers, clocks — from one maintainable codebase, and anyone who wants a realistic, well-tested example of a multi-app React monorepo with PWAs, shared packages and a deploy pipeline.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>npm workspaces · 4 offline PWAs + 2 shared packages · 176 Vitest tests</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>4 working apps</h3>
+          <p>under `apps/`, each with its own theme, icons, manifest and tests</p>
+        </div>
+        <div class="card">
+          <h3>2 shared packages</h3>
+          <p>under `packages/`:</p>
+        </div>
+        <div class="card">
+          <h3>`@utility-suite/core` — framework-agnostic helpers: typed `localStorage` stores with sanitization and corruption recovery, number parsing/formatting, currency formatting and id helpers</h3>
+          <p></p>
+        </div>
+        <div class="card">
+          <h3>`@utility-suite/ui` — shared React shell and controls: `AppShell`, `SegmentedControl`, `Stepper`, `ToggleRow`, `PromoSlot`, `useJsonStore`, `useInterval`, plus design tokens in `styles.css`</h3>
+          <p></p>
+        </div>
+        <div class="card">
+          <h3>Build scripts</h3>
+          <p>`scripts/build-all.mjs` builds every app with the right base path, copies each build into `dist/&lt;app&gt;/`, generates a suite hub at `dist/index.html`, then runs `scripts/verify-dist.mjs` to validate manifests, service workers, icons, assets and hub links</p>
+        </div>
+        <div class="card">
+          <h3>Preview server</h3>
+          <p>`scripts/preview.mjs`, a dependency-free static server for the built suite</p>
+        </div>
+        <div class="card">
+          <h3>Tests</h3>
+          <p>176 Vitest tests across 21 files: pure logic, storage, hooks, components, fetch client, fake timers and UI smoke tests</p>
+        </div>
+        <div class="card">
+          <h3>Docs</h3>
+          <p>README, `SETUP.md`, `ARCHITECTURE.md` (including how to add a fifth app), `DEPLOYMENT.md` (GitHub Pages, Netlify, Cloudflare Pages, Vercel, S3, sub-path hosting) and `TESTING.md`</p>
+        </div>
+        <div class="card">
+          <h3>CI and Pages workflows</h3>
+          <p>`.github/workflows/ci.yml` and `.github/workflows/deploy.yml` ready to enable</p>
+        </div>
+        <div class="card">
+          <h3>Tooling</h3>
+          <p>React 19, Vite 8, TypeScript 6, `vite-plugin-pwa`, Vitest 4, ESLint 10, a single root `package-lock.json`, and a template license that lets you ship unlimited commercial apps</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Building one offline-first PWA is a weekend. Building a small suite of them — with shared components, one test setup, a build that assembles a hub and sub-path apps, and a deploy pipeline — is where most starter kits stop short. This one doesn&#39;t.</p>
+<p><strong>Offline Utility Suite Starter</strong> is an npm workspaces monorepo with two shared packages and four complete apps that all follow the same three-layer pattern: pure logic, a state hook, and presentation-only screens. Each app is a real installable PWA with its own theme, icons, manifest and tests, and the root <code>npm run build</code> compiles all four, assembles them into one <code>dist/</code> with a hub page, and validates the output automatically.</p>
+<p>The four included apps:</p>
+<ul><li><strong>Tip Splitter</strong> — bill splitting with tip presets, custom tip, rounding modes (exact / up total / up per person) and a party stepper</li><li><strong>Unit Converter</strong> — length, mass, temperature, volume, speed and data units, with category switching and grouping</li><li><strong>Currency Converter</strong> — 20 currencies, a bundled offline reference rate snapshot, optional live refresh via <code>fetch</code> with timeout, and cache fallback</li><li><strong>World Clock</strong> — local times across up to 8 cities with day/night pills and a working-hours overlap finder, built on <code>Intl</code> time-zone math</li></ul>
+<h3>How it works</h3>
+<p>Every app follows the same structure, which keeps features easy to add and cheap to test:</p>
+<ol><li><strong>Pure logic</strong> (<code>src/logic/*.ts</code>) — calculations with no React, DOM or storage. E.g. <code>calculateBill</code>, <code>convertValue</code>, <code>convertCurrency</code>, <code>findOverlapWindow</code>. This is where the app&#39;s real value lives, and it is tested directly.</li><li><strong>State hook</strong> (<code>src/state/use*.ts</code>) — turns user input and persisted preferences into derived values using the shared <code>useJsonStore</code> hook and the pure logic.</li><li><strong>Screens</strong> (<code>src/screens/*.tsx</code>) — presentation only, composed from <code>@utility-suite/ui</code> components and themed through CSS variables in <code>src/App.css</code>.</li></ol>
+<p>Persistence is always the same: a <code>createJsonStore</code> instance with a namespaced key, defaults and a <code>sanitize</code> function that repairs partial, corrupt or out-of-range stored values. No backend, no accounts, no tracking. Each app gets its own Vite + PWA config and <code>app.config.json</code> (title, description, accent, theme colors) that the build scripts read.</p>
+<h3>Good for</h3>
+<p>Developers and small studios who want to launch a set of focused utility apps — calculators, converters, trackers, clocks — from one maintainable codebase, and anyone who wants a realistic, well-tested example of a multi-app React monorepo with PWAs, shared packages and a deploy pipeline.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Can I add my own app to the suite?</h3>
+          <p>Yes. `ARCHITECTURE.md` walks through adding a fifth app: copy an existing app folder, edit `app.config.json`, register it in the build script and root scripts, and `npm run build` picks up its base path, hub link and verification checks.</p>
+        </div>
+        <div class="qa">
+          <h3>Does the Currency Converter require an API key?</h3>
+          <p>No. It ships with a bundled reference rate snapshot (dated and labelled) so it works fully offline. A live-refresh client with an 8-second timeout is included as an optional extra; the bundled snapshot is a reference, not financial advice — replace it with a licensed feed for production financial use.</p>
+        </div>
+        <div class="qa">
+          <h3>Where can I deploy the built suite?</h3>
+          <p>Any static host. `npm run build` produces a `dist/` folder with a hub page and the four apps under their own sub-paths; build with `--base=/your-path/` for project-site hosting. `DEPLOYMENT.md` covers GitHub Pages (workflow included), Netlify, Cloudflare Pages, Vercel and S3.</p>
+        </div>
+        <div class="qa">
+          <h3>Which parts are tested?</h3>
+          <p>176 Vitest tests across 21 files cover pure logic in every app, the shared storage and formatting helpers, shared components and hooks, the currency fetch client and cache, World Clock time-zone math with fake timers, and UI smoke tests for all four apps.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it for paid client apps or commercial products?</h3>
+          <p>Yes. The included template license allows unlimited personal and commercial applications, including paid apps with ads or in-app purchases. You may not resell or redistribute the template source itself.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/offline-notes-camera-pdf-app-template.html">
+          <img src="../covers/offline-notes-camera-pdf-app-template.png" alt="Offline Notes, Camera &amp; PDF App Template cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Offline Notes, Camera &amp; PDF App Template</h3>
+            <p>A production-shaped React + Capacitor starter for offline-first apps: IndexedDB notes, camera capture with web fallback, polished PDF export and JSON backup — shipped as a complete working demo app.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/monthly-budget-debt-payoff.html">
+          <img src="../covers/monthly-budget-debt-payoff.png" alt="Monthly Budget &amp; Debt Payoff Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+            <p>A formula-driven monthly budget planner and debt payoff calculator in one Excel workbook — plan every category, track actual spending, and see your debt-free date with a Snowball or Avalanche payoff plan.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/freelance-income-tax-tracker.html">
+          <img src="../covers/freelance-income-tax-tracker.png" alt="Freelance Income &amp; Tax Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Freelance Income &amp; Tax Tracker</h3>
+            <p>A clean, formula-driven Excel workbook to track freelance income, business expenses, invoices and quarterly tax set-asides — without touching a formula.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

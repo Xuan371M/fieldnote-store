@@ -1,0 +1,633 @@
+{
+  "page": "store/site/reviews/freshbooks-vs-quickbooks.html",
+  "slug": "freshbooks-vs-quickbooks",
+  "title": "FreshBooks vs QuickBooks Online for Small Service Businesses",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Comparison of FreshBooks and QuickBooks Online for small service businesses across pricing tiers and per-user costs, invoicing and client portal, expense and receipt workflows, reporting and accountant access, and verdict by business type. Standard US monthly list prices in USD, excluding promotional discounts, taxes, payroll add-ons and third-party apps unless stated. Derived annual and team costs use standard monthly prices with the formulas shown in each claim. Opinions are framed as Fieldnote assessment based on the cited facts. No paid placements, customer reviews, star ratings or testimonials are used.",
+  "affiliate_disclosure": "Affiliate disclosure is shown at the top of the page before the H1: 'This page contains affiliate links. If you sign up or buy through them, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with FreshBooks or Intuit QuickBooks, and our assessment is based on the official pricing and documentation cited on this page, checked December 31, 2026.'",
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:freshbooks:https://www.freshbooks.com/}}",
+      "program": "freshbooks",
+      "destination": "https://www.freshbooks.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit FreshBooks)",
+        "verdict CTA row (Start with FreshBooks)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:quickbooks:https://quickbooks.intuit.com/}}",
+      "program": "quickbooks",
+      "destination": "https://quickbooks.intuit.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Explore QuickBooks Online)",
+        "verdict CTA row (Explore QuickBooks Online)"
+      ]
+    }
+  ],
+  "notes": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official FreshBooks and Intuit QuickBooks pages are plain citation links with rel='nofollow noopener' and are not affiliate links. Pricing and features were checked against the official pages on December 31, 2026 and may change.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "FreshBooks Pricing",
+      "url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "FreshBooks Invoicing Software",
+      "url": "https://www.freshbooks.com/invoicing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S3",
+      "name": "FreshBooks Receipt Scanner App",
+      "url": "https://www.freshbooks.com/receipt-scanner",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S4",
+      "name": "FreshBooks Expense & Receipts Tracking",
+      "url": "https://www.freshbooks.com/expenses-and-receipts-tracking",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S5",
+      "name": "FreshBooks Accounting",
+      "url": "https://www.freshbooks.com/accounting",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S6",
+      "name": "FreshBooks Client Management Software",
+      "url": "https://www.freshbooks.com/client-management-software",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S7",
+      "name": "FreshBooks Support — How do client accounts work?",
+      "url": "https://support.freshbooks.com/hc/en-us/articles/115011425548-How-do-client-accounts-work",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S8",
+      "name": "QuickBooks Online Pricing",
+      "url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S9",
+      "name": "QuickBooks Free",
+      "url": "https://quickbooks.intuit.com/online/free/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing and product page"
+    },
+    {
+      "id": "S10",
+      "name": "QuickBooks Online Invoicing",
+      "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S11",
+      "name": "QuickBooks Help — How to capture and manage receipts in QuickBooks Online",
+      "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/expense-accounting/attach-receipts-using-mobile-phone/L8J8qHylM_US_en_US",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S12",
+      "name": "QuickBooks Help — Upload your receipts to QuickBooks",
+      "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/import-transactions/upload-receipts-bills-quickbooks-online/L862MmZHn_US_en_US",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S13",
+      "name": "QuickBooks Help — Email receipts and bills",
+      "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounts-payable/email-receipts-bills-quickbooks-online/L7r2LAQ7C_US_en_US",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S14",
+      "name": "QuickBooks Help — Invite accountant users",
+      "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/account-management/managing-accountant-users-quickbooks-online/L2AcdYvHw_US_en_US",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    },
+    {
+      "id": "S15",
+      "name": "QuickBooks Help — Reports included in your QuickBooks Online subscription",
+      "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/purchase-orders/reports-included-quickbooks-online-subscription/L0s4KrGgr_US_en_US",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help article"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "topic": "FreshBooks plan prices",
+      "claim": "FreshBooks lists Lite at $23.00/mo, Plus at $43.00/mo, Premium at $70.00/mo and Select as custom-priced ('Let's Talk').",
+      "source_id": "S1",
+      "quote": "Was $23.00 | Save $55.20 $23.00 USD/mo ... Was $43.00 | Save $103.20 $43.00 USD/mo ... Was $70.00 | Save $168.00 $70.00 USD/mo ... Select Let's Talk",
+      "page_mentions": [
+        "Lite $23/mo; Plus $43/mo; Premium $70/mo; Select is custom-priced (\"Let's Talk\")"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C02",
+      "topic": "FreshBooks promotion",
+      "claim": "FreshBooks advertises 80% off for 3 months: Lite $4.60/mo, Plus $8.60/mo and Premium $14.00/mo.",
+      "source_id": "S1",
+      "quote": "Get 80% off for 3 months* ... $4.60 USD/mo 80% Off for 3 Months ... $8.60 USD/mo 80% Off for 3 Months ... $14.00 USD/mo 80% Off for 3 Months",
+      "page_mentions": [
+        "80% off for 3 months: Lite $4.60, Plus $8.60, Premium $14.00 per month"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C03",
+      "topic": "FreshBooks guarantee and trial",
+      "claim": "FreshBooks offers a 30-day money-back guarantee and a 30-day free trial with no credit card required.",
+      "source_id": "S1",
+      "quote": "Risk-free. 30-day money-back guarantee. ... you get unlimited access to FreshBooks accounting software through our 30-day free trial, with no contracts and no credit card required.",
+      "page_mentions": [
+        "plus a 30-day money-back guarantee and a 30-day free trial with no credit card required",
+        "30-day free trial with no credit card required and a 30-day money-back guarantee"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C04",
+      "topic": "FreshBooks billable client limits",
+      "claim": "FreshBooks billable client limits are 5 clients on Lite, 50 clients on Plus, and unlimited on Premium and Select.",
+      "source_id": "S1",
+      "quote": "| Billable Clients | 5 Clients | 50 Clients | Unlimited | Unlimited |",
+      "page_mentions": [
+        "covers 5 billable clients",
+        "raises the client cap to 50",
+        "unlimited clients",
+        "Lite 5, Plus 50, Premium and Select unlimited",
+        "Client caps: 5 billable clients on Lite and 50 on Plus before Premium's unlimited clients"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C05",
+      "topic": "FreshBooks Lite features and add-ons",
+      "claim": "FreshBooks Lite includes invoices to 5 clients, real-time expense tracking, estimates, online payments via card, ACH, Apple Pay, Google Pay, Cash App Pay and BNPL, and tax-time reports; add-ons are Team Members $11/mo per user, Advanced Payments $20/mo and FreshBooks Payroll $40/mo plus $6/mo per user.",
+      "source_id": "S1",
+      "quote": "Send invoices to 5 clients ... Track expenses in real time ... Create and send estimates ... Get paid with credit and debit cards, ACH bank transfer, Apple Pay, Google Pay, Cash App Pay, and Buy Now, Pay Later ... Generate tax-time reports ... Team Members ($11/mo per user) ... Advanced Payments ($20/mo) ... FreshBooks Payroll ($40/mo plus $6/mo per user)",
+      "page_mentions": [
+        "Lite is $23.00 per month and covers 5 billable clients, invoices to those clients, expense tracking in real time, estimates, online payments and tax-time reports",
+        "Extra team members are sold as a Team Members add-on at $11 per month per user on Lite, Plus and Premium",
+        "FreshBooks also lists optional Advanced Payments at $20 per month and FreshBooks Payroll at $40 per month plus $6 per month per user",
+        "Credit and debit cards, ACH bank transfer, Apple Pay, Google Pay, Cash App Pay and Buy Now, Pay Later"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C06",
+      "topic": "FreshBooks Plus features",
+      "claim": "FreshBooks Plus includes 50 billable clients, estimates, proposals and client retainers, financial and accounting reports, expense receipt scanning, accountant access, and the Team Members $11/mo per-user add-on.",
+      "source_id": "S1",
+      "quote": "Send invoices to 50 clients ... Create estimates, proposals, and client retainers ... Run financial and accounting reports ... Expense receipt scanning ... Give your accountant access ... Team Members ($11/mo per user)",
+      "page_mentions": [
+        "Plus is $43.00 per month and raises the client cap to 50 while adding estimates, proposals and client retainers, financial and accounting reports, expense receipt scanning and accountant access",
+        "Plus, Premium and Select add financial and accounting reports and accountant access"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C07",
+      "topic": "FreshBooks Premium features",
+      "claim": "FreshBooks Premium includes unlimited clients, bill receipt scanning with the ability to add line items, financial and accounting reports, accountant access, and the Team Members $11/mo per-user add-on.",
+      "source_id": "S1",
+      "quote": "Send invoices to unlimited clients ... Run financial and accounting reports ... Bill receipt scanning with the ability to add line items ... Give your accountant access ... Team Members ($11/mo per user)",
+      "page_mentions": [
+        "Premium is $70.00 per month with unlimited clients and bill receipt scanning with line items",
+        "Premium adds bills",
+        "Premium adds uploading bills and capturing vendor and merchant dates, totals and taxes"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C08",
+      "topic": "FreshBooks Select features",
+      "claim": "FreshBooks Select is custom-priced ('Let's Talk') and includes unlimited clients, automatic capture of multi-line items on bills, project profitability, accountant access, 2 Team Member accounts at no extra charge and Advanced Payments included.",
+      "source_id": "S1",
+      "quote": "Select Let's Talk ... Send invoices to unlimited clients ... Bill receipt scanning with automatic capture of multi-line items ... Give your accountant access ... Check project profitability ... Add 2 Team Member accounts for no extra charge ... Advanced Payments (Included!)",
+      "page_mentions": [
+        "Select is custom-priced (\"Let's Talk\") and adds automatic capture of multi-line items on bills, project profitability, two Team Member accounts at no extra charge and Advanced Payments included",
+        "Select includes two Team Member accounts at no extra charge"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C09",
+      "topic": "FreshBooks Client Account Portal availability",
+      "claim": "FreshBooks lists a Client Account Portal on all plans: Lite, Plus, Premium and Select.",
+      "source_id": "S1",
+      "quote": "Client Account Portal ... Plan lite feature Client Account Portal ... Plan plus feature Client Account Portal ... Plan premium feature Client Account Portal ... Plan select feature Client Account Portal",
+      "page_mentions": [
+        "Client Account Portal listed on all plans, including Lite",
+        "FreshBooks also includes a Client Account Portal on every plan, including Lite, according to the pricing comparison table"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C10",
+      "topic": "FreshBooks receipt scanning availability and depth",
+      "claim": "FreshBooks receipt scanning is included in Plus, Premium and Select plans (not Lite); Plus captures merchant, date, totals and taxes; Premium adds bills with vendor and merchant dates, totals and taxes; Select extracts line items into bill entries; FreshBooks says scanning is unlimited.",
+      "source_id": "S3",
+      "quote": "The FreshBooks receipt scanning app feature is included in the Plus, Premium, and Select plans ... Plus Plan: Receipt merchant, date, totals, and taxes are captured and stored. ... Premium Plan: Upload both bills and receipts and capture vendor and merchant dates, totals, and taxes. ... Select Plan: Upload both bills and receipts and capture vendor and merchant dates, totals, and taxes. Line items are automatically extracted and auto-populated into bill entries. ... FreshBooks gives you unlimited receipt scanning.",
+      "page_mentions": [
+        "Receipt scanning on Plus, Premium and Select (not Lite); bills on Premium and Select; line-item extraction on Select",
+        "receipt scanning is included in the Plus, Premium and Select plans and not Lite",
+        "FreshBooks says receipt scanning is unlimited"
+      ],
+      "source_url": "https://www.freshbooks.com/receipt-scanner",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Receipt Scanner App"
+    },
+    {
+      "id": "C11",
+      "topic": "FreshBooks expense tracking and billable expenses",
+      "claim": "All FreshBooks plans track expenses in real time; the pricing table lists unlimited expenses and mobile mileage tracking; expenses can be marked billable, marked up and pulled onto an invoice; receipts can be emailed to your account.",
+      "source_id": "S4",
+      "quote": "With FreshBooks you can quickly mark your business expenses as billable, add a markup, and then automatically pull them onto an invoice for your client. ... Email receipts directly to your account to capture transactions",
+      "page_mentions": [
+        "Every FreshBooks plan includes tracking expenses in real time, and the pricing table lists unlimited expenses and mobile mileage tracking",
+        "you can mark expenses as billable, add a markup and pull them onto a client invoice, and that receipts can be emailed directly to your account"
+      ],
+      "source_url": "https://www.freshbooks.com/expenses-and-receipts-tracking",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Expense & Receipts Tracking"
+    },
+    {
+      "id": "C12",
+      "topic": "FreshBooks accounting reports and accountant collaboration",
+      "claim": "FreshBooks lists Profit and Loss, Balance Sheet and Trial Balance reports, a customizable chart of accounts, and accountant access where the accountant can update journal entries and the chart of accounts, run reports and file taxes.",
+      "source_id": "S5",
+      "quote": "Stay on top of every number with detailed, tax-ready financial reports like Profit and Loss, Balance Sheet, and Trial Balance reports. ... Make decisions based on real-time, insightful reports by monitoring assets and liabilities with a customizable chart of accounts. ... Grant your accountant access to real-time data in one central location ... Your accountant will be able to update your journal entries and chart of accounts ... From there, they can run reports, file taxes, and help you make smart business decisions.",
+      "page_mentions": [
+        "FreshBooks' accounting page lists Profit and Loss, Balance Sheet and Trial Balance reports, a customizable chart of accounts, and a shared workspace where your accountant can update journal entries and the chart of accounts, run reports and file taxes",
+        "double-entry reports (Profit and Loss, Balance Sheet, Trial Balance) from Plus at $43 per month"
+      ],
+      "source_url": "https://www.freshbooks.com/accounting",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Accounting"
+    },
+    {
+      "id": "C13",
+      "topic": "FreshBooks invoicing automation",
+      "claim": "FreshBooks invoicing includes recurring invoices, card-on-file payments, reminders, late fees, deposits on estimates, and turning tracked time and client expenses into invoices.",
+      "source_id": "S2",
+      "quote": "Automate your entire billing workflow, from recurring invoices and card-on-file payments to sending reminders and charging late fees. ... Request deposits on estimates ... Use our tools to track your hours and client expenses, then turn them into professional invoices in seconds",
+      "page_mentions": [
+        "automating recurring invoices, card-on-file payments, reminders and late fees",
+        "requesting deposits on estimates, tracking time and client expenses, and turning both into invoices"
+      ],
+      "source_url": "https://www.freshbooks.com/invoicing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Invoicing Software"
+    },
+    {
+      "id": "C14",
+      "topic": "FreshBooks client account capabilities",
+      "claim": "Clients can view, print and download invoices, estimates and proposals from an email link without an account; a free client account lets primary clients view and comment on documents, collaborate on projects, save payment details and pay multiple outstanding invoices in bulk.",
+      "source_id": "S7",
+      "quote": "As a client, you can always pay invoices, view and print invoices, estimates and proposals with the link provided, without needing to sign up for an account. ... A free client account is useful for primary clients, where you can save, view, and comment on your invoices, estimates and proposals, as well as collaborate on any projects you've been invited to. You can also use your client account to save your payment information safely ... pay multiple outstanding invoices at once",
+      "page_mentions": [
+        "clients can view, print and download invoices, estimates and proposals from an email link without signing up, and that a free client account lets primary clients view and comment on documents, collaborate on projects, save payment details and pay multiple outstanding invoices in bulk"
+      ],
+      "source_url": "https://support.freshbooks.com/hc/en-us/articles/115011425548-How-do-client-accounts-work",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Support — How do client accounts work?"
+    },
+    {
+      "id": "C15",
+      "topic": "FreshBooks client management features and reports",
+      "claim": "FreshBooks client management includes Client Portal, Comments, Project Collaboration and File Sharing, plus client reports such as Client Account Statement, Revenue by Client, Time Entry Details, Invoice Details, Payments Collected and Retainer Summary.",
+      "source_id": "S6",
+      "quote": "With Client Portal, Comments, Project Collaboration, File Sharing and more ... Client reports (Client Account Statement, Revenue by Client, Time Entry Details, Invoice Details, Payments Collected, Retainer Summary)",
+      "page_mentions": [
+        "FreshBooks' client management page adds comments, project collaboration and file sharing to the portal and lists client reports such as Client Account Statement, Revenue by Client, Time Entry Details, Invoice Details, Payments Collected and Retainer Summary"
+      ],
+      "source_url": "https://www.freshbooks.com/client-management-software",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Client Management Software"
+    },
+    {
+      "id": "C16",
+      "topic": "QuickBooks Free plan",
+      "claim": "QuickBooks Free is $0/mo with no credit card required, 1 user, no accountant access, up to 2 invoices per month (unlimited if you qualify for and enable QuickBooks Payments), 1 bank connection, income and expense tracking, and profit and loss, balance sheet and account summary reports.",
+      "source_id": "S9",
+      "quote": "$0/mo No credit card required ... 1 user ... No accountant access ... Send 2 invoices per month ... Run profit & loss report ... Connect 1 bank ... Send professional invoices and give customers flexible ways to pay via PayPal, Venmo, Apple Pay, credit, debit, or ACH payments. ... Run profit and loss, balance sheet, and account summary reports",
+      "page_mentions": [
+        "Free $0/mo; ... 1 user, no accountant access, 2 invoices per month, 1 bank connection and a profit and loss report",
+        "QuickBooks Free costs $0 but limits you to 2 invoices per month, 1 bank connection and no accountant access",
+        "Free: 2 invoices per month (unlimited if you qualify for and enable QuickBooks Payments)"
+      ],
+      "source_url": "https://quickbooks.intuit.com/online/free/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Free"
+    },
+    {
+      "id": "C17",
+      "topic": "QuickBooks Lite plan",
+      "claim": "QuickBooks Lite is $20/mo standard ($10/mo at 50% off for 3 months) with 1 user, no accountant access, unlimited invoices, 2 bank connections, unlimited receipts and mileage, up to 3 contractors, automated bill pay, automated sales tax, instant deposit and Expert Assisted Tax.",
+      "source_id": "S9",
+      "quote": "Lite $20 $10/mo 50% off for 3 months* 1 user No accountant access ... Unlimited invoices ... Connect 2 banks ... Unlimited receipts and mileage ... Manage 3 contractors ... Automated bill pay ... Automated sales tax ... Instant deposit ... Expert Assisted Tax",
+      "page_mentions": [
+        "Lite $20/mo; Simple Start $38/mo; Essentials $85/mo; Plus $140/mo; Advanced $340/mo",
+        "Lite is $20 per month ($10 per month at 50% off for 3 months) with 1 user, no accountant access, unlimited invoices, 2 bank connections, unlimited receipts and mileage, up to 3 contractors, automated bill pay, automated sales tax and instant deposit"
+      ],
+      "source_url": "https://quickbooks.intuit.com/online/free/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Free"
+    },
+    {
+      "id": "C18",
+      "topic": "QuickBooks Simple Start plan",
+      "claim": "QuickBooks Simple Start is $38/mo standard ($19/mo at 50% off for 3 months) with 1 user, access for 2 accountants, unlimited invoices, free ACH bill payments, a 90-day cash-flow forecast, up to 76 reports, unlimited bank connections, expense categorization, tax-deduction maximization, automated bookkeeping and invoice payments.",
+      "source_id": "S8",
+      "quote": "Simple Start $38 $19/mo 50% off for 3 months* 1 user With access for 2 accountants ... Send unlimited invoices and get paid ... Automate your bills with free ACH ... Forecast 90-day cash flow ... Run up to 76 different reports ... Connect unlimited bank accounts ... Categorizes expenses ... Maximizes tax deductions ... Automated bookkeeping ... Invoice and get paid",
+      "page_mentions": [
+        "Simple Start is $38 per month ($19 at 50% off for 3 months) with 1 user, access for 2 accountants, unlimited invoices, free ACH bill payments, a 90-day cash-flow forecast, up to 76 reports and unlimited bank connections",
+        "Simple Start costs $38 × 12 = $456 per year and adds 2 accountant seats, up to 76 reports, expense categorization and automated bookkeeping"
+      ],
+      "source_url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Pricing"
+    },
+    {
+      "id": "C19",
+      "topic": "QuickBooks Essentials plan",
+      "claim": "QuickBooks Essentials is $85/mo standard ($42.50/mo at 50% off for 3 months) with 3 users, 2 accountant seats, up to 100 reports, employee time added to invoices, automatic payment reminders and late fees, and transactions sorted with clear explanations.",
+      "source_id": "S8",
+      "quote": "Essentials $85 $42.50/mo 50% off for 3 months* 3 users With access for 2 accountants ... Transactions sorted for you, with clear explanations ... Send payment reminders and late fees automatically ... Run up to 100 different reports ... Add employee time to invoices",
+      "page_mentions": [
+        "Essentials is $85 per month ($42.50 at 50% off for 3 months) with 3 users, 2 accountant seats, up to 100 reports, employee time added to invoices and automatic payment reminders and late fees",
+        "QuickBooks Essentials costs $85 per month ($1,020 per year) with 3 users included, 2 accountant seats, up to 100 reports, employee time on invoices and automatic payment reminders and late fees"
+      ],
+      "source_url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Pricing"
+    },
+    {
+      "id": "C20",
+      "topic": "QuickBooks Plus plan",
+      "claim": "QuickBooks Plus is $140/mo standard ($70/mo at 50% off for 3 months) with 5 users, 2 accountant seats, budgets, project profitability, inventory, up to 40 classes and locations, and comprehensive reports.",
+      "source_id": "S8",
+      "quote": "Plus $140 $70/mo 50% off for 3 months* 5 users With access for 2 accountants ... Run comprehensive reports ... Plan budgets ... Track project profitability ... Track and manage inventory ... Track classes and locations (40)",
+      "page_mentions": [
+        "Plus is $140 per month ($70 at 50% off for 3 months) with 5 users, 2 accountant seats, budgets, project profitability, inventory and up to 40 classes and locations",
+        "QuickBooks Plus costs $140 per month ($1,680 per year) with 5 users included, 2 accountant seats, budgets, project profitability, inventory and up to 40 classes and locations"
+      ],
+      "source_url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Pricing"
+    },
+    {
+      "id": "C21",
+      "topic": "QuickBooks Advanced plan",
+      "claim": "QuickBooks Advanced is $340/mo standard ($170/mo at 50% off for 3 months) with 25 users, 3 accountant seats, batch invoices and expenses, custom user permissions, unlimited classes and locations, custom KPIs, dashboards, Excel sync, 1099 e-filing with Bill Pay Elite and priority support.",
+      "source_id": "S8",
+      "quote": "Advanced $340 $170/mo 50% off for 3 months* 25 users With access for 3 accountants ... Customize dashboards with personalized KPIs and metrics ... Track performance with unlimited classes, locations, and custom KPIs ... Free 1099 e-filing and approval workflows with Bill Pay Elite ... Customize user permissions and access ... Seamlessly send data back and forth between QuickBooks Online Advanced and Excel ... Batch invoices and expenses ... Get priority support and training",
+      "page_mentions": [
+        "Advanced is $340 per month ($170 at 50% off for 3 months) with 25 users, 3 accountant seats, batch invoices and expenses, custom user permissions, unlimited classes and locations, dashboards, Excel sync, 1099 e-filing with Bill Pay Elite and priority support"
+      ],
+      "source_url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Pricing"
+    },
+    {
+      "id": "C22",
+      "topic": "QuickBooks users and accountant seats by plan",
+      "claim": "QuickBooks Online includes 1 / 3 / 5 / 25 users and 2 / 2 / 2 / 3 accountant seats on Simple Start, Essentials, Plus and Advanced; Free and Lite have 1 user and no accountant access.",
+      "source_id": "S8",
+      "quote": "| Users | 1 | 3 | 5 | 25 | ... | Accountant seats | 2 | 2 | 2 | 3 |",
+      "page_mentions": [
+        "The pricing page's comparison table lists Users as 1 / 3 / 5 / 25 and Accountant seats as 2 / 2 / 2 / 3 across Simple Start, Essentials, Plus and Advanced, while the Free and Lite pages list 1 user and no accountant access for both entry tiers",
+        "Free 1; Lite 1; Simple Start 1; Essentials 3; Plus 5; Advanced 25"
+      ],
+      "source_url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Pricing"
+    },
+    {
+      "id": "C23",
+      "topic": "QuickBooks promotion",
+      "claim": "QuickBooks advertises 50% off for 3 months: Lite $10, Simple Start $19, Essentials $42.50, Plus $70 and Advanced $170 per month.",
+      "source_id": "S8",
+      "quote": "Get QuickBooks for 50% OFF + payroll, HR, and time for $1/mo for 3 months* ... Simple Start $38 $19/mo 50% off for 3 months* ... Essentials $85 $42.50/mo 50% off for 3 months* ... Plus $140 $70/mo 50% off for 3 months* ... Advanced $340 $170/mo 50% off for 3 months*",
+      "page_mentions": [
+        "50% off for 3 months: Lite $10, Simple Start $19, Essentials $42.50, Plus $70, Advanced $170 per month"
+      ],
+      "source_url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Pricing"
+    },
+    {
+      "id": "C24",
+      "topic": "QuickBooks free trial",
+      "claim": "QuickBooks offers a 30-day free trial giving full access to any paid plan, Simple Start through Advanced.",
+      "source_id": "S9",
+      "quote": "The free trial gives you full access to any paid plan, Simple Start through Advanced, for 30 days",
+      "page_mentions": [
+        "QuickBooks offers a 30-day free trial of its paid plans"
+      ],
+      "source_url": "https://quickbooks.intuit.com/online/free/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Free"
+    },
+    {
+      "id": "C25",
+      "topic": "QuickBooks Free and Lite report limits",
+      "claim": "QuickBooks Online Free and Lite only include Profit and Loss, Balance Sheet and Account list standard reports.",
+      "source_id": "S15",
+      "quote": "QuickBooks Online Free and QuickBooks Online Lite only have the Profit and Loss, Balance Sheet and the Account list Standard Reports.",
+      "page_mentions": [
+        "Free and Lite: Profit and Loss, Balance Sheet and Account list only",
+        "QuickBooks Online Free and Lite only have Profit and Loss, Balance Sheet and the Account list standard reports"
+      ],
+      "source_url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/purchase-orders/reports-included-quickbooks-online-subscription/L0s4KrGgr_US_en_US",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Help — Reports included in your QuickBooks Online subscription"
+    },
+    {
+      "id": "C26",
+      "topic": "QuickBooks Online invoicing features",
+      "claim": "QuickBooks Online turns proposals into invoices, shows client conversations, proposals, estimates and contracts in customer profiles, supports recurring invoices, progress invoicing on Plus and Advanced, billable hours, and QuickBooks Payments accepts cards, ACH, Apple Pay, PayPal and Venmo.",
+      "source_id": "S10",
+      "quote": "Turn proposals into invoices ... See client conversations, proposals, estimates, and contracts in your customer profiles. ... Accept cards, ACH, Apple Pay, PayPal, and Venmo, and manage it all right in QuickBooks. ... Set up recurring invoices to auto-send every day, week, month, or year. ... Progress invoicing makes getting paid on projects a breeze. Accept payments over time with QuickBooks' progress invoicing feature on Plus and Advanced. ... Automatically add billable hours to invoices",
+      "page_mentions": [
+        "turning proposals into invoices, seeing client conversations, proposals, estimates and contracts in customer profiles, setting up recurring invoices, adding billable hours, and accepting cards, ACH, Apple Pay, PayPal and Venmo through QuickBooks Payments",
+        "Progress invoicing — splitting an estimate into invoices by milestone, stage or percentage complete — is listed for Plus and Advanced"
+      ],
+      "source_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Invoicing"
+    },
+    {
+      "id": "C27",
+      "topic": "QuickBooks receipt capture workflow",
+      "claim": "QuickBooks receipt capture lets you snap a receipt in the mobile app, extract data, create an expense or match an existing transaction, upload from a computer or Google Drive, and forward receipts to a custom @assist.intuit.com email address; users with permission can forward receipts.",
+      "source_id": "S11",
+      "quote": "Receipt capture lets you capture images of receipts or bills and link them to expenses in QuickBooks ... QuickBooks extracts the data from your receipt ... create the expense or match it to an existing expense ... You can also upload receipts from your computer or Google Drive ... setting up a custom email address in QuickBooks ... Users with permission can take pictures of their receipts and send them to your custom email address.",
+      "page_mentions": [
+        "snapping a receipt in the mobile app, extracting the data, creating an expense or matching an existing transaction, uploading from a computer or Google Drive, and forwarding receipts to a custom @assist.intuit.com email address",
+        "employees with permission can forward receipts from their own login email"
+      ],
+      "source_url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/expense-accounting/attach-receipts-using-mobile-phone/L8J8qHylM_US_en_US",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Help — How to capture and manage receipts in QuickBooks Online"
+    },
+    {
+      "id": "C28",
+      "topic": "QuickBooks receipt capture limits and employee claims",
+      "claim": "Intuit's help documentation says receipt capture is limited for QuickBooks Online Free and Lite, and that employees uploading and submitting receipts for expense claims requires QuickBooks Online Advanced.",
+      "source_id": "S12",
+      "quote": "This feature is limited for QuickBooks Online Free and QuickBooks Online Lite. Upgrade your plan to get more features. ... If you'd like your employees to upload and submit their receipts for expense claims, consider upgrading to QuickBooks Online Advanced ... This isn't included in your current subscription.",
+      "page_mentions": [
+        "Intuit help says it is limited on Free and Lite",
+        "Employee expense claims require Advanced",
+        "the feature is limited on QuickBooks Online Free and Lite and that you need to upgrade for more",
+        "Employee expense claims — where staff upload and submit receipts for review — require QuickBooks Online Advanced"
+      ],
+      "source_url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/import-transactions/upload-receipts-bills-quickbooks-online/L862MmZHn_US_en_US",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Help — Upload your receipts to QuickBooks"
+    },
+    {
+      "id": "C29",
+      "topic": "QuickBooks ACH bill pay fee",
+      "claim": "QuickBooks Simple Start advertises automating bills with free ACH, with a $0.50 fee per standard ACH transaction over monthly allotments.",
+      "source_id": "S8",
+      "quote": "Automate your bills with free ACH ... $0.50/standard ACH transaction over monthly allotments. Allotments may vary.",
+      "page_mentions": [
+        "Simple Start also advertises automating bill payments with free ACH, with a $0.50 fee per standard ACH transaction over monthly allotments"
+      ],
+      "source_url": "https://quickbooks.intuit.com/pricing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Pricing"
+    },
+    {
+      "id": "C30",
+      "topic": "QuickBooks accountant access",
+      "claim": "Intuit says accountant users get accountant tools to review books and make corrections, inviting an accountant does not count toward the subscription user limit, and more than 2 accountant firms may require upgrading to Advanced.",
+      "source_id": "S14",
+      "quote": "Accountant users get access to accountant tools to review your books and make corrections. Inviting an accountant this way doesn't count toward your subscription's user limit. ... If you need to add more than 2 accountant firms for your company, consider upgrading to QuickBooks Online Advanced.",
+      "page_mentions": [
+        "accountant users get accountant tools to review your books and make corrections, that inviting an accountant this way does not count toward the subscription's user limit, and that if you need more than 2 accountant firms you should consider upgrading to Advanced"
+      ],
+      "source_url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/account-management/managing-accountant-users-quickbooks-online/L2AcdYvHw_US_en_US",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Help — Invite accountant users"
+    },
+    {
+      "id": "C31",
+      "topic": "QuickBooks Payments methods",
+      "claim": "QuickBooks Payments accepts cards, ACH, Apple Pay, PayPal and Venmo.",
+      "source_id": "S10",
+      "quote": "Accept cards, ACH, Apple Pay®, PayPal, and Venmo, and manage it all right in QuickBooks.",
+      "page_mentions": [
+        "QuickBooks Payments lists cards, ACH, Apple Pay, PayPal and Venmo"
+      ],
+      "source_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Online Invoicing"
+    },
+    {
+      "id": "C32",
+      "topic": "Derived cost example 1",
+      "claim": "Using standard monthly prices for 12 months: FreshBooks Lite $23 x 12 = $276/year; QuickBooks Lite $20 x 12 = $240/year; QuickBooks Simple Start $38 x 12 = $456/year.",
+      "source_id": "S1",
+      "quote": "Derived arithmetic from standard monthly prices on FreshBooks Pricing and QuickBooks Online Pricing / QuickBooks Free pages: $23 x 12 = $276; $20 x 12 = $240; $38 x 12 = $456. No promotional prices included.",
+      "page_mentions": [
+        "FreshBooks Lite costs $23 × 12 = $276 per year",
+        "QuickBooks Lite costs $20 × 12 = $240 per year",
+        "QuickBooks Simple Start costs $38 × 12 = $456 per year"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C33",
+      "topic": "Derived cost example 2",
+      "claim": "For a 3-person team with two added FreshBooks Team Member seats: FreshBooks Plus $43 + (2 x $11) = $65/month ($780/year); QuickBooks Essentials $85/month ($1,020/year).",
+      "source_id": "S1",
+      "quote": "Derived arithmetic from FreshBooks Pricing ($43/mo Plus, $11/mo per Team Member) and QuickBooks Online Pricing ($85/mo Essentials): $43 + $22 = $65; $65 x 12 = $780; $85 x 12 = $1,020. No promotional prices included.",
+      "page_mentions": [
+        "FreshBooks Plus costs $43 + (2 × $11) = $65 per month ($780 per year)",
+        "QuickBooks Essentials costs $85 per month ($1,020 per year)"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C34",
+      "topic": "Derived cost example 3",
+      "claim": "For a 5-person team with four added FreshBooks Team Member seats: FreshBooks Premium $70 + (4 x $11) = $114/month ($1,368/year); QuickBooks Plus $140/month ($1,680/year).",
+      "source_id": "S1",
+      "quote": "Derived arithmetic from FreshBooks Pricing ($70/mo Premium, $11/mo per Team Member) and QuickBooks Online Pricing ($140/mo Plus): $70 + $44 = $114; $114 x 12 = $1,368; $140 x 12 = $1,680. No promotional prices included.",
+      "page_mentions": [
+        "FreshBooks Premium with four extra team members costs $70 + (4 × $11) = $114 per month ($1,368 per year)",
+        "QuickBooks Plus costs $140 per month ($1,680 per year)"
+      ],
+      "source_url": "https://www.freshbooks.com/pricing",
+      "checked_date": "2026-12-31",
+      "source_name": "FreshBooks Pricing"
+    },
+    {
+      "id": "C35",
+      "topic": "QuickBooks Free and Lite accountant access",
+      "claim": "QuickBooks Free and QuickBooks Lite both list 1 user and no accountant access, inviting users to upgrade to a paid plan for accountant collaboration.",
+      "source_id": "S9",
+      "quote": "$0/mo ... 1 user ... No accountant access ... Invite your accountant to collaborate with you in QuickBooks by upgrading to one of our paid plans. ... Lite $20 $10/mo ... 1 user No accountant access",
+      "page_mentions": [
+        "Free and Lite: no accountant access",
+        "QuickBooks Free and QuickBooks Lite both list 1 user and no accountant access"
+      ],
+      "source_url": "https://quickbooks.intuit.com/online/free/",
+      "checked_date": "2026-12-31",
+      "source_name": "QuickBooks Free"
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email List Growth Calculator — Subscribers &amp; Revenue (Free) | Fieldnote</title>
+<meta name="description" content="Estimate how fast your email list grows from monthly traffic and signup rate, how churn affects it, projected list size at 3, 6 and 12 months, subscribers needed for a revenue target, and a sensitivity table. Free and offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/email-list-growth-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Email List Growth Calculator — Subscribers &amp; Revenue (Free) | Fieldnote">
+<meta property="og:description" content="Estimate how fast your email list grows from monthly traffic and signup rate, how churn affects it, projected list size at 3, 6 and 12 months, subscribers needed for a revenue target, and a sensitivity table. Free and offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/email-list-growth-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Email List Growth Calculator — Subscribers &amp; Revenue (Free) | Fieldnote">
+<meta name="twitter:description" content="Estimate how fast your email list grows from monthly traffic and signup rate, how churn affects it, projected list size at 3, 6 and 12 months, subscribers needed for a revenue target, and a sensitivity table. Free and offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td:not(:first-child),table.data th:not(:first-child){text-align:right}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.summary-table td:last-child{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.summary-table tr.total td{border-top:2px solid var(--line);font-weight:800}
+.divider{height:1px;background:var(--line);margin:16px 0}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card .formula{display:block;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-family:Consolas,"Courier New",monospace;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Email list growth results */
+.result-hero{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
+.result-hero .result-label{display:block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
+.result-hero .big-val{font-family:Georgia,"Times New Roman",serif;font-size:34px;font-weight:600;line-height:1.15;color:var(--teal-dark);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.result-hero .result-caption{margin-top:6px;font-size:13.5px;color:var(--muted)}
+#copy-status{font-size:13px;color:var(--muted);font-weight:600}
+.result-block-title{font-size:13px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;margin:14px 0 2px}
+#sensitivity-table th.corner{text-align:left;vertical-align:bottom;background:#F1EDE5}
+#sensitivity-table th.col-head{text-align:right;font-size:11.5px;line-height:1.35;white-space:nowrap}
+#sensitivity-table td:first-child{font-weight:700;text-align:left}
+#sensitivity-table td:first-child small{display:block;font-weight:600;color:var(--muted);font-size:11.5px}
+#sensitivity-table td.base-cell{background:#E8F3F1;font-weight:800;color:var(--teal-dark)}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  h1{font-size:30px}
+  .wrap{padding:0 14px}
+  .panel{padding:16px 14px}
+  .result-hero .big-val{font-size:28px}
+  .field{margin-bottom:12px}
+  .btn{padding:11px 18px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 12px}
+  .btn-row .btn{width:100%}
+  .tool-hero .lede{font-size:17px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,#copy-status,.skip-link{display:none!important}
+  .panel,.card,.cta-card2{border-color:#bbb;break-inside:avoid}
+  .wrap{max-width:none;padding:0}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Email List Growth Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Email list growth · No sign-up</div>
+      <h1>Email List Growth Calculator</h1>
+      <p class="lede">Estimate how big your email list will be in 3, 6 and 12 months from your monthly traffic, signup rate and churn — then work backwards from a monthly revenue target to the number of subscribers you need and how long it takes to get there. A sensitivity table shows what happens if signup and churn move up or down.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline. Planning estimates only — not financial advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your list inputs</h2>
+          <p class="panel-sub">Fill in the six inputs. Results update as you type, or press Calculate.</p>
+
+          <div class="field">
+            <label for="monthly-traffic">Monthly traffic (visitors)</label>
+            <input id="monthly-traffic" type="number" inputmode="decimal" step="1" min="0" value="8000" placeholder="8000" aria-describedby="traffic-hint">
+            <span class="hint" id="traffic-hint">Total visitors to your site, blog, landing pages or lead magnet each month. Enter 0 if you are not driving traffic yet.</span>
+          </div>
+
+          <div class="field">
+            <label for="signup-rate">Signup rate (% of visitors)</label>
+            <input id="signup-rate" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="2.5" placeholder="2.5" aria-describedby="signup-hint">
+            <span class="hint" id="signup-hint">The share of visitors who join your list, from 0% to 100%. A typical opt-in page converts in the low single digits; enter your own measured rate if you have one.</span>
+          </div>
+
+          <div class="field">
+            <label for="churn-rate">Monthly list churn (%)</label>
+            <input id="churn-rate" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="2" placeholder="2" aria-describedby="churn-hint">
+            <span class="hint" id="churn-hint">The percentage of subscribers who unsubscribe, bounce or go inactive each month, from 0% to 100%. Enter 0 for a no-churn scenario.</span>
+          </div>
+
+          <div class="field">
+            <label for="current-list">Current list size (subscribers)</label>
+            <input id="current-list" type="number" inputmode="numeric" step="1" min="0" value="1500" placeholder="0" aria-describedby="list-hint">
+            <span class="hint" id="list-hint">How many subscribers you have today. Enter 0 if you are starting from scratch.</span>
+          </div>
+
+          <div class="field">
+            <label for="revenue-per-subscriber">Monthly revenue per subscriber ($)</label>
+            <input id="revenue-per-subscriber" type="number" inputmode="decimal" step="0.01" min="0" value="1.2" placeholder="1.2" aria-describedby="rps-hint">
+            <span class="hint" id="rps-hint">Average monthly revenue you earn per subscriber — for example, monthly product sales divided by list size. Enter 0 if you only want list growth and have no revenue target.</span>
+          </div>
+
+          <div class="field">
+            <label for="revenue-target">Monthly revenue target ($)</label>
+            <input id="revenue-target" type="number" inputmode="decimal" step="1" min="0" value="2500" placeholder="2500" aria-describedby="target-hint">
+            <span class="hint" id="target-hint">The monthly revenue you want the list to support. The calculator shows how many subscribers that takes and when you would reach it at this growth rate. Enter 0 for no target.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print result</button>
+          </div>
+          <span id="copy-status" role="status" aria-live="polite"></span>
+
+          <div class="note" style="margin-top:16px">
+            <strong>How the monthly step works:</strong> each month adds new subscribers (monthly traffic × signup rate) to the list, then applies churn to the whole list at the end of the month. That is a simple, conservative model you can compare against your own dashboard numbers.
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your list projection</h2>
+          <p class="panel-sub" id="results-sub">Results update as you type.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div id="result-body">
+            <div class="result-hero">
+              <span class="result-label">Projected list in 12 months</span>
+              <div class="big-val" id="out-list-12">—</div>
+              <p class="result-caption" id="out-list-12-caption">Projected subscribers after 12 monthly cycles.</p>
+            </div>
+
+            <div class="result-block-title">List projection</div>
+            <div class="table-scroll">
+              <table class="data summary-table" id="summary-table">
+                <caption class="visually-hidden">Email list projection breakdown</caption>
+                <tbody>
+                  <tr><td>Current list size</td><td id="out-current">—</td></tr>
+                  <tr><td>New subscribers per month</td><td id="out-new-subs">—</td></tr>
+                  <tr><td>Subscribers lost to churn in month 1</td><td id="out-churn-lost">—</td></tr>
+                  <tr><td>Projected list at 3 months</td><td id="out-list-3">—</td></tr>
+                  <tr><td>Net change by 3 months</td><td id="out-net-3">—</td></tr>
+                  <tr><td>Projected list at 6 months</td><td id="out-list-6">—</td></tr>
+                  <tr><td>Net change by 6 months</td><td id="out-net-6">—</td></tr>
+                  <tr class="total"><td>Projected list at 12 months</td><td id="out-list-12b">—</td></tr>
+                  <tr><td>Net change by 12 months</td><td id="out-net-12">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="result-block-title">Revenue and target</div>
+            <div class="table-scroll">
+              <table class="data summary-table" id="revenue-table">
+                <caption class="visually-hidden">Revenue per subscriber and target breakdown</caption>
+                <tbody>
+                  <tr><td>Monthly revenue today</td><td id="out-revenue-now">—</td></tr>
+                  <tr><td>Monthly revenue at 12 months</td><td id="out-revenue-12">—</td></tr>
+                  <tr><td>Subscribers needed for target</td><td id="out-needed">—</td></tr>
+                  <tr><td>Time to reach target</td><td id="out-months-target">—</td></tr>
+                  <tr><td>Steady-state list size at this churn</td><td id="out-steady">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="note" id="out-summary"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="sens-heading">
+      <div class="sec-head"><h2 id="sens-heading">Sensitivity table: 12-month list size</h2><span>What if signup and churn move?</span></div>
+      <div class="panel">
+        <p class="panel-sub">Each cell is the projected list size after 12 months using your current list, traffic and revenue settings, but with the signup rate shown on the row and the churn rate shown on the column. The highlighted cell is your as-entered scenario.</p>
+        <div class="table-scroll">
+          <table class="data" id="sensitivity-table">
+            <caption class="visually-hidden">12-month projected list size by signup rate and churn rate</caption>
+            <thead id="sens-head"></thead>
+            <tbody id="sens-body">
+              <tr><td colspan="5">Enter valid inputs to see the sensitivity table.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:10px">Row scenarios are half, as entered, 1.5× and double your signup rate, capped at 100%. Column scenarios are half, as entered, 1.5× and double your churn rate, capped at 100%. When churn is entered as 0%, every churn column shows the same no-churn result — that is expected.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the calculation works</h2><span>Plain-language rules and two worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>Each month adds new subscribers from traffic, then churn is applied to the whole list at the end of the month:</p>
+          <span class="formula">new subscribers = monthly traffic × signup rate ÷ 100</span>
+          <span class="formula">list next month = (list this month + new subscribers) × (1 − churn rate ÷ 100)</span>
+          <p>Projecting is that same step repeated 3, 6 or 12 times. When churn is 0%, the list simply grows by the same number of new subscribers every month.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>Traffic, signup rate and churn stay constant for the whole projection — real lists spike and dip with launches, seasons and list cleaning.</li>
+            <li>Churn is applied at the end of each month after new subscribers are added, so a new subscriber can churn in their first month. If you apply churn only to existing subscribers, your real growth will be slightly higher.</li>
+            <li>No referrals, paid list growth, list swaps, re-subscribes, seasonality or deliverability limits are modeled.</li>
+            <li>Revenue per subscriber is a planning average (monthly revenue ÷ list size). It is not a forecast and does not account for refunds, fees or taxes.</li>
+            <li>Subscribers needed for a target is rounded up to the next whole subscriber. Results are planning estimates, not financial advice.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 200 new subscribers a month with no churn</h3>
+          <p>You have 1,000 subscribers, 10,000 monthly visitors and a 2% signup rate, with 0% churn. New subscribers are 10,000 × 2% = <strong>200 a month</strong>.</p>
+          <p>After 3 months the list is 1,000 + 3 × 200 = <strong>1,600</strong>; after 6 months <strong>2,200</strong>; after 12 months <strong>3,400</strong>. At $1.00 of monthly revenue per subscriber, the list supports $1,000 today and $3,400 at 12 months — so a $1,000 target is already met.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — 4% signup with 10% monthly churn</h3>
+          <p>You have 500 subscribers, 5,000 monthly visitors, a 4% signup rate (200 new a month) and 10% churn. Each month ends at 90% of the list after adding 200: 630 after month 1, <strong>852</strong> after 3 months, <strong>1,109</strong> after 6 months and <strong>1,433</strong> after 12 months.</p>
+          <p>The list settles at a steady state of 200 × 0.9 ÷ 0.10 = <strong>1,800 subscribers</strong>. At $2.00 of monthly revenue per subscriber, a $3,000 target needs 1,500 subscribers, which this plan reaches in <strong>14 months</strong> (list 1,503). Raising the target above 1,800 would never be reached at this signup rate and churn.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn a growing list into consistent content</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template pack · $12</div>
+          <h3>Social Media Template Pack</h3>
+          <p>Twenty editable SVG templates across Instagram, LinkedIn, X, YouTube and Pinterest on one calm editorial style, with a shared palette and a preview sheet. Use them to promote the lead magnet and posts that feed the signup rate in this calculator.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · 20 SVG templates</small></div>
+            <a class="btn small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free tools · No sign-up</div>
+          <h3>More calculators for small businesses</h3>
+          <p>If you are planning the money side too, browse the rest of the free Fieldnote tools and the Everything Bundle — small, offline-friendly tools that keep working without an account.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+            <a class="btn ghost small" href="../products/bundle.html">Everything Bundle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  var MAX_TRAFFIC = 1000000000;
+  var MAX_LIST = 100000000;
+  var MAX_RPS = 1000000;
+  var MAX_TARGET = 1000000000;
+  var MAX_MONTHS = 1200;
+  var raw = inputs || {};
+  var errors = [];
+
+  function isBlank(v) {
+    return v === null || v === undefined || (typeof v === "string" && v.trim() === "");
+  }
+  function toNumber(v) {
+    if (typeof v === "number") return v;
+    return Number(String(v).trim());
+  }
+  function round2(x) {
+    return Math.round((x + Number.EPSILON) * 100) / 100;
+  }
+  function clamp(x, lo, hi) {
+    return Math.min(hi, Math.max(lo, x));
+  }
+
+  function readField(key, label, opts) {
+    var value = raw[key];
+    if (isBlank(value)) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var n = toNumber(value);
+    if (!isFinite(n)) {
+      errors.push(opts.cap + " must be a number.");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(opts.cap + " cannot be negative.");
+      return null;
+    }
+    if (opts.integer && Math.floor(n) !== n) {
+      errors.push(opts.cap + " must be a whole number.");
+      return null;
+    }
+    if (opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var monthlyTraffic = readField("monthlyTraffic", "your monthly traffic (enter 0 if you have none yet)", {
+    cap: "Monthly traffic", max: MAX_TRAFFIC,
+    maxMessage: "Monthly traffic must be 1,000,000,000 or less."
+  });
+  var signupRate = readField("signupRate", "a signup rate (enter 0 if no one signs up)", {
+    cap: "Signup rate", max: 100,
+    maxMessage: "Signup rate must be 100% or less."
+  });
+  var churnRate = readField("churnRate", "a monthly churn rate (enter 0 for no churn)", {
+    cap: "Monthly list churn", max: 100,
+    maxMessage: "Monthly list churn must be 100% or less."
+  });
+  var currentList = readField("currentList", "your current list size (enter 0 if starting from scratch)", {
+    cap: "Current list size", integer: true, max: MAX_LIST,
+    maxMessage: "Current list size must be 100,000,000 or less."
+  });
+  var revenuePerSubscriber = readField("revenuePerSubscriber", "your monthly revenue per subscriber (enter 0 if you do not track revenue)", {
+    cap: "Monthly revenue per subscriber", max: MAX_RPS,
+    maxMessage: "Monthly revenue per subscriber must be $1,000,000 or less."
+  });
+  var revenueTarget = readField("revenueTarget", "a monthly revenue target (enter 0 for no target)", {
+    cap: "Monthly revenue target", max: MAX_TARGET,
+    maxMessage: "Monthly revenue target must be $1,000,000,000 or less."
+  });
+
+  if (errors.length === 0 && revenueTarget > 0 && revenuePerSubscriber === 0) {
+    errors.push("Monthly revenue per subscriber must be greater than $0 to calculate subscribers needed for a revenue target.");
+  }
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      monthlyTraffic: null,
+      signupRate: null,
+      churnRate: null,
+      currentList: null,
+      revenuePerSubscriber: null,
+      revenueTarget: null,
+      newSubscribersPerMonth: null,
+      firstMonthChurn: null,
+      projections: null,
+      steadyState: null,
+      subscribersNeeded: null,
+      monthsToTarget: null,
+      monthsToTargetReason: null,
+      monthlyRevenueNow: null,
+      monthlyRevenueAt12: null,
+      sensitivity: null
+    };
+  }
+
+  var newSubs = monthlyTraffic * signupRate / 100;
+  var c = churnRate / 100;
+  var f = 1 - c;
+
+  function projectAfter(start, perMonth, churn, months) {
+    var list = start;
+    for (var i = 0; i < months; i++) list = (list + perMonth) * (1 - churn);
+    return list;
+  }
+
+  var list3 = projectAfter(currentList, newSubs, c, 3);
+  var list6 = projectAfter(currentList, newSubs, c, 6);
+  var list12 = projectAfter(currentList, newSubs, c, 12);
+  var firstMonthChurn = (currentList + newSubs) * c;
+  var steadyState = c > 0 ? newSubs * f / c : (newSubs > 0 ? null : currentList);
+
+  var subscribersNeeded = 0;
+  if (revenueTarget > 0) {
+    subscribersNeeded = Math.max(0, Math.ceil(revenueTarget / revenuePerSubscriber - 1e-9));
+  }
+
+  var monthsToTarget = null;
+  var monthsToTargetReason = null;
+  if (currentList >= subscribersNeeded) {
+    monthsToTarget = 0;
+  } else {
+    var list = currentList;
+    for (var m = 1; m <= MAX_MONTHS; m++) {
+      list = (list + newSubs) * f;
+      if (list >= subscribersNeeded) {
+        monthsToTarget = m;
+        break;
+      }
+    }
+    if (monthsToTarget === null) {
+      if (newSubs === 0) monthsToTargetReason = "no_growth";
+      else if (c > 0 && steadyState < subscribersNeeded) monthsToTargetReason = "steady_state_below_target";
+      else monthsToTargetReason = "beyond_horizon";
+    }
+  }
+
+  var signupScenarios = [
+    { key: "half", label: "Half", mult: 0.5 },
+    { key: "plan", label: "As entered", mult: 1 },
+    { key: "up15", label: "1.5×", mult: 1.5 },
+    { key: "double", label: "Double", mult: 2 }
+  ];
+  var churnScenarios = signupScenarios;
+  var columns = churnScenarios.map(function (cs) {
+    var rate = clamp(round2(churnRate * cs.mult), 0, 100);
+    return { key: cs.key, label: cs.label, churnRate: rate, churnPctLabel: rate + "%" };
+  });
+  var rows = signupScenarios.map(function (rs) {
+    var rate = clamp(round2(signupRate * rs.mult), 0, 100);
+    var perMonth = monthlyTraffic * rate / 100;
+    var cells = columns.map(function (col) {
+      return {
+        key: col.key,
+        churnRate: col.churnRate,
+        projected12: projectAfter(currentList, perMonth, col.churnRate / 100, 12)
+      };
+    });
+    return { key: rs.key, label: rs.label, signupRate: rate, signupPctLabel: rate + "%", cells: cells };
+  });
+
+  return {
+    ok: true,
+    errors: [],
+    monthlyTraffic: monthlyTraffic,
+    signupRate: signupRate,
+    churnRate: churnRate,
+    currentList: currentList,
+    revenuePerSubscriber: revenuePerSubscriber,
+    revenueTarget: revenueTarget,
+    newSubscribersPerMonth: newSubs,
+    firstMonthChurn: firstMonthChurn,
+    projections: [
+      { months: 3, list: list3, netChange: list3 - currentList, revenue: list3 * revenuePerSubscriber },
+      { months: 6, list: list6, netChange: list6 - currentList, revenue: list6 * revenuePerSubscriber },
+      { months: 12, list: list12, netChange: list12 - currentList, revenue: list12 * revenuePerSubscriber }
+    ],
+    steadyState: steadyState,
+    subscribersNeeded: subscribersNeeded,
+    monthsToTarget: monthsToTarget,
+    monthsToTargetReason: monthsToTargetReason,
+    monthlyRevenueNow: currentList * revenuePerSubscriber,
+    monthlyRevenueAt12: list12 * revenuePerSubscriber,
+    sensitivity: { columns: columns, rows: rows }
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+</script>
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var int = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  function fmtMoney(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtSignedMoney(x) {
+    if (Math.abs(x) < 0.005) return usd.format(0);
+    return (x > 0 ? "+" : "−") + usd.format(Math.abs(x));
+  }
+  function fmtCount(x) { return int.format(Math.round(x)); }
+  function fmtSignedCount(x) {
+    var r = Math.round(x);
+    if (r === 0) return "0";
+    return (r > 0 ? "+" : "−") + int.format(Math.abs(r));
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function formatMonths(m) {
+    if (m === 0) return "Already met";
+    if (m === 1) return "1 month";
+    var years = Math.floor(m / 12), rem = m % 12;
+    if (years > 0 && rem > 0) return m + " months (" + years + " yr " + rem + " mo)";
+    if (years > 0) return m + " months (" + years + " yr)";
+    return m + " months";
+  }
+
+  var trafficEl = document.getElementById("monthly-traffic");
+  var signupEl = document.getElementById("signup-rate");
+  var churnEl = document.getElementById("churn-rate");
+  var listEl = document.getElementById("current-list");
+  var rpsEl = document.getElementById("revenue-per-subscriber");
+  var targetEl = document.getElementById("revenue-target");
+  var msgEl = document.getElementById("result-message");
+  var bodyEl = document.getElementById("result-body");
+  var copyStatusEl = document.getElementById("copy-status");
+  var lastResult = null;
+
+  var OUTPUT_IDS = ["out-list-12", "out-list-12-caption", "out-current", "out-new-subs", "out-churn-lost",
+    "out-list-3", "out-net-3", "out-list-6", "out-net-6", "out-list-12b", "out-net-12",
+    "out-revenue-now", "out-revenue-12", "out-needed", "out-months-target", "out-steady"];
+
+  function setText(id, text) { document.getElementById(id).textContent = text; }
+
+  function clearOutputs() {
+    OUTPUT_IDS.forEach(function (id) { setText(id, "—"); });
+    setText("out-summary", "");
+    var thead = document.getElementById("sens-head");
+    var tbody = document.getElementById("sens-body");
+    thead.textContent = "";
+    tbody.innerHTML = "<tr><td colspan=\"5\">Fix the highlighted inputs to see the sensitivity table.</td></tr>";
+    lastResult = null;
+  }
+
+  function renderSensitivity(sens) {
+    var thead = document.getElementById("sens-head");
+    var tbody = document.getElementById("sens-body");
+    thead.textContent = "";
+    tbody.textContent = "";
+    var headRow = document.createElement("tr");
+    var corner = document.createElement("th");
+    corner.scope = "col";
+    corner.className = "corner";
+    corner.textContent = "Signup rate ↓ / Churn rate →";
+    headRow.appendChild(corner);
+    sens.columns.forEach(function (col) {
+      var th = document.createElement("th");
+      th.scope = "col";
+      th.className = "col-head";
+      th.textContent = col.label + " (" + col.churnPctLabel + ")";
+      headRow.appendChild(th);
+    });
+    thead.appendChild(headRow);
+    sens.rows.forEach(function (row) {
+      var tr = document.createElement("tr");
+      var th = document.createElement("td");
+      th.textContent = row.label + " (" + row.signupPctLabel + ")";
+      tr.appendChild(th);
+      row.cells.forEach(function (cell) {
+        var td = document.createElement("td");
+        td.className = "num";
+        if (row.key === "plan" && cell.key === "plan") td.className = "num base-cell";
+        td.textContent = fmtCount(cell.projected12);
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+  }
+
+  function buildSummary(r) {
+    var p12 = r.projections[2];
+    var parts = [];
+    parts.push("At " + fmtCount(r.newSubscribersPerMonth) + " new subscribers a month and " + pct.format(r.churnRate) + "% monthly churn, your list goes from " + fmtCount(r.currentList) + " today to about " + fmtCount(p12.list) + " in 12 months (" + fmtSignedCount(p12.netChange) + ").");
+    if (r.steadyState !== null && r.steadyState !== undefined) {
+      parts.push("At this signup rate and churn the list levels off around " + fmtCount(r.steadyState) + " subscribers, so growth slows the closer you get to that number.");
+    } else if (r.churnRate === 0 && r.newSubscribersPerMonth > 0) {
+      parts.push("With 0% churn there is no ceiling in this model — the list grows by " + fmtCount(r.newSubscribersPerMonth) + " subscribers every month.");
+    }
+    if (r.revenueTarget > 0) {
+      if (r.monthsToTarget === 0) {
+        parts.push("A monthly revenue target of " + fmtMoney(r.revenueTarget) + " needs " + fmtCount(r.subscribersNeeded) + " subscribers at " + fmtMoney(r.revenuePerSubscriber) + " each, which your current list already covers (" + fmtMoney(r.monthlyRevenueNow) + " a month today).");
+      } else if (r.monthsToTarget !== null) {
+        parts.push("A monthly revenue target of " + fmtMoney(r.revenueTarget) + " needs " + fmtCount(r.subscribersNeeded) + " subscribers at " + fmtMoney(r.revenuePerSubscriber) + " each — reached in " + formatMonths(r.monthsToTarget).toLowerCase() + " at this rate, when monthly revenue would be about " + fmtMoney(r.subscribersNeeded * r.revenuePerSubscriber) + ".");
+      } else if (r.monthsToTargetReason === "steady_state_below_target") {
+        parts.push("A monthly revenue target of " + fmtMoney(r.revenueTarget) + " needs " + fmtCount(r.subscribersNeeded) + " subscribers, but at this signup rate and churn the list levels off at about " + fmtCount(r.steadyState) + " — below the target. Raising signup rate or lowering churn is what moves it.");
+      } else if (r.monthsToTargetReason === "no_growth") {
+        parts.push("A monthly revenue target of " + fmtMoney(r.revenueTarget) + " needs " + fmtCount(r.subscribersNeeded) + " subscribers, but with no new subscribers and no growth the list never reaches it.");
+      } else {
+        parts.push("A monthly revenue target of " + fmtMoney(r.revenueTarget) + " needs " + fmtCount(r.subscribersNeeded) + " subscribers — more than 100 years away at this growth rate.");
+      }
+    } else {
+      parts.push("No revenue target is set, so subscribers needed is 0. Add a monthly revenue target to see how many subscribers it takes and when you would get there.");
+    }
+    return parts.join(" ");
+  }
+
+  function calculate() {
+    var result = window.calcTool({
+      monthlyTraffic: trafficEl.value,
+      signupRate: signupEl.value,
+      churnRate: churnEl.value,
+      currentList: listEl.value,
+      revenuePerSubscriber: rpsEl.value,
+      revenueTarget: targetEl.value
+    });
+    msgEl.hidden = true;
+    msgEl.textContent = "";
+    bodyEl.hidden = false;
+
+    if (!result.ok) {
+      clearOutputs();
+      msgEl.innerHTML = "<p><strong>Check your inputs:</strong></p><p>" + result.errors.map(esc).join("</p><p>") + "</p>";
+      msgEl.hidden = false;
+      document.getElementById("results-sub").textContent = "Fix the inputs above to see your list projection.";
+      return;
+    }
+
+    lastResult = result;
+    var p3 = result.projections[0];
+    var p6 = result.projections[1];
+    var p12 = result.projections[2];
+    setText("out-list-12", fmtCount(p12.list));
+    setText("out-list-12-caption", "From " + fmtCount(result.currentList) + " today — " + fmtSignedCount(p12.netChange) + " over 12 months at " + fmtCount(result.newSubscribersPerMonth) + " new subscribers a month and " + pct.format(result.churnRate) + "% monthly churn.");
+    setText("out-current", fmtCount(result.currentList));
+    setText("out-new-subs", fmtCount(result.newSubscribersPerMonth) + " / month");
+    setText("out-churn-lost", fmtCount(result.firstMonthChurn) + " in month 1");
+    setText("out-list-3", fmtCount(p3.list));
+    setText("out-net-3", fmtSignedCount(p3.netChange));
+    setText("out-list-6", fmtCount(p6.list));
+    setText("out-net-6", fmtSignedCount(p6.netChange));
+    setText("out-list-12b", fmtCount(p12.list));
+    setText("out-net-12", fmtSignedCount(p12.netChange));
+    setText("out-revenue-now", fmtMoney(result.monthlyRevenueNow) + " / month");
+    setText("out-revenue-12", fmtMoney(result.monthlyRevenueAt12) + " / month");
+    setText("out-needed", result.revenueTarget > 0 ? fmtCount(result.subscribersNeeded) + " subscribers" : "No target set");
+    var timeText;
+    if (result.revenueTarget === 0) {
+      timeText = "No target set";
+    } else if (result.monthsToTarget === 0) {
+      timeText = "Already met (" + fmtCount(result.currentList) + " subscribers today)";
+    } else if (result.monthsToTarget !== null) {
+      timeText = formatMonths(result.monthsToTarget) + " (list about " + fmtCount(projectListForTarget(result)) + ")";
+    } else if (result.monthsToTargetReason === "steady_state_below_target") {
+      timeText = "Not reached — steady state " + fmtCount(result.steadyState) + " is below target";
+    } else if (result.monthsToTargetReason === "no_growth") {
+      timeText = "Not reached — no new subscribers";
+    } else {
+      timeText = "Not reached within 100 years";
+    }
+    setText("out-months-target", timeText);
+    if (result.steadyState === null || result.steadyState === undefined) {
+      setText("out-steady", result.churnRate === 0 && result.newSubscribersPerMonth > 0 ? "No ceiling at 0% churn" : fmtCount(result.currentList) + " (flat)");
+    } else {
+      setText("out-steady", fmtCount(result.steadyState) + " subscribers");
+    }
+    setText("out-summary", buildSummary(result));
+    renderSensitivity(result.sensitivity);
+    document.getElementById("results-sub").textContent = "Traffic " + fmtCount(result.monthlyTraffic) + " / month · signup " + pct.format(result.signupRate) + "% · churn " + pct.format(result.churnRate) + "% · list " + fmtCount(result.currentList) + ".";
+  }
+
+  function projectListForTarget(r) {
+    var list = r.currentList;
+    var c = r.churnRate / 100;
+    var f = 1 - c;
+    for (var m = 0; m < r.monthsToTarget; m++) list = (list + r.newSubscribersPerMonth) * f;
+    return list;
+  }
+
+  function resultText() {
+    if (!lastResult) return "";
+    var r = lastResult;
+    var p3 = r.projections[0], p6 = r.projections[1], p12 = r.projections[2];
+    var lines = [
+      "Fieldnote — Email List Growth Calculator",
+      "Monthly traffic: " + fmtCount(r.monthlyTraffic) + " visitors",
+      "Signup rate: " + pct.format(r.signupRate) + "% (" + fmtCount(r.newSubscribersPerMonth) + " new subscribers per month)",
+      "Monthly churn: " + pct.format(r.churnRate) + "%",
+      "Current list: " + fmtCount(r.currentList) + " subscribers",
+      "Projected list at 3 months: " + fmtCount(p3.list) + " (" + fmtSignedCount(p3.netChange) + ")",
+      "Projected list at 6 months: " + fmtCount(p6.list) + " (" + fmtSignedCount(p6.netChange) + ")",
+      "Projected list at 12 months: " + fmtCount(p12.list) + " (" + fmtSignedCount(p12.netChange) + ")",
+      "Monthly revenue per subscriber: " + fmtMoney(r.revenuePerSubscriber),
+      "Monthly revenue today: " + fmtMoney(r.monthlyRevenueNow),
+      "Monthly revenue at 12 months: " + fmtMoney(r.monthlyRevenueAt12),
+      "Monthly revenue target: " + (r.revenueTarget > 0 ? fmtMoney(r.revenueTarget) : "none"),
+      "Subscribers needed for target: " + (r.revenueTarget > 0 ? fmtCount(r.subscribersNeeded) : "n/a"),
+      "Time to reach target: " + (r.revenueTarget === 0 ? "n/a" : r.monthsToTarget === 0 ? "already met" : r.monthsToTarget !== null ? formatMonths(r.monthsToTarget) : r.monthsToTargetReason),
+      "Steady-state list size: " + (r.steadyState === null || r.steadyState === undefined ? "no ceiling at 0% churn" : fmtCount(r.steadyState)),
+      "",
+      "Sensitivity — 12-month projected list size (rows: signup rate, columns: churn rate):",
+      r.sensitivity.rows.map(function (row) {
+        return "- Signup " + row.signupPctLabel + ": " + row.cells.map(function (cell, i) {
+          return r.sensitivity.columns[i].churnPctLabel + " churn = " + fmtCount(cell.projected12);
+        }).join(", ");
+      }).join("\n"),
+      "",
+      "Estimate only — not financial advice."
+    ];
+    return lines.join("\n");
+  }
+
+  function copyResult() {
+    var text = resultText();
+    if (!text) {
+      copyStatusEl.textContent = "Nothing to copy yet — fix the inputs first.";
+      return;
+    }
+    function done(ok) {
+      copyStatusEl.textContent = ok ? "Result copied to the clipboard." : "Copy failed — select the result text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+
+  function fallbackCopy(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function resetExample() {
+    trafficEl.value = "8000";
+    signupEl.value = "2.5";
+    churnEl.value = "2";
+    listEl.value = "1500";
+    rpsEl.value = "1.2";
+    targetEl.value = "2500";
+    copyStatusEl.textContent = "";
+    calculate();
+  }
+
+  [trafficEl, signupEl, churnEl, listEl, rpsEl, targetEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  document.getElementById("calc-btn").addEventListener("click", calculate);
+  document.getElementById("reset-btn").addEventListener("click", resetExample);
+  document.getElementById("copy-btn").addEventListener("click", copyResult);
+  document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

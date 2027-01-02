@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salary to Hourly Calculator — True Hourly Value &amp; Hidden Hours | Fieldnote</title>
+<meta name="description" content="Free salary to hourly calculator: convert annual salary to hourly pay, include unpaid overtime, commute hours and benefits, see your true hourly value and compare with a contractor rate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/salary-to-hourly-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Salary to Hourly Calculator — True Hourly Value &amp; Hidden Hours | Fieldnote">
+<meta property="og:description" content="Convert an annual salary to an hourly rate that counts unpaid overtime, commute hours and benefits, plus a contractor rate comparison and worked examples.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/salary-to-hourly-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Salary to Hourly Calculator — True Hourly Value &amp; Hidden Hours | Fieldnote">
+<meta name="twitter:description" content="Convert salary to hourly pay including hidden hours and benefits, and compare it with a contractor rate.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.panel h3{font-size:19px;margin:22px 0 10px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data caption{caption-side:top;text-align:left;font-weight:700;font-size:13px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);padding:10px 0 6px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5;white-space:nowrap}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{background:#FAF8F4}
+.divider{height:1px;background:var(--line);margin:16px 0}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card strong{color:var(--ink)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2;margin:0}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.status-line{font-size:13px;color:var(--muted)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.tool-inputs,.btn-row,.cta,.skip-link,.crumbs{display:none!important}
+  .tool-grid{display:block}
+  .panel{border:none;padding:0}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Salary to Hourly Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Salary &amp; hourly pay converter · No sign-up</div>
+      <h1>Salary to Hourly Calculator</h1>
+      <p class="lede">Turn an annual salary into an hourly rate that tells the truth: it counts the unpaid overtime and commute hours that quietly stretch your week, adds the value of your benefits, and shows what a contractor would need to charge to match the same package.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline. Nothing is uploaded, stored or shared.</p>
+    </section>
+
+    <section aria-label="Salary to hourly calculator">
+      <div class="tool-grid">
+        <div class="panel tool-inputs">
+          <h2>Your pay and hours</h2>
+          <p class="panel-sub">Start with the offer or your current salary. Only the first three fields are required; leave the rest at 0 if they do not apply.</p>
+
+          <div class="form-subhead">Salary and paid time</div>
+          <div class="field">
+            <label for="annual-salary">Annual salary ($)</label>
+            <input id="annual-salary" type="number" inputmode="decimal" min="0" step="100" value="75000" placeholder="75000" aria-describedby="annual-salary-hint">
+            <span class="hint" id="annual-salary-hint">Gross yearly pay before tax and deductions, not including benefits.</span>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="hours-per-week">Hours per week</label>
+              <input id="hours-per-week" type="number" inputmode="decimal" min="0" max="168" step="0.5" value="40" placeholder="40" aria-describedby="hours-per-week-hint">
+              <span class="hint" id="hours-per-week-hint">Paid hours you are expected to work, not counting unpaid overtime.</span>
+            </div>
+            <div class="field">
+              <label for="weeks-per-year">Weeks per year</label>
+              <input id="weeks-per-year" type="number" inputmode="decimal" min="0" max="52" step="1" value="50" placeholder="50" aria-describedby="weeks-per-year-hint">
+              <span class="hint" id="weeks-per-year-hint">Weeks you are paid for. Use 52 if you are paid all year, 50 with two weeks unpaid.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Hidden hours and benefits</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="unpaid-overtime">Unpaid overtime (hours per week)</label>
+              <input id="unpaid-overtime" type="number" inputmode="decimal" min="0" step="0.5" value="5" placeholder="0" aria-describedby="unpaid-overtime-hint">
+              <span class="hint" id="unpaid-overtime-hint">Extra hours you work that are not paid — staying late, weekend email, on-call.</span>
+            </div>
+            <div class="field">
+              <label for="commute-hours">Commute (hours per week)</label>
+              <input id="commute-hours" type="number" inputmode="decimal" min="0" step="0.5" value="5" placeholder="0" aria-describedby="commute-hours-hint">
+              <span class="hint" id="commute-hours-hint">Round-trip travel time to the workplace each week. Use 0 if you work from home.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="benefits-value">Benefits value ($ per year)</label>
+            <input id="benefits-value" type="number" inputmode="decimal" min="0" step="100" value="9000" placeholder="0" aria-describedby="benefits-value-hint">
+            <span class="hint" id="benefits-value-hint">What the employer pays toward health insurance, retirement match, bonuses and other benefits. Leave 0 if none.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate hourly value</button>
+            <button type="button" class="btn ghost" id="example-btn">Load worked example</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>What your salary really pays per hour</h2>
+          <p class="panel-sub" id="results-sub">For a $75,000 salary at 40 hours per week for 50 weeks, with 5 hours of unpaid overtime, 5 commute hours and $9,000 in benefits.</p>
+
+          <div class="note error" id="result-message" role="alert" hidden></div>
+          <div class="note" id="warning-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat">
+              <div class="k">Base hourly equivalent</div>
+              <div class="v" id="out-base-hourly">$37.50</div>
+              <div class="s" id="out-base-sub">$75,000.00 ÷ 2,000 paid hours</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Hourly equivalent including hidden hours</div>
+              <div class="v" id="out-hidden-hourly">$30.00</div>
+              <div class="s" id="out-hidden-sub">$75,000.00 ÷ 2,500 committed hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">True hourly value with benefits</div>
+              <div class="v" id="out-true-hourly">$33.60</div>
+              <div class="s" id="out-true-sub">$84,000.00 salary + benefits ÷ 2,500 hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even contractor rate</div>
+              <div class="v" id="out-contractor">$45.21</div>
+              <div class="s" id="out-contractor-sub">Matches salary, benefits and 7.65% employer payroll tax over 2,000 paid hours</div>
+            </div>
+          </div>
+
+          <div class="note" id="worked-note">
+            <strong>Worked example:</strong> $75,000 ÷ (40 hours × 50 weeks = 2,000 paid hours) = $37.50 base hourly. Unpaid overtime and commute add 10 hidden hours a week, so 50 hours × 50 weeks = 2,500 committed hours and $75,000 ÷ 2,500 = $30.00 per committed hour. Adding $9,000 of benefits gives $84,000 ÷ 2,500 = $33.60 true hourly value. A contractor billing the same 2,000 paid hours would need about $45.21 per hour to fund the same package plus the 7.65% employer payroll-tax share — 34.6% above your true hourly value.
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption>Result breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Annual salary</td><td class="num" id="bd-salary">$75,000.00</td></tr>
+                <tr><td>Paid hours per week</td><td class="num" id="bd-hours-week">40</td></tr>
+                <tr><td>Weeks per year</td><td class="num" id="bd-weeks">50</td></tr>
+                <tr class="sub"><td>Paid hours per year</td><td class="num" id="bd-paid-hours">2,000</td></tr>
+                <tr class="sub"><td>Base hourly equivalent</td><td class="num" id="bd-base-hourly">$37.50</td></tr>
+                <tr><td>Unpaid overtime per week</td><td class="num" id="bd-overtime">5</td></tr>
+                <tr><td>Commute hours per week</td><td class="num" id="bd-commute">5</td></tr>
+                <tr><td>Hidden hours per week</td><td class="num" id="bd-hidden-week">10</td></tr>
+                <tr><td>Hidden hours per year</td><td class="num" id="bd-hidden-year">500</td></tr>
+                <tr><td>Value of hidden hours at base rate</td><td class="num" id="bd-hidden-value">$18,750.00</td></tr>
+                <tr><td>Total committed hours per week</td><td class="num" id="bd-total-week">50</td></tr>
+                <tr><td>Total committed hours per year</td><td class="num" id="bd-total-year">2,500</td></tr>
+                <tr class="sub"><td>Hourly equivalent including hidden hours</td><td class="num" id="bd-hidden-hourly">$30.00</td></tr>
+                <tr><td>Benefits value per year</td><td class="num" id="bd-benefits">$9,000.00</td></tr>
+                <tr><td>Benefits value per committed hour</td><td class="num" id="bd-benefits-hourly">$3.60</td></tr>
+                <tr class="sub"><td>True hourly value with benefits</td><td class="num" id="bd-true-hourly">$33.60</td></tr>
+                <tr><td>Employer payroll-tax equivalent (7.65%)</td><td class="num" id="bd-tax">$6,426.00</td></tr>
+                <tr><td>Break-even contractor rate (per paid hour)</td><td class="num" id="bd-contractor">$45.21</td></tr>
+                <tr class="total"><td>Contractor premium over true hourly value</td><td class="num" id="bd-premium">34.6%</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note warn" id="caveat-note">
+            <strong>These are planning estimates, not financial, tax or legal advice.</strong> The contractor comparison assumes you must fund the employer's 7.65% US Social Security and Medicare share yourself and bill the same paid hours; it does not include health insurance, equipment, software, accounting, unpaid time off or other contractor costs — add those on top. Benefits valuations are your own estimate, and taxes are not deducted from salary or benefits.
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print / save PDF</button>
+            <span class="status-line" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explain" aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the salary to hourly calculation works</h2><span>Formulas, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formulas</h3>
+          <ul>
+            <li><strong>Base hourly equivalent</strong> = annual salary ÷ (hours per week × weeks per year). This is the headline rate your offer letter implies.</li>
+            <li><strong>Hidden hours per week</strong> = unpaid overtime hours + commute hours. <strong>Hidden hours per year</strong> = hidden hours per week × weeks per year.</li>
+            <li><strong>Total committed hours per year</strong> = (hours per week + unpaid overtime + commute hours) × weeks per year.</li>
+            <li><strong>Hourly equivalent including hidden hours</strong> = annual salary ÷ total committed hours per year. This is what each hour you give up — including the commute and the unpaid extra hours — actually earns.</li>
+            <li><strong>True hourly value with benefits</strong> = (annual salary + benefits value) ÷ total committed hours per year. Benefits add to the numerator; the hidden hours stay in the denominator.</li>
+            <li><strong>Break-even contractor rate</strong> = (annual salary + benefits value) × 1.0765 ÷ (hours per week × weeks per year). The 1.0765 adds the employer's 7.65% US Social Security and Medicare share (6.2% Social Security + 1.45% Medicare, per IRS Publication 15) that a contractor must cover out of their own rate.</li>
+            <li><strong>Contractor premium</strong> = break-even contractor rate ÷ true hourly value − 1, shown as a percentage.</li>
+            <li><strong>Value of hidden hours at base rate</strong> = hidden hours per year × base hourly equivalent. It is what those unpaid extra hours would be worth if they were paid at your headline rate.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>Salary is gross pay before income tax, payroll tax and other deductions; benefits value is what the employer contributes, not what you would pay for the same cover yourself.</li>
+            <li>Unpaid overtime and commute hours are treated as hours committed to the job with no extra pay. Lunch breaks are ignored — count only hours you consider committed to work.</li>
+            <li>Weeks per year is capped at 52 and total weekly hours (paid + unpaid overtime + commute) are capped at 168, the number of hours in a week.</li>
+            <li>The contractor comparison is a break-even floor, not a recommended rate. Contractors also pay for their own equipment, insurance, software, accounting and unpaid time off, and their tax situation can differ.</li>
+            <li>If annual salary is $0, every hourly figure is shown as $0.00 and the percentage comparison is shown as 0.0% because there is no base to compare against.</li>
+            <li>Results are estimates for planning and negotiation only, not financial, tax or legal advice. Confirm tax treatment with a qualified professional in your jurisdiction.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1: full-time salary with a commute and unpaid overtime</h3>
+          <p>$75,000 salary, 40 hours per week, 50 weeks per year, 5 hours of unpaid overtime a week, 5 commute hours a week and $9,000 in benefits.</p>
+          <p>Paid hours: 40 × 50 = <strong>2,000</strong>. Base hourly: $75,000 ÷ 2,000 = <strong>$37.50</strong>. Hidden hours: 5 + 5 = 10 per week, or 500 per year. Committed hours: 50 × 50 = <strong>2,500</strong>. Hourly including hidden hours: $75,000 ÷ 2,500 = <strong>$30.00</strong>. True hourly value: ($75,000 + $9,000) ÷ 2,500 = $84,000 ÷ 2,500 = <strong>$33.60</strong>. Contractor break-even: $84,000 × 1.0765 ÷ 2,000 = $90,426 ÷ 2,000 = <strong>$45.21</strong>, which is 34.6% above $33.60.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2: part-time hours with heavy hidden hours</h3>
+          <p>$48,000 salary, 30 hours per week, 48 weeks per year, 10 hours of unpaid overtime a week, 6 commute hours a week and $6,000 in benefits.</p>
+          <p>Paid hours: 30 × 48 = <strong>1,440</strong>. Base hourly: $48,000 ÷ 1,440 = <strong>$33.33</strong>. Hidden hours: 10 + 6 = 16 per week, or 768 per year. Committed hours: 46 × 48 = <strong>2,208</strong>. Hourly including hidden hours: $48,000 ÷ 2,208 = <strong>$21.74</strong>. True hourly value: $54,000 ÷ 2,208 = <strong>$24.46</strong>. Contractor break-even: $54,000 × 1.0765 ÷ 1,440 = $58,131 ÷ 1,440 = <strong>$40.37</strong>, which is 65.1% above $24.46.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 3: no hidden hours and no benefits</h3>
+          <p>$52,000 salary, 40 hours per week, 52 weeks per year, no unpaid overtime, no commute and no benefits.</p>
+          <p>Paid hours: 40 × 52 = <strong>2,080</strong>. Base hourly, hourly including hidden hours and true hourly value are all $52,000 ÷ 2,080 = <strong>$25.00</strong>. Contractor break-even: $52,000 × 1.0765 ÷ 2,080 = $55,978 ÷ 2,080 = <strong>$26.91</strong>, which is 7.7% above $25.00 — the employer payroll-tax share alone.</p>
+        </div>
+        <div class="card">
+          <h3>How to use the result</h3>
+          <ul>
+            <li>Compare two offers by their <strong>true hourly value</strong>, not the headline salary: a higher salary with a long commute and 10 unpaid hours a week can pay less per committed hour than a lower salary close to home.</li>
+            <li>Use the <strong>hourly equivalent including hidden hours</strong> when you decide whether an on-call rota, a weekend habit or a daily commute is worth it.</li>
+            <li>Use the <strong>break-even contractor rate</strong> as the floor for a freelance or contract quote. Add a margin on top for unpaid time off, equipment, software, insurance and profit.</li>
+            <li>If the gap between base hourly and hourly including hidden hours is large, negotiate hours, flexibility or remote days — the money may not be the only lever.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Put your true numbers on paper</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote pack · $12</div>
+          <h3>Resume, CV &amp; Cover Letter Template Pack</h3>
+          <p>Four editable Word templates — a classic professional resume, a modern accent resume, an academic CV and a matching cover letter — plus a 7-page guide with customization steps, an ATS checklist and the bullet formula. Use it when you turn your new hourly-value math into a raise conversation or a job application.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · 4 Word templates + guide</small></div>
+            <a class="btn small" href="../products/resume-cover-letter-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote shelf · $79</div>
+          <h3>Everything Bundle</h3>
+          <p>All twelve Fieldnote tools in one download: six Excel workbooks, three printable PDF packs, four editable Word templates, an Obsidian vault, the social media templates and 72 SVG icons — $57 less than buying them separately.</p>
+          <div class="buy-row">
+            <div class="price">$79<small>one-time · 12 products</small></div>
+            <a class="btn ghost small" href="../products/bundle.html">See the bundle</a>
+            <a class="btn ghost small" href="../index.html">Browse the storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var errorFields = [];
+  var warnings = [];
+
+  function parseField(raw, field, label, required) {
+    var text = (raw === null || raw === undefined) ? "" : String(raw).trim();
+    if (text === "") {
+      if (required) {
+        errors.push(label + " is required — enter a number.");
+        errorFields.push(field);
+      }
+      return 0;
+    }
+    if (!/^[+-]?(\d+(\.\d*)?|\.\d+)$/.test(text)) {
+      errors.push(label + " must be a number without commas or symbols (for example 75000 or 40).");
+      errorFields.push(field);
+      return 0;
+    }
+    var n = Number(text);
+    if (!isFinite(n)) {
+      errors.push(label + " is too large to calculate — use a smaller number.");
+      errorFields.push(field);
+      return 0;
+    }
+    if (n < 0) {
+      errors.push(label + " cannot be negative — enter 0 or more.");
+      errorFields.push(field);
+      return 0;
+    }
+    return n;
+  }
+
+  function round2(x) {
+    return Math.round((x + Number.EPSILON) * 100) / 100;
+  }
+  function round1(x) {
+    return Math.round((x + Number.EPSILON) * 10) / 10;
+  }
+
+  var annualSalary = parseField(inputs.annualSalary, "annualSalary", "Annual salary", true);
+  var hoursPerWeek = parseField(inputs.hoursPerWeek, "hoursPerWeek", "Hours per week", true);
+  var weeksPerYear = parseField(inputs.weeksPerYear, "weeksPerYear", "Weeks per year", true);
+  var unpaidOvertime = parseField(inputs.unpaidOvertime, "unpaidOvertime", "Unpaid overtime", false);
+  var commuteHours = parseField(inputs.commuteHours, "commuteHours", "Commute hours", false);
+  var benefitsValue = parseField(inputs.benefitsValue, "benefitsValue", "Benefits value", false);
+
+  if (errors.length === 0) {
+    if (hoursPerWeek === 0) {
+      errors.push("Hours per week must be greater than 0 — enter the paid hours you work each week.");
+      errorFields.push("hoursPerWeek");
+    } else if (hoursPerWeek > 168) {
+      errors.push("Hours per week cannot exceed 168 — there are only 168 hours in a week.");
+      errorFields.push("hoursPerWeek");
+    }
+    if (weeksPerYear === 0) {
+      errors.push("Weeks per year must be greater than 0 — enter the weeks you are paid for.");
+      errorFields.push("weeksPerYear");
+    } else if (weeksPerYear > 52) {
+      errors.push("Weeks per year cannot exceed 52 — there are 52 weeks in a year.");
+      errorFields.push("weeksPerYear");
+    }
+    if (hoursPerWeek <= 168 && unpaidOvertime > 0 && hoursPerWeek + unpaidOvertime > 168) {
+      errors.push("Hours per week plus unpaid overtime (" + (hoursPerWeek + unpaidOvertime) + ") cannot exceed 168 — there are only 168 hours in a week.");
+      errorFields.push("unpaidOvertime");
+    }
+    if (hoursPerWeek <= 168 && hoursPerWeek + unpaidOvertime <= 168 && hoursPerWeek + unpaidOvertime + commuteHours > 168) {
+      errors.push("Paid hours, unpaid overtime and commute (" + (hoursPerWeek + unpaidOvertime + commuteHours) + ") cannot exceed 168 — there are only 168 hours in a week.");
+      errorFields.push("commuteHours");
+    }
+  }
+
+  var result = {
+    ok: false,
+    errors: errors,
+    errorFields: errorFields,
+    warnings: warnings,
+    values: {
+      annualSalary: annualSalary,
+      hoursPerWeek: hoursPerWeek,
+      weeksPerYear: weeksPerYear,
+      unpaidOvertime: unpaidOvertime,
+      commuteHours: commuteHours,
+      benefitsValue: benefitsValue
+    },
+    employerTaxRate: 0.0765,
+    paidHoursPerYear: 0,
+    baseHourly: 0,
+    hiddenHoursPerWeek: 0,
+    hiddenHoursPerYear: 0,
+    totalWeeklyHours: 0,
+    totalAnnualHours: 0,
+    hourlyWithHidden: 0,
+    benefitsHourly: 0,
+    trueHourly: 0,
+    employerTaxValue: 0,
+    contractorBreakEven: 0,
+    contractorPremiumPct: 0,
+    hiddenHoursCostAtBase: 0
+  };
+
+  if (errors.length > 0) return result;
+
+  var paidHoursPerYear = hoursPerWeek * weeksPerYear;
+  var hiddenHoursPerWeek = unpaidOvertime + commuteHours;
+  var hiddenHoursPerYear = hiddenHoursPerWeek * weeksPerYear;
+  var totalWeeklyHours = hoursPerWeek + hiddenHoursPerWeek;
+  var totalAnnualHours = totalWeeklyHours * weeksPerYear;
+  var baseHourlyRaw = annualSalary / paidHoursPerYear;
+  var hourlyWithHiddenRaw = annualSalary / totalAnnualHours;
+  var benefitsHourlyRaw = benefitsValue / totalAnnualHours;
+  var trueHourlyRaw = (annualSalary + benefitsValue) / totalAnnualHours;
+  var employerTaxValueRaw = (annualSalary + benefitsValue) * 0.0765;
+  var contractorBreakEvenRaw = ((annualSalary + benefitsValue) * 1.0765) / paidHoursPerYear;
+  var contractorPremiumPctRaw = trueHourlyRaw > 0 ? ((contractorBreakEvenRaw / trueHourlyRaw) - 1) * 100 : 0;
+  var hiddenHoursCostAtBaseRaw = hiddenHoursPerYear * baseHourlyRaw;
+
+  var rawNumbers = [paidHoursPerYear, hiddenHoursPerWeek, hiddenHoursPerYear, totalWeeklyHours, totalAnnualHours, baseHourlyRaw, hourlyWithHiddenRaw, benefitsHourlyRaw, trueHourlyRaw, employerTaxValueRaw, contractorBreakEvenRaw, contractorPremiumPctRaw, hiddenHoursCostAtBaseRaw];
+  for (var i = 0; i < rawNumbers.length; i++) {
+    if (!isFinite(rawNumbers[i])) {
+      result.errors.push("These numbers are too large to calculate — reduce the salary, hours or benefits value.");
+      result.errorFields.push("annualSalary");
+      return result;
+    }
+  }
+
+  result.ok = true;
+  result.paidHoursPerYear = round2(paidHoursPerYear);
+  result.baseHourly = round2(baseHourlyRaw);
+  result.hiddenHoursPerWeek = round2(hiddenHoursPerWeek);
+  result.hiddenHoursPerYear = round2(hiddenHoursPerYear);
+  result.totalWeeklyHours = round2(totalWeeklyHours);
+  result.totalAnnualHours = round2(totalAnnualHours);
+  result.hourlyWithHidden = round2(hourlyWithHiddenRaw);
+  result.benefitsHourly = round2(benefitsHourlyRaw);
+  result.trueHourly = round2(trueHourlyRaw);
+  result.employerTaxValue = round2(employerTaxValueRaw);
+  result.contractorBreakEven = round2(contractorBreakEvenRaw);
+  result.contractorPremiumPct = round1(contractorPremiumPctRaw);
+  result.hiddenHoursCostAtBase = round2(hiddenHoursCostAtBaseRaw);
+
+  if (annualSalary === 0) {
+    warnings.push("Annual salary is $0.00, so every hourly figure is $0.00 and the contractor comparison is 0.0% — enter a salary to compare options.");
+  }
+  if (hiddenHoursPerWeek === 0 && annualSalary > 0) {
+    warnings.push("No unpaid overtime or commute hours entered, so the base hourly and hidden-hours hourly figures match. Add either field to see the difference.");
+  }
+
+  return result;
+}
+window.calcTool = calcTool;
+</script>
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var intFmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  var numFmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
+  function money(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function num(x) { return numFmt.format(x); }
+  function pct(x) { return (Math.round(x * 10) / 10).toFixed(1) + "%"; }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    annualSalary: $("annual-salary"),
+    hoursPerWeek: $("hours-per-week"),
+    weeksPerYear: $("weeks-per-year"),
+    unpaidOvertime: $("unpaid-overtime"),
+    commuteHours: $("commute-hours"),
+    benefitsValue: $("benefits-value")
+  };
+  var fieldKeys = ["annualSalary", "hoursPerWeek", "weeksPerYear", "unpaidOvertime", "commuteHours", "benefitsValue"];
+  var msgEl = $("result-message");
+  var warnEl = $("warning-note");
+  var copyStatus = $("copy-status");
+  var lastResult = null;
+
+  var EXAMPLE = {
+    annualSalary: "75000",
+    hoursPerWeek: "40",
+    weeksPerYear: "50",
+    unpaidOvertime: "5",
+    commuteHours: "5",
+    benefitsValue: "9000"
+  };
+  var WORKED_ALT = {
+    annualSalary: "48000",
+    hoursPerWeek: "30",
+    weeksPerYear: "48",
+    unpaidOvertime: "10",
+    commuteHours: "6",
+    benefitsValue: "6000"
+  };
+
+  function readInputs() {
+    return {
+      annualSalary: fields.annualSalary.value,
+      hoursPerWeek: fields.hoursPerWeek.value,
+      weeksPerYear: fields.weeksPerYear.value,
+      unpaidOvertime: fields.unpaidOvertime.value,
+      commuteHours: fields.commuteHours.value,
+      benefitsValue: fields.benefitsValue.value
+    };
+  }
+
+  function setInvalid(fieldsWithErrors) {
+    fieldKeys.forEach(function (key) {
+      var el = fields[key];
+      if (!el) return;
+      if (fieldsWithErrors.indexOf(key) !== -1) el.setAttribute("aria-invalid", "true");
+      else el.removeAttribute("aria-invalid");
+    });
+  }
+
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+
+  var valueIds = [
+    "out-base-hourly", "out-base-sub", "out-hidden-hourly", "out-hidden-sub",
+    "out-true-hourly", "out-true-sub", "out-contractor", "out-contractor-sub",
+    "bd-salary", "bd-hours-week", "bd-weeks", "bd-paid-hours", "bd-base-hourly",
+    "bd-overtime", "bd-commute", "bd-hidden-week", "bd-hidden-year", "bd-hidden-value", "bd-total-week",
+    "bd-total-year", "bd-hidden-hourly", "bd-benefits", "bd-benefits-hourly",
+    "bd-true-hourly", "bd-tax", "bd-contractor", "bd-premium"
+  ];
+
+  function setDash(ids) {
+    ids.forEach(function (id) { $(id).textContent = "—"; });
+  }
+
+  function render(result) {
+    lastResult = result;
+    setInvalid(result.errorFields || []);
+    showErrors(result.errors || []);
+
+    if (!result.ok) {
+      setDash(valueIds);
+      $("results-sub").textContent = "Fix the highlighted inputs to see your true hourly value.";
+      warnEl.hidden = true;
+      warnEl.textContent = "";
+      return;
+    }
+
+    var v = result.values;
+    $("out-base-hourly").textContent = money(result.baseHourly);
+    $("out-base-sub").textContent = money(v.annualSalary) + " ÷ " + num(result.paidHoursPerYear) + " paid hours";
+    $("out-hidden-hourly").textContent = money(result.hourlyWithHidden);
+    $("out-hidden-sub").textContent = money(v.annualSalary) + " ÷ " + num(result.totalAnnualHours) + " committed hours";
+    $("out-true-hourly").textContent = money(result.trueHourly);
+    $("out-true-sub").textContent = money(v.annualSalary + v.benefitsValue) + " salary + benefits ÷ " + num(result.totalAnnualHours) + " hours";
+    $("out-contractor").textContent = money(result.contractorBreakEven);
+    $("out-contractor-sub").textContent = "Matches salary, benefits and 7.65% employer payroll tax over " + num(result.paidHoursPerYear) + " paid hours";
+
+    $("bd-salary").textContent = money(v.annualSalary);
+    $("bd-hours-week").textContent = num(v.hoursPerWeek);
+    $("bd-weeks").textContent = num(v.weeksPerYear);
+    $("bd-paid-hours").textContent = num(result.paidHoursPerYear);
+    $("bd-base-hourly").textContent = money(result.baseHourly);
+    $("bd-overtime").textContent = num(v.unpaidOvertime);
+    $("bd-commute").textContent = num(v.commuteHours);
+    $("bd-hidden-week").textContent = num(result.hiddenHoursPerWeek);
+    $("bd-hidden-year").textContent = num(result.hiddenHoursPerYear);
+    $("bd-hidden-value").textContent = money(result.hiddenHoursCostAtBase);
+    $("bd-total-week").textContent = num(result.totalWeeklyHours);
+    $("bd-total-year").textContent = num(result.totalAnnualHours);
+    $("bd-hidden-hourly").textContent = money(result.hourlyWithHidden);
+    $("bd-benefits").textContent = money(v.benefitsValue);
+    $("bd-benefits-hourly").textContent = money(result.benefitsHourly);
+    $("bd-true-hourly").textContent = money(result.trueHourly);
+    $("bd-tax").textContent = money(result.employerTaxValue);
+    $("bd-contractor").textContent = money(result.contractorBreakEven);
+    $("bd-premium").textContent = pct(result.contractorPremiumPct);
+
+    $("results-sub").textContent = "For a " + money(v.annualSalary) + " salary at " + num(v.hoursPerWeek) + " hours per week for " + num(v.weeksPerYear) +
+      " weeks, with " + num(v.unpaidOvertime) + " hours of unpaid overtime, " + num(v.commuteHours) + " commute hours and " + money(v.benefitsValue) + " in benefits.";
+
+    $("worked-note").innerHTML = "";
+    var strong = document.createElement("strong");
+    strong.textContent = "Worked example: ";
+    $("worked-note").appendChild(strong);
+    var text = money(v.annualSalary) + " ÷ (" + num(v.hoursPerWeek) + " hours × " + num(v.weeksPerYear) + " weeks = " + num(result.paidHoursPerYear) + " paid hours) = " + money(result.baseHourly) + " base hourly. " +
+      "Unpaid overtime and commute add " + num(result.hiddenHoursPerWeek) + " hidden hours a week, so " + num(result.totalWeeklyHours) + " hours × " + num(v.weeksPerYear) + " weeks = " + num(result.totalAnnualHours) + " committed hours and " + money(v.annualSalary) + " ÷ " + num(result.totalAnnualHours) + " = " + money(result.hourlyWithHidden) + " per committed hour. " +
+      "Adding " + money(v.benefitsValue) + " of benefits gives " + money(v.annualSalary + v.benefitsValue) + " ÷ " + num(result.totalAnnualHours) + " = " + money(result.trueHourly) + " true hourly value. " +
+      "A contractor billing the same " + num(result.paidHoursPerYear) + " paid hours would need about " + money(result.contractorBreakEven) + " per hour to fund the same package plus the 7.65% employer payroll-tax share — " + pct(result.contractorPremiumPct) + " above your true hourly value.";
+    $("worked-note").appendChild(document.createTextNode(text));
+
+    if (result.warnings && result.warnings.length) {
+      warnEl.textContent = result.warnings.join(" ");
+      warnEl.hidden = false;
+    } else {
+      warnEl.hidden = true;
+      warnEl.textContent = "";
+    }
+  }
+
+  function calculate() {
+    render(window.calcTool(readInputs()));
+  }
+
+  function summaryText(result) {
+    var v = result.values;
+    var lines = [];
+    lines.push("Salary to Hourly Calculator — Fieldnote");
+    lines.push("Annual salary: " + money(v.annualSalary));
+    lines.push("Hours per week: " + num(v.hoursPerWeek) + " · Weeks per year: " + num(v.weeksPerYear) + " · Paid hours per year: " + num(result.paidHoursPerYear));
+    lines.push("Unpaid overtime: " + num(v.unpaidOvertime) + " h/wk · Commute: " + num(v.commuteHours) + " h/wk · Hidden hours: " + num(result.hiddenHoursPerYear) + " per year");
+    lines.push("Base hourly equivalent: " + money(result.baseHourly));
+    lines.push("Hourly equivalent including hidden hours: " + money(result.hourlyWithHidden) + " (" + num(result.totalAnnualHours) + " committed hours per year)");
+    lines.push("True hourly value with benefits: " + money(result.trueHourly) + " (benefits " + money(v.benefitsValue) + " per year)");
+    lines.push("Break-even contractor rate: " + money(result.contractorBreakEven) + " per paid hour (" + pct(result.contractorPremiumPct) + " above true hourly value)");
+    lines.push("");
+    lines.push("Estimates for planning only, not financial, tax or legal advice. The contractor comparison assumes the employer's 7.65% US Social Security and Medicare share and excludes other contractor costs.");
+    return lines.join("\n");
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "readonly");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    ta.style.top = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyResult() {
+    if (!lastResult || !lastResult.ok) {
+      copyStatus.textContent = "Fix the inputs first, then copy the result.";
+      return;
+    }
+    var text = summaryText(lastResult);
+    function done(ok) {
+      copyStatus.textContent = ok ? "Result copied to clipboard." : "Copy is blocked in this browser — select the table text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  }
+
+  function applyValues(values) {
+    fieldKeys.forEach(function (key) { fields[key].value = values[key]; });
+    copyStatus.textContent = "";
+    calculate();
+  }
+
+  fieldKeys.forEach(function (key) {
+    fields[key].addEventListener("input", function () {
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("example-btn").addEventListener("click", function () { applyValues(WORKED_ALT); });
+  $("reset-btn").addEventListener("click", function () { applyValues(EXAMPLE); });
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

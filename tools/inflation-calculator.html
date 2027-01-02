@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inflation Calculator — Future &amp; Past Value of Money | Fieldnote</title>
+<meta name="description" content="Free inflation calculator: enter an amount, years and annual inflation rate to see the equivalent future or past value, total purchasing power change, a year-by-year table and a worked example. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/inflation-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Inflation Calculator — Future &amp; Past Value of Money | Fieldnote">
+<meta property="og:description" content="Free inflation calculator: enter an amount, years and annual inflation rate to see the equivalent future or past value, total purchasing power change, a year-by-year table and a worked example. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/inflation-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inflation Calculator — Future &amp; Past Value of Money | Fieldnote">
+<meta name="twitter:description" content="Free inflation calculator: enter an amount, years and annual inflation rate to see the equivalent future or past value, total purchasing power change, a year-by-year table and a worked example. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .preset-btn{padding:7px 11px;font-size:13px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.preset-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Inflation Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Inflation calculator · No sign-up</div>
+      <h1>Inflation Calculator</h1>
+      <p class="lede">See what an amount of money is worth at a chosen inflation rate. Enter an amount, a number of years and an annual inflation rate, then choose forward to project future value or backward to find past value. You get the equivalent value, the total purchasing power change, a year-by-year table and a worked example.</p>
+      <p class="hero-note">Estimates only: a constant annual inflation rate is an assumption, not a forecast. Real inflation varies year to year and differs by category and location. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your inflation calculation</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Amount and time</div>
+          <div class="field">
+            <label for="amount">Amount ($)</label>
+            <input id="amount" type="number" inputmode="decimal" step="100" min="0" value="1000" placeholder="1000">
+            <span class="hint">The amount of money you want to convert. Enter 0 to see an empty baseline.</span>
+          </div>
+          <div class="field">
+            <label for="years">Years</label>
+            <input id="years" type="number" inputmode="numeric" step="1" min="0" max="100" value="10" placeholder="10">
+            <span class="hint">Whole number of years, from 0 to 100.</span>
+          </div>
+
+          <div class="form-subhead">Inflation rate</div>
+          <div class="field">
+            <label for="rate">Annual inflation rate (%)</label>
+            <input id="rate" type="number" inputmode="decimal" step="0.1" min="-50" max="100" value="3" placeholder="3">
+            <span class="hint">Assumed rate per year, compounded annually. Use a negative rate for deflation (from −50% to 100%).</span>
+          </div>
+          <div class="preset-row" role="group" aria-label="Example inflation rates" style="margin-top:-4px">
+            <button type="button" class="preset-btn" data-rate="2" aria-pressed="false">2%</button>
+            <button type="button" class="preset-btn" data-rate="3" aria-pressed="true">3%</button>
+            <button type="button" class="preset-btn" data-rate="5" aria-pressed="false">5%</button>
+            <button type="button" class="preset-btn" data-rate="8" aria-pressed="false">8%</button>
+          </div>
+
+          <div class="form-subhead">Direction</div>
+          <div class="field">
+            <label for="direction">Convert the amount</label>
+            <select id="direction">
+              <option value="forward" selected>Forward — future value (what it will be worth)</option>
+              <option value="backward">Backward — past value (what it was worth)</option>
+            </select>
+            <span class="hint">Forward multiplies the amount by (1 + rate)<sup>years</sup>. Backward divides by it.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your result</h2>
+          <p class="panel-sub" id="results-sub">For $1,000.00 over 10 years at 3% annual inflation, converted forward.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Equivalent value</div>
+              <div class="v" id="out-equivalent">—</div>
+              <div class="s" id="out-equivalent-sub">in future dollars</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total purchasing power change</div>
+              <div class="v" id="out-pp-change">—</div>
+              <div class="s" id="out-pp-change-sub">change in what the amount buys</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cumulative inflation</div>
+              <div class="v" id="out-cum">—</div>
+              <div class="s" id="out-cum-sub">price level change over the period</div>
+            </div>
+            <div class="stat">
+              <div class="k">Purchasing power of amount</div>
+              <div class="v" id="out-pp-value">—</div>
+              <div class="s" id="out-pp-value-sub">measured in the other period's dollars</div>
+            </div>
+          </div>
+
+          <div class="note" id="meaning-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Inflation calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Amount entered</td><td class="num" id="bd-amount">—</td></tr>
+                <tr><td>Years</td><td class="num" id="bd-years">—</td></tr>
+                <tr><td>Annual inflation rate</td><td class="num" id="bd-rate">—</td></tr>
+                <tr><td>Direction</td><td class="num" id="bd-direction">—</td></tr>
+                <tr><td>Cumulative inflation factor (1 + rate)<sup>years</sup></td><td class="num" id="bd-factor">—</td></tr>
+                <tr><td>Cumulative inflation (%)</td><td class="num" id="bd-cum">—</td></tr>
+                <tr class="total"><td>Equivalent value</td><td class="num" id="bd-equivalent">—</td></tr>
+                <tr><td>Purchasing power of the amount</td><td class="num" id="bd-pp-value">—</td></tr>
+                <tr><td>Total purchasing power change ($)</td><td class="num" id="bd-pp-change">—</td></tr>
+                <tr class="total"><td>Total purchasing power change (%)</td><td class="num" id="bd-pp-pct">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-family:Georgia,'Times New Roman',serif;font-size:18px;margin:20px 0 2px">Year-by-year table</h3>
+          <p class="hint" id="table-hint">Cumulative inflation, equivalent value and purchasing power at the end of each year.</p>
+          <div class="table-scroll">
+            <table class="data" id="year-table">
+              <caption class="visually-hidden">Year-by-year inflation table</caption>
+              <thead>
+                <tr><th scope="col">Period</th><th scope="col" class="num">Cumulative inflation</th><th scope="col" class="num">Equivalent value</th><th scope="col" class="num">Purchasing power</th><th scope="col" class="num">Purchasing power change</th><th scope="col" class="num">Change %</th></tr>
+              </thead>
+              <tbody id="year-body">
+                <tr><td colspan="6">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="worked-note" hidden></div>
+          <p class="hint" style="margin-top:10px">This calculator is an estimate for planning, not financial, investment or tax advice. It assumes one constant annual inflation rate compounded once a year; actual inflation varies by year, category and location. Check current official inflation data for your country before making decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the inflation math works</h2><span>Transparent formulas and assumptions</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Forward — future value</h3>
+          <p>To find what an amount today would need to become in the future to buy the same goods, multiply by the cumulative inflation factor:</p>
+          <p><strong>Equivalent value = amount × (1 + r)<sup>n</sup></strong></p>
+          <p>where r is the annual inflation rate as a decimal (3% = 0.03) and n is the number of years. The factor (1 + r)<sup>n</sup> is the cumulative price-level change.</p>
+        </div>
+        <div class="card">
+          <h3>Backward — past value</h3>
+          <p>To find what an amount today was worth in the past, divide by the cumulative inflation factor:</p>
+          <p><strong>Equivalent value = amount ÷ (1 + r)<sup>n</sup></strong></p>
+          <p>This answers a different question from the forward calculation: $1,000 today equals a smaller number of past dollars because prices were lower then.</p>
+        </div>
+        <div class="card">
+          <h3>Purchasing power change</h3>
+          <p>Purchasing power measures what the entered amount can buy once prices change. For a forward calculation, cash loses purchasing power: <strong>purchasing power = amount ÷ (1 + r)<sup>n</sup></strong>. For a backward calculation, the same amount had more purchasing power in the past: <strong>purchasing power = amount × (1 + r)<sup>n</sup></strong>.</p>
+          <p><strong>Total purchasing power change = purchasing power − amount</strong>, also shown as a percentage of the amount entered.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>One constant annual inflation rate for the whole period, compounded once per year.</li>
+            <li>No taxes, fees, investment returns or interest earned on the money.</li>
+            <li>Amounts are in US dollars and rounded to cents for display.</li>
+            <li>Years must be a whole number from 0 to 100; the rate can be negative for deflation.</li>
+            <li>Real inflation is not constant — use the year-by-year table as a model, not a forecast.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — forward</h3>
+          <p>$1,000 at 3% annual inflation for 10 years, forward:</p>
+          <ul>
+            <li>Factor = 1.03<sup>10</sup> = <strong>1.343916</strong></li>
+            <li>Equivalent value = 1,000 × 1.343916 = <strong>$1,343.92</strong></li>
+            <li>Purchasing power = 1,000 ÷ 1.343916 = <strong>$744.09</strong></li>
+            <li>Total purchasing power change = 744.09 − 1,000 = <strong>−$255.91 (−25.59%)</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — backward</h3>
+          <p>$1,000 at 3% annual inflation for 10 years, backward:</p>
+          <ul>
+            <li>Factor = 1.03<sup>10</sup> = <strong>1.343916</strong></li>
+            <li>Equivalent past value = 1,000 ÷ 1.343916 = <strong>$744.09</strong></li>
+            <li>Purchasing power in past terms = 1,000 × 1.343916 = <strong>$1,343.92</strong></li>
+            <li>Total purchasing power change = 1,343.92 − 1,000 = <strong>+$343.92 (+34.39%)</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Put the number to work in your budget</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>A formula-driven monthly budget planner and debt payoff calculator in one Excel workbook — plan every category, track actual spending, and see your debt-free date with a Snowball or Avalanche payoff plan.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote free tools</div>
+          <h3>More money calculators</h3>
+          <p>Estimate a debt payoff plan, split a monthly budget by the 50/30/20 rule, or set aside freelance tax with the other free Fieldnote calculators.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/debt-payoff-calculator.html">Debt Payoff Calculator</a>
+            <a class="btn ghost small" href="../tools/budget-50-30-20-calculator.html">50/30/20 Budget Calculator</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var MAX_YEARS = 100;
+  var MAX_RATE = 100;
+  var MIN_RATE = -50;
+  var MAX_AMOUNT = 1000000000000;
+
+  function emptyResult() {
+    return {
+      ok: false,
+      errors: errors,
+      amount: null,
+      years: null,
+      inflationRate: null,
+      direction: null,
+      factor: null,
+      equivalentValue: null,
+      purchasingPowerValue: null,
+      purchasingPowerChange: null,
+      purchasingPowerChangePct: null,
+      cumulativeInflationPct: null,
+      yearly: []
+    };
+  }
+
+  function parseNumber(raw, label, allowNegative) {
+    if (raw === null || raw === undefined) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be a number.");
+      return null;
+    }
+    if (!allowNegative && value < 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      return null;
+    }
+    return value;
+  }
+
+  var amount = parseNumber(inputs.amount, "amount", false);
+  if (amount !== null && amount > MAX_AMOUNT) {
+    errors.push("Amount must be " + MAX_AMOUNT.toLocaleString("en-US") + " or less.");
+  }
+
+  var years = parseNumber(inputs.years, "years", false);
+  if (years !== null && (Math.floor(years) !== years || years > MAX_YEARS)) {
+    errors.push("Years must be a whole number between 0 and " + MAX_YEARS + ".");
+  }
+
+  var rate = parseNumber(inputs.inflationRate, "annual inflation rate", true);
+  if (rate !== null && (rate > MAX_RATE || rate < MIN_RATE)) {
+    errors.push("Annual inflation rate must be between " + MIN_RATE + "% and " + MAX_RATE + "%.");
+  }
+
+  var direction = String(inputs.direction === null || inputs.direction === undefined ? "" : inputs.direction).trim().toLowerCase();
+  if (direction !== "forward" && direction !== "backward") {
+    errors.push("Choose a direction: forward or backward.");
+  }
+
+  if (errors.length) return emptyResult();
+
+  var rateDecimal = rate / 100;
+  var factor = Math.pow(1 + rateDecimal, years);
+  if (!isFinite(factor) || factor <= 0) {
+    errors.push("These inputs produce a value outside the supported range. Try a smaller amount, fewer years or a lower rate.");
+    return emptyResult();
+  }
+
+  var equivalentValue = direction === "forward" ? amount * factor : amount / factor;
+  var purchasingPowerValue = direction === "forward" ? amount / factor : amount * factor;
+  var purchasingPowerChange = purchasingPowerValue - amount;
+  var purchasingPowerChangePct = amount > 0 ? (purchasingPowerValue / amount - 1) * 100 : 0;
+  var cumulativeInflationPct = (factor - 1) * 100;
+
+  if (!isFinite(equivalentValue) || !isFinite(purchasingPowerValue)) {
+    errors.push("These inputs produce a value outside the supported range. Try a smaller amount, fewer years or a lower rate.");
+    return emptyResult();
+  }
+
+  var yearly = [];
+  for (var k = 0; k <= years; k++) {
+    var stepFactor = Math.pow(1 + rateDecimal, k);
+    var stepEquivalent = direction === "forward" ? amount * stepFactor : amount / stepFactor;
+    var stepPurchasingPower = direction === "forward" ? amount / stepFactor : amount * stepFactor;
+    yearly.push({
+      year: k,
+      factor: stepFactor,
+      cumulativeInflationPct: (stepFactor - 1) * 100,
+      equivalentValue: stepEquivalent,
+      purchasingPowerValue: stepPurchasingPower,
+      purchasingPowerChange: stepPurchasingPower - amount,
+      purchasingPowerChangePct: amount > 0 ? (stepPurchasingPower / amount - 1) * 100 : 0
+    });
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    amount: amount,
+    years: years,
+    inflationRate: rate,
+    direction: direction,
+    factor: factor,
+    equivalentValue: equivalentValue,
+    purchasingPowerValue: purchasingPowerValue,
+    purchasingPowerChange: purchasingPowerChange,
+    purchasingPowerChangePct: purchasingPowerChangePct,
+    cumulativeInflationPct: cumulativeInflationPct,
+    yearly: yearly
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function fmtMoney(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var sign = x < 0 ? "−" : "";
+    return sign + "$" + Math.abs(Number(x)).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtSignedMoney(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var sign = x < 0 ? "−" : (x > 0 ? "+" : "");
+    return sign + "$" + Math.abs(Number(x)).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtPct(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var sign = x < 0 ? "−" : (x > 0 ? "+" : "");
+    return sign + Math.abs(Number(x)).toFixed(2) + "%";
+  }
+  function fmtPlainPct(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return (Math.round(Number(x) * 100) / 100).toString() + "%";
+  }
+  function fmtFactor(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toFixed(6);
+  }
+  function fmtTrim(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return String(Math.round(x * 100) / 100);
+  }
+
+  var amountEl = $("amount"), yearsEl = $("years"), rateEl = $("rate"), directionEl = $("direction");
+  var ratePresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-rate]"));
+  var msgEl = $("result-message"), meaningNote = $("meaning-note"), workedNote = $("worked-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function setPressed(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+  function setBlankResults() {
+    ["out-equivalent", "out-pp-change", "out-cum", "out-pp-value", "bd-amount", "bd-years", "bd-rate", "bd-direction", "bd-factor", "bd-cum", "bd-equivalent", "bd-pp-value", "bd-pp-change", "bd-pp-pct"].forEach(function (id) {
+      $(id).textContent = "—";
+    });
+    $("out-equivalent-sub").textContent = "in future dollars";
+    $("out-pp-change-sub").textContent = "change in what the amount buys";
+    $("out-cum-sub").textContent = "price level change over the period";
+    $("out-pp-value-sub").textContent = "measured in the other period's dollars";
+    $("year-body").innerHTML = '<tr><td colspan="6">—</td></tr>';
+    meaningNote.hidden = true;
+    workedNote.hidden = true;
+  }
+
+  function periodLabel(k, direction) {
+    if (k === 0) return "Start (today)";
+    if (direction === "forward") return "Year " + k;
+    return k === 1 ? "1 year ago" : k + " years ago";
+  }
+
+  function calculate() {
+    var inputs = {
+      amount: amountEl.value,
+      years: yearsEl.value,
+      inflationRate: rateEl.value,
+      direction: directionEl.value
+    };
+
+    var rateVal = parseFloat(rateEl.value);
+    setPressed(ratePresets, "data-rate", isFinite(rateVal) ? rateVal : -999);
+
+    var result = calcTool(inputs);
+    lastResult = result;
+
+    if (!result.ok) {
+      showErrors(result.errors);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your result.";
+      return;
+    }
+    showErrors([]);
+
+    var r = result;
+    var forward = r.direction === "forward";
+    var yearWord = r.years === 1 ? "year" : "years";
+
+    $("out-equivalent").textContent = fmtMoney(r.equivalentValue);
+    $("out-equivalent-sub").textContent = forward
+      ? "in " + r.years + " " + yearWord + " at " + fmtPlainPct(r.inflationRate) + " inflation"
+      : "in past dollars, " + r.years + " " + yearWord + " ago at " + fmtPlainPct(r.inflationRate) + " inflation";
+    $("out-pp-change").textContent = fmtSignedMoney(r.purchasingPowerChange);
+    $("out-pp-change-sub").textContent = fmtPct(r.purchasingPowerChangePct) + " vs " + fmtMoney(r.amount) + " entered";
+    $("out-cum").textContent = fmtPct(r.cumulativeInflationPct);
+    $("out-cum-sub").textContent = "price level change over " + r.years + " " + yearWord;
+    $("out-pp-value").textContent = fmtMoney(r.purchasingPowerValue);
+    $("out-pp-value-sub").textContent = forward
+      ? "what " + fmtMoney(r.amount) + " buys after " + r.years + " " + yearWord
+      : "purchasing power of " + fmtMoney(r.amount) + " in past prices";
+
+    $("results-sub").textContent = "For " + fmtMoney(r.amount) + " over " + r.years + " " + yearWord + " at " + fmtPlainPct(r.inflationRate) + " annual inflation, converted " + r.direction + ".";
+
+    $("bd-amount").textContent = fmtMoney(r.amount);
+    $("bd-years").textContent = String(r.years);
+    $("bd-rate").textContent = fmtPlainPct(r.inflationRate);
+    $("bd-direction").textContent = forward ? "Forward (future value)" : "Backward (past value)";
+    $("bd-factor").textContent = fmtFactor(r.factor);
+    $("bd-cum").textContent = fmtPct(r.cumulativeInflationPct);
+    $("bd-equivalent").textContent = fmtMoney(r.equivalentValue);
+    $("bd-pp-value").textContent = fmtMoney(r.purchasingPowerValue);
+    $("bd-pp-change").textContent = fmtSignedMoney(r.purchasingPowerChange);
+    $("bd-pp-pct").textContent = fmtPct(r.purchasingPowerChangePct);
+
+    var meaning = [];
+    if (forward) {
+      meaning.push("At " + fmtPlainPct(r.inflationRate) + " annual inflation, " + fmtMoney(r.amount) + " today would need to grow to " + fmtMoney(r.equivalentValue) + " in " + r.years + " " + yearWord + " to buy the same goods.");
+      meaning.push("Held as cash, its purchasing power falls to " + fmtMoney(r.purchasingPowerValue) + " in today's money — a change of " + fmtSignedMoney(r.purchasingPowerChange) + " (" + fmtPct(r.purchasingPowerChangePct) + ").");
+    } else {
+      meaning.push("At " + fmtPlainPct(r.inflationRate) + " annual inflation, " + fmtMoney(r.amount) + " today is equivalent to " + fmtMoney(r.equivalentValue) + " " + r.years + " " + yearWord + " ago.");
+      meaning.push("Prices rose " + fmtPct(r.cumulativeInflationPct) + " over that period, so in past prices the same amount had " + fmtMoney(r.purchasingPowerValue) + " of purchasing power — a change of " + fmtSignedMoney(r.purchasingPowerChange) + " (" + fmtPct(r.purchasingPowerChangePct) + ").");
+    }
+    meaningNote.textContent = "";
+    meaning.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      meaningNote.appendChild(p);
+    });
+    meaningNote.hidden = false;
+
+    var yearBody = $("year-body");
+    yearBody.innerHTML = "";
+    r.yearly.forEach(function (row) {
+      var tr = document.createElement("tr");
+      var cells = [
+        [periodLabel(row.year, r.direction), false],
+        [fmtPct(row.cumulativeInflationPct), true],
+        [fmtMoney(row.equivalentValue), true],
+        [fmtMoney(row.purchasingPowerValue), true],
+        [fmtSignedMoney(row.purchasingPowerChange), true],
+        [fmtPct(row.purchasingPowerChangePct), true]
+      ];
+      cells.forEach(function (cell) {
+        var td = document.createElement("td");
+        td.textContent = cell[0];
+        if (cell[1]) td.className = "num";
+        tr.appendChild(td);
+      });
+      yearBody.appendChild(tr);
+    });
+    $("table-hint").textContent = forward
+      ? "Each row shows the value after that many years from today."
+      : "Each row shows the value that many years before today.";
+
+    var worked = [];
+    if (forward) {
+      worked.push("Equivalent value: " + fmtMoney(r.amount) + " × (1 + " + fmtPlainPct(r.inflationRate) + ")^" + r.years + " = " + fmtMoney(r.amount) + " × " + fmtFactor(r.factor) + " = " + fmtMoney(r.equivalentValue) + ".");
+      worked.push("Purchasing power: " + fmtMoney(r.amount) + " ÷ " + fmtFactor(r.factor) + " = " + fmtMoney(r.purchasingPowerValue) + "; total purchasing power change = " + fmtSignedMoney(r.purchasingPowerChange) + " (" + fmtPct(r.purchasingPowerChangePct) + ").");
+    } else {
+      worked.push("Equivalent past value: " + fmtMoney(r.amount) + " ÷ (1 + " + fmtPlainPct(r.inflationRate) + ")^" + r.years + " = " + fmtMoney(r.amount) + " ÷ " + fmtFactor(r.factor) + " = " + fmtMoney(r.equivalentValue) + ".");
+      worked.push("Purchasing power in past terms: " + fmtMoney(r.amount) + " × " + fmtFactor(r.factor) + " = " + fmtMoney(r.purchasingPowerValue) + "; total purchasing power change = " + fmtSignedMoney(r.purchasingPowerChange) + " (" + fmtPct(r.purchasingPowerChangePct) + ").");
+    }
+    workedNote.textContent = "";
+    var wp = document.createElement("p");
+    var ws = document.createElement("strong");
+    ws.textContent = "Worked calculation: ";
+    wp.appendChild(ws);
+    wp.appendChild(document.createTextNode(worked.join(" ")));
+    workedNote.appendChild(wp);
+    workedNote.hidden = false;
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Inflation Calculator — enter a valid amount, years and inflation rate to calculate.";
+    } else {
+      var r = lastResult;
+      text = [
+        "Inflation Calculator",
+        "Amount: " + fmtMoney(r.amount) + " · Years: " + r.years + " · Annual inflation: " + fmtPlainPct(r.inflationRate) + " · Direction: " + r.direction,
+        "Cumulative inflation factor: " + fmtFactor(r.factor) + " (" + fmtPct(r.cumulativeInflationPct) + ")",
+        "Equivalent value: " + fmtMoney(r.equivalentValue),
+        "Purchasing power of amount: " + fmtMoney(r.purchasingPowerValue),
+        "Total purchasing power change: " + fmtSignedMoney(r.purchasingPowerChange) + " (" + fmtPct(r.purchasingPowerChangePct) + ")"
+      ].join("\n");
+    }
+    function done(ok) {
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  ratePresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      rateEl.value = btn.getAttribute("data-rate");
+      calculate();
+    });
+  });
+  [amountEl, yearsEl, rateEl, directionEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    amountEl.value = "1000";
+    yearsEl.value = "10";
+    rateEl.value = "3";
+    directionEl.value = "forward";
+    copyNote.hidden = true;
+    calculate();
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

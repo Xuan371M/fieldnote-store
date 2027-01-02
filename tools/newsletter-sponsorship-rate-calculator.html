@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newsletter Sponsorship Rate Calculator — Free CPM &amp; Rate Card Tool | Fieldnote</title>
+<meta name="description" content="Estimate newsletter sponsorship rates from list size, open rate and target CPM. Get suggested primary and secondary placement rates, monthly revenue at N sponsors, and a comparison to your current rate card. Free and offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/newsletter-sponsorship-rate-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Newsletter Sponsorship Rate Calculator — Free CPM &amp; Rate Card Tool | Fieldnote">
+<meta property="og:description" content="Estimate newsletter sponsorship rates from list size, open rate and target CPM. Get suggested primary and secondary placement rates, monthly revenue at N sponsors, and a comparison to your current rate card. Free and offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/newsletter-sponsorship-rate-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Newsletter Sponsorship Rate Calculator — Free CPM &amp; Rate Card Tool | Fieldnote">
+<meta name="twitter:description" content="Estimate newsletter sponsorship rates from list size, open rate and target CPM. Get suggested primary and secondary placement rates, monthly revenue at N sponsors, and a comparison to your current rate card. Free and offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:900px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:14px}
+.field-pair .field{margin-bottom:0}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td:not(:first-child),table.data th:not(:first-child){text-align:right}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.summary-table td:last-child{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.summary-table tr.total td{border-top:2px solid var(--line);font-weight:800}
+.summary-table td:last-child{white-space:normal}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card .formula{display:block;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-family:Consolas,"Courier New",monospace;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Newsletter sponsorship rate results */
+.result-hero{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
+.result-hero .result-label{display:block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
+.result-hero .big-val{font-family:Georgia,"Times New Roman",serif;font-size:34px;font-weight:600;line-height:1.15;color:var(--teal-dark);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.result-hero .result-caption{margin-top:6px;font-size:13.5px;color:var(--muted)}
+#copy-status{font-size:13px;color:var(--muted);font-weight:600}
+.result-block-title{font-size:13px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;margin:14px 0 2px}
+.rate-pill{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;letter-spacing:.2px;background:#E8F3F1;color:#0F3D3A;margin-left:4px}
+.rate-pill.warn{background:var(--warn-bg);color:var(--warn)}
+.rate-pill.bad{background:var(--err-bg);color:var(--err)}
+#ratecard-summary{font-size:13.5px}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  h1{font-size:30px}
+  .wrap{padding:0 14px}
+  .panel{padding:16px 14px}
+  .result-hero .big-val{font-size:28px}
+  .field{margin-bottom:12px}
+  .field-pair{grid-template-columns:minmax(0,1fr)}
+  .btn{padding:11px 18px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 12px}
+  .btn-row .btn{width:100%}
+  .tool-hero .lede{font-size:17px}
+  .result-hero .big-val{font-size:25px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,#copy-status,.skip-link{display:none!important}
+  .panel,.card,.cta-card2{border-color:#bbb;break-inside:avoid}
+  .wrap{max-width:none;padding:0}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Newsletter Sponsorship Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Newsletter sponsorships · No sign-up</div>
+      <h1>Newsletter Sponsorship Rate Calculator</h1>
+      <p class="lede">Work out what a newsletter sponsorship placement is worth from your list size, open rate and target CPM. Get a suggested primary placement rate and secondary placement rate, the monthly revenue at N sponsors per issue, and a plain comparison against your current rate card.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline. Planning estimates only — not financial advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your newsletter inputs</h2>
+          <p class="panel-sub">Fill in the nine inputs. Results update as you type, or press Calculate.</p>
+
+          <div class="field">
+            <label for="list-size">List size (subscribers)</label>
+            <input id="list-size" type="number" inputmode="numeric" step="1" min="0" value="10000" placeholder="10000" aria-describedby="list-hint">
+            <span class="hint" id="list-hint">The number of active subscribers on your list today. Enter 0 if you are only planning a list.</span>
+          </div>
+
+          <div class="field">
+            <label for="open-rate">Open rate (% of subscribers)</label>
+            <input id="open-rate" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="40" placeholder="40" aria-describedby="open-hint">
+            <span class="hint" id="open-hint">The share of subscribers who open a typical issue, from 0% to 100%. Use your own dashboard average if you have one.</span>
+          </div>
+
+          <div class="field-pair">
+            <div class="field">
+              <label for="cpm-low">CPM low ($ per 1,000 opens)</label>
+              <input id="cpm-low" type="number" inputmode="decimal" step="0.01" min="0" max="1000" value="20" placeholder="20" aria-describedby="cpm-low-hint">
+              <span class="hint" id="cpm-low-hint">The low end of the CPM range you want to charge.</span>
+            </div>
+            <div class="field">
+              <label for="cpm-high">CPM high ($ per 1,000 opens)</label>
+              <input id="cpm-high" type="number" inputmode="decimal" step="0.01" min="0" max="1000" value="30" placeholder="30" aria-describedby="cpm-high-hint">
+              <span class="hint" id="cpm-high-hint">The high end of the CPM range; the primary placement is suggested at this CPM.</span>
+            </div>
+          </div>
+
+          <div class="field-pair">
+            <div class="field">
+              <label for="placements">Placements per issue</label>
+              <input id="placements" type="number" inputmode="numeric" step="1" min="1" max="20" value="3" placeholder="3" aria-describedby="placements-hint">
+              <span class="hint" id="placements-hint">Sponsor slots in one issue: 1 primary plus the rest as secondary placements.</span>
+            </div>
+            <div class="field">
+              <label for="issues-per-month">Issues per month</label>
+              <input id="issues-per-month" type="number" inputmode="numeric" step="1" min="1" max="31" value="4" placeholder="4" aria-describedby="issues-hint">
+              <span class="hint" id="issues-hint">How many issues you send in a typical month (4 for weekly).</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="sponsors">Sponsors booked per issue (N)</label>
+            <input id="sponsors" type="number" inputmode="numeric" step="1" min="0" max="20" value="2" placeholder="2" aria-describedby="sponsors-hint">
+            <span class="hint" id="sponsors-hint">How many sponsors you expect to book in each issue, from 0 up to your placements per issue. The first sponsor takes the primary slot; the rest take secondary slots.</span>
+          </div>
+
+          <div class="field-pair">
+            <div class="field">
+              <label for="current-primary">Current primary rate ($ per issue)</label>
+              <input id="current-primary" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0" aria-describedby="cur-primary-hint">
+              <span class="hint" id="cur-primary-hint">What you charge for the primary slot today. Leave 0 if you do not have a rate card yet.</span>
+            </div>
+            <div class="field">
+              <label for="current-secondary">Current secondary rate ($ per issue)</label>
+              <input id="current-secondary" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0" aria-describedby="cur-secondary-hint">
+              <span class="hint" id="cur-secondary-hint">What you charge for each secondary slot today. Leave 0 if you do not have a rate card yet.</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print result</button>
+          </div>
+          <span id="copy-status" role="status" aria-live="polite"></span>
+
+          <div class="note" style="margin-top:16px">
+            <strong>How the rate is built:</strong> effective opens = list size × open rate. A CPM is a price per 1,000 opens, so the rate for one placement is (effective opens ÷ 1,000) × CPM. The primary placement is suggested at your CPM high and each secondary placement at your CPM low.
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your suggested rates</h2>
+          <p class="panel-sub" id="results-sub">Results update as you type.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div id="result-body">
+            <div class="result-hero">
+              <span class="result-label">Suggested primary placement rate</span>
+              <div class="big-val" id="out-primary">—</div>
+              <p class="result-caption" id="out-primary-caption">Per issue, at your CPM high.</p>
+            </div>
+
+            <div class="result-block-title">Placement rates</div>
+            <div class="table-scroll">
+              <table class="data summary-table" id="rates-table">
+                <caption class="visually-hidden">Suggested newsletter sponsorship placement rates</caption>
+                <tbody>
+                  <tr><td>Effective opens per issue</td><td id="out-opens">—</td></tr>
+                  <tr><td>Thousand opens per issue</td><td id="out-thousand-opens">—</td></tr>
+                  <tr><td>Rate range at your CPM low–high</td><td id="out-rate-range">—</td></tr>
+                  <tr><td>Suggested primary placement rate <span class="rate-pill">CPM high</span></td><td id="out-primary-b">—</td></tr>
+                  <tr><td>Suggested secondary placement rate <span class="rate-pill">CPM low</span></td><td id="out-secondary">—</td></tr>
+                  <tr><td>Sponsor slots per issue</td><td id="out-placements">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="result-block-title">Monthly revenue at N sponsors</div>
+            <div class="table-scroll">
+              <table class="data summary-table" id="revenue-table">
+                <caption class="visually-hidden">Monthly sponsorship revenue at N sponsors per issue</caption>
+                <tbody>
+                  <tr><td>Sponsors booked per issue</td><td id="out-sponsors">—</td></tr>
+                  <tr><td>Revenue per issue at N sponsors</td><td id="out-per-issue">—</td></tr>
+                  <tr class="total"><td>Monthly revenue at N sponsors</td><td id="out-monthly">—</td></tr>
+                  <tr><td>Annualised revenue at N sponsors</td><td id="out-annual">—</td></tr>
+                  <tr><td>Average per sponsor per issue</td><td id="out-avg-sponsor">—</td></tr>
+                  <tr><td>Full inventory per issue (all slots sold)</td><td id="out-full-issue">—</td></tr>
+                  <tr><td>Full inventory monthly (all slots sold)</td><td id="out-full-monthly">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="result-block-title">Comparison to your current rate card</div>
+            <div class="table-scroll">
+              <table class="data summary-table" id="ratecard-table">
+                <caption class="visually-hidden">Comparison of your current rate card with the suggested rates</caption>
+                <tbody>
+                  <tr><td>Current primary rate</td><td id="out-cur-primary">—</td></tr>
+                  <tr><td>Primary vs suggestion</td><td id="out-cur-primary-diff">—</td></tr>
+                  <tr><td>Current secondary rate</td><td id="out-cur-secondary">—</td></tr>
+                  <tr><td>Secondary vs suggestion</td><td id="out-cur-secondary-diff">—</td></tr>
+                  <tr><td>Current monthly revenue at N sponsors</td><td id="out-cur-monthly">—</td></tr>
+                  <tr><td>Monthly difference vs suggestion</td><td id="out-monthly-diff">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="note" id="ratecard-summary"></div>
+            <div class="note warn" id="out-assumptions"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the calculation works</h2><span>Plain-language rules and two worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>Sponsorship rates are priced on opens, not on the full list, because the CPM you charge is per 1,000 opens:</p>
+          <span class="formula">effective opens = list size × open rate ÷ 100</span>
+          <span class="formula">thousand opens = effective opens ÷ 1,000</span>
+          <span class="formula">suggested primary rate = thousand opens × CPM high</span>
+          <span class="formula">suggested secondary rate = thousand opens × CPM low</span>
+          <span class="formula">revenue per issue at N sponsors = primary + (N − 1) × secondary</span>
+          <span class="formula">monthly revenue = revenue per issue × issues per month</span>
+          <p>When N is 0 the revenue is $0. When N is 1 only the primary slot is sold. Your current rate card uses the same N-sponsor pattern: first sponsor at the current primary rate, each extra sponsor at the current secondary rate.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>CPM is priced per 1,000 opens, and every open is treated as one impression. It does not model clicks, conversions, unique opens versus total opens, or ad placement position beyond primary and secondary.</li>
+            <li>The primary placement is suggested at the high end of your CPM range and each secondary placement at the low end. Both are your own target CPM inputs, not market averages.</li>
+            <li>Revenue assumes the same number of sponsors and issues every month, with no unsold inventory, agency commission, discounts, refunds, make-goods or taxes.</li>
+            <li>Current rate card comparison uses the same N sponsors per issue as the suggestion, so the monthly difference isolates the price change.</li>
+            <li>Results are planning estimates only and not financial advice. List size, open rate and CPM are your inputs — update them as your list and rates change.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 10,000 subscribers at 40% opens</h3>
+          <p>List size 10,000, open rate 40% → 4,000 effective opens = 4 thousand opens. With a CPM range of $20 to $30, the rate range is $80.00 to $120.00 per issue.</p>
+          <p>Suggested primary placement = 4 × $30 = <strong>$120.00</strong>; suggested secondary placement = 4 × $20 = <strong>$80.00</strong>. With 3 placements per issue, 4 issues a month and 2 sponsors booked per issue, revenue is $120 + $80 = $200 per issue, or <strong>$800.00 a month</strong> ($9,600 a year). Selling all 3 slots would bring in $120 + 2 × $80 = $280 per issue, or $1,120 a month.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — comparing a current rate card</h3>
+          <p>List size 25,000 at 35% opens → 8,750 effective opens = 8.75 thousand opens. With a CPM range of $25 to $40, the suggested primary rate is 8.75 × $40 = <strong>$350.00</strong> and the suggested secondary rate is 8.75 × $25 = <strong>$218.75</strong>.</p>
+          <p>Suppose your current rate card is $250 primary and $100 secondary. With 2 placements per issue, 4 issues a month and 2 sponsors booked per issue, the suggestion earns $350 + $218.75 = $568.75 per issue, or <strong>$2,275 a month</strong>. Your current card earns $250 + $100 = $350 per issue, or $1,400 a month — so the suggestion is $875 a month higher (+62.5%), with the primary rate $100 (+40.0%) and the secondary rate $118.75 (+118.75%) above your current card.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn your sponsor rates into a sellable media kit</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template pack · $12</div>
+          <h3>Social Media Template Pack</h3>
+          <p>Twenty editable SVG templates across Instagram, LinkedIn, X, YouTube and Pinterest on one calm editorial style, with a shared palette and a preview sheet. Use them to promote your newsletter, share sponsor results and keep your rate card looking consistent.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · 20 SVG templates</small></div>
+            <a class="btn small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free tools · No sign-up</div>
+          <h3>More calculators for creators and small businesses</h3>
+          <p>If you are planning the rest of the money side, browse the free Fieldnote tools and the Everything Bundle — small, offline-friendly tools that keep working without an account.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+            <a class="btn ghost small" href="../products/bundle.html">Everything Bundle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  var MAX_LIST = 10000000;
+  var MAX_CPM = 1000;
+  var MAX_RATE = 1000000;
+  var MAX_PLACEMENTS = 20;
+  var MAX_ISSUES = 31;
+  var raw = inputs || {};
+  var errors = [];
+
+  function isBlank(v) {
+    return v === null || v === undefined || (typeof v === "string" && v.trim() === "");
+  }
+  function toNumber(v) {
+    if (typeof v === "number") return v;
+    return Number(String(v).trim());
+  }
+
+  function readNumber(key, opts) {
+    var value = raw[key];
+    if (isBlank(value)) {
+      if (opts.optional) return 0;
+      errors.push(opts.missing);
+      return null;
+    }
+    var n = toNumber(value);
+    if (!isFinite(n)) {
+      errors.push(opts.cap + " must be a number.");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(opts.cap + " cannot be negative.");
+      return null;
+    }
+    if (opts.integer && Math.floor(n) !== n) {
+      errors.push(opts.cap + " must be a whole number.");
+      return null;
+    }
+    if (opts.min !== undefined && n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var listSize = readNumber("listSize", {
+    cap: "List size", integer: true, max: MAX_LIST,
+    missing: "Enter your list size (enter 0 if you have no subscribers yet).",
+    maxMessage: "List size must be 10,000,000 or less."
+  });
+  var openRate = readNumber("openRate", {
+    cap: "Open rate", max: 100,
+    missing: "Enter an open rate (enter 0 if you have no opens yet).",
+    maxMessage: "Open rate must be 100% or less."
+  });
+  var cpmLow = readNumber("cpmLow", {
+    cap: "CPM low", max: MAX_CPM,
+    missing: "Enter a low CPM (enter 0 if you want a zero rate).",
+    maxMessage: "CPM low must be $1,000 or less."
+  });
+  var cpmHigh = readNumber("cpmHigh", {
+    cap: "CPM high", max: MAX_CPM,
+    missing: "Enter a high CPM (enter 0 if you want a zero rate).",
+    maxMessage: "CPM high must be $1,000 or less."
+  });
+  var placements = readNumber("placements", {
+    cap: "Placements per issue", integer: true, min: 1, max: MAX_PLACEMENTS,
+    missing: "Enter placements per issue (at least 1).",
+    minMessage: "Placements per issue must be at least 1.",
+    maxMessage: "Placements per issue must be 20 or less."
+  });
+  var issuesPerMonth = readNumber("issuesPerMonth", {
+    cap: "Issues per month", integer: true, min: 1, max: MAX_ISSUES,
+    missing: "Enter issues per month (at least 1).",
+    minMessage: "Issues per month must be at least 1.",
+    maxMessage: "Issues per month must be 31 or less."
+  });
+  var sponsors = readNumber("sponsors", {
+    cap: "Sponsors booked per issue", integer: true, max: MAX_PLACEMENTS,
+    missing: "Enter sponsors booked per issue (enter 0 if none are booked yet).",
+    maxMessage: "Sponsors booked per issue must be 20 or less."
+  });
+  var currentPrimary = readNumber("currentPrimary", {
+    cap: "Current primary rate", max: MAX_RATE, optional: true,
+    maxMessage: "Current primary rate must be $1,000,000 or less."
+  });
+  var currentSecondary = readNumber("currentSecondary", {
+    cap: "Current secondary rate", max: MAX_RATE, optional: true,
+    maxMessage: "Current secondary rate must be $1,000,000 or less."
+  });
+
+  if (errors.length === 0) {
+    if (cpmLow > cpmHigh) {
+      errors.push("CPM low must be less than or equal to CPM high.");
+    }
+    if (sponsors > placements) {
+      errors.push("Sponsors booked per issue cannot be more than placements per issue.");
+    }
+  }
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      listSize: null,
+      openRate: null,
+      cpmLow: null,
+      cpmHigh: null,
+      placements: null,
+      issuesPerMonth: null,
+      sponsors: null,
+      currentPrimary: null,
+      currentSecondary: null,
+      effectiveOpens: null,
+      thousandOpens: null,
+      primaryRange: null,
+      secondaryRange: null,
+      suggestedPrimary: null,
+      suggestedSecondary: null,
+      perIssueAtN: null,
+      monthlyRevenueAtN: null,
+      annualRevenueAtN: null,
+      avgPerSponsorPerIssue: null,
+      perIssueFull: null,
+      monthlyFull: null,
+      annualFull: null,
+      rateCard: null
+    };
+  }
+
+  var effectiveOpens = listSize * openRate / 100;
+  var thousandOpens = effectiveOpens / 1000;
+  var primaryLow = thousandOpens * cpmLow;
+  var primaryHigh = thousandOpens * cpmHigh;
+  var suggestedPrimary = primaryHigh;
+  var suggestedSecondary = primaryLow;
+  var secondarySlots = placements - 1;
+  var perIssueAtN = sponsors >= 1 ? suggestedPrimary + (sponsors - 1) * suggestedSecondary : 0;
+  var monthlyRevenueAtN = perIssueAtN * issuesPerMonth;
+  var annualRevenueAtN = monthlyRevenueAtN * 12;
+  var avgPerSponsorPerIssue = sponsors >= 1 ? perIssueAtN / sponsors : 0;
+  var perIssueFull = suggestedPrimary + secondarySlots * suggestedSecondary;
+  var monthlyFull = perIssueFull * issuesPerMonth;
+  var annualFull = monthlyFull * 12;
+
+  var currentPerIssue = sponsors >= 1 ? currentPrimary + (sponsors - 1) * currentSecondary : 0;
+  var currentMonthly = currentPerIssue * issuesPerMonth;
+  var primaryDiff = suggestedPrimary - currentPrimary;
+  var secondaryDiff = suggestedSecondary - currentSecondary;
+  var monthlyDiff = monthlyRevenueAtN - currentMonthly;
+  var TOL = 0.01;
+
+  function statusFor(current, diff) {
+    if (current <= 0) return "Not set";
+    if (Math.abs(diff) < TOL) return "On target";
+    return diff > 0 ? "Below suggestion" : "Above suggestion";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    listSize: listSize,
+    openRate: openRate,
+    cpmLow: cpmLow,
+    cpmHigh: cpmHigh,
+    placements: placements,
+    issuesPerMonth: issuesPerMonth,
+    sponsors: sponsors,
+    currentPrimary: currentPrimary,
+    currentSecondary: currentSecondary,
+    effectiveOpens: effectiveOpens,
+    thousandOpens: thousandOpens,
+    primaryRange: { low: primaryLow, high: primaryHigh },
+    secondaryRange: { low: primaryLow, high: primaryHigh },
+    suggestedPrimary: suggestedPrimary,
+    suggestedSecondary: suggestedSecondary,
+    perIssueAtN: perIssueAtN,
+    monthlyRevenueAtN: monthlyRevenueAtN,
+    annualRevenueAtN: annualRevenueAtN,
+    avgPerSponsorPerIssue: avgPerSponsorPerIssue,
+    perIssueFull: perIssueFull,
+    monthlyFull: monthlyFull,
+    annualFull: annualFull,
+    rateCard: {
+      set: currentPrimary > 0 || currentSecondary > 0,
+      currentPrimary: currentPrimary,
+      currentSecondary: currentSecondary,
+      perIssueAtN: currentPerIssue,
+      monthlyRevenueAtN: currentMonthly,
+      annualRevenueAtN: currentMonthly * 12,
+      primaryDiff: primaryDiff,
+      primaryDiffPct: currentPrimary > 0 ? primaryDiff / currentPrimary : null,
+      secondaryDiff: secondaryDiff,
+      secondaryDiffPct: currentSecondary > 0 ? secondaryDiff / currentSecondary : null,
+      monthlyDiff: monthlyDiff,
+      monthlyDiffPct: currentMonthly > 0 ? monthlyDiff / currentMonthly : null,
+      primaryStatus: statusFor(currentPrimary, primaryDiff),
+      secondaryStatus: statusFor(currentSecondary, secondaryDiff)
+    }
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+</script>
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var int = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  var num2 = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  function fmtMoney(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtSignedMoney(x) {
+    if (Math.abs(x) < 0.005) return usd.format(0);
+    return (x > 0 ? "+" : "−") + usd.format(Math.abs(x));
+  }
+  function fmtSignedPct(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "n/a";
+    if (Math.abs(x) < 0.0005) return "0.0%";
+    return (x > 0 ? "+" : "−") + pct.format(Math.abs(x) * 100) + "%";
+  }
+  function fmtCount(x) { return int.format(Math.round(x)); }
+  function fmtOpens(x) { return num2.format(x); }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  var listEl = document.getElementById("list-size");
+  var openEl = document.getElementById("open-rate");
+  var cpmLowEl = document.getElementById("cpm-low");
+  var cpmHighEl = document.getElementById("cpm-high");
+  var placementsEl = document.getElementById("placements");
+  var issuesEl = document.getElementById("issues-per-month");
+  var sponsorsEl = document.getElementById("sponsors");
+  var curPrimaryEl = document.getElementById("current-primary");
+  var curSecondaryEl = document.getElementById("current-secondary");
+  var msgEl = document.getElementById("result-message");
+  var bodyEl = document.getElementById("result-body");
+  var copyStatusEl = document.getElementById("copy-status");
+  var lastResult = null;
+
+  var OUTPUT_IDS = ["out-primary", "out-primary-caption", "out-opens", "out-thousand-opens", "out-rate-range",
+    "out-primary-b", "out-secondary", "out-placements", "out-sponsors", "out-per-issue", "out-monthly", "out-annual",
+    "out-avg-sponsor", "out-full-issue", "out-full-monthly", "out-cur-primary", "out-cur-primary-diff",
+    "out-cur-secondary", "out-cur-secondary-diff", "out-cur-monthly", "out-monthly-diff", "out-assumptions"];
+
+  function setText(id, text) { document.getElementById(id).textContent = text; }
+
+  function clearOutputs() {
+    OUTPUT_IDS.forEach(function (id) { setText(id, "—"); });
+    setText("ratecard-summary", "");
+    setText("out-assumptions", "");
+    lastResult = null;
+  }
+
+  function rateStatusText(current, diff, diffPct) {
+    if (current <= 0) return "No current rate entered";
+    var status = Math.abs(diff) < 0.01 ? "On target" : (diff > 0 ? "Below suggestion" : "Above suggestion");
+    var pctText = diffPct === null ? "" : " (" + fmtSignedPct(diffPct) + ")";
+    return status + " — " + fmtSignedMoney(diff) + pctText;
+  }
+
+  function buildRateCardSummary(r) {
+    var rc = r.rateCard;
+    if (!rc.set) {
+      return "No current rate card entered. Add what you charge for the primary and secondary slots above to see whether your rates sit below, on or above the suggestion.";
+    }
+    var parts = [];
+    if (rc.currentPrimary > 0) {
+      parts.push("your current primary rate of " + fmtMoney(rc.currentPrimary) + " is " + (Math.abs(rc.primaryDiff) < 0.01 ? "on target with" : (rc.primaryDiff > 0 ? fmtMoney(rc.primaryDiff) + " (" + fmtSignedPct(rc.primaryDiffPct) + ") below" : fmtMoney(Math.abs(rc.primaryDiff)) + " (" + fmtSignedPct(rc.primaryDiffPct) + ") above")) + " the " + fmtMoney(r.suggestedPrimary) + " suggestion");
+    } else {
+      parts.push("no current primary rate is set (the suggestion is " + fmtMoney(r.suggestedPrimary) + ")");
+    }
+    if (rc.currentSecondary > 0) {
+      parts.push("your current secondary rate of " + fmtMoney(rc.currentSecondary) + " is " + (Math.abs(rc.secondaryDiff) < 0.01 ? "on target with" : (rc.secondaryDiff > 0 ? fmtMoney(rc.secondaryDiff) + " (" + fmtSignedPct(rc.secondaryDiffPct) + ") below" : fmtMoney(Math.abs(rc.secondaryDiff)) + " (" + fmtSignedPct(rc.secondaryDiffPct) + ") above")) + " the " + fmtMoney(r.suggestedSecondary) + " suggestion");
+    } else {
+      parts.push("no current secondary rate is set (the suggestion is " + fmtMoney(r.suggestedSecondary) + ")");
+    }
+    var sentence = parts.join(", and ") + ".";
+    sentence = sentence.charAt(0).toUpperCase() + sentence.slice(1);
+    if (r.sponsors === 0) {
+      return sentence + " With 0 sponsors booked per issue, both the current card and the suggestion earn $0 a month — raise N to see the revenue difference.";
+    }
+    if (rc.monthlyRevenueAtN > 0) {
+      sentence += " At " + r.sponsors + " sponsor" + (r.sponsors === 1 ? "" : "s") + " per issue and " + r.issuesPerMonth + " issue" + (r.issuesPerMonth === 1 ? "" : "s") + " a month, the suggestion earns " + fmtMoney(r.monthlyRevenueAtN) + " a month versus " + fmtMoney(rc.monthlyRevenueAtN) + " on your current card — " + fmtSignedMoney(rc.monthlyDiff) + " a month (" + fmtSignedPct(rc.monthlyDiffPct) + ").";
+    } else {
+      sentence += " At " + r.sponsors + " sponsor" + (r.sponsors === 1 ? "" : "s") + " per issue, your current card earns $0 a month versus " + fmtMoney(r.monthlyRevenueAtN) + " on the suggestion — " + fmtSignedMoney(rc.monthlyDiff) + " a month.";
+    }
+    return sentence;
+  }
+
+  function buildAssumptions(r) {
+    var slots = r.placements === 1
+      ? "1 sponsor slot per issue (primary only)"
+      : r.placements + " sponsor slots per issue (1 primary at CPM high + " + (r.placements - 1) + " secondary at CPM low)";
+    return "Assumptions: " + fmtCount(r.listSize) + " subscribers × " + r.openRate + "% open rate = " + fmtOpens(r.effectiveOpens) + " effective opens per issue; CPM range " + fmtMoney(r.cpmLow) + "–" + fmtMoney(r.cpmHigh) + " per 1,000 opens; " + slots + "; " + r.issuesPerMonth + " issue" + (r.issuesPerMonth === 1 ? "" : "s") + " per month; " + r.sponsors + " sponsor" + (r.sponsors === 1 ? "" : "s") + " booked per issue. Revenue ignores unsold slots, agency commission, discounts, refunds and taxes. Estimate only — not financial advice.";
+  }
+
+  function calculate() {
+    var result = window.calcTool({
+      listSize: listEl.value,
+      openRate: openEl.value,
+      cpmLow: cpmLowEl.value,
+      cpmHigh: cpmHighEl.value,
+      placements: placementsEl.value,
+      issuesPerMonth: issuesEl.value,
+      sponsors: sponsorsEl.value,
+      currentPrimary: curPrimaryEl.value,
+      currentSecondary: curSecondaryEl.value
+    });
+    msgEl.hidden = true;
+    msgEl.textContent = "";
+    bodyEl.hidden = false;
+
+    if (!result.ok) {
+      clearOutputs();
+      msgEl.innerHTML = "<p><strong>Check your inputs:</strong></p><p>" + result.errors.map(esc).join("</p><p>") + "</p>";
+      msgEl.hidden = false;
+      document.getElementById("results-sub").textContent = "Fix the inputs above to see your suggested rates.";
+      return;
+    }
+
+    lastResult = result;
+    var rc = result.rateCard;
+    setText("out-primary", fmtMoney(result.suggestedPrimary));
+    setText("out-primary-caption", "Per issue at your " + fmtMoney(result.cpmHigh) + " CPM high — " + fmtOpens(result.effectiveOpens) + " effective opens from " + fmtCount(result.listSize) + " subscribers at " + result.openRate + "% open rate. Suggested secondary placement rate: " + fmtMoney(result.suggestedSecondary) + ".");
+    setText("out-opens", fmtOpens(result.effectiveOpens) + " opens");
+    setText("out-thousand-opens", num2.format(result.thousandOpens) + " thousand");
+    setText("out-rate-range", fmtMoney(result.primaryRange.low) + " – " + fmtMoney(result.primaryRange.high));
+    setText("out-primary-b", fmtMoney(result.suggestedPrimary) + " per issue");
+    setText("out-secondary", fmtMoney(result.suggestedSecondary) + " per issue");
+    setText("out-placements", result.placements + " (" + (result.placements === 1 ? "primary only" : "1 primary + " + (result.placements - 1) + " secondary") + ")");
+    setText("out-sponsors", result.sponsors + " per issue");
+    setText("out-per-issue", fmtMoney(result.perIssueAtN));
+    setText("out-monthly", fmtMoney(result.monthlyRevenueAtN) + " / month");
+    setText("out-annual", fmtMoney(result.annualRevenueAtN) + " / year");
+    setText("out-avg-sponsor", result.sponsors >= 1 ? fmtMoney(result.avgPerSponsorPerIssue) + " per sponsor" : "No sponsors booked");
+    setText("out-full-issue", fmtMoney(result.perIssueFull));
+    setText("out-full-monthly", fmtMoney(result.monthlyFull) + " / month");
+    setText("out-cur-primary", rc.currentPrimary > 0 ? fmtMoney(rc.currentPrimary) + " per issue" : "Not set");
+    setText("out-cur-primary-diff", rateStatusText(rc.currentPrimary, rc.primaryDiff, rc.primaryDiffPct));
+    setText("out-cur-secondary", rc.currentSecondary > 0 ? fmtMoney(rc.currentSecondary) + " per issue" : "Not set");
+    setText("out-cur-secondary-diff", rateStatusText(rc.currentSecondary, rc.secondaryDiff, rc.secondaryDiffPct));
+    setText("out-cur-monthly", rc.set ? fmtMoney(rc.monthlyRevenueAtN) + " / month" : "Enter your current rates");
+    if (!rc.set) {
+      setText("out-monthly-diff", "Enter your current rates to compare");
+    } else if (rc.monthlyRevenueAtN > 0) {
+      setText("out-monthly-diff", fmtSignedMoney(rc.monthlyDiff) + " / month (" + fmtSignedPct(rc.monthlyDiffPct) + ")");
+    } else {
+      setText("out-monthly-diff", fmtSignedMoney(rc.monthlyDiff) + " / month");
+    }
+    setText("ratecard-summary", buildRateCardSummary(result));
+    setText("out-assumptions", buildAssumptions(result));
+    document.getElementById("results-sub").textContent = "List " + fmtCount(result.listSize) + " · open " + result.openRate + "% · CPM " + fmtMoney(result.cpmLow) + "–" + fmtMoney(result.cpmHigh) + " · " + result.placements + " placement" + (result.placements === 1 ? "" : "s") + " · " + result.issuesPerMonth + " issue" + (result.issuesPerMonth === 1 ? "" : "s") + "/month · " + result.sponsors + " sponsor" + (result.sponsors === 1 ? "" : "s") + "/issue.";
+  }
+
+  function resultText() {
+    if (!lastResult) return "";
+    var r = lastResult;
+    var rc = r.rateCard;
+    var lines = [
+      "Fieldnote — Newsletter Sponsorship Rate Calculator",
+      "List size: " + fmtCount(r.listSize) + " subscribers",
+      "Open rate: " + r.openRate + "% (" + fmtOpens(r.effectiveOpens) + " effective opens, " + num2.format(r.thousandOpens) + " thousand opens per issue)",
+      "CPM range: " + fmtMoney(r.cpmLow) + " – " + fmtMoney(r.cpmHigh) + " per 1,000 opens",
+      "Placements per issue: " + r.placements + " · Issues per month: " + r.issuesPerMonth + " · Sponsors booked per issue: " + r.sponsors,
+      "Suggested primary placement rate: " + fmtMoney(r.suggestedPrimary) + " per issue",
+      "Suggested secondary placement rate: " + fmtMoney(r.suggestedSecondary) + " per issue",
+      "Revenue per issue at " + r.sponsors + " sponsors: " + fmtMoney(r.perIssueAtN),
+      "Monthly revenue at " + r.sponsors + " sponsors: " + fmtMoney(r.monthlyRevenueAtN),
+      "Annualised revenue at " + r.sponsors + " sponsors: " + fmtMoney(r.annualRevenueAtN),
+      "Average per sponsor per issue: " + (r.sponsors >= 1 ? fmtMoney(r.avgPerSponsorPerIssue) : "n/a"),
+      "Full inventory per issue: " + fmtMoney(r.perIssueFull) + " · Full inventory monthly: " + fmtMoney(r.monthlyFull),
+      "Current primary rate: " + (rc.currentPrimary > 0 ? fmtMoney(rc.currentPrimary) : "not set") + " (" + rc.primaryStatus + ")",
+      "Current secondary rate: " + (rc.currentSecondary > 0 ? fmtMoney(rc.currentSecondary) : "not set") + " (" + rc.secondaryStatus + ")",
+      "Current monthly revenue at " + r.sponsors + " sponsors: " + (rc.set ? fmtMoney(rc.monthlyRevenueAtN) : "n/a"),
+      "Monthly difference vs suggestion: " + (rc.set ? fmtSignedMoney(rc.monthlyDiff) + (rc.monthlyDiffPct !== null ? " (" + fmtSignedPct(rc.monthlyDiffPct) + ")" : "") : "n/a"),
+      "",
+      "Estimate only — not financial advice."
+    ];
+    return lines.join("\n");
+  }
+
+  function copyResult() {
+    var text = resultText();
+    if (!text) {
+      copyStatusEl.textContent = "Nothing to copy yet — fix the inputs first.";
+      return;
+    }
+    function done(ok) {
+      copyStatusEl.textContent = ok ? "Result copied to the clipboard." : "Copy failed — select the result text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+
+  function fallbackCopy(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function resetExample() {
+    listEl.value = "10000";
+    openEl.value = "40";
+    cpmLowEl.value = "20";
+    cpmHighEl.value = "30";
+    placementsEl.value = "3";
+    issuesEl.value = "4";
+    sponsorsEl.value = "2";
+    curPrimaryEl.value = "0";
+    curSecondaryEl.value = "0";
+    copyStatusEl.textContent = "";
+    calculate();
+  }
+
+  [listEl, openEl, cpmLowEl, cpmHighEl, placementsEl, issuesEl, sponsorsEl, curPrimaryEl, curSecondaryEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  document.getElementById("calc-btn").addEventListener("click", calculate);
+  document.getElementById("reset-btn").addEventListener("click", resetExample);
+  document.getElementById("copy-btn").addEventListener("click", copyResult);
+  document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

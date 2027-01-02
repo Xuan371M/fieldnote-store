@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music Tour Budget &amp; Settlement Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Track a music tour from first show to final settlement: tour dates, show guarantees, tour expenses, merch splits and per-show settlements with real tour profit in one live workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/music-tour-budget-settlement-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Music Tour Budget &amp; Settlement Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Track a music tour from first show to final settlement: tour dates, show guarantees, tour expenses, merch splits and per-show settlements with real tour profit in one live workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/music-tour-budget-settlement-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/music-tour-budget-settlement-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Music Tour Budget &amp; Settlement Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Track a music tour from first show to final settlement: tour dates, show guarantees, tour expenses, merch splits and per-show settlements with real tour profit in one live workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Music Tour Budget & Settlement Tracker","description":"Track a music tour from first show to final settlement: tour dates, show guarantees, tour expenses, merch splits and per-show settlements with real tour profit in one live workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/music-tour-budget-settlement-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/music-tour-budget-settlement-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/music-tour-budget-settlement-tracker.html","price":"15.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What files do I get?","acceptedAnswer":{"@type":"Answer","text":"One Excel workbook (`Music-Tour-Budget-Settlement-Tracker.xlsx`) with seven sheets: Read me, Tour dates, Guarantees, Expenses, Merch splits, Settlement summary and Lists. No macros, no add-ins and no external links."}},{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook uses standard functions (IF, IFERROR, INDEX/MATCH, SUM, SUMIF, SUMIFS, COUNTIF, COUNTA, MAX) and opens in Excel, Apple Numbers and LibreOffice; it also imports into Google Sheets. Dropdowns and formatting display best in Excel and LibreOffice."}},{"@type":"Question","name":"How does the Guarantee vs % deal work?","acceptedAnswer":{"@type":"Answer","text":"The artist receives the higher of the guaranteed fee or door gross × artist % of door. The workbook calculates both, takes the maximum as the base settlement, subtracts the promoter recoup, and labels the result \"Door % beats guarantee\" or \"Guarantee holds\" so you can see which side won at a glance."}},{"@type":"Question","name":"What is promoter recoup and how is it applied?","acceptedAnswer":{"@type":"Answer","text":"Promoter recoup is the amount the contract lets the promoter recover from the artist's share, for example agreed marketing, production or backline costs. The workbook subtracts it from the base settlement and floors the result at zero. If nothing is recoupable, enter 0."}},{"@type":"Question","name":"How is the artist merch share calculated?","acceptedAnswer":{"@type":"Answer","text":"Merch gross minus cost of goods (COGS % × merch gross) minus the venue cut (venue merch cut % × merch gross), floored at zero. Both COGS and the venue cut are charged on gross merch sales, which is how most venue merch deals are written. Change the COGS % or the venue cut % and the share recalculates."}},{"@type":"Question","name":"How are tour expenses allocated to shows?","acceptedAnswer":{"@type":"Answer","text":"Only expenses marked Paid by Band reduce tour profit. A line tagged with a Show ID is charged to that show; a line tagged TOUR is pooled and split evenly across all shows marked Played on Tour dates. Promoter- and venue-paid lines are tracked for reference but excluded from profit."}},{"@type":"Question","name":"What happens to booked and cancelled shows?","acceptedAnswer":{"@type":"Answer","text":"Booked and cancelled shows appear on Tour dates and keep their contract details on Guarantees, but they are excluded from settlements, merch splits and tour profit until their status is changed to Played. The totals row and KPIs only count Played shows."}},{"@type":"Question","name":"Can I track more than 40 shows or 60 expense lines?","acceptedAnswer":{"@type":"Answer","text":"The workbook has formulas in place for 40 shows (rows 7–46) and 60 expense lines (rows 7–66). To add more, insert rows above the last data row on each sheet so ranges expand, or copy the last formula row down and extend the lookup ranges. The same applies to adding more dropdown options on Lists."}},{"@type":"Question","name":"Is this accounting or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning and record-keeping template for touring artists and their teams. Deal structures, recoup, expense allocation and margin are simplified models; confirm contracts, withholding, sales tax and settlement statements with your booking agency, accountant or lawyer."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Music Tour Budget &amp; Settlement Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Music Tour Budget &amp; Settlement Tracker</h1>
+        <p class="lede">Track a music tour from first show to final settlement: tour dates, show guarantees, tour expenses, merch splits and per-show settlements with real tour profit in one live workbook.</p>
+        <ul class="checks">
+          <li>7-sheet Excel workbook with live formulas and no macros: Read me, Tour dates, Guarantees, Expenses, Merch splits, Settlement summary and Lists</li>
+          <li>Tour dates for 40 shows with automatic door gross, sell-through % and a 5-card KPI strip for shows, tickets, door gross and played-show sell-through</li>
+          <li>Guarantees for 40 shows supporting Flat guarantee, Guarantee vs % and Door split deals, with base settlement, settlement after recoup and a plain-language deal outcome</li>
+          <li>Expenses for 60 lines with Show ID or TOUR allocation, category, paid-by and receipt dropdowns, a &quot;Counts in tour profit?&quot; formula and a KPI strip for band-paid, tour-wide pool and missing receipts</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$15<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="music-tour-budget-settlement-tracker" disabled data-checkout-url="https://buy.stripe.com/dRmbJ2gDTdnDh00cwg3ZL0H">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/music-tour-budget-settlement-tracker.png" alt="Music Tour Budget &amp; Settlement Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Independent bands and solo artists on club and theater tours, tour managers and business managers, small booking agencies, and anyone who needs show-by-show settlements and a real tour profit figure without buying tour accounting software.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>7 sheets · live formulas, dropdowns, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Read me</h3>
+          <p>what the workbook does, a six-step quick start, sheet guide, colour legend, worked sample numbers, assumptions and limits, and a not-professional-advice note</p>
+        </div>
+        <div class="card">
+          <h3>Tour dates</h3>
+          <p>11 columns for 40 shows: Show ID, date, city, venue, capacity, ticket price, tickets sold, door gross (formula), sell-through % (formula), status and notes, plus a 5-card KPI strip</p>
+        </div>
+        <div class="card">
+          <h3>Guarantees</h3>
+          <p>11 columns for 40 shows: deal type, guarantee, artist % of door, promoter recoup, venue merch cut %, settlement status, base settlement (formula), settlement after recoup (formula), deal outcome (formula), contract notes, plus a 5-card KPI strip</p>
+        </div>
+        <div class="card">
+          <h3>Expenses</h3>
+          <p>11 columns for 60 lines: expense ID, date, Show ID or TOUR, category, vendor, description, amount, paid by, receipt, notes and a &quot;Counts in tour profit?&quot; formula, plus a 5-card KPI strip</p>
+        </div>
+        <div class="card">
+          <h3>Merch splits</h3>
+          <p>12 columns for 40 shows: show lookups, merch gross, COGS %, COGS $, net after COGS, venue cut % (lookup), venue cut $, artist merch share, artist share of gross and notes, plus a 5-card KPI strip</p>
+        </div>
+        <div class="card">
+          <h3>Settlement summary</h3>
+          <p>21 columns for 40 shows: lookups from the other sheets, artist payout, allocated expenses, net show profit, margin %, settlement status and notes, plus a totals row and 6 KPI cards</p>
+        </div>
+        <div class="card">
+          <h3>Lists</h3>
+          <p>editable dropdown options for show status, deal type, expense category, paid by, receipt and settlement status</p>
+        </div>
+        <div class="card">
+          <h3>12 fictional shows</h3>
+          <p>(10 played, 1 booked, 1 cancelled), **31 expense lines** and **10 merch rows** labelled as sample data so you can check every formula before clearing them</p>
+        </div>
+        <div class="card">
+          <h3>Dropdowns and numeric checks</h3>
+          <p>across the input ranges: statuses, deal types, categories, paid-by, receipts, non-negative amounts and percentages between 0% and 100%</p>
+        </div>
+        <div class="card">
+          <h3>No macros, no add-ins, no external links</h3>
+          <p>standard functions (IF, IFERROR, INDEX/MATCH, SUM, SUMIF, SUMIFS, COUNTIF, COUNTA, MAX, OR) that work in Excel, Apple Numbers and LibreOffice</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A tour can sell well and still feel like a mystery on paper. Which shows actually beat their guarantee? How much of the merch table came home after the venue&#39;s cut and the cost of blanks? Where did the tour-wide expenses go, and what did each show really contribute after its share of them? By the time the last settlement email arrives, the numbers are scattered across venue invoices, merch counts, fuel receipts and a notes app.</p>
+<p>This workbook keeps the whole tour in one Excel file with live formulas that talk to each other by Show ID. Start on <strong>Tour dates</strong> — up to 40 shows with date, city, venue, capacity, ticket price, tickets sold, status and notes. Door gross and sell-through % calculate automatically, and a KPI strip totals shows, tickets and door gross.</p>
+<p>On <strong>Guarantees</strong>, pick the deal type for each show and enter the terms. The workbook supports three common deal structures: <strong>Flat guarantee</strong> (the artist gets the guarantee regardless of door), <strong>Guarantee vs %</strong> (the higher of the guarantee or door gross × artist %) and <strong>Door split</strong> (door gross × artist %). Enter the guarantee, artist % of door, promoter recoup and venue merch cut %. Base settlement, settlement after recoup and a plain-language deal outcome (&quot;Door % beats guarantee&quot;, &quot;Guarantee holds&quot;, &quot;Flat guarantee&quot;, &quot;Door split&quot;) calculate for every Played show.</p>
+<p><strong>Expenses</strong> holds every cost line — up to 60 — with date, Show ID or TOUR, category, vendor, description, amount, who paid, receipt status and notes. Only lines marked Paid by Band count toward tour profit; promoter- and venue-paid lines stay visible but excluded. A KPI strip totals recorded expenses, band-paid, the tour-wide pool, show-specific band expenses and missing receipts.</p>
+<p><strong>Merch splits</strong> tracks merch by show: enter merch gross and cost of goods %, and the workbook calculates COGS $, net after COGS, the venue cut (pulled from the venue merch cut % on Guarantees), the artist merch share and the artist share of gross. The venue cut and COGS are both charged on merch gross, so the artist share is what actually comes home from the table.</p>
+<p><strong>Settlement summary</strong> brings it together for every show. Date, city, venue and status look up from Tour dates; deal type, guarantee, artist %, base settlement, recoup and settlement after recoup look up from Guarantees; artist merch share looks up from Merch splits. For Played shows it then calculates total artist payout, show-specific band expenses, an even share of the tour-wide band expense pool, total allocated expenses, net show profit and margin %. A totals row and six KPI cards show total door gross, total artist payout, total band expenses, net tour profit, tour margin and the best show by net profit.</p>
+<h3>How it works</h3>
+<ol><li>Open the workbook in Excel, Apple Numbers or LibreOffice (or import it into Google Sheets). No macros, add-ins or accounts are needed.</li><li>On <strong>Tour dates</strong>, enter each show and its capacity, ticket price and tickets sold. Set the status to Played once the show happens; door gross and sell-through calculate automatically.</li><li>On <strong>Guarantees</strong>, choose the deal type and enter the guarantee, artist % of door, promoter recoup, venue merch cut % and settlement status. The base settlement, settlement after recoup and deal outcome calculate for Played shows.</li><li>On <strong>Expenses</strong>, record every cost line. Use a Show ID for show-specific costs or TOUR for tour-wide costs, and pick the category, who paid and receipt status from the dropdowns.</li><li>On <strong>Merch splits</strong>, enter merch gross and cost of goods % for each show. COGS, the venue cut and the artist merch share calculate automatically.</li><li>Read <strong>Settlement summary</strong> for each show&#39;s payout, allocated expenses, net profit and margin, plus tour totals. Clear the fictional sample rows (yellow input cells) and enter your own — formulas are pre-filled for 40 shows and 60 expense lines.</li></ol>
+<h3>Worked sample data (fictional)</h3>
+<p>The workbook ships with a fictional 12-show fall tour for the band Northbound Static — 10 played, 1 booked and 1 cancelled — plus 31 expense lines and 10 merch rows, all labelled as sample data. If the formulas are intact you should see: 3,770 tickets sold across the 10 played shows, $106,517.00 door gross and 75.9% sell-through on played shows (3,770 of 4,970 seats). Guarantees produce $82,033.60 in base settlements, less $3,150.00 promoter recoup, for $78,883.60 after recoup; $10,662.50 is still pending (SH-06 and SH-09). Merch gross is $30,850.00, with $11,235.50 COGS, $6,645.00 venue cuts and $12,969.50 artist merch share (42.0% of gross). Expenses total $23,604.30 recorded, of which $23,264.30 is band-paid ($16,500.60 tour-wide pool + $6,763.70 show-specific) and $340.00 is promoter- or venue-paid; two receipts are missing ($485.00). The tour-wide pool is split evenly across the 10 played shows at $1,650.06 per show. Total artist payout is $91,853.10, allocated band expenses are $23,264.30, net tour profit is $68,588.80 and tour margin is 74.7%, with SH-07 the best show at $13,855.34 net profit. Deal checks: SH-01 door $9,968.00 × 80% = $7,974.40 beats the $6,500 guarantee → $7,524.40 after the $450 recoup; SH-02 flat $3,800 → $3,650 after the $150 recoup; SH-04 door split $8,235.00 × 70% = $5,764.50 → $5,564.50 after the $200 recoup. Replace the sample rows with your own data.</p>
+<h3>Good for</h3>
+<p>Independent bands and solo artists on club and theater tours, tour managers and business managers, small booking agencies, and anyone who needs show-by-show settlements and a real tour profit figure without buying tour accounting software.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping template and general information, not accounting, tax, legal or financial advice. Deal formulas (flat guarantee, guarantee vs %, door split) and the recoup, merch-cut and expense-allocation rules are simplified planning models — confirm contract terms, commissions, withholding, sales tax and settlement statements with your booking agency, accountant or lawyer. All venues, deals, prices, expenses and figures are fictional illustrations — replace them with your own.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>What files do I get?</h3>
+          <p>One Excel workbook (`Music-Tour-Budget-Settlement-Tracker.xlsx`) with seven sheets: Read me, Tour dates, Guarantees, Expenses, Merch splits, Settlement summary and Lists. No macros, no add-ins and no external links.</p>
+        </div>
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook uses standard functions (IF, IFERROR, INDEX/MATCH, SUM, SUMIF, SUMIFS, COUNTIF, COUNTA, MAX) and opens in Excel, Apple Numbers and LibreOffice; it also imports into Google Sheets. Dropdowns and formatting display best in Excel and LibreOffice.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the Guarantee vs % deal work?</h3>
+          <p>The artist receives the higher of the guaranteed fee or door gross × artist % of door. The workbook calculates both, takes the maximum as the base settlement, subtracts the promoter recoup, and labels the result &quot;Door % beats guarantee&quot; or &quot;Guarantee holds&quot; so you can see which side won at a glance.</p>
+        </div>
+        <div class="qa">
+          <h3>What is promoter recoup and how is it applied?</h3>
+          <p>Promoter recoup is the amount the contract lets the promoter recover from the artist&#39;s share, for example agreed marketing, production or backline costs. The workbook subtracts it from the base settlement and floors the result at zero. If nothing is recoupable, enter 0.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the artist merch share calculated?</h3>
+          <p>Merch gross minus cost of goods (COGS % × merch gross) minus the venue cut (venue merch cut % × merch gross), floored at zero. Both COGS and the venue cut are charged on gross merch sales, which is how most venue merch deals are written. Change the COGS % or the venue cut % and the share recalculates.</p>
+        </div>
+        <div class="qa">
+          <h3>How are tour expenses allocated to shows?</h3>
+          <p>Only expenses marked Paid by Band reduce tour profit. A line tagged with a Show ID is charged to that show; a line tagged TOUR is pooled and split evenly across all shows marked Played on Tour dates. Promoter- and venue-paid lines are tracked for reference but excluded from profit.</p>
+        </div>
+        <div class="qa">
+          <h3>What happens to booked and cancelled shows?</h3>
+          <p>Booked and cancelled shows appear on Tour dates and keep their contract details on Guarantees, but they are excluded from settlements, merch splits and tour profit until their status is changed to Played. The totals row and KPIs only count Played shows.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I track more than 40 shows or 60 expense lines?</h3>
+          <p>The workbook has formulas in place for 40 shows (rows 7–46) and 60 expense lines (rows 7–66). To add more, insert rows above the last data row on each sheet so ranges expand, or copy the last formula row down and extend the lookup ranges. The same applies to adding more dropdown options on Lists.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or tax advice?</h3>
+          <p>No. It is a planning and record-keeping template for touring artists and their teams. Deal structures, recoup, expense allocation and margin are simplified models; confirm contracts, withholding, sales tax and settlement statements with your booking agency, accountant or lawyer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

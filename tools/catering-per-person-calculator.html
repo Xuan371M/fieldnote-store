@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Catering Per Person Calculator — Food Cost, Labor, Rentals &amp; Margin Quote | Fieldnote</title>
+<meta name="description" content="Free catering per person calculator: enter guest count, menu style, food cost per person, prep and service labor, rentals and delivery to see a recommended price per person, total quote, profit and actual margin. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/catering-per-person-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Catering Per Person Calculator — Food Cost, Labor, Rentals &amp; Margin Quote | Fieldnote">
+<meta property="og:description" content="Free catering per person calculator: enter guest count, menu style, food cost per person, prep and service labor, rentals and delivery to see a recommended price per person, total quote, profit and actual margin. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/catering-per-person-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Catering Per Person Calculator — Food Cost, Labor, Rentals &amp; Margin Quote | Fieldnote">
+<meta name="twitter:description" content="Free catering per person calculator: enter guest count, menu style, food cost per person, prep and service labor, rentals and delivery to see a recommended price per person, total quote, profit and actual margin. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+.field-error{font-size:12.5px;color:var(--err);font-weight:600;min-height:0}
+.field-error[hidden]{display:none}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:13.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 13px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+
+select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+select[aria-invalid="true"]{border-color:var(--err);background:#FFF8F8}
+.complexity-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.complexity-btn{font:inherit;font-size:13px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:7px 12px;cursor:pointer;line-height:1.3}
+.complexity-btn:hover{border-color:var(--teal)}
+.complexity-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Catering Per Person Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Catering per person calculator · No sign-up</div>
+      <h1>Catering Per Person Calculator</h1>
+      <p class="lede">Work out what to charge per guest for a catering job from food cost, service labor, rentals and your target margin. Pick the guest count and menu style, enter food cost per person and your labor and rental costs, and see a recommended price per person, total quote, profit and actual margin.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are pricing estimates based on the numbers you type — sales tax, card fees, spoilage beyond the entered food cost, insurance, overhead and deposits are not included.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your catering job</h2>
+          <p class="panel-sub">Fill in the guest count, menu style and costs. The quote updates as you type.</p>
+
+          <h3 class="sub-head">Guest count and menu</h3>
+          <div class="input-row">
+            <div class="field" id="field-guests">
+              <label for="guests">Guests</label>
+              <input id="guests" type="number" inputmode="numeric" step="1" min="1" max="100000" value="60" placeholder="60" aria-describedby="guests-error">
+              <span class="hint">Total number of people eating, including children if they get a plate.</span>
+              <p class="field-error" id="guests-error" hidden></p>
+            </div>
+            <div class="field" id="field-service">
+              <label for="service">Menu and service style</label>
+              <select id="service" aria-describedby="service-error">
+                <option value="dropoff">Drop-off / delivery menu — 0.05 labor hours per guest</option>
+                <option value="cocktail">Cocktail &amp; passed appetizers — 0.14 labor hours per guest</option>
+                <option value="buffet" selected>Buffet menu — 0.10 labor hours per guest</option>
+                <option value="plated">Plated three-course menu — 0.18 labor hours per guest</option>
+              </select>
+              <span class="hint">The menu style sets the on-site service labor hours per guest. Prep, cooking and cleanup go in the prep hours field.</span>
+              <p class="field-error" id="service-error" hidden></p>
+            </div>
+          </div>
+
+          <h3 class="sub-head">Food cost per person</h3>
+          <div class="field" id="field-food-cost-per-person">
+            <label for="food-cost-per-person">Food cost per person ($)</label>
+            <input id="food-cost-per-person" type="number" inputmode="decimal" step="0.01" min="0" max="10000" value="15.50" placeholder="15.50" aria-describedby="food-cost-per-person-error">
+            <span class="hint">Ingredient cost for one guest's full menu, including waste and tasting allowance. Example: $15.50 per person for a buffet.</span>
+            <p class="field-error" id="food-cost-per-person-error" hidden></p>
+          </div>
+
+          <h3 class="sub-head">Labor and rentals</h3>
+          <div class="input-row">
+            <div class="field" id="field-prep-hours">
+              <label for="prep-hours">Prep and setup hours</label>
+              <input id="prep-hours" type="number" inputmode="decimal" step="0.25" min="0" max="1000" value="4" placeholder="4" aria-describedby="prep-hours-error">
+              <span class="hint">Total person-hours for shopping, cooking, packing, setup and cleanup before and after service.</span>
+              <p class="field-error" id="prep-hours-error" hidden></p>
+            </div>
+            <div class="field" id="field-labor-rate">
+              <label for="labor-rate">Labor rate ($ per hour)</label>
+              <input id="labor-rate" type="number" inputmode="decimal" step="0.01" min="0" max="1000" value="22" placeholder="22.00" aria-describedby="labor-rate-error">
+              <span class="hint">What one staff hour costs you, including wages and payroll overhead. Use your blended rate.</span>
+              <p class="field-error" id="labor-rate-error" hidden></p>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field" id="field-rental-cost">
+              <label for="rental-cost">Rental cost ($)</label>
+              <input id="rental-cost" type="number" inputmode="decimal" step="0.01" min="0" value="280" placeholder="280.00" aria-describedby="rental-cost-error">
+              <span class="hint">Tables, linens, chafing dishes, tableware, tents or equipment you rent or amortise for this job.</span>
+              <p class="field-error" id="rental-cost-error" hidden></p>
+            </div>
+            <div class="field" id="field-delivery-fee">
+              <label for="delivery-fee">Delivery and travel ($)</label>
+              <input id="delivery-fee" type="number" inputmode="decimal" step="0.01" min="0" value="60" placeholder="60.00" aria-describedby="delivery-fee-error">
+              <span class="hint">Fuel, vehicle time, tolls, parking and mileage to get the food to the venue and back.</span>
+              <p class="field-error" id="delivery-fee-error" hidden></p>
+            </div>
+          </div>
+
+          <h3 class="sub-head">Margin</h3>
+          <div class="field" id="field-margin">
+            <label for="margin">Target profit margin (%)</label>
+            <input id="margin" type="number" inputmode="decimal" step="0.5" min="0" max="95" value="35" placeholder="35" aria-describedby="margin-error">
+            <span class="hint">Share of the final price that should remain after food, labor, rentals and delivery. 35% is a common starting point for caterers; 0–95% accepted.</span>
+            <p class="field-error" id="margin-error" hidden></p>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="buffet">Buffet party: 60 guests, $15.50 food, 4 prep hours, $280 rentals, 35% margin</button>
+              <button type="button" class="preset-btn" data-preset="plated">Plated dinner: 120 guests, $32 food, 8 prep hours, $850 rentals, 40% margin</button>
+              <button type="button" class="preset-btn" data-preset="dropoff">Drop-off lunch: 25 guests, $11.25 food, 2 prep hours, $40 rentals, 30% margin</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate price</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The catering price breakdown</h2>
+          <p class="panel-sub" id="results-sub">60 guests · buffet menu · $15.50 food per person · 10.0 labor hours · $340.00 rentals and delivery · 35% target margin.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Price per person</div>
+              <div class="v" id="out-per-person">—</div>
+              <div class="s" id="out-per-person-sub">Cost per person ÷ (1 − target margin), rounded up to the cent</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total client price</div>
+              <div class="v" id="out-total-price">—</div>
+              <div class="s" id="out-total-price-sub">Price per person × guests</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total cost</div>
+              <div class="v" id="out-total-cost">—</div>
+              <div class="s" id="out-total-cost-sub">Food + labor + rentals and delivery</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost per person</div>
+              <div class="v" id="out-cost-per-person">—</div>
+              <div class="s" id="out-cost-per-person-sub">Total cost ÷ guests</div>
+            </div>
+            <div class="stat">
+              <div class="k">Estimated profit</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">Total client price − total cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Actual margin</div>
+              <div class="v" id="out-actual-margin">—</div>
+              <div class="s" id="out-actual-margin-sub">Profit ÷ total client price</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Catering per person price calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Guests</td><td class="num" id="bd-guests">—</td></tr>
+                <tr><td>Menu and service style</td><td class="num" id="bd-service">—</td></tr>
+                <tr><td>Service labor hours (guests × hours per guest)</td><td class="num" id="bd-service-hours">—</td></tr>
+                <tr><td>Prep and setup hours</td><td class="num" id="bd-prep-hours">—</td></tr>
+                <tr class="sub"><td>Total labor hours</td><td class="num" id="bd-total-hours">—</td></tr>
+                <tr><td>Labor rate</td><td class="num" id="bd-labor-rate">—</td></tr>
+                <tr><td>Labor cost (total hours × rate)</td><td class="num" id="bd-labor-cost">—</td></tr>
+                <tr><td>Food cost per person</td><td class="num" id="bd-food-per-person">—</td></tr>
+                <tr><td>Food cost total (guests × food per person)</td><td class="num" id="bd-food-total">—</td></tr>
+                <tr><td>Rental cost</td><td class="num" id="bd-rental">—</td></tr>
+                <tr><td>Delivery and travel</td><td class="num" id="bd-delivery">—</td></tr>
+                <tr class="total"><td>Rentals and delivery total</td><td class="num" id="bd-rentals-total">—</td></tr>
+                <tr class="sub"><td>Total cost (food + labor + rentals and delivery)</td><td class="num" id="bd-total-cost">—</td></tr>
+                <tr><td>Cost per person (total cost ÷ guests)</td><td class="num" id="bd-cost-per-person">—</td></tr>
+                <tr><td>Target profit margin</td><td class="num" id="bd-margin">—</td></tr>
+                <tr><td>Price per person before rounding</td><td class="num" id="bd-raw-price">—</td></tr>
+                <tr class="sub"><td>Recommended price per person (rounded up to the cent)</td><td class="num" id="bd-price-per-person">—</td></tr>
+                <tr><td>Total client price (price per person × guests)</td><td class="num" id="bd-total-price">—</td></tr>
+                <tr><td>Estimated profit (total price − total cost)</td><td class="num" id="bd-profit">—</td></tr>
+                <tr class="total"><td>Actual margin (profit ÷ total price)</td><td class="num" id="bd-actual-margin">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are pricing estimates based on the numbers you enter. Sales tax, card processing, platform fees, deposits, insurance, overhead, spoilage beyond your food cost estimate and the actual contract are not included — treat the result as a starting point, not a guarantee or professional accounting advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the catering per person calculator works</h2><span>Build a per-guest price from food, labor, rentals and margin</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Guest count and menu</h3>
+          <p>Start with the number of guests and the menu and service style. The style sets how much on-site labor each guest needs: drop-off menus use 0.05 labor hours per guest, buffet 0.10, cocktail and passed appetizers 0.14, and a plated three-course menu 0.18. Service labor hours = <code>guests × hours per guest</code>. For 60 buffet guests, that is 60 × 0.10 = 6.0 hours of service labor. Add your prep, cooking, packing, setup and cleanup hours on top to get total labor hours.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Food cost per person</h3>
+          <p>Enter the ingredient cost for one guest's full menu, including waste, trimming and a small tasting allowance: <code>food cost total = guests × food cost per person</code>. In the default example, 60 guests at $15.50 each comes to $930.00. If you price menus from invoices, divide the total ingredient spend for the job by the guest count — that keeps the per-person number honest and easy to update.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Labor and rentals</h3>
+          <p>Labor cost is <code>total labor hours × labor rate</code>. With 4.0 prep hours plus 6.0 service hours at $22.00 an hour, labor is 10.0 × $22.00 = $220.00. Rentals and delivery add up separately: rental cost for tables, linens, chafing dishes, tableware or equipment plus delivery and travel. In the default example that is $280.00 + $60.00 = $340.00. Total cost is food + labor + rentals and delivery: $930.00 + $220.00 + $340.00 = $1,490.00, or $24.83 per guest.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4: Margin and price per person</h3>
+          <p>Margin is the share of the final price left after all entered costs. To hit a target margin, divide cost per person by (1 − margin): <code>price per person = cost per person ÷ (1 − margin)</code>. At a 35% target margin, $24.83 ÷ 0.65 = $38.21 per person (rounded up to the cent), so the total quote is $38.21 × 60 = $2,292.60 and estimated profit is $802.60 — an actual margin of 35.01%. Use 0% to see break-even cost only, and check the actual margin figure whenever rounding nudges the price.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="assumptions-heading">
+      <div class="sec-head"><h2 id="assumptions-heading">Assumptions and limits to check</h2><span>What the estimate does and does not include</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>What is modeled</h3>
+          <ul>
+            <li>Service labor hours are guests × the per-guest factor for the chosen menu style: drop-off 0.05, buffet 0.10, cocktail 0.14, plated 0.18.</li>
+            <li>Total labor hours add your prep and setup hours to service labor hours.</li>
+            <li>Labor cost is total labor hours × the labor rate you enter; food cost is guests × food cost per person.</li>
+            <li>Rentals and delivery are added at cost: rental cost + delivery and travel.</li>
+            <li>Price per person is cost per person ÷ (1 − target margin), rounded up to the next cent; the total price is price per person × guests.</li>
+            <li>Actual margin is (total price − total cost) ÷ total price, shown as a percentage.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What is not included</h3>
+          <ul>
+            <li>Sales tax, VAT, card processing fees, payment platform fees, gratuities and service charges.</li>
+            <li>Business overhead such as insurance, licenses, kitchen rent, utilities, admin time and marketing.</li>
+            <li>Spoilage, comped meals, vendor minimums or last-minute guest count changes beyond the numbers entered.</li>
+            <li>Deposits, cancellation terms, rental damage waivers or contracts — agree those in writing with the client.</li>
+            <li>Income tax set-asides or payroll taxes beyond the blended labor rate you enter; ask a qualified tax professional about your situation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three catering jobs you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: buffet party for 60 guests</h3>
+          <p>60 guests on the buffet menu: 60 × 0.10 = 6.0 service hours plus 4.0 prep hours = 10.0 labor hours × $22.00 = $220.00. Food at $15.50 per person = $930.00. Rentals $280.00 + delivery $60.00 = $340.00. Total cost = $1,490.00, or $24.83 per guest. At a 35% target margin, $24.83 ÷ 0.65 = $38.21 per person, so the total quote is <strong>$2,292.60</strong> with <strong>$802.60</strong> profit (35.01% actual margin).</p>
+        </div>
+        <div class="card">
+          <h3>Example 2: plated three-course dinner for 120 guests</h3>
+          <p>120 guests plated: 120 × 0.18 = 21.6 service hours plus 8.0 prep hours = 29.6 labor hours × $26.00 = $769.60. Food at $32.00 per person = $3,840.00. Rentals $850.00 + delivery $150.00 = $1,000.00. Total cost = $5,609.60, or $46.75 per guest. At a 40% target margin, $46.75 ÷ 0.60 = $77.92 per person, so the total quote is <strong>$9,350.40</strong> with <strong>$3,740.80</strong> profit (40.01% actual margin).</p>
+        </div>
+        <div class="card">
+          <h3>Example 3: drop-off office lunch for 25 guests</h3>
+          <p>25 guests on the drop-off menu: 25 × 0.05 = 1.25 service hours plus 2.0 prep hours = 3.25 labor hours × $20.00 = $65.00. Food at $11.25 per person = $281.25. Rentals $40.00 + delivery $35.00 = $75.00. Total cost = $421.25, or $16.85 per guest. At a 30% target margin, $16.85 ÷ 0.70 = $24.08 per person, so the total quote is <strong>$602.00</strong> with <strong>$180.75</strong> profit (30.02% actual margin).</p>
+        </div>
+        <div class="card">
+          <h3>Check your own catering quote</h3>
+          <p>Replace every value with your own numbers before sending a quote. Keep food cost per person and labor hours written down so you can explain the price if a client asks. For related reading, see the <a href="../blog/bakery-cake-pricing-guide.html">bakery cake pricing guide</a> and use the <a href="../tools/break-even-calculator.html">break-even calculator</a> or <a href="../tools/markup-margin-calculator.html">markup vs. margin calculator</a> to check your business numbers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep track of quotes, deposits and food costs</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote tool</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Turn catering quotes into clean books: a 500-row transactions ledger, 12-month profit &amp; loss, cash flow, sales tax tracker and dashboard. Track deposits, food costs, rentals and payments in one place.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <button type="button" class="btn small" data-product="small-business-bookkeeping-starter" disabled data-checkout-url="https://buy.stripe.com/eVqaEY3R7abrbFG1RC3ZL32">Buy now</button>
+            <a class="btn ghost small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">More free Fieldnote tools</div>
+          <h3>Related calculators and guides</h3>
+          <p>Check your break-even point and profit margin with the other free Fieldnote tools, or read the bakery pricing guide for a second worked example.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/break-even-calculator.html">Break-even calculator</a>
+            <a class="btn ghost small" href="../tools/markup-margin-calculator.html">Markup vs. margin</a>
+            <a class="btn ghost small" href="../blog/bakery-cake-pricing-guide.html">Bakery pricing guide</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var SERVICE = {
+    dropoff: { label: "Drop-off / delivery menu", hoursPerGuest: 0.05 },
+    cocktail: { label: "Cocktail & passed appetizers", hoursPerGuest: 0.14 },
+    buffet: { label: "Buffet menu", hoursPerGuest: 0.10 },
+    plated: { label: "Plated three-course menu", hoursPerGuest: 0.18 }
+  };
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function ceilToCent(x) {
+    return Math.ceil(x * 100 - 1e-7) / 100;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var guests = readNumber("guests", {
+    min: 1, max: 100000,
+    requiredMessage: "Guest count is required.",
+    numberMessage: "Guest count must be a number.",
+    minMessage: "Guest count must be greater than 0.",
+    maxMessage: "Guest count must be 100,000 or less."
+  });
+  if (guests !== null && Math.floor(guests) !== guests) {
+    errors.push("Guest count must be a whole number.");
+    guests = null;
+  }
+  var serviceRaw = rawOf("service").toLowerCase();
+  var serviceKey = null;
+  var serviceInfo = null;
+  if (serviceRaw === "") {
+    errors.push("Menu and service style is required.");
+  } else if (!Object.prototype.hasOwnProperty.call(SERVICE, serviceRaw)) {
+    errors.push("Choose a valid menu and service style: dropoff, cocktail, buffet or plated.");
+  } else {
+    serviceKey = serviceRaw;
+    serviceInfo = SERVICE[serviceRaw];
+  }
+  var foodCostPerPerson = readNumber("foodCostPerPerson", {
+    min: 0, max: 10000,
+    requiredMessage: "Food cost per person is required.",
+    numberMessage: "Food cost per person must be a number.",
+    minMessage: "Food cost per person cannot be negative.",
+    maxMessage: "Food cost per person must be $10,000 or less."
+  });
+  var prepHours = readNumber("prepHours", {
+    min: 0, max: 1000,
+    requiredMessage: "Prep and setup hours are required.",
+    numberMessage: "Prep and setup hours must be a number.",
+    minMessage: "Prep and setup hours cannot be negative.",
+    maxMessage: "Prep and setup hours must be 1,000 or less."
+  });
+  var laborRate = readNumber("laborRate", {
+    min: 0, max: 1000,
+    requiredMessage: "Labor rate is required.",
+    numberMessage: "Labor rate must be a number.",
+    minMessage: "Labor rate cannot be negative.",
+    maxMessage: "Labor rate must be $1,000 or less."
+  });
+  var rentalCost = readNumber("rentalCost", {
+    min: 0, max: 1e6,
+    requiredMessage: "Rental cost is required.",
+    numberMessage: "Rental cost must be a number.",
+    minMessage: "Rental cost cannot be negative.",
+    maxMessage: "Rental cost must be $1,000,000 or less."
+  });
+  var deliveryFee = readNumber("deliveryFee", {
+    min: 0, max: 1e6,
+    requiredMessage: "Delivery fee is required.",
+    numberMessage: "Delivery fee must be a number.",
+    minMessage: "Delivery fee cannot be negative.",
+    maxMessage: "Delivery fee must be $1,000,000 or less."
+  });
+  var margin = readNumber("margin", {
+    min: 0, max: 95,
+    requiredMessage: "Target margin is required.",
+    numberMessage: "Target margin must be a number.",
+    minMessage: "Target margin cannot be negative.",
+    maxMessage: "Target margin must be 95% or less."
+  });
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var hoursPerGuest = serviceInfo.hoursPerGuest;
+  var serviceLaborHours = guests * hoursPerGuest;
+  var totalLaborHours = prepHours + serviceLaborHours;
+  var laborCost = totalLaborHours * laborRate;
+  var foodCostTotal = guests * foodCostPerPerson;
+  var rentalsTotal = rentalCost + deliveryFee;
+  var totalCost = foodCostTotal + laborCost + rentalsTotal;
+  var costPerPerson = totalCost / guests;
+  var marginDecimal = margin / 100;
+  var rawPricePerPerson = costPerPerson / (1 - marginDecimal);
+  var pricePerPerson = ceilToCent(rawPricePerPerson);
+  var totalPrice = Math.round(pricePerPerson * guests * 100) / 100;
+  var totalProfit = Math.round((totalPrice - totalCost) * 100) / 100;
+  var profitPerPerson = Math.round((pricePerPerson - costPerPerson) * 100) / 100;
+  var actualMargin = totalPrice > 0 ? (totalProfit / totalPrice) * 100 : 0;
+  var foodCostShare = totalCost > 0 ? (foodCostTotal / totalCost) * 100 : 0;
+  var laborCostShare = totalCost > 0 ? (laborCost / totalCost) * 100 : 0;
+
+  if (margin === 0) {
+    warnings.push("Target margin is 0%, so the price only covers the entered costs. Add a margin to cover admin, insurance, waste and profit.");
+  }
+  if (margin >= 70) {
+    warnings.push("A target margin of " + fmtNum(margin) + "% is ambitious for most catering menus. Check that the price fits your local market and the client's budget.");
+  }
+  if (foodCostPerPerson === 0) {
+    warnings.push("Food cost per person is $0.00, so the price only covers labor, rentals and delivery. Enter the real per-guest food cost including waste and tasting samples.");
+  }
+  if (rentalCost === 0 && deliveryFee === 0) {
+    warnings.push("Rental cost and delivery are both $0.00. Include linens, chafing dishes, tableware, transport and travel if you are not billing them separately.");
+  }
+  if (laborRate === 0) {
+    warnings.push("Labor rate is $0.00, so staff time adds $0.00 to the cost. Enter a blended rate that pays for prep, service and cleanup.");
+  }
+  if (foodCostShare > 70) {
+    warnings.push("Food is " + fmtPct(foodCostShare) + " of total cost. Check portion sizes, waste and supplier pricing before quoting.");
+  }
+
+  var explanation = "For " + fmtNum(guests) + " guests on the " + serviceInfo.label.toLowerCase() + ", service labor is " + fmtNum(serviceLaborHours) + " hours (" + fmtNum(guests) + " × " + fmtNum(hoursPerGuest) + " h) plus " + fmtNum(prepHours) + " prep hours = " + fmtNum(totalLaborHours) + " labor hours at " + fmtMoney(laborRate) + "/h = " + fmtMoney(laborCost) + ". Food at " + fmtMoney(foodCostPerPerson) + " per person adds " + fmtMoney(foodCostTotal) + ", and rentals plus delivery add " + fmtMoney(rentalsTotal) + ", for a total cost of " + fmtMoney(totalCost) + " (" + fmtMoney(costPerPerson) + " per guest). At a " + fmtNum(margin) + "% target margin, the price per person is " + fmtMoney(pricePerPerson) + " and the total quote is " + fmtMoney(totalPrice) + ", leaving " + fmtMoney(totalProfit) + " profit (" + fmtPct(actualMargin) + " actual margin).";
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      guests: guests,
+      serviceKey: serviceKey,
+      serviceLabel: serviceInfo.label,
+      hoursPerGuest: hoursPerGuest,
+      serviceLaborHours: serviceLaborHours,
+      prepHours: prepHours,
+      totalLaborHours: totalLaborHours,
+      laborRate: laborRate,
+      laborCost: laborCost,
+      foodCostPerPerson: foodCostPerPerson,
+      foodCostTotal: foodCostTotal,
+      rentalCost: rentalCost,
+      deliveryFee: deliveryFee,
+      rentalsTotal: rentalsTotal,
+      totalCost: totalCost,
+      costPerPerson: costPerPerson,
+      margin: margin,
+      rawPricePerPerson: rawPricePerPerson,
+      pricePerPerson: pricePerPerson,
+      totalPrice: totalPrice,
+      totalProfit: totalProfit,
+      profitPerPerson: profitPerPerson,
+      actualMargin: actualMargin,
+      foodCostShare: foodCostShare,
+      laborCostShare: laborCostShare,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["guests", "service", "foodCostPerPerson", "prepHours", "laborRate", "rentalCost", "deliveryFee", "margin"];
+  var FIELD_IDS = { guests: "guests", service: "service", foodCostPerPerson: "food-cost-per-person", prepHours: "prep-hours", laborRate: "labor-rate", rentalCost: "rental-cost", deliveryFee: "delivery-fee", margin: "margin" };
+  var ERROR_IDS = { guests: "guests-error", service: "service-error", foodCostPerPerson: "food-cost-per-person-error", prepHours: "prep-hours-error", laborRate: "labor-rate-error", rentalCost: "rental-cost-error", deliveryFee: "delivery-fee-error", margin: "margin-error" };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    buffet: { guests: "60", service: "buffet", foodCostPerPerson: "15.50", prepHours: "4", laborRate: "22", rentalCost: "280", deliveryFee: "60", margin: "35" },
+    plated: { guests: "120", service: "plated", foodCostPerPerson: "32", prepHours: "8", laborRate: "26", rentalCost: "850", deliveryFee: "150", margin: "40" },
+    dropoff: { guests: "25", service: "dropoff", foodCostPerPerson: "11.25", prepHours: "2", laborRate: "20", rentalCost: "40", deliveryFee: "35", margin: "30" }
+  };
+  var DEFAULT_PRESET = PRESETS.buffet;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtUsd4(x) {
+    var v = Math.abs(x) < 0.00005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(4).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (v < 0 ? "-" : "") + "$" + parts.join(".");
+  }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+
+  function markPresets() {
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === $(FIELD_IDS[field]).value; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    markPresets();
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  function clearFieldErrors() {
+    FIELDS.forEach(function (field) {
+      var el = $(ERROR_IDS[field]);
+      el.textContent = "";
+      el.hidden = true;
+      $(FIELD_IDS[field]).removeAttribute("aria-invalid");
+    });
+  }
+
+  var ERROR_MATCHERS = [
+    { field: "guests", match: /guest count/i },
+    { field: "service", match: /menu and service style/i },
+    { field: "foodCostPerPerson", match: /food cost per person/i },
+    { field: "prepHours", match: /prep and setup hours/i },
+    { field: "laborRate", match: /labor rate/i },
+    { field: "rentalCost", match: /rental cost/i },
+    { field: "deliveryFee", match: /delivery fee/i },
+    { field: "margin", match: /target margin/i }
+  ];
+  function showFieldErrors(errors) {
+    clearFieldErrors();
+    errors.forEach(function (text) {
+      for (var i = 0; i < ERROR_MATCHERS.length; i++) {
+        if (ERROR_MATCHERS[i].match.test(text)) {
+          var field = ERROR_MATCHERS[i].field;
+          var el = $(ERROR_IDS[field]);
+          if (el.hidden) {
+            el.textContent = text;
+            el.hidden = false;
+            $(FIELD_IDS[field]).setAttribute("aria-invalid", "true");
+          }
+          return;
+        }
+      }
+    });
+  }
+
+  var outputIds = [
+    "out-per-person", "out-per-person-sub", "out-total-price", "out-total-price-sub", "out-total-cost", "out-total-cost-sub",
+    "out-cost-per-person", "out-cost-per-person-sub", "out-profit", "out-profit-sub", "out-actual-margin", "out-actual-margin-sub",
+    "bd-guests", "bd-service", "bd-service-hours", "bd-prep-hours", "bd-total-hours", "bd-labor-rate", "bd-labor-cost",
+    "bd-food-per-person", "bd-food-total", "bd-rental", "bd-delivery", "bd-rentals-total", "bd-total-cost",
+    "bd-cost-per-person", "bd-margin", "bd-raw-price", "bd-price-per-person", "bd-total-price", "bd-profit", "bd-actual-margin"
+  ];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-per-person-sub").textContent = "Cost per person ÷ (1 − target margin), rounded up to the cent";
+    $("out-total-price-sub").textContent = "Price per person × guests";
+    $("out-total-cost-sub").textContent = "Food + labor + rentals and delivery";
+    $("out-cost-per-person-sub").textContent = "Total cost ÷ guests";
+    $("out-profit-sub").textContent = "Total client price − total cost";
+    $("out-actual-margin-sub").textContent = "Profit ÷ total client price";
+    guidanceEl.textContent = "Fix the inputs above to see the catering price breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+    showFieldErrors(result.errors);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all eight fields to see the catering price.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = fmtNum(v.guests) + " guests · " + v.serviceLabel.toLowerCase() + " · " + fmtUsd(v.foodCostPerPerson) + " food per person · " + fmtNum(v.totalLaborHours) + " labor hours · " + fmtUsd(v.rentalsTotal) + " rentals and delivery · " + fmtNum(v.margin) + "% target margin.";
+
+    $("out-per-person").textContent = fmtUsd(v.pricePerPerson);
+    $("out-per-person-sub").textContent = "Before rounding " + fmtUsd4(v.rawPricePerPerson) + " · rounded up to the cent";
+    $("out-total-price").textContent = fmtUsd(v.totalPrice);
+    $("out-total-price-sub").textContent = fmtNum(v.guests) + " guests × " + fmtUsd(v.pricePerPerson) + " per person";
+    $("out-total-cost").textContent = fmtUsd(v.totalCost);
+    $("out-total-cost-sub").textContent = fmtUsd(v.foodCostTotal) + " food + " + fmtUsd(v.laborCost) + " labor + " + fmtUsd(v.rentalsTotal) + " rentals/delivery";
+    $("out-cost-per-person").textContent = fmtUsd(v.costPerPerson);
+    $("out-cost-per-person-sub").textContent = fmtUsd(v.totalCost) + " ÷ " + fmtNum(v.guests) + " guests";
+    $("out-profit").textContent = fmtUsd(v.totalProfit);
+    $("out-profit-sub").textContent = fmtUsd(v.totalPrice) + " total price − " + fmtUsd(v.totalCost) + " total cost";
+    $("out-actual-margin").textContent = fmtPct(v.actualMargin);
+    $("out-actual-margin-sub").textContent = "Target " + fmtNum(v.margin) + "% · " + fmtUsd(v.profitPerPerson) + " profit per guest";
+
+    $("bd-guests").textContent = fmtNum(v.guests);
+    $("bd-service").textContent = v.serviceLabel + " (" + fmtNum(v.hoursPerGuest) + " h/guest)";
+    $("bd-service-hours").textContent = fmtNum(v.serviceLaborHours) + " h";
+    $("bd-prep-hours").textContent = fmtNum(v.prepHours) + " h";
+    $("bd-total-hours").textContent = fmtNum(v.totalLaborHours) + " h";
+    $("bd-labor-rate").textContent = fmtUsd(v.laborRate) + " / h";
+    $("bd-labor-cost").textContent = fmtUsd(v.laborCost);
+    $("bd-food-per-person").textContent = fmtUsd(v.foodCostPerPerson);
+    $("bd-food-total").textContent = fmtUsd(v.foodCostTotal);
+    $("bd-rental").textContent = fmtUsd(v.rentalCost);
+    $("bd-delivery").textContent = fmtUsd(v.deliveryFee);
+    $("bd-rentals-total").textContent = fmtUsd(v.rentalsTotal);
+    $("bd-total-cost").textContent = fmtUsd(v.totalCost);
+    $("bd-cost-per-person").textContent = fmtUsd(v.costPerPerson);
+    $("bd-margin").textContent = fmtNum(v.margin) + "%";
+    $("bd-raw-price").textContent = fmtUsd(v.rawPricePerPerson);
+    $("bd-price-per-person").textContent = fmtUsd(v.pricePerPerson);
+    $("bd-total-price").textContent = fmtUsd(v.totalPrice);
+    $("bd-profit").textContent = fmtUsd(v.totalProfit);
+    $("bd-actual-margin").textContent = fmtPct(v.actualMargin);
+
+    guidanceEl.textContent = v.explanation;
+
+    var lines = [
+      "Catering per person price estimate",
+      "Guests: " + fmtNum(v.guests) + " · Menu: " + v.serviceLabel + " (" + fmtNum(v.hoursPerGuest) + " labor hours per guest)",
+      "Labor hours: " + fmtNum(v.serviceLaborHours) + " service + " + fmtNum(v.prepHours) + " prep = " + fmtNum(v.totalLaborHours) + " h at " + fmtUsd(v.laborRate) + "/h = " + fmtUsd(v.laborCost),
+      "Food: " + fmtNum(v.guests) + " × " + fmtUsd(v.foodCostPerPerson) + " = " + fmtUsd(v.foodCostTotal),
+      "Rentals: " + fmtUsd(v.rentalCost) + " · Delivery and travel: " + fmtUsd(v.deliveryFee) + " · Total: " + fmtUsd(v.rentalsTotal),
+      "Total cost: " + fmtUsd(v.totalCost) + " (" + fmtUsd(v.costPerPerson) + " per guest)",
+      "Target margin: " + fmtNum(v.margin) + "% -> price per person " + fmtUsd(v.pricePerPerson) + " (before rounding " + fmtUsd(v.rawPricePerPerson) + ")",
+      "Total client price: " + fmtUsd(v.totalPrice),
+      "Estimated profit: " + fmtUsd(v.totalProfit) + " · Actual margin: " + fmtPct(v.actualMargin),
+      "Estimate only — sales tax, card fees, overhead, insurance and deposits are not included."
+    ];
+    lastSummary = lines.join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(FIELD_IDS[field]).addEventListener("input", function () {
+      markPresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+    $(FIELD_IDS[field]).addEventListener("change", function () {
+      markPresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      if (ok) done();
+      else copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

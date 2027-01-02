@@ -1,0 +1,758 @@
+{
+  "page": "store/site/reviews/best-cdn-services.html",
+  "slug": "best-cdn-services",
+  "title": "Best CDN Services Comparison: Cloudflare, CloudFront, Fastly, bunny.net, KeyCDN and Google Cloud CDN Compared",
+  "primary_keyword": "best cdn services",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States pricing pages as displayed (providers' US sites; CloudFront tiers listed for United States, Mexico, Canada and Europe where stated)",
+  "methodology": "Source-verified comparison of six CDN services (Cloudflare, Amazon CloudFront, Fastly, bunny.net, KeyCDN and Google Cloud CDN) based only on each provider's own pricing, product, documentation and support pages checked on 2026-12-31 (America/Los_Angeles). Every price, free allowance, feature, setup step and support statement is recorded with its source URL, checked date, displayed value and quoted wording in this file. No accounts were created, no CDN was configured or benchmarked hands-on, and no speed or uptime measurements were taken. Pros, cons, best-pick framing, the verdict and the 2,000 GB / 10 million request worked example are Fieldnote editorial assessment and arithmetic from the cited list prices, not quotes. No star ratings, customer reviews, testimonials, user counts or vendor marketing statistics are used as independent evidence; vendor figures (for example bunny.net's 250 Tbps+ capacity and 24 ms latency, Fastly's 622 Tbps capacity) are labelled as vendor figures.",
+  "checked_date_note": "All pricing, free allowances, plan limits, feature availability, setup steps and support statements were checked against the official pages listed in sources and claims on 2026-12-31 (America/Los_Angeles). Prices are shown in USD as displayed on the providers' US pages. Cloudflare plan prices show annual-billing and monthly-billing figures where the plans page lists both. Google Cloud CDN quotes per GiB and TiB while bunny.net, KeyCDN and Fastly quote per GB; the worked example does not convert between GB and GiB and treats 1 TB as 1,000 GB where a tier table is written in TB.",
+  "affiliate_disclosure": "Visible at the top of the page above the fold (before the H1). Links use documented placeholder tokens only; no live affiliate URL, tracking ID or commission is claimed.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:cloudflare:pricing}}",
+      "program": "cloudflare",
+      "program_name": "Cloudflare",
+      "destination": "https://www.cloudflare.com/plans/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:cloudfront:pricing}}",
+      "program": "cloudfront",
+      "program_name": "Amazon CloudFront",
+      "destination": "https://aws.amazon.com/cloudfront/pricing/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:fastly:pricing}}",
+      "program": "fastly",
+      "program_name": "Fastly",
+      "destination": "https://www.fastly.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:bunny:pricing}}",
+      "program": "bunny",
+      "program_name": "bunny.net",
+      "destination": "https://bunny.net/pricing/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:keycdn:pricing}}",
+      "program": "keycdn",
+      "program_name": "KeyCDN",
+      "destination": "https://www.keycdn.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:google-cloud-cdn:pricing}}",
+      "program": "google-cloud-cdn",
+      "program_name": "Google Cloud CDN",
+      "destination": "https://cloud.google.com/cdn/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    }
+  ],
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:cloudflare:pricing}}",
+      "program": "cloudflare",
+      "program_name": "Cloudflare",
+      "destination": "https://www.cloudflare.com/plans/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:cloudfront:pricing}}",
+      "program": "cloudfront",
+      "program_name": "Amazon CloudFront",
+      "destination": "https://aws.amazon.com/cloudfront/pricing/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:fastly:pricing}}",
+      "program": "fastly",
+      "program_name": "Fastly",
+      "destination": "https://www.fastly.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:bunny:pricing}}",
+      "program": "bunny",
+      "program_name": "bunny.net",
+      "destination": "https://bunny.net/pricing/",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:keycdn:pricing}}",
+      "program": "keycdn",
+      "program_name": "KeyCDN",
+      "destination": "https://www.keycdn.com/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    },
+    {
+      "token": "{{AFFILIATE:google-cloud-cdn:pricing}}",
+      "program": "google-cloud-cdn",
+      "program_name": "Google Cloud CDN",
+      "destination": "https://cloud.google.com/cdn/pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all six provider links)"
+      ],
+      "status": "placeholder_only"
+    }
+  ],
+  "affiliate_tokens_note": "Every affiliate link href is a documented {{AFFILIATE:<program>:<destination>}} placeholder token with rel=\"sponsored nofollow noopener\". Tokens are not active affiliate links; affiliate program approval, tracked links and commission terms are account rails.",
+  "internal_links": [
+    "../assets/site.css",
+    "../index.html",
+    "../index.html#products",
+    "../blog/index.html",
+    "../free/index.html",
+    "../index.html#bundle",
+    "best-cdn-services.sources.json",
+    "../products/small-business-bookkeeping-starter.html"
+  ],
+  "page_cta": {
+    "product": "small-business-bookkeeping-starter",
+    "price": "$15",
+    "source_url": "https://xuan371m.github.io/fieldnote-store/products/small-business-bookkeeping-starter.html",
+    "note": "Fieldnote's own CTA product price shown in the in-page CTA card, not a third-party claim."
+  },
+  "sources": [
+    {
+      "id": "cf-plans",
+      "name": "Cloudflare Plans and Pricing",
+      "url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "cf-business",
+      "name": "Cloudflare Business Plan Overview",
+      "url": "https://www.cloudflare.com/plans/business/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor plan page"
+    },
+    {
+      "id": "cf-cache",
+      "name": "Cloudflare Cache Documentation",
+      "url": "https://developers.cloudflare.com/cache/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "cf-dns-setup",
+      "name": "Cloudflare Primary (Full) DNS Setup",
+      "url": "https://developers.cloudflare.com/dns/zone-setups/full-setup/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "cf-dev-platform",
+      "name": "Cloudflare Developer Platform Pricing",
+      "url": "https://www.cloudflare.com/plans/developer-platform/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "cfront-flat",
+      "name": "Amazon CloudFront CDN Pricing (flat-rate plans)",
+      "url": "https://aws.amazon.com/cloudfront/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "cfront-payg",
+      "name": "Amazon CloudFront Pay-as-you-go Pricing",
+      "url": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "cfront-features",
+      "name": "Amazon CloudFront Features and Points of Presence",
+      "url": "https://aws.amazon.com/cloudfront/features/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "cfront-start",
+      "name": "Get Started with Amazon CloudFront",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.html",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "aws-support",
+      "name": "AWS Support Plan Comparison",
+      "url": "https://aws.amazon.com/premiumsupport/plans/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor support page"
+    },
+    {
+      "id": "fastly-pricing",
+      "name": "Fastly Pricing",
+      "url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "fastly-cdn",
+      "name": "Fastly Content Delivery Network Product Page",
+      "url": "https://www.fastly.com/products/cdn",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "fastly-services",
+      "name": "Fastly Documentation: About Services",
+      "url": "https://docs.fastly.com/en/guides/about-services",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "fastly-support",
+      "name": "Fastly Support",
+      "url": "https://www.fastly.com/support",
+      "checked_date": "2026-12-31",
+      "type": "official vendor support page"
+    },
+    {
+      "id": "bunny-pricing",
+      "name": "bunny.net Pricing",
+      "url": "https://bunny.net/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "bunny-cdn",
+      "name": "bunny.net CDN Product Page",
+      "url": "https://bunny.net/cdn/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "bunny-docs",
+      "name": "bunny.net CDN Documentation",
+      "url": "https://bunny.net/docs/cdn/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "keycdn-pricing",
+      "name": "KeyCDN Pricing",
+      "url": "https://www.keycdn.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "keycdn-features",
+      "name": "KeyCDN Features",
+      "url": "https://www.keycdn.com/features",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "keycdn-services",
+      "name": "KeyCDN CDN Services",
+      "url": "https://www.keycdn.com/cdn-services",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "keycdn-pullzone",
+      "name": "KeyCDN: Create a Pull Zone",
+      "url": "https://www.keycdn.com/support/create-a-pull-zone",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "gcdn-pricing",
+      "name": "Google Cloud CDN Pricing",
+      "url": "https://cloud.google.com/cdn/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "gcdn-overview",
+      "name": "Google Cloud CDN Overview",
+      "url": "https://cloud.google.com/cdn/docs/overview",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "gcdn-setup",
+      "name": "Google Cloud CDN Setup Overview",
+      "url": "https://cloud.google.com/cdn/docs/using-cdn",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "gcp-support",
+      "name": "Google Cloud Customer Care",
+      "url": "https://cloud.google.com/support",
+      "checked_date": "2026-12-31",
+      "type": "official vendor support page"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cf-pricing",
+      "provider": "Cloudflare",
+      "claim": "Plan prices as displayed",
+      "value": "Free $0/month; Pro $20/mo billed annually or $25/mo billed monthly; Business $200/mo billed annually or $250/mo billed monthly; Contract custom, billed annually",
+      "quote": "Free ... $0 /month ... Pro ... $20 /mo billed annually, or $25/mo billed monthly ... Business ... $200 /mo billed annually, or $250/mo billed monthly ... Contract ... Custom ... Billed annually",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-cdn-plans",
+      "provider": "Cloudflare",
+      "claim": "CDN included on every plan tier",
+      "value": "CDN is listed for Free, Pro, Business and Contract plans",
+      "quote": "CDN Free Pro Business Contract",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-workers",
+      "provider": "Cloudflare",
+      "claim": "Workers request pricing",
+      "value": "Workers Free includes 100,000 requests per day; Workers Paid starts at $5/mo with 10 million requests/month included and $0.30 per additional million requests",
+      "quote": "Workers Free ... $0/mo ... 100,000 requests per day ... Workers Paid ... Starting at $5/mo $0.30/million requests per month ... 10 million requests/month included + $0.30 per additional million",
+      "source_url": "https://www.cloudflare.com/plans/developer-platform/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-cache",
+      "provider": "Cloudflare",
+      "claim": "Cache features and availability",
+      "value": "Cache is available on all plans; features include Cache Rules, Tiered Cache, Cache Reserve and Purge",
+      "quote": "Cache content across Cloudflare's global server network. Available on all plans ... Cache Rules ... Tiered Cache ... Cache Reserve ... Purge ... Instantly purge cached files ... You can purge specific files or all at once.",
+      "source_url": "https://developers.cloudflare.com/cache/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-ddos",
+      "provider": "Cloudflare",
+      "claim": "DDoS protection, WAF and SSL on all plans",
+      "value": "Unmetered DDoS Protection, Web Application Firewall (WAF) and Universal SSL Certificate are listed across Free, Pro, Business and Contract",
+      "quote": "Unmetered DDoS Protection Free Pro Business Contract ... Universal SSL Certificate Free Pro Business Contract ... Web Application Firewall (WAF) Free Pro Business Contract",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-sla",
+      "provider": "Cloudflare",
+      "claim": "Uptime SLA and service credits",
+      "value": "Uptime SLA is 100% on Business and Contract; uptime service credits are 1x on Business, 10x (Standard) and 25x (Premium) on Contract",
+      "quote": "Uptime SLA — — 100% 100% ... Uptime Service Credits — — 1x 10x (Standard); 25x (Premium)",
+      "source_url": "https://www.cloudflare.com/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-business-support",
+      "provider": "Cloudflare",
+      "claim": "Business plan support and features",
+      "value": "Business plan lists 24/7 expert support, chat and ticket support, partial (CNAME) DNS setup, cache analytics, image optimization with Polish and Mirage, up to 310 Cloudflare Rules, PCI and SOC 2 Type II compliance and a 100% uptime guarantee (SLA)",
+      "quote": "Cloudflare's unmetered DDoS protection ensures uninterrupted online presence, with 24/7 expert support ... Partial (CNAME) DNS setup ... One of the world's fastest CDNs ... Cache analytics for CDN optimization ... Image optimization for speed with Polish and Mirage ... up to 310 Cloudflare Rules ... PCI and SOC 2 Type II compliance ... 100% uptime guarantee (SLA) ... Chat and ticket support",
+      "source_url": "https://www.cloudflare.com/plans/business/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-setup",
+      "provider": "Cloudflare",
+      "claim": "DNS setup options",
+      "value": "A primary (full) setup makes Cloudflare the primary authoritative DNS provider, is the most common setup and is the only setup option available for Free or Pro plans",
+      "quote": "A primary setup (also known as full) is the most common and the only one available for Free or Pro plans. In a primary setup, Cloudflare is your primary authoritative DNS provider",
+      "source_url": "https://developers.cloudflare.com/dns/zone-setups/full-setup/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-flat-plans",
+      "provider": "Amazon CloudFront",
+      "claim": "Flat-rate plan prices and usage allowances",
+      "value": "Free $0/month (1M requests, 100 GB data transfer); Pro $15/month (10M requests, 50 TB); Business $200/month (125M requests, 50 TB); Premium $1,000/month (500M requests, 50 TB, configurable up to 6B requests and 600 TB); Custom no limit. No overage charges. Includes CDN, WAF, DDoS protection, Route 53 DNS, CloudWatch Logs ingestion, TLS certificate, serverless edge compute and S3 storage credits of 5 GB / 50 GB / 1 TB / 5 TB.",
+      "quote": "Monthly price per distribution: $0/month No overage charges ... $15/month No overage charges ... $200/month No overage charges ... $1,000/month No overage charges ... Custom ... Included S3 Storage 5GB 50GB 1TB 5TB ... Requests 1M 10M 125M 500M (configurable up to 6B for a new flat-rate price) No Limit ... Data Transfer 100GB 50TB 50TB 50TB (configurable up to 600TB for a new flat-rate price) No Limit ... Flat-rate pricing plans include the following for a monthly price: CloudFront CDN, AWS WAF and DDoS protection, Bot management and analytics, Amazon Route 53 DNS, Amazon CloudWatch Logs ingestion, TLS certificate, Serverless edge compute, Amazon S3 storage credits each month",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-flat-features",
+      "provider": "Amazon CloudFront",
+      "claim": "Features by flat-rate plan",
+      "value": "WAF rules 5 / 25 / 50 / 75 / no limit; bot management and analytics from Business; custom caching rules from Business; logging from Pro; private origins within VPC, uptime SLA and private origin endpoints from Business; origin load reduction, high-speed origin routing and origin failover from Premium",
+      "quote": "WAF Rules 5 25 50 75 No limit ... Bot Management and Analytics x x Self-identifying bots Self-identifying bots Advanced obfuscated bots ... Custom Caching Rules x x ✓ ✓ ✓ ... Logging x ✓ ✓ ✓ ✓ ... Private Origins Within VPC x x ✓ ✓ ✓ ... Uptime SLA x x ✓ ✓ ✓ ... Origin Load Reduction x x x ✓ ✓ ... High-Speed Origin Routing x x x ✓ ✓ ... Origin Failover x x x ✓ ✓",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-payg-free",
+      "provider": "Amazon CloudFront",
+      "claim": "Always Free Tier allowances",
+      "value": "1 TB data transfer out to the internet per month; 10,000,000 HTTP or HTTPS requests per month; 2,000,000 CloudFront Function invocations; 2,000,000 CloudFront KeyValueStore reads; 10 Distribution Tenants; free SSL certificates; no limitations, all features available",
+      "quote": "Included in Always Free Tier: 1 TB of data transfer out to the internet per month; 10,000,000 HTTP or HTTPS Requests per month; 2,000,000 CloudFront Function invocations per month; 2,000,000 CloudFront KeyValueStore reads per month; 10 Distribution Tenants; Free SSL certificates; No limitations, all features available",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-payg-dto",
+      "provider": "Amazon CloudFront",
+      "claim": "Regional data transfer out tiers (pay-as-you-go)",
+      "value": "First 1 TB free; next 9 TB $0.085/GB in US, Mexico, Canada and Europe/Israel/Turkiye, $0.110/GB South America, $0.114/GB Japan and Australia/NZ, $0.120/GB Hong Kong and Southeast Asia, $0.109/GB India; next 40 TB $0.080/GB in US/Canada/Europe",
+      "quote": "First 1TB Free ... Next 9TB $0.085 ... $0.085 ... $0.110 ... $0.110 ... $0.114 ... $0.114 ... $0.120 ... $0.109 ... Next 40TB $0.080 ... $0.080 ... $0.105 ... $0.105 ... $0.089 ... $0.098 ... $0.100 ... $0.085",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-payg-req",
+      "provider": "Amazon CloudFront",
+      "claim": "Request pricing (pay-as-you-go)",
+      "value": "First 10 million HTTP(S) requests free; HTTP requests $0.0075 per 10,000 and HTTPS requests $0.0100 per 10,000 in US/Mexico/Canada; HTTPS $0.0120 per 10,000 in Europe/Israel/Turkiye",
+      "quote": "First 10MM HTTP(S) requests Free ... HTTP requests $0.0075 $0.0090 ... HTTPS requests $0.0100 $0.0120 ...",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-origin",
+      "provider": "Amazon CloudFront",
+      "claim": "Origin fetch charges from AWS origins",
+      "value": "Free for origin fetches from AWS origins such as S3, EC2 or Elastic Load Balancers, including origins in private subnets through VPC origins",
+      "quote": "Free for origin fetches from any AWS origin such as Amazon Simple Storage Service (S3), Amazon Elastic Compute Cloud (EC2), or Elastic Load Balancers, including origins in private subnets through VPC origins.",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-priceclass",
+      "provider": "Amazon CloudFront",
+      "claim": "Price classes",
+      "value": "Price Class All includes every region; Price Class 200 excludes South America, Australia/NZ, Africa/Middle East and Hong Kong/Southeast Asia/India; Price Class 100 includes only US, Mexico, Canada, Europe/Israel/Turkiye",
+      "quote": "Price Class All Yes Yes Yes Yes Yes Yes Yes Yes ... Price Class 200 Yes Yes Yes x Yes x Yes Yes ... Price Class 100 Yes Yes x x x x x x",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-edge",
+      "provider": "Amazon CloudFront",
+      "claim": "Edge compute pricing",
+      "value": "CloudFront Functions $0.10 per 1 million invocations; KeyValueStore reads $0.03 per 1 million reads; Lambda@Edge functions execute in a regional edge cache",
+      "quote": "Invocation pricing is $0.10 per 1 million invocations ... The cost for reads within CloudFront Functions is $0.03 per 1 million reads ... Lambda@Edge functions are executed in a regional edge cache (usually in the AWS region closest to the CloudFront edge location reached by the client).",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-setup",
+      "provider": "Amazon CloudFront",
+      "claim": "Getting started steps",
+      "value": "Set up an AWS account, then follow the basic distribution tutorial with origin access control (OAC) to an S3 origin, the secure static website tutorial, or the AWS CLI tutorial to create, update and delete a standard distribution",
+      "quote": "The Set up your AWS account topic describes prerequisites ... The basic distribution tutorial shows you how to set up origin access control (OAC) to send authenticated requests to an Amazon S3 origin. The secure static website tutorial shows you how to create a secure static website for your domain name using OAC with an Amazon S3 origin ... The AWS CLI tutorial shows you how to create, update, and delete a standard distribution by using the AWS Command Line Interface (AWS CLI).",
+      "source_url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/GettingStarted.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cfront-support",
+      "provider": "Amazon CloudFront",
+      "claim": "AWS Support plans",
+      "value": "Basic Support is included for all AWS customers (24/7 customer service and communities, Trusted Advisor core checks, AWS Health); paid plans add 24/7 phone, web, chat and email access, with Business Support+ response times under 30 minutes for business/mission-critical system down and under 1 hour for production system down",
+      "quote": "Basic Support included for all AWS customers ... Customer Service and Communities - 24/7 access to customer service, documentation, whitepapers, and AWS re:Post ... AWS Trusted Advisor - Core checks ... AWS Health ... Human response times: Business/Mission-critical system down < 30 mins ... Production system down < 1 hour ... 24/7 phone, web, chat, email",
+      "source_url": "https://aws.amazon.com/premiumsupport/plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-free",
+      "provider": "Fastly",
+      "claim": "Free allowances per region per month",
+      "value": "100 GB bandwidth free and 1 million requests free per region per month",
+      "quote": "Bandwidth: 100 GB free ... 0 - 100 GB Free ... Requests: 1 Million free ... 0 - 1 Million Free",
+      "source_url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-bw",
+      "provider": "Fastly",
+      "claim": "Bandwidth rates by region",
+      "value": "100 GB-10 TB: North America $0.12/GB, Europe $0.12/GB, Asia $0.19/GB, Australia $0.19/GB, South America $0.19/GB, Mexico $0.16/GB, Africa $0.28/GB, India $0.28/GB, Saudi Arabia $0.19/GB, South Korea $0.28/GB; next 10 TB: North America/Europe $0.08/GB, Asia/Australia $0.14/GB",
+      "quote": "100 GB - 10 TB: $0.28 Africa ... $0.19 Asia ... $0.19 Australia ... $0.12 Europe ... $0.28 India ... $0.16 Mexico ... $0.12 North America ... $0.19 Saudi Arabia ... $0.19 South America ... $0.28 South Korea ... Next 10 TB: $0.24 ... $0.14 ... $0.14 ... $0.08 ... $0.24 ... $0.12 ... $0.08 ... $0.14 ... $0.14 ... $0.24",
+      "source_url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-req",
+      "provider": "Fastly",
+      "claim": "Request rates",
+      "value": "1 million-100 million requests: $0.01 per 10,000 requests per region per month; next 100 million: $0.0095 per 10,000",
+      "quote": "Requests: 1 Million free ... Billed per 10,000 Requests per Region per month ... 1 Million - 100 Million $0.01 ... Next 100 Million $0.0095",
+      "source_url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-tls",
+      "provider": "Fastly",
+      "claim": "TLS pricing",
+      "value": "Managed TLS non-profit CA / bring your own certificates: 5 domains free, $20/domain/month beyond 5; Managed TLS commercial CA: $275/domain/month; Mutual TLS: 2 domains free, $500 flat beyond 2",
+      "quote": "Managed TLS Non-Profit CA / Bring Your Own Certificates: 5 domains free ... Beyond 5 $20.00 ... Managed TLS Commercial CA: 1+ $275.00 ... Mutual TLS: 2 domains free ... Beyond 2 $500.00",
+      "source_url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-image",
+      "provider": "Fastly",
+      "claim": "Image Optimizer pricing",
+      "value": "100,000 image requests free; $0.50 per 10,000 image requests from 100,000 to 10 million",
+      "quote": "Image Requests: 100,000 free ... 100,000 - 10 Million $0.50",
+      "source_url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-compute",
+      "provider": "Fastly",
+      "claim": "Compute pricing",
+      "value": "10 million compute requests free, then $0.50 per 1 million compute requests from 10 million to 500 million; 100 million vCPU milliseconds free",
+      "quote": "Compute Requests: 10 Million Compute requests free ... 10 Million - 500 Million $0.50 ... Compute vCPU Milliseconds: 100 Million Compute vCPU milliseconds free",
+      "source_url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-enterprise",
+      "provider": "Fastly",
+      "claim": "Enterprise tier",
+      "value": "Enterprise: custom pricing, expert guidance and enterprise support built for complex scale",
+      "quote": "Enterprise: Infrastructure at global scale. Get custom pricing, expert guidance, and enterprise support built for complex scale.",
+      "source_url": "https://www.fastly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-features",
+      "provider": "Fastly",
+      "claim": "CDN features",
+      "value": "Instant Purge, real-time log streaming, built-in DDoS, WAF and TLS, Origin Shield, real-time configuration control, APIs and rollbacks; product page cites 622 Tbps of capacity",
+      "quote": "Explore Fastly's global network — 622 Tbps of capacity, fewer, more powerful POPs, and sub-millisecond TTFB at the 99th percentile ... lightning-fast purging with Instant Purge ... Use Fastly as an Origin Shield for further cache efficiency ... Built-in security: DDoS, next-gen WAF and TLS ... real-time configuration control, comprehensive APIs, stress-free rollbacks, and real-time logs ... Real-time log streaming",
+      "source_url": "https://www.fastly.com/products/cdn",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-services",
+      "provider": "Fastly",
+      "claim": "How services work",
+      "value": "A Fastly service is a user-defined set of caching rules and behaviors; each service starts with a single initial version that must be configured, and new versions are edited and activated",
+      "quote": "A Fastly service is a user-defined set of caching rules and behaviors for a website or application ... You'll notice that your new service has a single, initial version ... The initial version of a service is an inactive blank slate ... Once created, you can edit and activate new versions of your Fastly services",
+      "source_url": "https://docs.fastly.com/en/guides/about-services",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "fastly-support",
+      "provider": "Fastly",
+      "claim": "Support resources",
+      "value": "Support page lists documentation, Fastly Community, Fastly Academy and the Fiddle testing tool",
+      "quote": "Documentation ... Everything you'll ever need to know on how to use Fastly ... Fastly Community ... Fastly Academy ... Fiddle Testing Tool",
+      "source_url": "https://www.fastly.com/support",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "bunny-pricing",
+      "provider": "bunny.net",
+      "claim": "Standard and volume network bandwidth pricing",
+      "value": "Standard network (119 PoPs): Europe & North America $0.01/GB, South America $0.045/GB, Asia & Oceania $0.03/GB, Middle East & Africa $0.06/GB. Volume network (10 PoPs): first 500 TB $0.005/GB, 500 TB-1 PB $0.004/GB, 1 PB-2 PB $0.002/GB, from 2 PB+ contact us. $1 monthly minimum.",
+      "quote": "Standard network 119 PoPs ... Europe & North America $0.01/GB ... South America $0.045/GB ... Asia & Oceania $0.03/GB ... Middle East & Africa $0.06/GB ... Volume network 10 PoPs ... First 500 TB $0.005/GB ... 500 TB - 1 PB $0.004/GB ... 1 PB - 2 PB $0.002/GB ... From 2 PB+ Contact us ... $1 monthly minimum.",
+      "source_url": "https://bunny.net/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "bunny-features-pricing",
+      "provider": "bunny.net",
+      "claim": "Pricing rules and included features",
+      "value": "$1 monthly minimum, replication zones, no request fees, multiple payment options, all features included at no extra charge, overcharge protection with monthly bandwidth limits",
+      "quote": "$1 Monthly Minimum ... Replication Zones ... No Request Fees: Only pay for the bandwidth you actually use. ... Multiple Payment Options ... All Features Included: Use all our unique features at no extra charge. ... Overcharge Protection: Protect your account with monthly bandwidth limits.",
+      "source_url": "https://bunny.net/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "bunny-trial",
+      "provider": "bunny.net",
+      "claim": "Free trial terms",
+      "value": "14-day free trial, no credit card required",
+      "quote": "Start your 14-day FREE trial ... No credit card required. Complete setup in 2 minutes.",
+      "source_url": "https://bunny.net/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "bunny-cdn-features",
+      "provider": "bunny.net",
+      "claim": "CDN features and network figures",
+      "value": "24/7 customer support, advanced caching, edge rules, flexible pricing, real-time monitoring, optimized for video, free Let's Encrypt SSL, instant cache purging, real-time log forwarding, DDoS protection; 119 global PoPs, 250 Tbps+ network capacity and 24 ms average global latency (vendor figures)",
+      "quote": "24/7 Customer Support ... Advanced Caching ... Edge Rules ... Flexible Pricing ... Real-Time Monitoring ... Optimized for Video ... 119 Global PoPs ... 250 Tbps+ Network Capacity ... 24 ms Avg. Global Latency ... Easy Let's Encrypt SSL ... Instant Cache Purging ... Real-Time Log Forwarding ... Real-Time Monitoring ... Edge Rules ... Powerful Security",
+      "source_url": "https://bunny.net/cdn/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "bunny-docs",
+      "provider": "bunny.net",
+      "claim": "How a Pull Zone works and documented features",
+      "value": "A Pull Zone connects an origin server to the Bunny CDN network; requests route to the nearest edge, cached content serves immediately, and uncached content is fetched from origin, cached and delivered. Documented features include Origin Shield, edge rules, token authentication, WebSocket support, Perma-Cache and logging/analytics.",
+      "quote": "A Pull Zone connects your origin server to the Bunny CDN network. When a user requests content: 1. The request routes to the nearest edge location 2. If cached, the content serves immediately from the edge 3. If not cached, the edge fetches from your origin, caches the response, and delivers it ... Origin Shield ... Edge Rules ... Token authentication ... WebSocket support ... Perma-Cache ... Logging and analytics",
+      "source_url": "https://bunny.net/docs/cdn/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "keycdn-pricing",
+      "provider": "KeyCDN",
+      "claim": "Regional volume pricing",
+      "value": "North America/Europe: first 10 TB $0.04/GB, next 40 TB $0.03/GB, next 50 TB $0.02/GB, over 100 TB $0.01/GB. Asia/Oceania: $0.08, $0.06, $0.04, $0.02. Africa/Latin America: $0.10, $0.08, $0.06, $0.04.",
+      "quote": "North America Europe: First 10 TB per month $0.04/GB, Next 40 TB per month $0.03/GB, Next 50 TB per month $0.02/GB, Over 100 TB per month $0.01/GB ... Asia Oceania: $0.08/GB, $0.06/GB, $0.04/GB, $0.02/GB ... Africa Latin America: $0.10/GB, $0.08/GB, $0.06/GB, $0.04/GB",
+      "source_url": "https://www.keycdn.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "keycdn-fees",
+      "provider": "KeyCDN",
+      "claim": "Fees, minimums, zones and support",
+      "value": "No request charges (unlimited HTTP and HTTPS requests); $4 monthly minimum charge; $49 minimum payment; first 3 zones free, each additional zone $1/month; 24/7 support at no extra cost",
+      "quote": "No request charges: Our pricing includes unlimited HTTP and HTTPS requests ... minimum charge is $4 per month ... Is there a minimum payment? Yes, the minimum payment is $49. ... The first 3 Zones are included for free. Each additional Zone is $1 per month. ... 24/7 support: Our professional technical support team is available 24 hours a day, 7 days a week for all customers at no additional cost.",
+      "source_url": "https://www.keycdn.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "keycdn-storage",
+      "provider": "KeyCDN",
+      "claim": "Optional services pricing",
+      "value": "Push-zone storage $0.12/GB first 500 GB, $0.08/GB next 500 GB, $0.04/GB above 1 TB; log forwarding $1/day; image processing $0.40 per 1,000 operations",
+      "quote": "Storage: First 500 GB per month $0.12/GB, Next 500 GB per month $0.08/GB, Above 1 TB per month $0.04/GB ... Log forwarding costs $1 per day. ... Image Processing costs $0.40 per 1,000 operations.",
+      "source_url": "https://www.keycdn.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "keycdn-features",
+      "provider": "KeyCDN",
+      "claim": "Delivery, security and zone features",
+      "value": "HTTP/2, IPv6, header control, log forwarding, gzip compression, byte-range requests, HTTP Live Streaming, image processing; Let's Encrypt TLS, custom TLS, secure token, OCSP stapling, block bad bots, DDoS protection, access rules, two-factor authentication; pull zones support Instant Purge, Origin Shield, Cache-Control, strip cookies, custom robots.txt, query strings, Brotli; push zones add FTP(S) upload, FTP subusers, rsync transfer, directory listing, image hosting, large files",
+      "quote": "HTTP/2 ... IPv6 Support ... Header Control ... Log Forwarding ... Gzip Compression ... Byte-range Requests ... HTTP Live Streaming ... Image Processing ... Let's Encrypt TLS ... Custom TLS ... Secure Token ... OCSP Stapling ... Block Bad Bots ... DDoS Protection ... Access Rules ... Two-Factor Authentication ... Instant Purge ... Origin Shield ... Cache-Control ... Strip Cookies ... Custom Robots.txt ... Query Strings ... Brotli Compression ... FTP(S) Upload ... FTP Subusers ... Rsync Transfer ... Directory Listing ... Image Hosting ... Large Files",
+      "source_url": "https://www.keycdn.com/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "keycdn-pos",
+      "provider": "KeyCDN",
+      "claim": "Network size and deployment behaviour",
+      "value": "60+ data centers in 40+ countries across six continents; configuration updates deploy in a few minutes; no contract required",
+      "quote": "We have 60+ data centers in 40+ countries spread across 6 continents. ... Configuration updates only take a few minutes to be deployed across the globe. ... No contract required",
+      "source_url": "https://www.keycdn.com/cdn-services",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "keycdn-setup",
+      "provider": "KeyCDN",
+      "claim": "Pull zone setup steps",
+      "value": "Log in to the KeyCDN dashboard, open Zones, click Add Zone, set Zone Type to pull, define the origin URL and save; default settings work for most use cases",
+      "quote": "Log in to the KeyCDN dashboard. In the left navigation sidebar click Zones. Click Add Zone. Set the Zone Type as pull. Define the Origin URL ... Click Save. These are the minimal steps in order to have a working Zone. The default settings work for most use cases.",
+      "source_url": "https://www.keycdn.com/support/create-a-pull-zone",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gcdn-pricing-overview",
+      "provider": "Google Cloud CDN",
+      "claim": "Pricing components",
+      "value": "Cache data transfer out $0.02-$0.20 per GiB; cache fill $0.01-$0.04 per GiB; HTTP/HTTPS cache lookup requests $0.0075 per 10,000; requests to external backends at Compute Engine internet data transfer out rates; image optimization $3.50 per 10,000",
+      "quote": "Cache data transfer out $0.02-$0.20 per GiB ... Cache fill $0.01-$0.04 per GiB ... HTTP/HTTPS cache lookup requests $0.0075 / 10,000 count ... Requests sent from Cloud CDN to external backends: Compute Engine internet data transfer out rates ... Cloud CDN image optimization $3.50 / 10,000 count",
+      "source_url": "https://cloud.google.com/cdn/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gcdn-dto",
+      "provider": "Google Cloud CDN",
+      "claim": "Cache data transfer out by destination and volume",
+      "value": "North America and Europe: $0.08/GiB for 0-10 TiB, $0.055/GiB for 10-150 TiB, $0.03/GiB for 150-1,000 TiB, $0.02/GiB above 1,000 TiB; Asia Pacific $0.09/GiB; Oceania $0.11/GiB; South America $0.09/GiB; China $0.20/GiB (0-10 TiB tiers)",
+      "quote": "North America (including Hawaii): 0 byte to 10 tebibyte $0.08 / 1 gibibyte ... 10 tebibyte to 150 tebibyte $0.055 ... 150 tebibyte to 1,000 tebibyte $0.03 ... 1,000 tebibyte and above $0.02 ... Europe: 0 byte to 10 tebibyte $0.08 ... Asia Pacific ... $0.09 ... Oceania ... $0.11 ... South America ... $0.09 ... China ... $0.20",
+      "source_url": "https://cloud.google.com/cdn/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gcdn-fill",
+      "provider": "Google Cloud CDN",
+      "claim": "Cache fill pricing",
+      "value": "Within North America or Europe $0.01/GiB; within each of Asia Pacific, South America, Middle East, Africa and Oceania $0.02/GiB; inter-region cache fill $0.04/GiB",
+      "quote": "Within North America or Europe (including Hawaii) $0.01 / 1 gibibyte ... Within each of Asia Pacific, South America, Middle East, Africa, and Oceania (including Hong Kong) $0.02 / 1 gibibyte ... Inter-region cache fill (for example: between Asia Pacific and North America) $0.04 / 1 gibibyte",
+      "source_url": "https://cloud.google.com/cdn/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gcdn-example",
+      "provider": "Google Cloud CDN",
+      "claim": "Official pricing example",
+      "value": "500 GiB cache data transfer out in North America ($40.00) + 25 GiB cache fill ($0.25) + 5,000,000 cache lookup requests ($3.75) = about $44.00",
+      "quote": "500 GiB cache data transfer out * $0.08 per GiB = $40.00 ... 25 GiB fill * $0.01 per GiB = $0.25 ... 5,000,000 operations ... $0.0075 per 10,000 operations ... = $3.75 ... Total ~$44.00",
+      "source_url": "https://cloud.google.com/cdn/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gcdn-overview",
+      "provider": "Google Cloud CDN",
+      "claim": "How Cloud CDN works and rules",
+      "value": "Cloud CDN uses Google's global edge network and works with the global external Application Load Balancer or classic Application Load Balancer; documents cache hits, misses and partial hits from byte-range requests, cache invalidation, eviction and expiration policies, and Google-managed SSL certificates",
+      "quote": "Cloud CDN (Content Delivery Network) uses Google's global edge network to serve content closer to users ... Cloud CDN works with the global external Application Load Balancer or the classic Application Load Balancer ... A partial hit occurs when a request is served partially from cache and partially from a backend. This can happen if only part of the requested content is stored in a Cloud CDN cache, as described in Support for byte range requests. ... To remove an item from a cache, you can invalidate cached content ... Support for Google-managed SSL certificates",
+      "source_url": "https://cloud.google.com/cdn/docs/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gcdn-setup",
+      "provider": "Google Cloud CDN",
+      "claim": "Setup guides",
+      "value": "Setup guides cover managed instance group backend, Cloud Storage backend bucket, Cloud Run/Cloud Run functions/App Engine, third-party object storage, external backend via internet NEG, GKE Gateway and GKE Ingress",
+      "quote": "Use the following guides to set up Cloud CDN: With a managed instance group backend; With a Cloud Storage backend bucket; With Cloud Run, Cloud Run functions, or App Engine; With third-party object storage; With an external backend by using an internet NEG; With Google Kubernetes Engine Gateway; With Google Kubernetes Engine by configuring Ingress features",
+      "source_url": "https://cloud.google.com/cdn/docs/using-cdn",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gcdn-support",
+      "provider": "Google Cloud CDN",
+      "claim": "Google Cloud Customer Care support plans",
+      "value": "Every Google Cloud customer, including free trials, gets Basic Support (documentation, community forums, billing assistance, Active Assist); Standard Support has a minimum spend of $29.00 or 3% of monthly Cloud charges, whichever is higher",
+      "quote": "Every Google Cloud customer—including those on a free trial—gets Basic Support. This includes access to documentation, community forums, billing assistance, and Active Assist. ... Standard Support ... Minimum spend of $29.00 ... or 3% of monthly Cloud charges. Charges will be at least the minimum charge of $29.00 or the result of the calculation, whichever is higher.",
+      "source_url": "https://cloud.google.com/support",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

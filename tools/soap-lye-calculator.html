@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soap Lye Calculator — Free NaOH &amp; KOH Saponification Tool | Fieldnote</title>
+<meta name="description" content="Free soap lye calculator: enter oil weights from a fixed oil table, adjust the editable SAP values, choose NaOH or KOH, superfat and water ratio to get lye weight, water weight and a plain-language batch breakdown. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/soap-lye-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Soap Lye Calculator — Free NaOH &amp; KOH Saponification Tool | Fieldnote">
+<meta property="og:description" content="Free soap lye calculator: enter oil weights from a fixed oil table, adjust the editable SAP values, choose NaOH or KOH, superfat and water ratio to get lye weight, water weight and a plain-language batch breakdown. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/soap-lye-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Soap Lye Calculator — Free NaOH &amp; KOH Saponification Tool | Fieldnote">
+<meta name="twitter:description" content="Free soap lye calculator: enter oil weights from a fixed oil table, adjust the editable SAP values, choose NaOH or KOH, superfat and water ratio to get lye weight, water weight and a plain-language batch breakdown. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 15px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note.danger{background:#FDECEC;border-left-color:#9B1C1C;color:#5F1414}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data input[type="number"]{font-size:14.5px;padding:6px 8px;border-radius:8px;border:1.5px solid #CFC8BA;background:#FFFDF5;text-align:right;min-width:74px}
+.oil-name{font-weight:700;white-space:nowrap}
+.oil-table td:first-child,.oil-table th:first-child{padding-left:10px}
+.oil-table td:last-child,.oil-table th:last-child{padding-right:10px}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+.safety-list{list-style:none;margin:0;display:grid;gap:7px}
+.safety-list li{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:start}
+.safety-list .mark{color:#9B1C1C;font-weight:800}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:560px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+  table.data input[type="number"]{font-size:14px;min-width:64px;padding:5px 6px}
+  .oil-name{white-space:normal}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Soap Lye Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Soap making calculator · No sign-up</div>
+      <h1>Soap Lye Calculator</h1>
+      <p class="lede">Work out how much sodium hydroxide (NaOH) or potassium hydroxide (KOH) and water a soap recipe needs from your oil weights, superfat and water ratio — with an editable SAP table and a plain-language batch breakdown.</p>
+      <p class="hero-note">Built for cold-process and liquid-soap planning. Enter grams for each oil, adjust saponification values if your supplier publishes different numbers, then read the lye weight, water weight and batch total. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your recipe</h2>
+          <p class="panel-sub">Results update as you type. SAP values are in mg KOH per gram of oil.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="lye-type">Lye type</label>
+              <select id="lye-type">
+                <option value="NaOH" selected>Sodium hydroxide (NaOH) — bar soap</option>
+                <option value="KOH">Potassium hydroxide (KOH) — liquid or soft soap</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="superfat">Superfat (%)</label>
+              <input id="superfat" type="number" inputmode="decimal" step="0.1" min="0" max="20" value="5" placeholder="5">
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label" id="sf-presets-label">Superfat presets</span>
+            <div class="preset-row" role="group" aria-labelledby="sf-presets-label">
+              <button type="button" class="preset-btn" data-sf="0" aria-pressed="false">0%</button>
+              <button type="button" class="preset-btn" data-sf="5" aria-pressed="true">5%</button>
+              <button type="button" class="preset-btn" data-sf="8" aria-pressed="false">8%</button>
+            </div>
+            <span class="hint">Superfat is the share of oils left unsaponified as a safety margin. Most bar-soap recipes use 5%–8%; 0% leaves no margin.</span>
+          </div>
+
+          <div class="field">
+            <label for="water-ratio">Water ratio (% of total oil weight)</label>
+            <input id="water-ratio" type="number" inputmode="decimal" step="0.1" min="15" max="50" value="33" placeholder="33">
+            <span class="hint">Water weight = total oil weight × water ratio ÷ 100. Common bar-soap recipes use roughly 25%–38% water as a percentage of oils. Check your recipe source for the water style you intend.</span>
+          </div>
+
+          <div class="field">
+            <span class="field-label" id="wr-presets-label">Water ratio presets</span>
+            <div class="preset-row" role="group" aria-labelledby="wr-presets-label">
+              <button type="button" class="preset-btn" data-wr="25" aria-pressed="false">25%</button>
+              <button type="button" class="preset-btn" data-wr="30" aria-pressed="false">30%</button>
+              <button type="button" class="preset-btn" data-wr="33" aria-pressed="true">33%</button>
+              <button type="button" class="preset-btn" data-wr="38" aria-pressed="false">38%</button>
+            </div>
+          </div>
+
+          <div class="form-subhead">Oil table and SAP values</div>
+          <p class="hint" style="margin-bottom:8px">Enter grams for the oils you are using; leave unused oils blank. SAP values are editable — replace them with the numbers from your oil supplier's specification sheet if they differ.</p>
+          <div class="table-scroll">
+            <table class="data oil-table" id="oil-table">
+              <caption class="visually-hidden">Oil weights and editable saponification values</caption>
+              <thead>
+                <tr><th scope="col">Oil</th><th scope="col" class="num">Weight (g)</th><th scope="col" class="num">SAP (mg KOH/g)</th><th scope="col" class="num">Default SAP</th><th scope="col" class="num">Lye share (g)</th></tr>
+              </thead>
+              <tbody id="oil-rows">
+                <tr data-oil="Coconut Oil" data-default-sap="257"><td class="oil-name">Coconut Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-0-g" aria-label="Coconut Oil weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-0-sap" aria-label="Coconut Oil SAP value" value="257"></td><td class="num">257</td><td class="num" id="oil-0-lye">—</td></tr>
+                <tr data-oil="Palm Oil" data-default-sap="199"><td class="oil-name">Palm Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-1-g" aria-label="Palm Oil weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-1-sap" aria-label="Palm Oil SAP value" value="199"></td><td class="num">199</td><td class="num" id="oil-1-lye">—</td></tr>
+                <tr data-oil="Olive Oil" data-default-sap="190"><td class="oil-name">Olive Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-2-g" aria-label="Olive Oil weight in grams" placeholder="0" value="1000"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-2-sap" aria-label="Olive Oil SAP value" value="190"></td><td class="num">190</td><td class="num" id="oil-2-lye">—</td></tr>
+                <tr data-oil="Castor Oil" data-default-sap="180"><td class="oil-name">Castor Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-3-g" aria-label="Castor Oil weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-3-sap" aria-label="Castor Oil SAP value" value="180"></td><td class="num">180</td><td class="num" id="oil-3-lye">—</td></tr>
+                <tr data-oil="Shea Butter" data-default-sap="179"><td class="oil-name">Shea Butter</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-4-g" aria-label="Shea Butter weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-4-sap" aria-label="Shea Butter SAP value" value="179"></td><td class="num">179</td><td class="num" id="oil-4-lye">—</td></tr>
+                <tr data-oil="Sunflower Oil" data-default-sap="189"><td class="oil-name">Sunflower Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-5-g" aria-label="Sunflower Oil weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-5-sap" aria-label="Sunflower Oil SAP value" value="189"></td><td class="num">189</td><td class="num" id="oil-5-lye">—</td></tr>
+                <tr data-oil="Avocado Oil" data-default-sap="187"><td class="oil-name">Avocado Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-6-g" aria-label="Avocado Oil weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-6-sap" aria-label="Avocado Oil SAP value" value="187"></td><td class="num">187</td><td class="num" id="oil-6-lye">—</td></tr>
+                <tr data-oil="Sweet Almond Oil" data-default-sap="190"><td class="oil-name">Sweet Almond Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-7-g" aria-label="Sweet Almond Oil weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-7-sap" aria-label="Sweet Almond Oil SAP value" value="190"></td><td class="num">190</td><td class="num" id="oil-7-lye">—</td></tr>
+                <tr data-oil="Cocoa Butter" data-default-sap="194"><td class="oil-name">Cocoa Butter</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-8-g" aria-label="Cocoa Butter weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-8-sap" aria-label="Cocoa Butter SAP value" value="194"></td><td class="num">194</td><td class="num" id="oil-8-lye">—</td></tr>
+                <tr data-oil="Canola Oil" data-default-sap="182"><td class="oil-name">Canola Oil</td><td class="num"><input type="number" inputmode="decimal" step="1" min="0" id="oil-9-g" aria-label="Canola Oil weight in grams" placeholder="0"></td><td class="num"><input type="number" inputmode="decimal" step="1" min="100" max="300" id="oil-9-sap" aria-label="Canola Oil SAP value" value="182"></td><td class="num">182</td><td class="num" id="oil-9-lye">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate lye</button>
+            <button type="button" class="btn ghost small" id="example1-btn">Load example 1</button>
+            <button type="button" class="btn ghost small" id="example2-btn">Load example 2</button>
+            <button type="button" class="btn ghost small" id="reset-btn">Reset defaults</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The batch breakdown</h2>
+          <p class="panel-sub" id="results-sub">For 1,000 g olive oil, 5% superfat, 33% water ratio and NaOH.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k" id="out-lye-label">Lye weight (NaOH)</div>
+              <div class="v" id="out-lye">—</div>
+              <div class="s" id="out-lye-sub">At the chosen superfat</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Water weight</div>
+              <div class="v" id="out-water">—</div>
+              <div class="s" id="out-water-sub">Water ratio of total oils</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total oil weight</div>
+              <div class="v" id="out-oils">—</div>
+              <div class="s" id="out-oils-sub">Sum of oil weights</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total batch weight</div>
+              <div class="v" id="out-batch">—</div>
+              <div class="s">Oils + lye + water</div>
+            </div>
+            <div class="stat">
+              <div class="k">Lye at 0% superfat</div>
+              <div class="v" id="out-lye0">—</div>
+              <div class="s" id="out-lye0-sub">Before the superfat discount</div>
+            </div>
+            <div class="stat">
+              <div class="k">Lye concentration</div>
+              <div class="v" id="out-conc">—</div>
+              <div class="s">Lye as a share of lye + water</div>
+            </div>
+          </div>
+
+          <div class="note danger" id="safety-note">
+            <strong>Safety first:</strong> lye is caustic. Wear safety goggles and chemical-resistant gloves, work in a well-ventilated area, and always add lye to water — never water to lye. Keep children and pets away, and cure bar soap for 4–6 weeks before use. This calculator gives estimates for planning, not professional advice.
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Soap recipe breakdown by oil</caption>
+              <thead>
+                <tr><th scope="col">Oil</th><th scope="col" class="num">Weight (g)</th><th scope="col" class="num">Share of oils</th><th scope="col" class="num">SAP</th><th scope="col" class="num">Lye contribution (g)</th></tr>
+              </thead>
+              <tbody id="breakdown-body">
+                <tr><td colspan="5">Enter oil weights to see the breakdown.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">Lye and water weights are estimates calculated from the oil weights and SAP values you enter. Weigh lye on a scale accurate to at least 0.1 g, follow a tested recipe from a reputable soapmaking reference, and make a small test batch before scaling up.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the soap lye calculator works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>Each oil has a saponification value (SAP) in milligrams of potassium hydroxide (KOH) needed to saponify one gram of that oil. The calculator multiplies each oil's weight in grams by its SAP and divides by 1,000 to get the KOH equivalent for that oil, then adds the oils together: <strong>KOH equivalent (g) = Σ (oil grams × SAP ÷ 1,000)</strong>.</p>
+          <p>For NaOH recipes the KOH equivalent is converted using the molar mass ratio of sodium hydroxide (40.00 g/mol) to potassium hydroxide (56.1056 g/mol): <strong>NaOH = KOH equivalent × 40.00 ÷ 56.1056</strong>. For KOH recipes no conversion is needed.</p>
+        </div>
+        <div class="card">
+          <h3>Superfat and water</h3>
+          <p>The superfat percentage is subtracted from the calculated lye so a share of oils stays unsaponified: <strong>lye weight = lye at 0% superfat × (1 − superfat ÷ 100)</strong>. Water is set as a percentage of total oil weight: <strong>water weight = total oils × water ratio ÷ 100</strong>. Total batch weight = oils + lye + water. Lye concentration = lye ÷ (lye + water) × 100.</p>
+        </div>
+        <div class="card">
+          <h3>Editable SAP table</h3>
+          <p>The default SAP values are typical reference figures for common soapmaking oils, rounded to whole mg KOH per gram: coconut 257, palm 199, olive 190, castor 180, shea butter 179, sunflower 189, avocado 187, sweet almond 190, cocoa butter 194 and canola 182. Real values vary by supplier, batch and refinement, so edit the SAP cell for any oil to match your supplier's specification sheet — the results update immediately.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Weights are in grams; enter each oil separately. Leave oils you are not using blank.</li>
+            <li>The formula assumes pure NaOH or pure KOH flakes or beads at 100% strength. If your lye is a different purity, adjust the result or the recipe with a soapmaking reference.</li>
+            <li>Superfat is applied as a percentage discount on lye, not as a specific added oil. If your recipe adds a superfatting oil after trace, account for it in your process notes.</li>
+            <li>Water ratio is water as a percentage of total oil weight, not water-to-lye ratio. Add water for dissolving lye only as your recipe specifies; this tool does not model additives, fragrance, milk or other liquids.</li>
+            <li>Always follow the safety instructions on your lye supplier's label and a tested recipe.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two batches you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: 1,000 g olive oil bar soap (NaOH)</h3>
+          <p>Olive oil 1,000 g at SAP 190, superfat 5%, water ratio 33%, lye type NaOH.</p>
+          <ul>
+            <li>KOH equivalent: 1,000 g × 190 ÷ 1,000 = <strong>190.00 g</strong></li>
+            <li>NaOH at 0% superfat: 190.00 × 40.00 ÷ 56.1056 = <strong>135.46 g</strong></li>
+            <li>Lye at 5% superfat: 135.46 × 0.95 = <strong>128.69 g NaOH</strong></li>
+            <li>Water: 1,000 g × 33% = <strong>330.00 g</strong></li>
+            <li>Total batch weight: 1,000 + 128.69 + 330.00 = <strong>1,458.69 g</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: 1,000 g coconut and olive blend (KOH)</h3>
+          <p>Coconut oil 500 g at SAP 257, olive oil 500 g at SAP 190, superfat 6%, water ratio 30%, lye type KOH.</p>
+          <ul>
+            <li>KOH equivalent: (500 × 257 + 500 × 190) ÷ 1,000 = 128.50 + 95.00 = <strong>223.50 g</strong></li>
+            <li>KOH at 6% superfat: 223.50 × 0.94 = <strong>210.09 g KOH</strong></li>
+            <li>Water: 1,000 g × 30% = <strong>300.00 g</strong></li>
+            <li>Total batch weight: 1,000 + 210.09 + 300.00 = <strong>1,510.09 g</strong></li>
+          </ul>
+          <p>Use the Load example 1 and Load example 2 buttons above to fill these values and confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="safety-heading">
+      <div class="sec-head"><h2 id="safety-heading">Soap making safety</h2><span>Read before you mix lye</span></div>
+      <div class="card">
+        <ul class="safety-list">
+          <li><span class="mark" aria-hidden="true">!</span><span><strong>Protect your skin and eyes.</strong> Wear chemical-resistant gloves, safety goggles or a face shield, long sleeves and closed shoes. Lye can cause severe chemical burns.</span></li>
+          <li><span class="mark" aria-hidden="true">!</span><span><strong>Ventilate.</strong> Mix lye solution in a well-ventilated area; the fumes are irritating. Keep your face back from the container.</span></li>
+          <li><span class="mark" aria-hidden="true">!</span><span><strong>Add lye to water, never water to lye.</strong> Sprinkle lye slowly into the water while stirring, and never pour water onto dry lye — it can erupt.</span></li>
+          <li><span class="mark" aria-hidden="true">!</span><span><strong>Use the right containers and scale.</strong> Mix lye in heat-safe glass, stainless steel or heavy-duty plastic — not aluminum. Weigh ingredients on a scale accurate to at least 0.1 g.</span></li>
+          <li><span class="mark" aria-hidden="true">!</span><span><strong>Keep it away from children and pets</strong> while mixing and curing, and label containers clearly. If lye touches skin, rinse with plenty of cool water and seek medical advice.</span></li>
+          <li><span class="mark" aria-hidden="true">!</span><span><strong>Cure and test.</strong> Bar soap is normally cured for 4–6 weeks before use. Check the pH or zap-test a small batch before using or selling any soap.</span></li>
+        </ul>
+        <p class="hint" style="margin-top:12px">This calculator is an educational planning tool and not professional, medical or safety advice. Recipe safety depends on your ingredients, process and equipment — follow your lye and oil suppliers' instructions and a trusted soapmaking reference.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your soap supplies and tools organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Track what you own, what it cost and when each warranty ends. The same structure works for a soap bench: record your scale, stick blender, molds, thermometer and oils, with purchase dates, costs and warranty end dates in one Excel workbook.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free tools · No email required</div>
+          <h3>More free Fieldnote calculators</h3>
+          <p>Browse the rest of the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var KOH_MOLAR_MASS = 56.1056;
+  var NAOH_MOLAR_MASS = 40.00;
+  var NAOH_FACTOR = NAOH_MOLAR_MASS / KOH_MOLAR_MASS;
+
+  function parseRequired(value, label) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      errors.push(label + " is required.");
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var lyeType = src.lyeType === "KOH" ? "KOH" : src.lyeType === "NaOH" ? "NaOH" : null;
+  if (!lyeType) errors.push("Lye type must be NaOH or KOH.");
+
+  var superfat = parseRequired(src.superfat, "Superfat");
+  if (superfat !== null) {
+    if (superfat < 0) errors.push("Superfat cannot be negative.");
+    else if (superfat > 20) errors.push("Superfat must be 20% or less.");
+    else if (superfat === 0) warnings.push("Superfat is 0%, which leaves no safety margin for unsaponified oils. Most bar-soap recipes use 5%–8%; confirm your recipe before making soap.");
+    else if (superfat < 3) warnings.push("Superfat is below 3%. That is a lean recipe — check that it matches the recipe you intend to follow.");
+    else if (superfat > 10) warnings.push("Superfat is above 10%. High superfat can make softer bars and shorten shelf life; confirm your recipe.");
+  }
+
+  var waterRatio = parseRequired(src.waterRatio, "Water ratio");
+  if (waterRatio !== null) {
+    if (waterRatio < 15) errors.push("Water ratio must be at least 15% of oil weight.");
+    else if (waterRatio > 50) errors.push("Water ratio must be 50% of oil weight or less.");
+    else if (waterRatio < 25) warnings.push("Water ratio is below 25% of oil weight. The batter may be thick and trace quickly — check your recipe's water style.");
+    else if (waterRatio > 40) warnings.push("Water ratio is above 40% of oil weight. Softer bars and a longer cure are likely; confirm your recipe.");
+  }
+
+  var oilsIn = Array.isArray(src.oils) ? src.oils : [];
+  if (oilsIn.length === 0) {
+    errors.push("Add at least one oil with a weight in grams.");
+  }
+
+  var oils = [];
+  var totalOilG = 0;
+  var totalKohG = 0;
+  var factor = lyeType === "KOH" ? 1 : NAOH_FACTOR;
+  var sfDiscount = superfat === null ? 1 : (1 - superfat / 100);
+
+  for (var i = 0; i < oilsIn.length; i++) {
+    var oil = oilsIn[i] || {};
+    var name = oil.name ? String(oil.name) : "Oil " + (i + 1);
+    var rawG = oil.grams === null || oil.grams === undefined ? "" : String(oil.grams).trim();
+    var grams = 0;
+    if (rawG !== "") {
+      var g = Number(rawG);
+      if (!isFinite(g)) errors.push(name + " weight must be a number.");
+      else if (g < 0) errors.push(name + " weight cannot be negative.");
+      else if (g > 100000) errors.push(name + " weight must be 100,000 g or less.");
+      else grams = g;
+    }
+    var sap = parseRequired(oil.sap, name + " SAP");
+    if (sap !== null) {
+      if (sap < 100 || sap > 300) errors.push(name + " SAP must be between 100 and 300 mg KOH/g.");
+    }
+    oils.push({ name: name, grams: grams, sap: sap });
+    totalOilG += grams;
+    if (sap !== null) totalKohG += grams * sap / 1000;
+  }
+
+  if (oilsIn.length > 0 && totalOilG <= 0 && errors.length === 0) {
+    errors.push("Enter a weight greater than 0 for at least one oil.");
+  }
+  if (lyeType === "KOH") {
+    warnings.push("KOH makes liquid or soft soap rather than hard bar soap. Use NaOH for bar recipes unless your recipe calls for KOH.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var lyeAtZeroG = totalKohG * factor;
+  var lyeWeightG = lyeAtZeroG * sfDiscount;
+  var waterWeightG = totalOilG * waterRatio / 100;
+  var totalBatchG = totalOilG + lyeWeightG + waterWeightG;
+  var lyeConcentrationPct = lyeWeightG + waterWeightG > 0 ? lyeWeightG / (lyeWeightG + waterWeightG) * 100 : 0;
+  var waterToLyeRatio = lyeWeightG > 0 ? waterWeightG / lyeWeightG : 0;
+  var oilBreakdown = oils.map(function (o) {
+    var kohG = o.grams * (o.sap || 0) / 1000;
+    return {
+      name: o.name,
+      grams: o.grams,
+      sap: o.sap,
+      sharePct: totalOilG > 0 ? o.grams / totalOilG * 100 : 0,
+      kohEquivalentG: kohG,
+      lyeG: kohG * factor * sfDiscount
+    };
+  });
+
+  var guidance;
+  if (lyeType === "NaOH") {
+    if (superfat >= 5 && superfat <= 8) guidance = "A 5%–8% superfat is the common range for cold-process bar soap. Confirm the water ratio and cure time against the recipe you are following, and always weigh lye on a scale accurate to 0.1 g.";
+    else if (superfat < 5) guidance = "A lean superfat below 5%. Check your recipe source carefully, cure the bars fully, and zap-test before use.";
+    else guidance = "A rich superfat above 8%. Expect a milder but softer bar; check the recipe for shelf-life and cure guidance.";
+  } else {
+    guidance = "KOH is used for liquid or soft soap. Dilute the finished paste only after the cook is complete, and follow a tested liquid-soap recipe for dilution and preservative guidance.";
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      lyeType: lyeType,
+      superfatPct: superfat,
+      waterRatioPct: waterRatio,
+      totalOilG: totalOilG,
+      totalKohEquivalentG: totalKohG,
+      lyeAtZeroSuperfatG: lyeAtZeroG,
+      lyeWeightG: lyeWeightG,
+      waterWeightG: waterWeightG,
+      totalBatchWeightG: totalBatchG,
+      lyeConcentrationPct: lyeConcentrationPct,
+      waterToLyeRatio: waterToLyeRatio,
+      oils: oilBreakdown,
+      guidance: guidance
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var num2 = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num0 = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  var $ = function (id) { return document.getElementById(id); };
+
+  var lyeTypeEl = $("lye-type"), superfatEl = $("superfat"), waterEl = $("water-ratio");
+  var rows = Array.prototype.slice.call(document.querySelectorAll("#oil-rows tr"));
+  var oilInputs = rows.map(function (tr, i) {
+    return { row: tr, name: tr.getAttribute("data-oil"), defaultSap: tr.getAttribute("data-default-sap"), grams: $("oil-" + i + "-g"), sap: $("oil-" + i + "-sap"), lyeCell: $("oil-" + i + "-lye") };
+  });
+  var sfPresets = Array.prototype.slice.call(document.querySelectorAll("[data-sf]"));
+  var wrPresets = Array.prototype.slice.call(document.querySelectorAll("[data-wr]"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  function fmt(x) { return num2.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtG(x) { return fmt(x) + " g"; }
+  function fmtPct(x) { return num2.format(x) + "%"; }
+
+  function setActivePreset(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) { var p = document.createElement("p"); p.textContent = text; msgEl.appendChild(p); });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) { var p = document.createElement("p"); p.textContent = text; warnEl.appendChild(p); });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  function clearOutputs() {
+    ["out-lye", "out-water", "out-oils", "out-batch", "out-lye0", "out-conc"].forEach(function (id) { $(id).textContent = "—"; });
+    $("breakdown-body").innerHTML = '<tr><td colspan="5">Fix the highlighted inputs to see the per-oil breakdown.</td></tr>';
+    oilInputs.forEach(function (o) { o.lyeCell.textContent = "—"; });
+    guidanceEl.textContent = "Fix the input errors to see recipe guidance.";
+  }
+
+  function readInputs() {
+    return {
+      lyeType: lyeTypeEl.value,
+      superfat: superfatEl.value,
+      waterRatio: waterEl.value,
+      oils: oilInputs.map(function (o) { return { name: o.name, grams: o.grams.value, sap: o.sap.value }; })
+    };
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var result = window.calcTool(readInputs());
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid recipe details to see the lye and water breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    var lyeLabel = v.lyeType === "NaOH" ? "Sodium hydroxide (NaOH)" : "Potassium hydroxide (KOH)";
+    $("results-sub").textContent = "For " + fmt(v.totalOilG) + " g total oils, " + fmt(v.superfatPct) + "% superfat, " + fmt(v.waterRatioPct) + "% water ratio and " + v.lyeType + ".";
+
+    $("out-lye-label").textContent = "Lye weight (" + v.lyeType + ")";
+    $("out-lye").textContent = fmtG(v.lyeWeightG);
+    $("out-lye-sub").textContent = lyeLabel + " at " + fmt(v.superfatPct) + "% superfat";
+    $("out-water").textContent = fmtG(v.waterWeightG);
+    $("out-water-sub").textContent = fmt(v.waterRatioPct) + "% of total oil weight";
+    $("out-oils").textContent = fmtG(v.totalOilG);
+    $("out-oils-sub").textContent = "Sum of all oil weights";
+    $("out-batch").textContent = fmtG(v.totalBatchWeightG);
+    $("out-lye0").textContent = fmtG(v.lyeAtZeroSuperfatG);
+    $("out-lye0-sub").textContent = "KOH equivalent " + fmtG(v.totalKohEquivalentG);
+    $("out-conc").textContent = fmtPct(v.lyeConcentrationPct);
+    guidanceEl.textContent = v.guidance;
+
+    var body = $("breakdown-body");
+    body.innerHTML = "";
+    v.oils.forEach(function (o, i) {
+      if (o.grams <= 0) { oilInputs[i].lyeCell.textContent = "—"; return; }
+      oilInputs[i].lyeCell.textContent = fmt(o.lyeG);
+      var tr = document.createElement("tr");
+      var cells = [o.name, fmt(o.grams), fmtPct(o.sharePct), String(o.sap), fmt(o.lyeG)];
+      cells.forEach(function (text, j) {
+        var td = document.createElement("td");
+        td.textContent = text;
+        if (j > 0) td.className = "num";
+        tr.appendChild(td);
+      });
+      body.appendChild(tr);
+    });
+    var totalTr = document.createElement("tr");
+    totalTr.className = "total";
+    [["Total", ""], [fmt(v.totalOilG) + " g", ""], ["100.00%", ""], ["", ""], [fmt(v.lyeWeightG) + " g", ""]].forEach(function (pair, j) {
+      var td = document.createElement("td");
+      td.textContent = pair[0];
+      if (j > 0) td.className = "num";
+      totalTr.appendChild(td);
+    });
+    body.appendChild(totalTr);
+
+    lastSummary = [
+      "Soap lye calculator estimate",
+      "Total oils: " + fmtG(v.totalOilG),
+      "Lye type: " + v.lyeType + " (" + lyeLabel + ")",
+      "Superfat: " + fmt(v.superfatPct) + "%",
+      "Water ratio: " + fmt(v.waterRatioPct) + "% of oil weight",
+      "KOH equivalent at 0% superfat: " + fmtG(v.totalKohEquivalentG),
+      "Lye at 0% superfat: " + fmtG(v.lyeAtZeroSuperfatG),
+      "Lye weight at " + fmt(v.superfatPct) + "% superfat: " + fmtG(v.lyeWeightG),
+      "Water weight: " + fmtG(v.waterWeightG),
+      "Total batch weight: " + fmtG(v.totalBatchWeightG),
+      "Lye concentration: " + fmtPct(v.lyeConcentrationPct),
+      v.oils.filter(function (o) { return o.grams > 0; }).map(function (o) { return o.name + ": " + fmt(o.grams) + " g (SAP " + o.sap + ") -> " + fmt(o.lyeG) + " g lye"; }).join("\n"),
+      "Guidance: " + v.guidance,
+      "Safety: wear goggles and gloves, ventilate, add lye to water — never water to lye. Estimate only; follow a tested recipe and your supplier's instructions."
+    ].join("\n");
+  }
+
+  sfPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var value = parseFloat(btn.getAttribute("data-sf"));
+      superfatEl.value = String(value);
+      setActivePreset(sfPresets, "data-sf", value);
+      calculate();
+    });
+  });
+  wrPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var value = parseFloat(btn.getAttribute("data-wr"));
+      waterEl.value = String(value);
+      setActivePreset(wrPresets, "data-wr", value);
+      calculate();
+    });
+  });
+
+  superfatEl.addEventListener("input", function () { setActivePreset(sfPresets, "data-sf", parseFloat(superfatEl.value)); calculate(); });
+  waterEl.addEventListener("input", function () { setActivePreset(wrPresets, "data-wr", parseFloat(waterEl.value)); calculate(); });
+  lyeTypeEl.addEventListener("change", calculate);
+  oilInputs.forEach(function (o) {
+    o.grams.addEventListener("input", calculate);
+    o.sap.addEventListener("input", calculate);
+  });
+
+  function loadRecipe(lyeType, superfat, water, weights) {
+    lyeTypeEl.value = lyeType;
+    superfatEl.value = String(superfat);
+    waterEl.value = String(water);
+    oilInputs.forEach(function (o, i) {
+      o.grams.value = weights[i] ? String(weights[i]) : "";
+      o.sap.value = o.defaultSap;
+    });
+    setActivePreset(sfPresets, "data-sf", superfat);
+    setActivePreset(wrPresets, "data-wr", water);
+    copyStatus.textContent = "";
+    calculate();
+  }
+
+  $("example1-btn").addEventListener("click", function () { loadRecipe("NaOH", 5, 33, { 2: 1000 }); });
+  $("example2-btn").addEventListener("click", function () { loadRecipe("KOH", 6, 30, { 0: 500, 2: 500 }); });
+  $("reset-btn").addEventListener("click", function () { loadRecipe("NaOH", 5, 33, { 2: 1000 }); });
+  $("calc-btn").addEventListener("click", function () { calculate(); copyStatus.textContent = ""; });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

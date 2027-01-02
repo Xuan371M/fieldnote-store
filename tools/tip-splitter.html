@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tip Splitter — Free Tip Calculator &amp; Bill Splitter | Fieldnote</title>
+<meta name="description" content="Free tip splitter: calculate the tip with 15%, 18%, 20% or 25% presets or a custom rate, split the bill between any number of people, handle sales tax and round up each share. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/tip-splitter.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Tip Splitter — Free Tip Calculator &amp; Bill Splitter | Fieldnote">
+<meta property="og:description" content="Calculate the tip, split the bill between any number of people and round up each share. Free and offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/tip-splitter.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tip Splitter — Free Tip Calculator &amp; Bill Splitter | Fieldnote">
+<meta name="twitter:description" content="Calculate the tip, split the bill between any number of people and round up each share.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Tip Splitter","url":"https://xuan371m.github.io/fieldnote-store/tools/tip-splitter.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Fieldnote"},"description":"Free tip calculator and bill splitter with presets, tax handling and round-up."}</script>
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input:disabled{background:#F1EDE5;color:var(--muted);cursor:not-allowed}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 15px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.check-field{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;min-width:0}
+.check-field input[type="checkbox"]{width:18px;height:18px;margin-top:3px;accent-color:var(--teal-dark);flex:0 0 auto;cursor:pointer}
+.check-field .check-text{display:grid;gap:2px;min-width:0}
+.check-field label{font-size:14px;font-weight:700;cursor:pointer}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Tip Splitter</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Tip calculator &amp; bill splitter · No sign-up</div>
+      <h1>Tip Splitter</h1>
+      <p class="lede">Work out the tip with 15%, 18%, 20% or 25% presets (or your own rate), split the total between any number of people, tip on the pre-tax subtotal if your bill includes sales tax, and round each share up to the next dollar.</p>
+      <p class="hero-note">Handles one person, blank or decimal head counts, and cash-friendly rounding. Runs entirely in your browser.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">The bill</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="field">
+            <label for="bill">Bill amount ($)</label>
+            <input id="bill" type="number" inputmode="decimal" step="0.01" min="0" value="100" placeholder="0">
+          </div>
+
+          <div class="field">
+            <span class="field-label" id="tip-presets-label">Quick tip presets</span>
+            <div class="preset-row" role="group" aria-labelledby="tip-presets-label">
+              <button type="button" class="preset-btn" data-tip="15" aria-pressed="false">15%</button>
+              <button type="button" class="preset-btn" data-tip="18" aria-pressed="false">18%</button>
+              <button type="button" class="preset-btn" data-tip="20" aria-pressed="true">20%</button>
+              <button type="button" class="preset-btn" data-tip="25" aria-pressed="false">25%</button>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="tip">Tip percentage (%)</label>
+              <input id="tip" type="number" inputmode="decimal" step="0.1" min="0" value="20" placeholder="20">
+            </div>
+            <div class="field">
+              <label for="people">Number of people</label>
+              <input id="people" type="number" inputmode="numeric" step="1" min="1" value="2" placeholder="2">
+            </div>
+          </div>
+
+          <div class="check-field">
+            <input id="tax-included" type="checkbox">
+            <div class="check-text">
+              <label for="tax-included">Bill includes sales tax — tip on the pre-tax subtotal</label>
+              <span class="hint">The tax stays in the bill; it just is not tipped.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="tax-rate">Sales tax rate in the bill (%)</label>
+            <input id="tax-rate" type="number" inputmode="decimal" step="0.01" min="0" value="8.25" placeholder="8.25" disabled>
+            <span class="hint">Only used when “Bill includes sales tax” is checked. Leave at 0 if you do not know the rate.</span>
+          </div>
+
+          <div class="check-field" style="margin-top:14px">
+            <input id="round-up" type="checkbox">
+            <div class="check-text">
+              <label for="round-up">Round up each person's share to the next whole dollar</label>
+              <span class="hint">Handy for cash — total collected may be slightly more than the bill.</span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Split the bill</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The split</h2>
+          <p class="panel-sub" id="results-sub">For a $100.00 bill with a 20% tip split between 2 people.</p>
+          <div class="note warn" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Tip amount</div>
+              <div class="v" id="out-tip">$0.00</div>
+              <div class="s" id="out-tip-sub">20% of bill</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total bill</div>
+              <div class="v" id="out-total">$0.00</div>
+              <div class="s">Bill + tip</div>
+            </div>
+            <div class="stat">
+              <div class="k">Per person</div>
+              <div class="v" id="out-per-person">$0.00</div>
+              <div class="s" id="out-per-person-sub">Split between 2 people</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total collected</div>
+              <div class="v" id="out-collected">$0.00</div>
+              <div class="s" id="out-collected-sub">Per person × people</div>
+            </div>
+          </div>
+
+          <div class="note" id="rounding-note" hidden></div>
+          <div class="note" id="tax-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="split-table">
+              <caption class="visually-hidden">Tip and split breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Bill amount</td><td class="num" id="bd-bill">$0.00</td></tr>
+                <tr id="row-pretax" hidden><td>Pre-tax subtotal (tip base)</td><td class="num" id="bd-pretax">$0.00</td></tr>
+                <tr><td id="bd-tip-label">Tip (20%)</td><td class="num" id="bd-tip">$0.00</td></tr>
+                <tr class="sub"><td>Total bill (bill + tip)</td><td class="num" id="bd-total">$0.00</td></tr>
+                <tr><td>People</td><td class="num" id="bd-people">2</td></tr>
+                <tr><td>Per person</td><td class="num" id="bd-per-person">$0.00</td></tr>
+                <tr><td>Total collected</td><td class="num" id="bd-collected">$0.00</td></tr>
+                <tr><td>Difference vs total bill</td><td class="num" id="bd-diff">$0.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint" style="margin-top:10px">Per-person amounts are rounded to the nearest cent unless round-up is on. Total collected is always per person × number of people.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the tip math works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Tip and total</h3>
+          <p>The tip is the tip percentage × the tip base (normally the bill amount). The total bill is the bill plus the tip. Choose a preset button or type any custom percentage — the preset highlight follows your number.</p>
+        </div>
+        <div class="card">
+          <h3>When the bill includes sales tax</h3>
+          <p>Check “Bill includes sales tax” and enter the tax rate to back out the pre-tax subtotal: pre-tax = bill ÷ (1 + rate ÷ 100). The tip is calculated on that pre-tax amount, while the total bill still includes the tax you owe. If the rate is 0, the pre-tax subtotal equals the bill.</p>
+        </div>
+        <div class="card">
+          <h3>Splitting and rounding</h3>
+          <p>Per person = total bill ÷ number of people, rounded to the nearest cent. Total collected = per person × people, so you can see any cent-level difference from the total bill. With round-up on, each share is rounded up to the next whole dollar and the extra is shown as the difference. Decimal head counts are rounded to the nearest person.</p>
+        </div>
+        <div class="card">
+          <h3>Edge cases</h3>
+          <ul>
+            <li><strong>1 person:</strong> the per-person amount equals the total bill (rounded to the nearest cent or up to the next dollar).</li>
+            <li><strong>Blank or 0 people:</strong> tip and total bill still calculate; per-person and total collected show “—” with a prompt to enter at least 1 person.</li>
+            <li><strong>Zero or blank bill:</strong> everything comes out to $0.00 with a prompt to enter a bill amount.</li>
+            <li><strong>Decimals:</strong> bill, tip percentage and tax rate accept decimals; results are formatted to two decimal places.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep the rest of your budget on track</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>Dining out and travel add up faster than you think. Track planned vs actual spending by category and see your debt-free date in one Excel workbook.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>Freelance Tax Set-Aside Cheat Sheet</h3>
+          <p>If you earn freelance income, set taxes aside before the spending starts. The free two-page cheat sheet covers the formula, planning rates and quarterly dates. Traveling? The <a href="../products/travel-planner-printables.html">Travel Planner Printable Pack</a> includes a travel budget page.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Get the free cheat sheet</a>
+            <a class="btn ghost small" href="../products/travel-planner-printables.html">Travel planner</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function fmt(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function num(v) { var n = parseFloat(v); return isFinite(n) ? n : 0; }
+  function round2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+  function trimNum(x) {
+    if (Math.abs(x - Math.round(x)) < 1e-9) return String(Math.round(x));
+    return String(Math.round(x * 100) / 100);
+  }
+  function pctText(x) { return trimNum(x) + "%"; }
+  function signed(x) {
+    if (Math.abs(x) < 0.005) return "$0.00";
+    return (x > 0 ? "+" : "−") + fmt(Math.abs(x));
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var billEl = $("bill"), tipEl = $("tip"), peopleEl = $("people");
+  var taxIncludedEl = $("tax-included"), taxRateEl = $("tax-rate"), roundUpEl = $("round-up");
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), roundingNote = $("rounding-note"), taxNote = $("tax-note");
+
+  function setActivePreset(value) {
+    presets.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute("data-tip")) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(messages) {
+    msgEl.textContent = "";
+    messages.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = messages.length === 0;
+  }
+
+  function calculate() {
+    var billRaw = parseFloat(billEl.value);
+    var bill = isFinite(billRaw) ? Math.max(0, billRaw) : 0;
+    var tipRaw = parseFloat(tipEl.value);
+    var tipPct = isFinite(tipRaw) ? Math.max(0, tipRaw) : 0;
+    var taxIncluded = taxIncludedEl.checked;
+    var taxRaw = parseFloat(taxRateEl.value);
+    var taxRate = isFinite(taxRaw) ? Math.max(0, taxRaw) : 0;
+    var roundUp = roundUpEl.checked;
+    var peopleRaw = parseFloat(peopleEl.value);
+    var peopleValid = isFinite(peopleRaw) && peopleRaw >= 1;
+    var people = peopleValid ? Math.round(peopleRaw) : 0;
+    if (peopleValid && people < 1) people = 1;
+    var peopleRounded = peopleValid && Math.abs(peopleRaw - people) > 1e-9;
+
+    var messages = [];
+    if (isFinite(billRaw) && billRaw < 0) messages.push("Bill amount cannot be negative — using $0.");
+    if (isFinite(tipRaw) && tipRaw < 0) messages.push("Tip percentage cannot be negative — using 0%.");
+    if (peopleRounded) messages.push("Number of people was rounded from " + trimNum(peopleRaw) + " to " + people + ".");
+    if (!peopleValid) messages.push("Enter at least 1 person to split the bill. The tip and total bill are still calculated.");
+    if (bill <= 0) messages.push("Enter a bill amount above $0 to calculate a tip.");
+    showMessages(messages);
+
+    var tipBase = (taxIncluded && taxRate > 0) ? bill / (1 + taxRate / 100) : bill;
+    var tipAmount = tipBase * tipPct / 100;
+    var totalBill = bill + tipAmount;
+
+    var perPerson = null, totalCollected = null, diff = null;
+    if (peopleValid) {
+      var rawPerPerson = totalBill / people;
+      if (roundUp) perPerson = Math.ceil(rawPerPerson - 1e-9);
+      else perPerson = round2(rawPerPerson);
+      totalCollected = round2(perPerson * people);
+      diff = round2(totalCollected - totalBill);
+    }
+
+    $("out-tip").textContent = fmt(tipAmount);
+    $("out-tip-sub").textContent = pctText(tipPct) + " of " + ((taxIncluded && taxRate > 0) ? "pre-tax " + fmt(tipBase) : "bill");
+    $("out-total").textContent = fmt(totalBill);
+    $("out-per-person").textContent = peopleValid ? fmt(perPerson) : "—";
+    $("out-per-person-sub").textContent = peopleValid ? ("Split between " + people + (people === 1 ? " person" : " people")) : "Enter number of people";
+    $("out-collected").textContent = peopleValid ? fmt(totalCollected) : "—";
+    $("out-collected-sub").textContent = peopleValid ? (roundUp ? "Rounded up per person" : "Per person × people") : "Needs at least 1 person";
+
+    $("bd-bill").textContent = fmt(bill);
+    $("row-pretax").hidden = !taxIncluded;
+    $("bd-pretax").textContent = fmt(tipBase);
+    $("bd-tip-label").textContent = "Tip (" + pctText(tipPct) + ")";
+    $("bd-tip").textContent = fmt(tipAmount);
+    $("bd-total").textContent = fmt(totalBill);
+    $("bd-people").textContent = peopleValid ? String(people) : "—";
+    $("bd-per-person").textContent = peopleValid ? fmt(perPerson) : "—";
+    $("bd-collected").textContent = peopleValid ? fmt(totalCollected) : "—";
+    $("bd-diff").textContent = peopleValid ? signed(diff) : "—";
+
+    if (taxIncluded) {
+      taxNote.textContent = "Sales tax inside the bill: " + fmt(Math.max(0, bill - tipBase)) + " (pre-tax subtotal " + fmt(tipBase) + "). The tip is calculated on the pre-tax subtotal; the full bill including tax is still paid.";
+      taxNote.hidden = false;
+    } else {
+      taxNote.hidden = true;
+      taxNote.textContent = "";
+    }
+
+    if (peopleValid) {
+      var note;
+      if (roundUp) {
+        if (diff > 0.005) note = "Rounded up to the next whole dollar per person: " + people + " × " + fmt(perPerson) + " = " + fmt(totalCollected) + ", which is " + fmt(diff) + " more than the total bill.";
+        else note = "Each person's share was already a whole dollar, so rounding up adds nothing — total collected equals the total bill.";
+      } else if (Math.abs(diff) < 0.005) {
+        note = "Per-person shares divide evenly to the cent, so total collected matches the total bill.";
+      } else if (diff < 0) {
+        note = "Each share is rounded to the nearest cent: " + people + " × " + fmt(perPerson) + " = " + fmt(totalCollected) + ", which is " + fmt(Math.abs(diff)) + " less than the total bill. Add a little extra if you want to cover it exactly.";
+      } else {
+        note = "Each share is rounded to the nearest cent: " + people + " × " + fmt(perPerson) + " = " + fmt(totalCollected) + ", which is " + fmt(diff) + " more than the total bill.";
+      }
+      roundingNote.textContent = note;
+      roundingNote.hidden = false;
+    } else {
+      roundingNote.hidden = true;
+      roundingNote.textContent = "";
+    }
+
+    $("results-sub").textContent = bill > 0
+      ? "For a " + fmt(bill) + " bill with a " + pctText(tipPct) + " tip" + (peopleValid ? " split between " + people + (people === 1 ? " person" : " people") : "") + "."
+      : "Enter a bill amount to get started.";
+  }
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var value = parseFloat(btn.getAttribute("data-tip"));
+      tipEl.value = String(value);
+      setActivePreset(value);
+      calculate();
+    });
+  });
+
+  billEl.addEventListener("input", calculate);
+  tipEl.addEventListener("input", function () {
+    var value = parseFloat(tipEl.value);
+    setActivePreset(isFinite(value) ? value : -1);
+    calculate();
+  });
+  peopleEl.addEventListener("input", calculate);
+  roundUpEl.addEventListener("change", calculate);
+  taxIncludedEl.addEventListener("change", function () {
+    taxRateEl.disabled = !taxIncludedEl.checked;
+    calculate();
+  });
+  taxRateEl.addEventListener("input", calculate);
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () {
+    billEl.value = "100";
+    tipEl.value = "20";
+    peopleEl.value = "2";
+    taxIncludedEl.checked = false;
+    taxRateEl.value = "8.25";
+    taxRateEl.disabled = true;
+    roundUpEl.checked = false;
+    setActivePreset(20);
+    calculate();
+  });
+
+  setActivePreset(20);
+  calculate();
+})();
+</script>
+</body>
+</html>

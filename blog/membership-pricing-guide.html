@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership Pricing Guide: Tiers, Annual Plans and Churn-Aware Revenue Math | Fieldnote</title>
+<meta name="description" content="A practical membership pricing guide: how to design tiers, choose between monthly and annual plans, run churn-aware revenue math and build an upgrade path — with worked examples and a review routine.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/membership-pricing-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Membership Pricing Guide: Tiers, Annual Plans and Churn-Aware Revenue Math">
+<meta property="og:description" content="How to design membership tiers, price monthly vs annual plans, run churn-aware revenue math and build an upgrade path — with worked examples.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/membership-pricing-guide.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Membership Pricing Guide: Tiers, Annual Plans and Churn-Aware Revenue Math">
+<meta name="twitter:description" content="How to design membership tiers, price monthly vs annual plans, run churn-aware revenue math and build an upgrade path — with worked examples.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Membership Pricing Guide: Tiers, Annual Plans and Churn-Aware Revenue Math","description":"A practical membership pricing guide: how to design tiers, choose between monthly and annual plans, run churn-aware revenue math and build an upgrade path — with worked examples and a review routine.","image":"https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/membership-pricing-guide.html"},"about":"Membership pricing"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many pricing tiers should a membership have?","acceptedAnswer":{"@type":"Answer","text":"Three tiers is a practical default for most memberships: a low-priced entry tier that makes joining easy, a middle tier that delivers the core outcome and should be the most popular, and a high-priced tier for the small group that wants more access or speed. Start with three, watch which tier members actually choose, and add or remove a tier only when a real segment is unserved."}},{"@type":"Question","name":"Should I offer an annual membership plan?","acceptedAnswer":{"@type":"Answer","text":"Usually yes, if your members stay longer than a few months. An annual plan collects cash upfront and removes eleven monthly renewal decisions. The discount you give should be based on churn math, not habit: on a $29 monthly plan with 5% monthly churn, the expected 12-month revenue from a monthly member is about $266.59, so a $290 annual plan (two months free) still collects more expected revenue over 12 months than monthly billing. Below about 3.4% monthly churn, the same annual discount costs you revenue compared with monthly billing."}},{"@type":"Question","name":"How do I calculate churn-aware revenue for a membership?","acceptedAnswer":{"@type":"Answer","text":"Track monthly recurring revenue (MRR), monthly churn rate and average revenue per account (ARPA). If ARPA is $29 and 5% of members cancel each month, the expected revenue collected over the next 12 months from 100 members is $29 × 100 × (1 − 0.95^12) ÷ 0.05 = $26,659, and 54.04 members remain after 12 months. Lifetime value at an 80% gross margin is $29 × (1 ÷ 0.05) × 0.80 = $464 per member."}},{"@type":"Question","name":"What is a good monthly churn rate for a membership?","acceptedAnswer":{"@type":"Answer","text":"There is no universal benchmark that fits every membership, and any figure you see quoted online should be treated as a rough reference rather than a target. What matters more is your own trend by cohort and by tier: are members who joined three months ago staying longer than members who joined six months ago, and which tier loses members fastest? A low churn rate on a tiny base can hide a problem, while a higher churn rate on a growing base can still produce rising revenue."}},{"@type":"Question","name":"How do I move members to a higher tier?","acceptedAnswer":{"@type":"Answer","text":"Design an upgrade trigger around the moment a member hits the limit of their current tier — for example, they finish the starter library, ask a question the community cannot answer, or want a monthly review. Show the next tier in context at that moment, make the price difference clear, and credit the unused portion of the current month so the first invoice feels fair. Upgrades should be one click, with no need to cancel and rejoin."}},{"@type":"Question","name":"When should I raise membership prices?","acceptedAnswer":{"@type":"Answer","text":"Consider a price increase when the value delivered has clearly grown, when the price has not changed for a year or more, or when delivery costs have risen. Run the churn-aware math first: raising a $29 plan to $39 is a 34.5% increase, so in the long run the higher price still brings in more revenue unless monthly churn rises from 5% to more than about 6.7%. Grandfather existing members for a stated period, give at least 30 days' notice and make it easy to downgrade rather than cancel."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>Membership Pricing Guide</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">Membership pricing</div>
+      <h1>Membership Pricing Guide: Tiers, Annual Plans and Churn-Aware Revenue Math</h1>
+      <p class="dek">Price a membership by the numbers that actually drive it: a simple tier structure, an annual discount grounded in churn math, and an upgrade path that keeps revenue moving without discount games.</p>
+      <p class="byline">By Fieldnote · December 31, 2026 · 13 min read</p>
+      <div class="article-body">
+<p>Most membership pricing advice stops at a rule of thumb: pick a number, add a second tier, maybe offer an annual plan. That is not a pricing system. A membership is a small recurring-revenue business, and its price only makes sense next to three other numbers: how many members you have, how fast they leave, and how much it costs to serve them. Change one and the right price changes too.</p>
+<p>This guide walks through the four decisions that set membership revenue: <strong>tier design</strong>, <strong>monthly versus annual billing</strong>, <strong>churn-aware revenue math</strong>, and the <strong>upgrade path</strong> between tiers. Every example is illustrative and labelled with its assumptions. Use the formulas with your own numbers before you change anything on your checkout page. For a comparison of the platforms that run memberships and their fees, see our <a href="../reviews/best-membership-platforms.html">best membership platforms comparison</a>; for the retention side of the same coin, our <a href="../blog/subscription-box-churn-guide.html">subscription churn guide</a> covers cancel reasons and winback.</p>
+
+<h2>Start with the value metric, not the price</h2>
+<p>Before choosing tiers, decide what a member is really buying and how that value grows. A value metric is the unit you charge for: access to a library, a monthly live session, a coaching review, a seat for a teammate, or a volume of usage. When the value metric is clear, the tier ladder almost writes itself: each tier simply includes more of the thing members already value, rather than a random list of features.</p>
+<p>For a solo creator or small business membership, the value metric is usually one of three things: <em>content access</em> (a library or archive), <em>community and live access</em> (calls, workshops, feedback), or <em>personal access</em> (reviews, coaching, done-with-you help). Those three levels map naturally onto a three-tier structure, which is why three tiers keeps showing up in every pricing guide — it is not a rule, it is the shape of the value ladder.</p>
+
+<h2>Tier design</h2>
+<p>A tier ladder has one job: let a new member say yes at a low-risk price while giving your best-fit members an obvious reason to pay more. Everything else — naming, anchoring, feature lists — serves that job.</p>
+<h3>Three tiers is usually enough</h3>
+<p>Three tiers give a member a low-priced way in, a recommended middle option and a premium option that makes the middle look reasonable. One tier forces every member into the same price and leaves expansion revenue on the table. Five tiers create decision fatigue and make it hard to explain what differs between neighbours. Start with three and only add a fourth when a clearly defined group keeps asking for something the top tier does not include.</p>
+<h3>Name tiers by outcome, not by feature count</h3>
+<p>&ldquo;Starter, Core, Studio&rdquo; or &ldquo;Library, Community, Coaching&rdquo; tells a member what they are becoming. &ldquo;Bronze, Silver, Gold&rdquo; tells them nothing except that they are paying more. Names should describe the level of access or outcome, and the feature list under each name should be short enough to read on a phone without scrolling.</p>
+<h3>Anchor the middle tier</h3>
+<p>Most members should land on the middle tier. To make that happen, the entry tier should be genuinely useful but clearly limited — access to part of the library, a monthly digest, a community read-only pass — and the middle tier should include the complete outcome a typical member wants: the full library plus the live session plus the community. The top tier should be priced high enough that only the members who want personal access choose it, and its job is partly to make the middle tier look like the sensible choice.</p>
+<h3>Price the top tier for the few</h3>
+<p>Do not be afraid of a high top-tier price. If the top tier includes personal time — a monthly one-to-one review, a small-group coaching call, priority feedback — its price should reflect what that time costs you or your team. A useful sanity check is to compare it with your hourly or day rate; our <a href="../blog/consulting-day-rate-guide.html">consulting day rate guide</a> shows how to turn your time into a defensible rate. If the top tier sells to 10% of members, it can add more revenue than a price cut across the whole base.</p>
+<h3>Worked example: a three-tier membership</h3>
+<p>Illustrative example, not a benchmark. Suppose a membership offers:</p>
+<ul>
+<li><strong>Starter — $9/month:</strong> monthly template pack and the public archive.</li>
+<li><strong>Core — $29/month:</strong> everything in Starter, the full library, a monthly live workshop and the community.</li>
+<li><strong>Studio — $79/month:</strong> everything in Core plus a monthly small-group review session.</li>
+</ul>
+<p>With 100 members split 60 Starter, 30 Core and 10 Studio, monthly recurring revenue is (60 × $9) + (30 × $29) + (10 × $79) = $540 + $870 + $790 = <strong>$2,200 per month</strong>, and average revenue per account is $22.00. Moving just five Starter members up to Core adds 5 × $20 = <strong>$100 per month</strong> without signing a single new member. That is the upgrade path doing its job.</p>
+
+<h2>Monthly vs annual</h2>
+<p>An annual plan is not a discount promotion; it is a different product with a different job. Monthly billing keeps the commitment small and makes joining easy. Annual billing collects cash upfront, removes eleven renewal decisions and protects revenue from the months when a member is busy and might cancel out of inertia.</p>
+<h3>What an annual plan is really worth</h3>
+<p>The headline discount is the wrong number to negotiate against. What matters is the expected revenue you collect over the same period under both options. A monthly member who churns at rate <em>c</em> each month is expected to stay 1 ÷ <em>c</em> months, and the revenue collected over 12 months from a member who starts today is the monthly price times (1 − (1 − <em>c</em>)^12) ÷ <em>c</em>. An annual member pays the full annual price on day one, so the comparison is simply: does the annual price beat the expected 12-month revenue from a monthly member?</p>
+<h3>The discount math</h3>
+<p>Suppose your monthly price is $29 and you offer an annual plan at $290 — the familiar &ldquo;two months free&rdquo; deal. The effective monthly price is $290 ÷ 12 = $24.17, a discount of 16.7% against 12 × $29 = $348. Now compare the 12-month expected revenue from a monthly member at 5% monthly churn: $29 × (1 − 0.95^12) ÷ 0.05 = $29 × 9.1928 = <strong>$266.59</strong>. The $290 annual plan actually collects more expected revenue over 12 months than monthly billing at 5% churn — and it collects it on day one instead of over the year.</p>
+<p>Where is the break-even? Solve for the churn rate at which the expected 12-month revenue from monthly billing equals the annual price of $290, or 10 months of the $29 price. That churn rate is about <strong>3.4% per month</strong>. If your monthly churn is above roughly 3.4%, a two-months-free annual plan beats monthly billing on expected 12-month revenue. If your monthly churn is below 3.4%, the same discount is costing you money compared with monthly billing — either reduce the discount or keep annual as a smaller share of your mix.</p>
+<h3>When annual plans hurt</h3>
+<p>Annual plans hurt in three situations. First, when churn is very low: loyal members would have paid all twelve months anyway, so the discount is pure margin given away. Second, when you cannot deliver for a full year — a membership built around a course launch or a short seasonal programme should not lock members in for twelve months. Third, when cash flow becomes a trap: annual cash feels great in month one and can hide a retention problem until renewal season arrives, when refunds and non-renewals land together. Treat annual cash as revenue earned across the year, not as a windfall to spend.</p>
+<h3>Designing the annual offer</h3>
+<p>Keep the annual offer simple and visible: two months free is easy to understand, and the math above shows it is defensible for most memberships with churn above 3.4%. Offer a monthly plan alongside it so new members can start small, and show the annual saving as a monthly equivalent (&ldquo;$24.17/month, billed annually&rdquo;) rather than only as a total. If you want to push annual without deepening the discount, add a small annual-only benefit — a bonus workshop, a printed workbook, an extra template pack — instead of cutting the price further.</p>
+
+<h2>Churn-aware revenue math</h2>
+<p>Pricing decisions that ignore churn are guesses. The good news is that membership math needs only three numbers, and a spreadsheet or the <a href="../products/small-business-bookkeeping-starter.html">Small Business Bookkeeping Starter Workbook</a> can track them alongside the rest of your books.</p>
+<h3>The three numbers to track</h3>
+<ul>
+<li><strong>Monthly recurring revenue (MRR):</strong> the total monthly subscription value of all active members at the end of the month.</li>
+<li><strong>Monthly churn rate:</strong> members who cancelled during the month divided by members active at the start of the month. Track revenue churn separately — a few high-value cancellations can hurt more than many small ones.</li>
+<li><strong>Average revenue per account (ARPA):</strong> MRR divided by active members. If ARPA is rising while member count is flat, upgrades are working.</li>
+</ul>
+<h3>Worked example: a 100-member cohort at 5% monthly churn</h3>
+<p>Illustrative example. Start with 100 members on a $29 plan and assume 5% of members cancel each month, with no new sign-ups, no upgrades and no price changes. Members remaining after <em>m</em> months = 100 × 0.95^<em>m</em>:</p>
+<ul>
+<li>Month 0: 100.00 members — MRR $2,900.00</li>
+<li>Month 1: 95.00 members — MRR $2,755.00</li>
+<li>Month 2: 90.25 members — MRR $2,617.25</li>
+<li>Month 3: 85.74 members — MRR $2,486.39</li>
+<li>Month 6: 73.51 members — MRR $2,131.77</li>
+<li>Month 12: 54.04 members — MRR $1,567.04</li>
+</ul>
+<p>Total revenue collected over the 12 months is $29 × 100 × (1 − 0.95^12) ÷ 0.05 = <strong>$26,659</strong>. Notice two things: the base loses nearly half its members in a year at 5% monthly churn, and the revenue decline is smooth rather than sudden. That is why monthly churn is such a powerful number: small changes compound over twelve months.</p>
+<h3>Lifetime value and payback</h3>
+<p>With constant monthly churn <em>c</em>, the expected lifetime of a member is 1 ÷ <em>c</em> months. Multiply by ARPA and gross margin to get a simple lifetime value: <strong>LTV = ARPA × (1 ÷ c) × gross margin</strong>. At $29 ARPA, 5% monthly churn and an 80% gross margin, LTV is $29 × 20 × 0.80 = <strong>$464</strong>. If churn rises to 8%, expected lifetime falls to 12.5 months and LTV drops to $290. Customer acquisition payback is CAC ÷ (ARPA × gross margin): with a $120 acquisition cost, payback is $120 ÷ $23.20 = <strong>5.17 months</strong>. A price change that lifts ARPA shortens payback; a churn increase lengthens it.</p>
+<h3>Why a price increase can lower revenue</h3>
+<p>Raising a price only helps if retention holds. Long-run revenue per member is roughly price ÷ churn, so a price change and a churn change can cancel out. Raising a $29 plan to $39 is a 34.5% increase. For long-run revenue per member to stay flat, churn can rise from 5% to 39 × 0.05 ÷ 29 = 6.72% — about a 34% relative increase in churn. If you believe the new price will push monthly churn above roughly 6.7%, the increase will eventually reduce revenue; if churn stays below that, the higher price wins. This is why price tests should be measured over at least one full cohort cycle, not just the first month of checkout data.</p>
+<h3>How annual plans change the churn curve</h3>
+<p>Annual billing does not just change the price; it changes when churn can happen. A monthly member makes twelve keep-or-cancel decisions a year. An annual member makes one, and the annual price is already collected. If your monthly churn is 5%, roughly 46% of a monthly cohort is gone within twelve months (1 − 0.95^12 = 0.460), while an annual member is still a member at month twelve. That is the real argument for annual plans: not the discount, but the fact that the renewal decision happens once a year instead of every month.</p>
+
+<h2>Upgrade path</h2>
+<p>New sign-ups are expensive; upgrades are cheap. An upgrade path is the set of moments and mechanics that move an existing member from one tier to the next when their needs grow. Done well, expansion revenue can offset a meaningful share of monthly churn.</p>
+<h3>Design the upgrade trigger</h3>
+<p>Every tier has a natural limit: the Starter member finishes the public archive, the Core member wants personal feedback, a team needs a second seat. Build the upgrade prompt around that limit rather than around a generic &ldquo;upgrade now&rdquo; banner. A short in-product note — &ldquo;You have finished the starter archive; Core includes the full library and the monthly workshop&rdquo; — converts better than a discount because it arrives at the moment the member feels the limit.</p>
+<h3>Price the step, not the whole ladder</h3>
+<p>Members compare the next tier with the one they are on, not with the top tier. Make the step easy to justify: a $9 Starter member looking at $29 Core sees a $20 difference for the full library, the live workshop and the community. A $29 Core member looking at $79 Studio sees a $50 difference for personal review time. If the step feels large, add a small intermediate benefit to the lower tier or move a feature from the higher tier down — do not simply cut the top price.</p>
+<h3>Proration and credit</h3>
+<p>Charge the difference fairly. When a monthly member upgrades mid-cycle, credit the unused portion of the current month and charge the prorated difference for the rest of the cycle, then bill the new price on the next renewal. Most subscription platforms and payment processors support proration out of the box; if yours does not, state the rule plainly on the checkout page so there are no surprises. For annual members, offer an upgrade that applies the remaining annual credit to the higher tier and bills the difference.</p>
+<h3>Worked example: offsetting churn with upgrades</h3>
+<p>Illustrative example. Take the 100-member base from earlier: 60 Starter at $9, 30 Core at $29 and 10 Studio at $79. At 5% monthly churn, about five members leave in a typical month. If those five were all Core members, the revenue lost is 5 × $29 = <strong>$145 per month</strong>. Moving five Starter members up to Core adds 5 × $20 = <strong>$100 per month</strong>; eight upgrades would add $160 and more than offset the loss. This is why upgrade paths deserve as much attention as acquisition: a modest upgrade rate changes the revenue curve without any new traffic.</p>
+<h3>The annual upgrade moment</h3>
+<p>The renewal date is the best upgrade moment you have. A member who has stayed a year has proven the value; offer them the next tier at renewal with the annual discount applied, or let them add the next tier's benefit for the coming year. Do not hide the option in a billing settings page — put it in the renewal email and on the renewal confirmation screen.</p>
+<h3>What not to do</h3>
+<p>Avoid dark patterns: no pre-ticked upgrades, no removing features from a tier a member already pays for, no surprise price changes mid-cycle and no cancel flow that hides the downgrade button. Members who feel tricked cancel harder and tell others. A clean downgrade path also protects trust — some members will step down a tier instead of leaving entirely, which keeps revenue that would otherwise be zero.</p>
+
+<h2>A quarterly pricing review routine</h2>
+<p>Pricing is not a one-time decision. Put a short review on the calendar every quarter and keep it grounded in your own numbers:</p>
+<ol>
+<li><strong>Recalculate MRR, ARPA and monthly churn</strong> for the quarter, by tier. Note whether the change came from new members, upgrades, downgrades or cancellations.</li>
+<li><strong>Check the tier mix.</strong> If almost nobody chooses the middle tier, the entry tier is probably too generous or the middle tier is not clearly better. If nobody chooses the top tier, it may be priced below the value of the personal time it includes.</li>
+<li><strong>Compare annual and monthly cohorts.</strong> Track what share of new members choose annual and how many annual members renew. If annual is under a tenth of sign-ups, the offer may be buried or the discount may be too small to notice.</li>
+<li><strong>Run one change at a time.</strong> Change a price, a tier boundary or an upgrade prompt — not all three in the same month — and compare the next cohort with the previous one.</li>
+<li><strong>Record the decision and the reason.</strong> A one-line note in your bookkeeping workbook or planning doc stops you from re-litigating the same price every quarter.</li>
+</ol>
+<p>Keep the money side in the same place as the membership numbers: the <a href="../products/small-business-bookkeeping-starter.html">Small Business Bookkeeping Starter Workbook</a> ($15) has a 500-row transactions ledger that feeds a 12-month profit &amp; loss, cash flow, sales tax tracker, balance sheet and dashboard, so you can see membership revenue alongside expenses and tax set-asides. If you want everything Fieldnote makes for pricing, bookkeeping and client work in one download, the <a href="../products/bundle.html">Everything Bundle</a> ($79) collects the full set.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How many pricing tiers should a membership have?</h3>
+<p>Three tiers is a practical default for most memberships: a low-priced entry tier that makes joining easy, a middle tier that delivers the core outcome and should be the most popular, and a high-priced tier for the small group that wants more access or speed. Start with three, watch which tier members actually choose, and add or remove a tier only when a real segment is unserved.</p>
+<h3>Should I offer an annual membership plan?</h3>
+<p>Usually yes, if your members stay longer than a few months. An annual plan collects cash upfront and removes eleven monthly renewal decisions. The discount you give should be based on churn math, not habit: on a $29 monthly plan with 5% monthly churn, the expected 12-month revenue from a monthly member is about $266.59, so a $290 annual plan (two months free) still collects more expected revenue over 12 months than monthly billing. Below about 3.4% monthly churn, the same annual discount costs you revenue compared with monthly billing.</p>
+<h3>How do I calculate churn-aware revenue for a membership?</h3>
+<p>Track monthly recurring revenue (MRR), monthly churn rate and average revenue per account (ARPA). If ARPA is $29 and 5% of members cancel each month, the expected revenue collected over the next 12 months from 100 members is $29 × 100 × (1 − 0.95^12) ÷ 0.05 = $26,659, and 54.04 members remain after 12 months. Lifetime value at an 80% gross margin is $29 × (1 ÷ 0.05) × 0.80 = $464 per member.</p>
+<h3>What is a good monthly churn rate for a membership?</h3>
+<p>There is no universal benchmark that fits every membership, and any figure you see quoted online should be treated as a rough reference rather than a target. What matters more is your own trend by cohort and by tier: are members who joined three months ago staying longer than members who joined six months ago, and which tier loses members fastest? A low churn rate on a tiny base can hide a problem, while a higher churn rate on a growing base can still produce rising revenue.</p>
+<h3>How do I move members to a higher tier?</h3>
+<p>Design an upgrade trigger around the moment a member hits the limit of their current tier — for example, they finish the starter library, ask a question the community cannot answer, or want a monthly review. Show the next tier in context at that moment, make the price difference clear, and credit the unused portion of the current month so the first invoice feels fair. Upgrades should be one click, with no need to cancel and rejoin.</p>
+<h3>When should I raise membership prices?</h3>
+<p>Consider a price increase when the value delivered has clearly grown, when the price has not changed for a year or more, or when delivery costs have risen. Run the churn-aware math first: raising a $29 plan to $39 is a 34.5% increase, so in the long run the higher price still brings in more revenue unless monthly churn rises from 5% to more than about 6.7%. Grandfather existing members for a stated period, give at least 30 days&rsquo; notice and make it easy to downgrade rather than cancel.</p>
+<p><em>This article is general information about membership pricing and subscription operations, not accounting, tax, legal or financial advice. All numbers are illustrative examples with stated assumptions, not benchmarks or guarantees; results vary by business. Confirm your pricing, tax, refund and consumer-protection obligations with a qualified professional.</em></p>
+      </div>
+      <div class="cta-card">
+        <img src="../covers/small-business-bookkeeping-starter.png" alt="Small Business Bookkeeping Starter Workbook cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote tool</div>
+          <h2>Small Business Bookkeeping Starter Workbook</h2>
+          <p>Track membership revenue, fees, refunds and taxes in one 9-sheet Excel workbook: a 500-row ledger feeds a 12-month profit &amp; loss, cash flow, sales tax tracker, balance sheet and dashboard.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <button class="btn small" data-product="small-business-bookkeeping-starter" disabled data-checkout-url="https://buy.stripe.com/eVqaEY3R7abrbFG1RC3ZL32">Buy now</button>
+            <a class="btn ghost small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Pairs with: <a href="../products/freelance-income-tax-tracker.html">Freelance Income &amp; Tax Tracker</a> · <a href="../reviews/best-membership-platforms.html">Best membership platforms</a> · <a href="../blog/subscription-box-churn-guide.html">Subscription churn guide</a> · <a href="../products/bundle.html">Everything Bundle</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

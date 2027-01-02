@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTR &amp; Conversion Rate Calculator — Free Funnel Tool | Fieldnote</title>
+<meta name="description" content="Free CTR and conversion rate calculator: enter impressions, clicks, conversions and spend to get CTR, conversion rate, CPA, CPC, CPM, a funnel drop-off table and benchmark notes. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/ctr-conversion-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="CTR &amp; Conversion Rate Calculator — Free Funnel Tool | Fieldnote">
+<meta property="og:description" content="Free CTR and conversion rate calculator: enter impressions, clicks, conversions and spend to get CTR, conversion rate, CPA, CPC, CPM, a funnel drop-off table and benchmark notes. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/ctr-conversion-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CTR &amp; Conversion Rate Calculator — Free Funnel Tool | Fieldnote">
+<meta name="twitter:description" content="Free CTR and conversion rate calculator: enter impressions, clicks, conversions and spend to get CTR, conversion rate, CPA, CPC, CPM, a funnel drop-off table and benchmark notes. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select,textarea{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+textarea{resize:vertical;min-height:150px;font-size:14px;line-height:1.5}
+select{cursor:pointer}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.bench-list{display:grid;gap:6px;margin-top:4px}
+.bench-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-size:13.5px}
+.bench-row .label{font-weight:700}
+.bench-status{font-weight:700}
+.bench-status.good{color:#0F5F57}
+.bench-status.bad{color:#9B1C1C}
+.bench-status.even{color:#5B6472}
+.bench-notes{margin-top:8px;padding-top:8px;border-top:1px dashed rgba(15,61,58,.25);font-size:13.5px;white-space:pre-wrap;overflow-wrap:anywhere}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+#funnel-table{font-size:12.5px}
+#funnel-table th,#funnel-table td{padding:7px 6px}
+#funnel-table th{font-size:10.5px;letter-spacing:.2px;line-height:1.25;white-space:normal;vertical-align:bottom}
+#funnel-table td:first-child,#funnel-table th:first-child{padding-left:0}
+#funnel-table td:last-child,#funnel-table th:last-child{padding-right:0}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;background:#F1EDE5;border-radius:5px;padding:1px 5px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 18px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.tool-hero .hero-note,.copy-status,.skip-link{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+  textarea{border:1px solid #999}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>CTR &amp; Conversion Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Marketing funnel calculator · No sign-up</div>
+      <h1>CTR &amp; Conversion Rate Calculator</h1>
+      <p class="lede">Enter impressions, clicks, conversions and spend to see your click-through rate, conversion rate, cost per action and a stage-by-stage funnel drop-off table — then compare the numbers with your own targets.</p>
+      <p class="hero-note">Includes editable benchmark notes you can adapt for each campaign, a plain-language breakdown of every metric, and a copyable summary. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your campaign</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="impressions">Impressions</label>
+              <input id="impressions" type="number" inputmode="numeric" step="1" min="1" value="50000" placeholder="50000">
+              <span class="hint">Times an ad, post or listing was served.</span>
+            </div>
+            <div class="field">
+              <label for="clicks">Clicks</label>
+              <input id="clicks" type="number" inputmode="numeric" step="1" min="0" value="1000" placeholder="1000">
+              <span class="hint">Cannot exceed impressions.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="conversions">Conversions</label>
+              <input id="conversions" type="number" inputmode="numeric" step="1" min="0" value="50" placeholder="50">
+              <span class="hint">Purchases, leads or sign-ups. Cannot exceed clicks.</span>
+            </div>
+            <div class="field">
+              <label for="spend">Spend ($)</label>
+              <input id="spend" type="number" inputmode="decimal" step="0.01" min="0" value="500" placeholder="500.00">
+              <span class="hint">Total media cost for this campaign.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Benchmark context (optional)</div>
+          <p class="hint" style="margin-bottom:12px">Leave a target blank to skip it. Use your own historical averages, your client's targets or your maximum allowable CPA — this tool does not assume a benchmark for your industry.</p>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="target-ctr">Target CTR (%)</label>
+              <input id="target-ctr" type="number" inputmode="decimal" step="0.01" min="0" max="100" value="" placeholder="e.g. 2.5">
+            </div>
+            <div class="field">
+              <label for="target-cvr">Target conv. rate (%)</label>
+              <input id="target-cvr" type="number" inputmode="decimal" step="0.01" min="0" max="100" value="" placeholder="e.g. 5">
+            </div>
+            <div class="field">
+              <label for="target-cpa">Target CPA ($)</label>
+              <input id="target-cpa" type="number" inputmode="decimal" step="0.01" min="0" value="" placeholder="e.g. 12">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="benchmark-notes">Benchmark notes (editable)</label>
+            <textarea id="benchmark-notes" rows="7" spellcheck="true" aria-describedby="benchmark-notes-hint">Benchmark notes for this campaign (edit freely):
+- Compare CTR with your own average for the same channel, placement and audience.
+- Compare conversion rate by traffic source: a search click and a social click rarely convert the same way.
+- Compare CPA with your maximum allowable CPA: gross profit per sale minus the margin you need to keep.
+- Small samples are noisy: a handful of clicks or conversions can swing these rates a lot, so check a longer date range before changing the campaign.</textarea>
+            <span class="hint" id="benchmark-notes-hint">These notes are saved in the copyable summary. Replace them with the targets and context that matter for your campaign.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate funnel</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The funnel breakdown</h2>
+          <p class="panel-sub" id="results-sub">For 50,000 impressions, 1,000 clicks, 50 conversions and $500.00 spend.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Click-through rate (CTR)</div>
+              <div class="v" id="out-ctr">—</div>
+              <div class="s" id="out-ctr-sub">Clicks ÷ impressions</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Conversion rate (CVR)</div>
+              <div class="v" id="out-cvr">—</div>
+              <div class="s" id="out-cvr-sub">Conversions ÷ clicks</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Cost per action (CPA)</div>
+              <div class="v" id="out-cpa">—</div>
+              <div class="s" id="out-cpa-sub">Spend ÷ conversions</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost per click (CPC)</div>
+              <div class="v" id="out-cpc">—</div>
+              <div class="s" id="out-cpc-sub">Spend ÷ clicks</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost per 1,000 impressions</div>
+              <div class="v" id="out-cpm">—</div>
+              <div class="s">Spend ÷ impressions × 1,000</div>
+            </div>
+            <div class="stat">
+              <div class="k">Overall conversion rate</div>
+              <div class="v" id="out-overall">—</div>
+              <div class="s">Conversions ÷ impressions</div>
+            </div>
+          </div>
+
+          <div class="note" id="benchmark-note">Enter your own targets above to compare this campaign against them.</div>
+
+          <div class="table-scroll">
+            <table class="data" id="funnel-table">
+              <caption class="visually-hidden">Funnel drop-off from impressions to clicks to conversions</caption>
+              <thead>
+                <tr><th scope="col">Stage</th><th scope="col" class="num">Count</th><th scope="col" class="num">% of impressions</th><th scope="col" class="num">Step rate</th><th scope="col" class="num">Drop-off</th><th scope="col" class="num">Drop-off rate</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Impressions</td><td class="num" id="fn-impressions-count">—</td><td class="num" id="fn-impressions-share">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+                <tr><td>Clicks</td><td class="num" id="fn-clicks-count">—</td><td class="num" id="fn-clicks-share">—</td><td class="num" id="fn-clicks-step">—</td><td class="num" id="fn-clicks-drop">—</td><td class="num" id="fn-clicks-droprate">—</td></tr>
+                <tr class="total"><td>Conversions</td><td class="num" id="fn-conversions-count">—</td><td class="num" id="fn-conversions-share">—</td><td class="num" id="fn-conversions-step">—</td><td class="num" id="fn-conversions-drop">—</td><td class="num" id="fn-conversions-droprate">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy summary</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">Every figure is arithmetic on the four numbers you enter. Rates are shown to two decimal places and costs to the cent; "—" means the metric cannot be calculated from the inputs (for example, CPA with zero conversions).</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the funnel calculator works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formulas</h3>
+          <ul>
+            <li><code>CTR = clicks ÷ impressions × 100</code></li>
+            <li><code>Conversion rate = conversions ÷ clicks × 100</code></li>
+            <li><code>Overall conversion rate = conversions ÷ impressions × 100</code></li>
+            <li><code>CPA = spend ÷ conversions</code></li>
+            <li><code>CPC = spend ÷ clicks</code></li>
+            <li><code>CPM = spend ÷ impressions × 1,000</code></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Reading the funnel drop-off table</h3>
+          <p>Each row shows the count at that stage, its share of total impressions, the step rate from the previous stage, how many people were lost before the next stage, and that loss as a percentage of the previous stage. A large click-to-conversion drop-off usually points at the landing page or offer; a large impression-to-click drop-off points at the creative, targeting or placement.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Conversions are attributed to the same campaign and date range as the clicks and spend you enter.</li>
+            <li>Conversion rate is calculated from clicks (the usual campaign convention). The overall rate from impressions is shown separately.</li>
+            <li>Spend is media cost only; agency fees, software and creative production are not included.</li>
+            <li>Rates use raw counts with no deduplication, bot filtering or view-through attribution.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Edge cases</h3>
+          <ul>
+            <li><strong>Zero clicks:</strong> valid if conversions are also zero — CTR shows 0%, conversion rate and CPC show "—" instead of dividing by zero.</li>
+            <li><strong>Zero conversions:</strong> valid — CPA shows "—" and a warning explains why.</li>
+            <li><strong>$0 spend:</strong> valid — cost metrics show $0.00 where they can be calculated.</li>
+            <li><strong>Blank, negative, fractional-count or non-numeric inputs:</strong> rejected with a clear message; clicks above impressions and conversions above clicks are rejected too.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two funnels you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: a search campaign</h3>
+          <p>50,000 impressions, 1,000 clicks, 50 conversions, $500 spend.</p>
+          <ul>
+            <li>CTR: 1,000 ÷ 50,000 × 100 = <strong>2.00%</strong></li>
+            <li>Conversion rate: 50 ÷ 1,000 × 100 = <strong>5.00%</strong></li>
+            <li>Overall conversion rate: 50 ÷ 50,000 × 100 = <strong>0.10%</strong></li>
+            <li>CPA: $500 ÷ 50 = <strong>$10.00</strong></li>
+            <li>CPC: $500 ÷ 1,000 = <strong>$0.50</strong>; CPM: $500 ÷ 50,000 × 1,000 = <strong>$10.00</strong></li>
+            <li>Drop-off: 49,000 impressions did not click (98.00%); 950 clicks did not convert (95.00% of clicks)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: a larger social campaign</h3>
+          <p>120,000 impressions, 3,600 clicks, 180 conversions, $1,800 spend.</p>
+          <ul>
+            <li>CTR: 3,600 ÷ 120,000 × 100 = <strong>3.00%</strong></li>
+            <li>Conversion rate: 180 ÷ 3,600 × 100 = <strong>5.00%</strong></li>
+            <li>Overall conversion rate: 180 ÷ 120,000 × 100 = <strong>0.15%</strong></li>
+            <li>CPA: $1,800 ÷ 180 = <strong>$10.00</strong></li>
+            <li>CPC: $1,800 ÷ 3,600 = <strong>$0.50</strong>; CPM: $1,800 ÷ 120,000 × 1,000 = <strong>$15.00</strong></li>
+            <li>Drop-off: 116,400 impressions did not click (97.00%); 3,420 clicks did not convert (95.00% of clicks)</li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn campaign numbers into posts that earn the click</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template pack · $12</div>
+          <h3>Social Media Template Pack</h3>
+          <p>When CTR is the weak stage, the creative is often the place to start. 20 editable SVG templates for Instagram, LinkedIn, X, YouTube, Pinterest and link cards — swap the copy and colors, export at the exact platform size, and test a new hook against the same audience.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · editable SVG</small></div>
+            <a class="btn small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for bookkeeping, invoicing and planning workbooks that pair with your marketing numbers.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var MAX_COUNT = 1e12;
+  var MAX_MONEY = 1e12;
+
+  function isBlank(value) {
+    return value === null || value === undefined || String(value).trim() === "";
+  }
+
+  function parseCount(value, label) {
+    var raw = isBlank(value) ? "" : String(value).trim();
+    if (raw === "") {
+      errors.push(label + " is required.");
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(label + " cannot be negative.");
+      return null;
+    }
+    if (Math.abs(n - Math.round(n)) > 1e-9) {
+      errors.push(label + " must be a whole number.");
+      return null;
+    }
+    if (n > MAX_COUNT) {
+      errors.push(label + " must be 1,000,000,000,000 or less.");
+      return null;
+    }
+    return Math.round(n);
+  }
+
+  function parseMoney(value, label) {
+    var raw = isBlank(value) ? "" : String(value).trim();
+    if (raw === "") {
+      errors.push(label + " is required.");
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(label + " cannot be negative.");
+      return null;
+    }
+    if (n > MAX_MONEY) {
+      errors.push(label + " must be $1,000,000,000,000 or less.");
+      return null;
+    }
+    return n;
+  }
+
+  function parseTarget(value, label, max) {
+    if (isBlank(value)) return null;
+    var raw = String(value).trim();
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number or left blank.");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(label + " cannot be negative.");
+      return null;
+    }
+    if (max !== null && n > max) {
+      errors.push(label + " must be " + max + "% or less.");
+      return null;
+    }
+    if (max === null && n > MAX_MONEY) {
+      errors.push(label + " must be $1,000,000,000,000 or less.");
+      return null;
+    }
+    return n;
+  }
+
+  var impressions = parseCount(src.impressions, "Impressions");
+  var clicks = parseCount(src.clicks, "Clicks");
+  var conversions = parseCount(src.conversions, "Conversions");
+  var spend = parseMoney(src.spend, "Spend");
+  var targetCtr = parseTarget(src.targetCtr, "Target CTR", 100);
+  var targetCvr = parseTarget(src.targetCvr, "Target conversion rate", 100);
+  var targetCpa = parseTarget(src.targetCpa, "Target CPA", null);
+  var notes = src.notes === null || src.notes === undefined ? "" : String(src.notes);
+
+  if (impressions !== null && impressions < 1) {
+    errors.push("Impressions must be at least 1.");
+  }
+  if (impressions !== null && clicks !== null && clicks > impressions) {
+    errors.push("Clicks cannot exceed impressions.");
+  }
+  if (clicks !== null && conversions !== null && conversions > clicks) {
+    errors.push("Conversions cannot exceed clicks.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null, notes: notes };
+  }
+
+  if (clicks === 0) {
+    warnings.push("There are no clicks, so conversion rate and CPC cannot be calculated. Check that the click tracking is connected.");
+  } else if (clicks === impressions) {
+    warnings.push("Every impression is recorded as a click (100% CTR). Double-check that clicks and impressions were not swapped.");
+  }
+  if (conversions === 0) {
+    warnings.push("There are no conversions, so CPA cannot be calculated. Conversion rate still shows how many clicks were recorded.");
+  } else if (clicks > 0 && conversions === clicks) {
+    warnings.push("Every click is recorded as a conversion (100% conversion rate). Double-check the conversion tracking setup.");
+  }
+  if (spend === 0) {
+    warnings.push("Spend is $0.00, so cost metrics show $0.00 where they can be calculated.");
+  }
+
+  var ctr = clicks / impressions * 100;
+  var cvr = clicks > 0 ? conversions / clicks * 100 : null;
+  var overallCvr = conversions / impressions * 100;
+  var cpa = conversions > 0 ? spend / conversions : null;
+  var cpc = clicks > 0 ? spend / clicks : null;
+  var cpm = spend / impressions * 1000;
+
+  var clicksDropped = impressions - clicks;
+  var clicksDropRate = clicksDropped / impressions * 100;
+  var conversionsDropped = clicks - conversions;
+  var conversionsDropRate = clicks > 0 ? conversionsDropped / clicks * 100 : null;
+
+  var funnel = [
+    {
+      stage: "Impressions",
+      count: impressions,
+      shareOfImpressions: 100,
+      stepRate: null,
+      dropOff: null,
+      dropOffRate: null
+    },
+    {
+      stage: "Clicks",
+      count: clicks,
+      shareOfImpressions: clicks / impressions * 100,
+      stepRate: clicks / impressions * 100,
+      dropOff: clicksDropped,
+      dropOffRate: clicksDropRate
+    },
+    {
+      stage: "Conversions",
+      count: conversions,
+      shareOfImpressions: conversions / impressions * 100,
+      stepRate: cvr,
+      dropOff: conversionsDropped,
+      dropOffRate: conversionsDropRate
+    }
+  ];
+
+  var benchmarks = null;
+  if (targetCtr !== null || targetCvr !== null || targetCpa !== null) {
+    benchmarks = {
+      targetCtr: targetCtr,
+      ctrDelta: targetCtr !== null ? ctr - targetCtr : null,
+      ctrStatus: targetCtr !== null ? (Math.abs(ctr - targetCtr) < 1e-9 ? "on target" : ctr > targetCtr ? "above target" : "below target") : null,
+      targetCvr: targetCvr,
+      cvrDelta: targetCvr !== null && cvr !== null ? cvr - targetCvr : null,
+      cvrStatus: targetCvr !== null && cvr !== null ? (Math.abs(cvr - targetCvr) < 1e-9 ? "on target" : cvr > targetCvr ? "above target" : "below target") : null,
+      targetCpa: targetCpa,
+      cpaDelta: targetCpa !== null && cpa !== null ? cpa - targetCpa : null,
+      cpaStatus: targetCpa !== null && cpa !== null ? (Math.abs(cpa - targetCpa) < 1e-9 ? "on target" : cpa <= targetCpa ? "at or below target" : "above target") : null
+    };
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    notes: notes,
+    values: {
+      impressions: impressions,
+      clicks: clicks,
+      conversions: conversions,
+      spend: spend,
+      ctr: ctr,
+      cvr: cvr,
+      overallCvr: overallCvr,
+      cpa: cpa,
+      cpc: cpc,
+      cpm: cpm,
+      clicksDropped: clicksDropped,
+      clicksDropRate: clicksDropRate,
+      conversionsDropped: conversionsDropped,
+      conversionsDropRate: conversionsDropRate,
+      funnel: funnel,
+      benchmarks: benchmarks
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct2 = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var intFmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  var $ = function (id) { return document.getElementById(id); };
+
+  var impressionsEl = $("impressions"), clicksEl = $("clicks"), conversionsEl = $("conversions"), spendEl = $("spend");
+  var targetCtrEl = $("target-ctr"), targetCvrEl = $("target-cvr"), targetCpaEl = $("target-cpa"), notesEl = $("benchmark-notes");
+  var msgEl = $("result-message"), warnEl = $("warning-message"), benchmarkEl = $("benchmark-note");
+  var copyStatus = $("copy-status");
+
+  var DEFAULT_NOTES = notesEl.value;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct2.format(x) + "%"; }
+  function fmtInt(x) { return intFmt.format(x); }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  function clearOutputs() {
+    ["out-ctr", "out-cvr", "out-cpa", "out-cpc", "out-cpm", "out-overall"].forEach(function (id) { $(id).textContent = "—"; });
+    ["out-ctr-sub", "out-cvr-sub", "out-cpa-sub", "out-cpc-sub"].forEach(function (id) { $(id).textContent = "Fix the inputs to see this metric."; });
+    ["fn-impressions-count", "fn-impressions-share", "fn-clicks-count", "fn-clicks-share", "fn-clicks-step", "fn-clicks-drop", "fn-clicks-droprate", "fn-conversions-count", "fn-conversions-share", "fn-conversions-step", "fn-conversions-drop", "fn-conversions-droprate"].forEach(function (id) { $(id).textContent = "—"; });
+    benchmarkEl.textContent = "Fix the inputs above to compare this campaign against your targets.";
+    lastSummary = "";
+  }
+
+  function setBenchmarkText(v) {
+    benchmarkEl.textContent = "";
+    if (!v.benchmarks) {
+      var p = document.createElement("p");
+      p.textContent = "No targets set. Enter your own target CTR, conversion rate or CPA to see how this campaign compares.";
+      benchmarkEl.appendChild(p);
+      return;
+    }
+    var b = v.benchmarks;
+    var list = document.createElement("div");
+    list.className = "bench-list";
+
+    function addRow(label, actualText, targetText, statusText, good) {
+      var row = document.createElement("div");
+      row.className = "bench-row";
+      var left = document.createElement("span");
+      left.className = "label";
+      left.textContent = label + ": " + actualText + " vs target " + targetText;
+      var right = document.createElement("span");
+      right.className = "bench-status " + (good === null ? "even" : good ? "good" : "bad");
+      right.textContent = statusText;
+      row.appendChild(left);
+      row.appendChild(right);
+      list.appendChild(row);
+    }
+
+    if (b.targetCtr !== null) {
+      addRow("CTR", fmtPct(v.ctr), fmtPct(b.targetCtr), b.ctrStatus + " (" + (b.ctrDelta >= 0 ? "+" : "") + pct2.format(b.ctrDelta) + " pp)", b.ctrDelta >= -1e-9);
+    }
+    if (b.targetCvr !== null) {
+      if (v.cvr === null) {
+        addRow("Conversion rate", "not available", fmtPct(b.targetCvr), "cannot compare without clicks", null);
+      } else {
+        addRow("Conversion rate", fmtPct(v.cvr), fmtPct(b.targetCvr), b.cvrStatus + " (" + (b.cvrDelta >= 0 ? "+" : "") + pct2.format(b.cvrDelta) + " pp)", b.cvrDelta >= -1e-9);
+      }
+    }
+    if (b.targetCpa !== null) {
+      if (v.cpa === null) {
+        addRow("CPA", "not available", fmtUsd(b.targetCpa), "cannot compare without conversions", null);
+      } else {
+        addRow("CPA", fmtUsd(v.cpa), fmtUsd(b.targetCpa), b.cpaStatus + " (" + (b.cpaDelta <= 0 ? "-" : "+") + fmtUsd(Math.abs(b.cpaDelta)) + ")", b.cpaDelta <= 1e-9);
+      }
+    }
+    benchmarkEl.appendChild(list);
+
+    var noteText = (v.notes || "").trim();
+    if (noteText) {
+      var notesDiv = document.createElement("div");
+      notesDiv.className = "bench-notes";
+      notesDiv.textContent = noteText;
+      benchmarkEl.appendChild(notesDiv);
+    }
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var result = window.calcTool({
+      impressions: impressionsEl.value,
+      clicks: clicksEl.value,
+      conversions: conversionsEl.value,
+      spend: spendEl.value,
+      targetCtr: targetCtrEl.value,
+      targetCvr: targetCvrEl.value,
+      targetCpa: targetCpaEl.value,
+      notes: notesEl.value
+    });
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid campaign numbers to see the funnel breakdown.";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "For " + fmtInt(v.impressions) + " impressions, " + fmtInt(v.clicks) + " clicks, " + fmtInt(v.conversions) + " conversions and " + fmtUsd(v.spend) + " spend.";
+
+    $("out-ctr").textContent = fmtPct(v.ctr);
+    $("out-ctr-sub").textContent = fmtInt(v.clicks) + " clicks ÷ " + fmtInt(v.impressions) + " impressions";
+    $("out-cvr").textContent = v.cvr === null ? "—" : fmtPct(v.cvr);
+    $("out-cvr-sub").textContent = v.cvr === null ? "No clicks recorded" : fmtInt(v.conversions) + " conversions ÷ " + fmtInt(v.clicks) + " clicks";
+    $("out-cpa").textContent = v.cpa === null ? "—" : fmtUsd(v.cpa);
+    $("out-cpa-sub").textContent = v.cpa === null ? "No conversions recorded" : fmtUsd(v.spend) + " spend ÷ " + fmtInt(v.conversions) + " conversions";
+    $("out-cpc").textContent = v.cpc === null ? "—" : fmtUsd(v.cpc);
+    $("out-cpc-sub").textContent = v.cpc === null ? "No clicks recorded" : fmtUsd(v.spend) + " spend ÷ " + fmtInt(v.clicks) + " clicks";
+    $("out-cpm").textContent = fmtUsd(v.cpm);
+    $("out-overall").textContent = fmtPct(v.overallCvr);
+
+    var f = v.funnel;
+    $("fn-impressions-count").textContent = fmtInt(f[0].count);
+    $("fn-impressions-share").textContent = "100.00%";
+    $("fn-clicks-count").textContent = fmtInt(f[1].count);
+    $("fn-clicks-share").textContent = fmtPct(f[1].shareOfImpressions);
+    $("fn-clicks-step").textContent = fmtPct(f[1].stepRate);
+    $("fn-clicks-drop").textContent = fmtInt(f[1].dropOff);
+    $("fn-clicks-droprate").textContent = fmtPct(f[1].dropOffRate);
+    $("fn-conversions-count").textContent = fmtInt(f[2].count);
+    $("fn-conversions-share").textContent = fmtPct(f[2].shareOfImpressions);
+    $("fn-conversions-step").textContent = f[2].stepRate === null ? "—" : fmtPct(f[2].stepRate);
+    $("fn-conversions-drop").textContent = fmtInt(f[2].dropOff);
+    $("fn-conversions-droprate").textContent = f[2].dropOffRate === null ? "—" : fmtPct(f[2].dropOffRate);
+
+    setBenchmarkText(v);
+
+    var lines = [
+      "CTR & conversion funnel summary",
+      "Impressions: " + fmtInt(v.impressions),
+      "Clicks: " + fmtInt(v.clicks),
+      "Conversions: " + fmtInt(v.conversions),
+      "Spend: " + fmtUsd(v.spend),
+      "CTR: " + fmtPct(v.ctr),
+      "Conversion rate (clicks to conversions): " + (v.cvr === null ? "not available (no clicks)" : fmtPct(v.cvr)),
+      "Overall conversion rate (impressions to conversions): " + fmtPct(v.overallCvr),
+      "CPA: " + (v.cpa === null ? "not available (no conversions)" : fmtUsd(v.cpa)),
+      "CPC: " + (v.cpc === null ? "not available (no clicks)" : fmtUsd(v.cpc)),
+      "CPM: " + fmtUsd(v.cpm),
+      "Funnel drop-off:",
+      "- Impressions: " + fmtInt(f[0].count) + " (100.00% of impressions)",
+      "- Clicks: " + fmtInt(f[1].count) + " (" + fmtPct(f[1].shareOfImpressions) + " of impressions); drop-off " + fmtInt(f[1].dropOff) + " (" + fmtPct(f[1].dropOffRate) + ")",
+      "- Conversions: " + fmtInt(f[2].count) + " (" + fmtPct(f[2].shareOfImpressions) + " of impressions); drop-off " + fmtInt(f[2].dropOff) + " (" + (f[2].dropOffRate === null ? "not available" : fmtPct(f[2].dropOffRate) + " of clicks") + ")"
+    ];
+    if (v.benchmarks) {
+      var b = v.benchmarks;
+      lines.push("Benchmark comparison:");
+      if (b.targetCtr !== null) lines.push("- CTR: " + fmtPct(v.ctr) + " vs target " + fmtPct(b.targetCtr) + " (" + b.ctrStatus + ", " + (b.ctrDelta >= 0 ? "+" : "") + pct2.format(b.ctrDelta) + " pp)");
+      if (b.targetCvr !== null) lines.push("- Conversion rate: " + (v.cvr === null ? "not available" : fmtPct(v.cvr) + " vs target " + fmtPct(b.targetCvr) + " (" + b.cvrStatus + ", " + (b.cvrDelta >= 0 ? "+" : "") + pct2.format(b.cvrDelta) + " pp)"));
+      if (b.targetCpa !== null) lines.push("- CPA: " + (v.cpa === null ? "not available" : fmtUsd(v.cpa) + " vs target " + fmtUsd(b.targetCpa) + " (" + b.cpaStatus + ")"));
+    }
+    var noteText = (v.notes || "").trim();
+    if (noteText) {
+      lines.push("Benchmark notes:");
+      lines.push(noteText);
+    }
+    lines.push("Estimate only — figures are arithmetic on the numbers entered.");
+    lastSummary = lines.join("\n");
+  }
+
+  [impressionsEl, clicksEl, conversionsEl, spendEl, targetCtrEl, targetCvrEl, targetCpaEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+  });
+  notesEl.addEventListener("input", calculate);
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    impressionsEl.value = "50000";
+    clicksEl.value = "1000";
+    conversionsEl.value = "50";
+    spendEl.value = "500";
+    targetCtrEl.value = "";
+    targetCvrEl.value = "";
+    targetCpaEl.value = "";
+    notesEl.value = DEFAULT_NOTES;
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Summary copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Summary copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

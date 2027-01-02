@@ -1,0 +1,680 @@
+{
+  "page": "store/site/reviews/best-kdp-formatting-tools.html",
+  "primary_keyword": "amazon kdp formatting tools",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, plan limits, features, formats and terms were checked against the official vendor and Amazon KDP pages listed in each claim on 2026-12-31 (America/Los_Angeles; captured 2027-01-01T03:25Z-03:50Z UTC). Prices, promotions, plan names and regional availability change frequently; re-verify on the official page before buying.",
+  "methodology": "Only claims appearing on the vendors' official pricing, product, feature, help or store pages, or on Amazon KDP's official help pages, are included. Each claim records the source URL, checked date, the displayed value and the quoted wording from the source. We did not render test books, benchmark conversion speed or inspect print proofs; export-quality assessments describe published capabilities and formats only. Pros, cons, best-pick-by-author-type framing and the verdict are Fieldnote's editorial assessment based on these cited facts, not lab tests, user surveys, star ratings or customer reviews.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you buy through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this page or this sources file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:kindle-create:official}}",
+      "program": "Kindle Create (Amazon)",
+      "destination": "official",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:atticus:pricing}}",
+      "program": "Atticus",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:vellum:pricing}}",
+      "program": "Vellum",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:scrivener:store}}",
+      "program": "Scrivener (Literature & Latte)",
+      "destination": "store",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:canva:pricing}}",
+      "program": "Canva",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "editorial_notes": [
+    "Canva is a general design tool: the official pages checked describe a book cover maker and PDF export with Digital or Print presets. No official Canva page checked describes a reflowable ebook export or KDP-specific interior formatting workflow, so the page frames Canva as a cover and fixed-layout design option rather than a novel-interior formatter.",
+    "Kindle Create is Amazon's own free interior formatting tool. Amazon's official FAQ states it does not provide cover design features; KDP's paperback guide states it is not supported for paperbacks with tables, footnotes or images that bleed.",
+    "Scrivener is positioned as writing software with a compile-based formatter. Its official pages publish EPUB, Kindle, PDF, Word, Final Draft and plain-text compile targets, but no print-ready PDF/X or EPUB validation claim comparable to Vellum's published output features.",
+    "Atticus's comparison page states 1,500+ fonts and 17+ chapter themes; this page cites the 17 templates, 1200+ unique combinations, custom theme builder and 1,500+ fonts that Atticus publishes about itself. Atticus does not publish a full list of supported trim sizes on the pages checked, so the page advises confirming the target size in the app.",
+    "No vendor-provided ratings, user counts, awards, testimonials or review scores are used. No output-quality measurements (conversion speed, KDP upload acceptance tests or print proof inspection) were performed by Fieldnote."
+  ],
+  "derived_calculations_note": "Two derived figures appear in the editorial copy: Atticus at $147 is $102.99 less than Vellum Press at $249.99 (249.99 - 147 = 102.99); and Canva Pro at the displayed US$18/month would total more than Atticus's one-time $147 over 12 months (18 x 12 = 216). Both are simple arithmetic from the quoted official prices, exclude tax, and are not vendor claims.",
+  "claims": [
+    {
+      "id": "kdp-common-trim",
+      "provider": "Amazon KDP",
+      "claim": "Most common paperback trim size in the U.S.",
+      "value": "6\" x 9\" (152.4 x 228.6 mm)",
+      "quote": "The most common trim size for paperbacks in the U.S. is 6 x 9 inches (152.4 x 228.6 mm) and is a regular trim size.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-trim-sizes",
+      "provider": "Amazon KDP",
+      "claim": "Paperback trim sizes offered by KDP",
+      "value": "5\" x 8\" through 8.5\" x 11\", plus 8.27\" x 11.69\"",
+      "quote": "Trim Size ... 5\" x 8\" (12.7 x 20.32 cm) ... 6\" x 9\" (15.24 x 22.86 cm) ... 8.5\" x 11\" (21.59 x 27.94 cm) ... 8.27\" x 11.69\" (21 x 29.7 cm)",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-large-trim",
+      "provider": "Amazon KDP",
+      "claim": "Definition of a large trim size",
+      "value": "More than 6.12 in wide or more than 9 in tall",
+      "quote": "Books with a measurement more than 6.12 inches (155.5 mm) or more than 9 inches (228.6 mm) in height are considered large trim sizes.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-manuscript-formats",
+      "provider": "Amazon KDP",
+      "claim": "Paperback manuscript formats accepted without bleed",
+      "value": "PDF, DOC, DOCX, RTF, HTML, TXT",
+      "quote": "No Bleed: If your book does not contain bleed, you can upload your manuscript as a PDF, DOC, DOCX, RTF, HTML, or TXT file. KDP will automatically convert these file types to PDF prior to publishing/printing.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/G202145060",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-ebook-formats",
+      "provider": "Amazon KDP",
+      "claim": "Ebook manuscript formats KDP supports",
+      "value": "DOC/DOCX, KPF (Kindle Create), EPUB",
+      "quote": "Microsoft Word (DOC/DOCX) Most DOC/DOCX files convert well to eBooks. ... Kindle Package Format (KPF) KPF files created with Kindle Create are formatted for Kindle devices and apps and help you avoid formatting issues. ... EPUB We support books in EPUB format that meet the specifications outlined in the Kindle Publishing Guidelines.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/G200634390",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-cover-tools",
+      "provider": "Amazon KDP",
+      "claim": "Free KDP cover tools and automatic sizing",
+      "value": "Cover Creator or Cover Studio",
+      "quote": "We recommend you use our Cover Creator or Cover Studio tools to design a cover for your eBook or print book. When using our tools, your cover is automatically sized to fit the print options and format you've selected.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/G202187850",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-cover-template",
+      "provider": "Amazon KDP",
+      "claim": "Print cover template sizing tool",
+      "value": "Print Cover Calculator and Templates",
+      "quote": "you can download a cover template using Print Cover Calculator and Templates. The template is sized according to your book's specifications.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/G202187850",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-cover-three-ways",
+      "provider": "Amazon KDP",
+      "claim": "Three ways to create a paperback cover",
+      "value": "Free tool, downloadable cover template, or create your own",
+      "quote": "Choose one of three ways to create your paperback cover: USE OUR FREE TOOL ... DOWNLOAD A COVER TEMPLATE ... CREATE YOUR OWN COVER",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/G201834190",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kdp-kindle-create-recommendation",
+      "provider": "Amazon KDP",
+      "claim": "When KDP recommends Kindle Create and its paperback limits",
+      "value": "Text-heavy books with simple layouts; not supported for paperbacks with tables, footnotes or bleeding images",
+      "quote": "We recommend Kindle Create for text-heavy books with simple layouts. Note: Kindle Create isn't supported for paperbacks with tables, footnotes, or images that bleed.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/G201834190",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-free",
+      "provider": "Amazon Kindle Create",
+      "claim": "Price of Kindle Create",
+      "value": "Free",
+      "quote": "Kindle Create is a free desktop application that helps you turn a completed manuscript into a professional looking eBook.",
+      "source_url": "https://www.amazon.com/Kindle-Create/b?ie=UTF8&node=18292298011",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-platforms",
+      "provider": "Amazon Kindle Create",
+      "claim": "System requirements",
+      "value": "Windows 10+ and macOS 10.15+ (macOS 11+ on Apple silicon); 8 GB RAM recommended, 4 GB minimum",
+      "quote": "RAM - 8 GB recommended, 4 GB minimum ... Windows 10 or later ... Intel Mac OSX 10.15 or later ... Apple M1 macOS 11 or later",
+      "source_url": "https://kdp.amazon.com/help/topic/GUGQ4WDZ92F733GC",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-book-types",
+      "provider": "Amazon Kindle Create",
+      "claim": "Book types Kindle Create can make",
+      "value": "Reflowable, interactive print replica, and comics with Guided View",
+      "quote": "You can make three types of books with Kindle Create: reflowable, interactive print replica, and comics with Guided View.",
+      "source_url": "https://kdp.amazon.com/help/topic/GUGQ4WDZ92F733GC",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-themes",
+      "provider": "Amazon Kindle Create",
+      "claim": "Theme choices for reflowable books",
+      "value": "Four high-quality themes",
+      "quote": "Four high-quality themes to customize your book's look and feel",
+      "source_url": "https://kdp.amazon.com/help/topic/GUGQ4WDZ92F733GC",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-toc",
+      "provider": "Amazon Kindle Create",
+      "claim": "Table of contents automation",
+      "value": "Automatic chapter detection and simple table of contents creation",
+      "quote": "Automatic detection of chapters and simple table of contents creation",
+      "source_url": "https://kdp.amazon.com/help/topic/GUGQ4WDZ92F733GC",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-export",
+      "provider": "Amazon Kindle Create",
+      "claim": "Export formats",
+      "value": "KPF and EPUB (EPUB for reflowable books only)",
+      "quote": "Kindle Create allows you to export your manuscript in two formats: Kindle Package Format (KPF) and EPUB. KPF is the preferred format for Kindle eBook and print books. EPUB export is available for only reflowable books.",
+      "source_url": "https://kdp.amazon.com/help/topic/GUGQ4WDZ92F733GC",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-epub-limits",
+      "provider": "Amazon Kindle Create",
+      "claim": "What EPUB export does not support",
+      "value": "Image bleeds, drop caps, chapter start imagery",
+      "quote": "However, EPUB format doesn't support all interactive features available in Kindle, like image bleeds, drop caps, and chapter start imagery.",
+      "source_url": "https://kdp.amazon.com/help/topic/GUGQ4WDZ92F733GC",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-import-doc",
+      "provider": "Amazon Kindle Create",
+      "claim": "DOC/DOCX import behaviour",
+      "value": "DOC/DOCX files convert to a reflowable eBook",
+      "quote": "When you import a book into Kindle Create in DOC OR DOCX format, your file is converted to a \"reflowable\" eBook, which allows the reader to resize text and is available on all Kindle devices and free Kindle reading applications.",
+      "source_url": "https://kdp.amazon.com/en_US/help/topic/G7R2L7V5X6SJH948",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-limits",
+      "provider": "Amazon Kindle Create",
+      "claim": "Editing and caption limitations",
+      "value": "No editing of tables, lists, footnotes or certain complex paragraphs; no image captions",
+      "quote": "It's not possible to edit tables, lists, footnotes, certain paragraphs with complex formatting. We recommend completing your manuscript in Microsoft Word or other applications before importing to Kindle Create. ... Currently, Kindle Create doesn't support image captions.",
+      "source_url": "https://www.amazon.com/Kindle-Create/b?ie=UTF8&node=18292298011",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-previewer",
+      "provider": "Amazon Kindle Create",
+      "claim": "Built-in preview",
+      "value": "Previewer for tablets, phones and e-readers",
+      "quote": "Built-in previewer that shows reading experience on tablets, phones, and E-readers",
+      "source_url": "https://kdp.amazon.com/help/topic/GUGQ4WDZ92F733GC",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kc-no-covers",
+      "provider": "Amazon Kindle Create",
+      "claim": "Cover design support",
+      "value": "No cover design features",
+      "quote": "No, Kindle Create is an interior formatting tool and doesn't provide features for designing covers.",
+      "source_url": "https://www.amazon.com/Kindle-Create/b?ie=UTF8&node=18292298011",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-price",
+      "provider": "Atticus",
+      "claim": "Price and billing model",
+      "value": "$147 one-time payment",
+      "quote": "Price: $147 One time payment (No monthly fees. Forever.)",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-export",
+      "provider": "Atticus",
+      "claim": "Import and export formats",
+      "value": "Imports DOCX; exports EPUB, PDF, DOCX",
+      "quote": "Importing Options DOCX ... Exporting Options EPUB, PDF, DOCX",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-faq-export",
+      "provider": "Atticus",
+      "claim": "Ebook and print export from one file",
+      "value": "Same file exports ePub and PDF; duplicate versions possible",
+      "quote": "Yes, with Atticus you can use the same file to export to both ePub and PDF for your digital and print-ready books, or you can create duplicate versions of your book to make custom adjustments unique to each version.",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-platforms",
+      "provider": "Atticus",
+      "claim": "Supported platforms",
+      "value": "Windows, Mac, Linux, Chromebook",
+      "quote": "Works on all platforms: Windows Mac Linux Chromebook",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-online-offline",
+      "provider": "Atticus",
+      "claim": "Online/offline app type",
+      "value": "Progressive Web App (PWA) with online and offline use",
+      "quote": "Works online and offline ... Atticus works no matter where you are. ... We built Atticus as a Progressive Web App (PWA)",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-templates",
+      "provider": "Atticus",
+      "claim": "Template and theme options",
+      "value": "17 templates, 1200+ unique combinations, custom theme builder",
+      "quote": "17 templates ... 1200+ Unique combinations ... Custom theme builder",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-fonts",
+      "provider": "Atticus",
+      "claim": "Fonts supported",
+      "value": "1,500+ fonts",
+      "quote": "Number of Fonts Supported ... +1,500",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-trim",
+      "provider": "Atticus",
+      "claim": "Print trim size and margin automation",
+      "value": "Trim size and margins handled automatically in the formatting tab",
+      "quote": "Atticus does this automatically for you. All you have to do is decide what size you want your book to print, and click the corresponding page size in the formatting tab.",
+      "source_url": "https://www.atticus.io/book-formatting-basics/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-preview-devices",
+      "provider": "Atticus",
+      "claim": "Device previews",
+      "value": "Preview on phones, tablets and e-readers",
+      "quote": "Preview your book on a variety of devices to see what your book looks like before you publish.",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-refund",
+      "provider": "Atticus",
+      "claim": "Money-back guarantee",
+      "value": "30-day money-back guarantee",
+      "quote": "we're willing to offer you a full 30-Day Money-Back Guarantee – no questions asked!",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-unlimited",
+      "provider": "Atticus",
+      "claim": "Book and pen name limits",
+      "value": "Unlimited books and pen names",
+      "quote": "You can format as many books under as many pen names as you can write – there are no limits!",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "atticus-updates",
+      "provider": "Atticus",
+      "claim": "Update policy",
+      "value": "All future updates included at no extra cost",
+      "quote": "Atticus is a one-time purchase and will include all future updates at no additional cost!",
+      "source_url": "https://www.atticus.io/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-press-price",
+      "provider": "Vellum",
+      "claim": "Vellum Press price and scope",
+      "value": "$249.99 for unlimited ebooks and paperbacks",
+      "quote": "Vellum Press $249.99 Create Unlimited Ebooks + Paperbacks",
+      "source_url": "https://store.vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-ebooks-price",
+      "provider": "Vellum",
+      "claim": "Vellum Ebooks price and scope",
+      "value": "$199.99 for unlimited ebooks",
+      "quote": "Vellum Ebooks $199.99 Create Unlimited Ebooks",
+      "source_url": "https://store.vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-tax",
+      "provider": "Vellum",
+      "claim": "Tax note",
+      "value": "Price does not include tax",
+      "quote": "Price does not include tax",
+      "source_url": "https://store.vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-macos",
+      "provider": "Vellum",
+      "claim": "macOS requirement",
+      "value": "macOS 14 or newer",
+      "quote": "Requires macOS 14 or Newer",
+      "source_url": "https://store.vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-mac-only",
+      "provider": "Vellum",
+      "claim": "Platform",
+      "value": "Mac only",
+      "quote": "Only Available for Mac",
+      "source_url": "https://vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-ebooks-features",
+      "provider": "Vellum",
+      "claim": "Ebook output features",
+      "value": "Validated EPUB 3 / EPUB 2, image optimization, ARCs in EPUB + MOBI, ACE-approved accessible output",
+      "quote": "Validated Files in EPUB 3 / EPUB 2 ... Image Optimization + Compression ... ARCs for Beta Readers in EPUB + MOBI ... ACE-Approved Accessible Output",
+      "source_url": "https://vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-print-features",
+      "provider": "Vellum",
+      "claim": "Print output features",
+      "value": "Paperback or hardcover, 24 trim sizes + large print, full-bleed pages, PDF/X-1a",
+      "quote": "Paperback or Hardcover ... 24 Trim Sizes + Large Print ... Full-Bleed Pages & Backgrounds ... Professional-Grade PDF/X-1a",
+      "source_url": "https://vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-print-auto",
+      "provider": "Vellum",
+      "claim": "Print automation",
+      "value": "Automatic margins, page numbers, headers and footers",
+      "quote": "Choose your trim size, and Vellum does the rest, with automatic setup of margins, page numbers, and headers and footers.",
+      "source_url": "https://vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-style",
+      "provider": "Vellum",
+      "claim": "Style controls",
+      "value": "Drop caps, embedded fonts, flourishes, custom ornaments and backgrounds",
+      "quote": "Use drop caps, embedded fonts, and flourishes, all with a click to select your favorite Style. Add your own touch with custom ornaments and backgrounds.",
+      "source_url": "https://vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-widows",
+      "provider": "Vellum",
+      "claim": "Typesetting automation",
+      "value": "Widow-handling and spread-balancing",
+      "quote": "Vellum even handles complex tasks like widow-handling and spread-balancing, giving you a professional result every time you generate.",
+      "source_url": "https://vellum.pub/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-free-try",
+      "provider": "Vellum",
+      "claim": "Free trial policy",
+      "value": "Free download to import, style and preview; purchase needed only to publish",
+      "quote": "We've made Vellum a free download so that you can try it out before you make a purchase. After you install Vellum on your computer, you'll be able to import your manuscript, explore styles, and preview how your book will appear. A purchase is only necessary when you're ready to publish.",
+      "source_url": "https://help.vellum.pub/purchasing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-onetime",
+      "provider": "Vellum",
+      "claim": "Licensing and updates",
+      "value": "One-time purchase; updates free",
+      "quote": "It's a one-time purchase. ... Will I have to pay for updates? No. Updates to Vellum are free.",
+      "source_url": "https://help.vellum.pub/purchasing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-upgrade",
+      "provider": "Vellum",
+      "claim": "Upgrade price from Ebooks to Press",
+      "value": "$69.99 USD",
+      "quote": "After that time, you can upgrade from Vellum Ebooks to Vellum Press for $69.99 USD.",
+      "source_url": "https://help.vellum.pub/purchasing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-refund",
+      "provider": "Vellum",
+      "claim": "Refund window",
+      "value": "30 days",
+      "quote": "you can cancel your purchase within 30 days for a refund.",
+      "source_url": "https://help.vellum.pub/purchasing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-unlimited",
+      "provider": "Vellum",
+      "claim": "Book limits",
+      "value": "Unlimited books",
+      "quote": "No! Create as many books as you can write.",
+      "source_url": "https://help.vellum.pub/purchasing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vellum-mac-no-windows",
+      "provider": "Vellum",
+      "claim": "Windows version status",
+      "value": "No plans for a native Windows version",
+      "quote": "At this time, we're focused on the Mac version of our software, and don't have plans to develop a native version for Windows.",
+      "source_url": "https://help.vellum.pub/purchasing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-mac-price",
+      "provider": "Scrivener",
+      "claim": "macOS license price",
+      "value": "US$59.99",
+      "quote": "Standard Licence for macOS ... US$ 59 99",
+      "source_url": "https://www.literatureandlatte.com/store/scrivener",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-win-price",
+      "provider": "Scrivener",
+      "claim": "Windows license price",
+      "value": "US$59.99",
+      "quote": "Standard Licence for Windows ... US$ 59 99",
+      "source_url": "https://www.literatureandlatte.com/store/scrivener",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-edu-price",
+      "provider": "Scrivener",
+      "claim": "Educational license price",
+      "value": "US$50.99",
+      "quote": "Educational Licence for macOS ... US$ 50 99",
+      "source_url": "https://www.literatureandlatte.com/store/scrivener",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-ios-price",
+      "provider": "Scrivener",
+      "claim": "iOS/iPadOS price",
+      "value": "US$23.99",
+      "quote": "Scrivener for iPad and iPhone ... US$ 23 99",
+      "source_url": "https://www.literatureandlatte.com/store/scrivener",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-bundle-price",
+      "provider": "Scrivener",
+      "claim": "macOS + Windows bundle price",
+      "value": "US$95.98",
+      "quote": "for macOS & Windows ... US$ 95 98",
+      "source_url": "https://www.literatureandlatte.com/store/scrivener",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-trial",
+      "provider": "Scrivener",
+      "claim": "Free trial",
+      "value": "30-day free trial",
+      "quote": "START A 30-DAY FREE TRIAL",
+      "source_url": "https://www.literatureandlatte.com/store/scrivener",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-os",
+      "provider": "Scrivener",
+      "claim": "System requirements",
+      "value": "macOS 11+, 64-bit Windows 10+, iOS 16+",
+      "quote": "Requires macOS 11+ ... Requires 64-bit Windows 10+ ... Requires iOS 16+",
+      "source_url": "https://www.literatureandlatte.com/store/scrivener",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-compile",
+      "provider": "Scrivener",
+      "claim": "Compile export formats",
+      "value": "Word, PDF, Final Draft, plain text; printing and self-publishing preparation",
+      "quote": "Once you're ready to share your work with the world, compile everything into a single document for printing, preparation for self-publishing, or exporting to popular formats such as Word, PDF, Final Draft or plain text.",
+      "source_url": "https://www.literatureandlatte.com/scrivener/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-ebooks",
+      "provider": "Scrivener",
+      "claim": "Ebook and PDF output",
+      "value": "Creates EPUB and Kindle ebooks; PDF files ready for self-publishing",
+      "quote": "Generate PDF files ready for self-publishing. Create Epub and Kindle ebooks to sell on iBooks or Amazon, or for proof-reading on an e-reader.",
+      "source_url": "https://www.literatureandlatte.com/scrivener/features",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-epub",
+      "provider": "Scrivener",
+      "claim": "EPUB and Kindle compile options",
+      "value": "ePub Ebook option in Compile For; .mobi option also available",
+      "quote": "For ebooks, choose ePub Ebook; even Amazon has switched to ePub as its preferred format, and is deprecating the older .mobi format. (If you do need to compile to .mobi, there is an option in the Compile For menu.)",
+      "source_url": "https://www.literatureandlatte.com/blog/how-to-create-an-ebook-by-compiling-your-scrivener-project",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-frontmatter",
+      "provider": "Scrivener",
+      "claim": "Front and back matter at compile",
+      "value": "Add Front Matter and Add Back Matter options in Compile",
+      "quote": "You can add front and back matter to your ebook when you compile by checking the Add Front Matter and Add Back Matter options at the bottom right of the Compile dialog, and selecting which files contain front and back matter.",
+      "source_url": "https://www.literatureandlatte.com/blog/how-to-create-an-ebook-by-compiling-your-scrivener-project",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "scrivener-styles",
+      "provider": "Scrivener",
+      "claim": "Styles feature",
+      "value": "Styles for block quotes, headings and body text",
+      "quote": "With Styles, you can indent a block quote and make its text smaller at the same time—or make a heading large and bold with one click.",
+      "source_url": "https://www.literatureandlatte.com/scrivener/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-free-price",
+      "provider": "Canva",
+      "claim": "Free plan price",
+      "value": "US$0/month for one person",
+      "quote": "Free ... US$0 /month for one person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-pro-price",
+      "provider": "Canva",
+      "claim": "Pro plan price",
+      "value": "US$18/month for one person",
+      "quote": "Pro ... US$18 /month for one person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-business-price",
+      "provider": "Canva",
+      "claim": "Business plan price",
+      "value": "US$25/month per person",
+      "quote": "Business ... US$25 /month per person",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-tax",
+      "provider": "Canva",
+      "claim": "Tax note",
+      "value": "Prices exclude applicable tax",
+      "quote": "Prices exclude applicable tax.",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-cover-maker",
+      "provider": "Canva",
+      "claim": "Book cover layouts",
+      "value": "Hundreds of layouts",
+      "quote": "Canva's book cover maker allows you to choose from hundreds of layouts, making it easier than ever to create a memorable cover.",
+      "source_url": "https://www.canva.com/create/book-covers/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-cover-features",
+      "provider": "Canva",
+      "claim": "Book cover maker features",
+      "value": "Drag-and-drop editor, 3M+ free stock photos and graphics, AI content tools",
+      "quote": "Easy drag-and-drop editor ... 3M+ free stock photos and graphics ... Generate content and media with AI ... Download or share designs easily",
+      "source_url": "https://www.canva.com/create/book-covers/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-pdf-export",
+      "provider": "Canva",
+      "claim": "PDF export presets",
+      "value": "Digital or Print preset",
+      "quote": "Go to Share, then select Download. Select PDF from the File type dropdown. Under Presets, choose between Digital or Print.",
+      "source_url": "https://www.canva.com/help/download-flattened-pdf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-flatten",
+      "provider": "Canva",
+      "claim": "Flatten PDF behaviour",
+      "value": "Merges design elements into a single image",
+      "quote": "Flattening a PDF in Canva merges all design elements into a single image, preserving layout and appearance for sharing or printing.",
+      "source_url": "https://www.canva.com/help/download-flattened-pdf/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-templates",
+      "provider": "Canva",
+      "claim": "Template and element counts by plan",
+      "value": "Free: 1.6M+ templates, 4.7M+ elements; Pro/Business: 3.6M+ templates, 141M+ elements",
+      "quote": "1.6M+ templates and 4.7M+ elements to start fast ... 3.6M+ templates and 141M+ elements",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "canva-brandkits",
+      "provider": "Canva",
+      "claim": "Brand Kit limits by plan",
+      "value": "Free: 1 Brand Kit (max 3 colors); Pro: 5 Brand Kits; Business: 100 Brand Kits",
+      "quote": "1 Brand Kit (maximum of 3 colors only) ... 5 Brand Kits, components and on-brand AI ... 100 Brand Kits, components, approvals, and on-brand AI",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

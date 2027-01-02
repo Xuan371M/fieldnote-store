@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podcast Ad Revenue Calculator — Free Sponsor Revenue Tool | Fieldnote</title>
+<meta name="description" content="Free podcast ad revenue calculator: enter downloads per episode, episodes per month, CPM and ad slots to estimate monthly and annual sponsor revenue, revenue per 1,000 downloads and a scenario table. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/podcast-ad-revenue-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Podcast Ad Revenue Calculator — Free Sponsor Revenue Tool | Fieldnote">
+<meta property="og:description" content="Free podcast ad revenue calculator: enter downloads per episode, episodes per month, CPM and ad slots to estimate monthly and annual sponsor revenue, revenue per 1,000 downloads and a scenario table. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/podcast-ad-revenue-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Podcast Ad Revenue Calculator — Free Sponsor Revenue Tool | Fieldnote">
+<meta name="twitter:description" content="Free podcast ad revenue calculator: enter downloads per episode, episodes per month, CPM and ad slots to estimate monthly and annual sponsor revenue, revenue per 1,000 downloads and a scenario table. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:14px}
+#scenario-table{font-size:12.5px}
+#scenario-table th,#scenario-table td{padding:7px 5px}
+#scenario-table th{font-size:10px;letter-spacing:.3px;line-height:1.25}
+#scenario-table th:first-child,#scenario-table td:first-child{padding-left:0}
+#scenario-table th:last-child,#scenario-table td:last-child{padding-right:0}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data caption{text-align:left;font-size:13.5px;font-weight:700;color:var(--ink);padding:0 0 6px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:11.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.base td{font-weight:700;background:#F7F4EF}
+table.data tr:last-child td{border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;background:#F1EDE5;border-radius:5px;padding:1px 5px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 18px}
+  .tool-hero .lede{font-size:17px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  h1{font-size:30px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.tool-hero .hero-note,.copy-status,.skip-link{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Podcast Ad Revenue Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Podcast sponsor calculator · No sign-up</div>
+      <h1>Podcast Ad Revenue Calculator</h1>
+      <p class="lede">Estimate what your podcast can earn from sponsor reads. Enter downloads per episode, how many episodes you publish each month, your CPM and the number of ad slots per episode to see monthly and annual revenue, revenue per 1,000 downloads and a simple scenario table.</p>
+      <p class="hero-note">Results update as you type, with a plain-language breakdown, a copyable summary and a print-friendly view. Everything runs in your browser and works offline — no accounts, cookies or tracking.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your show</h2>
+          <p class="panel-sub">Results update as you type. Use your own numbers — nothing is sent anywhere.</p>
+
+          <div class="field">
+            <label for="downloads">Downloads per episode</label>
+            <input id="downloads" type="number" inputmode="numeric" step="1" min="0" value="5000" placeholder="5000">
+            <span class="hint">Typical 30-day downloads for one episode across all apps. Whole numbers only.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="episodes">Episodes per month</label>
+              <input id="episodes" type="number" inputmode="decimal" step="0.01" min="0" max="100" value="4" placeholder="4">
+              <span class="hint">4 for weekly, 4.33 for 52 a year, 2 for biweekly.</span>
+            </div>
+            <div class="field">
+              <label for="cpm">CPM ($ per 1,000 downloads)</label>
+              <input id="cpm" type="number" inputmode="decimal" step="0.01" min="0" max="10000" value="25" placeholder="25.00">
+              <span class="hint">The rate for one ad slot, per 1,000 downloads.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="slots">Ad slots per episode</label>
+            <input id="slots" type="number" inputmode="numeric" step="1" min="0" max="20" value="2" placeholder="2">
+            <span class="hint">Number of sponsor reads or ad placements in each episode. Whole numbers only.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate revenue</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" style="margin-top:16px">
+            <p><strong>How the estimate works:</strong> monthly revenue = downloads per episode × episodes per month ÷ 1,000 × CPM × ad slots per episode. It assumes every slot is sold at your CPM on every download.</p>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The revenue estimate</h2>
+          <p class="panel-sub" id="results-sub">For 5,000 downloads per episode, 4 episodes per month, a $25.00 CPM and 2 ad slots per episode.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Monthly revenue</div>
+              <div class="v" id="out-monthly">—</div>
+              <div class="s" id="out-monthly-sub">Monthly downloads ÷ 1,000 × CPM × slots</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Annual revenue</div>
+              <div class="v" id="out-annual">—</div>
+              <div class="s" id="out-annual-sub">Monthly revenue × 12</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Revenue per 1,000 downloads</div>
+              <div class="v" id="out-per1000">—</div>
+              <div class="s" id="out-per1000-sub">CPM × ad slots per episode</div>
+            </div>
+            <div class="stat">
+              <div class="k">Monthly downloads</div>
+              <div class="v" id="out-monthly-downloads">—</div>
+              <div class="s" id="out-monthly-downloads-sub">Downloads per episode × episodes per month</div>
+            </div>
+            <div class="stat">
+              <div class="k">Revenue per episode</div>
+              <div class="v" id="out-per-episode">—</div>
+              <div class="s" id="out-per-episode-sub">Downloads per episode ÷ 1,000 × CPM × slots</div>
+            </div>
+            <div class="stat">
+              <div class="k">Revenue per slot per month</div>
+              <div class="v" id="out-per-slot">—</div>
+              <div class="s" id="out-per-slot-sub">Monthly revenue ÷ ad slots per episode</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="scenario-table">
+              <caption>Scenario table — downloads sensitivity (CPM and ad slots held at the values entered)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Scenario</th>
+                  <th scope="col" class="num">Downloads/ep</th>
+                  <th scope="col" class="num">Monthly downloads</th>
+                  <th scope="col" class="num">Monthly rev.</th>
+                  <th scope="col" class="num">Annual rev.</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="scenario-low">
+                  <td>Conservative (70%)</td>
+                  <td class="num" id="sc-low-dl">—</td>
+                  <td class="num" id="sc-low-mdl">—</td>
+                  <td class="num" id="sc-low-mr">—</td>
+                  <td class="num" id="sc-low-ar">—</td>
+                </tr>
+                <tr id="scenario-base" class="base">
+                  <td>Base (your inputs)</td>
+                  <td class="num" id="sc-base-dl">—</td>
+                  <td class="num" id="sc-base-mdl">—</td>
+                  <td class="num" id="sc-base-mr">—</td>
+                  <td class="num" id="sc-base-ar">—</td>
+                </tr>
+                <tr id="scenario-high">
+                  <td>Optimistic (130%)</td>
+                  <td class="num" id="sc-high-dl">—</td>
+                  <td class="num" id="sc-high-mdl">—</td>
+                  <td class="num" id="sc-high-mr">—</td>
+                  <td class="num" id="sc-high-ar">—</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="assumptions-note">
+            <p><strong>Assumptions:</strong> every ad slot is sold at the same CPM on every download, downloads are counted the same way by every sponsor, and episodes per month is the number of episodes published in a typical month. The conservative and optimistic rows simply scale downloads to 70% and 130% of your input — they are sensitivity bands, not forecasts.</p>
+            <p>This is a planning estimate, not a quote or guarantee. Real sponsor deals can use flat fees, different CPMs per slot, bonus placements or download caps.</p>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy summary</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">Every figure is arithmetic on the four numbers you enter. "—" means the metric cannot be calculated from the inputs (for example, revenue per 1,000 downloads when there are zero downloads).</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the podcast ad revenue calculator works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formulas</h3>
+          <ul>
+            <li><code>Monthly downloads = downloads per episode × episodes per month</code></li>
+            <li><code>Monthly revenue = monthly downloads ÷ 1,000 × CPM × ad slots per episode</code></li>
+            <li><code>Annual revenue = monthly revenue × 12</code></li>
+            <li><code>Revenue per 1,000 downloads = CPM × ad slots per episode</code></li>
+            <li><code>Revenue per episode = downloads per episode ÷ 1,000 × CPM × slots</code></li>
+            <li><code>Revenue per slot per month = monthly revenue ÷ ad slots per episode</code></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Reading the scenario table</h3>
+          <p>The table holds your CPM and ad slots fixed and scales downloads to 70% (Conservative), 100% (Base) and 130% (Optimistic). It shows how sensitive the estimate is to download swings, which is the number sponsors usually ask about. If you expect to sell fewer slots during a launch month, lower the slots input and compare the rows again.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>All ad slots are sold at the same CPM on every download — no unsold inventory, make-goods or bonus spots.</li>
+            <li>Downloads per episode is a typical 30-day figure per episode; episodes per month can be a decimal (52 episodes a year = 4.33 a month).</li>
+            <li>Revenue is gross sponsor revenue before agency commissions, ad-network fees, hosting, editing or taxes.</li>
+            <li>No CPM benchmark is assumed: use the rate in your own sponsor agreement or quote.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Edge cases</h3>
+          <ul>
+            <li><strong>Zero downloads:</strong> valid — monthly and annual revenue show $0.00; revenue per 1,000 downloads and revenue per episode show "—" instead of dividing by zero.</li>
+            <li><strong>Zero slots or $0 CPM:</strong> valid — revenue shows $0.00 and a warning explains why.</li>
+            <li><strong>Zero episodes:</strong> valid — monthly downloads and revenue show 0 / $0.00; per-download metrics show "—".</li>
+            <li><strong>Blank, negative, non-numeric or out-of-range inputs:</strong> rejected with a clear message; decimals are allowed for episodes per month and CPM, but downloads and slots must be whole numbers.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two shows you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: a weekly show with two slots</h3>
+          <p>5,000 downloads per episode, 4 episodes per month, $25 CPM, 2 ad slots per episode.</p>
+          <ul>
+            <li>Monthly downloads: 5,000 × 4 = <strong>20,000</strong></li>
+            <li>Monthly revenue: 20,000 ÷ 1,000 × $25 × 2 = 20 × $50 = <strong>$1,000.00</strong></li>
+            <li>Annual revenue: $1,000 × 12 = <strong>$12,000.00</strong></li>
+            <li>Revenue per 1,000 downloads: $25 × 2 = <strong>$50.00</strong></li>
+            <li>Scenarios: 70% downloads = 3,500/episode → $700.00/month; 130% = 6,500/episode → $1,300.00/month</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: a larger show with three slots</h3>
+          <p>12,000 downloads per episode, 4 episodes per month, $18 CPM, 3 ad slots per episode.</p>
+          <ul>
+            <li>Monthly downloads: 12,000 × 4 = <strong>48,000</strong></li>
+            <li>Monthly revenue: 48,000 ÷ 1,000 × $18 × 3 = 48 × $54 = <strong>$2,592.00</strong></li>
+            <li>Annual revenue: $2,592 × 12 = <strong>$31,104.00</strong></li>
+            <li>Revenue per 1,000 downloads: $18 × 3 = <strong>$54.00</strong></li>
+            <li>Scenarios: 70% downloads = 8,400/episode → $1,814.40/month; 130% = 15,600/episode → $3,369.60/month</li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn listeners into a show people share</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template pack · $12</div>
+          <h3>Social Media Template Pack</h3>
+          <p>Sponsors and listeners both find shows through their clips and posts. 20 editable SVG templates for Instagram, LinkedIn, X, YouTube, Pinterest and link cards — swap the copy and colors, export at the exact platform size, and promote each new episode in minutes.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · editable SVG</small></div>
+            <a class="btn small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for invoicing, bookkeeping and planning workbooks that pair with your show's numbers.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var MAX_DOWNLOADS = 1000000000;
+  var MAX_EPISODES = 100;
+  var MAX_CPM = 10000;
+  var MAX_SLOTS = 20;
+  var SCENARIOS = [
+    { key: "conservative", label: "Conservative (70% of downloads)", factor: 0.7 },
+    { key: "base", label: "Base (your inputs)", factor: 1 },
+    { key: "optimistic", label: "Optimistic (130% of downloads)", factor: 1.3 }
+  ];
+
+  function isBlank(value) {
+    return value === null || value === undefined || String(value).trim() === "";
+  }
+
+  function parseNumber(value, label, opts) {
+    var raw = isBlank(value) ? "" : String(value).trim();
+    if (raw === "") {
+      errors.push(label + " is required.");
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(label + " cannot be negative.");
+      return null;
+    }
+    if (opts.whole && Math.abs(n - Math.round(n)) > 1e-9) {
+      errors.push(label + " must be a whole number.");
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(label + " must be " + opts.maxText + " or less.");
+      return null;
+    }
+    return opts.whole ? Math.round(n) : n;
+  }
+
+  var downloads = parseNumber(src.downloads, "Downloads per episode", { whole: true, max: MAX_DOWNLOADS, maxText: "1,000,000,000" });
+  var episodes = parseNumber(src.episodes, "Episodes per month", { whole: false, max: MAX_EPISODES, maxText: "100" });
+  var cpm = parseNumber(src.cpm, "CPM", { whole: false, max: MAX_CPM, maxText: "$10,000" });
+  var slots = parseNumber(src.slots, "Ad slots per episode", { whole: true, max: MAX_SLOTS, maxText: "20" });
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  if (downloads === 0) {
+    warnings.push("Downloads per episode is 0, so revenue is $0.00 and revenue per 1,000 downloads cannot be calculated.");
+  }
+  if (episodes === 0) {
+    warnings.push("Episodes per month is 0, so there are no monthly downloads or revenue to estimate.");
+  }
+  if (slots === 0) {
+    warnings.push("Ad slots per episode is 0, so the estimate shows $0.00 in sponsor revenue.");
+  }
+  if (cpm === 0) {
+    warnings.push("CPM is $0.00, so the estimate shows $0.00 in sponsor revenue.");
+  }
+
+  var monthlyDownloads = downloads * episodes;
+  var monthlyRevenue = monthlyDownloads / 1000 * cpm * slots;
+  var annualRevenue = monthlyRevenue * 12;
+  var revenuePer1000 = monthlyDownloads > 0 ? cpm * slots : null;
+  var revenuePerEpisode = downloads > 0 ? downloads / 1000 * cpm * slots : null;
+  var revenuePerSlot = slots > 0 ? monthlyRevenue / slots : null;
+
+  var scenarios = SCENARIOS.map(function (s) {
+    var scenarioDownloads = downloads * s.factor;
+    var scenarioMonthlyDownloads = scenarioDownloads * episodes;
+    var scenarioMonthlyRevenue = scenarioMonthlyDownloads / 1000 * cpm * slots;
+    return {
+      key: s.key,
+      label: s.label,
+      factor: s.factor,
+      downloadsPerEpisode: scenarioDownloads,
+      monthlyDownloads: scenarioMonthlyDownloads,
+      monthlyRevenue: scenarioMonthlyRevenue,
+      annualRevenue: scenarioMonthlyRevenue * 12
+    };
+  });
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      downloadsPerEpisode: downloads,
+      episodesPerMonth: episodes,
+      cpm: cpm,
+      slotsPerEpisode: slots,
+      monthlyDownloads: monthlyDownloads,
+      monthlyRevenue: monthlyRevenue,
+      annualRevenue: annualRevenue,
+      revenuePer1000: revenuePer1000,
+      revenuePerEpisode: revenuePerEpisode,
+      revenuePerSlot: revenuePerSlot,
+      scenarios: scenarios
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num2 = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var intFmt = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+  var $ = function (id) { return document.getElementById(id); };
+
+  var downloadsEl = $("downloads"), episodesEl = $("episodes"), cpmEl = $("cpm"), slotsEl = $("slots");
+  var msgEl = $("result-message"), warnEl = $("warning-message"), copyStatus = $("copy-status");
+  var lastSummary = "";
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtInt(x) { return intFmt.format(x); }
+  function fmtNum(x) { return num2.format(x); }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  function clearOutputs() {
+    ["out-monthly", "out-annual", "out-per1000", "out-monthly-downloads", "out-per-episode", "out-per-slot"].forEach(function (id) { $(id).textContent = "—"; });
+    ["out-monthly-sub", "out-annual-sub", "out-per1000-sub", "out-monthly-downloads-sub", "out-per-episode-sub", "out-per-slot-sub"].forEach(function (id) { $(id).textContent = "Fix the inputs to see this metric."; });
+    ["sc-low-dl", "sc-low-mdl", "sc-low-mr", "sc-low-ar", "sc-base-dl", "sc-base-mdl", "sc-base-mr", "sc-base-ar", "sc-high-dl", "sc-high-mdl", "sc-high-mr", "sc-high-ar"].forEach(function (id) { $(id).textContent = "—"; });
+    lastSummary = "";
+  }
+
+  function calculate() {
+    var result = window.calcTool({
+      downloads: downloadsEl.value,
+      episodes: episodesEl.value,
+      cpm: cpmEl.value,
+      slots: slotsEl.value
+    });
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid show numbers to see the revenue estimate.";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "For " + fmtInt(v.downloadsPerEpisode) + " downloads per episode, " + fmtNum(v.episodesPerMonth) + " episodes per month, a " + fmtUsd(v.cpm) + " CPM and " + fmtInt(v.slotsPerEpisode) + " ad slot" + (v.slotsPerEpisode === 1 ? "" : "s") + " per episode.";
+
+    $("out-monthly").textContent = fmtUsd(v.monthlyRevenue);
+    $("out-monthly-sub").textContent = fmtInt(v.monthlyDownloads) + " monthly downloads ÷ 1,000 × " + fmtUsd(v.cpm) + " × " + fmtInt(v.slotsPerEpisode) + " slot" + (v.slotsPerEpisode === 1 ? "" : "s");
+    $("out-annual").textContent = fmtUsd(v.annualRevenue);
+    $("out-annual-sub").textContent = fmtUsd(v.monthlyRevenue) + " × 12 months";
+    $("out-per1000").textContent = v.revenuePer1000 === null ? "—" : fmtUsd(v.revenuePer1000);
+    $("out-per1000-sub").textContent = v.revenuePer1000 === null ? "No downloads entered" : fmtUsd(v.cpm) + " CPM × " + fmtInt(v.slotsPerEpisode) + " slot" + (v.slotsPerEpisode === 1 ? "" : "s");
+    $("out-monthly-downloads").textContent = fmtInt(v.monthlyDownloads);
+    $("out-monthly-downloads-sub").textContent = fmtInt(v.downloadsPerEpisode) + " per episode × " + fmtNum(v.episodesPerMonth) + " episodes";
+    $("out-per-episode").textContent = v.revenuePerEpisode === null ? "—" : fmtUsd(v.revenuePerEpisode);
+    $("out-per-episode-sub").textContent = v.revenuePerEpisode === null ? "No downloads entered" : fmtInt(v.downloadsPerEpisode) + " downloads ÷ 1,000 × " + fmtUsd(v.cpm) + " × " + fmtInt(v.slotsPerEpisode);
+    $("out-per-slot").textContent = v.revenuePerSlot === null ? "—" : fmtUsd(v.revenuePerSlot);
+    $("out-per-slot-sub").textContent = v.revenuePerSlot === null ? "No ad slots entered" : fmtUsd(v.monthlyRevenue) + " ÷ " + fmtInt(v.slotsPerEpisode) + " slot" + (v.slotsPerEpisode === 1 ? "" : "s");
+
+    var ids = { conservative: "low", base: "base", optimistic: "high" };
+    v.scenarios.forEach(function (s) {
+      var suffix = ids[s.key];
+      $("sc-" + suffix + "-dl").textContent = fmtNum(s.downloadsPerEpisode);
+      $("sc-" + suffix + "-mdl").textContent = fmtInt(s.monthlyDownloads);
+      $("sc-" + suffix + "-mr").textContent = fmtUsd(s.monthlyRevenue);
+      $("sc-" + suffix + "-ar").textContent = fmtUsd(s.annualRevenue);
+    });
+
+    var lines = [
+      "Podcast ad revenue estimate",
+      "Downloads per episode: " + fmtInt(v.downloadsPerEpisode),
+      "Episodes per month: " + fmtNum(v.episodesPerMonth),
+      "CPM: " + fmtUsd(v.cpm),
+      "Ad slots per episode: " + fmtInt(v.slotsPerEpisode),
+      "Monthly downloads: " + fmtInt(v.monthlyDownloads),
+      "Monthly revenue: " + fmtUsd(v.monthlyRevenue),
+      "Annual revenue: " + fmtUsd(v.annualRevenue),
+      "Revenue per 1,000 downloads: " + (v.revenuePer1000 === null ? "not available (zero downloads)" : fmtUsd(v.revenuePer1000)),
+      "Revenue per episode: " + (v.revenuePerEpisode === null ? "not available (zero downloads)" : fmtUsd(v.revenuePerEpisode)),
+      "Revenue per slot per month: " + (v.revenuePerSlot === null ? "not available (zero ad slots)" : fmtUsd(v.revenuePerSlot)),
+      "Scenario table (downloads sensitivity, CPM and slots fixed):"
+    ];
+    v.scenarios.forEach(function (s) {
+      lines.push("- " + s.label + ": " + fmtNum(s.downloadsPerEpisode) + " downloads/episode, " + fmtInt(s.monthlyDownloads) + " monthly downloads, " + fmtUsd(s.monthlyRevenue) + "/month, " + fmtUsd(s.annualRevenue) + "/year");
+    });
+    lines.push("Assumptions: every ad slot is sold at the same CPM on every download; figures are gross sponsor revenue before fees and taxes; sensitivity bands are not forecasts.");
+    lines.push("Estimate only — arithmetic on the numbers entered, not a quote or guarantee.");
+    lastSummary = lines.join("\n");
+  }
+
+  [downloadsEl, episodesEl, cpmEl, slotsEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+  });
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    downloadsEl.value = "5000";
+    episodesEl.value = "4";
+    cpmEl.value = "25";
+    slotsEl.value = "2";
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Summary copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Summary copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

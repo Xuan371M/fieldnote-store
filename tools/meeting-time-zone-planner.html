@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Time Zone Planner — Up to 6 Cities &amp; Working-Hours Overlap | Fieldnote</title>
+<meta name="description" content="Free meeting time zone planner: enter a proposed date and time in one city, add up to six cities with UTC offsets, and see converted local times, working-hours flags (8am–6pm), the best overlap window and a copyable summary.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/meeting-time-zone-planner.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Meeting Time Zone Planner — Up to 6 Cities &amp; Working-Hours Overlap | Fieldnote">
+<meta property="og:description" content="Free meeting time zone planner: enter a proposed date and time in one city, add up to six cities with UTC offsets, and see converted local times, working-hours flags (8am–6pm), the best overlap window and a copyable summary.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/meeting-time-zone-planner.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meeting Time Zone Planner — Up to 6 Cities &amp; Working-Hours Overlap | Fieldnote">
+<meta name="twitter:description" content="Free meeting time zone planner: enter a proposed date and time in one city, add up to six cities with UTC offsets, and see converted local times, working-hours flags (8am–6pm), the best overlap window and a copyable summary.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:6px;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],input[type="date"],input[type="time"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:auto}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.city-row{display:grid;grid-template-columns:22px minmax(0,1.35fr) minmax(0,.75fr);gap:10px;align-items:center;margin-bottom:10px}
+.city-row .num{font-size:12px;font-weight:700;color:var(--muted);text-align:center}
+.city-row .field{margin-bottom:0}
+.city-row .offset-wrap{display:grid;gap:2px}
+.city-row .offset-label{font-size:11.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+.city-row input{padding:8px 10px;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note ul{margin:4px 0 0 18px;display:grid;gap:3px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.current td{background:var(--teal-soft);font-weight:700}
+#times-body td:nth-child(3),#overlap-body td:nth-child(2),#overlap-body td:nth-child(3){white-space:nowrap}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{background:#D1FAE5;color:#065F46}
+.pill.warn{background:#FEF3C7;color:#92400E}
+.pill.bad{background:#FEE2E2;color:#991B1B}
+.pill.muted{background:#EEF0F3;color:#4B5563}
+.summary-box{margin-top:14px;background:#F8FAFC;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{background:#F1EDE5;border-radius:5px;padding:1px 5px;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--muted);margin-top:10px;min-height:20px}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:23px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .city-row{grid-template-columns:18px minmax(0,1.25fr) minmax(0,.75fr);gap:7px}
+  .city-row .offset-label{font-size:10.5px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,.cta-grid,.skip-link,#input-panel{display:none!important}
+  .tool-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{border:1px solid #999;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Meeting Time Zone Planner</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Meeting planner · No sign-up</div>
+      <h1>Meeting Time Zone Planner</h1>
+      <p class="lede">Find a call time that works across up to six cities. Enter a proposed date and time in one city with its UTC offset, add the other cities, and see every converted local time, a working-hours flag for each city (8am–6pm), the best overlap window on that UTC date, and a copyable summary.</p>
+      <p class="hero-note">Works for any date and any offsets from UTC−12:00 to UTC+14:00, including half-hour and quarter-hour zones. Runs entirely in your browser and works offline — nothing is uploaded, saved or sent.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel" id="input-panel">
+          <h2 id="calc-heading">Your meeting</h2>
+          <p class="panel-sub">Enter the proposed date and time, pick which city's zone it is in, then add up to six cities with the UTC offsets in effect on that date.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="meeting-date">Proposed date</label>
+              <input id="meeting-date" type="date" value="2026-12-31">
+            </div>
+            <div class="field">
+              <label for="meeting-time">Proposed time (24-hour)</label>
+              <input id="meeting-time" type="time" value="09:00" step="60">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="ref-city">Proposed time is in</label>
+            <select id="ref-city" aria-describedby="ref-city-hint"></select>
+            <span class="hint" id="ref-city-hint">The date and time above are local to this city's time zone.</span>
+          </div>
+
+          <div class="form-subhead">Cities and UTC offsets</div>
+          <p class="hint" style="margin:-4px 0 10px">UTC offset in hours, for example −8 for Pacific Standard Time, −5 for Eastern Standard Time, 0 for London, +5.5 for India or +9 for Japan. Offsets are used exactly as entered — daylight saving time is not looked up automatically.</p>
+
+          <div class="city-row">
+            <span class="num">1</span>
+            <div class="field"><label for="city-name-0">City 1 name</label><input id="city-name-0" type="text" value="San Francisco" autocomplete="off"></div>
+            <div class="field offset-wrap"><label for="city-offset-0">UTC offset</label><input id="city-offset-0" type="number" inputmode="decimal" step="0.25" min="-12" max="14" value="-8"><span class="offset-label" id="city-offset-label-0">UTC−08:00</span></div>
+          </div>
+          <div class="city-row">
+            <span class="num">2</span>
+            <div class="field"><label for="city-name-1">City 2 name</label><input id="city-name-1" type="text" value="New York" autocomplete="off"></div>
+            <div class="field offset-wrap"><label for="city-offset-1">UTC offset</label><input id="city-offset-1" type="number" inputmode="decimal" step="0.25" min="-12" max="14" value="-5"><span class="offset-label" id="city-offset-label-1">UTC−05:00</span></div>
+          </div>
+          <div class="city-row">
+            <span class="num">3</span>
+            <div class="field"><label for="city-name-2">City 3 name</label><input id="city-name-2" type="text" value="London" autocomplete="off"></div>
+            <div class="field offset-wrap"><label for="city-offset-2">UTC offset</label><input id="city-offset-2" type="number" inputmode="decimal" step="0.25" min="-12" max="14" value="0"><span class="offset-label" id="city-offset-label-2">UTC+00:00</span></div>
+          </div>
+          <div class="city-row">
+            <span class="num">4</span>
+            <div class="field"><label for="city-name-3">City 4 name</label><input id="city-name-3" type="text" value="Berlin" autocomplete="off"></div>
+            <div class="field offset-wrap"><label for="city-offset-3">UTC offset</label><input id="city-offset-3" type="number" inputmode="decimal" step="0.25" min="-12" max="14" value="1"><span class="offset-label" id="city-offset-label-3">UTC+01:00</span></div>
+          </div>
+          <div class="city-row">
+            <span class="num">5</span>
+            <div class="field"><label for="city-name-4">City 5 name</label><input id="city-name-4" type="text" value="Tokyo" autocomplete="off"></div>
+            <div class="field offset-wrap"><label for="city-offset-4">UTC offset</label><input id="city-offset-4" type="number" inputmode="decimal" step="0.25" min="-12" max="14" value="9"><span class="offset-label" id="city-offset-label-4">UTC+09:00</span></div>
+          </div>
+          <div class="city-row">
+            <span class="num">6</span>
+            <div class="field"><label for="city-name-5">City 6 name (optional)</label><input id="city-name-5" type="text" value="Sydney" autocomplete="off"></div>
+            <div class="field offset-wrap"><label for="city-offset-5">UTC offset</label><input id="city-offset-5" type="number" inputmode="decimal" step="0.25" min="-12" max="14" value="11"><span class="offset-label" id="city-offset-label-5">UTC+11:00</span></div>
+          </div>
+          <p class="hint" style="margin-top:2px">Leave a row's name and offset both blank to use fewer than six cities. Every row with a name needs an offset, and every offset needs a name.</p>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate meeting times</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The plan</h2>
+          <p class="panel-sub" id="results-sub">Proposed: Thursday, December 31, 2026 at 09:00 in San Francisco (UTC−08:00).</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warn-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Cities in working hours</div>
+              <div class="v" id="out-working">—</div>
+              <div class="s" id="out-working-sub">Within 8am–6pm at the proposed time</div>
+            </div>
+            <div class="stat">
+              <div class="k">Best overlap window</div>
+              <div class="v" id="out-window">—</div>
+              <div class="s" id="out-window-sub">UTC time window on the same UTC date</div>
+            </div>
+            <div class="stat">
+              <div class="k">Proposed time in UTC</div>
+              <div class="v" id="out-utc">—</div>
+              <div class="s" id="out-utc-sub">Reference zone converted to UTC</div>
+            </div>
+            <div class="stat">
+              <div class="k">Best overlap cities</div>
+              <div class="v" id="out-window-local">—</div>
+              <div class="s" id="out-window-local-sub">Cities within working hours in that window</div>
+            </div>
+          </div>
+
+          <h3 style="font-size:17px;margin:18px 0 2px">Converted local times</h3>
+          <p class="hint">Local date, time and working-hours flag for each city at the proposed moment. Working hours are 8:00am to 6:00pm local time — 8:00am counts as inside and 6:00pm counts as outside.</p>
+          <div class="table-scroll">
+            <table class="data" id="times-table">
+              <caption class="visually-hidden">Converted local times and working-hours flags</caption>
+              <thead>
+                <tr><th scope="col">City</th><th scope="col">UTC offset</th><th scope="col">Local date</th><th scope="col">Local time</th><th scope="col">Working hours (8am–6pm)</th></tr>
+              </thead>
+              <tbody id="times-body">
+                <tr><td colspan="5">Enter valid details to see local times.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-size:17px;margin:18px 0 2px">Best overlap suggestion</h3>
+          <p class="hint" id="overlap-intro">The planner checks every 15-minute UTC slot on the UTC date of the proposed moment and picks the window where the most cities are inside working hours.</p>
+          <div class="table-scroll">
+            <table class="data" id="overlap-table">
+              <caption class="visually-hidden">Best overlap window by city</caption>
+              <thead>
+                <tr><th scope="col">City</th><th scope="col">Local window start</th><th scope="col">Local window end</th><th scope="col">In window</th></tr>
+              </thead>
+              <tbody id="overlap-body">
+                <tr><td colspan="4">Enter valid details to see the best overlap window.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-size:17px;margin:18px 0 2px">Plain-language breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Meeting time calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Step</th><th scope="col">Result</th></tr>
+              </thead>
+              <tbody id="breakdown-body">
+                <tr><td colspan="2">Enter valid details to see the step-by-step breakdown.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-size:17px;margin:18px 0 2px">Copyable summary</h3>
+          <pre class="summary-box" id="summary-text">Fix the highlighted inputs to see the meeting plan.</pre>
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy summary</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <p class="status-line" id="copy-status" role="status"></p>
+          <p class="hint" style="margin-top:6px">Working hours default to 8am–6pm local time and can differ from your team's actual hours. Offsets are used exactly as entered, so check daylight saving time for each city before sending the invite.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the time zone math works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1 — Convert the proposed time to UTC</h3>
+          <p>Every city is stored as an offset from Coordinated Universal Time, in hours. A local wall-clock time becomes UTC when you subtract the offset:</p>
+          <p><code>UTC = proposed local date/time − reference city offset</code></p>
+          <p>For example, 09:00 in San Francisco at UTC−08:00 is 09:00 + 8 hours = <strong>17:00 UTC</strong> on the same date. If the reference city is ahead of UTC, you subtract instead: 23:30 in Mumbai at UTC+05:30 is 18:00 UTC.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2 — Add each city's offset</h3>
+          <p>To get a city's local wall-clock time at that moment, add its offset to UTC:</p>
+          <p><code>local date/time = UTC + city offset</code></p>
+          <p>The date can roll over in either direction. Tokyo at UTC+09:00 sees 02:00 on the next calendar day when UTC is 17:00; Honolulu at UTC−10:00 sees 08:00 on the same day when UTC is 18:00. The planner tracks the local date separately from the local time so day changes are visible.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3 — Check working hours (8am–6pm)</h3>
+          <p>A city is inside working hours when its local time is at or after 08:00 and strictly before 18:00:</p>
+          <p><code>working = local minutes ≥ 480 and local minutes &lt; 1080</code></p>
+          <p>08:00 counts as inside; 18:00 counts as outside. Times before 08:00 are labelled “Before working hours” and times at or after 18:00 are labelled “After working hours”.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4 — Find the best overlap window</h3>
+          <p>The planner steps through all 96 quarter-hour slots on the UTC calendar date of the proposed moment, from 00:00 to 23:45 UTC. For each slot it counts how many cities are inside working hours, finds the highest count, and picks the slot with that count closest to the proposed UTC time (earliest slot breaks a tie). It then expands to the full contiguous run of slots where the same set of cities stays inside working hours — that run is the suggested window, with an exclusive end time.</p>
+          <p>For example, a window of 16:00–17:00 UTC covers the quarter-hour starts 16:00, 16:15, 16:30 and 16:45.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — six cities from San Francisco</h3>
+          <p>Proposed: Thursday 2026-12-31 at 09:00 in San Francisco (UTC−08:00), with New York (−5), London (0), Berlin (+1), Tokyo (+9) and Sydney (+11). UTC = 17:00. Local times: San Francisco 09:00 (inside), New York 12:00 (inside), London 17:00 (inside), Berlin 18:00 (after hours), Tokyo 02:00 next day (before hours), Sydney 04:00 next day (before hours) — 3 of 6 inside.</p>
+          <p>The best overlap is <strong>16:00–17:00 UTC</strong>, when 4 of 6 cities are inside working hours: San Francisco 08:00–09:00, New York 11:00–12:00, London 16:00–17:00 and Berlin 17:00–18:00. Tokyo (01:00–02:00 next day) and Sydney (03:00–04:00 next day) are outside.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — half-hour offset and date rollover</h3>
+          <p>Proposed: 2026-12-31 at 23:30 in Mumbai (UTC+05:30), with Honolulu (−10) and Sydney (+11). UTC = 18:00. Local times: Mumbai 23:30 (after hours), Honolulu 08:00 (inside, exactly at the 8am boundary), Sydney 05:00 on 2027-01-01 (before hours, next day) — 1 of 3 inside.</p>
+          <p>Two windows reach the maximum of 2 cities inside: 02:30–07:00 UTC (Sydney and Mumbai) and <strong>21:00–24:00 UTC</strong> (Honolulu and Sydney). The second is closer to the proposed 18:00 UTC moment, so the planner suggests 21:00–24:00 UTC: Honolulu 11:00–14:00 same day, Sydney 08:00–11:00 next day, Mumbai 02:30–05:30 next day.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check before sending the invite</h3>
+          <ul>
+            <li>Working hours are fixed at 8:00am–6:00pm local time; 18:00 is treated as outside.</li>
+            <li>Offsets are entered manually in quarter-hour steps from UTC−12:00 to UTC+14:00; daylight saving time is not detected, so enter the offset in effect on the meeting date.</li>
+            <li>Offsets are applied to a single proposed instant; date rollovers are shown per city.</li>
+            <li>The best-overlap search covers quarter-hour slots on the UTC calendar date of the proposed moment, not every possible date.</li>
+            <li>When two windows have the same number of cities inside, the one closer to the proposed time wins, with the earlier window breaking a tie.</li>
+            <li>Results are planning estimates — confirm the final time with a calendar invite that converts each attendee's zone.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Planning a trip around the call?</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote printable · $7</div>
+          <h3>Travel Planner Printable Pack</h3>
+          <p>An 8-page printable travel planner: trip overview, 7-day itinerary, packing list, travel budget, pre-trip checklist, journal and notes — US Letter PDF, ready to print before you go.</p>
+          <div class="buy-row">
+            <div class="price">$7<small>one-time · PDF</small></div>
+            <a class="btn small" href="../products/travel-planner-printables.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free printable · No email required</div>
+          <h3>Travel Packing Checklist</h3>
+          <p>A one-page packing checklist to pair with your meeting notes and travel plans. Print it, tick things off, and leave nothing behind.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/travel-packing-checklist.html">Get the free checklist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-tool">
+(function (root) {
+  "use strict";
+  var WORK_START = 480;
+  var WORK_END = 1080;
+  var SLOT_MIN = 15;
+  var SLOTS_PER_DAY = 96;
+  var WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+  function toNumber(value) {
+    if (value === null || value === undefined) return NaN;
+    if (typeof value === "string" && value.trim() === "") return NaN;
+    var n = Number(value);
+    return isFinite(n) ? n : NaN;
+  }
+  function pad2(n) { return n < 10 ? "0" + n : String(n); }
+  function formatDateUTC(ms) {
+    var d = new Date(ms);
+    return d.getUTCFullYear() + "-" + pad2(d.getUTCMonth() + 1) + "-" + pad2(d.getUTCDate());
+  }
+  function formatTimeUTC(ms) {
+    var d = new Date(ms);
+    return pad2(d.getUTCHours()) + ":" + pad2(d.getUTCMinutes());
+  }
+  function weekdayUTC(ms) { return WEEKDAYS[new Date(ms).getUTCDay()]; }
+  function formatOffset(offset) {
+    var sign = offset < 0 ? "-" : "+";
+    var abs = Math.abs(offset);
+    var h = Math.floor(abs + 1e-9);
+    var m = Math.round((abs - h) * 60);
+    if (m === 60) { h += 1; m = 0; }
+    return "UTC" + sign + pad2(h) + ":" + pad2(m);
+  }
+  function minutesOfDay(ms) {
+    var d = new Date(ms);
+    return d.getUTCHours() * 60 + d.getUTCMinutes();
+  }
+  function isWorking(ms) {
+    var m = minutesOfDay(ms);
+    return m >= WORK_START && m < WORK_END;
+  }
+  function workingLabel(ms) {
+    var m = minutesOfDay(ms);
+    if (m >= WORK_START && m < WORK_END) return "Within working hours";
+    if (m < WORK_START) return "Before working hours";
+    return "After working hours";
+  }
+  function dayDiff(dateStrA, dateStrB) {
+    var a = dateStrA.split("-").map(Number);
+    var b = dateStrB.split("-").map(Number);
+    return Math.round((Date.UTC(a[0], a[1] - 1, a[2]) - Date.UTC(b[0], b[1] - 1, b[2])) / 86400000);
+  }
+  function dayShiftLabel(shift) {
+    if (shift === 0) return "same day";
+    if (shift === 1) return "next day";
+    if (shift === -1) return "previous day";
+    return shift > 0 ? shift + " days later" : Math.abs(shift) + " days earlier";
+  }
+  function parseDateParts(dateStr) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr);
+    if (!m) return null;
+    var y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
+    if (y < 1900 || y > 2100 || mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    var check = new Date(Date.UTC(y, mo - 1, d));
+    if (check.getUTCFullYear() !== y || check.getUTCMonth() !== mo - 1 || check.getUTCDate() !== d) return null;
+    return { y: y, m: mo, d: d };
+  }
+  function parseTimeParts(timeStr) {
+    var m = /^(\d{2}):(\d{2})$/.exec(timeStr);
+    if (!m) return null;
+    var hh = Number(m[1]), mm = Number(m[2]);
+    if (hh > 23 || mm > 59) return null;
+    return { hh: hh, mm: mm };
+  }
+  function formatProposedDate(dateStr) {
+    var p = parseDateParts(dateStr);
+    if (!p) return dateStr;
+    var ms = Date.UTC(p.y, p.m - 1, p.d);
+    return weekdayUTC(ms) + ", " + dateStr;
+  }
+
+  function calcTool(inputs) {
+    var src = inputs || {};
+    var errors = [];
+    var notes = [];
+
+    var dateStr = String(src.date === null || src.date === undefined ? "" : src.date).trim();
+    var timeStr = String(src.time === null || src.time === undefined ? "" : src.time).trim();
+    var dateParts = parseDateParts(dateStr);
+    var timeParts = parseTimeParts(timeStr);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) errors.push("Enter a proposed date in YYYY-MM-DD format.");
+    else if (!dateParts) errors.push("Enter a real calendar date between 1900 and 2100.");
+    if (!/^\d{2}:\d{2}$/.test(timeStr)) errors.push("Enter a proposed time in 24-hour HH:MM format.");
+    else if (!timeParts) errors.push("Enter a valid time between 00:00 and 23:59.");
+
+    var rawCities = Array.isArray(src.cities) ? src.cities : [];
+    if (rawCities.length > 6) errors.push("Use up to six cities.");
+    var cities = [];
+    for (var i = 0; i < Math.min(rawCities.length, 6); i++) {
+      var raw = rawCities[i] || {};
+      var name = String(raw.name === null || raw.name === undefined ? "" : raw.name).trim();
+      var offRaw = raw.offset;
+      var offBlank = offRaw === null || offRaw === undefined || (typeof offRaw === "string" && offRaw.trim() === "");
+      var label = "City " + (i + 1);
+      if (name === "" && offBlank) continue;
+      if (name === "") {
+        errors.push("City " + (i + 1) + " needs a name, or clear its UTC offset to leave the row unused.");
+      }
+      if (offBlank) {
+        errors.push("Enter a UTC offset for " + (name || label) + ".");
+        continue;
+      }
+      var offset = toNumber(offRaw);
+      var who = name || label;
+      if (isNaN(offset)) {
+        errors.push("UTC offset for " + who + " must be a number of hours (for example -8 or 5.5).");
+        continue;
+      }
+      if (offset < -12 || offset > 14) {
+        errors.push("UTC offset for " + who + " must be between -12 and 14 hours.");
+        continue;
+      }
+      if (Math.abs(offset * 4 - Math.round(offset * 4)) > 1e-9) {
+        errors.push("UTC offset for " + who + " must use quarter-hour steps (for example -8, 5.5 or 5.75).");
+        continue;
+      }
+      if (name === "") continue;
+      cities.push({ name: name, offset: offset, offsetMinutes: Math.round(offset * 60), row: i + 1 });
+    }
+    if (cities.length === 0 && errors.length === 0) {
+      errors.push("Add at least one city with a name and UTC offset.");
+    }
+    var refIndex = src.refCityIndex === undefined || src.refCityIndex === null || src.refCityIndex === "" ? 0 : Number(src.refCityIndex);
+    if (cities.length > 0 && (isNaN(refIndex) || Math.floor(refIndex) !== refIndex || refIndex < 0 || refIndex >= cities.length)) {
+      errors.push("Choose which city's time zone the proposed time is in.");
+      refIndex = -1;
+    }
+
+    if (errors.length > 0) {
+      return {
+        ok: false,
+        errors: errors,
+        notes: notes,
+        proposed: null,
+        cities: [],
+        proposedWorkingCount: null,
+        totalCities: null,
+        bestOverlap: null,
+        summary: ""
+      };
+    }
+
+    var refCity = cities[refIndex];
+    var proposedUtcMs = Date.UTC(dateParts.y, dateParts.m - 1, dateParts.d, timeParts.hh, timeParts.mm) - refCity.offsetMinutes * 60000;
+    var utcDate = formatDateUTC(proposedUtcMs);
+    var utcTime = formatTimeUTC(proposedUtcMs);
+
+    var cityResults = [];
+    for (var c = 0; c < cities.length; c++) {
+      var city = cities[c];
+      var localMs = proposedUtcMs + city.offsetMinutes * 60000;
+      var localDate = formatDateUTC(localMs);
+      var localTime = formatTimeUTC(localMs);
+      var shift = dayDiff(localDate, dateStr);
+      var working = isWorking(localMs);
+      cityResults.push({
+        name: city.name,
+        offset: city.offset,
+        offsetLabel: formatOffset(city.offset),
+        localDate: localDate,
+        localTime: localTime,
+        localWeekday: weekdayUTC(localMs),
+        dayShift: shift,
+        dayShiftLabel: dayShiftLabel(shift),
+        working: working,
+        status: workingLabel(localMs)
+      });
+    }
+    var proposedWorkingCount = cityResults.filter(function (x) { return x.working; }).length;
+    if (cities.length === 1) {
+      notes.push("Add a second city to compare working hours and get a useful overlap window.");
+    }
+    if (proposedWorkingCount === 0) {
+      notes.push("None of the cities are within 8am–6pm at the proposed time; the suggested overlap window below may suit the group better.");
+    }
+    var anyShift = cityResults.some(function (x) { return x.dayShift !== 0; });
+    if (anyShift) {
+      notes.push("Some cities fall on a different calendar day at the proposed time — check the local date column.");
+    }
+
+    // Best overlap search over quarter-hour UTC slots on the UTC calendar date.
+    var utcParts = utcDate.split("-").map(Number);
+    var utcDayStart = Date.UTC(utcParts[0], utcParts[1] - 1, utcParts[2]);
+    var slotCounts = [];
+    var slotSets = [];
+    var maxCount = 0;
+    for (var s = 0; s < SLOTS_PER_DAY; s++) {
+      var slotMs = utcDayStart + s * SLOT_MIN * 60000;
+      var set = [];
+      for (var ci = 0; ci < cities.length; ci++) {
+        if (isWorking(slotMs + cities[ci].offsetMinutes * 60000)) set.push(cities[ci].name);
+      }
+      slotCounts.push(set.length);
+      slotSets.push(set);
+      if (set.length > maxCount) maxCount = set.length;
+    }
+    var bestIdx = -1;
+    var bestDist = Infinity;
+    for (var s2 = 0; s2 < SLOTS_PER_DAY; s2++) {
+      if (slotCounts[s2] !== maxCount) continue;
+      var dist = Math.abs((utcDayStart + s2 * SLOT_MIN * 60000) - proposedUtcMs);
+      if (dist < bestDist - 1e-9) { bestDist = dist; bestIdx = s2; }
+    }
+    var bestSet = slotSets[bestIdx];
+    function sameSet(a, b) {
+      if (a.length !== b.length) return false;
+      for (var k = 0; k < a.length; k++) if (a[k] !== b[k]) return false;
+      return true;
+    }
+    var startIdx = bestIdx;
+    var endIdx = bestIdx;
+    while (startIdx - 1 >= 0 && sameSet(slotSets[startIdx - 1], bestSet)) startIdx--;
+    while (endIdx + 1 < SLOTS_PER_DAY && sameSet(slotSets[endIdx + 1], bestSet)) endIdx++;
+    var windowStartMs = utcDayStart + startIdx * SLOT_MIN * 60000;
+    var windowEndMs = utcDayStart + (endIdx + 1) * SLOT_MIN * 60000;
+    var workingSet = slotSets[bestIdx];
+    var workingNames = cities.filter(function (x) { return workingSet.indexOf(x.name) !== -1; }).map(function (x) { return x.name; });
+    var outsideNames = cities.filter(function (x) { return workingSet.indexOf(x.name) === -1; }).map(function (x) { return x.name; });
+    var windowCities = [];
+    for (var wc = 0; wc < cities.length; wc++) {
+      var wcity = cities[wc];
+      var lsMs = windowStartMs + wcity.offsetMinutes * 60000;
+      var leMs = windowEndMs + wcity.offsetMinutes * 60000;
+      var lsDate = formatDateUTC(lsMs);
+      var leDate = formatDateUTC(leMs);
+      var inWindow = workingSet.indexOf(wcity.name) !== -1;
+      windowCities.push({
+        name: wcity.name,
+        offsetLabel: formatOffset(wcity.offset),
+        localStartDate: lsDate,
+        localStartTime: formatTimeUTC(lsMs),
+        localStartDayShift: dayDiff(lsDate, dateStr),
+        localEndDate: leDate,
+        localEndTime: formatTimeUTC(leMs),
+        localEndDayShift: dayDiff(leDate, dateStr),
+        workingAtStart: inWindow,
+        status: inWindow ? "Within working hours" : workingLabel(lsMs)
+      });
+    }
+    var startUtcTime = formatTimeUTC(windowStartMs);
+    var endUtcTime = formatTimeUTC(windowEndMs);
+    if (endUtcTime === "00:00" && windowEndMs > windowStartMs) endUtcTime = "24:00";
+    var durationMinutes = (endIdx - startIdx + 1) * SLOT_MIN;
+    var bestOverlap = {
+      utcDate: utcDate,
+      startUtcTime: startUtcTime,
+      endUtcTime: endUtcTime,
+      durationMinutes: durationMinutes,
+      workingCount: maxCount,
+      totalCities: cities.length,
+      workingCities: workingNames,
+      outsideCities: outsideNames,
+      distanceFromProposedMinutes: Math.round(bestDist / 60000),
+      cities: windowCities
+    };
+    if (maxCount === 0) {
+      notes.push("No quarter-hour slot on this UTC date puts any city inside 8am–6pm local time. Try a different date, a shorter call, or rotating the time.");
+    }
+
+    // Copyable summary
+    var lines = [];
+    lines.push("Meeting time zone plan");
+    lines.push("Proposed: " + formatProposedDate(dateStr) + " at " + timeStr + " in " + refCity.name + " (" + formatOffset(refCity.offset) + ")");
+    lines.push("UTC time: " + utcDate + " " + utcTime);
+    lines.push("");
+    lines.push("Local times (working hours 08:00–18:00):");
+    for (var l = 0; l < cityResults.length; l++) {
+      var cr = cityResults[l];
+      var shiftTxt = cr.dayShift === 0 ? "" : ", " + cr.dayShiftLabel;
+      lines.push("- " + cr.name + " (" + cr.offsetLabel + "): " + cr.localDate + " " + cr.localTime + " (" + cr.localWeekday + shiftTxt + ") — " + cr.status.toLowerCase());
+    }
+    lines.push("");
+    lines.push("Working hours at proposed time: " + proposedWorkingCount + " of " + cities.length + " cities");
+    lines.push("Best overlap: " + startUtcTime + "–" + endUtcTime + " UTC on " + utcDate + " (" + maxCount + " of " + cities.length + " cities within working hours)");
+    lines.push("  Working: " + windowCities.filter(function (x) { return x.workingAtStart; }).map(function (x) {
+      return x.name + " " + x.localStartTime + "–" + x.localEndTime + (x.localEndDayShift !== 0 ? " (" + dayShiftLabel(x.localEndDayShift) + ")" : "");
+    }).join(", "));
+    if (outsideNames.length > 0) {
+      lines.push("  Outside: " + windowCities.filter(function (x) { return !x.workingAtStart; }).map(function (x) {
+        return x.name + " " + x.localStartTime + "–" + x.localEndTime + (x.localStartDayShift !== 0 ? " (" + dayShiftLabel(x.localStartDayShift) + ")" : "");
+      }).join(", "));
+    }
+    for (var n = 0; n < notes.length; n++) lines.push("Note: " + notes[n]);
+    var summary = lines.join("\n");
+
+    return {
+      ok: true,
+      errors: errors,
+      notes: notes,
+      proposed: {
+        date: dateStr,
+        weekday: weekdayUTC(Date.UTC(dateParts.y, dateParts.m - 1, dateParts.d)),
+        time: timeStr,
+        refCity: refCity.name,
+        refOffset: refCity.offset,
+        refOffsetLabel: formatOffset(refCity.offset),
+        utcDate: utcDate,
+        utcTime: utcTime,
+        utcWeekday: weekdayUTC(proposedUtcMs)
+      },
+      cities: cityResults,
+      proposedWorkingCount: proposedWorkingCount,
+      totalCities: cities.length,
+      bestOverlap: bestOverlap,
+      summary: summary
+    };
+  }
+
+  root.calcTool = calcTool;
+  if (typeof module !== "undefined" && module.exports) module.exports = { calcTool: calcTool };
+})(typeof window !== "undefined" ? window : (typeof globalThis !== "undefined" ? globalThis : this));
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var DEFAULTS = {
+    date: "2026-12-31",
+    time: "09:00",
+    refIndex: 0,
+    cities: [
+      { name: "San Francisco", offset: "-8" },
+      { name: "New York", offset: "-5" },
+      { name: "London", offset: "0" },
+      { name: "Berlin", offset: "1" },
+      { name: "Tokyo", offset: "9" },
+      { name: "Sydney", offset: "11" }
+    ]
+  };
+  var MAX_CITIES = 6;
+  var lastResult = null;
+
+  function trimNum(x, maxDigits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var d = maxDigits === undefined ? 2 : maxDigits;
+    var f = Math.pow(10, d);
+    var v = Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+    if (Math.abs(v - Math.round(v)) < 1e-9) return String(Math.round(v));
+    return String(v);
+  }
+  function offsetLabel(offset) {
+    if (offset === null || offset === undefined || !isFinite(offset)) return "UTC offset";
+    var sign = offset < 0 ? "−" : "+";
+    var abs = Math.abs(offset);
+    var h = Math.floor(abs + 1e-9);
+    var m = Math.round((abs - h) * 60);
+    if (m === 60) { h += 1; m = 0; }
+    return "UTC" + sign + (h < 10 ? "0" + h : h) + ":" + (m < 10 ? "0" + m : m);
+  }
+  function updateOffsetLabels() {
+    for (var i = 0; i < MAX_CITIES; i++) {
+      var el = $("city-offset-" + i);
+      var lbl = $("city-offset-label-" + i);
+      var raw = el.value.trim();
+      var n = raw === "" ? NaN : Number(raw);
+      lbl.textContent = isFinite(n) ? offsetLabel(n) : "UTC offset";
+    }
+  }
+  function refreshRefOptions() {
+    var sel = $("ref-city");
+    var current = sel.value === "" ? String(DEFAULTS.refIndex) : sel.value;
+    sel.textContent = "";
+    for (var i = 0; i < MAX_CITIES; i++) {
+      var name = $("city-name-" + i).value.trim();
+      var opt = document.createElement("option");
+      opt.value = String(i);
+      opt.textContent = name === "" ? "City " + (i + 1) + " (unused)" : name;
+      sel.appendChild(opt);
+    }
+    if (Number(current) >= 0 && Number(current) < MAX_CITIES) sel.value = current;
+  }
+  function readInputs() {
+    var cities = [];
+    for (var i = 0; i < MAX_CITIES; i++) {
+      cities.push({ name: $("city-name-" + i).value, offset: $("city-offset-" + i).value });
+    }
+    return {
+      date: $("meeting-date").value,
+      time: $("meeting-time").value,
+      refCityIndex: $("ref-city").value,
+      cities: cities
+    };
+  }
+  function showMessages(el, messages, heading) {
+    el.textContent = "";
+    if (!messages || messages.length === 0) { el.hidden = true; return; }
+    if (heading) {
+      var p = document.createElement("p");
+      var strong = document.createElement("strong");
+      strong.textContent = heading;
+      p.appendChild(strong);
+      el.appendChild(p);
+    }
+    if (messages.length === 1) {
+      var single = document.createElement("p");
+      single.textContent = messages[0];
+      el.appendChild(single);
+    } else {
+      var ul = document.createElement("ul");
+      messages.forEach(function (text) {
+        var li = document.createElement("li");
+        li.textContent = text;
+        ul.appendChild(li);
+      });
+      el.appendChild(ul);
+    }
+    el.hidden = false;
+  }
+  function setStat(id, value) { $(id).textContent = value; }
+  function clearTable(tbodyId, colspan, text) {
+    var tb = $(tbodyId);
+    tb.textContent = "";
+    var tr = document.createElement("tr");
+    var td = document.createElement("td");
+    td.colSpan = colspan;
+    td.textContent = text;
+    tr.appendChild(td);
+    tb.appendChild(tr);
+  }
+  function pillClass(city) {
+    if (city.working) return "ok";
+    if (city.status === "Before working hours") return "warn";
+    return "bad";
+  }
+  function dayShiftSuffix(shift) {
+    if (shift === 0) return "";
+    if (shift === 1) return " (next day)";
+    if (shift === -1) return " (previous day)";
+    return shift > 0 ? " (+" + shift + " days)" : " (" + shift + " days)";
+  }
+
+  function render() {
+    updateOffsetLabels();
+    refreshRefOptions();
+    var inputs = readInputs();
+    var r = window.calcTool(inputs);
+    lastResult = r;
+    var errEl = $("result-message"), warnEl = $("warn-note");
+    showMessages(errEl, r.errors, "Check these inputs");
+    showMessages(warnEl, r.notes, "Good to know");
+
+    if (!r.ok) {
+      ["out-working", "out-window", "out-utc", "out-window-local"].forEach(function (id) { setStat(id, "—"); });
+      $("out-working-sub").textContent = "Within 8am–6pm at the proposed time";
+      $("out-window-sub").textContent = "UTC time window on the same UTC date";
+      $("out-utc-sub").textContent = "Reference zone converted to UTC";
+      $("out-window-local-sub").textContent = "Cities within working hours in that window";
+      $("results-sub").textContent = "Fix the highlighted inputs to see the meeting plan.";
+      clearTable("times-body", 5, "Enter valid details to see local times.");
+      clearTable("overlap-body", 4, "Enter valid details to see the best overlap window.");
+      clearTable("breakdown-body", 2, "Enter valid details to see the step-by-step breakdown.");
+      $("summary-text").textContent = "Fix the highlighted inputs to see the meeting plan.";
+      $("copy-status").textContent = "";
+      return;
+    }
+
+    var p = r.proposed;
+    $("results-sub").textContent = "Proposed: " + p.weekday + ", " + p.date + " at " + p.time + " in " + p.refCity + " (" + p.refOffsetLabel + ").";
+    setStat("out-working", r.proposedWorkingCount + " of " + r.totalCities);
+    $("out-working-sub").textContent = r.proposedWorkingCount === 1 ? "1 city within 8am–6pm at the proposed time" : r.proposedWorkingCount + " cities within 8am–6pm at the proposed time";
+    var b = r.bestOverlap;
+    setStat("out-window", b.startUtcTime + "–" + b.endUtcTime + " UTC");
+    $("out-window-sub").textContent = b.workingCount + " of " + b.totalCities + " cities inside 8am–6pm · " + trimNum(b.durationMinutes / 60, 2) + " h window on " + b.utcDate;
+    setStat("out-utc", p.utcTime + " UTC");
+    $("out-utc-sub").textContent = "UTC date " + p.utcDate + " (" + p.utcWeekday + ")";
+    setStat("out-window-local", b.workingCount + " of " + b.totalCities);
+    $("out-window-local-sub").textContent = b.workingCities.length ? b.workingCities.join(", ") : "No city is inside 8am–6pm in any slot on this UTC date";
+
+    var timesBody = $("times-body");
+    timesBody.textContent = "";
+    r.cities.forEach(function (c) {
+      var tr = document.createElement("tr");
+      var cells = [c.name, c.offsetLabel, c.localDate + dayShiftSuffix(c.dayShift), c.localTime, ""];
+      for (var i = 0; i < 4; i++) {
+        var td = document.createElement("td");
+        td.textContent = cells[i];
+        tr.appendChild(td);
+      }
+      var tdStatus = document.createElement("td");
+      var pill = document.createElement("span");
+      pill.className = "pill " + pillClass(c);
+      pill.textContent = c.status;
+      tdStatus.appendChild(pill);
+      tr.appendChild(tdStatus);
+      timesBody.appendChild(tr);
+    });
+
+    var overlapBody = $("overlap-body");
+    overlapBody.textContent = "";
+    b.cities.forEach(function (wc) {
+      var tr = document.createElement("tr");
+      if (wc.workingAtStart) tr.className = "current";
+      var vals = [
+        wc.name + " (" + wc.offsetLabel + ")",
+        wc.localStartTime + dayShiftSuffix(wc.localStartDayShift),
+        wc.localEndTime + dayShiftSuffix(wc.localEndDayShift),
+        ""
+      ];
+      for (var i = 0; i < 3; i++) {
+        var td = document.createElement("td");
+        td.textContent = vals[i];
+        tr.appendChild(td);
+      }
+      var tdPill = document.createElement("td");
+      var pill = document.createElement("span");
+      pill.className = "pill " + (wc.workingAtStart ? "ok" : "muted");
+      pill.textContent = wc.workingAtStart ? "Within hours" : "Outside hours";
+      tdPill.appendChild(pill);
+      tr.appendChild(tdPill);
+      overlapBody.appendChild(tr);
+    });
+
+    var bdBody = $("breakdown-body");
+    bdBody.textContent = "";
+    var bdRows = [
+      ["1. Proposed time", p.weekday + ", " + p.date + " at " + p.time + " in " + p.refCity + " (" + p.refOffsetLabel + ")"],
+      ["2. Convert to UTC", p.time + " − (" + p.refOffsetLabel + ") = " + p.utcTime + " UTC on " + p.utcDate],
+      ["3. Local times", r.cities.map(function (c) { return c.name + " " + c.localTime + (c.dayShift !== 0 ? " (" + c.dayShiftLabel + ")" : ""); }).join(" · ")],
+      ["4. Working hours (8am–6pm)", r.proposedWorkingCount + " of " + r.totalCities + " cities inside at the proposed time"],
+      ["5. Best overlap search", "96 quarter-hour UTC slots on " + b.utcDate + "; highest working count = " + b.workingCount + " of " + b.totalCities],
+      ["6. Suggested window", b.startUtcTime + "–" + b.endUtcTime + " UTC (" + trimNum(b.durationMinutes / 60, 2) + " h; end is exclusive), " + b.distanceFromProposedMinutes + " min from the proposed UTC time"],
+      ["7. Window in local time", b.cities.map(function (wc) { return wc.name + " " + wc.localStartTime + "–" + wc.localEndTime + (wc.localStartDayShift !== 0 ? (wc.localStartDayShift > 0 ? " (next day)" : " (previous day)") : ""); }).join(" · ")],
+      ["8. Cities inside the window", b.workingCities.length ? b.workingCities.join(", ") : "None — no city is inside 8am–6pm in any slot on this UTC date"],
+      ["9. Cities outside the window", b.outsideCities.length ? b.outsideCities.join(", ") : "None — every city is inside 8am–6pm in the suggested window"]
+    ];
+    bdRows.forEach(function (row, idx) {
+      var tr = document.createElement("tr");
+      if (idx === 5) tr.className = "sub";
+      var td1 = document.createElement("td");
+      td1.textContent = row[0];
+      var td2 = document.createElement("td");
+      td2.textContent = row[1];
+      tr.appendChild(td1);
+      tr.appendChild(td2);
+      bdBody.appendChild(tr);
+    });
+
+    $("summary-text").textContent = r.summary;
+    $("copy-status").textContent = "";
+  }
+
+  function copySummary() {
+    var text = $("summary-text").textContent;
+    var status = $("copy-status");
+    function fallback() {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        status.textContent = ok ? "Summary copied to clipboard." : "Could not copy automatically — select the summary text and copy it.";
+      } catch (e) {
+        status.textContent = "Could not copy automatically — select the summary text and copy it.";
+      }
+    }
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(text).then(function () {
+        status.textContent = "Summary copied to clipboard.";
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function resetDefaults() {
+    $("meeting-date").value = DEFAULTS.date;
+    $("meeting-time").value = DEFAULTS.time;
+    for (var i = 0; i < MAX_CITIES; i++) {
+      $("city-name-" + i).value = DEFAULTS.cities[i].name;
+      $("city-offset-" + i).value = DEFAULTS.cities[i].offset;
+    }
+    $("ref-city").value = String(DEFAULTS.refIndex);
+    render();
+  }
+
+  var fieldIds = ["meeting-date", "meeting-time", "ref-city"];
+  for (var i = 0; i < MAX_CITIES; i++) {
+    fieldIds.push("city-name-" + i);
+    fieldIds.push("city-offset-" + i);
+  }
+  fieldIds.forEach(function (id) {
+    var el = $(id);
+    el.addEventListener("input", render);
+    el.addEventListener("change", render);
+  });
+  $("calc-btn").addEventListener("click", render);
+  $("reset-btn").addEventListener("click", resetDefaults);
+  $("copy-btn").addEventListener("click", copySummary);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  refreshRefOptions();
+  render();
+})();
+</script>
+</body>
+</html>

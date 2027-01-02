@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Thank you — Fieldnote</title>
+<meta name="description" content="Thank you for your Fieldnote order. Download your files and find receipt and support guidance here.">
+<style>
+  :root {
+    --bg: #F7F4EF;
+    --ink: #1F2937;
+    --muted: #5B6472;
+    --line: #E4DFD5;
+    --card: #FFFFFF;
+    --teal: #0F766E;
+    --teal-dark: #0F3D3A;
+    --soft: #E6F4F1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--ink); font-family: "Segoe UI", -apple-system, Arial, sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 26px 0; }
+  .brand { font-weight: 800; letter-spacing: 5px; font-size: 15px; color: var(--ink); text-decoration: none; }
+  header a.back { color: var(--muted); text-decoration: none; font-size: 14.5px; font-weight: 600; }
+  header a.back:hover { color: var(--ink); }
+  main { padding: 26px 0 56px; }
+  .eyebrow { font-size: 12.5px; letter-spacing: 2.4px; text-transform: uppercase; font-weight: 700; color: var(--teal); margin-bottom: 14px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 44px; line-height: 1.1; letter-spacing: -0.8px; }
+  .lede { margin-top: 14px; color: var(--muted); font-size: 17.5px; max-width: 640px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 30px 32px; margin-top: 28px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.05); }
+  .card h2 { font-family: Georgia, serif; font-weight: 600; font-size: 26px; letter-spacing: -0.3px; }
+  .card p { margin-top: 10px; font-size: 15.5px; color: #374151; max-width: 640px; }
+  .product-title { font-family: Georgia, serif; font-weight: 600; font-size: 30px; letter-spacing: -0.4px; margin-top: 4px; }
+  .price-line { margin-top: 6px; color: var(--muted); font-size: 15px; }
+  .actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; font-size: 15.5px; padding: 14px 26px; border-radius: 999px; border: 1.5px solid var(--ink); transition: transform .12s ease, opacity .12s ease; }
+  .btn:hover { transform: translateY(-1px); opacity: .92; }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .steps { margin-top: 16px; display: grid; gap: 12px; counter-reset: step; list-style: none; }
+  .steps li { position: relative; padding-left: 38px; color: #374151; font-size: 15px; }
+  .steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 50%; background: var(--soft); color: var(--teal-dark); font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center; }
+  .receipt { background: var(--teal-dark); color: #fff; border-radius: 20px; padding: 28px 32px; margin-top: 24px; }
+  .receipt h2 { font-family: Georgia, serif; font-weight: 600; font-size: 24px; }
+  .receipt p { color: #CFE9E4; margin-top: 8px; font-size: 15px; }
+  .receipt a { color: #99F6E4; }
+  .receipt ul { margin: 14px 0 0 18px; color: #D1FAE5; display: grid; gap: 6px; font-size: 14.5px; }
+  .muted { color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 13.5px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 34px; }
+    .card, .receipt { padding: 24px 22px; }
+    .btn { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html">FIELDNOTE</a>
+    <a class="back" href="index.html">← Back to the storefront</a>
+  </header>
+  <main>
+    <div class="eyebrow" id="eyebrow">Order confirmed</div>
+    <h1 id="heading">Thank you for your order.</h1>
+    <p class="lede" id="lede">Your Stripe receipt is on its way by email. Use this page to download your files or see what happens next.</p>
+
+    <section class="card" id="content-card" aria-live="polite">
+      <div id="view" class="muted">Preparing your download…</div>
+    </section>
+
+    <section class="receipt">
+      <h2>Keep your receipt</h2>
+      <p>Stripe emails your receipt automatically after payment. Save it — it's your proof of purchase and the fastest way to get support.</p>
+      <ul>
+        <li>Download link doesn't work? Reply to your receipt email or write to <a href="mailto:lawrence.ying.371@gmail.com">lawrence.ying.371@gmail.com</a> with your receipt number.</li>
+        <li>Digital downloads are delivered instantly; all sales are final. If a file won't open or looks wrong, reply to your receipt and we'll fix it quickly.</li>
+        <li>Files are for your personal or business use — please don't resell or redistribute them.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <span class="brand" style="letter-spacing:4px;font-size:13px">FIELDNOTE</span>
+    <span>Digital goods, delivered instantly. Questions? <a href="mailto:lawrence.ying.371@gmail.com">lawrence.ying.371@gmail.com</a></span>
+  </footer>
+</div>
+<script>
+(function () {
+  var SERVICES = {
+    "spreadsheet-automation": { title: "Spreadsheet & Excel Automation", price: 150 },
+    "offline-pwa-development": { title: "Offline-First PWA & Capacitor App Development", price: 500 },
+    "data-cleanup-landing-pages": { title: "Data Cleanup & Landing Pages", price: 150 }
+  };
+  var KEY_PATTERN = /^[0-9a-f]{32}$/;
+  var SUPPORT_EMAIL = "lawrence.ying.371@gmail.com";
+  var DELIVERY_KEY_DOMAIN = "fieldnote-delivery-v1:";
+  var DELIVERY_IV_BYTES = 12;
+  var DELIVERY_TAG_BYTES = 16;
+  var params = new URLSearchParams(window.location.search);
+  var key = (params.get("key") || "").trim();
+  var serviceSlug = (params.get("service") || "").trim();
+  var slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+  function setHeader(eyebrow, heading, lede) {
+    $("eyebrow").textContent = eyebrow;
+    $("heading").textContent = heading;
+    $("lede").textContent = lede;
+  }
+  function setView(node) {
+    var view = $("view");
+    view.textContent = "";
+    view.className = "";
+    view.appendChild(node);
+  }
+  function formatPrice(price) {
+    var n = Number(price);
+    if (!isFinite(n)) return "";
+    return "$" + (Math.round(n * 100) / 100).toString();
+  }
+  function button(label, href, ghost) {
+    var link = el("a", ghost ? "btn ghost" : "btn", label);
+    link.href = href;
+    return link;
+  }
+  function bytesToHex(buffer) {
+    var bytes = new Uint8Array(buffer);
+    var hex = "";
+    for (var i = 0; i < bytes.length; i++) hex += (bytes[i] < 16 ? "0" : "") + bytes[i].toString(16);
+    return hex;
+  }
+  function showDecryptSupport() {
+    showSupport(
+      "Order support",
+      "Thank you for your order.",
+      "We couldn't unlock your download in this browser. Email " + SUPPORT_EMAIL + " with your receipt number and we'll send your files right away."
+    );
+  }
+  function showSupport(eyebrow, heading, lede) {
+    setHeader(eyebrow, heading, lede);
+    var box = document.createDocumentFragment();
+    box.appendChild(el("h2", null, "Check your Stripe receipt or contact support."));
+    box.appendChild(el("p", null, "If you just paid, your Stripe receipt email has your download link. If you need help finding it, email support with your receipt number and we'll send your files right away."));
+    var actions = el("div", "actions");
+    actions.appendChild(button("Email support", "mailto:" + SUPPORT_EMAIL));
+    actions.appendChild(button("Browse the storefront", "index.html", true));
+    box.appendChild(actions);
+    setView(box);
+    document.title = "Thank you — Fieldnote";
+  }
+
+  if (serviceSlug) {
+    var service = SERVICES[serviceSlug];
+    if (!slugPattern.test(serviceSlug) || !service) {
+      showSupport(
+        "Service payment",
+        "Thank you for your payment.",
+        "We couldn't match that service link automatically. Check your Stripe receipt or contact support and we'll pick it up right away."
+      );
+      return;
+    }
+    setHeader(
+      "Service payment received",
+      "Thanks — let's get your project started.",
+      "Your Stripe receipt is on its way by email. Next step: send your brief so work can be scoped and scheduled."
+    );
+    var serviceBox = document.createDocumentFragment();
+    serviceBox.appendChild(el("div", "eyebrow", "Service booking"));
+    serviceBox.appendChild(el("div", "product-title", service.title));
+    serviceBox.appendChild(el("p", "price-line", "Starting payment: " + formatPrice(service.price) + " · credited toward your fixed quote"));
+    var steps = el("ol", "steps");
+    steps.appendChild(el("li", null, "Keep your Stripe receipt email — it has your receipt number and payment reference."));
+    var emailStep = el("li", null, "Email ");
+    var emailLink = el("a", null, SUPPORT_EMAIL);
+    emailLink.href = "mailto:" + SUPPORT_EMAIL;
+    emailStep.appendChild(emailLink);
+    emailStep.appendChild(document.createTextNode(" with your receipt number and a short brief (plus a sample file or link if you have one)."));
+    steps.appendChild(emailStep);
+    steps.appendChild(el("li", null, "You'll get a written scope and fixed quote before work starts. Your starting payment is credited toward that quote."));
+    serviceBox.appendChild(steps);
+    var serviceActions = el("div", "actions");
+    var mailto = button("Email your brief", "mailto:" + SUPPORT_EMAIL);
+    mailto.href = "mailto:" + SUPPORT_EMAIL + "?subject=" + encodeURIComponent("Paid service booking — " + service.title) + "&body=" + encodeURIComponent("Hi Lawrence,\n\nI just paid the starting deposit for " + service.title + ".\nStripe receipt number:\n\nHere's a short brief:\n- What I need help with:\n- Sample file or link:\n- Deadline (if any):\n\nThanks,");
+    serviceActions.appendChild(mailto);
+    serviceBox.appendChild(serviceActions);
+    setView(serviceBox);
+    document.title = "Thank you — " + service.title + " | Fieldnote";
+    return;
+  }
+
+  if (!key || !KEY_PATTERN.test(key)) {
+    showSupport(
+      "Order support",
+      "Thank you for your order.",
+      "Check your Stripe receipt email for your download link, or contact support and we'll help you right away."
+    );
+    return;
+  }
+
+  var subtle = window.crypto && window.crypto.subtle;
+  if (!subtle || typeof subtle.digest !== "function" || typeof subtle.importKey !== "function" || typeof subtle.decrypt !== "function" || typeof TextEncoder === "undefined") {
+    showDecryptSupport();
+    return;
+  }
+  var encoder = new TextEncoder();
+  var fileIdPromise = subtle.digest("SHA-256", encoder.encode(key)).then(bytesToHex);
+  var aesKeyPromise = subtle.digest("SHA-256", encoder.encode(DELIVERY_KEY_DOMAIN + key)).then(function (rawKey) {
+    return subtle.importKey("raw", rawKey, { name: "AES-GCM" }, false, ["decrypt"]);
+  });
+  Promise.all([fileIdPromise, aesKeyPromise])
+    .then(function (derived) {
+      var fileId = derived[0];
+      var aesKey = derived[1];
+      return fetch("downloads/manifest.json", { cache: "no-store" })
+        .then(function (response) {
+          if (!response.ok) throw new Error("manifest HTTP " + response.status);
+          return response.json();
+        })
+        .then(function (manifest) {
+          var entry = manifest && Object.prototype.hasOwnProperty.call(manifest, fileId) ? manifest[fileId] : null;
+          var filename = entry && typeof entry.filename === "string" ? entry.filename : "";
+          if (!filename || filename.indexOf("/") >= 0 || filename.indexOf("\\") >= 0 || filename.indexOf("..") >= 0) {
+            throw new Error("Invalid manifest entry");
+          }
+          return fetch("downloads/" + fileId + ".bin", { cache: "no-store" }).then(function (response) {
+            if (!response.ok) throw new Error("blob HTTP " + response.status);
+            return response.arrayBuffer().then(function (buffer) {
+              var blob = new Uint8Array(buffer);
+              if (blob.length < DELIVERY_IV_BYTES + DELIVERY_TAG_BYTES) throw new Error("Blob too short");
+              var iv = blob.slice(0, DELIVERY_IV_BYTES);
+              var ciphertext = blob.slice(DELIVERY_IV_BYTES);
+              return subtle.decrypt({ name: "AES-GCM", iv: iv, tagLength: 128 }, aesKey, ciphertext).then(function (plain) {
+                return { plain: plain, filename: filename };
+              });
+            });
+          });
+        });
+    })
+    .then(function (result) {
+      var blobUrl = URL.createObjectURL(new Blob([result.plain], { type: "application/zip" }));
+      setHeader(
+        "Order confirmed",
+        "Thank you for your order.",
+        "Your Stripe receipt is on its way by email. Download your files below and keep the receipt for your records."
+      );
+      var box = document.createDocumentFragment();
+      box.appendChild(el("h2", null, "Thanks for your purchase."));
+      box.appendChild(el("p", null, "Your files are ready to download. Your Stripe receipt is on its way by email — keep it for your records."));
+      var actions = el("div", "actions");
+      var link = button("Download your files", blobUrl);
+      link.setAttribute("download", result.filename);
+      actions.appendChild(link);
+      actions.appendChild(button("Browse more tools", "index.html", true));
+      box.appendChild(actions);
+      setView(box);
+      document.title = "Thank you — Fieldnote";
+    })
+    .catch(function () {
+      showDecryptSupport();
+    });
+})();
+</script>
+</body>
+</html>

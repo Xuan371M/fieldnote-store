@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retail Store Inventory &amp; Shrink Log — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Track retail stock counts, log every shrink loss, see what to reorder, compare supplier quotes and know your real margin per product — one formula-driven Excel workbook with no macros or add-ins.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/retail-store-inventory-shrink-log.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Retail Store Inventory &amp; Shrink Log — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Track retail stock counts, log every shrink loss, see what to reorder, compare supplier quotes and know your real margin per product — one formula-driven Excel workbook with no macros or add-ins.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/retail-store-inventory-shrink-log.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/retail-store-inventory-shrink-log.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Retail Store Inventory &amp; Shrink Log — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Track retail stock counts, log every shrink loss, see what to reorder, compare supplier quotes and know your real margin per product — one formula-driven Excel workbook with no macros or add-ins.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Retail Store Inventory & Shrink Log","description":"Track retail stock counts, log every shrink loss, see what to reorder, compare supplier quotes and know your real margin per product — one formula-driven Excel workbook with no macros or add-ins.","image":"https://xuan371m.github.io/fieldnote-store/covers/retail-store-inventory-shrink-log.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/retail-store-inventory-shrink-log.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/retail-store-inventory-shrink-log.html","price":"14.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What sheets are in the workbook?","acceptedAnswer":{"@type":"Answer","text":"Seven: Instructions, Inventory counts, Shrink log, Reorder list, Supplier costs, Margin summary and Lists. The five working sheets are Inventory counts, Shrink log, Reorder list, Supplier costs and Margin summary; Instructions explains the workbook and Lists holds the dropdown options."}},{"@type":"Question","name":"How does the Reorder list decide what to order?","acceptedAnswer":{"@type":"Answer","text":"A SKU appears when its stock status on Inventory counts is Reorder now (system on hand at or below the reorder point) or Out of stock (system on hand at or below zero). Units to order = target stock − system on hand, and estimated order cost = units to order × unit cost. Expected arrival = the As-of date in cell B3 plus the supplier's lead time from Supplier costs."}},{"@type":"Question","name":"How is shrink calculated?","acceptedAnswer":{"@type":"Answer","text":"Each Shrink log row looks up the product and unit cost from Inventory counts and multiplies units × unit cost. Inventory counts then subtracts the total units shrunk for each SKU from opening count + units received − units sold to get system on hand. The shrink rate on Margin summary is shrink cost ÷ (COGS + shrink cost)."}},{"@type":"Question","name":"What is the difference between gross margin % and markup %?","acceptedAnswer":{"@type":"Answer","text":"Gross margin % is gross profit ÷ revenue; markup % is gross profit ÷ (COGS + shrink cost). Both are shown for every product so you can see which items earn their shelf space after shrink."}},{"@type":"Question","name":"Does it work in Google Sheets, Apple Numbers or LibreOffice?","acceptedAnswer":{"@type":"Answer","text":"Yes. The workbook uses standard functions (IF, IFERROR, SUM, SUMIF, SUMIFS, COUNTIF, COUNTA, INDEX/MATCH, MAX, AVERAGE, AVERAGEIF), no macros or add-ins, and no external connections. Open the .xlsx directly or import it into Google Sheets."}},{"@type":"Question","name":"Can I add more products or more shrink rows?","acceptedAnswer":{"@type":"Answer","text":"Yes. Shrink log is pre-formatted for 40 rows and the Supplier costs quote log for 36 rows. To add products, insert rows above the TOTAL row on Inventory counts, copy the formulas down from the row above, and extend the ranges on Reorder list and Margin summary to match. For a quick start, replace the sample rows in place."}},{"@type":"Question","name":"Is the sample data real?","acceptedAnswer":{"@type":"Answer","text":"No. All products, suppliers, quotes, costs, sales and shrink events are fictional sample data created to demonstrate the formulas. Replace the yellow input cells with your own numbers before relying on the totals."}},{"@type":"Question","name":"Is this financial or accounting advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a record-keeping and planning template and general information. Costing methods, tax treatment and inventory accounting rules vary by jurisdiction — confirm them with a qualified professional."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Retail Store Inventory &amp; Shrink Log</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Retail Store Inventory &amp; Shrink Log</h1>
+        <p class="lede">Track retail stock counts, log every shrink loss, see what to reorder, compare supplier quotes and know your real margin per product — one formula-driven Excel workbook with no macros or add-ins.</p>
+        <ul class="checks">
+          <li>7 sheets: Instructions, Inventory counts, Shrink log, Reorder list, Supplier costs, Margin summary and Lists</li>
+          <li>24 sample SKUs with 20 live columns: counts, receipts, sales, shrink, system on hand, physical count, variance, status, stock values and suggested order</li>
+          <li>Shrink log with SKU dropdown, reason dropdown, product and cost lookups, loss value and a shrink-by-reason table</li>
+          <li>Formula-driven Reorder list with priority, units to order, estimated cost, supplier lead time and expected arrival date</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$14<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="retail-store-inventory-shrink-log" disabled data-checkout-url="https://buy.stripe.com/4gM8wQ73j83j9xy7bW3ZL2E">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/retail-store-inventory-shrink-log.png" alt="Retail Store Inventory &amp; Shrink Log cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Independent retail and gift shop owners, boutique and general-store operators, market-stall and pop-up sellers, and multi-location shop managers who want one simple system for stock counts, shrink tracking and reordering; retail staff who do stocktakes and need variance and loss numbers ready for the owner; and anyone tired of reordering by feel and finding out the margin at year-end.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>7 sheets · live formulas, dropdowns, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>what the workbook does, a six-step quick start, sheet guide, colour legend, formula notes, assumptions and limits, worked sample numbers and a not-professional-advice note</p>
+        </div>
+        <div class="card">
+          <h3>Inventory counts</h3>
+          <p>24 sample SKUs across 20 columns: SKU, product, category, supplier, unit cost, retail price, opening count, units received, units sold, units shrunk (formula), system on hand (formula), physical count, variance (formula), variance % (formula), reorder point, target stock, stock status (formula), value at cost (formula), value at retail (formula) and suggested order (formula), plus a totals row and ten snapshot KPIs</p>
+        </div>
+        <div class="card">
+          <h3>Shrink log</h3>
+          <p>40 pre-formatted rows: date, SKU dropdown, product lookup, reason dropdown, units, unit cost lookup, loss value formula, reported by and notes, plus a shrink-by-reason table (events, units, loss value, share of loss) and a snapshot</p>
+        </div>
+        <div class="card">
+          <h3>Reorder list</h3>
+          <p>As-of date input and one formula row per SKU: priority, SKU, product, category, supplier, on hand, reorder point, target stock, units to order, unit cost, estimated order cost, lead time, expected arrival date and status — only SKUs at or below their reorder point fill in</p>
+        </div>
+        <div class="card">
+          <h3>Supplier costs</h3>
+          <p>supplier directory (5 fictional suppliers with contact, lead time, payment terms, minimum order, freight per order and on-time %) and 26 sample SKU quotes with product, category, inventory cost, difference vs current, cheaper-than-current flag and payment-terms lookup</p>
+        </div>
+        <div class="card">
+          <h3>Margin summary</h3>
+          <p>store snapshot (revenue, COGS, shrink cost, gross profit, gross margin %, shrink rate %, inventory at cost and retail, units sold, items to reorder, out of stock), margin by product for all 24 SKUs and margin by category for 6 categories</p>
+        </div>
+        <div class="card">
+          <h3>Lists</h3>
+          <p>editable dropdown options for category, shrink reason, supplier, stock status and priority</p>
+        </div>
+        <div class="card">
+          <h3>Fictional sample data</h3>
+          <p>24 products, 13 shrink events, 26 supplier quotes and 5 suppliers dated October–December 2026, labelled as sample so you can check the formulas before replacing them</p>
+        </div>
+        <div class="card">
+          <h3>No macros, no add-ins, no external links</h3>
+          <p>standard functions (IF, IFERROR, SUM, SUMIF, SUMIFS, COUNTIF, COUNTA, INDEX/MATCH, MAX, AVERAGE, AVERAGEIF) that work in Excel, Apple Numbers and LibreOffice</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Most small retail stores lose money in three quiet places: stock nobody counted, losses nobody logged, and reorders nobody placed until the shelf was empty. This workbook puts all three on one set of live formulas so the numbers stay honest between stocktakes.</p>
+<p>Start on <strong>Inventory counts</strong> with your SKU list: product, category, supplier, unit cost, retail price, opening count, units received, units sold and a physical count. The sheet calculates units shrunk (pulled from the Shrink log by SKU), system on hand, count variance and variance %, stock status (Out of stock, Reorder now, Watch or OK), stock value at cost and retail, and a suggested order quantity for every item that needs one.</p>
+<p>Every loss goes on <strong>Shrink log</strong> — date, SKU, reason (theft, damage, expired, spillage, miscount or other), units, who reported it and a note. Product, unit cost and loss value fill in from Inventory counts, and a shrink-by-reason table shows where the losses come from. <strong>Reorder list</strong> then pulls every SKU at or below its reorder point, ranks the priority (Urgent for out of stock, High at half the reorder point or less, Normal otherwise) and calculates units to order, estimated cost, supplier lead time and expected arrival date from your As-of date.</p>
+<p><strong>Supplier costs</strong> keeps a directory of your suppliers — lead time, payment terms, minimum order, freight per order and on-time % — plus a quote log that compares each quoted unit cost with the cost in Inventory counts, flags which quotes are cheaper and looks up payment terms automatically. <strong>Margin summary</strong> rolls everything up: revenue, COGS, shrink cost, gross profit, gross margin %, markup % and share of revenue by product and by category, with a store snapshot that also shows inventory at cost and retail, items to reorder and out-of-stock count.</p>
+<h3>How it works</h3>
+<ol><li>Open the workbook in Excel, Apple Numbers or LibreOffice (or import it into Google Sheets). No macros, add-ins or accounts are needed.</li><li>On <strong>Inventory counts</strong>, replace the fictional sample SKUs with your own products. Enter unit cost, retail price, opening count, units received, units sold, physical count, reorder point and target stock — the teal formula columns fill in.</li><li>On <strong>Shrink log</strong>, record each loss with its date, SKU, reason, units and who reported it. Product, unit cost and loss value look up automatically, and the shrink-by-reason table updates.</li><li>On <strong>Reorder list</strong>, set the As-of date and read what to order: priority, units, estimated cost, supplier lead time and expected arrival date.</li><li>On <strong>Supplier costs</strong>, log quotes from your suppliers and compare them with your current unit costs before you place the next order.</li><li>On <strong>Margin summary</strong>, review revenue, COGS, shrink cost, gross profit and margin by product and category.</li></ol>
+<h3>Worked sample data (fictional)</h3>
+<p>The workbook ships with 24 fictional products (SKUs such as HG-101 Speckled ceramic mug, HG-109 Glass bud vase and ST-304 Letterpress greeting cards), 13 shrink events, 26 supplier quotes and 5 suppliers, with an As-of date of 2026-12-31:</p>
+<ul><li><strong>Inventory counts</strong> — 24 SKUs, 348 units on hand, $1,832.30 at cost and $6,038.00 at retail; 767 units sold, 27 units shrunk (3.4% unit shrink rate), 133 units suggested to order. Status mix: 6 Reorder now, 1 Out of stock, 7 Watch and 10 OK. Stocktake variances: HG-101 −1, PN-207 −1, WL-403 −2.</li><li><strong>Shrink log</strong> — 13 events, 27 units, $145.20 loss value; largest single loss $23.20 (ST-304 water damage). By reason: Theft 11 units / $67.90, Damage 11 units / $59.40, Expired 3 units / $5.70, Spillage 2 units / $12.20.</li><li><strong>Reorder list</strong> — 7 items to order: 1 Urgent, 2 High, 4 Normal; 133 units; $796.40 estimated order cost; earliest expected arrival 2027-01-05. Lines: HG-104 15 units ($111.00), HG-105 12 ($150.00), HG-107 20 ($138.00), HG-109 24 ($134.40), HG-110 12 ($74.40), PN-209 32 ($89.60), WL-402 18 ($99.00).</li><li><strong>Supplier costs</strong> — 26 quotes across 5 suppliers, average quoted lead time 7.5 days; 9 quotes are cheaper than the current inventory cost, with an average saving of $0.38 per unit on those quotes.</li><li><strong>Margin summary</strong> — revenue $13,181.00, COGS $4,069.10, shrink cost $145.20, gross profit $8,966.70, gross margin 68.0%, shrink rate 3.4% of (COGS + shrink). Top category by revenue: Kitchen $3,226.00 (gross profit $2,228.80).</li></ul>
+<p>Replace the sample rows with your own data.</p>
+<h3>Good for</h3>
+<p>Independent retail and gift shop owners, boutique and general-store operators, market-stall and pop-up sellers, and multi-location shop managers who want one simple system for stock counts, shrink tracking and reordering; retail staff who do stocktakes and need variance and loss numbers ready for the owner; and anyone tired of reordering by feel and finding out the margin at year-end.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping template and general information, not accounting, tax, legal or financial advice. Unit costs, prices, reorder points, target stock, supplier quotes and all sample rows are fictional illustrations — replace them with your own and confirm your inventory, tax and accounting treatment with a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>What sheets are in the workbook?</h3>
+          <p>Seven: Instructions, Inventory counts, Shrink log, Reorder list, Supplier costs, Margin summary and Lists. The five working sheets are Inventory counts, Shrink log, Reorder list, Supplier costs and Margin summary; Instructions explains the workbook and Lists holds the dropdown options.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the Reorder list decide what to order?</h3>
+          <p>A SKU appears when its stock status on Inventory counts is Reorder now (system on hand at or below the reorder point) or Out of stock (system on hand at or below zero). Units to order = target stock − system on hand, and estimated order cost = units to order × unit cost. Expected arrival = the As-of date in cell B3 plus the supplier&#39;s lead time from Supplier costs.</p>
+        </div>
+        <div class="qa">
+          <h3>How is shrink calculated?</h3>
+          <p>Each Shrink log row looks up the product and unit cost from Inventory counts and multiplies units × unit cost. Inventory counts then subtracts the total units shrunk for each SKU from opening count + units received − units sold to get system on hand. The shrink rate on Margin summary is shrink cost ÷ (COGS + shrink cost).</p>
+        </div>
+        <div class="qa">
+          <h3>What is the difference between gross margin % and markup %?</h3>
+          <p>Gross margin % is gross profit ÷ revenue; markup % is gross profit ÷ (COGS + shrink cost). Both are shown for every product so you can see which items earn their shelf space after shrink.</p>
+        </div>
+        <div class="qa">
+          <h3>Does it work in Google Sheets, Apple Numbers or LibreOffice?</h3>
+          <p>Yes. The workbook uses standard functions (IF, IFERROR, SUM, SUMIF, SUMIFS, COUNTIF, COUNTA, INDEX/MATCH, MAX, AVERAGE, AVERAGEIF), no macros or add-ins, and no external connections. Open the .xlsx directly or import it into Google Sheets.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I add more products or more shrink rows?</h3>
+          <p>Yes. Shrink log is pre-formatted for 40 rows and the Supplier costs quote log for 36 rows. To add products, insert rows above the TOTAL row on Inventory counts, copy the formulas down from the row above, and extend the ranges on Reorder list and Margin summary to match. For a quick start, replace the sample rows in place.</p>
+        </div>
+        <div class="qa">
+          <h3>Is the sample data real?</h3>
+          <p>No. All products, suppliers, quotes, costs, sales and shrink events are fictional sample data created to demonstrate the formulas. Replace the yellow input cells with your own numbers before relying on the totals.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this financial or accounting advice?</h3>
+          <p>No. It is a record-keeping and planning template and general information. Costing methods, tax treatment and inventory accounting rules vary by jurisdiction — confirm them with a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

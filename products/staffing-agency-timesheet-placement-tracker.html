@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staffing Agency Timesheet &amp; Placement Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Run a staffing agency from one live workbook: track placements and end dates, log weekly timesheets with overtime, apply bill rates, pay rates and employer burden, turn hours into client invoices and see gross margin by client, week and placement.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/staffing-agency-timesheet-placement-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Staffing Agency Timesheet &amp; Placement Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Run a staffing agency from one live workbook: track placements and end dates, log weekly timesheets with overtime, apply bill rates, pay rates and employer burden, turn hours into client invoices and see gross margin by client, week and placement.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/staffing-agency-timesheet-placement-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/staffing-agency-timesheet-placement-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Staffing Agency Timesheet &amp; Placement Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Run a staffing agency from one live workbook: track placements and end dates, log weekly timesheets with overtime, apply bill rates, pay rates and employer burden, turn hours into client invoices and see gross margin by client, week and placement.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Staffing Agency Timesheet & Placement Tracker","description":"Run a staffing agency from one live workbook: track placements and end dates, log weekly timesheets with overtime, apply bill rates, pay rates and employer burden, turn hours into client invoices and see gross margin by client, week and placement.","image":"https://xuan371m.github.io/fieldnote-store/covers/staffing-agency-timesheet-placement-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/staffing-agency-timesheet-placement-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/staffing-agency-timesheet-placement-tracker.html","price":"15.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts."}},{"@type":"Question","name":"How do placements connect to timesheets and invoices?","acceptedAnswer":{"@type":"Answer","text":"Every sheet uses the Placement ID from Bill & pay rates. Placements and Timesheets look up candidate, client, role, rates and burden by Placement ID, and Margin summary uses SUMIFS over Timesheets by client, week and placement. Keep the Placement ID identical across sheets and everything recalculates."}},{"@type":"Question","name":"How is overtime handled?","acceptedAnswer":{"@type":"Answer","text":"Each timesheet row has regular hours and overtime hours. The overtime bill rate is the bill rate × the OT bill multiplier on the rate card, and overtime pay is the pay rate × the OT pay multiplier. Weekly overtime thresholds and double-time rules are not modelled — if your contracts use them, adjust the multipliers or split the row."}},{"@type":"Question","name":"What does employer burden cover?","acceptedAnswer":{"@type":"Answer","text":"It is a planning percentage you enter on Bill & pay rates for payroll taxes, insurance and benefits. The workbook multiplies pay cost by (1 + burden %); it does not calculate payroll taxes itself. Use your payroll provider's figure."}},{"@type":"Question","name":"Why does the invoice status say Due soon or Open?","acceptedAnswer":{"@type":"Answer","text":"Status compares the due date to the as-of date cell on Invoice tracker. Paid means the balance is zero; Overdue means the as-of date is past the due date and a balance remains; Due soon means the due date is within 7 days; Open means more than 7 days remain. Change the as-of date to refresh the view."}},{"@type":"Question","name":"Can I use it for a whole team of recruiters?","acceptedAnswer":{"@type":"Answer","text":"Yes. Placements has a Recruiter column, and the by-client and by-placement tables in Margin summary show where the margin comes from. Add rows as your roster grows; extend the SUMIFS and SUM ranges to cover the new rows."}},{"@type":"Question","name":"What is not included?","acceptedAnswer":{"@type":"Answer","text":"Sales tax, VAT, payment processing fees, recruitment fees, workers' compensation premiums beyond the burden %, bad debt, per-diem reimbursements and multi-currency conversion. Add those lines on top if you need a fully loaded margin."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Staffing Agency Timesheet &amp; Placement Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Staffing Agency Timesheet &amp; Placement Tracker</h1>
+        <p class="lede">Run a staffing agency from one live workbook: track placements and end dates, log weekly timesheets with overtime, apply bill rates, pay rates and employer burden, turn hours into client invoices and see gross margin by client, week and placement.</p>
+        <ul class="checks">
+          <li>6 connected sheets: Instructions, Placements, Timesheets, Bill &amp; pay rates, Invoice tracker, Margin summary</li>
+          <li>Rate card keyed by Placement ID with VLOOKUP across Placements, Timesheets and Margin summary</li>
+          <li>Regular and overtime hours with separate bill and pay multipliers and automatic OT bill rate</li>
+          <li>Pay cost including employer burden %, with break-even bill rate, margin per hour, margin % and annual gross margin</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$15<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="staffing-agency-timesheet-placement-tracker" disabled data-checkout-url="https://buy.stripe.com/dRm14o0EVerHaBC0Ny3ZL3c">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/staffing-agency-timesheet-placement-tracker.png" alt="Staffing Agency Timesheet &amp; Placement Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Staffing agency owners and recruiters, temp and contract placement firms, light-industrial and healthcare staffing desks, office managers who run contract crews, and solo recruiters who want placements, timesheets, invoices and margin in one file instead of a patchwork of spreadsheets and email threads.</li>
+          <li>Also useful for checking whether a placement&#39;s bill rate actually covers pay, burden and overtime before you renew it.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>what the workbook does, a 6-step quick start, a sheet guide, how the margin math works, assumptions and limits, sample data notice and disclaimer</p>
+        </div>
+        <div class="card">
+          <h3>Placements</h3>
+          <p>8 fictional sample placements with recruiter, dates, status, looked-up rates, weekly bill, weekly pay cost, weekly gross margin, margin %, days to end and ends-within-30-days flag, plus a portfolio snapshot and totals row</p>
+        </div>
+        <div class="card">
+          <h3>Timesheets</h3>
+          <p>21 fictional sample weekly timesheet rows with regular and overtime hours, looked-up rates, OT bill rate, bill amount, pay cost including burden, gross margin, margin %, approval status and totals row</p>
+        </div>
+        <div class="card">
+          <h3>Bill &amp; pay rates</h3>
+          <p>8-placement rate card with bill rate, pay rate, employer burden %, overtime multipliers, break-even bill rate, margin per hour, margin %, standard hours and annual gross margin</p>
+        </div>
+        <div class="card">
+          <h3>Invoice tracker</h3>
+          <p>15 fictional sample client invoices with hours and bill amount pulled from Timesheets, payment terms, due date, amount paid, paid date, balance due, days overdue, automatic status and a receivables snapshot</p>
+        </div>
+        <div class="card">
+          <h3>Margin summary</h3>
+          <p>key metrics, by-client, by-week and by-placement tables with hours, bill amount, pay cost, gross margin and margin %</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A staffing agency runs on thin spreads. A placement ends without anyone noticing, an overtime shift is billed at the regular rate, a client invoice goes out late, and by month end the margin you expected is not the margin you made. This workbook puts placements, timesheets, bill and pay rates, invoices and margin into one connected Excel file so every hour is priced the same way and every total ties out.</p>
+<p>Start on <strong>Bill &amp; pay rates</strong> with one rate card per placement: bill rate, pay rate, employer burden %, overtime bill and pay multipliers and standard weekly hours. The sheet calculates break-even bill rate, margin per hour, margin % and annual gross margin for every placement. <strong>Placements</strong> is your roster: recruiter, start date, end date, status and standard hours, with candidate, client, role and rates looked up by Placement ID, weekly bill, weekly pay cost, weekly gross margin, days to end and an ends-within-30-days flag.</p>
+<p>Each week, add one row per placement on <strong>Timesheets</strong> with regular and overtime hours. The sheet looks up the bill and pay rates, calculates the overtime bill rate, the bill amount, pay cost including employer burden, gross margin and margin %, and totals everything at the bottom. <strong>Invoice tracker</strong> turns timesheets into client invoices: add an invoice number, date, client, week ending and payment terms, and hours and bill amount pull from Timesheets by client and week. Due date, balance due, days overdue and a Paid / Overdue / Due soon / Open status calculate automatically from the as-of date.</p>
+<p><strong>Margin summary</strong> rolls it all up: total bill amount, pay cost, gross margin and blended margin %, invoiced, collected, outstanding and overdue balances, plus breakdowns by client, by week and by placement that reconcile to the Timesheets totals row. Change the as-of date on Placements, Invoice tracker and Margin summary whenever you want a fresh view.</p>
+<h3>How the formulas work</h3>
+<ul><li>OT bill rate = bill rate × OT bill multiplier</li><li>Bill amount = regular hours × bill rate + overtime hours × OT bill rate</li><li>Pay cost incl. burden = (regular hours × pay rate + overtime hours × pay rate × OT pay multiplier) × (1 + employer burden %)</li><li>Gross margin = bill amount − pay cost incl. burden; margin % = gross margin ÷ bill amount</li><li>Break-even bill rate = pay rate × (1 + burden); margin per hour = bill rate − break-even bill rate</li><li>Due date = invoice date + payment terms; balance due = bill amount − amount paid</li><li>Days overdue = as-of date − due date when a balance remains; status = Paid / Overdue / Due soon (within 7 days) / Open</li></ul>
+<h3>Good for</h3>
+<p>Staffing agency owners and recruiters, temp and contract placement firms, light-industrial and healthcare staffing desks, office managers who run contract crews, and solo recruiters who want placements, timesheets, invoices and margin in one file instead of a patchwork of spreadsheets and email threads. Also useful for checking whether a placement&#39;s bill rate actually covers pay, burden and overtime before you renew it.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping template and general information, not accounting, tax, payroll or legal advice. Bill rates, pay rates, overtime rules, employer burden, tax treatment and record-keeping requirements vary by location and contract — confirm payroll, tax and employment classification obligations with a qualified professional. All candidates, clients, recruiters, rates, hours, invoices, payments and dates are fictional sample data. Delete the sample rows before entering your own records.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts.</p>
+        </div>
+        <div class="qa">
+          <h3>How do placements connect to timesheets and invoices?</h3>
+          <p>Every sheet uses the Placement ID from Bill &amp; pay rates. Placements and Timesheets look up candidate, client, role, rates and burden by Placement ID, and Margin summary uses SUMIFS over Timesheets by client, week and placement. Keep the Placement ID identical across sheets and everything recalculates.</p>
+        </div>
+        <div class="qa">
+          <h3>How is overtime handled?</h3>
+          <p>Each timesheet row has regular hours and overtime hours. The overtime bill rate is the bill rate × the OT bill multiplier on the rate card, and overtime pay is the pay rate × the OT pay multiplier. Weekly overtime thresholds and double-time rules are not modelled — if your contracts use them, adjust the multipliers or split the row.</p>
+        </div>
+        <div class="qa">
+          <h3>What does employer burden cover?</h3>
+          <p>It is a planning percentage you enter on Bill &amp; pay rates for payroll taxes, insurance and benefits. The workbook multiplies pay cost by (1 + burden %); it does not calculate payroll taxes itself. Use your payroll provider&#39;s figure.</p>
+        </div>
+        <div class="qa">
+          <h3>Why does the invoice status say Due soon or Open?</h3>
+          <p>Status compares the due date to the as-of date cell on Invoice tracker. Paid means the balance is zero; Overdue means the as-of date is past the due date and a balance remains; Due soon means the due date is within 7 days; Open means more than 7 days remain. Change the as-of date to refresh the view.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I use it for a whole team of recruiters?</h3>
+          <p>Yes. Placements has a Recruiter column, and the by-client and by-placement tables in Margin summary show where the margin comes from. Add rows as your roster grows; extend the SUMIFS and SUM ranges to cover the new rows.</p>
+        </div>
+        <div class="qa">
+          <h3>What is not included?</h3>
+          <p>Sales tax, VAT, payment processing fees, recruitment fees, workers&#39; compensation premiums beyond the burden %, bad debt, per-diem reimbursements and multi-currency conversion. Add those lines on top if you need a fully loaded margin.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

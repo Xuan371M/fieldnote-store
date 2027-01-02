@@ -1,0 +1,983 @@
+{
+  "page": "store/site/reviews/stripe-vs-square.html",
+  "providers": [
+    "stripe",
+    "square"
+  ],
+  "reviewed": "Stripe vs Square",
+  "checked_date": "2026-12-31",
+  "methodology": "All pricing, hardware, plan, fee, integration, API rate-limit and affiliate-program facts were checked on 2026-12-31 against Stripe's and Square's official pricing, product, developer documentation, legal and affiliate pages (US pricing). Each claim records the source URL, a short quote or close paraphrase of the source wording, and the checked date. Worked examples use fictional volumes and stated assumptions; they are illustrative arithmetic, not quotes or market averages. Pros, cons and verdict are editorial assessment based on these facts, not independent testing, user surveys or testimonials.",
+  "affiliate_tokens": {
+    "{{AFFILIATE:stripe:pricing}}": {
+      "provider": "stripe",
+      "status": "placeholder",
+      "destination": "https://stripe.com/pricing",
+      "note": "Placeholder only. Stripe's affiliate program is application-based on PartnerStack (see Stripe Affiliate Terms, last updated 2022-02-28); commission rates are set in an insertion order. Replace with a real tracking URL only after an affiliate account is approved and connected."
+    },
+    "{{AFFILIATE:stripe:terminal}}": {
+      "provider": "stripe",
+      "status": "placeholder",
+      "destination": "https://stripe.com/terminal",
+      "note": "Placeholder only. No live affiliate ID or commission amount is asserted."
+    },
+    "{{AFFILIATE:square:pricing}}": {
+      "provider": "square",
+      "status": "placeholder",
+      "destination": "https://squareup.com/us/en/pricing",
+      "note": "Placeholder only. Square's affiliate program runs on Impact; apply and replace with a real tracking URL only after approval."
+    },
+    "{{AFFILIATE:square:hardware}}": {
+      "provider": "square",
+      "status": "placeholder",
+      "destination": "https://squareup.com/us/en/hardware",
+      "note": "Placeholder only. No live affiliate ID or commission amount is asserted."
+    },
+    "{{AFFILIATE:square:pos}}": {
+      "provider": "square",
+      "status": "placeholder",
+      "destination": "https://squareup.com/us/en/point-of-sale",
+      "note": "Placeholder only. No live affiliate ID or commission amount is asserted."
+    }
+  },
+  "affiliate_program": {
+    "stripe": {
+      "open_public_affiliate_found": false,
+      "checked_date": "2026-12-31",
+      "terms_url": "https://stripe.com/legal/affiliate-terms",
+      "terms_last_updated": "2022-02-28",
+      "platform": "PartnerStack",
+      "evidence_claim_ids": [
+        "stripe-affiliate-terms-date",
+        "stripe-affiliate-platform",
+        "stripe-affiliate-review",
+        "stripe-affiliate-commission"
+      ],
+      "summary": "Stripe publishes Affiliate Program Terms and Conditions (last updated 2022-02-28) describing an application-based program run on PartnerStack. Applications are reviewed within two business days, and commission rates are agreed in an electronic insertion order made available on the platform rather than published on the terms page. A public self-serve affiliate signup page was not found on stripe.com on 2026-12-31."
+    },
+    "square": {
+      "open_public_affiliate_found": true,
+      "checked_date": "2026-12-31",
+      "program_url": "https://squareup.com/us/en/affiliate",
+      "network": "Impact",
+      "evidence_claim_ids": [
+        "square-affiliate-no-fees",
+        "square-affiliate-min",
+        "square-affiliate-cookie",
+        "square-affiliate-payout",
+        "square-affiliate-products",
+        "square-affiliate-impact"
+      ],
+      "summary": "Square publishes a Square Affiliate Program page with an Impact-hosted application. The FAQ states there are no fees to participate, commission is earned on activations and select sales across eligible products, there is a $50 minimum commission before payment, payouts run monthly around the 15th of the following month, and attribution uses a 30-day return cookie with an additional bonus for a revenue-generating event within 45 days of activation. Commission amounts are not published on the page."
+    }
+  },
+  "claims": [
+    {
+      "id": "stripe-online-rate",
+      "provider": "stripe",
+      "claim": "Standard online card rate",
+      "value": "2.9% + $0.30 per successful transaction for domestic cards",
+      "quote": "2.9% + $0.30 per successful transaction for domestic cards",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-manual-entry",
+      "provider": "stripe",
+      "claim": "Manually entered card surcharge",
+      "value": "+0.5% for manually entered cards",
+      "quote": "+ 0.5% for manually entered cards",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-intl-cards",
+      "provider": "stripe",
+      "claim": "International card surcharge",
+      "value": "+1.5% for international card transactions",
+      "quote": "+ 1.5% for international card transactions",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-currency-conversion",
+      "provider": "stripe",
+      "claim": "Currency conversion surcharge",
+      "value": "+1% if currency conversion is required",
+      "quote": "+ 1% if currency conversion is required",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-rate",
+      "provider": "stripe",
+      "claim": "Stripe Terminal in-person card rate",
+      "value": "2.7% + $0.05 per successful transaction for domestic cards",
+      "quote": "2.7% + $0.05 per successful transaction for domestic cards",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-intl",
+      "provider": "stripe",
+      "claim": "Terminal international card surcharge",
+      "value": "+1.5% for international cards",
+      "quote": "+ 1.5% for international cards",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-tap-to-pay",
+      "provider": "stripe",
+      "claim": "Tap to Pay per-authorization fee",
+      "value": "+$0.10 per authorization for Tap to Pay",
+      "quote": "+ $0.10 per authorization for Tap to Pay",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-p2pe",
+      "provider": "stripe",
+      "claim": "Optional P2PE per-authorization fee",
+      "value": "+$0.05 per authorization for optional point-to-point-encryption",
+      "quote": "+ $0.05 per authorization for optional point-to-point-encryption",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-ach",
+      "provider": "stripe",
+      "claim": "ACH Direct Debit rate and cap",
+      "value": "0.8% per successful transaction, $5.00 cap",
+      "quote": "0.8% per successful transaction $5.00 cap",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-klarna",
+      "provider": "stripe",
+      "claim": "Klarna buy-now-pay-later starting rate",
+      "value": "Starts at 5.99% + $0.30 per successful transaction",
+      "quote": "Starts at 5.99% + $0.30 per successful transaction",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-billing",
+      "provider": "stripe",
+      "claim": "Stripe Billing subscriptions fee",
+      "value": "0.7% of subscription volume",
+      "quote": "Subscriptions 0.7% of subscription volume",
+      "source_url": "https://stripe.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-invoicing",
+      "provider": "stripe",
+      "claim": "Stripe Invoicing fee",
+      "value": "0.4% per one-time paid invoice",
+      "quote": "Invoicing 0.4% per one-time paid invoice",
+      "source_url": "https://stripe.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-dispute-received",
+      "provider": "stripe",
+      "claim": "Dispute received fee",
+      "value": "$15.00 for each dispute received",
+      "quote": "$15.00 for each dispute you receive",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-dispute-countered",
+      "provider": "stripe",
+      "claim": "Dispute countered fee",
+      "value": "$15.00 per manually countered dispute, returned for won disputes",
+      "quote": "$15.00 for each dispute you respond to manually You get this amount back for won disputes.",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-managed-payments",
+      "provider": "stripe",
+      "claim": "Managed Payments rate",
+      "value": "3.5% per successful transaction",
+      "quote": "3.5% per successful transaction Payments pricing applies separately.",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-connect-fees",
+      "provider": "stripe",
+      "claim": "Connect pricing when the platform handles pricing",
+      "value": "$2.00 per monthly active account, 0.25% of payout volume + $0.25 per payout sent",
+      "quote": "$2.00 per monthly active account 0.25% of payout volume +$0.25 per payout sent",
+      "source_url": "https://stripe.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-setup-fees",
+      "provider": "stripe",
+      "claim": "Setup and closure fees",
+      "value": "Stripe does not charge setup fees or closure fees",
+      "quote": "Stripe does not charge setup fees or any other hidden fees like closure fees.",
+      "source_url": "https://stripe.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-payment-methods",
+      "provider": "stripe",
+      "claim": "Payment methods supported",
+      "value": "125+ payment methods",
+      "quote": "Access 125+ payment methods and 135+ currencies with a single integration.",
+      "source_url": "https://stripe.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-currencies",
+      "provider": "stripe",
+      "claim": "Currencies supported",
+      "value": "135+ currencies",
+      "quote": "Access 125+ payment methods and 135+ currencies with a single integration.",
+      "source_url": "https://stripe.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-reader-m2",
+      "provider": "stripe",
+      "claim": "Stripe Reader M2 price",
+      "value": "$59.00",
+      "quote": "$59.00 Stripe Reader M2",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-reader-s710",
+      "provider": "stripe",
+      "claim": "Stripe Reader S710 price",
+      "value": "$299.00",
+      "quote": "$299.00 Stripe Reader S710",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-reader-s700",
+      "provider": "stripe",
+      "claim": "Stripe Reader S700 price",
+      "value": "$299.00",
+      "quote": "$299.00 Stripe Reader S700",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-cellular",
+      "provider": "stripe",
+      "claim": "Cellular data plan for enabled readers",
+      "value": "$10.00 per reader per month; apps on device limited to 10 GB per reader per month",
+      "quote": "$10.00 per reader per month ... Apps on Device data usage limited to 10 GB per reader per month.",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-checkout-domain",
+      "provider": "stripe",
+      "claim": "Checkout custom domain add-on",
+      "value": "$10.00 per month",
+      "quote": "Custom domain add-on $10.00 per month",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-post-payment-invoice",
+      "provider": "stripe",
+      "claim": "Post-payment invoice add-on",
+      "value": "0.4% of transaction total, $2.00 cap per invoice",
+      "quote": "Post-payment invoice add-on 0.4% of transaction total ... $2.00 cap per invoice",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-markets",
+      "provider": "stripe",
+      "claim": "Stripe Terminal market coverage",
+      "value": "40 markets",
+      "quote": "Enable your customers to pay how they want with multiple card brands and digital wallets across 40 markets.",
+      "source_url": "https://stripe.com/terminal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-readers",
+      "provider": "stripe",
+      "claim": "Terminal reader options",
+      "value": "Stripe Reader S710, Stripe Reader M2, Tap to Pay on iPhone, Verifone UX700, BBPOS WisePOS E",
+      "quote": "Stripe Reader S710 ... Stripe Reader M2 ... Tap to Pay on iPhone ... Verifone UX700 ... BBPOS WisePOS E",
+      "source_url": "https://stripe.com/terminal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-encryption",
+      "provider": "stripe",
+      "claim": "Terminal reader encryption and certification",
+      "value": "All readers support end-to-end or point-to-point encryption and are EMV certified",
+      "quote": "All readers support end-to-end or point-to-point encryption, and are EMV certified.",
+      "source_url": "https://stripe.com/terminal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-e2e-default",
+      "provider": "stripe",
+      "claim": "Terminal transaction encryption default",
+      "value": "All Terminal transactions are end-to-end encrypted by default",
+      "quote": "All Terminal transactions are end-to-end encrypted by default.",
+      "source_url": "https://stripe.com/payments/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-rate-global",
+      "provider": "stripe",
+      "claim": "Global API rate limit",
+      "value": "Live mode 100 requests/second; sandbox 25 requests/second",
+      "quote": "Live mode: 100 requests per second Sandbox: 25 requests per second",
+      "source_url": "https://docs.stripe.com/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-rate-endpoint",
+      "provider": "stripe",
+      "claim": "Per-endpoint API rate limit",
+      "value": "25 requests per second",
+      "quote": "25 requests per second",
+      "source_url": "https://docs.stripe.com/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-rate-paymentintent",
+      "provider": "stripe",
+      "claim": "PaymentIntent update limit",
+      "value": "1000 update requests per PaymentIntent per hour",
+      "quote": "1000 update requests per PaymentIntent object, per hour",
+      "source_url": "https://docs.stripe.com/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-rate-subscriptions",
+      "provider": "stripe",
+      "claim": "Subscriptions API limits",
+      "value": "10 new invoices per subscription/minute, 20/day; 200 quantity updates per subscription/hour",
+      "quote": "10 new invoices per subscription, per minute 20 new invoices per subscription, per day 200 quantity updates per subscription, per hour",
+      "source_url": "https://docs.stripe.com/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-rate-payouts",
+      "provider": "stripe",
+      "claim": "Payouts API limits",
+      "value": "15 create requests/second; 30 concurrent requests per business",
+      "quote": "15 create requests per second 30 concurrent requests per business",
+      "source_url": "https://docs.stripe.com/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-concurrency",
+      "provider": "stripe",
+      "claim": "Global concurrency limit",
+      "value": "50 in-progress requests in live mode",
+      "quote": "The default global concurrency limit for standard API traffic in live mode is 50 in-progress requests.",
+      "source_url": "https://docs.stripe.com/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-rate-429",
+      "provider": "stripe",
+      "claim": "Rate limit response",
+      "value": "429 Too Many Requests with a Stripe-Rate-Limited-Reason header",
+      "quote": "Requests that get rate-limited return a 429 Too Many Requests HTTP status code, and include a Stripe-Rate-Limited-Reason header that explains why the request was rate-limited.",
+      "source_url": "https://docs.stripe.com/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-sdks-server",
+      "provider": "stripe",
+      "claim": "Server SDK languages",
+      "value": "Ruby, Python, Go, Java, Node, PHP, .NET",
+      "quote": "Stripe Ruby Library ... Stripe Python Library ... Stripe Go Library ... Stripe Java Library ... Stripe Node Library ... Stripe PHP Library ... Stripe .NET Library",
+      "source_url": "https://docs.stripe.com/libraries",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-sdks-web-mobile",
+      "provider": "stripe",
+      "claim": "Web and mobile SDKs",
+      "value": "React Stripe.js, Stripe.js, iOS, Android, React Native",
+      "quote": "React Stripe.js ... ES Module Stripe.js ... Stripe iOS SDK ... Stripe Android SDK ... Stripe React Native SDK",
+      "source_url": "https://docs.stripe.com/libraries",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-sdks",
+      "provider": "stripe",
+      "claim": "Terminal SDKs",
+      "value": "API-based integration plus SDKs for Android, iOS, JavaScript and React Native",
+      "quote": "Terminal supports an API-based integration in addition to SDKs for Android, iOS, JavaScript, and React Native.",
+      "source_url": "https://docs.stripe.com/terminal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-terminal-integration-options",
+      "provider": "stripe",
+      "claim": "Terminal integration options",
+      "value": "Custom POS, Tap to Pay, apps on devices, standalone mode (Preview), third-party POS and gateway",
+      "quote": "Build a custom POS ... Use Tap to Pay ... Use apps on devices ... Use Terminal without coding ... Use a third-party POS ... Use a gateway",
+      "source_url": "https://docs.stripe.com/terminal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-affiliate-terms-date",
+      "provider": "stripe",
+      "claim": "Stripe Affiliate Terms last updated",
+      "value": "2022-02-28",
+      "quote": "Last updated: 2022-02-28",
+      "source_url": "https://stripe.com/legal/affiliate-terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-affiliate-platform",
+      "provider": "stripe",
+      "claim": "Stripe Affiliate Program platform",
+      "value": "PartnerStack",
+      "quote": "Platform refers to the Partnerstack platform.",
+      "source_url": "https://stripe.com/legal/affiliate-terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-affiliate-review",
+      "provider": "stripe",
+      "claim": "Stripe affiliate application review window",
+      "value": "2 business days",
+      "quote": "we will review your application and notify you within (2) business days of your acceptance or rejection",
+      "source_url": "https://stripe.com/legal/affiliate-terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-affiliate-commission",
+      "provider": "stripe",
+      "claim": "Stripe affiliate commission terms",
+      "value": "Commission rate(s) set in an electronic insertion order on the Platform; no percentage published in the terms",
+      "quote": "Stripe and Affiliate agree to the commission rate(s) for Qualified Leads and Qualified Opportunities set forth in an electronic insertion order that will be made available on the Platform.",
+      "source_url": "https://stripe.com/legal/affiliate-terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "stripe-partner-tracks",
+      "provider": "stripe",
+      "claim": "Stripe partner ecosystem tracks",
+      "value": "Service providers, SaaS platforms, Apps and Technology partners",
+      "quote": "Service providers ... SaaS platform ... Apps ... Technology",
+      "source_url": "https://stripe.com/partners",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-free-price",
+      "provider": "square",
+      "claim": "Square Free monthly price",
+      "value": "$0/mo per location",
+      "quote": "$0/mo. per location",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-free-inperson",
+      "provider": "square",
+      "claim": "Square Free in-person rate",
+      "value": "2.6% + 15\u00a2 tap, dip or swipe",
+      "quote": "Tap, dip, or swipe 2.6% + 15\u00a2",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-free-online",
+      "provider": "square",
+      "claim": "Square Free online rate",
+      "value": "3.3% + 30\u00a2",
+      "quote": "Online 3.3% + 30\u00a2",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-plus-price",
+      "provider": "square",
+      "claim": "Square Plus monthly price",
+      "value": "$49/mo per location",
+      "quote": "$49/mo. per location",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-plus-inperson",
+      "provider": "square",
+      "claim": "Square Plus in-person rate",
+      "value": "2.5% + 15\u00a2",
+      "quote": "2.5% + 15\u00a2",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-plus-online",
+      "provider": "square",
+      "claim": "Square Plus online rate",
+      "value": "2.9% + 30\u00a2",
+      "quote": "Online 2.9% + 30\u00a2",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-premium-price",
+      "provider": "square",
+      "claim": "Square Premium monthly price",
+      "value": "$149/mo per location",
+      "quote": "$149/mo. per location",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-premium-inperson",
+      "provider": "square",
+      "claim": "Square Premium in-person rate",
+      "value": "2.4% + 15\u00a2",
+      "quote": "2.4% + 15\u00a2",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-premium-online",
+      "provider": "square",
+      "claim": "Square Premium online rate",
+      "value": "2.9% + 30\u00a2",
+      "quote": "Online 2.9% + 30\u00a2",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-custom-threshold",
+      "provider": "square",
+      "claim": "Square custom pricing threshold",
+      "value": "Over $250,000 per year",
+      "quote": "If you process over $250,000 per year, talk to our team to see if you're eligible for custom pricing and processing fees.",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-contracts",
+      "provider": "square",
+      "claim": "Square contract terms",
+      "value": "No hidden fees or locked-in contracts; cancel or switch anytime",
+      "quote": "No hidden fees or locked-in contracts. Cancel or switch anytime.",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-kds-fees",
+      "provider": "square",
+      "claim": "Square KDS app fees",
+      "value": "Not on Free; $30/mo per device on Plus; $20/mo per device on Premium",
+      "quote": "Not available in Square Free ... $30/mo. for the Square KDS app per device ... $20/mo. for the Square KDS app per device",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-kiosk-fees",
+      "provider": "square",
+      "claim": "Square Kiosk software fees",
+      "value": "$99/mo per device on Plus, or Kiosk Lite $50/mo; $99/mo on Premium, or Kiosk Lite $30/mo",
+      "quote": "$99/mo. for Square Kiosk per device | $50/mo. for Square Kiosk Lite (iOS app) per device ... $99/mo. for Square Kiosk per device | $30/mo. for Square Kiosk Lite (iOS app) per device",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-restaurant-inventory",
+      "provider": "square",
+      "claim": "Square Restaurant Inventory by MarketMan",
+      "value": "$99/mo per location on Plus and Premium",
+      "quote": "$99/mo. per location",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-loans",
+      "provider": "square",
+      "claim": "Square Loans offer size",
+      "value": "Custom loan offers up to $350K",
+      "quote": "Custom loan offers up to $350K",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-giftcard-load",
+      "provider": "square",
+      "claim": "Physical and eGift card load fee",
+      "value": "2.5% on Free and Plus; 0% on Premium",
+      "quote": "Physical and eGift cards 2.5% load fee ... 0% load fee",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-text-marketing",
+      "provider": "square",
+      "claim": "Text message marketing allowance",
+      "value": "Plus: 500 messages included then 3\u00a2 each; Premium: 2,500 included then 1.5\u00a2 each",
+      "quote": "500 messages included, then 3\u00a2 per message ... 2,500 messages included, then 1.5\u00a2 per message",
+      "source_url": "https://squareup.com/us/en/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-reader-price",
+      "provider": "square",
+      "claim": "Square Reader for contactless and chip price",
+      "value": "$59",
+      "quote": "Square Reader for contactless and chip ... $59",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-magstripe-reader",
+      "provider": "square",
+      "claim": "Square Reader for magstripe price",
+      "value": "First reader free, limited to one redemption per Square account holder",
+      "quote": "First Reader FREE ... Offer is limited to one redemption per Square account holder.",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-stand-price",
+      "provider": "square",
+      "claim": "Square Stand price",
+      "value": "$149 or $14/mo over 12 months",
+      "quote": "$149 or $14/mo over 12 months",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-terminal-price",
+      "provider": "square",
+      "claim": "Square Terminal price",
+      "value": "$299 or $27/mo over 12 months",
+      "quote": "$299 or $27/mo over 12 months",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-handheld-price",
+      "provider": "square",
+      "claim": "Square Handheld price",
+      "value": "$399 or $37/mo over 12 months",
+      "quote": "$399 or $37/mo over 12 months",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-register-price",
+      "provider": "square",
+      "claim": "Square Register (2nd generation) price",
+      "value": "$899 or $44/mo over 24 months",
+      "quote": "$899 or $44/mo over 24 months",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-kiosk-price",
+      "provider": "square",
+      "claim": "Square Kiosk price",
+      "value": "$1,999 or $97/mo over 24 months with countertop stand",
+      "quote": "$1,999 or $97/mo over 24 months ... Price shown includes counter stand; total price varies depending on stand type selected.",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-kiosk-requires",
+      "provider": "square",
+      "claim": "Square Kiosk subscription requirement",
+      "value": "Requires an active Square Plus or Premium subscription",
+      "quote": "Purchase and use of the new Square Kiosk requires an active Square Plus or Premium subscription.",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-offline-window",
+      "provider": "square",
+      "claim": "Offline payments reconnection window",
+      "value": "Declined if not reconnected to the internet within 24 hours of the first offline payment",
+      "quote": "Offline payments are processed automatically when you reconnect your device to the internet and will be declined if you do not reconnect to the internet within 24 hours of taking your first offline payment.",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-offline-readers",
+      "provider": "square",
+      "claim": "Offline payment reader support",
+      "value": "Not supported on older Square Reader for contactless and chip (1st generation, version 1 and version 2)",
+      "quote": "Offline payments are not supported on older versions of Square Reader for contactless and chip (1st generation, version 1 and version 2).",
+      "source_url": "https://squareup.com/us/en/hardware",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-pos-features",
+      "provider": "square",
+      "claim": "Square Point of Sale features",
+      "value": "Tap to Pay on iPhone and Android, Afterpay, discounts, inventory tracking, low-stock alerts, online ordering page, pickup and local delivery, customer profiles, Square Messages, automated reminders",
+      "quote": "Tap to Pay on iPhone and Android ... Afterpay ... Inventory tracking ... Low-stock alerts ... Online ordering page ... Pickup and local delivery ... Customer profiles ... Square Messages ... Automated reminders",
+      "source_url": "https://squareup.com/us/en/point-of-sale",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-sdks-server",
+      "provider": "square",
+      "claim": "Square server SDKs",
+      "value": "Go, Java, .NET, Node.js, PHP, Python, Ruby",
+      "quote": "Go SDK ... Java SDK ... .NET SDK ... Node.js SDK ... PHP SDK ... Python SDK ... Ruby SDK",
+      "source_url": "https://developer.squareup.com/docs/sdks",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-mobile-sdks",
+      "provider": "square",
+      "claim": "Square mobile SDKs",
+      "value": "Mobile Payments SDK (Android, iOS, Flutter, React Native), Point of Sale API (Android, iOS), In-App Payments SDK (Android, iOS, Flutter, React Native)",
+      "quote": "Mobile Payments SDK ... Android iOS Flutter React Native ... Point of Sale API ... Android iOS ... In-App Payments SDK ... Android iOS Flutter React Native",
+      "source_url": "https://developer.squareup.com/docs/sdks",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-web-sdk",
+      "provider": "square",
+      "claim": "Square frontend SDK",
+      "value": "Web Payments SDK for card, ACH and digital wallet payments",
+      "quote": "Web Payments SDK ... accept credit card, ACH, and digital wallet payments",
+      "source_url": "https://developer.squareup.com/docs/sdks",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-terminal-api",
+      "provider": "square",
+      "claim": "Square Terminal API pairing flow",
+      "value": "Pair Square Terminal and a POS app using the Devices API, send checkout requests with the Terminal API and receive results by webhook",
+      "quote": "Pair a Square Terminal and a POS application using the Devices API ... Send requests for payment checkouts with the Terminal API ... the POS application can be notified by a Square webhook.",
+      "source_url": "https://developer.squareup.com/docs/terminal-api/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-terminal-checkout-retention",
+      "provider": "square",
+      "claim": "Terminal API checkout retention",
+      "value": "COMPLETED or CANCELED checkouts are deleted after 30 days",
+      "quote": "Checkouts in the COMPLETED or CANCELED state are deleted after 30 days.",
+      "source_url": "https://developer.squareup.com/docs/terminal-api/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-terminal-printers",
+      "provider": "square",
+      "claim": "Square Terminal external printer support",
+      "value": "Square Terminals don't support connecting to external printers when paired",
+      "quote": "Square Terminals don't support connecting to external printers when the Square Terminal is paired.",
+      "source_url": "https://developer.squareup.com/docs/terminal-api/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-rate-limited",
+      "provider": "square",
+      "claim": "Square API rate limit response",
+      "value": "RATE_LIMITED errors with a 429 Too Many Requests status",
+      "quote": "Square might temporarily stop processing your requests and return RATE_LIMITED errors with a 429 Too Many Requests status.",
+      "source_url": "https://developer.squareup.com/docs/build-basics/general-considerations/handling-errors",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-rate-guidance",
+      "provider": "square",
+      "claim": "Square API rate limit guidance",
+      "value": "Exponential backoff with randomized jitter; use Batch and Bulk endpoints and filters where available",
+      "quote": "Your application should monitor responses for 429 errors and use a retry mechanism with an exponential backoff schedule ... randomized delay (jitter)",
+      "source_url": "https://developer.squareup.com/docs/build-basics/general-considerations/handling-errors",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-rate-undisclosed",
+      "provider": "square",
+      "claim": "Numeric Square API rate limits",
+      "value": "No numeric requests-per-second limits published on the rate limiting help page checked 2026-12-31; 429 RATE_LIMITED with backoff guidance instead",
+      "quote": "Square might temporarily stop processing your requests and return RATE_LIMITED errors with a 429 Too Many Requests status.",
+      "source_url": "https://developer.squareup.com/docs/build-basics/general-considerations/handling-errors",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-affiliate-no-fees",
+      "provider": "square",
+      "claim": "Square Affiliate Program cost",
+      "value": "No fees to participate",
+      "quote": "There are no fees associated with the Square Affiliate Program. It is completely free to participate.",
+      "source_url": "https://squareup.com/us/en/affiliate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-affiliate-min",
+      "provider": "square",
+      "claim": "Square affiliate payment threshold",
+      "value": "$50 minimum commission",
+      "quote": "you will not receive a commission check until you earn $50 in commission.",
+      "source_url": "https://squareup.com/us/en/affiliate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-affiliate-cookie",
+      "provider": "square",
+      "claim": "Square affiliate attribution window",
+      "value": "30-day return cookie; additional bonus if a revenue-generating event completes within 45 days of activation",
+      "quote": "you can still earn commission on sales from that customer if they return and activate within 30 days. Then additional bonus is applied if they complete a revenue generating event within 45 days from activation.",
+      "source_url": "https://squareup.com/us/en/affiliate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-affiliate-payout",
+      "provider": "square",
+      "claim": "Square affiliate payout timing",
+      "value": "Monthly around the 15th of the following month via Impact",
+      "quote": "Impact will pay your monthly commission by either check or direct deposit around the 15th of the following month.",
+      "source_url": "https://squareup.com/us/en/affiliate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-affiliate-products",
+      "provider": "square",
+      "claim": "Square affiliate eligible products",
+      "value": "Payments, Hardware, Payroll, Retail, Appointments, Restaurants, Invoices, Point of Sale, Virtual Terminal and Websites",
+      "quote": "Eligible products include Square Payments ... Square Hardware ... Square Payroll ... Square for Retail ... Square Appointments ... Square for Restaurants ... Square Invoices ... Square Point of Sale ... Square Virtual Terminal ... Square Websites",
+      "source_url": "https://squareup.com/us/en/affiliate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-affiliate-impact",
+      "provider": "square",
+      "claim": "Square affiliate network",
+      "value": "Impact tracks links tagged with the affiliate's Impact ID; applications run through Impact",
+      "quote": "Impact tracks a cookie that is automatically applied to the computer of a person who clicks a banner or text link that has your account ID number embedded within it.",
+      "source_url": "https://squareup.com/us/en/affiliate",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-referral-tracks",
+      "provider": "square",
+      "claim": "Square referral tracks",
+      "value": "Square Seller and Affiliate tracks",
+      "quote": "Square Seller ... Affiliate",
+      "source_url": "https://squareup.com/us/en/referral-program",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "square-referral-offers",
+      "provider": "square",
+      "claim": "Referral offers for new businesses",
+      "value": "May include custom processing fee rates and free or discounted hardware up to $5,000",
+      "quote": "New businesses to Square that sign up via a referral may be eligible for a variety of special offers, including custom processing fee rates, free or discounted hardware (up to $5,000), and more.",
+      "source_url": "https://squareup.com/us/en/referral-program",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://stripe.com/pricing",
+      "title": "Stripe pricing",
+      "type": "official pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://stripe.com/payments/pricing",
+      "title": "Stripe Payments pricing and fees",
+      "type": "official pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://stripe.com/terminal",
+      "title": "Stripe Terminal",
+      "type": "official product page",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://docs.stripe.com/terminal",
+      "title": "Stripe Terminal docs",
+      "type": "official documentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://docs.stripe.com/rate-limits",
+      "title": "Stripe rate limits",
+      "type": "official documentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://docs.stripe.com/libraries",
+      "title": "Stripe SDKs",
+      "type": "official documentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://stripe.com/legal/affiliate-terms",
+      "title": "Stripe Affiliate Terms and Conditions",
+      "type": "official legal terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://stripe.com/partners",
+      "title": "Stripe Partner Ecosystem",
+      "type": "official partner page",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://squareup.com/us/en/pricing",
+      "title": "Square pricing",
+      "type": "official pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://squareup.com/us/en/hardware",
+      "title": "Square hardware",
+      "type": "official product page",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://squareup.com/us/en/point-of-sale",
+      "title": "Square Point of Sale",
+      "type": "official product page",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://developer.squareup.com/docs/sdks",
+      "title": "Square SDKs",
+      "type": "official documentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://developer.squareup.com/docs/terminal-api/overview",
+      "title": "Square Terminal API overview",
+      "type": "official documentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://developer.squareup.com/docs/build-basics/general-considerations/handling-errors",
+      "title": "Square Handling Errors (rate limiting)",
+      "type": "official documentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://squareup.com/us/en/affiliate",
+      "title": "Square Affiliate Program",
+      "type": "official affiliate page",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://squareup.com/us/en/referral-program",
+      "title": "Square Referral Program",
+      "type": "official referral page",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

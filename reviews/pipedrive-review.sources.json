@@ -1,0 +1,675 @@
+{
+  "page": "store/site/reviews/pipedrive-review.html",
+  "slug": "pipedrive-review",
+  "title": "Pipedrive Review for Small B2B Teams: Pricing, Pipeline, Automation and Reporting",
+  "primary_keyword": "pipedrive review",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Source-verified review of Pipedrive for small B2B sales teams, based only on Pipedrive's official pricing page, plan feature matrix, usage limits and billing help articles, automation limits, email sync and multiple email account articles, and official pipeline, automation, email integration, reporting and forecast pages checked on 2026-12-31. All prices are standard displayed US prices in USD at the annual-billing setting on the pricing page; monthly-billing prices, taxes, promotions, add-ons and top-ups are excluded unless stated. Prices are per seat per month billed annually as displayed. Feature gates are taken from the official plan feature matrix for the current Lite, Growth, Premium and Ultimate plans; legacy plan names are noted where help articles still use them. Pros, cons and verdict are Fieldnote editorial assessment based on the cited facts. The reviewer did not create an account or test the product hands-on. No star ratings, customer reviews, testimonials, user counts or vendor earnings/growth statistics are used.",
+  "checked_date_note": "All pricing, plan limits and feature claims were checked against the official pages listed in sources on 2026-12-31 (America/Los_Angeles). Pipedrive's pricing page rendered with annual billing displayed for US visitors; prices, plan names and limits change frequently. Re-verify before publishing or purchasing.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate program is connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Pipedrive, and our assessment is based on the official pricing, feature and help-center pages cited on this page, checked December 31, 2026.'",
+  "affiliate_links": [
+    {
+      "token": "{{AFFILIATE:pipedrive:https://www.pipedrive.com/}}",
+      "program": "pipedrive",
+      "program_name": "Pipedrive",
+      "destination": "https://www.pipedrive.com/",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (Visit Pipedrive)",
+        "verdict CTA row (Start a Pipedrive trial)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:pipedrive:https://www.pipedrive.com/en/pricing}}",
+      "program": "pipedrive",
+      "program_name": "Pipedrive",
+      "destination": "https://www.pipedrive.com/en/pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "intro CTA row (See Pipedrive pricing)",
+        "verdict CTA row (Check current Pipedrive pricing)"
+      ]
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing and help pages in the Sources checked list are plain citation links with rel='nofollow noopener' and are not affiliate links.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Pipedrive Pricing",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page (annual billing displayed, USD, United States)"
+    },
+    {
+      "id": "S2",
+      "name": "Pipedrive: What features do the Pipedrive plans have?",
+      "url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "type": "official help center article (last updated September 3, 2026)"
+    },
+    {
+      "id": "S3",
+      "name": "Pipedrive: Usage limits in Pipedrive",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "type": "official help center article (last updated December 15, 2026)"
+    },
+    {
+      "id": "S4",
+      "name": "Pipedrive: How does pricing work in Pipedrive?",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "type": "official help center article (last updated December 22, 2026)"
+    },
+    {
+      "id": "S5",
+      "name": "Pipedrive Pipeline Management",
+      "url": "https://www.pipedrive.com/en/features/pipeline-management",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S6",
+      "name": "Pipedrive Automation",
+      "url": "https://www.pipedrive.com/en/features/workflow-automation",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S7",
+      "name": "Pipedrive: Automation limits in Pipedrive",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "type": "official help center article (last updated October 11, 2026)"
+    },
+    {
+      "id": "S8",
+      "name": "Pipedrive: Email sync",
+      "url": "https://support.pipedrive.com/en/article/email-sync",
+      "checked_date": "2026-12-31",
+      "type": "official help center article (last updated September 22, 2026)"
+    },
+    {
+      "id": "S9",
+      "name": "Pipedrive CRM Email Integration",
+      "url": "https://www.pipedrive.com/en/features/crm-email-integration",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S10",
+      "name": "Pipedrive: Sync multiple email accounts",
+      "url": "https://support.pipedrive.com/en/article/syncing-multiple-email-accounts",
+      "checked_date": "2026-12-31",
+      "type": "official help center article (last updated September 3, 2026)"
+    },
+    {
+      "id": "S11",
+      "name": "Pipedrive Reporting & Insights",
+      "url": "https://www.pipedrive.com/en/features/insights-and-reports",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S12",
+      "name": "Pipedrive: The deal forecast view: revenue projection",
+      "url": "https://support.pipedrive.com/en/article/the-forecast-view-revenue-projection",
+      "checked_date": "2026-12-31",
+      "type": "official help center article (last updated September 3, 2026)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Lite costs US$14 per seat per month, billed annually",
+      "quote": "Lite ... US$14 Per seat per month, billed annually",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Lite row"
+    },
+    {
+      "id": "C02",
+      "claim": "Growth costs US$39 per seat per month, billed annually",
+      "quote": "Growth ... US$39 Per seat per month, billed annually",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Growth row"
+    },
+    {
+      "id": "C03",
+      "claim": "Premium costs US$59 per seat per month, billed annually",
+      "quote": "Premium ... US$59 Per seat per month, billed annually",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Premium row"
+    },
+    {
+      "id": "C04",
+      "claim": "Ultimate costs US$79 per seat per month, billed annually",
+      "quote": "Ultimate ... US$79 Per seat per month, billed annually",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Ultimate row"
+    },
+    {
+      "id": "C05",
+      "claim": "A free 14-day trial with no credit card required is offered",
+      "quote": "Free 14-day trial. No credit card required.",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates intro and FAQ"
+    },
+    {
+      "id": "C06",
+      "claim": "Prices on the pricing page are VAT exclusive",
+      "quote": "Please note that our prices are VAT exclusive. VAT will be billed to EU customers in line with the applicable rates of their member state unless a valid VAT number is provided.",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates intro; Pros and cons; FAQ"
+    },
+    {
+      "id": "C07",
+      "claim": "The trial has no commitment and you can make changes anytime",
+      "quote": "Free 14-day trial. No commitment – you can make changes anytime.",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "FAQ: Does Pipedrive have a free plan?"
+    },
+    {
+      "id": "C08",
+      "claim": "Lite plan feature summary: lead, calendar and pipeline management; AI-powered report creation; 500+ integrations; meeting intelligence",
+      "quote": "Lite ... Key features: Lead, calendar and pipeline management; AI-powered report creation; 500+ integrations; Meeting intelligence",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Lite row"
+    },
+    {
+      "id": "C09",
+      "claim": "Growth plan feature summary: full email sync with tracking; automations and nurturing sequences; subscriptions and forecast reports; meeting scheduler and contacts timeline",
+      "quote": "Growth ... Lite plan + Full email sync with tracking; Automations and nurturing sequences; Subscriptions and forecast reports; Meeting scheduler and contacts timeline",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Growth row"
+    },
+    {
+      "id": "C10",
+      "claim": "Premium plan feature summary: lead generation and routing; custom scoring and company data enrichment; AI-powered multi-email tools; contracts and e-signatures; enhanced customization for teams, reports and data fields",
+      "quote": "Premium ... Growth plan + Lead generation and routing; Custom scoring and company data enrichment; AI-powered multi-email tools; Contracts and e-signatures; Enhanced customization for teams, reports and data fields",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Premium row"
+    },
+    {
+      "id": "C11",
+      "claim": "Ultimate plan feature summary: fortified account security with rules and alerts; phone and email data enrichment; sandbox testing account; extended phone support; partnership discounts",
+      "quote": "Ultimate ... Premium plan + Fortified account security with rules and alerts; Phone and email data enrichment; Sandbox testing account; Extended phone support; Partnership discounts",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: plan comparison table, Ultimate row"
+    },
+    {
+      "id": "C12",
+      "claim": "Optional add-ons are listed on the pricing page with 'Starting from' prices",
+      "quote": "Enrich your plan with more features ... LeadBooster add-on Starting from $32.50 ... Projects add-on Starting from $16 ... Campaigns add-on Starting from $13.33 ... Web Visitors add-on Starting from $41 ... Smart Docs add-on Starting from $32.50",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: Add-ons and top-ups"
+    },
+    {
+      "id": "C13",
+      "claim": "Pipedrive offers four pricing plans: Lite, Growth, Premium and Ultimate",
+      "quote": "Pipedrive offers four pricing plans to fit teams of any size: Lite, Growth, Premium and Ultimate.",
+      "source_id": "S4",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates intro"
+    },
+    {
+      "id": "C14",
+      "claim": "Monthly billing is paid on the same day each month; annual billing is paid upfront for the entire year and receives a discount",
+      "quote": "Monthly | You’ll pay on the same day each month; Annual | You’ll pay upfront for the entire year and receive a discount",
+      "source_id": "S4",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates intro; FAQ; Pros and cons"
+    },
+    {
+      "id": "C15",
+      "claim": "You are charged per seat whether it is assigned to a user or not",
+      "quote": "Number of seats – You’re charged per seat, whether it’s assigned to a user or not.",
+      "source_id": "S4",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates intro"
+    },
+    {
+      "id": "C16",
+      "claim": "LeadBooster, Projects and Smart Docs are paid add-ons on Lite and Growth and included on Premium and Ultimate",
+      "quote": "Only Premium and Ultimate plans include some add-ons at no additional cost. ... LeadBooster: Add-on / Add-on / Included / Included; Projects: Add-on / Add-on / Included / Included; Smart Docs: Add-on / Add-on / Included / Included",
+      "source_id": "S4",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates: What the feature matrix gates by plan; Add-ons and top-ups; Pros and cons"
+    },
+    {
+      "id": "C17",
+      "claim": "Campaigns and Web Visitors are separate add-ons on all four plans",
+      "quote": "Campaigns: Add-on / Add-on / Add-on / Add-on; Web Visitors: Add-on / Add-on / Add-on / Add-on",
+      "source_id": "S4",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Add-ons and top-ups; Email and automation tools; Pros and cons"
+    },
+    {
+      "id": "C18",
+      "claim": "Optional add-ons follow your plan's billing cycle and top-ups exist for usage limits",
+      "quote": "Add-ons are billed according to the billing cycle of your selected plan. ... Top-ups follow your plan's billing cycle.",
+      "source_id": "S4",
+      "url": "https://support.pipedrive.com/en/article/how-does-pricing-work-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Add-ons and top-ups"
+    },
+    {
+      "id": "C19",
+      "claim": "Features available on all four plans include customizable pipelines, deal card customization, deal rotting, data import and export, custom fields, leads inbox, people and organization management, calendar view and activity management, Smart Bcc, API access, webhooks, AI-powered report creation, Insights reporting and dashboards, marketplace with over 500+ integrations, contact and calendar sync with Google and Microsoft, and mobile apps",
+      "quote": "Features on new plans: Customizable pipelines ✔️✔️✔️✔️; Deal card customization ✔️✔️✔️✔️; Deal rotting ✔️✔️✔️✔️; Data import and export ✔️✔️✔️✔️; Custom fields ✔️✔️✔️✔️; Leads inbox ✔️✔️✔️✔️; People and organization management ✔️✔️✔️✔️; Calendar view and activity management ✔️✔️✔️✔️; Smart Bcc ✔️✔️✔️✔️; API access ✔️✔️✔️✔️; Webhooks ✔️✔️✔️✔️; AI-powered report creation ✔️✔️✔️✔️; Marketplace with over 500+ integrations ✔️✔️✔️✔️; Insights reporting ✔️✔️✔️✔️; Insights dashboard ✔️✔️✔️✔️; Mobile Android and iOS apps ✔️✔️✔️✔️; Contact sync with Google and Microsoft ✔️✔️✔️✔️; Calendar sync with Google and Microsoft ✔️✔️✔️✔️",
+      "source_id": "S2",
+      "url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "page_location": "What the feature matrix gates by plan; Pipeline and activity management; Reports and forecasting; Pros and cons"
+    },
+    {
+      "id": "C20",
+      "claim": "Growth and higher plans add recurring products and installments, important fields, email sync, email templates and signatures, email open and click tracking, group emailing, email scheduling, meeting scheduler, automations, delay and wait steps, if/else steps, sequences, forecast view and contacts timeline",
+      "quote": "Features on new plans: Recurring products and installments | | ✔️ | ✔️ | ✔️; Important fields | | ✔️ | ✔️ | ✔️; Email sync | | ✔️ | ✔️ | ✔️; Email templates and signatures | | ✔️ | ✔️ | ✔️; Email open and click tracking | | ✔️ | ✔️ | ✔️; Group emailing | | ✔️ | ✔️ | ✔️; Email scheduling | | ✔️ | ✔️ | ✔️; Meeting scheduler | | ✔️ | ✔️ | ✔️; Automations | | ✔️ | ✔️ | ✔️; Delay and wait for steps | | ✔️ | ✔️ | ✔️; If/else steps | | ✔️ | ✔️ | ✔️; Sequences | | ✔️ | ✔️ | ✔️; Forecast view | | ✔️ | ✔️ | ✔️; Contacts timeline | | ✔️ | ✔️ | ✔️",
+      "source_id": "S2",
+      "url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "page_location": "What the feature matrix gates by plan; Email and automation tools; Reports and forecasting; FAQ"
+    },
+    {
+      "id": "C21",
+      "claim": "Premium and higher plans include Smart Docs, Projects and LeadBooster, required fields, formula fields, pipeline-specific fields, multiple email account sync, automatic assignment, AI email creation and summarization, multiple Insights dashboards, custom field reports, team filters and goals, custom visibility groups, custom permission sets, custom scoring, organization data enrichment, team inbox and phone support",
+      "quote": "Features on new plans: Smart Docs | Paid add-on | Paid add-on | ✔️ | ✔️; Projects add-on | Paid add-on | Paid add-on | ✔️ | ✔️; LeadBooster add-on | Paid add-on | Paid add-on | ✔️ | ✔️; Required fields | | | ✔️ | ✔️; Formula fields | | | ✔️ | ✔️; Pipeline-specific fields | | | ✔️ | ✔️; Multiple email account sync | | | ✔️ | ✔️; Automatic assignment | | | ✔️ | ✔️; AI email creation | | | ✔️ | ✔️; AI email summarization | | | ✔️ | ✔️; Multiple Insights dashboards | | | ✔️ | ✔️; Custom field reports | | | ✔️ | ✔️; Team filters and goals | | | ✔️ | ✔️; Custom visibility groups | | | ✔️ | ✔️; Custom permission sets | | | ✔️ | ✔️; Custom scoring | | | ✔️ | ✔️; Organization data enrichment | | | ✔️ | ✔️; Team inbox | | | ✔️ | ✔️; Phone support | | | ✔️ | ✔️",
+      "source_id": "S2",
+      "url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "page_location": "What the feature matrix gates by plan; Pipeline and activity management; Email and automation tools; Reports and forecasting; Verdict; Pros and cons"
+    },
+    {
+      "id": "C22",
+      "claim": "Ultimate only features include contact data enrichment, security alerts and security rules",
+      "quote": "Features on new plans: Contact data enrichment | | | | ✔️; Security alerts | | | | ✔️; Security rules | | | | ✔️",
+      "source_id": "S2",
+      "url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "page_location": "What the feature matrix gates by plan; Verdict"
+    },
+    {
+      "id": "C23",
+      "claim": "The help center still documents legacy plans (Essential, Advanced, Professional, Power and Enterprise) alongside the new plans",
+      "quote": "Features available on new and old plans ... Note: We’ve recently launched new plan tiers, names and limits. ... Features on old plans: Essential | Advanced | Professional | Power | Enterprise",
+      "source_id": "S2",
+      "url": "https://support.pipedrive.com/en/article/what-features-do-the-pipedrive-plans-have",
+      "checked_date": "2026-12-31",
+      "page_location": "Methodology"
+    },
+    {
+      "id": "C24",
+      "claim": "Leads and deals limits are 2,500 × seats on Lite, 5,000 × seats on Growth, 15,000 × seats on Premium and 20,000 × seats on Ultimate, up to 300,000 per company",
+      "quote": "Leads and deals (per company) | 2,500 x seats (up to 300,000) | 5,000 x seats (up to 300,000) | 15,000 x seats (up to 300,000) | 20,000 x seats (up to 300,000)",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table; FAQ"
+    },
+    {
+      "id": "C25",
+      "claim": "Custom fields limits are 30 on Lite, 100 on Growth, 300 on Premium and 500 on Ultimate",
+      "quote": "Custom fields (per company) | 30 | 100 | 300 | 500",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table; FAQ; Pipeline and activity management"
+    },
+    {
+      "id": "C26",
+      "claim": "Insights reports limits per user are 15 on Lite, 50 on Growth, 250 on Premium and 500 on Ultimate",
+      "quote": "Insights reports (per user) | 15 | 50 | 250 | 500",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table; Reports and forecasting; FAQ"
+    },
+    {
+      "id": "C27",
+      "claim": "Automations per company are not available on Lite, 50 on Growth, 150 on Premium and 250 on Ultimate",
+      "quote": "Automations (per company) | N/A | 50 | 150 | 250",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table; Email and automation tools; FAQ"
+    },
+    {
+      "id": "C28",
+      "claim": "If/else conditions per automation are 3 on Growth, 10 on Premium and 20 on Ultimate",
+      "quote": "If/else condition (per automation) | N/A | 3 | 10 | 20",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C29",
+      "claim": "Sequences limits per company are 5 on Growth, 25 on Premium and 50 on Ultimate",
+      "quote": "Sequences (per company) | N/A | 5 | 25 | 50",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table; Email and automation tools; FAQ"
+    },
+    {
+      "id": "C30",
+      "claim": "Multiple email sync limits per user are 1 email account on Growth, 3 email accounts on Premium and 5 email accounts on Ultimate",
+      "quote": "Multiple email sync (per user) | N/A | 1 email account | 3 email accounts | 5 email accounts",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table; Email and automation tools"
+    },
+    {
+      "id": "C31",
+      "claim": "Shared team inboxes per company are 1 email account on Premium and 5 email accounts on Ultimate, and not available on Lite or Growth",
+      "quote": "Shared team inboxes (per company) | N/A | N/A | 1 email account | 5 email accounts",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table; Email and automation tools"
+    },
+    {
+      "id": "C32",
+      "claim": "Pipedrive has no usage limits for contacts, though third-party contact providers may impose their own",
+      "quote": "Pipedrive has no usage limits for contacts. However, third-party apps like Google Contacts can. If you have contact sync enabled, you may encounter a limit imposed by your contact provider.",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits table note; FAQ"
+    },
+    {
+      "id": "C33",
+      "claim": "When a usage limit is reached, Pipedrive does not delete data but blocks manually adding more of the exceeded item until you archive or delete records, buy a top-up or upgrade",
+      "quote": "Pipedrive won’t delete any of your data when you’re over a limit; however, you’ll be blocked from manually adding more of the exceeded data. ... Free up space ... Purchase a top-up ... Upgrade plan with higher limits",
+      "source_id": "S3",
+      "url": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive",
+      "checked_date": "2026-12-31",
+      "page_location": "Usage limits worth checking before you choose a plan"
+    },
+    {
+      "id": "C34",
+      "claim": "The pricing page lists add-ons with 'Starting from' prices and top-ups exist for usage limits",
+      "quote": "Starting from $32.50 ... Starting from $16 ... Starting from $13.33 ... Starting from $41 ... Top-up type ... Available from Lite plan / Growth plan / Premium plan",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Add-ons and top-ups"
+    },
+    {
+      "id": "C35",
+      "claim": "Pipedrive's pipeline tool gives a customizable view of every deal, stage and activity, supports multiple custom pipelines and custom fields, and can be viewed in Kanban, list and dashboard views",
+      "quote": "Pipedrive’s pipeline management tool gives you a clear, customizable view of every deal, stage and activity ... create custom fields and multiple custom pipelines ... create custom pipelines and then access them and your data in Kanban views, list views, dashboard views and more.",
+      "source_id": "S5",
+      "url": "https://www.pipedrive.com/en/features/pipeline-management",
+      "checked_date": "2026-12-31",
+      "page_location": "Pipeline and activity management"
+    },
+    {
+      "id": "C36",
+      "claim": "Pipedrive pipelines support drag-and-drop Kanban boards, deal rotting, and tasks linked to deals and pipeline stages",
+      "quote": "visualize pipelines in Kanban boards, with drag-and-drop functionality to move deals and tasks down the sales funnel ... Deal rotting ... assign tasks to each deal, link them to pipeline stages and keep key calls, demos and follow-ups on schedule.",
+      "source_id": "S5",
+      "url": "https://www.pipedrive.com/en/features/pipeline-management",
+      "checked_date": "2026-12-31",
+      "page_location": "Pipeline and activity management"
+    },
+    {
+      "id": "C37",
+      "claim": "Workflow automation triggers actions when deals reach stages, can send personalized emails, supports scheduled delays, and sends Slack or Microsoft Teams notifications",
+      "quote": "Pipedrive’s Workflow Automation lets you trigger actions when deals reach certain stages of the sales pipeline ... automatically send a personalized email whenever a deal is created or reaches a certain stage ... With Pipedrive’s delay feature, you can set up actions to be performed automatically and at your preferred time or date ... send out real-time, custom Slack notifications ... You can do the same with Microsoft Teams.",
+      "source_id": "S6",
+      "url": "https://www.pipedrive.com/en/features/workflow-automation",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C38",
+      "claim": "Automations is available on Growth and higher plans",
+      "quote": "Note: Automations is available on Growth and higher plans.",
+      "source_id": "S7",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C39",
+      "claim": "Active automations per company are 50 on Growth, 150 on Premium and 250 on Ultimate; deactivated automations do not count",
+      "quote": "Plan | Active automations per company: Growth 50, Premium 150, Ultimate 250 ... Deactivated automations don’t count toward this limit.",
+      "source_id": "S7",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C40",
+      "claim": "Each automation can include up to ten actions and up to ten delay steps, with a total delay of 90 days per automation and a wait-for-condition step of up to seven days",
+      "quote": "Each automation can include up to ten actions. ... Wait for condition 10 ... Each step can run up to seven days ... Delay 10 ... Total delay per automation is 90 days.",
+      "source_id": "S7",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C41",
+      "claim": "If/else conditions per automation are 3 on Growth, 10 on Premium and 20 on Ultimate",
+      "quote": "If/else condition | Growth 3 | Premium 10 | Ultimate 20",
+      "source_id": "S7",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C42",
+      "claim": "Frequency limits are up to 10,000 executions per company and 5,000 executions per single automation within ten minutes",
+      "quote": "Company level – up to 10,000 executions within ten minutes; Automation level – up to 5,000 executions for a single automation within ten minutes",
+      "source_id": "S7",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C43",
+      "claim": "Automated email rate limit is up to 40 email actions per minute within a company account, shared across automations, and email provider limits still apply",
+      "quote": "Rate limit | Up to 40 email actions per minute within a company account ... The rate limit applies across all automations within a company account ... Email provider limits | Providers like Gmail or Outlook apply their own limits",
+      "source_id": "S7",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C44",
+      "claim": "Sequences allow up to 100 deals or contacts per sequence",
+      "quote": "Sequences | Up to 100 deals or contacts per sequence",
+      "source_id": "S7",
+      "url": "https://support.pipedrive.com/en/article/automation-limits",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C45",
+      "claim": "Email sync is available on Growth and higher plans",
+      "quote": "Note: The email sync feature is available on Growth and higher plans.",
+      "source_id": "S8",
+      "url": "https://support.pipedrive.com/en/article/email-sync",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools; FAQ"
+    },
+    {
+      "id": "C46",
+      "claim": "Email sync lets users view, send and reply to email conversations from the Sales Inbox, link conversations to deals, leads or projects automatically or manually, and track opens and clicks",
+      "quote": "View, send and reply to email conversations directly from your Sales Inbox ... Link email conversations to deals, leads or projects automatically or manually ... Track email engagement and get notified when emails are opened",
+      "source_id": "S8",
+      "url": "https://support.pipedrive.com/en/article/email-sync",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C47",
+      "claim": "Supported email sync providers include Google Apps / Gmail, Office 365 / Outlook, Microsoft Exchange (EWS) and other accounts that support IMAP",
+      "quote": "Commonly supported providers include: Google Apps / Gmail; Office 365 / Outlook; Microsoft Exchange (EWS); Other – any email account that supports IMAP",
+      "source_id": "S8",
+      "url": "https://support.pipedrive.com/en/article/email-sync",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C48",
+      "claim": "Email sync includes templates, signatures, AI email summarization, AI email creation and suggested replies in the Sales Inbox",
+      "quote": "Learn how to customize your messages with email templates and signatures ... AI email summarization ... AI email creation ... AI email suggested replies",
+      "source_id": "S8",
+      "url": "https://support.pipedrive.com/en/article/email-sync",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C49",
+      "claim": "Smart Bcc copies email threads into Pipedrive and links them to deals; email integration includes customizable templates and real-time open and click tracking",
+      "quote": "Smart Bcc ... Copy email threads into your Pipedrive inbox and automatically link to deals. ... Create and send emails in Pipedrive using customizable templates ... Track opens and clicks in real time",
+      "source_id": "S9",
+      "url": "https://www.pipedrive.com/en/features/crm-email-integration",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C50",
+      "claim": "Email sync is available on Growth and higher; Growth allows one personal account, Premium three accounts (personal and team), Ultimate five accounts (personal and team)",
+      "quote": "Note: Email sync is available on Growth and higher plans. ... Growth | One | Personal account; Premium | Three | Personal account Team account; Ultimate | Five | Personal account Team account",
+      "source_id": "S10",
+      "url": "https://support.pipedrive.com/en/article/syncing-multiple-email-accounts",
+      "checked_date": "2026-12-31",
+      "page_location": "Email and automation tools"
+    },
+    {
+      "id": "C51",
+      "claim": "Insights includes customizable reports, conversion reports, performance reports, deal velocity reports, goal tracking, dashboards and revenue forecasting, and live dashboards can be shared with people who are not Pipedrive users",
+      "quote": "Customizable reports ... Revenue forecast reporting ... Performance reports ... Conversion reports ... Goal tracking ... Revenue forecasting ... Share any live dashboards with other stakeholders – whether they’re Pipedrive users or not – with just one click.",
+      "source_id": "S11",
+      "url": "https://www.pipedrive.com/en/features/insights-and-reports",
+      "checked_date": "2026-12-31",
+      "page_location": "Reports and forecasting"
+    },
+    {
+      "id": "C52",
+      "claim": "AI-powered report creation is included on all plans and can generate reports from text input or pre-written prompts",
+      "quote": "AI report creation ... Our AI-powered reporting feature – also found within Insights – allows you to instantly generate insightful sales reports via text input in your own words. You can also choose from multiple pre-written prompts ... AI-powered report creation | ✔️ | ✔️ | ✔️ | ✔️",
+      "source_id": "S11",
+      "url": "https://www.pipedrive.com/en/features/insights-and-reports",
+      "checked_date": "2026-12-31",
+      "page_location": "Reports and forecasting; What the feature matrix gates by plan"
+    },
+    {
+      "id": "C53",
+      "claim": "The Insights feature has three sections: reports, dashboards and goals",
+      "quote": "There are three sections to the Insights feature: reports, dashboards and goals.",
+      "source_id": "S11",
+      "url": "https://www.pipedrive.com/en/features/insights-and-reports",
+      "checked_date": "2026-12-31",
+      "page_location": "Reports and forecasting"
+    },
+    {
+      "id": "C54",
+      "claim": "The forecast view projects revenue using each deal's expected close date, or a custom date field, and uses the won date for deals already marked won; custom deal or stage probabilities produce a weighted value",
+      "quote": "The forecast view projects your revenue by using the expected close date of the deal. ... If a deal is marked as WON, that deal’s won date will be used instead of the expected close date ... you can create your own custom date field ... and the forecast view can use that information ... If you have any customized probability for your deals or stages, the weighted value will be presented in the forecast view.",
+      "source_id": "S12",
+      "url": "https://support.pipedrive.com/en/article/the-forecast-view-revenue-projection",
+      "checked_date": "2026-12-31",
+      "page_location": "Reports and forecasting"
+    },
+    {
+      "id": "C55",
+      "claim": "The forecast view help article still refers to the legacy Professional plan and higher",
+      "quote": "Note: The forecast view is only available on our Professional and higher plans.",
+      "source_id": "S12",
+      "url": "https://support.pipedrive.com/en/article/the-forecast-view-revenue-projection",
+      "checked_date": "2026-12-31",
+      "page_location": "Reports and forecasting; Methodology"
+    },
+    {
+      "id": "C56",
+      "claim": "The pricing page displays a 'Save up to 42%' annual billing message",
+      "quote": "(Save up to 42%)",
+      "source_id": "S1",
+      "url": "https://www.pipedrive.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "page_location": "Pricing per seat and feature gates intro (annual billing discount context)"
+    }
+  ],
+  "derived_arithmetic": [
+    {
+      "calculation": "Per-year per-seat equivalents: $14 x 12 = $168; $39 x 12 = $468; $59 x 12 = $708; $79 x 12 = $948",
+      "basis": "C01-C04",
+      "note": "Derived by multiplying the displayed monthly annual-billing prices by 12; labeled 'about' on the page."
+    },
+    {
+      "calculation": "3 seats on Growth: 3 x $39 = $117/month, $1,404/year",
+      "basis": "C02",
+      "note": "Illustrative arithmetic, excludes VAT, add-ons, top-ups and discounts."
+    },
+    {
+      "calculation": "5 seats on Growth: 5 x $39 = $195/month, $2,340/year",
+      "basis": "C02",
+      "note": "Illustrative arithmetic, excludes VAT, add-ons, top-ups and discounts."
+    },
+    {
+      "calculation": "5 seats on Premium: 5 x $59 = $295/month, $3,540/year",
+      "basis": "C03",
+      "note": "Illustrative arithmetic, excludes VAT, add-ons, top-ups and discounts."
+    },
+    {
+      "calculation": "10 seats on Premium: 10 x $59 = $590/month, $7,080/year",
+      "basis": "C03",
+      "note": "Illustrative arithmetic, excludes VAT, add-ons, top-ups and discounts."
+    }
+  ],
+  "page_sections": [
+    "Affiliate disclosure (above the fold, before H1)",
+    "Methodology",
+    "Pricing per seat and feature gates",
+    "Pipeline and activity management",
+    "Email and automation tools",
+    "Reports and forecasting",
+    "Pros and cons",
+    "Verdict for B2B teams",
+    "Frequently asked questions (5 Q&As)",
+    "Sources checked"
+  ],
+  "disclosures_and_disclaimers": {
+    "affiliate_disclosure_visible_top": true,
+    "editorial_assessment_labeled": true,
+    "no_hands_on_testing_stated": true,
+    "no_star_ratings_or_testimonials": true,
+    "general_information_disclaimer": "Last updated: December 31, 2026. This review is general information and editorial assessment based on Pipedrive's official pages cited below, not professional, legal, tax or financial advice. Pricing, plan limits and features change; confirm current details on Pipedrive's pricing page before purchasing. We did not create an account or test the product hands-on."
+  }
+}

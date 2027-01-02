@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consulting Day Rate Calculator — Work Backwards from Income Goal | Fieldnote</title>
+<meta name="description" content="Free consulting day rate calculator: enter your target annual income, billable days, overhead, tax buffer and vacation weeks to get the day rate, hourly equivalent, half-day rate, project fee suggestions and a comparison with your current rate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/consulting-day-rate-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Consulting Day Rate Calculator — Work Backwards from Income Goal | Fieldnote">
+<meta property="og:description" content="Free consulting day rate calculator: enter your target annual income, billable days, overhead, tax buffer and vacation weeks to get the day rate, hourly equivalent, half-day rate, project fee suggestions and a comparison with your current rate. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/consulting-day-rate-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Consulting Day Rate Calculator — Work Backwards from Income Goal | Fieldnote">
+<meta name="twitter:description" content="Free consulting day rate calculator: enter your target annual income, billable days, overhead, tax buffer and vacation weeks to get the day rate, hourly equivalent, half-day rate, project fee suggestions and a comparison with your current rate. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Consulting Day Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Consulting pricing · No sign-up</div>
+      <h1>Consulting Day Rate Calculator</h1>
+      <p class="lede">Work backwards from the income you want. Enter your target annual income, billable days, overhead, tax buffer and vacation weeks to get the day rate you need, the hourly equivalent, half-day and project fee suggestions, and how your current rate compares.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the numbers you type — they are not financial, tax or legal advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your numbers</h2>
+          <p class="panel-sub">Fill in six values. The breakdown updates as you type.</p>
+
+          <div class="field" id="field-income">
+            <label for="target-income">Target annual income ($)</label>
+            <input id="target-income" type="number" inputmode="decimal" step="0.01" min="0" value="80000" placeholder="80000">
+            <span class="hint">What you want to pay yourself in a year, before personal income tax is taken out.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-days">
+              <label for="billable-days">Billable days per year</label>
+              <input id="billable-days" type="number" inputmode="numeric" step="1" min="1" max="366" value="200" placeholder="200">
+              <span class="hint">Days you can realistically invoice — not total working days. Admin, sales and marketing come out of the rest.</span>
+            </div>
+            <div class="field" id="field-overhead">
+              <label for="overhead">Annual overhead ($)</label>
+              <input id="overhead" type="number" inputmode="decimal" step="0.01" min="0" value="12000" placeholder="12000">
+              <span class="hint">Business costs for the year: software, insurance, accounting, equipment, co-working, travel.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-buffer">
+              <label for="tax-buffer">Tax buffer (%)</label>
+              <input id="tax-buffer" type="number" inputmode="decimal" step="0.1" min="0" max="99" value="25" placeholder="25">
+              <span class="hint">A planning share of revenue to set aside for income and self-employment taxes. Many consultants start around 25–35%; confirm your own rate with a tax professional.</span>
+            </div>
+            <div class="field" id="field-vacation">
+              <label for="vacation-weeks">Vacation weeks per year</label>
+              <input id="vacation-weeks" type="number" inputmode="decimal" step="0.5" min="0" max="52" value="4" placeholder="4">
+              <span class="hint">Weeks you plan not to work. Used to check that your billable days fit the calendar (5 working days per week).</span>
+            </div>
+          </div>
+
+          <div class="field" id="field-current">
+            <label for="current-rate">Your current day rate ($) — optional</label>
+            <input id="current-rate" type="number" inputmode="decimal" step="0.01" min="0" value="500" placeholder="500">
+            <span class="hint">Leave blank to skip the comparison. Used only to show how your current rate compares with the rate you need.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="design" aria-pressed="true">Design consultant: $80,000 goal, 200 days, 25% buffer</button>
+              <button type="button" class="preset-btn" data-preset="dev" aria-pressed="false">Developer contractor: $100,000 goal, 180 days, 30% buffer</button>
+              <button type="button" class="preset-btn" data-preset="lean" aria-pressed="false">Lean year: $50,000 goal, no tax buffer, no vacation</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate day rate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your required day rate</h2>
+          <p class="panel-sub" id="results-sub">A $80,000.00 income goal, 200 billable days, $12,000.00 overhead and a 25% tax buffer.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Required day rate</div>
+              <div class="v" id="out-day-rate">—</div>
+              <div class="s" id="out-day-rate-sub">Revenue needed ÷ billable days</div>
+            </div>
+            <div class="stat">
+              <div class="k">Hourly equivalent</div>
+              <div class="v" id="out-hourly">—</div>
+              <div class="s" id="out-hourly-sub">Day rate ÷ 8-hour day</div>
+            </div>
+            <div class="stat">
+              <div class="k">Half-day rate</div>
+              <div class="v" id="out-half-day">—</div>
+              <div class="s" id="out-half-day-sub">Day rate ÷ 2</div>
+            </div>
+            <div class="stat">
+              <div class="k">Gross revenue needed</div>
+              <div class="v" id="out-revenue">—</div>
+              <div class="s" id="out-revenue-sub">Income + overhead + tax buffer</div>
+            </div>
+            <div class="stat">
+              <div class="k">Tax reserve</div>
+              <div class="v" id="out-tax-reserve">—</div>
+              <div class="s" id="out-tax-reserve-sub">Share of gross revenue set aside</div>
+            </div>
+            <div class="stat">
+              <div class="k">Working days left after vacation</div>
+              <div class="v" id="out-working-days">—</div>
+              <div class="s" id="out-working-days-sub">(52 − vacation weeks) × 5 days</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Project fee suggestions</h3>
+          <div class="table-scroll">
+            <table class="data" id="project-table">
+              <caption class="visually-hidden">Suggested project fees at your required day rate</caption>
+              <thead>
+                <tr><th scope="col">Project length</th><th scope="col" class="num">Days</th><th scope="col" class="num">Suggested fee</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Short engagement (audit, workshop, review)</td><td class="num">3</td><td class="num" id="proj-3">—</td></tr>
+                <tr><td>One-week sprint or assessment</td><td class="num">5</td><td class="num" id="proj-5">—</td></tr>
+                <tr><td>Two-week project</td><td class="num">10</td><td class="num" id="proj-10">—</td></tr>
+                <tr><td>Four-week retainer or build</td><td class="num">20</td><td class="num" id="proj-20">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint" style="margin-top:8px">Project fees are straight day-rate math (days × required day rate). Fixed-fee projects often need a scope-risk buffer on top — see the assumptions below.</p>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Consulting day rate calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Target annual income</td><td class="num" id="bd-income">—</td></tr>
+                <tr><td>Annual overhead</td><td class="num" id="bd-overhead">—</td></tr>
+                <tr class="sub"><td>Income + overhead</td><td class="num" id="bd-subtotal">—</td></tr>
+                <tr><td>Tax buffer</td><td class="num" id="bd-buffer">—</td></tr>
+                <tr><td>Tax reserve (buffer % of gross revenue)</td><td class="num" id="bd-tax-reserve">—</td></tr>
+                <tr class="total"><td>Gross revenue needed ((income + overhead) ÷ (1 − buffer))</td><td class="num" id="bd-revenue">—</td></tr>
+                <tr><td>Billable days per year</td><td class="num" id="bd-days">—</td></tr>
+                <tr class="total"><td>Required day rate</td><td class="num" id="bd-day-rate">—</td></tr>
+                <tr><td>Hourly equivalent (8-hour day)</td><td class="num" id="bd-hourly">—</td></tr>
+                <tr><td>Half-day rate</td><td class="num" id="bd-half-day">—</td></tr>
+                <tr><td>Working days available after vacation</td><td class="num" id="bd-working-days">—</td></tr>
+                <tr><td>Your current day rate</td><td class="num" id="bd-current">—</td></tr>
+                <tr><td>Difference: current rate − required rate</td><td class="num" id="bd-diff">—</td></tr>
+                <tr><td>Current rate vs. required rate</td><td class="num" id="bd-diff-pct">—</td></tr>
+                <tr><td>Net income at your current rate (after buffer and overhead)</td><td class="num" id="bd-implied-net">—</td></tr>
+                <tr class="total"><td>Gap to your target income at your current rate</td><td class="num" id="bd-gap">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are planning estimates based on the numbers you enter. They are not financial, tax or legal advice — confirm your tax rate, overhead and billable days with your own records and a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the day rate calculator works</h2><span>Work backwards from the income you want</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Gross revenue you need</h3>
+          <p>Start with the income you want to pay yourself plus the business overhead you have to cover. Then gross that up for the tax buffer, because the buffer is a share of revenue, not of income: <code>Gross revenue needed = (target income + overhead) ÷ (1 − tax buffer %)</code>. At $80,000 income, $12,000 overhead and a 25% buffer, that is $92,000 ÷ 0.75 = $122,666.67.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Turn revenue into a day rate</h3>
+          <p>Divide the gross revenue you need by the days you can actually invoice: <code>Required day rate = gross revenue needed ÷ billable days</code>. At $122,666.67 over 200 billable days, the required day rate is $613.33. The hourly equivalent divides the day rate by an 8-hour day ($76.67), and the half-day rate is half the day rate ($306.67).</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Project fee suggestions</h3>
+          <p>Project fees multiply the required day rate by the number of days you expect to spend: a 3-day audit is 3 × $613.33 = $1,840.00, a 5-day sprint is $3,066.67, a 10-day project is $6,133.33 and a 20-day retainer is $12,266.67. These are straight day-rate suggestions — fixed-fee work often needs an extra scope-risk buffer.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4: Compare with your current rate</h3>
+          <p>If you enter your current day rate, the calculator shows the difference from the rate you need and what that rate would actually pay you: <code>Net income = current rate × billable days × (1 − tax buffer %) − overhead</code>. A $500 day rate across 200 billable days grosses $100,000; after a 25% buffer ($25,000) and $12,000 overhead, that leaves $63,000 — about $17,000 short of the $80,000 target.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:18px">
+        <h2>Assumptions to check</h2>
+        <p class="panel-sub">What the math includes, and what it deliberately leaves out.</p>
+        <ul style="margin:6px 0 0 18px;display:grid;gap:6px;color:var(--muted);font-size:14px;line-height:1.55">
+          <li><strong>Tax buffer is a flat planning percentage, not a tax calculation.</strong> It is applied to total gross revenue needed (income plus overhead), which is conservative: it reserves tax on the whole gross, including the part that reimburses overhead. It does not model brackets, deductions, self-employment tax, VAT/GST or local taxes. Confirm a realistic rate with a tax professional.</li>
+          <li><strong>An 8-hour day, 5-day week and 52-week year.</strong> The hourly equivalent is day rate ÷ 8; working days available are (52 − vacation weeks) × 5. If your normal day is longer or shorter, adjust the hourly figure accordingly.</li>
+          <li><strong>Billable days are days you can invoice.</strong> Admin, sales, marketing, training and sick days are not billed, and overhead should include the tools, insurance, accounting and workspace costs that come with them.</li>
+          <li><strong>Vacation weeks are a calendar check.</strong> If billable days exceed the working days left after vacation, the calculator warns you: the rate assumes more billable days than the year contains.</li>
+          <li><strong>Project fees are straight day-rate suggestions.</strong> They do not include a risk premium for fixed-fee scope creep, rush work, expenses or subcontracted specialists.</li>
+          <li><strong>Estimates only — not financial, tax or legal advice.</strong> Use the output as a starting point and sanity-check it against your own records, market rates and a qualified professional.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two consultants you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: design consultant</h3>
+          <ul>
+            <li>Target income $80,000, overhead $12,000, tax buffer 25%, 200 billable days, 4 vacation weeks, current rate $500/day.</li>
+            <li>Gross revenue needed: ($80,000 + $12,000) ÷ 0.75 = <strong>$122,666.67</strong> (tax reserve $30,666.67).</li>
+            <li>Required day rate: $122,666.67 ÷ 200 = <strong>$613.33</strong>; hourly equivalent $76.67; half-day $306.67.</li>
+            <li>Project fees: 3 days $1,840.00, 5 days $3,066.67, 10 days $6,133.33, 20 days $12,266.67.</li>
+            <li>Working days left: (52 − 4) × 5 = 240, so 200 billable days fits. At the current $500 rate, net income is $500 × 200 × 0.75 − $12,000 = <strong>$63,000.00</strong> — $17,000.00 short of target.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: developer contractor</h3>
+          <ul>
+            <li>Target income $100,000, overhead $18,000, tax buffer 30%, 180 billable days, 6 vacation weeks, current rate $900/day.</li>
+            <li>Gross revenue needed: ($100,000 + $18,000) ÷ 0.70 = <strong>$168,571.43</strong> (tax reserve $50,571.43).</li>
+            <li>Required day rate: $168,571.43 ÷ 180 = <strong>$936.51</strong>; hourly equivalent $117.06; half-day $468.25.</li>
+            <li>Project fees: 3 days $2,809.52, 5 days $4,682.54, 10 days $9,365.08, 20 days $18,730.16.</li>
+            <li>Working days left: (52 − 6) × 5 = 230, so 180 billable days fits. At the current $900 rate, net income is $900 × 180 × 0.70 − $18,000 = <strong>$95,400.00</strong> — $4,600.00 short of target.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: a lean year with no tax buffer</h3>
+          <ul>
+            <li>Target income $50,000, overhead $5,000, tax buffer 0%, 125 billable days, no vacation, current rate $450/day.</li>
+            <li>Gross revenue needed: ($50,000 + $5,000) ÷ 1 = <strong>$55,000.00</strong> (no tax reserve).</li>
+            <li>Required day rate: $55,000 ÷ 125 = <strong>$440.00</strong>; hourly $55.00; half-day $220.00.</li>
+            <li>At $450/day, net income is $450 × 125 − $5,000 = <strong>$51,250.00</strong> — $1,250.00 above target, before any tax is set aside.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, project fees, breakdown and current-rate comparison update together. When your rate is set, turn it into client-ready quotes and invoices with the <a href="../products/freelance-invoice-quote-pack.html">Freelance Invoice &amp; Quote Template Pack</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Put your day rate to work</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template pack</div>
+          <h3>Freelance Invoice &amp; Quote Template Pack</h3>
+          <p>Turn your day rate into clean, ready-to-send quotes and invoices with editable Excel and PDF templates — line items, totals, payment terms and a quote-to-invoice workflow in one pack.</p>
+          <div class="buy-row">
+            <div class="price">$14<small>one-time · Excel + PDF</small></div>
+            <a class="btn small" href="../products/freelance-invoice-quote-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">More free Fieldnote tools</div>
+          <h3>Keep your numbers honest</h3>
+          <p>Estimate your quarterly tax set-aside with the <a href="freelance-tax-estimator.html">freelance tax estimator</a>, price each unit with the <a href="break-even-calculator.html">break-even calculator</a>, or browse the <a href="../free/index.html">free printables</a> and the full <a href="../index.html">Fieldnote storefront</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var HOURS_PER_DAY = 8;
+  var WORK_DAYS_PER_WEEK = 5;
+  var WEEKS_PER_YEAR = 52;
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      if (opts.optional) return null;
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var targetAnnualIncome = readNumber("targetAnnualIncome", {
+    min: 0, max: 1e9,
+    requiredMessage: "Target annual income is required.",
+    numberMessage: "Target annual income must be a number.",
+    minMessage: "Target annual income cannot be negative."
+  });
+  var billableDays = readNumber("billableDays", {
+    min: 0, max: 366,
+    requiredMessage: "Billable days per year is required.",
+    numberMessage: "Billable days must be a number.",
+    minMessage: "Billable days cannot be negative.",
+    maxMessage: "Billable days cannot be more than 366."
+  });
+  if (billableDays === 0) errors.push("Billable days must be at least 1 — divide revenue by zero billable days has no meaning.");
+  var overhead = readNumber("overhead", {
+    min: 0, max: 1e9,
+    requiredMessage: "Annual overhead is required.",
+    numberMessage: "Overhead must be a number.",
+    minMessage: "Overhead cannot be negative."
+  });
+  var taxBufferPct = readNumber("taxBufferPct", {
+    min: 0, max: 99,
+    requiredMessage: "Tax buffer is required.",
+    numberMessage: "Tax buffer must be a number.",
+    minMessage: "Tax buffer cannot be negative.",
+    maxMessage: "Tax buffer must be less than 100% — at 100% no gross revenue can cover your income."
+  });
+  var vacationWeeks = readNumber("vacationWeeks", {
+    min: 0, max: 52,
+    requiredMessage: "Vacation weeks is required.",
+    numberMessage: "Vacation weeks must be a number.",
+    minMessage: "Vacation weeks cannot be negative.",
+    maxMessage: "Vacation weeks cannot be more than 52."
+  });
+  var currentRate = readNumber("currentRate", {
+    min: 0, max: 1e6, optional: true,
+    numberMessage: "Current day rate must be a number.",
+    minMessage: "Current day rate cannot be negative.",
+    maxMessage: "Current day rate is unrealistically high."
+  });
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      warnings: warnings,
+      values: null,
+      explanation: "Fix the inputs above to calculate your required day rate."
+    };
+  }
+
+  var workingDaysAvailable = (WEEKS_PER_YEAR - vacationWeeks) * WORK_DAYS_PER_WEEK;
+  var subtotal = targetAnnualIncome + overhead;
+  var grossRevenueNeeded = subtotal / (1 - taxBufferPct / 100);
+  var taxReserve = grossRevenueNeeded * (taxBufferPct / 100);
+  var requiredDayRate = grossRevenueNeeded / billableDays;
+  var hourlyEquivalent = requiredDayRate / HOURS_PER_DAY;
+  var halfDayRate = requiredDayRate / 2;
+  var projectFees = [3, 5, 10, 20].map(function (days) {
+    return { days: days, fee: requiredDayRate * days };
+  });
+
+  if (billableDays > workingDaysAvailable) {
+    warnings.push(
+      "Billable days (" + fmtNum(billableDays) + ") exceed the " + fmtNum(workingDaysAvailable) +
+      " working days left after " + fmtNum(vacationWeeks) + " vacation weeks. The day rate assumes more billable days than the calendar allows — bill fewer days, cut vacation, or raise the rate."
+    );
+  }
+  if (taxBufferPct === 0) {
+    warnings.push("Tax buffer is 0%, so the day rate covers income and overhead only — no tax reserve is included.");
+  }
+  if (targetAnnualIncome === 0 && overhead === 0) {
+    warnings.push("Target income and overhead are both $0, so the required day rate is $0.00. Enter an income goal to get a useful rate.");
+  }
+
+  var comparison = null;
+  if (currentRate !== null) {
+    var difference = currentRate - requiredDayRate;
+    var percentDifference = requiredDayRate > 0 ? (difference / requiredDayRate) * 100 : (difference === 0 ? 0 : null);
+    var impliedGrossRevenue = currentRate * billableDays;
+    var impliedTaxReserve = impliedGrossRevenue * (taxBufferPct / 100);
+    var impliedNetIncome = impliedGrossRevenue - impliedTaxReserve - overhead;
+    var impliedGap = impliedNetIncome - targetAnnualIncome;
+    var direction = difference < -1e-9 ? "below" : difference > 1e-9 ? "above" : "equal";
+    comparison = {
+      currentRate: currentRate,
+      difference: difference,
+      percentDifference: percentDifference,
+      direction: direction,
+      impliedGrossRevenue: impliedGrossRevenue,
+      impliedTaxReserve: impliedTaxReserve,
+      impliedNetIncome: impliedNetIncome,
+      impliedGap: impliedGap,
+      meetsTarget: impliedNetIncome >= targetAnnualIncome - 0.005
+    };
+  }
+
+  var explanation = "To pay yourself " + fmtMoney(targetAnnualIncome) + " with " + fmtMoney(overhead) +
+    " of overhead and a " + fmtPct(taxBufferPct) + " tax buffer, you need " + fmtMoney(grossRevenueNeeded) +
+    " of gross revenue across " + fmtNum(billableDays) + " billable days — " + fmtMoney(requiredDayRate) +
+    " per day, or " + fmtMoney(hourlyEquivalent) + " per hour on an 8-hour day (" + fmtMoney(halfDayRate) + " per half-day).";
+  if (comparison) {
+    if (comparison.direction === "equal") {
+      explanation += " Your current rate of " + fmtMoney(currentRate) + " matches the required day rate.";
+    } else if (comparison.direction === "below") {
+      explanation += " Your current rate of " + fmtMoney(currentRate) + " is " + fmtMoney(Math.abs(comparison.difference)) +
+        " below the required rate (" + (comparison.percentDifference === null ? "n/a" : fmtPct(Math.abs(comparison.percentDifference))) +
+        "). At that rate you would net " + fmtMoney(comparison.impliedNetIncome) + " after overhead and tax buffer — " +
+        fmtMoney(Math.abs(comparison.impliedGap)) + " short of your target.";
+    } else {
+      explanation += " Your current rate of " + fmtMoney(currentRate) + " is " + fmtMoney(comparison.difference) +
+        " above the required rate (" + (comparison.percentDifference === null ? "n/a" : fmtPct(comparison.percentDifference)) +
+        "). At that rate you would net " + fmtMoney(comparison.impliedNetIncome) + " after overhead and tax buffer — " +
+        fmtMoney(comparison.impliedGap) + " above your target.";
+    }
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      targetAnnualIncome: targetAnnualIncome,
+      billableDays: billableDays,
+      overhead: overhead,
+      taxBufferPct: taxBufferPct,
+      vacationWeeks: vacationWeeks,
+      currentRate: currentRate,
+      workingDaysAvailable: workingDaysAvailable,
+      subtotal: subtotal,
+      grossRevenueNeeded: grossRevenueNeeded,
+      taxReserve: taxReserve,
+      requiredDayRate: requiredDayRate,
+      hourlyEquivalent: hourlyEquivalent,
+      halfDayRate: halfDayRate,
+      hoursPerDay: HOURS_PER_DAY,
+      projectFees: projectFees,
+      comparison: comparison
+    },
+    explanation: explanation
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["targetAnnualIncome", "billableDays", "overhead", "taxBufferPct", "vacationWeeks", "currentRate"];
+  var FIELD_IDS = {
+    targetAnnualIncome: "target-income",
+    billableDays: "billable-days",
+    overhead: "overhead",
+    taxBufferPct: "tax-buffer",
+    vacationWeeks: "vacation-weeks",
+    currentRate: "current-rate"
+  };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    design: { targetAnnualIncome: "80000", billableDays: "200", overhead: "12000", taxBufferPct: "25", vacationWeeks: "4", currentRate: "500" },
+    dev: { targetAnnualIncome: "100000", billableDays: "180", overhead: "18000", taxBufferPct: "30", vacationWeeks: "6", currentRate: "900" },
+    lean: { targetAnnualIncome: "50000", billableDays: "125", overhead: "5000", taxBufferPct: "0", vacationWeeks: "0", currentRate: "450" }
+  };
+  var DEFAULT_PRESET = PRESETS.design;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtSignedUsd(x) {
+    if (Math.abs(x) < 0.005) return "$0.00";
+    return (x > 0 ? "+" : "-") + "$" + usd.format(Math.abs(x)).slice(1);
+  }
+  function fmtSignedPct(x) {
+    if (Math.abs(x) < 0.005) return "0.00%";
+    return (x > 0 ? "+" : "-") + pct.format(Math.abs(x)) + "%";
+  }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-day-rate", "out-day-rate-sub", "out-hourly", "out-hourly-sub", "out-half-day", "out-half-day-sub",
+    "out-revenue", "out-revenue-sub", "out-tax-reserve", "out-tax-reserve-sub",
+    "out-working-days", "out-working-days-sub",
+    "bd-income", "bd-overhead", "bd-subtotal", "bd-buffer", "bd-tax-reserve", "bd-revenue",
+    "bd-days", "bd-day-rate", "bd-hourly", "bd-half-day", "bd-working-days",
+    "bd-current", "bd-diff", "bd-diff-pct", "bd-implied-net", "bd-gap"
+  ];
+  var projectIds = ["proj-3", "proj-5", "proj-10", "proj-20"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    projectIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-day-rate-sub").textContent = "Revenue needed ÷ billable days";
+    $("out-hourly-sub").textContent = "Day rate ÷ 8-hour day";
+    $("out-half-day-sub").textContent = "Day rate ÷ 2";
+    $("out-revenue-sub").textContent = "Income + overhead + tax buffer";
+    $("out-tax-reserve-sub").textContent = "Share of gross revenue set aside";
+    $("out-working-days-sub").textContent = "(52 − vacation weeks) × 5 days";
+    guidanceEl.textContent = "Fix the inputs above to see the day rate breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var res = window.calcTool(inputs);
+    showMessages(res.errors, res.warnings);
+    if (!res.ok) {
+      clearOutputs();
+      lastSummary = "";
+      $("results-sub").textContent = "Enter valid numbers to calculate your day rate.";
+      return;
+    }
+    var v = res.values;
+    var cmp = v.comparison;
+
+    $("out-day-rate").textContent = fmtUsd(v.requiredDayRate);
+    $("out-day-rate-sub").textContent = "Across " + fmtNum(v.billableDays) + " billable days";
+    $("out-hourly").textContent = fmtUsd(v.hourlyEquivalent);
+    $("out-hourly-sub").textContent = "Day rate ÷ 8-hour day";
+    $("out-half-day").textContent = fmtUsd(v.halfDayRate);
+    $("out-half-day-sub").textContent = "Day rate ÷ 2";
+    $("out-revenue").textContent = fmtUsd(v.grossRevenueNeeded);
+    $("out-revenue-sub").textContent = fmtUsd(v.targetAnnualIncome) + " income + " + fmtUsd(v.overhead) + " overhead + " + fmtPct(v.taxBufferPct) + " buffer";
+    $("out-tax-reserve").textContent = fmtUsd(v.taxReserve);
+    $("out-tax-reserve-sub").textContent = fmtPct(v.taxBufferPct) + " of gross revenue";
+    $("out-working-days").textContent = fmtNum(v.workingDaysAvailable);
+    $("out-working-days-sub").textContent = fmtNum(52 - v.vacationWeeks) + " weeks × 5 days (" + fmtNum(v.vacationWeeks) + " vacation weeks)";
+
+    $("bd-income").textContent = fmtUsd(v.targetAnnualIncome);
+    $("bd-overhead").textContent = fmtUsd(v.overhead);
+    $("bd-subtotal").textContent = fmtUsd(v.subtotal);
+    $("bd-buffer").textContent = fmtPct(v.taxBufferPct);
+    $("bd-tax-reserve").textContent = fmtUsd(v.taxReserve);
+    $("bd-revenue").textContent = fmtUsd(v.grossRevenueNeeded);
+    $("bd-days").textContent = fmtNum(v.billableDays);
+    $("bd-day-rate").textContent = fmtUsd(v.requiredDayRate);
+    $("bd-hourly").textContent = fmtUsd(v.hourlyEquivalent);
+    $("bd-half-day").textContent = fmtUsd(v.halfDayRate);
+    $("bd-working-days").textContent = fmtNum(v.workingDaysAvailable);
+
+    var feeByDays = {};
+    v.projectFees.forEach(function (p) { feeByDays[p.days] = p.fee; });
+    [3, 5, 10, 20].forEach(function (days) {
+      $("proj-" + days).textContent = fmtUsd(feeByDays[days]);
+    });
+
+    var diffEl = $("bd-diff"), diffPctEl = $("bd-diff-pct"), gapEl = $("bd-gap");
+    diffEl.className = "num"; diffPctEl.className = "num"; gapEl.className = "num";
+    if (cmp) {
+      $("bd-current").textContent = fmtUsd(cmp.currentRate);
+      diffEl.textContent = fmtSignedUsd(cmp.difference);
+      diffPctEl.textContent = cmp.percentDifference === null ? "n/a" : fmtSignedPct(cmp.percentDifference);
+      $("bd-implied-net").textContent = fmtUsd(cmp.impliedNetIncome);
+      gapEl.textContent = fmtSignedUsd(cmp.impliedGap);
+      if (cmp.difference < -1e-9) { diffEl.className = "num neg"; diffPctEl.className = "num neg"; }
+      else if (cmp.difference > 1e-9) { diffEl.className = "num pos"; diffPctEl.className = "num pos"; }
+      if (cmp.impliedGap < -0.005) gapEl.className = "num neg";
+      else if (cmp.impliedGap > 0.005) gapEl.className = "num pos";
+    } else {
+      $("bd-current").textContent = "Not entered";
+      diffEl.textContent = "—";
+      diffPctEl.textContent = "—";
+      $("bd-implied-net").textContent = "—";
+      gapEl.textContent = "—";
+    }
+
+    guidanceEl.textContent = res.explanation;
+    $("results-sub").textContent = "A " + fmtUsd(v.targetAnnualIncome) + " income goal, " + fmtNum(v.billableDays) +
+      " billable days, " + fmtUsd(v.overhead) + " overhead and a " + fmtPct(v.taxBufferPct) + " tax buffer.";
+
+    var lines = [];
+    lines.push("Consulting Day Rate Calculator — result");
+    lines.push("Target annual income: " + fmtUsd(v.targetAnnualIncome));
+    lines.push("Annual overhead: " + fmtUsd(v.overhead));
+    lines.push("Tax buffer: " + fmtPct(v.taxBufferPct) + " (" + fmtUsd(v.taxReserve) + " reserve)");
+    lines.push("Gross revenue needed: " + fmtUsd(v.grossRevenueNeeded));
+    lines.push("Billable days per year: " + fmtNum(v.billableDays) + " (working days left after vacation: " + fmtNum(v.workingDaysAvailable) + ")");
+    lines.push("Required day rate: " + fmtUsd(v.requiredDayRate));
+    lines.push("Hourly equivalent (8-hour day): " + fmtUsd(v.hourlyEquivalent));
+    lines.push("Half-day rate: " + fmtUsd(v.halfDayRate));
+    lines.push("Project fees: 3 days " + fmtUsd(feeByDays[3]) + " · 5 days " + fmtUsd(feeByDays[5]) + " · 10 days " + fmtUsd(feeByDays[10]) + " · 20 days " + fmtUsd(feeByDays[20]));
+    if (cmp) {
+      lines.push("Current day rate: " + fmtUsd(cmp.currentRate) + " (" + fmtSignedUsd(cmp.difference) + " vs required, " + (cmp.percentDifference === null ? "n/a" : fmtSignedPct(cmp.percentDifference)) + ")");
+      lines.push("Net income at current rate: " + fmtUsd(cmp.impliedNetIncome) + " (" + fmtSignedUsd(cmp.impliedGap) + " vs target)");
+    }
+    lines.push(res.explanation);
+    lastSummary = lines.join("\n");
+  }
+
+  function copySummary() {
+    if (!lastSummary) {
+      copyStatus.textContent = "Nothing to copy yet — fix the inputs first.";
+      return;
+    }
+    var done = function () { copyStatus.textContent = "Result copied to clipboard."; };
+    var fail = function () {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = lastSummary;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        copyStatus.textContent = ok ? "Result copied to clipboard." : "Copy not available in this browser — select the breakdown to copy.";
+      } catch (e) {
+        copyStatus.textContent = "Copy not available in this browser — select the breakdown to copy.";
+      }
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastSummary).then(done, fail);
+      } else {
+        fail();
+      }
+    } catch (e) {
+      fail();
+    }
+  }
+
+  FIELDS.forEach(function (field) {
+    var el = $(FIELD_IDS[field]);
+    el.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+    el.addEventListener("change", calculate);
+  });
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var preset = PRESETS[btn.getAttribute("data-preset")];
+      if (preset) applyPreset(preset);
+      calculate();
+    });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("copy-btn").addEventListener("click", copySummary);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

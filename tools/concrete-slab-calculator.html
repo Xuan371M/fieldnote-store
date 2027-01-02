@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Slab Calculator — Cubic Yards, Bags &amp; Cost | Fieldnote</title>
+<meta name="description" content="Free concrete slab and footing calculator: enter length, width, thickness, waste allowance and bag yield to estimate cubic feet, cubic yards, 60 lb and 80 lb bags and cost.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/concrete-slab-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Concrete Slab Calculator — Cubic Yards, Bags &amp; Cost | Fieldnote">
+<meta property="og:description" content="Free concrete slab and footing calculator: enter length, width, thickness, waste allowance and bag yield to estimate cubic feet, cubic yards, 60 lb and 80 lb bags and cost.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/concrete-slab-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Concrete Slab Calculator — Cubic Yards, Bags &amp; Cost | Fieldnote">
+<meta name="twitter:description" content="Free concrete slab and footing calculator: enter length, width, thickness, waste allowance and bag yield to estimate cubic feet, cubic yards, 60 lb and 80 lb bags and cost.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:6px;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:auto}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:13.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:6px 12px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note ul{margin:4px 0 0 18px;display:grid;gap:3px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.card code{background:#F1EDE5;border-radius:5px;padding:1px 5px;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--muted);margin-top:10px;min-height:20px}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,.cta-grid,.skip-link,.preset-row{display:none!important}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+  .panel,.card{border:1px solid #999;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Concrete Slab Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Concrete slab &amp; footing estimator · No sign-up</div>
+      <h1>Concrete Slab Calculator</h1>
+      <p class="lede">Work out how much concrete a slab or footing needs. Enter the length, width, thickness, waste allowance and bag yield to get volume in cubic feet and cubic yards, the number of 60 lb and 80 lb bags, and a cost estimate for each bag size.</p>
+      <p class="hero-note">Estimates only: slab thickness, subgrade, spillage and bag yields vary by mix and supplier, so check the bag label and round up. Runs entirely in your browser and works offline — nothing is uploaded or saved.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your slab or footing</h2>
+          <p class="panel-sub">Results update as you type. Enter the poured dimensions, then adjust waste, bag yield and your local bag prices.</p>
+
+          <div class="form-subhead">Dimensions</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="length">Length (ft)</label>
+              <input id="length" type="number" inputmode="decimal" step="0.1" min="0" value="10" placeholder="10">
+            </div>
+            <div class="field">
+              <label for="width">Width (ft)</label>
+              <input id="width" type="number" inputmode="decimal" step="0.1" min="0" value="10" placeholder="10">
+            </div>
+          </div>
+          <p class="hint" style="margin:-6px 0 14px">For a rectangular slab or footing, measure the length and width of the pour. For an L-shape, split it into rectangles, calculate each, and add the volumes together.</p>
+
+          <div class="field">
+            <label for="thickness">Thickness (in)</label>
+            <input id="thickness" type="number" inputmode="decimal" step="0.1" min="0" value="4" placeholder="4">
+            <span class="hint">Enter the finished thickness in inches. A 4 in slab is 0.333 ft; a 12 in footing is 1 ft.</span>
+          </div>
+          <div class="preset-row" style="margin-top:2px" role="group" aria-label="Thickness presets">
+            <button type="button" class="preset-btn" data-thickness="4" aria-pressed="true">4 in slab</button>
+            <button type="button" class="preset-btn" data-thickness="5" aria-pressed="false">5 in slab</button>
+            <button type="button" class="preset-btn" data-thickness="6" aria-pressed="false">6 in slab</button>
+            <button type="button" class="preset-btn" data-thickness="12" aria-pressed="false">12 in footing</button>
+          </div>
+          <p class="hint" style="margin-top:6px">Common starting points: 4–5 in for walkways and patios, 5–6 in for driveways and garage slabs, 12 in or deeper for footings. Check your local building code and plans for the required thickness.</p>
+
+          <div class="form-subhead">Waste and bags</div>
+          <div class="field">
+            <label for="waste-pct">Waste allowance (%)</label>
+            <input id="waste-pct" type="number" inputmode="decimal" step="1" min="0" value="10" placeholder="10">
+            <span class="hint">Extra concrete for spillage, uneven subgrade and over-excavation. 5–10% is a common starting point.</span>
+          </div>
+
+          <div class="field">
+            <label for="bag-yield">Bag yield (cu ft per 60 lb bag)</label>
+            <input id="bag-yield" type="number" inputmode="decimal" step="0.01" min="0" value="0.45" placeholder="0.45">
+            <span class="hint">Check the bag label: a typical 60 lb concrete mix yields about 0.45 cu ft. The 80 lb bag yield is scaled by weight (80 ÷ 60), giving 0.60 cu ft at a 0.45 yield.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="price-60">Price per 60 lb bag ($)</label>
+              <input id="price-60" type="number" inputmode="decimal" step="0.01" min="0" value="6.00" placeholder="6.00">
+            </div>
+            <div class="field">
+              <label for="price-80">Price per 80 lb bag ($)</label>
+              <input id="price-80" type="number" inputmode="decimal" step="0.01" min="0" value="8.00" placeholder="8.00">
+            </div>
+          </div>
+          <p class="hint" style="margin:-6px 0 0">Prices are examples only — enter the shelf price at your store. Set a price to 0 if you already have bags on hand.</p>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate concrete</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 10 ft × 10 ft slab at 4 in thick with 10% waste and a 0.45 cu ft bag yield.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warn-note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">60 lb bags needed</div>
+              <div class="v" id="out-bags-60">—</div>
+              <div class="s" id="out-bags-60-sub">Includes waste allowance</div>
+            </div>
+            <div class="stat">
+              <div class="k">80 lb bags needed</div>
+              <div class="v" id="out-bags-80">—</div>
+              <div class="s" id="out-bags-80-sub">Includes waste allowance</div>
+            </div>
+            <div class="stat">
+              <div class="k">Volume with waste</div>
+              <div class="v" id="out-volume">—</div>
+              <div class="s" id="out-volume-sub">Cubic yards (and cubic feet)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Estimated cost (60 lb)</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">At your 60 lb bag price</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Concrete slab estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Slab or footing area</td><td class="num" id="bd-area">—</td></tr>
+                <tr><td>Thickness</td><td class="num" id="bd-thickness">—</td></tr>
+                <tr class="sub"><td>Neat volume</td><td class="num" id="bd-neat">—</td></tr>
+                <tr><td>Waste allowance</td><td class="num" id="bd-waste">—</td></tr>
+                <tr class="sub"><td>Volume with waste</td><td class="num" id="bd-volume">—</td></tr>
+                <tr><td>60 lb bag yield</td><td class="num" id="bd-yield-60">—</td></tr>
+                <tr><td>60 lb bags (exact, then rounded up)</td><td class="num" id="bd-bags-60">—</td></tr>
+                <tr><td>60 lb coverage and leftover</td><td class="num" id="bd-leftover-60">—</td></tr>
+                <tr><td>60 lb bag cost</td><td class="num" id="bd-cost-60">—</td></tr>
+                <tr><td>80 lb bag yield (scaled 80 ÷ 60)</td><td class="num" id="bd-yield-80">—</td></tr>
+                <tr><td>80 lb bags (exact, then rounded up)</td><td class="num" id="bd-bags-80">—</td></tr>
+                <tr><td>80 lb coverage and leftover</td><td class="num" id="bd-leftover-80">—</td></tr>
+                <tr><td>80 lb bag cost</td><td class="num" id="bd-cost-80">—</td></tr>
+                <tr><td>Cost per cubic foot (60 lb / 80 lb)</td><td class="num" id="bd-cost-ft3">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <p class="status-line" id="copy-status" role="status"></p>
+          <p class="hint" style="margin-top:6px">Estimates assume a rectangular pour at a uniform thickness. Bag yields and prices vary by mix and store, and real pours lose concrete to spillage and uneven subgrade — check the bag label and plan for a little extra.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the concrete math works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1 — Find the neat volume</h3>
+          <p>Volume is area multiplied by thickness, with both measurements in the same unit. In US customary units, <code>area (sq ft) = length (ft) × width (ft)</code> and <code>thickness (ft) = thickness (in) ÷ 12</code>. Then <code>cubic feet = area × thickness (ft)</code>, and <code>cubic yards = cubic feet ÷ 27</code> because one cubic yard holds 27 cubic feet.</p>
+          <p>A 10 ft × 10 ft slab at 4 in thick is 100 sq ft × 0.333 ft = 33.33 ft³, which is 33.33 ÷ 27 = 1.235 yd³.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2 — Add the waste allowance</h3>
+          <p>Waste covers spillage, uneven subgrade, over-excavation and concrete left in the mixer or wheelbarrow. <code>volume with waste = neat volume × (1 + waste % ÷ 100)</code>. At 10% waste, 33.33 ft³ becomes 36.67 ft³, or 1.358 yd³.</p>
+          <p>Waste is applied to the volume before counting bags, so the bag counts already include it.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3 — Count 60 lb and 80 lb bags</h3>
+          <p>The 60 lb bag yield is the number on the bag label (a typical mix yields about 0.45 ft³). The 80 lb bag yield is scaled by weight: <code>80 lb yield = 60 lb yield × 80 ÷ 60</code>, which turns 0.45 ft³ into 0.60 ft³. Bags are always rounded up: <code>bags = ceiling(volume with waste ÷ bag yield)</code>. The coverage line shows how much concrete the full bags supply and how much of the last bag is spare.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4 — Estimate cost</h3>
+          <p><code>Cost = bags × price per bag</code>, calculated separately for 60 lb and 80 lb bags using the prices you enter. Cost per cubic foot = price per bag ÷ bag yield. Compare the two totals: 80 lb bags often cost less per cubic foot, but they are heavier to carry and mix.</p>
+          <p>For a large pour, compare the bag total with ready-mix delivery priced by the cubic yard — you are already estimating the cubic yards you would order.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 10 ft × 10 ft slab, 4 in thick</h3>
+          <p>100 sq ft × 4 ÷ 12 = 33.33 ft³ = 1.235 yd³ neat. With 10% waste: <code>33.33 × 1.10 = 36.67 ft³</code> = <strong>1.358 yd³</strong>.</p>
+          <p>60 lb bags at 0.45 ft³: <code>36.67 ÷ 0.45 = 81.48</code>, rounded up to <strong>82 bags</strong>. At $6.00 each that is <strong>$492.00</strong> (36.9 ft³ coverage, 0.23 ft³ left over). 80 lb bags at 0.60 ft³: <code>36.67 ÷ 0.60 = 61.11</code>, rounded up to <strong>62 bags</strong>. At $8.00 each that is <strong>$496.00</strong> (37.2 ft³ coverage, 0.53 ft³ left over).</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — 20 ft × 2 ft footing, 12 in deep</h3>
+          <p>40 sq ft × 1 ft = 40 ft³ = 1.481 yd³ neat. With 5% waste: <code>40 × 1.05 = 42 ft³</code> = <strong>1.556 yd³</strong>.</p>
+          <p>60 lb bags at 0.45 ft³: <code>42 ÷ 0.45 = 93.33</code>, rounded up to <strong>94 bags</strong>. At $6.00 each that is <strong>$564.00</strong> (42.3 ft³ coverage, 0.3 ft³ left over). 80 lb bags at 0.60 ft³: <code>42 ÷ 0.60 = 70</code> exactly, so <strong>70 bags</strong>. At $8.00 each that is <strong>$560.00</strong> with no leftover.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check before buying</h3>
+          <ul>
+            <li>The pour is rectangular and a uniform thickness; curved, stepped or irregular slabs need to be split into shapes and added together.</li>
+            <li>Bag yields are the published yield on the bag label for the mix you buy; heavier or fiber-reinforced mixes can differ.</li>
+            <li>The 80 lb bag yield is scaled from the 60 lb yield by weight (80 ÷ 60); check the 80 lb bag label if it states a different yield.</li>
+            <li>Waste % is applied to the volume before rounding up to whole bags.</li>
+            <li>Costs use the prices you enter and exclude tax, delivery, tools, reinforcement, forms and labor.</li>
+            <li>Thickness, reinforcement and footing size are structural choices — follow your plans and local building code. Results are estimates for planning only; confirm quantities with your supplier before ordering.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Planning a whole home project?</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Log materials, tools, fixtures, appliances and warranty dates room by room so future repairs, receipts and top-ups are a quick lookup instead of a guessing game.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free printable · No email required</div>
+          <h3>Home Maintenance Checklist</h3>
+          <p>A room-by-room seasonal maintenance checklist to pair with your slab or footing project. Print it, tick things off, and keep the home running smoothly.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/home-maintenance-checklist.html">Get the free checklist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-tool">
+(function (root) {
+  "use strict";
+  function toNumber(value) {
+    if (value === null || value === undefined) return NaN;
+    if (typeof value === "string" && value.trim() === "") return NaN;
+    var n = Number(value);
+    return isFinite(n) ? n : NaN;
+  }
+  function ceilSafe(x) { return Math.ceil(x - 1e-9); }
+  function roundTo(x, digits) {
+    var f = Math.pow(10, digits);
+    return Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+  }
+  var FT3_PER_YD3 = 27;
+  var IN_PER_FT = 12;
+  var BAG80_SCALE = 80 / 60;
+
+  function calcTool(inputs) {
+    var src = inputs || {};
+    var errors = [];
+    var notes = [];
+
+    var length = toNumber(src.length);
+    var width = toNumber(src.width);
+    var thickness = toNumber(src.thickness);
+    var wastePct = toNumber(src.wastePct);
+    var bagYield = toNumber(src.bagYield);
+    var price60 = toNumber(src.price60);
+    var price80 = toNumber(src.price80);
+
+    if (isNaN(length) || length <= 0) errors.push("Enter a length greater than 0.");
+    if (isNaN(width) || width <= 0) errors.push("Enter a width greater than 0.");
+    if (isNaN(thickness) || thickness <= 0) errors.push("Enter a thickness greater than 0.");
+    if (isNaN(wastePct) || wastePct < 0) errors.push("Enter a waste allowance of 0% or more.");
+    else if (wastePct > 100) errors.push("Enter a waste allowance of 100% or less.");
+    if (isNaN(bagYield) || bagYield <= 0) errors.push("Enter a bag yield greater than 0.");
+    if (isNaN(price60) || price60 < 0) errors.push("Enter a 60 lb bag price of $0 or more.");
+    if (isNaN(price80) || price80 < 0) errors.push("Enter an 80 lb bag price of $0 or more.");
+
+    var areaSqFt = null;
+    var thicknessFt = null;
+    var volumeNeatFt3 = null;
+    var volumeNeatYd3 = null;
+    var wasteVolumeFt3 = null;
+    var volumeFt3 = null;
+    var volumeYd3 = null;
+    var yield60 = null;
+    var yield80 = null;
+    var bags60Exact = null;
+    var bags60 = null;
+    var bags60Neat = null;
+    var coverage60Ft3 = null;
+    var leftover60Ft3 = null;
+    var cost60 = null;
+    var costPerFt3_60 = null;
+    var bags80Exact = null;
+    var bags80 = null;
+    var bags80Neat = null;
+    var coverage80Ft3 = null;
+    var leftover80Ft3 = null;
+    var cost80 = null;
+    var costPerFt3_80 = null;
+
+    if (errors.length === 0) {
+      areaSqFt = length * width;
+      thicknessFt = thickness / IN_PER_FT;
+      volumeNeatFt3 = areaSqFt * thicknessFt;
+      volumeNeatYd3 = volumeNeatFt3 / FT3_PER_YD3;
+      wasteVolumeFt3 = volumeNeatFt3 * (wastePct / 100);
+      volumeFt3 = volumeNeatFt3 * (1 + wastePct / 100);
+      volumeYd3 = volumeFt3 / FT3_PER_YD3;
+      yield60 = bagYield;
+      yield80 = bagYield * BAG80_SCALE;
+      bags60Exact = volumeFt3 / yield60;
+      bags60 = ceilSafe(bags60Exact);
+      bags60Neat = ceilSafe(volumeNeatFt3 / yield60);
+      coverage60Ft3 = bags60 * yield60;
+      leftover60Ft3 = Math.max(0, coverage60Ft3 - volumeFt3);
+      cost60 = bags60 * price60;
+      costPerFt3_60 = price60 / yield60;
+      bags80Exact = volumeFt3 / yield80;
+      bags80 = ceilSafe(bags80Exact);
+      bags80Neat = ceilSafe(volumeNeatFt3 / yield80);
+      coverage80Ft3 = bags80 * yield80;
+      leftover80Ft3 = Math.max(0, coverage80Ft3 - volumeFt3);
+      cost80 = bags80 * price80;
+      costPerFt3_80 = price80 / yield80;
+
+      if (wastePct === 0) {
+        notes.push("Waste allowance is 0%. Most slab and footing pours use 5–10% extra for spillage and uneven subgrade.");
+      }
+      if (bags60 === bags60Neat && wastePct > 0) {
+        notes.push("The waste allowance fits inside the same number of 60 lb bags at this quantity; the leftover line shows how much of the last bag stays spare.");
+      }
+      if (bags80 === bags80Neat && wastePct > 0) {
+        notes.push("The waste allowance fits inside the same number of 80 lb bags at this quantity; the leftover line shows how much of the last bag stays spare.");
+      }
+    }
+
+    var ok = errors.length === 0;
+    return {
+      ok: ok,
+      errors: errors,
+      notes: notes,
+      areaSqFt: areaSqFt === null ? null : roundTo(areaSqFt, 2),
+      thicknessFt: thicknessFt === null ? null : roundTo(thicknessFt, 4),
+      volumeNeatFt3: volumeNeatFt3 === null ? null : roundTo(volumeNeatFt3, 2),
+      volumeNeatYd3: volumeNeatYd3 === null ? null : roundTo(volumeNeatYd3, 3),
+      wasteVolumeFt3: wasteVolumeFt3 === null ? null : roundTo(wasteVolumeFt3, 2),
+      volumeFt3: volumeFt3 === null ? null : roundTo(volumeFt3, 2),
+      volumeYd3: volumeYd3 === null ? null : roundTo(volumeYd3, 3),
+      yield60: yield60 === null ? null : roundTo(yield60, 3),
+      yield80: yield80 === null ? null : roundTo(yield80, 3),
+      bags60Exact: bags60Exact === null ? null : roundTo(bags60Exact, 2),
+      bags60: bags60,
+      bags60Neat: bags60Neat,
+      coverage60Ft3: coverage60Ft3 === null ? null : roundTo(coverage60Ft3, 2),
+      leftover60Ft3: leftover60Ft3 === null ? null : roundTo(leftover60Ft3, 2),
+      cost60: cost60 === null ? null : roundTo(cost60, 2),
+      costPerFt3_60: costPerFt3_60 === null ? null : roundTo(costPerFt3_60, 2),
+      bags80Exact: bags80Exact === null ? null : roundTo(bags80Exact, 2),
+      bags80: bags80,
+      bags80Neat: bags80Neat,
+      coverage80Ft3: coverage80Ft3 === null ? null : roundTo(coverage80Ft3, 2),
+      leftover80Ft3: leftover80Ft3 === null ? null : roundTo(leftover80Ft3, 2),
+      cost80: cost80 === null ? null : roundTo(cost80, 2),
+      costPerFt3_80: costPerFt3_80 === null ? null : roundTo(costPerFt3_80, 2)
+    };
+  }
+
+  root.calcTool = calcTool;
+  if (typeof module !== "undefined" && module.exports) module.exports = { calcTool: calcTool };
+})(typeof window !== "undefined" ? window : (typeof globalThis !== "undefined" ? globalThis : this));
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    length: $("length"), width: $("width"), thickness: $("thickness"),
+    wastePct: $("waste-pct"), bagYield: $("bag-yield"),
+    price60: $("price-60"), price80: $("price-80")
+  };
+  var lastResult = null;
+
+  function trimNum(x, maxDigits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var d = maxDigits === undefined ? 2 : maxDigits;
+    var f = Math.pow(10, d);
+    var v = Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+    if (Math.abs(v - Math.round(v)) < 1e-9) return String(Math.round(v));
+    return String(v);
+  }
+  function money(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return "$" + x.toFixed(2);
+  }
+  function readInputs() {
+    return {
+      length: fields.length.value,
+      width: fields.width.value,
+      thickness: fields.thickness.value,
+      wastePct: fields.wastePct.value,
+      bagYield: fields.bagYield.value,
+      price60: fields.price60.value,
+      price80: fields.price80.value
+    };
+  }
+  function showMessages(el, messages, heading) {
+    el.textContent = "";
+    if (!messages || messages.length === 0) { el.hidden = true; return; }
+    if (heading) {
+      var p = document.createElement("p");
+      var strong = document.createElement("strong");
+      strong.textContent = heading;
+      p.appendChild(strong);
+      el.appendChild(p);
+    }
+    if (messages.length === 1) {
+      var single = document.createElement("p");
+      single.textContent = messages[0];
+      el.appendChild(single);
+    } else {
+      var ul = document.createElement("ul");
+      messages.forEach(function (text) {
+        var li = document.createElement("li");
+        li.textContent = text;
+        ul.appendChild(li);
+      });
+      el.appendChild(ul);
+    }
+    el.hidden = false;
+  }
+  function setStat(id, value) { $(id).textContent = value; }
+  function bagsLabel(n) { return n + (n === 1 ? " bag" : " bags"); }
+
+  function render() {
+    var inputs = readInputs();
+    var r = window.calcTool(inputs);
+    lastResult = r;
+    var errEl = $("result-message"), warnEl = $("warn-note");
+    showMessages(errEl, r.errors, "Check these inputs");
+
+    var statIds = ["out-bags-60", "out-bags-80", "out-volume", "out-cost"];
+    var bdIds = ["bd-area", "bd-thickness", "bd-neat", "bd-waste", "bd-volume", "bd-yield-60", "bd-bags-60", "bd-leftover-60", "bd-cost-60", "bd-yield-80", "bd-bags-80", "bd-leftover-80", "bd-cost-80", "bd-cost-ft3"];
+    if (!r.ok) {
+      statIds.forEach(function (id) { setStat(id, "—"); });
+      bdIds.forEach(function (id) { setStat(id, "—"); });
+      $("out-bags-60-sub").textContent = "Fix the highlighted inputs to see an estimate";
+      $("out-bags-80-sub").textContent = "Fix the highlighted inputs to see an estimate";
+      $("out-volume-sub").textContent = "Cubic yards (and cubic feet)";
+      $("out-cost-sub").textContent = "At your 60 lb bag price";
+      $("results-sub").textContent = "Enter valid measurements to calculate concrete.";
+      warnEl.hidden = true;
+      $("copy-status").textContent = "";
+      return;
+    }
+
+    $("results-sub").textContent = "For a " + trimNum(Number(inputs.length), 2) + " ft × " + trimNum(Number(inputs.width), 2) +
+      " ft slab at " + trimNum(Number(inputs.thickness), 2) + " in thick with " +
+      trimNum(Number(inputs.wastePct), 2) + "% waste and a " + trimNum(r.yield60, 3) + " cu ft bag yield.";
+
+    setStat("out-bags-60", bagsLabel(r.bags60));
+    $("out-bags-60-sub").textContent = trimNum(r.yield60, 3) + " ft³ per bag · " + trimNum(r.coverage60Ft3, 2) + " ft³ coverage · " + trimNum(r.leftover60Ft3, 2) + " ft³ left over";
+    setStat("out-bags-80", bagsLabel(r.bags80));
+    $("out-bags-80-sub").textContent = trimNum(r.yield80, 3) + " ft³ per bag · " + trimNum(r.coverage80Ft3, 2) + " ft³ coverage · " + trimNum(r.leftover80Ft3, 2) + " ft³ left over";
+    setStat("out-volume", trimNum(r.volumeYd3, 3) + " yd³");
+    $("out-volume-sub").textContent = trimNum(r.volumeFt3, 2) + " ft³ with waste · " + trimNum(r.volumeNeatYd3, 3) + " yd³ neat";
+    setStat("out-cost", money(r.cost60));
+    $("out-cost-sub").textContent = bagsLabel(r.bags60) + " at " + money(Number(inputs.price60)) + " each · " + money(r.cost80) + " with 80 lb bags";
+
+    setStat("bd-area", trimNum(r.areaSqFt, 2) + " ft² (" + trimNum(Number(inputs.length), 2) + " ft × " + trimNum(Number(inputs.width), 2) + " ft)");
+    setStat("bd-thickness", trimNum(Number(inputs.thickness), 2) + " in (" + trimNum(r.thicknessFt, 4) + " ft)");
+    setStat("bd-neat", trimNum(r.volumeNeatFt3, 2) + " ft³ (" + trimNum(r.volumeNeatYd3, 3) + " yd³)");
+    setStat("bd-waste", trimNum(Number(inputs.wastePct), 2) + "% (+" + trimNum(r.wasteVolumeFt3, 2) + " ft³)");
+    setStat("bd-volume", trimNum(r.volumeFt3, 2) + " ft³ (" + trimNum(r.volumeYd3, 3) + " yd³)");
+    setStat("bd-yield-60", trimNum(r.yield60, 3) + " ft³ per 60 lb bag");
+    setStat("bd-bags-60", bagsLabel(r.bags60) + " (" + trimNum(r.bags60Exact, 2) + " exact)");
+    setStat("bd-leftover-60", trimNum(r.coverage60Ft3, 2) + " ft³ coverage · " + trimNum(r.leftover60Ft3, 2) + " ft³ left over");
+    setStat("bd-cost-60", money(r.cost60) + " at " + money(Number(inputs.price60)) + " per bag");
+    setStat("bd-yield-80", trimNum(r.yield80, 3) + " ft³ per 80 lb bag");
+    setStat("bd-bags-80", bagsLabel(r.bags80) + " (" + trimNum(r.bags80Exact, 2) + " exact)");
+    setStat("bd-leftover-80", trimNum(r.coverage80Ft3, 2) + " ft³ coverage · " + trimNum(r.leftover80Ft3, 2) + " ft³ left over");
+    setStat("bd-cost-80", money(r.cost80) + " at " + money(Number(inputs.price80)) + " per bag");
+    setStat("bd-cost-ft3", money(r.costPerFt3_60) + " / " + money(r.costPerFt3_80));
+
+    var warnings = [];
+    if (Number(inputs.thickness) > 24) {
+      warnings.push("Thickness is over 24 in. That is unusually thick for a slab or footing — double-check the measurement and unit.");
+    }
+    if (r.bags60 >= 50) {
+      warnings.push("That is a large bag count (" + r.bags60 + " × 60 lb bags). For a big pour, compare ready-mix delivery priced by the cubic yard (" + trimNum(r.volumeYd3, 3) + " yd³ with waste).");
+    }
+    r.notes.forEach(function (n) { warnings.push(n); });
+    showMessages(warnEl, warnings, "Worth checking");
+    $("copy-status").textContent = "";
+  }
+
+  function summaryText() {
+    var r = lastResult;
+    if (!r || !r.ok) return "";
+    var inputs = readInputs();
+    var lines = [
+      "Concrete slab estimate — Fieldnote",
+      "Dimensions: " + trimNum(Number(inputs.length), 2) + " ft × " + trimNum(Number(inputs.width), 2) + " ft at " + trimNum(Number(inputs.thickness), 2) + " in thick",
+      "Area: " + trimNum(r.areaSqFt, 2) + " ft², thickness: " + trimNum(r.thicknessFt, 4) + " ft",
+      "Neat volume: " + trimNum(r.volumeNeatFt3, 2) + " ft³ (" + trimNum(r.volumeNeatYd3, 3) + " yd³)",
+      "Waste: " + trimNum(Number(inputs.wastePct), 2) + "% (+" + trimNum(r.wasteVolumeFt3, 2) + " ft³)",
+      "Volume with waste: " + trimNum(r.volumeFt3, 2) + " ft³ (" + trimNum(r.volumeYd3, 3) + " yd³)",
+      "60 lb bags: " + r.bags60 + " at " + trimNum(r.yield60, 3) + " ft³ (" + money(r.cost60) + " at " + money(Number(inputs.price60)) + " each, " + trimNum(r.leftover60Ft3, 2) + " ft³ left over)",
+      "80 lb bags: " + r.bags80 + " at " + trimNum(r.yield80, 3) + " ft³ (" + money(r.cost80) + " at " + money(Number(inputs.price80)) + " each, " + trimNum(r.leftover80Ft3, 2) + " ft³ left over)",
+      "Estimate only — confirm quantities with your supplier and local code."
+    ];
+    return lines.join("\n");
+  }
+
+  function copyResult() {
+    var text = summaryText();
+    if (!text) { $("copy-status").textContent = "Fix the inputs first, then copy the result."; return; }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var done = false;
+      try { done = document.execCommand("copy"); } catch (e) { done = false; }
+      document.body.removeChild(ta);
+      $("copy-status").textContent = done ? "Copied result to clipboard." : "Copy is not available in this browser — select the breakdown and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        $("copy-status").textContent = "Copied result to clipboard.";
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function setPresetPressed(attr, value) {
+    var buttons = document.querySelectorAll(".preset-btn[" + attr + "]");
+    Array.prototype.forEach.call(buttons, function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute(attr) === String(value) ? "true" : "false");
+    });
+  }
+
+  function reset() {
+    fields.length.value = "10";
+    fields.width.value = "10";
+    fields.thickness.value = "4";
+    fields.wastePct.value = "10";
+    fields.bagYield.value = "0.45";
+    fields.price60.value = "6.00";
+    fields.price80.value = "8.00";
+    setPresetPressed("data-thickness", 4);
+    render();
+  }
+
+  Object.keys(fields).forEach(function (key) {
+    fields[key].addEventListener("input", render);
+    fields[key].addEventListener("change", render);
+  });
+  $("calc-btn").addEventListener("click", render);
+  $("reset-btn").addEventListener("click", reset);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  Array.prototype.forEach.call(document.querySelectorAll(".preset-btn[data-thickness]"), function (btn) {
+    btn.addEventListener("click", function () {
+      fields.thickness.value = btn.getAttribute("data-thickness");
+      setPresetPressed("data-thickness", btn.getAttribute("data-thickness"));
+      render();
+    });
+  });
+
+  reset();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+{
+  "page": "store/site/reviews/ahrefs-vs-semrush.html",
+  "primary_keyword": "ahrefs vs semrush",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, plan limits, database sizes, feature lists and trial terms were checked against Ahrefs' and Semrush's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans and limits change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Ahrefs' or Semrush's official pricing, feature and help pages are included; each claim records the source URL, the value used on the page, exact quoted wording or values from the source and the checked date. Ahrefs monthly prices are those displayed on ahrefs.com/pricing; Ahrefs annual prices come from the page's embedded plan data (initialData), which pairs planPriceMonthly and planPriceAnnual, and the page advertises 'Pay annually, save up to 17%'. Semrush prices are the monthly and annual-billing figures displayed on semrush.com/pricing/seo-ai-search/. Where a size, crawl-speed or coverage figure is the provider's own published statistic, it is attributed to that provider's page rather than treated as an independent audit. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, user surveys, star ratings or testimonials.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:ahrefs:pricing}}",
+      "program": "Ahrefs",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:ahrefs:signup}}",
+      "program": "Ahrefs",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:semrush:pricing}}",
+      "program": "Semrush",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:semrush:signup}}",
+      "program": "Semrush",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ah-free-plan",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Free plan scope and discount policy",
+      "value": "Ahrefs Free gives limited access to Site Explorer and Site Audit; Ahrefs states it never runs discounts or free trials",
+      "quote": "We never run discounts. But if you're a website owner, you can sign up for Ahrefs Free to get free limited access to Site Explorer & Site Audit.",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-free-exclusions",
+      "provider": "Ahrefs",
+      "claim": "Keywords Explorer availability in Ahrefs Free",
+      "value": "Keywords Explorer is not included in Ahrefs Free",
+      "quote": "Keywords Explorer is not included in Ahrefs Free",
+      "source_url": "https://ahrefs.com/blog/starter-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-starter-price",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Starter plan price and billing term",
+      "value": "$29/month; cheapest paid plan; monthly renewal only",
+      "quote": "Meet our Starter plan: a $29/month offering that’s great for SEO beginners who are looking to go beyond the basics offered in our Ahrefs Free plan. | The Starter plan can only be renewed monthly.",
+      "source_url": "https://ahrefs.com/blog/starter-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-starter-allowance",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Starter monthly credits and add-on limits",
+      "value": "200 credits per month; Site Audit and Rank Tracker have their own limits and do not consume credits; additional users and additional credits cannot be purchased",
+      "quote": "On a Starter plan, you’ll get 200 credits each month. | You consume these credits when accessing reports and requesting new data from most core tools. | Site Audit and Rank Tracker do not consume credits since they have their own limits. | Additional users and credits cannot be purchased on the Starter plan. All other add-ons are available.",
+      "source_url": "https://ahrefs.com/blog/starter-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-starter-tools",
+      "provider": "Ahrefs",
+      "claim": "Tools included in Ahrefs Starter",
+      "value": "SEO Dashboard, Site Explorer, Keywords Explorer, Site Audit, Rank Tracker, Ahrefs SEO Toolbar, Web Analytics, Social Media Manager, Report Builder (1 report, 5 widgets), Bot Analytics (while in beta)",
+      "quote": "You’ll have access to these Ahrefs tools: | SEO Dashboard | Site Explorer | Keywords Explorer | Site Audit | Rank Tracker | Ahrefs SEO Toolbar | Web Analytics | Social Media Manager | Report Builder | 1 report, 5 widgets | Bot Analytics | while in beta",
+      "source_url": "https://ahrefs.com/blog/starter-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-lite-price",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Lite plan price",
+      "value": "$129/month billed monthly; $1,290/year billed annually (about $107.50/month)",
+      "quote": "$129 /mo | Pay annually, save up to 17% | \"planPriceMonthly\":129.0 | \"planPriceAnnual\":1290.0",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-standard-price",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Standard plan price",
+      "value": "$249/month billed monthly; $2,490/year billed annually (about $207.50/month)",
+      "quote": "$249 /mo | \"planPriceMonthly\":249.0 | \"planPriceAnnual\":2490.0",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-advanced-price",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Advanced plan price",
+      "value": "$449/month billed monthly; $4,490/year billed annually (about $374.17/month)",
+      "quote": "$449 /mo | \"planPriceMonthly\":449.0 | \"planPriceAnnual\":4490.0",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-annual-billing",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs annual billing, tax and contract terms",
+      "value": "Annual billing advertised as saving up to 17%; prices shown exclude tax; no contracts or setup fees; switch or cancel anytime",
+      "quote": "Pay annually, save up to 17% | The prices shown are exclusive of tax. Consumption tax will be added separately. | There are no contracts or setup fees. You can switch your plan or cancel your Ahrefs subscription at any time.",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-lite-limits",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Lite plan limits",
+      "value": "Lite: 1 included user; 1,000 credits per user/month; 5 unverified projects (unlimited verified projects); 6 months historical data; 750 tracked keywords; 100,000 crawl credits/month; max 25,000 pages per project; max 2,500 rows per report; 500,000 export rows/month; API and MCP access",
+      "quote": "1,000 credits per user | 5 non-verified, unlimited verified projects | 6 months of historical data | 750 tracked keywords | 100,000 crawl credits | API and MCP access | Max pages per project | 25,000 | Max rows per report | 2,500 | 500,000",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-standard-limits",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Standard plan limits",
+      "value": "Standard: 1 included user; unlimited credits per user; 20 unverified projects (unlimited verified projects); 2 years historical data; 2,000 tracked keywords; 500,000 crawl credits/month; max 50,000 pages per project; max 30,000 rows per report; 1.5M export rows/month; API and MCP access",
+      "quote": "20 non-verified, unlimited verified projects | 2 years of historical data | 2,000 tracked keywords | 500,000 crawl credits | API and MCP access | 50,000 | Max rows per report | 30,000 | 1.5M",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-advanced-limits",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Advanced plan limits",
+      "value": "Advanced: 1 included user; unlimited credits per user; 50 unverified projects (unlimited verified projects); 5 years historical data; 5,000 tracked keywords; 1.5M crawl credits/month; max 250,000 pages per project; max 75,000 rows per report; 4M export rows/month; API and MCP access",
+      "quote": "50 non-verified, unlimited verified projects | 5 years of historical data | 5,000 tracked keywords | 1,500,000 crawl credits | API and MCP access | 250,000 | 75,000 | 4M",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-enterprise-limits",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Enterprise plan limits",
+      "value": "Enterprise: talk to sales; from 3 included users; unlimited additional users; 100 unverified projects; unlimited historical data; from 10,000 tracked keywords; from 5M crawl credits/month; 5M pages per project; from 10M export rows/month; from 150,000 rows per report",
+      "quote": "Talk to sales | From 3 | Unlimited | 100 | Unlimited | From 10,000 | From 5M | 5M | From 10M | 150,000",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-plan-seats",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs included users and additional-user pricing",
+      "value": "Lite, Standard and Advanced each include 1 user; additional users cost $40, $60 and $80 per month respectively; add up to 2, 5 and 10 more users on those plans",
+      "quote": "1 user included | Add 2 more users at $40/mo each | Add 5 more users at $60/mo each | Add 10 more users at $80/mo each | $40/mo per user | $60/mo per user | $80/mo per user",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-keyword-data",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Keywords Explorer database and metrics",
+      "value": "Keywords Explorer uses a database of billions of keywords drawn from the tens of billions Ahrefs discovers; it reports Keyword Difficulty, search volume, 12-month average search volume forecasts, traffic potential and SERP analysis",
+      "quote": "Generate thousands of keyword ideas, cluster them instantly, and use reliable metrics to pick the best ones. | database of billions of keywords | We show you the most popular ones from the tens of billions we discover. | Estimate ranking difficulty with our Keyword Difficulty (KD) metric | Get up-to-date search volumes and analyze trends using 12-month average search volume forecasts. | See how much traffic the #1 ranking page gets for your keyword",
+      "source_url": "https://ahrefs.com/keywords-explorer",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-backlink-data",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs backlink index size and refresh frequency",
+      "value": "Backlink index: 493B pages in index, 28T internal backlinks, 285M domains, 35T external backlinks (historical records); updated with fresh data every 15 minutes",
+      "quote": "Our backlink index is updated with fresh data every 15 minutes. | 493 | Pages in index | 28 | Internal backlinks | 285 | Domains | 35 | External backlinks (historical records)",
+      "source_url": "https://ahrefs.com/backlink-checker",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-site-audit",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Site Audit features and crawl speed claim",
+      "value": "Site Audit identifies and prioritizes 180+ SEO and AEO issues, gives an SEO health score and an AI Discoverability Score, and says it can crawl up to 170k URLs each minute",
+      "quote": "Identify, prioritize, and fix 180+ SEO & AEO issues. | scores your site twice: SEO health score for SEO, AI Discoverability Score for AEO. | Up to 170k URLs crawled each minute.",
+      "source_url": "https://ahrefs.com/site-audit",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-rank-tracker",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Rank Tracker coverage",
+      "value": "Rank Tracker tracks mobile and desktop rankings across 190+ locations, supports 19 SERP features including AI Overviews, and compares a site against 10 competitors; ranking history can be imported from Site Explorer across 190+ locations",
+      "quote": "Rank Tracker | 190+ | Locations | Mobile and desktop tracking. | 19 SERP features. | Including AI Overviews. | Compare your site against 10 competitors for rankings, traffic, and SERPs. | Import keyword rankings from Site Explorer to Rank Tracker with full ranking history across 190+ locations",
+      "source_url": "https://ahrefs.com/rank-tracker",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-rank-limits",
+      "provider": "Ahrefs",
+      "claim": "Ahrefs Rank Tracker plan limits and update frequency",
+      "value": "Tracked keywords: Lite 750, Standard 2,000, Advanced 5,000, Enterprise from 10,000; update frequency shown as weekly for all four tiers",
+      "quote": "Tracked keywords | 750 | 2,000 | 5,000 | From 10,000 | Update frequency | Weekly",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ah-api-mcp",
+      "provider": "Ahrefs",
+      "claim": "API and MCP access on Ahrefs self-serve plans",
+      "value": "Ahrefs lists API and MCP access on its Lite, Standard and Advanced plan cards",
+      "quote": "API and MCP access",
+      "source_url": "https://ahrefs.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-free-plan",
+      "provider": "Semrush",
+      "claim": "Semrush Free plan features",
+      "value": "$0/month; 1 demo project; 10 reports per day across all vital tools; Help Center & Basic Onboarding; AI Visibility features; no credit card required",
+      "quote": "Free.$0/mo | Try the platform for free. No credit card required. | 1 demo project | 10 reports per day across all vital tools | Help Center & Basic Onboarding | AI Visibility features",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-seo-price",
+      "provider": "Semrush",
+      "claim": "Semrush SEO plan price and features",
+      "value": "SEO plan $139/month billed monthly or $117.33/month billed annually; 5 websites; 500 keywords tracked daily; basic keyword research and competitor analysis; Position Tracking; Site Audit; content creation and optimization; AI search performance, AI sentiment and AI visibility reports for any domain; custom prompt monitoring",
+      "quote": "$117.33 monthly | $117.33/mo billed annually | instead of $139 monthly | 5 websites to monitor | 500 keywords to track daily | Basic keyword research and competitor analysis | Position Tracking | Site Audit | Content creation and optimization | Track performance in AI search | Monitor AI sentiment | AI visibility reports for any domain | Monitor custom prompts",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-starter-price",
+      "provider": "Semrush",
+      "claim": "Semrush Starter (SEO + AI Search) price and features",
+      "value": "Starter (SEO + AI Search) $199/month billed monthly or $165.17/month billed annually; 5 websites; 500 keywords tracked daily; keyword research and optimization tools; competitor insights tools; MCP access; 50 prompts daily; 1 domain for AI brand performance; 300 AI visibility reports per day; AI-ready Site Audit",
+      "quote": "$165.17 monthly | $165.17/mo billed annually | instead of $199 monthly | 5 websites to monitor | 500 keywords to track daily | Keyword research and optimization tools | Competitors insights tools | MCP access | 50 prompts to track daily | 1 domain for AI brand performance | 300 AI visibility reports per day | AI-ready Site Audit",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-proplus-price",
+      "provider": "Semrush",
+      "claim": "Semrush Pro+ (SEO + AI Search) price and features",
+      "value": "Pro+ (SEO + AI Search) $299/month billed monthly or $248.17/month billed annually; 15 websites; 1,500 keywords tracked daily; historical SEO data; keyword cannibalization analysis; multi-location/device tracking; 100 prompts daily",
+      "quote": "$248.17 monthly | $248.17/mo billed annually | instead of $299 monthly | 15 websites to monitor | 1,500 keywords to track daily | Historical SEO data | Keyword cannibalization analysis | Multi-location/device tracking | 100 prompts to track daily",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-advanced-price",
+      "provider": "Semrush",
+      "claim": "Semrush Advanced (SEO + AI Search) price and features",
+      "value": "Advanced (SEO + AI Search) $549/month billed monthly or $455.67/month billed annually; 40 websites; 5,000 keywords tracked daily; SEO share of voice; API data integration; 200 prompts daily",
+      "quote": "$455.67 monthly | $455.67/mo billed annually | instead of $549 monthly | 40 websites to monitor | 5,000 keywords to track daily | SEO share of voice | API data integration | 200 prompts to track daily",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-annual-billing",
+      "provider": "Semrush",
+      "claim": "Semrush annual billing discount",
+      "value": "Annual billing is advertised as saving up to 17%",
+      "quote": "MonthlyAnnuallysave up to 17%",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-trial",
+      "provider": "Semrush",
+      "claim": "Semrush free trial length and cancellation",
+      "value": "7-day free trial; cancel anytime",
+      "quote": "Try Semrush free for seven days. Cancel anytime.",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-keyword-data",
+      "provider": "Semrush",
+      "claim": "Semrush keyword database size and refresh",
+      "value": "Keyword database: 29.2B+ keywords, 808M domain profiles, 142 regional keyword databases; Keyword Magic Tool database of 28B+ terms; refresh depends on tool and plan (daily, weekly or monthly); Position Tracking custom target list updates daily",
+      "quote": "29.2B+ keywords | 808M domain profiles | 142 regional keyword databases | Find winning keywords from a database of 28B+ terms | Depending on the tool and plan, data refreshes daily, weekly, or monthly. | Keyword data for your custom target list in Position Tracking will update daily",
+      "source_url": "https://www.semrush.com/features/keyword-research/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-backlink-data",
+      "provider": "Semrush",
+      "claim": "Semrush backlink database size and tools",
+      "value": "Backlink database: 43T+ backlinks across 808M+ domain profiles, with roughly 10B pages crawled daily and backlink data updated daily; Backlink Gap compares a profile against up to five competitors simultaneously; Backlink Audit identifies potential spam links and generates a disavow file",
+      "quote": "43T+ backlinks | 808M+ domain profiles | ~10B pages crawled daily | with backlink data updated daily | compares a website’s backlink profile against up to five competitors simultaneously | Backlink Audit | generate a disavow file",
+      "source_url": "https://www.semrush.com/features/backlink-analysis/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-site-audit",
+      "provider": "Semrush",
+      "claim": "Semrush Site Audit features",
+      "value": "Site Audit lists site errors with fixes, gives personalized health scores, ranks issues by severity, provides thematic reports, checks AI crawler accessibility for eight bots (ChatGPT-User, OAI-SearchBot, Googlebot, Google-Extended, Perplexity-User, PerplexityBot, Claude-User and Claude-SearchBot), integrates with Trello, supports CSV export, daily/weekly/monthly data refreshes, white-label reporting and automated email reports",
+      "quote": "Get lists of site errors that prevent search engines and AI systems from ranking and mentioning your site | Review personalized site health scores based on your industry | Lists of issues are ranked by severity. | Thematic reports score and group issues | Site Audit checks for AI crawler accessibility for the following bots: ChatGPT-User, OAI-SearchBot, Googlebot, Google-Extended, Perplexity-User, PerplexityBot, Claude-User, and Claude-SearchBot. | Trello integration | CSV export | Daily, weekly, and monthly data refreshes | White-label reporting | Automated email reports",
+      "source_url": "https://www.semrush.com/features/site-audit/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-rank-tracking",
+      "provider": "Semrush",
+      "claim": "Semrush Position Tracking features",
+      "value": "Position Tracking gives daily ranking updates, supports up to 20 competitors, tracks rankings across search engines, LLMs, devices and locations, shows featured snippets, video carousels, AI Overviews and local packs, and lists daily, weekly and monthly data refreshes",
+      "quote": "Daily ranking updates show whether your content strategy is holding up | Add up to 20 competitors | Track daily visibility changes for you and your competitors across search engines, LLMs, devices, and locations. | Track when your keywords trigger featured snippets, video carousels, AI Overviews, and local packs | Daily, weekly, and monthly data refreshes",
+      "source_url": "https://www.semrush.com/features/rank-tracking/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-plan-limits",
+      "provider": "Semrush",
+      "claim": "Semrush website and keyword limits by plan",
+      "value": "Websites to monitor / keywords tracked daily: SEO 5/500, Starter 5/500, Pro+ 15/1,500, Advanced 40/5,000; AI prompts tracked daily: Starter 50, Pro+ 100, Advanced 200",
+      "quote": "Websites to monitor | 5 | 15 | 40 | Keywords to track | 500 | 1,500 | 5,000 | 50 prompts to track daily | 100 prompts to track daily | 200 prompts to track daily",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-seats",
+      "provider": "Semrush",
+      "claim": "Semrush included users and additional-user add-on",
+      "value": "Each Semrush plan includes one user with full access to all features; additional users start at $45/month and add colleagues to the account with individual logins",
+      "quote": "Each plan includes one user with full access to all features. | Additional UsersStarting at $45/mo | Add colleagues to your Semrush account | Collaborate across shared projects | Keep your account secure with individual logins",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-trial-exports",
+      "provider": "Semrush",
+      "claim": "Semrush trial export limits and per-user logins",
+      "value": "Semrush trials give access to most core features but exporting data is disabled during the trial; paid plans add users with their own login and shared subscription limits; additional user pricing starts at $45/month",
+      "quote": "Most Semrush toolkits include a 7-day free trial | Semrush trials provide access to most core features, but exporting data is disabled during the trial period. | Each team member receives their own login, giving them access to your tools and subscription limits | Additional user pricing starts at $45 per month and scales with your plan tier",
+      "source_url": "https://www.semrush.com/knowledge-base/en/articles/18180311-subscriptions-and-toolkits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-addons",
+      "provider": "Semrush",
+      "claim": "Semrush add-on prices",
+      "value": "Add-ons: Additional Users from $45/month, Lead Generation $90/month, Base Report $10/month, Pro Report $20/month",
+      "quote": "Additional UsersStarting at $45/mo | Lead Generation$90/mo | Base Report$10/mo | Pro Report$20/mo",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-api-mcp",
+      "provider": "Semrush",
+      "claim": "Semrush MCP and API access by plan",
+      "value": "MCP access is listed on the Starter plan; API data integration is listed on the Advanced plan",
+      "quote": "MCP access | API data integration",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "sm-cancel",
+      "provider": "Semrush",
+      "claim": "Semrush cancellation and plan-change terms",
+      "value": "Semrush allows cancelling, downgrading or upgrading at any time unless there are custom terms and a signed agreement",
+      "quote": "Yes, you can cancel your subscription, downgrade or upgrade your plan at any time, unless you have custom terms and a signed agreement with us.",
+      "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

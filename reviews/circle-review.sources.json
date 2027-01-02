@@ -1,0 +1,915 @@
+{
+  "page": "store/site/reviews/circle-review.html",
+  "primary_keyword": "circle review",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, plan limits, transaction fees, feature gates, API allowances, integrations and affiliate terms were checked against Circle's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices are displayed in USD on annual billing and exclude applicable taxes, as stated on circle.so/pricing. Circle's pricing page does not display monthly-billing prices without switching the billing toggle; only annual-billing prices are recorded. Circle's integrations directory lists 39 integrations and does not include Zoom, while Circle's product reference names Zoom among integrations; this discrepancy is flagged in the page.",
+  "methodology": "Only facts appearing on Circle's own pricing, product, feature, integrations, affiliate program and terms pages are included, each with the source URL, checked date, displayed value and exact quoted text. No Circle account was created and the product was not tested hands-on. Pros, cons, plan picks and the verdict are Fieldnote editorial assessments of the cited facts. No ratings, reviews, customer counts, revenue claims or testimonials are published; the 20,000+ businesses figure is attributed to Circle as its own claim. Annual totals and break-even arithmetic on the page are arithmetic on the displayed prices and are labelled as such.",
+  "affiliate_disclosure": "Shown at the top of the article before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate account is connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Circle, and our assessment is based on Circle's official pricing, product, integrations and affiliate pages cited on this page, checked December 31, 2026.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:circle:pricing}}",
+      "program": "Circle",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Intro CTA row (See Circle pricing)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:circle:free-trial}}",
+      "program": "Circle",
+      "destination": "free-trial",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Intro CTA row (Start a 14-day free trial)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commission amounts are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to Circle's official pages are plain citation links and are not affiliate links. Circle's affiliate program is described in the review as an account rail: approval and a PartnerStack tracking link are required before any affiliate commission can be earned.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Circle Pricing",
+      "url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Circle Pricing Reference (llms pricing.md)",
+      "url": "https://circle.so/_llms/pricing.md",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing reference"
+    },
+    {
+      "id": "S3",
+      "name": "Circle Product Reference (llms product.md)",
+      "url": "https://circle.so/_llms/product.md",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product reference"
+    },
+    {
+      "id": "S4",
+      "name": "Circle Integrations Directory",
+      "url": "https://circle.so/integrations",
+      "checked_date": "2026-12-31",
+      "type": "official vendor integrations page"
+    },
+    {
+      "id": "S5",
+      "name": "Circle Discussions",
+      "url": "https://circle.so/discussions",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S6",
+      "name": "Circle Chat",
+      "url": "https://circle.so/chat",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S7",
+      "name": "Circle Events",
+      "url": "https://circle.so/events",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S8",
+      "name": "Circle Gamification",
+      "url": "https://circle.so/gamification",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S9",
+      "name": "Circle Workflows",
+      "url": "https://circle.so/workflows",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S10",
+      "name": "Circle Courses",
+      "url": "https://circle.so/courses",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S11",
+      "name": "Circle Website Builder",
+      "url": "https://circle.so/website-builder",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S12",
+      "name": "Circle Customization",
+      "url": "https://circle.so/customization",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S13",
+      "name": "Circle Payments",
+      "url": "https://circle.so/payments",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S14",
+      "name": "Circle AI Agents",
+      "url": "https://circle.so/ai-agents",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S15",
+      "name": "Circle Email Hub",
+      "url": "https://circle.so/email-hub",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S16",
+      "name": "Circle MCP",
+      "url": "https://circle.so/mcp",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S17",
+      "name": "Circle Headless Member API",
+      "url": "https://circle.so/headless",
+      "checked_date": "2026-12-31",
+      "type": "official vendor feature page"
+    },
+    {
+      "id": "S18",
+      "name": "Circle Affiliate Program",
+      "url": "https://circle.so/affiliate-program",
+      "checked_date": "2026-12-31",
+      "type": "official vendor affiliate program page"
+    },
+    {
+      "id": "S19",
+      "name": "Circle Platform Terms of Service",
+      "url": "https://circle.so/terms",
+      "checked_date": "2026-12-31",
+      "type": "official vendor legal page (Last Updated: September 1, 2026)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "circle-pro-price",
+      "provider": "Circle",
+      "claim": "Professional plan price (annual billing, USD)",
+      "value": "$89/month",
+      "quote": "Professional $89/mo* ... *Prices displayed in USD, based on annual billing and do not include applicable taxes.",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-business-price",
+      "provider": "Circle",
+      "claim": "Business plan price (annual billing, USD)",
+      "value": "$199/month",
+      "quote": "Business $199/mo*",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-scale-price",
+      "provider": "Circle",
+      "claim": "Scale plan price (annual billing, USD)",
+      "value": "$419/month",
+      "quote": "Scale $419/mo*",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-plus-price",
+      "provider": "Circle",
+      "claim": "Circle Plus plan price",
+      "value": "Custom pricing, negotiable",
+      "quote": "Circle Plus Custom pricing ... Negotiable",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-billing-note",
+      "provider": "Circle",
+      "claim": "Currency, billing period and tax footnote",
+      "value": "USD, annual billing, taxes excluded; monthly billing available at a higher rate",
+      "quote": "*Prices displayed in USD, based on annual billing and do not include applicable taxes.",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-trial",
+      "provider": "Circle",
+      "claim": "Free trial length and credit card requirement",
+      "value": "14-day free trial, no credit card required",
+      "quote": "Start your free 14-day trial today. No credit card required.",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-money-back",
+      "provider": "Circle",
+      "claim": "Money-back guarantee",
+      "value": "30-day, 100% money-back guarantee",
+      "quote": "We always offer a 30-day, 100% money back guarantee.",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-fee-pro",
+      "provider": "Circle",
+      "claim": "Transaction fee on Professional",
+      "value": "2%",
+      "quote": "Transaction fees Professional: 2% Business: 1% Scale: 1% Circle Plus: 0.5%",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-fee-business",
+      "provider": "Circle",
+      "claim": "Transaction fee on Business",
+      "value": "1%",
+      "quote": "Transaction fees Professional: 2% Business: 1% Scale: 1% Circle Plus: 0.5%",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-fee-scale",
+      "provider": "Circle",
+      "claim": "Transaction fee on Scale",
+      "value": "1%",
+      "quote": "Transaction fees Professional: 2% Business: 1% Scale: 1% Circle Plus: 0.5%",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-fee-plus",
+      "provider": "Circle",
+      "claim": "Transaction fee on Circle Plus",
+      "value": "0.5%",
+      "quote": "Transaction fees Professional: 2% Business: 1% Scale: 1% Circle Plus: 0.5%",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-members-limit",
+      "provider": "Circle",
+      "claim": "Member limit by plan",
+      "value": "Unlimited on Professional, Business, Scale and Circle Plus",
+      "quote": "Members Professional: Unlimited Business: Unlimited Scale: Unlimited Circle Plus: Unlimited",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-admin-limit",
+      "provider": "Circle",
+      "claim": "Admin seats included by plan",
+      "value": "3 / 5 / 10 / Unlimited",
+      "quote": "Admins Professional: 3 Business: 5 Scale: 10 Circle Plus: Unlimited",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-moderator-limit",
+      "provider": "Circle",
+      "claim": "Moderators included by plan",
+      "value": "10 / 15 / 100 / Unlimited",
+      "quote": "Moderators Professional: 10 Business: 15 Scale: 100 Circle Plus: Unlimited",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-space-limit",
+      "provider": "Circle",
+      "claim": "Spaces included by plan",
+      "value": "20 / 30 / 100 / Flexible",
+      "quote": "Spaces Professional: 20 Business: 30 Scale: 100 Circle Plus: Flexible",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-storage-limit",
+      "provider": "Circle",
+      "claim": "Storage included by plan",
+      "value": "200GB / 500GB / 1TB / 1TB",
+      "quote": "Storage Professional: 200GB Business: 500GB Scale: 1TB Circle Plus: 1TB",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-workflow-limit",
+      "provider": "Circle",
+      "claim": "Workflow automation, scheduled workflow and bulk action limits by plan",
+      "value": "Professional not included; Business 20 automations, 20 scheduled workflows, 20 bulk actions/month; Scale and Circle Plus unlimited",
+      "quote": "Automations Professional: Not included Business: 20 Scale: Unlimited Circle Plus: Unlimited ... Scheduled workflows Professional: Not included Business: 20 Scale: Unlimited ... Bulk actions Professional: Not included Business: 20/month Scale: Unlimited",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-live-limit",
+      "provider": "Circle",
+      "claim": "Live stream attendees, live room participants and live hours by plan",
+      "value": "Streams 100/200/500; rooms 15/20/50; hours 10/15/20",
+      "quote": "Live stream attendees Professional: 100 Business: 200 Scale: 500 ... Live room participants Professional: 15 Business: 20 Scale: 50 ... Hours Professional: 10 Business: 15 Scale: 20",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-ai-credits",
+      "provider": "Circle",
+      "claim": "Monthly AI credits included by plan",
+      "value": "2,500 / 2,500 / 5,000 / Negotiable",
+      "quote": "AI credits Professional: 2,500/mo Business: 2,500/mo Scale: 5,000/mo Circle Plus: Negotiable",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-ai-credit-pool",
+      "provider": "Circle",
+      "claim": "What AI credits are shared across",
+      "value": "Shared across Circle AI, bots and AI workflow actions",
+      "quote": "*AI credits are shared across Circle AI, bots, and AI workflow actions.",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-ai-credit-extra",
+      "provider": "Circle",
+      "claim": "Extra AI credit price",
+      "value": "$10 per 1,000 on Professional, Business and Scale",
+      "quote": "Extra AI credits Professional: $10 per 1,000 Business: $10 per 1,000 Scale: $10 per 1,000 Circle Plus: Negotiable",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-email-hub",
+      "provider": "Circle",
+      "claim": "Email Hub availability and pricing model",
+      "value": "Add-on on Professional, Business and Scale; first 30 days free; charged on top of the community plan",
+      "quote": "Email Hub Professional: Add-on Business: Add-on Scale: Add-on Circle Plus: 10K contacts included ... *Charged on top of community plan, first 30 days are free",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-email-hub-plus",
+      "provider": "Circle",
+      "claim": "Email Hub included contacts on Circle Plus",
+      "value": "10,000 contacts included",
+      "quote": "Circle Plus: 10K contacts included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-email-hub-tiers",
+      "provider": "Circle",
+      "claim": "Email Hub monthly price by contact tier",
+      "value": "1–100 $0; 101–1,000 $19; 1,001–1,500 $29; 1,501–2,500 $39; 2,501–3,000 $49; 3,001–5,000 $59; 5,001–8,000 $79; 8,001–10,000 $99; 10,001–15,000 $129; 15,001–20,000 $149; 20,001–25,000 $199; 25,001–35,000 $219; 35,001–45,000 $249; 45,001–55,000 $299; 55,001–70,000 $349; 70,001–85,000 $399; 85,001–100,000 $439; larger lists custom",
+      "quote": "| 1–100 | $0 | ... | 101–1,000 | $19 | ... | 1,001–1,500 | $29 | ... | 1,501–2,500 | $39 | ... | 2,501–3,000 | $49 | ... | 3,001–5,000 | $59 | ... | 5,001–8,000 | $79 | ... | 8,001–10,000 | $99 | ... | 10,001–15,000 | $129 | ... | 15,001–20,000 | $149 | ... | 20,001–25,000 | $199 | ... | 25,001–35,000 | $219 | ... | 35,001–45,000 | $249 | ... | 45,001–55,000 | $299 | ... | 55,001–70,000 | $349 | ... | 70,001–85,000 | $399 | ... | 85,001–100,000 | $439 |",
+      "source_url": "https://circle.so/_llms/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-addon-admins",
+      "provider": "Circle",
+      "claim": "Extra admin price",
+      "value": "$10/mo per admin",
+      "quote": "Extra admins Professional: $10/mo per admin Business: $10/mo per admin Scale: $10/mo per admin Circle Plus: Unlimited",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-addon-moderators",
+      "provider": "Circle",
+      "claim": "Extra moderator price",
+      "value": "$20/mo per 10 moderators",
+      "quote": "Extra moderators Professional: $20/mo per 10 moderators Business: $20/mo per 10 moderators Scale: $20/mo per 10 moderators",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-addon-spaces",
+      "provider": "Circle",
+      "claim": "Extra space price",
+      "value": "$20/mo per 10 spaces; $20/mo per 20 spaces on Scale",
+      "quote": "Extra spaces Professional: $20/mo per 10 spaces Business: $20/mo per 10 spaces Scale: $20/mo per 20 spaces Circle Plus: Talk to sales",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-addon-brand-email",
+      "provider": "Circle",
+      "claim": "Branded email notifications add-on on Professional",
+      "value": "$40/month on Professional; included on Business and above",
+      "quote": "Brand email notifications Professional: $40/month Business: Included Scale: Included Circle Plus: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-addon-profile-fields",
+      "provider": "Circle",
+      "claim": "Customizable profile fields add-on on Professional",
+      "value": "$49/month on Professional; included on Business and above",
+      "quote": "Customizable profile fields Professional: $49/month Business: Included Scale: Included Circle Plus: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-addon-live",
+      "provider": "Circle",
+      "claim": "Extra live attendees add-on",
+      "value": "$20/mo per 100 attendees",
+      "quote": "Live attendees Professional: $20/mo per 100 attendees Business: $20/mo per 100 attendees",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-addon-hours",
+      "provider": "Circle",
+      "claim": "Extra live hours add-on",
+      "value": "$50/month per 10 hours",
+      "quote": "Hours Professional: $50/month per 10 hours Business: $50/month per 10 hours Scale: $50/month per 10 hours",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-api-limit",
+      "provider": "Circle",
+      "claim": "Included Admin API and MCP requests per month by plan",
+      "value": "1,000 / 5,000 / 30,000 / Negotiable",
+      "quote": "Included Admin API & MCP requests Professional: 1,000/mo Business: 5,000/mo Scale: 30,000/mo Circle Plus: Negotiable",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-api-extra",
+      "provider": "Circle",
+      "claim": "Extra Admin API and MCP request price",
+      "value": "$20 per 1,000 on Professional; $5 per 1,000 on Business; $2 per 1,000 on Scale",
+      "quote": "Extra Admin API & MCP requests Professional: $20 per 1,000 Business: $5 per 1,000 Scale: $2 per 1,000 Circle Plus: Negotiable",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-headless-limit",
+      "provider": "Circle",
+      "claim": "Headless API included monthly active users by plan",
+      "value": "Not included on Professional; 100 MAU on Business; 500 MAU on Scale",
+      "quote": "Included Headless API requests Professional: Not included Business: 100 MAU Scale: 500 MAU Circle Plus: Negotiable",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-headless-extra",
+      "provider": "Circle",
+      "claim": "Extra Headless API request price",
+      "value": "$0.5/MAU on Business; $0.3/MAU on Scale",
+      "quote": "Extra Headless API requests Professional: Not included Business: $0.5/MAU Scale: $0.3/MAU Circle Plus: Negotiable",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-trial-api",
+      "provider": "Circle",
+      "claim": "API and MCP allowance during the free trial",
+      "value": "500 included requests, no overage charges",
+      "quote": "You can also try Circle MCP and the Admin API during your free trial, with 500 included requests and no overage charges.",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-base-features",
+      "provider": "Circle",
+      "claim": "Features included on Professional",
+      "value": "Circle AI, Admin API and Circle MCP, unlimited members, community, courses, live events, website, member directory, rich member profiles, reporting and analytics, payments, gamification, custom domain, iOS/Android/desktop apps, payments migrations if eligible",
+      "quote": "Includes: Circle AI; Admin API & Circle MCP; Unlimited members; Community; Courses; Live events; Website; Member directory; Rich member profiles; Reporting & analytics; Payments; Gamification; Custom domain; iOS, Android & desktop apps; Payments migrations (if eligible)",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-discussions",
+      "provider": "Circle",
+      "claim": "Discussion features",
+      "value": "Threaded comments, rich media posts and public, private or paid spaces",
+      "quote": "Threaded comments that keep replies clear and easy to follow ... Posts with video, audio, files, and embeds ... Spaces for topics, groups, or memberships with options for public, private, or paid access.",
+      "source_url": "https://circle.so/discussions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-discussions-ai",
+      "provider": "Circle",
+      "claim": "Discussion AI summaries, digests, SEO and reporting",
+      "value": "AI summaries, weekly email digests, SEO-friendly pages, member reporting and AI moderation workflows",
+      "quote": "AI summaries that condense long posts or threads into quick takeaways ... Engage members with email — from weekly digests to one-click post-to-email templates ... SEO-friendly pages that extend reach beyond your community ... Members can report posts that break your guidelines",
+      "source_url": "https://circle.so/discussions",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-chat",
+      "provider": "Circle",
+      "claim": "Chat features",
+      "value": "DMs, group messages and chat spaces on web, desktop, iOS and Android",
+      "quote": "Send private DMs and group messages for side conversations ... Chat on web, desktop app, iOS, and Android ... Create chat spaces for open, ongoing group conversations",
+      "source_url": "https://circle.so/chat",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-chat-privacy",
+      "provider": "Circle",
+      "claim": "Admin visibility into member DMs",
+      "value": "Admins cannot see members' private DMs",
+      "quote": "As an admin of chat, can I see what my members DM each other? No – for privacy reasons, messages members send to each other are kept private.",
+      "source_url": "https://circle.so/chat",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-events",
+      "provider": "Circle",
+      "claim": "Event features",
+      "value": "Branded event pages, RSVPs, reminders, live rooms and streams, replays, transcripts and summaries",
+      "quote": "Create branded event pages to promote sessions and collect RSVPs ... Automate countdowns, reminder emails, and push notifications ... Host anything from coaching calls to summits with Circle live rooms and streams ... Collect RSVPs and send calendar invites all in one place ... Share replays instantly and host them in your community ... Make recordings more useful with searchable transcripts and automated summaries",
+      "source_url": "https://circle.so/events",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-event-limits",
+      "provider": "Circle",
+      "claim": "Live stream and live room capacity and hours by plan",
+      "value": "Streams 100/200/500; rooms 15/20/50; hours 10/15/20",
+      "quote": "Live stream attendees Professional: 100 Business: 200 Scale: 500 ... Live room participants Professional: 15 Business: 20 Scale: 50 ... Hours Professional: 10 Business: 15 Scale: 20",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-events-calendar",
+      "provider": "Circle",
+      "claim": "Third-party calendar embedding in Events space",
+      "value": "Not available directly; events space is calendar-like and an external calendar can be embedded in a post",
+      "quote": "Can I embed third-party calendars in my Events space? Not at the moment, but the layout of the events space works like a calendar with all of your events organized by month.",
+      "source_url": "https://circle.so/events",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-gamification",
+      "provider": "Circle",
+      "claim": "Gamification plan availability",
+      "value": "Available on all plans",
+      "quote": "Gamification is available on all plans!",
+      "source_url": "https://circle.so/gamification",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-gamification-points",
+      "provider": "Circle",
+      "claim": "How points are earned",
+      "value": "One point per like received on a post or comment",
+      "quote": "One point is equivalent to a like received on a post or comment.",
+      "source_url": "https://circle.so/gamification",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-gamification-rewards",
+      "provider": "Circle",
+      "claim": "Custom gamification rewards plan requirement",
+      "value": "Business or higher for automated custom rewards",
+      "quote": "To set up custom rewards with automated workflows, you will need to be on the Business plan or higher.",
+      "source_url": "https://circle.so/gamification",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-courses",
+      "provider": "Circle",
+      "claim": "Course builder features",
+      "value": "Drag-and-drop builder, visual curriculum, self-paced or cohort, quizzes, course discussions",
+      "quote": "Drag-and-drop course builder, visual curriculum layout, self-paced or cohort delivery, quizzes, course discussions",
+      "source_url": "https://circle.so/_llms/product.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-website",
+      "provider": "Circle",
+      "claim": "Website builder features",
+      "value": "Homepages, landing pages and sales pages; 100+ pre-built blocks; mobile-ready templates",
+      "quote": "Build homepages, landing pages, and sales pages with ease ... Start with a customizable template, and pick from 100+ pre-built blocks",
+      "source_url": "https://circle.so/website-builder",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-customization",
+      "provider": "Circle",
+      "claim": "Customization features",
+      "value": "Custom domain, CSS/JS, color themes, white-label branding across web and app",
+      "quote": "Custom domain, CSS/JS, color themes, white-label branding across web and app",
+      "source_url": "https://circle.so/_llms/product.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-white-label",
+      "provider": "Circle",
+      "claim": "White-labeled community availability",
+      "value": "Not included on Professional; included on Business, Scale and Circle Plus",
+      "quote": "White-labeled community Professional: Not included Business: Included Scale: Included Circle Plus: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-custom-domain",
+      "provider": "Circle",
+      "claim": "Custom domain availability",
+      "value": "Included on all four plans",
+      "quote": "Custom domain Professional: Included Business: Included Scale: Included Circle Plus: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-branded-app",
+      "provider": "Circle",
+      "claim": "Custom branded mobile app availability",
+      "value": "Circle Plus only; includes custom branded iOS and Android apps, customizable app screens and branded push notifications",
+      "quote": "Custom branded iOS and Android apps Professional: Not included Business: Not included Scale: Not included Circle Plus: Included ... Custom app builder ... Customizable welcome experience ... Mobile push notification manager ... Native in-app mobile payments ... Branded iOS and Android app store listings ... Professional: Not included Business: Not included Scale: Not included Circle Plus: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-payments",
+      "provider": "Circle",
+      "claim": "Payments platform and processing",
+      "value": "Unified checkout for community, website, courses and events, powered by Stripe",
+      "quote": "Unify checkout for your community, website, courses, and events. Powered by Stripe.",
+      "source_url": "https://circle.so/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-payments-methods",
+      "provider": "Circle",
+      "claim": "Payment options and promotions",
+      "value": "One-time purchases, subscriptions, trials, installment plans; member-only discounts, bundles and promotions",
+      "quote": "Offer flexible pricing with one-time purchases, subscriptions, trials, and installment plans ... Create member-only discounts, bundles, and promotions to boost conversions",
+      "source_url": "https://circle.so/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-payments-currencies",
+      "provider": "Circle",
+      "claim": "Supported currencies",
+      "value": "Over 25 local currencies through Stripe",
+      "quote": "Accept payments globally in over 25 local currencies through Stripe",
+      "source_url": "https://circle.so/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-payments-access",
+      "provider": "Circle",
+      "claim": "Automatic access, renewals and refunds",
+      "value": "Access granted or revoked on payment start, failure or cancellation; renewals, refunds and reminders managed in Circle",
+      "quote": "Automatically grant or revoke access when payments start, fail, or cancel ... Manage renewals, refunds, and reminders without leaving Circle",
+      "source_url": "https://circle.so/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-payments-stripe-fees",
+      "provider": "Circle",
+      "claim": "Relationship between Circle transaction fees and Stripe fees",
+      "value": "Circle fees are additional to Stripe processing fees, which vary by country",
+      "quote": "Please note that Circle's transaction fees are in addition to Stripe's standard processing fees, which vary by country.",
+      "source_url": "https://circle.so/payments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-ai",
+      "provider": "Circle",
+      "claim": "Circle AI features included by plan",
+      "value": "AI summaries, AI content writer, activity scores and automated transcriptions included on all plans; Circle AI included on all plans",
+      "quote": "Circle AI Professional: Included Business: Included Scale: Included Circle Plus: Included ... AI summaries ... Included ... AI content writer ... Included ... Activity scores ... Included ... Automated transcriptions ... Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-ai-agents",
+      "provider": "Circle",
+      "claim": "AI agent availability by plan",
+      "value": "Bots on Business and above; Avatars on Scale and above",
+      "quote": "Bots are available on Business and above. Avatars are available on Scale and above.",
+      "source_url": "https://circle.so/ai-agents",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-ai-workflows",
+      "provider": "Circle",
+      "claim": "AI workflows plan availability",
+      "value": "Scale and Circle Plus only",
+      "quote": "AI Workflows: Scale and Circle Plus only",
+      "source_url": "https://circle.so/_llms/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-ai-training",
+      "provider": "Circle",
+      "claim": "Whether customer data is used to train AI models",
+      "value": "No; Circle says customer data is never used to train models",
+      "quote": "Is my data used to train AI models? No. Your data is never used to train models.",
+      "source_url": "https://circle.so/ai-agents",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-workflows-gate",
+      "provider": "Circle",
+      "claim": "Workflows plan availability",
+      "value": "Business and above",
+      "quote": "Workflows are available on our Business and above plans.",
+      "source_url": "https://circle.so/workflows",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-sso-list",
+      "provider": "Circle",
+      "claim": "SSO providers included on all plans",
+      "value": "Facebook, Twitter, Memberstack, MemberSpace, Teachable, Memberful, WordPress, Outseta and Bubble included on all plans",
+      "quote": "Facebook: Included ... Twitter: Included ... Memberstack: Included ... MemberSpace: Included ... Teachable: Included ... Memberful: Included ... WordPress: Included ... Outseta: Included ... Bubble: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-sso-auth0",
+      "provider": "Circle",
+      "claim": "Auth0 SSO availability",
+      "value": "Scale and Circle Plus only",
+      "quote": "Auth0 Professional: Not included Business: Not included Scale: Included Circle Plus: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-sso-custom",
+      "provider": "Circle",
+      "claim": "Custom SSO availability",
+      "value": "Scale and Circle Plus only",
+      "quote": "Custom SSO: Scale and Circle Plus only",
+      "source_url": "https://circle.so/_llms/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-integrations-count",
+      "provider": "Circle",
+      "claim": "Number of integrations listed in Circle's integrations directory",
+      "value": "39 integrations",
+      "quote": "39 integrations",
+      "source_url": "https://circle.so/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-integration-stripe",
+      "provider": "Circle",
+      "claim": "Stripe integration type and purpose",
+      "value": "Native; collect payments natively within Circle via Stripe",
+      "quote": "Stripe Native Collect payments natively within Circle via Stripe.",
+      "source_url": "https://circle.so/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-integration-zapier",
+      "provider": "Circle",
+      "claim": "Zapier integration purpose",
+      "value": "Connect to hundreds of third-party platforms",
+      "quote": "Zapier Zapier Create integrations between hundreds of third-party platforms and Circle.",
+      "source_url": "https://circle.so/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-integration-rewardful",
+      "provider": "Circle",
+      "claim": "Rewardful integration purpose",
+      "value": "Snippet that tracks and attributes affiliate sales on Circle paywalls",
+      "quote": "Rewardful Snippets Track and attribute sales coming in from affiliate partnerships to Circle paywalls.",
+      "source_url": "https://circle.so/integrations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-support-tiers",
+      "provider": "Circle",
+      "claim": "Support tier and services by plan",
+      "value": "Standard on Professional and Business; Priority on Scale; Premium on Circle Plus with dedicated success manager, strategy calls and sandbox community; concierge onboarding 60 days on annual Scale and included on Circle Plus",
+      "quote": "Support tier Professional: Standard Business: Standard Scale: Priority Circle Plus: Premium ... Concierge onboarding Professional: Not included Business: Not included Scale: Annual only Circle Plus: Included ... Dedicated success manager ... Circle Plus: Included ... Quarterly strategy calls ... Monthly strategy calls ... Sandbox community ... Circle Plus: Included",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-security-badges",
+      "provider": "Circle",
+      "claim": "Compliance and uptime badges displayed in Circle's pricing page footer",
+      "value": "SOC 2 Certified, GDPR Compliant, CCPA Compliant, PCI SAQ Compliant, 99.9% Uptime",
+      "quote": "SOC 2 Certified ... GDPR Compliant ... CCPA Compliant ... PCI SAQ Compliant ... 99.9% Uptime",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-migration",
+      "provider": "Circle",
+      "claim": "Migration services",
+      "value": "Free migration with eligibility varying by plan; course migration free on annual Business and above",
+      "quote": "Circle migrates your existing stack for free (eligibility varies by plan).",
+      "source_url": "https://circle.so/_llms/pricing.md",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-affiliate-rates",
+      "provider": "Circle",
+      "claim": "Circle affiliate commission rates",
+      "value": "Up to 30% recurring on Standard plans, 10% recurring on Plus plans, and 30% recurring on transaction fees collected from referrals",
+      "quote": "Everyone in our program earns up to 30% in recurring commission for every paying customer they refer. You will earn 30% in recurring commission on all Standard (Pro, Business, Scale) plan referrals, and 10% in recurring commission on all Plus plan referrals. You will also earn 30% in recurring commission for any transaction fees we collect from those referrals.",
+      "source_url": "https://circle.so/affiliate-program",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-affiliate-maintain",
+      "provider": "Circle",
+      "claim": "Affiliate rate maintenance requirement",
+      "value": "Refer at least one new customer in the last rolling 12 months or rates drop to 10% on standard plans and transaction fees and 2% on Plus plans",
+      "quote": "Refer at least one new customer in the last rolling 12-month period to maintain the stated rates. Otherwise, recurring rates for all active referrals drop to 10% for standard plans and transaction fees, and 2% for Plus plans.",
+      "source_url": "https://circle.so/affiliate-program",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-affiliate-cookie",
+      "provider": "Circle",
+      "claim": "Affiliate tracking cookie window",
+      "value": "90-day cookie",
+      "quote": "Circle offers a 90-day cookie.",
+      "source_url": "https://circle.so/affiliate-program",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-affiliate-approval",
+      "provider": "Circle",
+      "claim": "Affiliate application approval time",
+      "value": "2-3 business days",
+      "quote": "You'll hear back about your application within 2-3 business days.",
+      "source_url": "https://circle.so/affiliate-program",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-affiliate-free",
+      "provider": "Circle",
+      "claim": "Cost to join the affiliate program",
+      "value": "Free to join",
+      "quote": "No, the affiliate program is absolutely free to join.",
+      "source_url": "https://circle.so/affiliate-program",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-headless",
+      "provider": "Circle",
+      "claim": "Headless Member API purpose",
+      "value": "Add pre-built community features such as discussions, feed, courses, profiles, events and member directory to your own app or website",
+      "quote": "Add pre-built community features to your app or website—including discussions, feed, courses, profiles, events, and more with Circle Headless.",
+      "source_url": "https://circle.so/headless",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-mcp",
+      "provider": "Circle",
+      "claim": "What Circle MCP can do",
+      "value": "Admin-level actions through an LLM: invite members, create spaces, post content, manage access groups, run events, query engagement data",
+      "quote": "Anything you can do as an admin in Circle, you can now do through your LLM. Invite members, create spaces, post content, manage access groups, run events, query engagement data, and more. If it's available in Circle's Admin API, it's available through Circle MCP.",
+      "source_url": "https://circle.so/mcp",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-mcp-all-plans",
+      "provider": "Circle",
+      "claim": "Circle MCP plan availability and access control",
+      "value": "Available on all plans including free trials; only admins can connect and authorize it",
+      "quote": "Circle MCP is available on all Circle plans, including free trials. Only admins can connect and authorize it, and multiple admins can connect using their own accounts.",
+      "source_url": "https://circle.so/mcp",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-mcp-api-allowance",
+      "provider": "Circle",
+      "claim": "Whether Circle MCP counts against API usage",
+      "value": "Yes; it runs on the Admin API v2 and shares the plan's monthly API request allowance",
+      "quote": "Yes. Circle MCP runs on the Admin API v2 and shares your plan's monthly API request allowance. Included requests and overage rates vary by plan.",
+      "source_url": "https://circle.so/mcp",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "circle-api-all",
+      "provider": "Circle",
+      "claim": "API and MCP availability across plans",
+      "value": "All Circle plans include Admin API and Circle MCP access",
+      "quote": "All Circle plans include Admin API and Circle MCP access, so you can connect Circle to your favorite AI tools, build custom integrations, and automate business operations.",
+      "source_url": "https://circle.so/pricing",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walmart Marketplace Listing Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A Walmart Marketplace listing tracker for listings, buy box notes, referral and fulfillment fees, restock alerts, price changes and performance notes — with automatic fee and margin math, days of cover, reorder quantities and follow-up reminders in one formula-driven workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/walmart-marketplace-listing-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Walmart Marketplace Listing Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A Walmart Marketplace listing tracker for listings, buy box notes, referral and fulfillment fees, restock alerts, price changes and performance notes — with automatic fee and margin math, days of cover, reorder quantities and follow-up reminders in one formula-driven workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/walmart-marketplace-listing-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/walmart-marketplace-listing-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Walmart Marketplace Listing Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A Walmart Marketplace listing tracker for listings, buy box notes, referral and fulfillment fees, restock alerts, price changes and performance notes — with automatic fee and margin math, days of cover, reorder quantities and follow-up reminders in one formula-driven workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Walmart Marketplace Listing Tracker","description":"A Walmart Marketplace listing tracker for listings, buy box notes, referral and fulfillment fees, restock alerts, price changes and performance notes — with automatic fee and margin math, days of cover, reorder quantities and follow-up reminders in one formula-driven workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/walmart-marketplace-listing-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/walmart-marketplace-listing-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/walmart-marketplace-listing-tracker.html","price":"10.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Excel to use it?","acceptedAnswer":{"@type":"Answer","text":"It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins."}},{"@type":"Question","name":"Are the referral fee rates Walmart's official rates?","acceptedAnswer":{"@type":"Answer","text":"No. The fee category table on Instructions is an editable sample schedule to show how the lookups work. Replace those rates with the referral rates shown in your Walmart Seller Center for your categories and account."}},{"@type":"Question","name":"How does the listing log calculate fees and net?","acceptedAnswer":{"@type":"Answer","text":"Pick the category and the sheet looks up the referral fee % from the Instructions table, multiplies it by the effective price (the sale price if entered, otherwise the list price), and adds the fulfillment fee per unit you enter. Estimated net per unit is the effective price minus both fees; 30-day estimates multiply by units sold."}},{"@type":"Question","name":"How is stock status decided on Restock alerts?","acceptedAnswer":{"@type":"Answer","text":"Days of cover is current stock divided by the daily sales rate (30-day units divided by 30). A SKU with no stock shows Out of stock; if days of cover is at or below its supplier lead time it shows Reorder now; at or below the low-stock threshold on Instructions it shows Watch; anything higher shows OK."}},{"@type":"Question","name":"What does the recommended reorder quantity cover?","acceptedAnswer":{"@type":"Answer","text":"It orders enough units to reach your supplier lead time plus the low-stock threshold, minus what is already on hand, rounded up to a whole unit and never below zero. Change the lead time on a row or the threshold on Instructions to see the recommendation update."}},{"@type":"Question","name":"Why does a price change show \"No change\"?","acceptedAnswer":{"@type":"Answer","text":"Direction is Increase when the new price is higher than the old price, Decrease when it is lower, and No change when they are equal. This lets you log a price review where you decided to hold the current price."}},{"@type":"Question","name":"How does the follow-up counter work?","acceptedAnswer":{"@type":"Answer","text":"Days to follow-up is the follow-up date minus the As-of date on Instructions. Notes with a follow-up date before the As-of date and a status other than Done count as overdue in the Performance notes summary."}},{"@type":"Question","name":"Is this accounting or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook is a listing, fee and inventory planning aid, not professional accounting, tax, legal or financial advice. Check your fee schedule, tax treatment and contract terms with a qualified professional in your area."}},{"@type":"Question","name":"Are the example rows real data?","acceptedAnswer":{"@type":"Answer","text":"No. All example SKUs, products, suppliers, prices, fees, units and dates are fictional sample data for illustration. Delete them before adding your own."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Walmart Marketplace Listing Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Walmart Marketplace Listing Tracker</h1>
+        <p class="lede">A Walmart Marketplace listing tracker for listings, buy box notes, referral and fulfillment fees, restock alerts, price changes and performance notes — with automatic fee and margin math, days of cover, reorder quantities and follow-up reminders in one formula-driven workbook.</p>
+        <ul class="checks">
+          <li>6 sheets: Instructions, Listing log, Fee tracker, Restock alerts, Price changes, Performance notes</li>
+          <li>Automatic Item, Fee, Alert, Change and Note IDs built from ROW()</li>
+          <li>Listing log: category-based referral fee lookup, effective price, fees and net per unit, 30-day revenue and net estimates, price versus competitor</li>
+          <li>Fee tracker: gross sales, referral and fulfillment fees, storage and other fees, net proceeds, fee rate, COGS, estimated profit and profit margin</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$10<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="walmart-marketplace-listing-tracker" disabled data-checkout-url="https://buy.stripe.com/7sYcN64Vb1EVeRSeEo3ZL3K">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/walmart-marketplace-listing-tracker.png" alt="Walmart Marketplace Listing Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Walmart Marketplace sellers managing a growing catalog, e-commerce operators tracking fees and margins across marketplaces, small brands and resellers who want a clear listing log, fee ledger, restock list and price history in one place, and virtual assistants or operations managers who need a simple weekly review sheet.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>settings, editable sample fee category schedule, how-to steps, sheet guide, a self-check table with expected values for the sample rows, and a plain-language disclaimer</p>
+        </div>
+        <div class="card">
+          <h3>Listing log</h3>
+          <p>60 listing rows with automatic Item IDs, category and status dropdowns, price and fee lookups, 30-day estimates, buy box and competitor fields, plus twelve summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Fee tracker</h3>
+          <p>60 SKU fee rows with listing lookups, referral and fulfillment fees, storage and other fees, cost of goods, net proceeds, profit and margin, plus eleven summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Restock alerts</h3>
+          <p>60 SKU rows with daily sales rate, days of cover, reorder point, recommended reorder quantity, stock status and reorder cost, plus eight summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Price changes</h3>
+          <p>60 price-change rows with change amount, change %, direction, reason dropdown, competitor price, current listing price and estimated margin at the new price, plus eight summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Performance notes</h3>
+          <p>40 note rows with SKU lookup, note type, impact and status dropdowns, action, owner, follow-up date and days to follow-up, plus eight summary tiles</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Selling on Walmart Marketplace means keeping several moving parts in view at once: which listings are live or suppressed, what the referral and fulfillment fees take out of each sale, whether you still hold the buy box, how many days of stock are left at the current sales rate, and which price move or performance issue still needs a decision. Most sellers hold this across a fee spreadsheet, a stock note and a running list of to-dos — so numbers drift and small problems turn into stockouts or margin leaks. This workbook connects all of it in one Excel file so totals, statuses and alerts update as you type.</p>
+<p>Start with <strong>Instructions</strong> and set your defaults: the as-of date, default referral fee, default fulfillment fee, low-stock threshold and restock lead time. The editable fee category table holds a sample referral schedule by category — replace the rates with the ones shown in your Walmart Seller Center so every listing lookup uses your own numbers.</p>
+<p><strong>Listing log</strong> holds up to 60 listings. Add the SKU, product name, category, listing status, list and sale price, fulfillment fee per unit, units sold in the last 30 days, buy box status, buy box price, competitor low price and last-updated date. Effective price, referral fee %, referral fee per unit, estimated fees per unit, estimated net per unit, 30-day revenue, 30-day net and price versus competitor all calculate automatically. Summary tiles count active, out-of-stock, suppressed, draft and under-review listings, winning and losing buy boxes, units sold, estimated revenue and net, average effective price and average net margin.</p>
+<p><strong>Fee tracker</strong> turns your listings into a profit view. Pick a SKU on each row and the product name, units sold and effective price fill in from the listing log. Enter storage and other fees plus your cost of goods, and the sheet calculates gross sales, referral fee, fulfillment fees, total fees, net proceeds, fee rate, net margin, estimated profit after cost of goods and profit margin. Summary tiles total every column so you can see your blended fee rate and profit margin at a glance.</p>
+<p><strong>Restock alerts</strong> watches stock cover. Enter current stock, supplier lead time, unit cost, supplier and last restock date for each SKU. The sheet pulls units sold from the listing log, calculates the daily sales rate, days of cover, reorder point and recommended reorder quantity, then labels each SKU <strong>Out of stock</strong>, <strong>Reorder now</strong>, <strong>Watch</strong> or <strong>OK</strong> using your lead time and low-stock threshold. Estimated reorder cost multiplies the recommended quantity by unit cost, and summary tiles count each status and total the cash you need for reorders.</p>
+<p><strong>Price changes</strong> logs every price move. Enter the change date, SKU, old price, new price, reason, competitor price and approver; the sheet looks up the product name and current listing price, then calculates the change amount, change %, direction, difference versus the current listing price and estimated margin at the new price. Summary tiles count increases, decreases and no-change rows, average change %, largest increase and decrease, and net price movement.</p>
+<p><strong>Performance notes</strong> is your running decision log. Record the date, SKU, note type (buy box loss, suppression, return, review, ad spend, conversion, inventory or other), the observation, impact, next action, owner, status and follow-up date. Days to follow-up counts from the as-of date, and summary tiles show open, in-progress and done notes, high-impact open items, buy box and suppression notes and overdue follow-ups.</p>
+<h3>How it works</h3>
+<p>Each working sheet starts with fictional example rows shaded in yellow and labelled &quot;Sample&quot; in the Notes column, so every lookup, total and status is alive on day one. Delete the sample rows and add your own data; the blank rows below them already contain the formulas, number formats and dropdown validation.</p>
+<p>Dropdowns keep entries consistent across sheets: category, listing status, buy box status, SKU pickers, price-change reason, note type, impact and note status. Cross-sheet lookups use INDEX/MATCH wrapped in IFERROR so an unrecognised SKU or category shows a blank or zero instead of an error. Every calculated cell is a live formula, not a pasted number. No macros, no external links, no add-ins. Update the As-of date in cell B5 on Instructions whenever you review the workbook so follow-up counts stay current.</p>
+<h3>Good for</h3>
+<p>Walmart Marketplace sellers managing a growing catalog, e-commerce operators tracking fees and margins across marketplaces, small brands and resellers who want a clear listing log, fee ledger, restock list and price history in one place, and virtual assistants or operations managers who need a simple weekly review sheet.</p>
+<p><strong>A note on the sample data:</strong> the example SKUs, product names, categories, suppliers, prices, fees, units and dates are fictional sample data for illustration only. The fee category schedule on Instructions is an editable sample, not a statement of Walmart&#39;s current rates — check your Seller Center for the rates that apply to your account and categories. Replace the sample rows with your own records. This workbook is a listing, fee and inventory planning aid, not professional accounting, tax, legal or financial advice; confirm fee schedules, tax and contract terms with a qualified professional in your area.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Excel to use it?</h3>
+          <p>It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the referral fee rates Walmart&#39;s official rates?</h3>
+          <p>No. The fee category table on Instructions is an editable sample schedule to show how the lookups work. Replace those rates with the referral rates shown in your Walmart Seller Center for your categories and account.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the listing log calculate fees and net?</h3>
+          <p>Pick the category and the sheet looks up the referral fee % from the Instructions table, multiplies it by the effective price (the sale price if entered, otherwise the list price), and adds the fulfillment fee per unit you enter. Estimated net per unit is the effective price minus both fees; 30-day estimates multiply by units sold.</p>
+        </div>
+        <div class="qa">
+          <h3>How is stock status decided on Restock alerts?</h3>
+          <p>Days of cover is current stock divided by the daily sales rate (30-day units divided by 30). A SKU with no stock shows Out of stock; if days of cover is at or below its supplier lead time it shows Reorder now; at or below the low-stock threshold on Instructions it shows Watch; anything higher shows OK.</p>
+        </div>
+        <div class="qa">
+          <h3>What does the recommended reorder quantity cover?</h3>
+          <p>It orders enough units to reach your supplier lead time plus the low-stock threshold, minus what is already on hand, rounded up to a whole unit and never below zero. Change the lead time on a row or the threshold on Instructions to see the recommendation update.</p>
+        </div>
+        <div class="qa">
+          <h3>Why does a price change show &quot;No change&quot;?</h3>
+          <p>Direction is Increase when the new price is higher than the old price, Decrease when it is lower, and No change when they are equal. This lets you log a price review where you decided to hold the current price.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the follow-up counter work?</h3>
+          <p>Days to follow-up is the follow-up date minus the As-of date on Instructions. Notes with a follow-up date before the As-of date and a status other than Done count as overdue in the Performance notes summary.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or tax advice?</h3>
+          <p>No. The workbook is a listing, fee and inventory planning aid, not professional accounting, tax, legal or financial advice. Check your fee schedule, tax treatment and contract terms with a qualified professional in your area.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the example rows real data?</h3>
+          <p>No. All example SKUs, products, suppliers, prices, fees, units and dates are fictional sample data for illustration. Delete them before adding your own.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

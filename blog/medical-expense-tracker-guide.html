@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medical Expense Tracker: What to Track for HSA &amp; FSA</title>
+<meta name="description" content="Build a medical expense tracker for HSA and FSA claims: match receipts to EOBs, record the right fields, track reimbursement status and export at year-end.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/medical-expense-tracker-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Medical Expense Tracker: What to Track for HSA &amp; FSA">
+<meta property="og:description" content="Build a medical expense tracker for HSA and FSA claims: match receipts to EOBs, record the right fields, track reimbursement status and export at year-end.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/medical-expense-tracker-guide.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/obsidian-life-os-vault.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Medical Expense Tracker: What to Track for HSA &amp; FSA">
+<meta name="twitter:description" content="Build a medical expense tracker for HSA and FSA claims: match receipts to EOBs, record the right fields, track reimbursement status and export at year-end.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/site.css">
+<style>.article-body .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:6px 0 20px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Medical Expense Tracker: What to Track for HSA & FSA","description":"Build a medical expense tracker for HSA and FSA claims: match receipts to EOBs, record the right fields, track reimbursement status and export at year-end.","image":"https://xuan371m.github.io/fieldnote-store/covers/obsidian-life-os-vault.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/medical-expense-tracker-guide.html"},"about":"Medical expense tracker"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What fields should a medical expense tracker include?","acceptedAnswer":{"@type":"Answer","text":"Give every expense one row with a stable ID, date of service, date paid, provider, patient, category, billed amount, allowed amount, insurance paid, patient responsibility, amount you paid, payment source, receipt and EOB links, claim number, submission date, plan deadline, reimbursement status and amount, and short notes. The row should be able to answer what was owed, what was paid, who paid it and what still needs action."}},{"@type":"Question","name":"How do I match a receipt to an explanation of benefits?","acceptedAnswer":{"@type":"Answer","text":"Match on provider, date of service and patient, then compare the patient responsibility on the EOB with the amount on the receipt or proof of payment. Attach both documents to the same expense ID. If you paid more than the EOB says you owe, wait for the provider refund or credit before reimbursing yourself; if the EOB says you owe nothing, do not reimburse the charge."}},{"@type":"Question","name":"How long should I keep HSA and FSA receipts?","acceptedAnswer":{"@type":"Answer","text":"The IRS says to keep records that support a tax return for 3 years in general situations, 6 years if you underreport income by more than 25% of gross income, and longer in other listed situations, and to keep copies of filed returns. For HSAs, keep records showing distributions paid qualified medical expenses, were not reimbursed from another source and were not taken as an itemized deduction. FSA plans also set their own claim deadlines, so check your plan's rules."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>Medical Expense Tracker: What to Track for HSA &amp; FSA</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">medical expense tracker</div>
+      <h1>Medical Expense Tracker: What to Record for HSA and FSA Reimbursements</h1>
+      <p class="dek">A medical expense tracker is more than a list of bills. It connects each receipt to its explanation of benefits, shows which account paid, and tracks every claim to a clean close. Here is what to record for HSA and FSA expenses, how the two accounts differ in their record needs, and how to export a year-end packet you can actually use.</p>
+      <p class="byline">By Fieldnote · Last updated: December 31, 2026 · 11 min read</p>
+      <div class="article-body">
+<p>A medical expense tracker is one log of every health cost you pay, the documents that prove it, and where each claim stands. For health savings account (HSA) and flexible spending arrangement (FSA) users, it does more than tally spending: it shows that a distribution paid a qualified medical expense, that nobody reimbursed the same cost twice, and that you did not also claim it as an itemized deduction. The <a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener">IRS Publication 969</a> states those three points directly for HSA recordkeeping, and they are a sensible backbone for any medical expense tracker.</p>
+<p>This guide walks through the five parts of a workable system: matching receipts to explanation of benefits (EOB) statements, understanding what HSA and FSA records each need to prove, the fields to capture for every expense, a reimbursement status workflow that keeps claims moving, and a year-end export that pulls it all together. The examples use fictional names and round numbers so you can copy the structure without copying anyone's private data.</p>
+<p><strong>A note on scope:</strong> this article is general information, not tax, legal, financial or medical advice. HSA and FSA rules, contribution limits and recordkeeping requirements depend on your account, your employer's plan and your situation, and they can change. Primary sources are linked inline and were checked on December 31, 2026.</p>
+
+<h2>Receipt and EOB matching</h2>
+<p>A receipt and an explanation of benefits answer different questions, and most tracking mistakes happen when one is treated as a substitute for the other. The receipt shows what the provider or pharmacy charged you and what you paid. The EOB shows how your insurance processed the claim: the billed amount, the allowed amount, what the plan paid and the patient responsibility left for you. You need both sides to know the amount that is actually eligible for reimbursement.</p>
+<h3>What each document proves</h3>
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>Document</th><th>What it shows</th><th>What it does not prove on its own</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Itemized receipt or invoice</strong></td><td>Provider name, date of service, description of care, amount charged and amount you paid</td><td>Whether insurance later paid part of the charge or adjusted it down</td></tr>
+<tr><td><strong>Proof of payment</strong></td><td>Card statement, bank record, receipt stamp or paid invoice showing that you paid and when</td><td>Whether the care was a qualified medical expense or what your share should be</td></tr>
+<tr><td><strong>Explanation of benefits (EOB)</strong></td><td>Billed amount, allowed amount, plan paid, patient responsibility and claim number</td><td>That you actually paid your patient responsibility</td></tr>
+<tr><td><strong>Pharmacy receipt or prescription label</strong></td><td>Medication name, fill date, Rx number, quantity and amount paid</td><td>Whether a different plan or account already reimbursed it</td></tr>
+</tbody>
+</table>
+</div>
+<h3>How to match a receipt to an EOB</h3>
+<ol>
+<li><strong>Start with the EOB line.</strong> Record the claim number, date of service, provider, billed amount, allowed amount, plan paid and patient responsibility.</li>
+<li><strong>Find the matching receipt.</strong> Match on provider, date of service and patient name, not just the dollar amount. A copay collected at the front desk may not appear as a separate line on the EOB.</li>
+<li><strong>Compare the numbers.</strong> The amount you paid should line up with the patient responsibility on the EOB, plus any amount paid before the claim was processed and later refunded or credited.</li>
+<li><strong>Attach both documents to one expense ID.</strong> Keep the receipt, proof of payment and EOB under the same record so a reviewer, plan administrator or tax preparer can follow the trail in one step.</li>
+<li><strong>Flag any mismatch before reimbursing.</strong> If you paid more than the EOB says you owe, wait for the provider refund or credit. If the EOB shows zero patient responsibility, do not reimburse the charge from an HSA or FSA.</li>
+<li><strong>Record the eligible amount, not the billed amount.</strong> The billed charge is often higher than the allowed amount and is not what you can claim.</li>
+</ol>
+<p>For a simple example, suppose a fictional patient visits a clinic and the EOB later shows a billed amount of $240, an allowed amount of $150, $110 paid by the plan and $40 in patient responsibility. The receipt shows $40 paid by card at check-in. The tracker records $40 as the eligible expense, links the receipt and the EOB to one expense ID, and marks the source as out-of-pocket so the $40 can be reimbursed from an FSA or HSA. The $240 billed figure and the $150 allowed figure stay in the record as context, not as claim amounts.</p>
+<p>If the receipt instead showed $240 paid at check-in and the EOB later left $40 as patient responsibility, only $40 is eligible once the provider refunds or credits the $200 difference. Recording the full $240 before the EOB arrives is how people end up requesting a reimbursement larger than the expense. For a deeper look at folder structure and naming, see the Fieldnote guide to <a href="../blog/hsa-receipt-organization.html">HSA receipt organization</a>.</p>
+
+<h2>HSA vs FSA record needs</h2>
+<p>HSAs and health FSAs are both tax-favored ways to pay for qualified medical expenses, but they are built differently and their records serve different purposes. An HSA is an individually owned account you pair with a high-deductible health plan; a health FSA is an employer-established benefit plan, and self-employed people are not eligible for an FSA, according to <a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener">Publication 969</a>. That difference shapes what your tracker needs to prove and by when.</p>
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>Record need</th><th>HSA</th><th>Health FSA</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Who owns the account</strong></td><td>You; the account and balance stay with you if you change jobs</td><td>Your employer's plan; you participate through your employer's cafeteria plan</td></tr>
+<tr><td><strong>Core record test</strong></td><td>Show distributions were exclusively to pay or reimburse qualified medical expenses, were not reimbursed from another source and were not taken as an itemized deduction</td><td>Show the expense was incurred during the period of coverage (or a permitted grace period) and substantiate it with the plan's required documentation</td></tr>
+<tr><td><strong>Timing of eligible expenses</strong></td><td>You can be reimbursed for qualified expenses incurred after the HSA was established, even if you reimburse yourself later; keep the receipts</td><td>Expenses generally must be incurred during the plan year or the plan's grace period; plan deadlines decide when claims must be submitted</td></tr>
+<tr><td><strong>Unused balance</strong></td><td>Rolls over in your account for future qualified expenses</td><td>Generally use-it-or-lose-it: the plan may offer a grace period of up to 2½ months or a carryover, but not both</td></tr>
+<tr><td><strong>2026 plan limits (for reference)</strong></td><td>Up to $4,400 self-only or $8,750 family in HSA contributions</td><td>$3,400 health FSA salary reduction limit; if the plan allows carryover, up to $680 of unused amounts</td></tr>
+<tr><td><strong>Substantiation</strong></td><td>Keep your own records; do not send them with your tax return</td><td>The plan may ask for a written statement from an independent third party that the expense was incurred, its amount and that it was not paid or reimbursed under another plan</td></tr>
+<tr><td><strong>Tax reporting</strong></td><td>Distributions and contributions are reported on Form 8889 with your return; the account reports distributions on Form 1099-SA</td><td>Your employer reports FSA elections on your Form W-2; claims are substantiated through the plan</td></tr>
+</tbody>
+</table>
+</div>
+<p>The 2026 figures above come from Publication 969 for HSA contributions and HDHP limits, and from <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" target="_blank" rel="noopener">IRS Revenue Procedure 2025-32</a> for the health FSA contribution and carryover limits. Limits are indexed and change most years, so verify the numbers for your plan year before you rely on them.</p>
+<h3>HSA recordkeeping: three questions to answer</h3>
+<p>Publication 969 lists three facts your HSA records must be able to show: the distributions were exclusively to pay or reimburse qualified medical expenses; the expenses had not been previously paid or reimbursed from another source; and the expenses had not been taken as an itemized deduction in any year. It also says not to send the records with your tax return, but to keep them with your tax records. A good medical expense tracker is built around those three questions, which is why the fields below include an account or source column, a reimbursed-amount column and a tax-treatment note.</p>
+<p>Qualified medical expenses are generally the costs of diagnosis, cure, mitigation, treatment or prevention of disease and for the purpose of affecting any part of the body, as described in <a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502</a>. That publication also notes that some costs are excluded, such as expenses that are merely beneficial to general health. When you are unsure whether a specific item qualifies, record the receipt and ask your tax advisor or plan administrator before reimbursing it. Publication 969 also notes that distributions not used for qualified medical expenses are included in income and may be subject to an additional 20% tax, which is another reason to keep the evidence clean.</p>
+<h3>FSA recordkeeping: deadlines and substantiation</h3>
+<p>For a health FSA, Publication 969 says distributions generally must reimburse qualified medical expenses you incurred during the period of coverage. The plan may require a written statement from an independent third party stating that the expense was incurred and its amount, plus a statement that the expense has not been paid or reimbursed under another plan. In practice, that means an itemized receipt or provider statement showing the date of service, the provider, the service and the amount — a credit card slip alone often lacks the detail a plan administrator needs.</p>
+<p>The other FSA difference is timing. Publication 969 describes health FSAs as generally use-it-or-lose-it plans: amounts left at the end of the plan year generally cannot be carried over, though a plan may offer a grace period of up to 2½ months or a carryover of up to $680 for 2026, and a plan with a carryover is not permitted to also provide a grace period. Your tracker should therefore store the plan year end, the plan's claim submission deadline, any grace period end date and any carryover amount, and flag every open claim against those dates.</p>
+
+<h2>Fields to track per expense</h2>
+<p>The most reliable trackers use one row per expense with a stable ID. Documents, claims and reimbursements attach to that ID, so you never have to guess which receipt belongs to which EOB. The table below lists the fields that earn their place; adapt the names to your spreadsheet or database, but keep the meaning.</p>
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>Field</th><th>Why it matters</th><th>Example</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Expense ID</strong></td><td>One stable key that links receipt, EOB, claim and reimbursement</td><td>E-2026-001</td></tr>
+<tr><td><strong>Date of service</strong></td><td>Shows when care was incurred; matters for FSA coverage periods and HSA eligibility</td><td>2026-02-10</td></tr>
+<tr><td><strong>Date paid</strong></td><td>Separates the care date from the payment date, which can fall in another month or year</td><td>2026-02-10</td></tr>
+<tr><td><strong>Provider or merchant</strong></td><td>Matches the receipt to the EOB and identifies who was paid</td><td>Riverside Family Clinic</td></tr>
+<tr><td><strong>Patient</strong></td><td>Confirms the expense belongs to you, your spouse or an eligible dependent</td><td>Self</td></tr>
+<tr><td><strong>Category</strong></td><td>Supports totals by type and makes year-end review faster</td><td>Office visit</td></tr>
+<tr><td><strong>Billed amount</strong></td><td>What the provider charged before insurance adjustments</td><td>$240.00</td></tr>
+<tr><td><strong>Allowed amount</strong></td><td>What the plan recognizes after its negotiated discount</td><td>$150.00</td></tr>
+<tr><td><strong>Insurance paid</strong></td><td>What the plan already paid, so you do not reimburse it</td><td>$110.00</td></tr>
+<tr><td><strong>Patient responsibility</strong></td><td>The amount eligible for reimbursement from the EOB</td><td>$40.00</td></tr>
+<tr><td><strong>Amount you paid</strong></td><td>What actually left your pocket or account, with proof of payment</td><td>$40.00</td></tr>
+<tr><td><strong>Payment source</strong></td><td>Separates HSA card, FSA card and out-of-pocket spending</td><td>Out-of-pocket</td></tr>
+<tr><td><strong>Account</strong></td><td>Records which account is expected to reimburse the expense, or that none will</td><td>FSA</td></tr>
+<tr><td><strong>Receipt link</strong></td><td>Points to the stored receipt or invoice file</td><td>receipts/2026/E-2026-001-receipt.pdf</td></tr>
+<tr><td><strong>EOB link and claim number</strong></td><td>Points to the EOB and ties the row to the insurer's claim record</td><td>eobs/2026/claim-88412.pdf</td></tr>
+<tr><td><strong>Submitted date and deadline</strong></td><td>Shows whether the claim is still on time</td><td>Submitted 2026-02-12; deadline 2026-04-30</td></tr>
+<tr><td><strong>Reimbursement status</strong></td><td>Shows where the claim stands at a glance</td><td>Reconciled</td></tr>
+<tr><td><strong>Reimbursed amount and date</strong></td><td>Prevents paying the same expense twice and closes the loop</td><td>$40.00 on 2026-02-20</td></tr>
+<tr><td><strong>Notes</strong></td><td>Holds denial reasons, appeal steps, Rx numbers or a mileage calculation</td><td>Appeal resolved; see EOB addendum</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Fields that depend on the expense type</h3>
+<p>Some expenses need a few extra fields so the record stands on its own. Keep these optional fields in the same row rather than in a separate notebook.</p>
+<ul>
+<li><strong>Prescriptions:</strong> record the medication name, Rx number, fill date, quantity and days supply. The pharmacy receipt or prescription label is usually the clearest proof of what was bought and when.</li>
+<li><strong>Mileage for medical care:</strong> record the round-trip miles, the destination, the purpose and the mileage rate you used, and check the current rate on the <a href="https://www.irs.gov/tax-professionals/standard-mileage-rates" target="_blank" rel="noopener">IRS standard mileage rates page</a> before claiming it. Keep a note of the calculation so you can reproduce it later.</li>
+<li><strong>Over-the-counter items:</strong> keep the itemized store receipt, because a bank statement does not show what was purchased. Record the date and the specific eligible items.</li>
+<li><strong>Dependents:</strong> record the patient's name and relationship, and avoid storing more personal information than your plan or tax preparer actually needs. Never keep Social Security numbers in an ordinary spreadsheet.</li>
+<li><strong>Insurance premiums:</strong> record premiums separately. A health FSA generally does not reimburse insurance premiums, and Publication 969 describes only limited situations in which an HSA distribution can pay premiums, so check the rules before reimbursing them.</li>
+</ul>
+<p>If you are tracking a longer-term condition or caregiving costs, the Fieldnote guides to <a href="../blog/recurring-medical-cost-tracking.html">recurring medical cost tracking</a> and <a href="../blog/caregiver-expense-tracking.html">caregiver expense tracking</a> show how to extend these fields across months and family members.</p>
+
+<h2>Reimbursement status workflow</h2>
+<p>A tracker becomes much more useful when the status column follows a defined workflow instead of free text. The goal is to know, for every open expense, what the next action is and who owes whom. Six stages cover most situations, with a separate branch for denials and appeals.</p>
+<h3>A six-stage status pipeline</h3>
+<ol>
+<li><strong>Incurred:</strong> the care or purchase happened and a receipt exists, but the EOB may not have arrived yet. Record the date, provider and amount paid, and mark the expected account.</li>
+<li><strong>Documented:</strong> the receipt, proof of payment and EOB (when applicable) are attached to the expense ID and the eligible patient responsibility is confirmed.</li>
+<li><strong>Submitted:</strong> the claim or reimbursement request went to the FSA administrator or HSA trustee, with the submission date and plan deadline recorded.</li>
+<li><strong>Under review:</strong> the plan or administrator is processing the claim. Record any requests for more information and the date they were answered.</li>
+<li><strong>Approved or paid:</strong> the plan approved the claim or the reimbursement arrived. Record the approved amount and payment date.</li>
+<li><strong>Reconciled:</strong> the amount reimbursed matches the eligible expense, the account balance is updated and no further action is needed. Move the row to your archive view but keep the documents.</li>
+</ol>
+<p>When an HSA debit card or FSA card paid the provider at the point of sale, the row starts closer to the end: record the card used, keep the receipt and EOB, and mark the expense documented and reconciled once the amount matches the eligible patient responsibility. You do not submit a separate claim for a card purchase, but you still need the documents if the plan or the IRS asks.</p>
+<h3>Worked example: one family, three claims</h3>
+<p>Here is how the workflow looks for a fictional household using an FSA for planned care and an HSA debit card for a pharmacy purchase. The numbers are illustrative only.</p>
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>Expense</th><th>Service and payment</th><th>Eligible amount</th><th>Account</th><th>Status</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>E-2026-001</strong></td><td>Office visit on 2026-02-10; EOB shows $150 allowed, $110 plan paid, $40 patient responsibility; paid $40 by card</td><td>$40.00</td><td>FSA</td><td>Submitted 2026-02-12, approved 2026-02-18, reimbursed 2026-02-20, reconciled</td></tr>
+<tr><td><strong>E-2026-002</strong></td><td>Prescription on 2026-03-04; receipt and Rx label saved; paid with HSA debit card</td><td>$28.50</td><td>HSA</td><td>Documented and reconciled; no claim needed</td></tr>
+<tr><td><strong>E-2026-003</strong></td><td>Dental cleaning on 2026-06-15; EOB shows $60 patient responsibility; paid $60 by card</td><td>$60.00</td><td>FSA</td><td>Submitted 2026-06-16, denied for missing itemized receipt, itemized receipt added and resubmitted 2026-06-24, approved 2026-07-01, reimbursed 2026-07-03, reconciled</td></tr>
+</tbody>
+</table>
+</div>
+<p>At the end of this example, the household has documented $128.50 in eligible expenses: $100.00 reimbursed from the FSA and $28.50 paid directly from the HSA. Every row has a receipt, an EOB where insurance was involved, and a payment date, so the year-end totals are a filter and a sum rather than an afternoon of searching.</p>
+<h3>Denials, partial payments and deadlines</h3>
+<p>Denials are normal, and the tracker should make them easy to fix. When a claim is denied, record the denial date, the reason code or wording, the deadline to appeal or resubmit, and the next action. Change the status to denied and keep the original submission date so you can see how long the process took. If a claim is partially paid, record the amount approved, the amount paid and the remaining balance rather than overwriting the original amount. Do not reimburse a denied or unpaid portion from another account until it is approved.</p>
+<p>Deadlines deserve their own attention. FSA claims are tied to the plan year and the plan's submission rules, and a grace period or carryover may extend the window for incurring or claiming expenses. Publication 969 notes that a plan offering a carryover cannot also offer a grace period, so confirm which rule your plan uses and store both the plan year end and the claim deadline in the tracker. For HSA expenses, the deadline pressure is different: there is no plan-year use-it-or-lose-it rule, but you still need the documents to support the distribution when you file Form 8889.</p>
+
+<h2>Year-end export</h2>
+<p>A year-end export turns your tracker into something you can hand to a tax preparer, use for open-enrollment decisions or keep with your records. Build the export from the same rows you used all year, and keep a copy of the source file alongside the summary so the totals can be traced back.</p>
+<h3>What to include in the year-end packet</h3>
+<ul>
+<li><strong>Expense register:</strong> a CSV or spreadsheet with every row, including the document links, so the totals can be checked line by line.</li>
+<li><strong>Totals by account, patient and category:</strong> show HSA spending, FSA reimbursements, out-of-pocket amounts and any unreimbursed balance separately.</li>
+<li><strong>Open claims report:</strong> filter for every row that is not reconciled and list its next action and deadline.</li>
+<li><strong>Document index:</strong> a list of receipt and EOB file names with the matching expense IDs, so a reviewer can find the source for any figure.</li>
+<li><strong>FSA deadline summary:</strong> plan year end, grace period or carryover status, claims submitted and any remaining FSA balance at risk.</li>
+<li><strong>HSA distribution reconciliation:</strong> compare the gross distributions reported on Form 1099-SA with the documented qualified expenses for the year, and record any amounts you plan to treat as non-medical distributions. Publication 969 explains that qualified distributions are reported on Form 8889.</li>
+</ul>
+<h3>Reconcile HSA distributions with Form 8889 and Form 1099-SA</h3>
+<p>At tax time, your HSA trustee reports distributions on Form 1099-SA and you report contributions and distributions on Form 8889 with your return. A clean tracker makes that reconciliation straightforward: filter the year's HSA rows, total the amounts paid or reimbursed from the HSA, and match them against the 1099-SA total. If you reimbursed yourself for older expenses, include the year of the reimbursement and the year of the service so the record shows both. Publication 969 also says to keep the records with your tax records rather than sending them with your return.</p>
+<p>If you are considering an itemized medical deduction, remember the three-part HSA rule: expenses paid or reimbursed from an HSA cannot also be taken as an itemized deduction. Publication 502 notes that the medical and dental expense deduction applies only to the part of qualifying expenses that is more than 7.5% of adjusted gross income, so an accurate record of what insurance, an HSA or an FSA already paid is essential before you calculate anything. Ask a tax professional about your situation rather than relying on a general guide.</p>
+<h3>Retention and backup</h3>
+<p>The <a href="https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records" target="_blank" rel="noopener">IRS recordkeeping guidance</a> says to keep records that support a tax return for 3 years in general situations, 6 years if you underreport income by more than 25% of gross income, and longer in certain other cases, and to keep copies of filed tax returns. Because HSA distributions can reimburse expenses incurred in an earlier year, many people keep HSA documentation longer than the minimum; check with your tax advisor about how long to keep yours. For both HSA and FSA records, a simple backup routine is to keep the working file, a dated year-end export and the original receipt and EOB files in two places, with at least one encrypted copy off your main computer. A yearly export also gives you a clean starting point for the next plan year. If you are setting aside money for upcoming medical costs, the <a href="../tools/savings-goal-calculator.html">savings goal calculator</a> and the free <a href="../free/monthly-budget-quickstart.html">Monthly Budget Quickstart</a> can help you plan the cash side.</p>
+
+<h2>Common medical expense tracker mistakes</h2>
+<ul>
+<li><strong>Recording the billed amount as the expense.</strong> Use the patient responsibility from the EOB, not the provider's list price.</li>
+<li><strong>Reimbursing from both an HSA and an FSA.</strong> One expense gets one source. Publication 969 requires HSA records to show the expense was not previously paid or reimbursed from another source.</li>
+<li><strong>Reimbursing before the EOB arrives.</strong> Wait for the claim to process so you know the allowed amount and your true patient responsibility.</li>
+<li><strong>Mixing card purchases with out-of-pocket claims.</strong> A payment source column makes it obvious which rows need a claim and which only need documentation.</li>
+<li><strong>Assuming an FSA has both a grace period and a carryover.</strong> Publication 969 says a plan with a carryover cannot also provide a grace period; check which one applies to your plan.</li>
+<li><strong>Storing documents without links.</strong> A folder of receipts with no expense IDs is almost as hard to use as a shoebox; connect each file to its row.</li>
+<li><strong>Missing deadlines.</strong> Put the plan year end and claim deadline in every FSA row and review the open-claims report monthly.</li>
+<li><strong>Keeping sensitive details you do not need.</strong> Avoid Social Security numbers and full account numbers in a tracker; store what the claim and tax record require.</li>
+</ul>
+<p>If you want a ready-made place to keep the documents alongside the money plan, the <a href="../products/home-inventory-tracker.html">Home Inventory &amp; Warranty Tracker</a> helps you record household purchases and receipts, and the <a href="../products/freelance-income-tax-tracker.html">Freelance Income &amp; Tax Tracker</a> covers the tax set-aside side for self-employed readers. For more tracking guides, browse the <a href="../blog/index.html">Fieldnote guide library</a> or the <a href="../free/index.html">free printables</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>What fields should a medical expense tracker include?</h3>
+<p>Give every expense one row with a stable ID, date of service, date paid, provider, patient, category, billed amount, allowed amount, insurance paid, patient responsibility, amount you paid, payment source, receipt and EOB links, claim number, submission date, plan deadline, reimbursement status and amount, and short notes. The row should be able to answer what was owed, what was paid, who paid it and what still needs action.</p>
+<h3>How do I match a receipt to an explanation of benefits?</h3>
+<p>Match on provider, date of service and patient, then compare the patient responsibility on the EOB with the amount on the receipt or proof of payment. Attach both documents to the same expense ID. If you paid more than the EOB says you owe, wait for the provider refund or credit before reimbursing yourself; if the EOB says you owe nothing, do not reimburse the charge.</p>
+<h3>How long should I keep HSA and FSA receipts?</h3>
+<p>The IRS says to keep records that support a tax return for 3 years in general situations, 6 years if you underreport income by more than 25% of gross income, and longer in other listed situations, and to keep copies of filed returns. For HSAs, keep records showing distributions paid qualified medical expenses, were not reimbursed from another source and were not taken as an itemized deduction. FSA plans also set their own claim deadlines, so check your plan's rules.</p>
+<p><em>This article is general information, not tax, legal, financial or medical advice, and it cannot replace advice from a qualified professional who knows your situation. HSA and FSA rules, limits and plan terms can change; check the linked IRS publications and your plan documents for the latest details. Sources checked December 31, 2026.</em></p>
+      </div>
+      <div class="cta-card">
+        <img src="../covers/obsidian-life-os-vault.png" alt="Obsidian Life OS Vault cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote tool</div>
+          <h2>Obsidian Life OS Vault</h2>
+          <p>A calm, plain-text system for your days, weeks, projects and goals in Obsidian. 21 files, 6 templates and zero plugins required — with a Health area page and Daily Note and Weekly Review templates you can adapt into a simple medical expense tracker alongside your spreadsheet.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <button class="btn small" data-product="obsidian-life-os-vault" disabled data-checkout-url="https://buy.stripe.com/bJe5kEevLabr8tubsc3ZL1G">Buy now</button>
+            <a class="btn ghost small" href="../products/obsidian-life-os-vault.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Free pairs: <a href="../free/monthly-budget-quickstart.html">Monthly Budget Quickstart</a> · <a href="../free/index.html">Free printables</a> · <a href="../blog/hsa-receipt-organization.html">HSA Receipt Organization Guide</a> · <a href="../blog/index.html">More Fieldnote guides</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Inventory Reorder Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Turn SKU lead times, daily sales and safety stock into a reorder point, an order quantity and a purchase-order log for your Shopify store — one live Excel workbook with no macros, add-ins or account connection.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/shopify-inventory-reorder-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Shopify Inventory Reorder Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Turn SKU lead times, daily sales and safety stock into a reorder point, an order quantity and a purchase-order log for your Shopify store — one live Excel workbook with no macros, add-ins or account connection.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/shopify-inventory-reorder-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/shopify-inventory-reorder-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shopify Inventory Reorder Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Turn SKU lead times, daily sales and safety stock into a reorder point, an order quantity and a purchase-order log for your Shopify store — one live Excel workbook with no macros, add-ins or account connection.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Shopify Inventory Reorder Tracker","description":"Turn SKU lead times, daily sales and safety stock into a reorder point, an order quantity and a purchase-order log for your Shopify store — one live Excel workbook with no macros, add-ins or account connection.","image":"https://xuan371m.github.io/fieldnote-store/covers/shopify-inventory-reorder-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/shopify-inventory-reorder-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/shopify-inventory-reorder-tracker.html","price":"11.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What files do I get?","acceptedAnswer":{"@type":"Answer","text":"One Excel workbook (`Shopify-Inventory-Reorder-Tracker.xlsx`) with eight sheets: Read me, SKU list, Lead times, Daily sales, Reorder points, Purchase orders, Stockout log and Lists. No macros, no add-ins, no external links and no Shopify connection."}},{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook uses standard functions (IF, IFERROR, SUM, SUMIF, SUMIFS, COUNTIF, COUNTIFS, INDEX/MATCH, ROUNDUP, MAX, AVERAGE) and opens in Excel, Apple Numbers and LibreOffice; it also imports into Google Sheets. Dropdowns and formatting display best in Excel and LibreOffice."}},{"@type":"Question","name":"Does it connect to my Shopify store?","acceptedAnswer":{"@type":"Answer","text":"No. It is a standalone Excel workbook that does not use the Shopify API, does not log in to any account and does not need an add-in. Export your SKU list and daily sales from Shopify (or type them in) and paste them into the yellow input cells."}},{"@type":"Question","name":"How is the reorder point calculated?","acceptedAnswer":{"@type":"Answer","text":"Reorder point = ROUNDUP(Average daily sales × Planning lead time) + Safety stock units, where Average daily sales is the units sold in the lookback window divided by the lookback days, Planning lead time is prep + transit + receiving + variability buffer days from Lead times, and Safety stock units = ROUNDUP(Average daily sales × Safety stock days)."}},{"@type":"Question","name":"How many units should I order?","acceptedAnswer":{"@type":"Answer","text":"When Available units (on-hand minus committed) is at or below the reorder point, Units to order = MAX(0, Order-up-to units − Available units), where Order-up-to = ROUNDUP(Average daily sales × (Planning lead time + Target cover days)). When available stock is above the reorder point, Units to order is 0."}},{"@type":"Question","name":"Why is my reorder status blank or zero?","acceptedAnswer":{"@type":"Answer","text":"Check that the SKU code on SKU list exactly matches the SKU in Daily sales and Lead times — use the dropdowns to avoid typos — and that your Daily sales dates fall inside the lookback window ending on the As-of date (30 days by default). A SKU with no sales in the window shows 0.00 average daily sales and 0 units to order."}},{"@type":"Question","name":"What does the As-of date do?","acceptedAnswer":{"@type":"Answer","text":"It anchors the 30-day sales lookback window, the reorder-by dates, purchase-order days late and the lead-time review status. Update it whenever you review the workbook so the numbers reflect the current date."}},{"@type":"Question","name":"Is this accounting or financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning and record-keeping template for small stores. Confirm inventory valuation, tax and accounting treatment with a qualified professional, and treat all sample rows, costs and prices as fictional illustrations. Not affiliated with or endorsed by Shopify Inc."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Shopify Inventory Reorder Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Shopify Inventory Reorder Tracker</h1>
+        <p class="lede">Turn SKU lead times, daily sales and safety stock into a reorder point, an order quantity and a purchase-order log for your Shopify store — one live Excel workbook with no macros, add-ins or account connection.</p>
+        <ul class="checks">
+          <li>8-sheet Excel workbook with live formulas and no macros: Read me, SKU list, Lead times, Daily sales, Reorder points, Purchase orders, Stockout log and Lists</li>
+          <li>SKU list for 35 SKUs with unit cost, selling price, on-hand and committed units, automatic available units, inventory value, gross margin and reorder status lookup</li>
+          <li>Lead times sheet with prep, transit and receiving days, variability buffer, total and planning lead time, next arrival estimate, order day, review cycle and review status</li>
+          <li>Daily sales log for 240 lines with SKU lookup, unit price lookup and revenue, plus a lookback-window snapshot for units, revenue and selling days</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$11<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="shopify-inventory-reorder-tracker" disabled data-checkout-url="https://buy.stripe.com/eVqdRa9br5VbaBCfIs3ZL30">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/shopify-inventory-reorder-tracker.png" alt="Shopify Inventory Reorder Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Small Shopify store owners and dropshippers who stock a handful of variants and want a clear reorder decision each week; e-commerce operations staff who track lead times, safety stock and purchase orders in one place; makers and small brands selling on Shopify alongside markets or wholesale; and anyone tired of spreadsheet guesswork about what to reorder and when.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>8 sheets · live formulas, dropdowns, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Read me</h3>
+          <p>what the workbook does, a six-step quick start, sheet guide, colour legend, formula notes, assumptions and limits, worked sample numbers and a not-professional-advice note</p>
+        </div>
+        <div class="card">
+          <h3>SKU list</h3>
+          <p>up to 35 SKUs with 14 columns: SKU, product, variant, supplier, category, unit cost, selling price, on-hand units, committed units, available units (formula), inventory value (formula), gross margin % (formula), reorder status (lookup) and notes, plus a totals row and six snapshot KPIs</p>
+        </div>
+        <div class="card">
+          <h3>Lead times</h3>
+          <p>one row per SKU aligned with SKU list: prep/production days, transit days, receiving days, total lead time (formula), variability buffer days, planning lead time (formula), last order date, next arrival estimate (formula), order day dropdown, review cycle days, next review date (formula), review status (formula) and notes</p>
+        </div>
+        <div class="card">
+          <h3>Daily sales</h3>
+          <p>up to 240 lines: date, SKU dropdown, product lookup, units sold, orders, unit price lookup, revenue (formula) and notes, with a snapshot for units, revenue, selling days and average units per selling day in the lookback window</p>
+        </div>
+        <div class="card">
+          <h3>Reorder points</h3>
+          <p>report settings (As-of date, lookback days, default safety stock days, default target cover days) plus one row per SKU: average daily sales (formula), planning lead time (lookup), safety stock days, safety stock units, reorder point units, target cover days, order-up-to units, on-hand and committed lookups, available units, units to order, days of cover, days to reorder point, status, reorder-by date, unit cost and estimated order cost</p>
+        </div>
+        <div class="card">
+          <h3>Purchase orders</h3>
+          <p>up to 50 PO lines: PO number, order date, SKU dropdown, product and supplier lookups, qty ordered, unit cost, total cost, lead time days, expected arrival (formula), received qty and date, status dropdown, open qty (formula), days late (formula), open value (formula) and notes</p>
+        </div>
+        <div class="card">
+          <h3>Stockout log</h3>
+          <p>up to 40 events: date out, SKU dropdown, product lookup, days out of stock, estimated lost units, selling price lookup, estimated lost revenue (formula), reason dropdown, action taken, resolved date, status (formula) and notes</p>
+        </div>
+        <div class="card">
+          <h3>Lists</h3>
+          <p>editable dropdown options for category, order day, purchase-order status and stockout reason</p>
+        </div>
+        <div class="card">
+          <h3>6 fictional sample SKUs, 180 daily sales lines (30 days × 6 SKUs), 7 purchase orders and 4 stockout events</h3>
+          <p>all labelled &quot;(sample)&quot; so you can check the formulas before clearing them</p>
+        </div>
+        <div class="card">
+          <h3>No macros, no add-ins, no external links, no Shopify connection</h3>
+          <p>standard functions (IF, IFERROR, SUM, SUMIF, SUMIFS, COUNTIF, COUNTIFS, INDEX/MATCH, ROUNDUP, MAX, AVERAGE) that work in Excel, Apple Numbers and LibreOffice</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Running out of a bestseller is expensive, and over-ordering a slow mover ties up cash. Most small Shopify stores reorder on feel: a quick look at the shelf, a guess at how long the supplier takes, and a note to order &quot;more&quot; next week. By the time the stockout happens, the lost sales are already gone.</p>
+<p>This workbook puts the reorder decision on a formula. Start with your <strong>SKU list</strong> — product, variant, supplier, unit cost, selling price, on-hand units and committed units — and the workbook calculates available units, inventory value, gross margin and each SKU&#39;s reorder status. <strong>Lead times</strong> records prep, transit and receiving days plus a variability buffer, so each SKU has a real planning lead time, a next-arrival estimate and a review schedule. <strong>Daily sales</strong> logs one line per SKU per day, and <strong>Reorder points</strong> turns that history into average daily sales over your lookback window, safety stock units, a reorder point, an order-up-to level, units to order, days of cover and a reorder-by date.</p>
+<p>When you place an order, log it on <strong>Purchase orders</strong>: expected arrival, open quantity, open value and days late calculate from the SKU&#39;s planning lead time and your As-of date. And when something does run out, <strong>Stockout log</strong> records the days lost, the estimated lost units and the estimated lost revenue, so you can see what stockouts actually cost and fix the reason next time.</p>
+<h3>How it works</h3>
+<ol><li>Open the workbook in Excel, Apple Numbers or LibreOffice (or import it into Google Sheets). No macros, add-ins or accounts are needed.</li><li>On <strong>SKU list</strong>, replace the fictional sample SKUs with your own products and variants. Enter unit cost, selling price, on-hand units and committed units; available units, inventory value and margin calculate automatically.</li><li>On <strong>Lead times</strong>, enter prep, transit and receiving days, a variability buffer, last order date, order day and review cycle for each SKU. Total lead time, planning lead time, next arrival estimate and review status fill in.</li><li>On <strong>Daily sales</strong>, log units sold per SKU per day (or paste an export). Reorder points reads this sheet for the lookback window.</li><li>On <strong>Reorder points</strong>, set the As-of date, lookback days and default safety-stock and cover days. Read each SKU&#39;s average daily sales, reorder point, units to order, status and reorder-by date.</li><li>Log orders on <strong>Purchase orders</strong> as you place them and out-of-stock events on <strong>Stockout log</strong>. Clear the fictional &quot;(sample)&quot; rows (yellow input cells) and start entering your own — formulas are pre-filled for 35 SKUs, 240 daily sales lines, 50 PO lines and 40 stockout events.</li></ol>
+<h3>Worked sample data (fictional)</h3>
+<p>The workbook ships with six fictional SKUs — Trail Crew Tee, Campfire Enamel Mug, Five-Panel Trail Cap, Merino Hiker Socks, Insulated Trail Bottle and Pocket Trail Journal — with 30 days of daily sales from 2026-12-02 to 2026-12-31 and an As-of date of 2026-12-31:</p>
+<ul><li><strong>SKU list</strong> — 6 SKUs, 151 on-hand units, 22 committed units, 129 available units and $1,204.80 inventory value. Three SKUs show Reorder now, one Watch, one Stockout and one OK.</li><li><strong>Daily sales</strong> — 180 sample lines, 159 units sold and $3,888.00 revenue in the 30-day window; 132 selling days (SKU-days with at least one sale), averaging 1.20 units per selling day.</li><li><strong>Reorder points</strong> — Trail Crew Tee: 1.60 units/day, 11-day planning lead time, 14 safety days → 23 safety units, reorder point 41, order-up-to 66, available 38, 28 units to order ($322.00), Reorder now. Campfire Enamel Mug: 0.90 units/day, 8-day lead, 14 safety days → 13 safety units, reorder point 21, 19 units to order ($79.80), Reorder now. Merino Hiker Socks: 1.30 units/day, 6-day lead, 14 safety days → 19 safety units, reorder point 27, 42 units to order ($268.80), Reorder now. Insulated Trail Bottle: 0.60 units/day, 19-day lead, 21 safety days → 13 safety units, reorder point 25, available 0, 30 units to order ($387.00), Stockout. Pocket Trail Journal: 0.40 units/day, 7-day lead, 14 safety days → 6 safety units, reorder point 9, available 11 → Watch, 27.50 days of cover, 5 days to the reorder point, reorder by 2027-01-05. Five-Panel Trail Cap: 0.50 units/day, 13-day lead, 21 safety days → 11 safety units, reorder point 18, available 59 → OK, 118 days of cover, reorder by 2027-03-23. Totals: 119 units to order, $1,057.60 estimated order cost.</li><li><strong>Purchase orders</strong> — 7 sample lines: 4 open POs, 130 units on order worth $1,151.80, 3 late POs (PO-1041 10 days late, PO-1042 8 days late, PO-1044 7 days late), $561.00 received value and 1 cancelled PO.</li><li><strong>Stockout log</strong> — 4 events, 27 days out of stock, 20 estimated lost units and $636.00 estimated lost revenue; 1 event still open and 3 resolved.</li></ul>
+<p>Replace the sample rows with your own data.</p>
+<h3>Good for</h3>
+<p>Small Shopify store owners and dropshippers who stock a handful of variants and want a clear reorder decision each week; e-commerce operations staff who track lead times, safety stock and purchase orders in one place; makers and small brands selling on Shopify alongside markets or wholesale; and anyone tired of spreadsheet guesswork about what to reorder and when.</p>
+<p><strong>Note:</strong> this workbook is a planning and record-keeping template and general information, not accounting, tax, financial or legal advice. Lead times, safety-stock days, target cover days, costs, prices and all sample rows are fictional illustrations — replace them with your own and confirm your inventory, tax and accounting treatment with a qualified professional. Estimated lost units and lost revenue are your own estimates, not Shopify analytics. Not affiliated with or endorsed by Shopify Inc.; Shopify is a trademark of Shopify Inc.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>What files do I get?</h3>
+          <p>One Excel workbook (`Shopify-Inventory-Reorder-Tracker.xlsx`) with eight sheets: Read me, SKU list, Lead times, Daily sales, Reorder points, Purchase orders, Stockout log and Lists. No macros, no add-ins, no external links and no Shopify connection.</p>
+        </div>
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook uses standard functions (IF, IFERROR, SUM, SUMIF, SUMIFS, COUNTIF, COUNTIFS, INDEX/MATCH, ROUNDUP, MAX, AVERAGE) and opens in Excel, Apple Numbers and LibreOffice; it also imports into Google Sheets. Dropdowns and formatting display best in Excel and LibreOffice.</p>
+        </div>
+        <div class="qa">
+          <h3>Does it connect to my Shopify store?</h3>
+          <p>No. It is a standalone Excel workbook that does not use the Shopify API, does not log in to any account and does not need an add-in. Export your SKU list and daily sales from Shopify (or type them in) and paste them into the yellow input cells.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the reorder point calculated?</h3>
+          <p>Reorder point = ROUNDUP(Average daily sales × Planning lead time) + Safety stock units, where Average daily sales is the units sold in the lookback window divided by the lookback days, Planning lead time is prep + transit + receiving + variability buffer days from Lead times, and Safety stock units = ROUNDUP(Average daily sales × Safety stock days).</p>
+        </div>
+        <div class="qa">
+          <h3>How many units should I order?</h3>
+          <p>When Available units (on-hand minus committed) is at or below the reorder point, Units to order = MAX(0, Order-up-to units − Available units), where Order-up-to = ROUNDUP(Average daily sales × (Planning lead time + Target cover days)). When available stock is above the reorder point, Units to order is 0.</p>
+        </div>
+        <div class="qa">
+          <h3>Why is my reorder status blank or zero?</h3>
+          <p>Check that the SKU code on SKU list exactly matches the SKU in Daily sales and Lead times — use the dropdowns to avoid typos — and that your Daily sales dates fall inside the lookback window ending on the As-of date (30 days by default). A SKU with no sales in the window shows 0.00 average daily sales and 0 units to order.</p>
+        </div>
+        <div class="qa">
+          <h3>What does the As-of date do?</h3>
+          <p>It anchors the 30-day sales lookback window, the reorder-by dates, purchase-order days late and the lead-time review status. Update it whenever you review the workbook so the numbers reflect the current date.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or financial advice?</h3>
+          <p>No. It is a planning and record-keeping template for small stores. Confirm inventory valuation, tax and accounting treatment with a qualified professional, and treat all sample rows, costs and prices as fictional illustrations. Not affiliated with or endorsed by Shopify Inc.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

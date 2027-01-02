@@ -1,0 +1,651 @@
+{
+  "page": "store/site/reviews/kittl-vs-canva.html",
+  "slug": "kittl-vs-canva",
+  "primary_keyword": "kittl vs canva",
+  "checked_date": "2026-12-31",
+  "disclosure": "Visible affiliate disclosure at the top of the article body, before the first paragraph: Fieldnote may earn a commission if a reader signs up for Kittl or Canva through a link on the page, at no extra cost; Fieldnote is not affiliated with either company.",
+  "methodology": "Comparison criteria: pricing and export limits; typography and effects; template library and licensing; print-ready export quality. Every factual claim below was read from the vendor's official pricing page, help center article, licensing page or official llms.txt on the checked date and is quoted verbatim. Recommendations in the verdict are Fieldnote's assessment of those cited facts; no lab benchmarks, user surveys, star ratings or testimonials are used.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:canva:pricing}}",
+      "program": "canva",
+      "destination": "pricing",
+      "purpose": "Canva pricing page link in the pricing section and the free-plan verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:canva:signup}}",
+      "program": "canva",
+      "destination": "signup",
+      "purpose": "Canva free-plan signup link in the flyers and print-jobs verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    },
+    {
+      "token": "{{AFFILIATE:kittl:pricing}}",
+      "program": "kittl",
+      "destination": "pricing",
+      "purpose": "Kittl pricing page link in the pricing section and the free-plan verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:kittl:signup}}",
+      "program": "kittl",
+      "destination": "signup",
+      "purpose": "Kittl free-plan signup link in the t-shirts / print-on-demand verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    }
+  ],
+  "affiliate_token_rules": "All outbound commercial links use only the placeholder tokens listed above with rel=\"sponsored nofollow\". No live affiliate URLs, tracking IDs or commission figures appear in the page. The integration pass replaces each token with the approved tracking link for the matching program.",
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Kittl",
+      "title": "Kittl pricing: compare Free, Pro, Expert, and Max plans",
+      "url": "https://www.kittl.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S02",
+      "publisher": "Kittl",
+      "title": "Kittl llms.txt — platform overview and pricing overview",
+      "url": "https://www.kittl.com/llms.txt",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S03",
+      "publisher": "Kittl Help",
+      "title": "About the Free Plan",
+      "url": "https://help.kittl.com/subscription-billing/about-free-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S04",
+      "publisher": "Kittl Help",
+      "title": "About the Pro Plan",
+      "url": "https://help.kittl.com/subscription-billing/about-pro-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S05",
+      "publisher": "Kittl Help",
+      "title": "About the Max Plan",
+      "url": "https://help.kittl.com/subscription-billing/about-max-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S06",
+      "publisher": "Kittl Help",
+      "title": "Export your design",
+      "url": "https://help.kittl.com/editing-and-design/download-settings/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S07",
+      "publisher": "Kittl",
+      "title": "Kittl licensing",
+      "url": "https://www.kittl.com/licensing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S08",
+      "publisher": "Kittl",
+      "title": "Create standout text effects",
+      "url": "https://www.kittl.com/features/text-effects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S09",
+      "publisher": "Kittl",
+      "title": "Find Your Perfect Font, Only on Kittl",
+      "url": "https://www.kittl.com/features/fonts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S10",
+      "publisher": "Kittl",
+      "title": "Templates directory",
+      "url": "https://www.kittl.com/templates",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S11",
+      "publisher": "Canva",
+      "title": "Canva Pricing: Compare Free, Pro, Business and Enterprise plans",
+      "url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S12",
+      "publisher": "Canva",
+      "title": "Canva Enterprise vs Business vs Pro: what's the difference?",
+      "url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S13",
+      "publisher": "Canva Help",
+      "title": "Choose the right download file type for your Canva design",
+      "url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S14",
+      "publisher": "Canva Help",
+      "title": "Download or save designs to your device",
+      "url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S15",
+      "publisher": "Canva Help",
+      "title": "Download design with transparent background",
+      "url": "https://www.canva.com/help/transparent-background/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S16",
+      "publisher": "Canva Help",
+      "title": "Use margins, bleed, rulers, and crop marks",
+      "url": "https://www.canva.com/help/margins-bleed-crop-marks/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S17",
+      "publisher": "Canva Help",
+      "title": "Print designs using personal printer",
+      "url": "https://www.canva.com/help/print-designs/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S18",
+      "publisher": "Canva",
+      "title": "Canva's Content License Agreement",
+      "url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S19",
+      "publisher": "Canva Help",
+      "title": "Use Canva to design digital and physical products for sale",
+      "url": "https://www.canva.com/help/using-canva-to-create-products-for-sale/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S20",
+      "publisher": "Canva Help",
+      "title": "Enhance text with effects",
+      "url": "https://www.canva.com/help/text-effects/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S21",
+      "publisher": "Canva Help",
+      "title": "Format text",
+      "url": "https://www.canva.com/help/format-text/",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "claims": [
+    {
+      "id": "K01",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl's Free plan is listed at $0 per month, free forever, with 100 AI tokens as a one-time allowance and standard templates and exports.",
+      "quote": "Free — For trying AI-powered design — 100 AI tokens / one time — $0 /mo, free forever — Standard templates and AI workflows — Standard exports",
+      "source_url": "https://www.kittl.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K02",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl Free includes 5 active projects and 500MB of uploaded files, caps PNG and JPG exports at 800px and 72 DPI, requires a paid plan for vector and high-resolution exports, and does not include commercial use.",
+      "quote": "Room for 5 active projects and 500MB of uploaded files. ... Export your designs as PNG or JPG at up to 800px and 72dpi. ... Designs are for personal use only. Commercial use isn't included. ... Exports are low-resolution (800px max at 72dpi). Vector and high-res exports require a paid plan.",
+      "source_url": "https://help.kittl.com/subscription-billing/about-free-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K03",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl Pro is listed at $19 per month billed monthly or $14 per month billed annually, a $60 annual saving compared with monthly, with 2,000 AI tokens per month and high-resolution exports.",
+      "quote": "Pro ... 2,000 AI tokens /mo ... $19 ... $14 /mo, billed annually ... Save $60 compared to monthly ... High resolution exports for print & digital ... Full commercial license",
+      "source_url": "https://www.kittl.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K04",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl Pro includes 10GB of upload storage, unlimited projects, custom artboard sizes, custom font uploads, PNG/JPG export up to 10,800px at 300 DPI, scalable PDF and SVG vectors, transparent backgrounds, and a commercial license for up to 500,000 copies.",
+      "quote": "Export PNG and JPG up to 10,800px at 300dpi, or as scalable vectors in PDF and SVG. Transparent backgrounds included. ... Bring your own fonts and use them across all your designs. ... Use your designs commercially in up to 500,000 copies across print, packaging, digital, and more. ... 10GB upload storage, unlimited projects, and custom artboard sizes.",
+      "source_url": "https://help.kittl.com/subscription-billing/about-pro-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K05",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl Expert is listed at $49 per month billed monthly or $39 per month billed annually, a $120 annual saving compared with monthly, with 6,000 AI tokens per month and 200 bonus daily tokens.",
+      "quote": "Expert ... 6,000 AI tokens /mo ... $49 ... $39 /mo, billed annually ... Save $120 compared to monthly ... 200 bonus daily tokens",
+      "source_url": "https://www.kittl.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K06",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl's llms.txt pricing overview lists Max at approximately $85 per month billed monthly or $65 per month billed annually.",
+      "quote": "## Max Plan Approximately: - $85/month billed monthly - $65/month billed annually",
+      "source_url": "https://www.kittl.com/llms.txt",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K07",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl Max includes 12,000 monthly tokens, 600 daily tokens, 1TB of upload storage, an Enhanced License with no copy limits, and the same high-resolution and vector exports as Pro.",
+      "quote": "Enhanced License — No copy limits. ... 12,000 monthly tokens and 600 daily tokens. ... 1 TB of upload storage ... Export PNG and JPG up to 10,800px at 300dpi, or as scalable vectors in PDF and SVG. Transparent backgrounds included.",
+      "source_url": "https://help.kittl.com/subscription-billing/about-max-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K08",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl's pricing FAQ says the Free plan is for personal use only with no commercial rights, and Pro and Expert come with a commercial license to reproduce designs in up to 500,000 copies.",
+      "quote": "Free Plan: For personal use only (no commercial rights). Pro & Expert Plans: Come with a Commercial License — reproduce your designs in up to 500,000 copies across packaging, marketing, digital media, or print.",
+      "source_url": "https://www.kittl.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K09",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl's export panel supports PNG, JPEG, SVG, PDF and MP4, lets you set artboard size in pixels, inches or millimetres and choose a DPI, and can combine multiple artboards into one PDF.",
+      "quote": "Choose a file type from the Format dropdown: PNG ... JPEG ... SVG ... PDF ... MP4 ... Enter the width (W) and height (H) values for your export. These use whatever unit your project is set to (pixels, inches, or millimetres). ... Enter a DPI value. ... Combine artboards into one file for a PDF export",
+      "source_url": "https://help.kittl.com/editing-and-design/download-settings/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K10",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "On Kittl, RGB is available for every format, while CMYK is available only for PDF and JPEG because PNG and SVG always export in RGB.",
+      "quote": "RGB is available for every file format. CMYK is only available for PDF and JPEG, since it's built for print. PNG and SVG always export in RGB",
+      "source_url": "https://help.kittl.com/editing-and-design/download-settings/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K11",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "Kittl's export help says Remove background and Optimize quality are premium features.",
+      "quote": "Remove background and Optimize quality are premium features.",
+      "source_url": "https://help.kittl.com/editing-and-design/download-settings/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K12",
+      "product": "kittl",
+      "section": "Pricing and export limits",
+      "claim": "On Kittl, PNG and JPEG exports are capped at 800 px at 72 DPI on the Free plan and raised to 10,800 px at 300 DPI on Pro, Expert and Max.",
+      "quote": "On the Free plan, PNG and JPEG exports are capped at 800 px at 72 DPI. Pro, Expert, and Max plans raise that limit to 10,800 px at 300 DPI.",
+      "source_url": "https://help.kittl.com/editing-and-design/download-settings/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K13",
+      "product": "kittl",
+      "section": "Print-ready export quality",
+      "claim": "Kittl's export help recommends a higher DPI such as 300 for print, warns that bright or neon colors can shift in CMYK conversion, and suggests a test print.",
+      "quote": "Use a higher DPI, such as 300, for print ... For the best print results, export at 300 DPI, avoid extremely bright or neon colors, and test print your file when you can. ... Very large or highly detailed designs can struggle to convert to CMYK.",
+      "source_url": "https://help.kittl.com/editing-and-design/download-settings/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K14",
+      "product": "kittl",
+      "section": "Typography and effects",
+      "claim": "Kittl gives access to over 1,400 fonts, including premium Monotype fonts and exclusive Kittl typefaces.",
+      "quote": "Access over 1,400 fonts, including premium 135 Monotype fonts and exclusive Kittl typefaces crafted for standout logos and designs.",
+      "source_url": "https://www.kittl.com/features/text-effects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K15",
+      "product": "kittl",
+      "section": "Typography and effects",
+      "claim": "Kittl's fonts page lists more than 1,400 styles and 100+ Monotype classics such as Helvetica, Garamond, Avenir and Futura.",
+      "quote": "Over 1,400 styles including serif, sans serif, script, slab, vintage, futuristic, and more. ... Access 100+ legendary fonts from monotype like Helvetica, Garamond, Avenir, and Futura in one Kittl subscription",
+      "source_url": "https://www.kittl.com/features/fonts",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K16",
+      "product": "kittl",
+      "section": "Typography and effects",
+      "claim": "Kittl offers eight pro-grade text transformations: arch, wave, rise, flag, circle, distort, angle and custom mesh.",
+      "quote": "Shape text with 8 pro-grade transformations ... Choose from arch, wave, rise, flag, circle, distort, angle, and custom mesh",
+      "source_url": "https://www.kittl.com/features/text-effects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K17",
+      "product": "kittl",
+      "section": "Typography and effects",
+      "claim": "Kittl supports editable drop, line, block and 3D shadows with blur, offset, color and angle controls, plus outlines, textures, warps, alternate glyphs, swashes and ligatures.",
+      "quote": "Apply drop, line, block, and 3D shadows with full control over blur, offset, color, and angle ... Add outlines, shadows, textures, and warps in seconds ... Swap alternate glyphs, swashes and symbols instantly ... Use one-click ligatures",
+      "source_url": "https://www.kittl.com/features/text-effects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K18",
+      "product": "kittl",
+      "section": "Typography and effects",
+      "claim": "Kittl allows uploading your own fonts, and its fonts page says the full catalog is unlocked for Kittl Pro and Expert users.",
+      "quote": "Upload your own fonts ... Full catalog unlocked under one subscription — all commercial-use fonts available to Kittl Pro & Expert users",
+      "source_url": "https://www.kittl.com/features/text-effects",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K19",
+      "product": "kittl",
+      "section": "Template library and licensing",
+      "claim": "Kittl's pricing page lists standard templates on the Free plan and +10,000 premium templates and AI workflows on Pro, Expert and Max.",
+      "quote": "Free: Standard templates and AI workflows ... Pro: +10,000 premium templates and AI workflows ... Expert: +10,000 premium templates and AI workflows",
+      "source_url": "https://www.kittl.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K20",
+      "product": "kittl",
+      "section": "Template library and licensing",
+      "claim": "Kittl's template directory covers commercial categories such as t-shirts, hoodies, posters, packaging, labels, logos and Etsy listings.",
+      "quote": "T-Shirts ... Hoodies and Sweatshirts ... Posters ... Packaging Box ... Labels ... Logos ... Etsy Listing",
+      "source_url": "https://www.kittl.com/templates",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K21",
+      "product": "kittl",
+      "section": "Template library and licensing",
+      "claim": "Kittl's licensing page limits Pro and Expert use of an individual design to 500,000 printed copies or 500,000 expected viewers, and says this limit does not apply to Max plan users.",
+      "quote": "For Pro and Expert plans, use of any individual design is limited to 500,000 printed copies or 500,000 expected viewers in performance, or digital production. This limit does not apply to Max plan users.",
+      "source_url": "https://www.kittl.com/licensing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K22",
+      "product": "kittl",
+      "section": "Template library and licensing",
+      "claim": "Kittl's licensing page says Free plan use of Kittl Content is strictly limited to personal, non-commercial use and prohibits commercial use.",
+      "quote": "If the User creates and uses Kittl Content under the Free Version (as defined in the Terms of Use) are strictly limited to personal, non-commercial use. Any commercial use of Kittl Content generated under the Free Version is strictly prohibited and constitutes a violation of these terms.",
+      "source_url": "https://www.kittl.com/licensing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K23",
+      "product": "kittl",
+      "section": "Template library and licensing",
+      "claim": "Kittl's license prohibits sharing, selling or distributing Kittl Content for download on competing platforms such as stock or design marketplaces, and prohibits registering Kittl Content as trademarks.",
+      "quote": "sharing, selling, distributing, or making Kittl Content available for download on platforms that compete with the Kittl Platform including image stock platforms, digital marketplaces, or cloud-based design software. ... Claim rights to register Kittl Content. This includes the registration of Kittl Content as such and/or using (parts of) Kittl Content as or for trade-marks",
+      "source_url": "https://www.kittl.com/licensing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "K24",
+      "product": "kittl",
+      "section": "Template library and licensing",
+      "claim": "Kittl grants Pro or Expert subscribers exclusive ownership of AI-generated images, while AI-generated images created on the Free plan are published with the Kittl community.",
+      "quote": "Kittl grants the User, who is on a Pro or Expert Subscription plan, exclusive ownership and all associated rights to any images generated using the Kittl AI image generator ... AI-Generated Images, created by the User in a Free plan subscription, are published with the community",
+      "source_url": "https://www.kittl.com/licensing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C01",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's Free plan is listed at US$0 per month for one person with 1.6M+ templates, 4.7M+ elements, 1 Brand Kit limited to a maximum of 3 colors, a limited AI allowance and 1000+ design types.",
+      "quote": "Free ... US$0 /month for one person ... 1.6M+ templates and 4.7M+ elements to start fast ... Easy-to-use editor with 1000+ design types ... 1 Brand Kit (maximum of 3 colors only) ... Limited AI allowance^",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C02",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's pricing page lists Pro at US$18 per month for one person with 3.6M+ templates, 141M+ elements, 5 Brand Kits and a high AI allowance.",
+      "quote": "Pro ... US$18 /month for one person ... 3.6M+ templates and 141M+ elements ... 5 Brand Kits, components and on-brand AI ... High AI allowance (AI Pass add-on available)^",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C03",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's plan comparison page states Pro costs US$12 per month per person billed yearly (US$144 per year) or US$18 month-to-month, and Business costs US$20.83 per month per person billed yearly (US$250 per year) or US$25 month-to-month.",
+      "quote": "This subscription incurs a flat monthly fee of US$12/month per person billed yearly (US$144/year), or US$18 month-to-month. ... Per person pricing. US$20.83/month per person billed yearly (US$250/year), or US$25 month-to-month.",
+      "source_url": "https://www.canva.com/learn/canva-pro-vs-canva-enterprise/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C04",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's pricing page lists Business at US$25 per month per person with 100 Brand Kits.",
+      "quote": "Business ... US$25 /month per person ... 100 Brand Kits, components, approvals, and on-brand AI",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C05",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's pricing page states that prices exclude applicable tax.",
+      "quote": "Prices exclude applicable tax.",
+      "source_url": "https://www.canva.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C06",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's help center lists JPG/PNG export limits of 8000 × 3125 px maximum and a 1,000,000 KB maximum file size, and says designs can have up to 350 pages.",
+      "quote": "Max file size (JPG/PNG): 1,000,000 KB ... Max dimensions: 8000 × 3125 px ... Designs can have up to 350 pages",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C07",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva lists PDF Standard at 96 dpi, PDF Print at 300 dpi with bleed, crop marks and a color profile choice of RGB or CMYK, and says SVG supports transparency.",
+      "quote": "PDF Standard: For illustrations, text, and graphics with a resolution of 96 dpi ... PDF Print: For printing with a resolution of 300 dpi, with bleed, crop marks, and color profile (RGB or CMYK) selection option ... SVG: Supports transparency; keeps image quality at any size",
+      "source_url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C08",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's help center says quality controls, file size export limit, compression options, CMYK color profile options and transparent PNG/SVG are available on Canva Pro, Teams, Education and Nonprofits plans.",
+      "quote": "Pro/paid plans: Quality controls, file size export limit, compression options, CMYK color profile options, and transparent PNG/SVG are available to Canva Pro, Canva for Teams, Canva for Education, and Canva for Nonprofits.",
+      "source_url": "https://www.canva.com/help/download-file-types/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C09",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva's download help says more download options including downloading a CMYK PDF are available to Pro, Teams, Business, Education and Nonprofits users, and that bulk downloading, compressed files, transparent background downloads and SVG downloads are limited to paid plans.",
+      "quote": "More download options are available to Canva Pro, Canva Teams, Canva Business, Canva Education, and Canva for Nonprofits users, including downloading a CMYK PDF. ... Some download options are limited only to Pro, Teams, Business, Education, or Nonprofit plans. These download options include bulk downloading, downloading a compressed file, downloading with a transparent background, downloading your design as an SVG, and many others.",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C10",
+      "product": "canva",
+      "section": "Pricing and export limits",
+      "claim": "Canva says you can download a design as many times as needed.",
+      "quote": "Otherwise, you can download your design as many times as needed.",
+      "source_url": "https://www.canva.com/help/download-or-purchase/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C11",
+      "product": "canva",
+      "section": "Print-ready export quality",
+      "claim": "Canva's transparent-background help says downloading with a transparent background is only available to Canva Pro, Teams, Business, Education, Enterprise and Nonprofits plans, and transparency is supported for PNG, WebP, SVG and GIF but not JPG or PDF.",
+      "quote": "Downloading with a transparent background is only available to Canva Pro, Canva Teams, Canva Business, Canva Education, Canva Enterprise and Canva for Nonprofits plans. ... On a computer, transparency is only supported for PNG, WebP, SVG, and GIF downloads. It is not available for JPG, PDF, or other formats.",
+      "source_url": "https://www.canva.com/help/transparent-background/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C12",
+      "product": "canva",
+      "section": "Print-ready export quality",
+      "claim": "Canva adds 0.125 inches (3.175 mm) of bleed on all sides for products that trim or get cut, and this bleed margin is fixed and cannot be adjusted.",
+      "quote": "Canva adds 0.125 inches (3.175 mm) on all sides for products that trim or get cut. ... This bleed margin is fixed based on print production standards and cannot be adjusted.",
+      "source_url": "https://www.canva.com/help/margins-bleed-crop-marks/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C13",
+      "product": "canva",
+      "section": "Print-ready export quality",
+      "claim": "Canva crop marks are turned on in the PDF download flow under Presets: Print, then Advanced Settings, and are off by default.",
+      "quote": "On the File type dropdown, select PDF. Under Presets, select Print. Select Advanced Settings, then turn on Crop marks and bleed (off by default).",
+      "source_url": "https://www.canva.com/help/margins-bleed-crop-marks/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C14",
+      "product": "canva",
+      "section": "Print-ready export quality",
+      "claim": "Canva's print help calls the Print preset 'Canva's high-quality print-ready format'.",
+      "quote": "you can download your design as a PDF using the Print preset (Canva's high-quality print-ready format)",
+      "source_url": "https://www.canva.com/help/print-designs/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C15",
+      "product": "canva",
+      "section": "Typography and effects",
+      "claim": "Canva's built-in text effects are Style (Drop, Glow, Echo, Outline, Background, Splice), Color (Hollow, Glitch, Neon) and Shape (Curve), with sliders for intensity, color, direction and transparency.",
+      "quote": "Text effects fall into three categories: Style — Drop, Glow, Echo, Outline, Background, Splice; Color — Hollow, Glitch, Neon; Shape — Curve ... Drag the sliders or input a value for intensity, color, direction, and transparency to adjust.",
+      "source_url": "https://www.canva.com/help/text-effects/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C16",
+      "product": "canva",
+      "section": "Typography and effects",
+      "claim": "Canva's advanced text-effect apps (TypeStudio, TypeCraft, TypeExtrude, TypeCutOut, TypeLettering, TypeGradient) are included in paid plans.",
+      "quote": "Access advanced text effects through Canva apps in the Text tab. These apps are included in paid plans ... TypeStudio ... TypeCraft ... TypeExtrude ... TypeCutOut ... TypeLettering ... TypeGradient",
+      "source_url": "https://www.canva.com/help/text-effects/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C17",
+      "product": "canva",
+      "section": "Typography and effects",
+      "claim": "Canva's help says PDF and SVG exports may not show text gradients correctly and recommends PNG or JPG when exporting text with both effects and gradients.",
+      "quote": "When exporting text with both effects and gradients, use PNG or JPG format for accurate display. PDF and SVG exports may not show gradients correctly.",
+      "source_url": "https://www.canva.com/help/text-effects/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C18",
+      "product": "canva",
+      "section": "Typography and effects",
+      "claim": "Canva's text-formatting help shows font filters by language and price, font weight, letter spacing, line spacing, paragraph spacing, and kerning and ligatures toggles.",
+      "quote": "Choose your filters. You can filter based on language and price. ... Adjust Letter spacing or Line spacing. ... You can also enable Kerning and Ligatures in your design.",
+      "source_url": "https://www.canva.com/help/format-text/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C19",
+      "product": "canva",
+      "section": "Typography and effects",
+      "claim": "Canva's help says the extended font library and uploading your own fonts require Canva Pro or Canva Business.",
+      "quote": "Access our extended font library and upload your own fonts by subscribing to Canva Pro or Canva Business.",
+      "source_url": "https://www.canva.com/help/format-text/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C20",
+      "product": "canva",
+      "section": "Template library and licensing",
+      "claim": "Canva's Content License Agreement grants a perpetual, non-exclusive, non-transferable license to use Free Content for the permitted uses.",
+      "quote": "we grant to you a perpetual, non-exclusive, non-transferable (subject to section 4A below) worldwide license to use the Free Content for the Permitted Uses defined in sections 5 and 6 below (Free Content License).",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C21",
+      "product": "canva",
+      "section": "Template library and licensing",
+      "claim": "Canva's Pro Content License (One Design Use License) applies Pro Content or Pro Templates to a single Canva Design, and a new license is issued each time you export a new design containing that content, automatically with a paid subscription.",
+      "quote": "Pro Content License (aka One Design Use License) ... use Pro Content or Pro Template in a single Canva Design ... Each Pro Content License allows you to use the Content in one Canva Design, so you must pay to obtain a new license each time you wish to use the same piece of Content in a new Design ... If you have a subscription, then a new license is automatically issued to you each time you Export a new Design containing that Content.",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C22",
+      "product": "canva",
+      "section": "Template library and licensing",
+      "claim": "Canva's license limits unedited Pro Content in online or electronic publications to a maximum of 480,000 total pixels per Content file unless it is published through a Canva website endpoint or embedded from a Canva-hosted design.",
+      "quote": "The use of Pro Content in online or electronic publications, including web pages, blogs e-books and videos, is limited to a maximum of 480,000 total pixels (for example, 600px x 800px) per Content file where un-edited, unless the use is: 1. On a website published via the dedicated Canva Website publish endpoint; or 2. In a Canva-hosted design that is embedded on a third-party website, in which cases, the pixel limit shall not apply.",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C23",
+      "product": "canva",
+      "section": "Template library and licensing",
+      "claim": "Canva's Content License Agreement says Free Content can be used in templates for distribution or sale to third parties, but if a design contains Pro Content it cannot be used for those purposes.",
+      "quote": "Use the Free Content in templates for websites, social networking websites, documents, projects or otherwise for distribution and/or sale to third parties ... If your Canva Design contains any Pro Content, you can't use it for these purposes.",
+      "source_url": "https://www.canva.com/policies/content-license-agreement/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C24",
+      "product": "canva",
+      "section": "Template library and licensing",
+      "claim": "Canva's help on selling products says you can use Free and Pro Content to design and sell products, but cannot sell Free or Pro Content as stock content such as clipart files.",
+      "quote": "Canva's Content License Agreement does allow you to use both Canva Free and Pro Content to design and sell a range of products ... does not allow you to use Free or Pro Content to design and sell your own stock content (e.g. clipart files).",
+      "source_url": "https://www.canva.com/help/using-canva-to-create-products-for-sale/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C25",
+      "product": "canva",
+      "section": "Template library and licensing",
+      "claim": "Canva's help says templates must be an original design; templates with Pro Content can only be sold as Canva template links and not as PDFs or other file types, while templates using only Free Content and your own photos can be sold as PDFs.",
+      "quote": "The templates need to be an original design. ... You can only use Pro Content in template designs if they're shared as Canva template links ... You can't sell templates with Pro Content as a PDF or other file types, whether flattened or not. ... Zahir creates some invitation templates that only include Free Content and photos Zahir has taken himself and uploaded to Canva. This is allowed and Zahir can sell these templates as PDFs or as Canva template links.",
+      "source_url": "https://www.canva.com/help/using-canva-to-create-products-for-sale/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "C26",
+      "product": "canva",
+      "section": "Template library and licensing",
+      "claim": "Canva's help says you cannot print Free or Pro Content as-is.",
+      "quote": "You can't print Free or Pro Content as-is.",
+      "source_url": "https://www.canva.com/help/using-canva-to-create-products-for-sale/",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "notes": [
+    "Kittl pricing page FAQ (K08) and the Free plan help page (K02) state the Free plan is personal use only with no commercial rights; the pricing card text fetched on 2026-12-31 also included a 'Full commercial license' bullet under Free. This comparison relies on the FAQ, the Free plan help page and the licensing page, which all agree that commercial use is not included on Free.",
+    "Kittl's llms.txt pricing overview lists Expert at approximately $45/month monthly and $34/month billed annually, while the live pricing page card shows $49/month monthly and $39/month billed annually. The comparison uses the live pricing page figures for Pro and Expert (K03, K05) and cites llms.txt only for Max (K06), whose price card did not render in the text fetch.",
+    "Kittl's pricing page lists 'Trusted by 10M+ creatives'; no user-count or popularity figures from either vendor are used as evidence in the comparison.",
+    "Canva's pricing page displays Pro at US$18/month for one person and Business at US$25/month per person; Canva's plan comparison page (K03) explains those are month-to-month prices and gives the billed-yearly rates.",
+    "Kittl's export help documents artboard size, DPI, format, color profile and transparency settings but does not list a dedicated bleed setting; the page states this as an absence in the documentation, not as proof that no bleed workflow exists."
+  ]
+}

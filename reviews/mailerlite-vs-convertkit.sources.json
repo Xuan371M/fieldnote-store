@@ -1,0 +1,834 @@
+{
+  "page": "store/site/reviews/mailerlite-vs-convertkit.html",
+  "primary_keyword": "mailerlite vs convertkit",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan limits, automation, landing page, tagging/segmentation and deliverability facts were checked against MailerLite's and Kit's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on MailerLite's and Kit's official pricing, feature and help pages are included. Each claim records the source URL, checked date, the value displayed on the page and the quoted wording or feature names from the source. MailerLite's USD prices come from the pricing page's subscriber-tier slider data (monthly price and per-month price with yearly billing, which the page labels 'Billed yearly Save 10%'); the FAQ quotes for starting prices are included separately. Kit's displayed USD prices come from kit.com/pricing: the yearly-billing view is shown by default (Creator $33/mo with $390 billed annually; Pro $66/mo with $790 billed annually at 1,000 subscribers) and the monthly-billing values come from the same page's pricing data (Creator $39/mo; Pro $79/mo at 1,000 subscribers, with higher tiers from the slider data). Kit's feature matrix is the comparison table on kit.com/pricing. Kit's 99.8% delivery rate and 40% average open rate are Kit's own published marketing figures on its deliverability page, recorded here as vendor claims and not independently verified. Pros, cons and verdicts are editorial assessments based on these cited facts, not hands-on lab scores, user surveys or ratings.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:mailerlite:pricing}}",
+      "program": "MailerLite",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:kit:pricing}}",
+      "program": "Kit",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ml-free-subs",
+      "provider": "MailerLite",
+      "claim": "Free plan subscriber allowance",
+      "value": "Up to 250 subscribers",
+      "quote": "The Free plan is a generous way to get started, with a real taste of the full platform. You get up to 250 subscribers, 2 user seats, and 2,500 monthly emails, plus campaigns, automations, landing pages, and signup forms, along with all 3 email editors (Drag & drop, Custom HTML, and Simple).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-free-emails",
+      "provider": "MailerLite",
+      "claim": "Free plan monthly email sends",
+      "value": "2,500 monthly emails",
+      "quote": "250 subscribers / 2,500 monthly emails / Knowledge base support (Free plan card); Monthly email sends: 2,500 (Free column of the plan comparison table)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-free-seats",
+      "provider": "MailerLite",
+      "claim": "Free plan user seats",
+      "value": "2 user seats",
+      "quote": "User seats: Unlimited (Power), 3 (Comfort), 2 (Free); Free plan card: 2 user seats",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-free-automations",
+      "provider": "MailerLite",
+      "claim": "Free plan automations and workflow steps",
+      "value": "3 automations; 5 steps per workflow",
+      "quote": "Automations: Unlimited (Power), 50 (Comfort), 3 (Free); Automation steps per workflow: 100 (Power), 100 (Comfort), 5 (Free)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-free-landing",
+      "provider": "MailerLite",
+      "claim": "Free plan landing pages and forms",
+      "value": "2 landing pages; 3 signup forms",
+      "quote": "Yes. The Free plan includes 2 landing pages and 3 active forms, with free hosting and unlimited traffic. No credit card required.",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-free-digital",
+      "provider": "MailerLite",
+      "claim": "Free plan digital products and bookings",
+      "value": "1 digital product or booking",
+      "quote": "Sell digital products & bookings: Unlimited (Power), 5 (Comfort), 1 (Free); Free plan card: Free digital product or booking",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-free-support",
+      "provider": "MailerLite",
+      "claim": "Free plan support",
+      "value": "Knowledge base support",
+      "quote": "Knowledge base support (Free plan card)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-trial",
+      "provider": "MailerLite",
+      "claim": "Free trial terms",
+      "value": "14-day trial of paid features; no credit card required",
+      "quote": "Every new signup gets 14 days of free access to paid features, this is your trial, which is separate from the Free plan. When the 14 days are over, you move onto the Free plan automatically, at no cost and with no action needed. ... No credit card required.",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-yearly-discount",
+      "provider": "MailerLite",
+      "claim": "Yearly billing discount",
+      "value": "Save 10% billed yearly",
+      "quote": "Billed yearly Save 10%",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-price-500",
+      "provider": "MailerLite",
+      "claim": "Paid plan prices at 500 subscribers (USD)",
+      "value": "At 500 subscribers: Comfort $12/month or $10.80/month billed yearly; Power $25/month or $22.50/month billed yearly",
+      "quote": "Pricing tier 500 subscribers: Comfort USD $12/month ($10.80/month billed yearly); Power USD $25/month ($22.50/month billed yearly). FAQ: 'The Comfort plan (starting $12/month)' and 'The Power plan (starting $25/month)'.",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-price-1000",
+      "provider": "MailerLite",
+      "claim": "Paid plan prices at 1,000 subscribers (USD)",
+      "value": "At 1,000 subscribers: Comfort $19/month or $17.10/month billed yearly; Power $39/month or $35.10/month billed yearly",
+      "quote": "Pricing tier 1,000 subscribers: Comfort USD $19/month ($17.10/month billed yearly); Power USD $39/month ($35.10/month billed yearly).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-price-2500",
+      "provider": "MailerLite",
+      "claim": "Paid plan prices at 2,500 subscribers (USD)",
+      "value": "At 2,500 subscribers: Comfort $33/month or $29.70/month billed yearly; Power $49/month or $44.10/month billed yearly",
+      "quote": "Pricing tier 2,500 subscribers: Comfort USD $33/month ($29.70/month billed yearly); Power USD $49/month ($44.10/month billed yearly).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-price-5000",
+      "provider": "MailerLite",
+      "claim": "Paid plan prices at 5,000 subscribers (USD)",
+      "value": "At 5,000 subscribers: Comfort $49/month or $44.10/month billed yearly; Power $69/month or $62.10/month billed yearly",
+      "quote": "Pricing tier 5,000 subscribers: Comfort USD $49/month ($44.10/month billed yearly); Power USD $69/month ($62.10/month billed yearly).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-price-8000",
+      "provider": "MailerLite",
+      "claim": "Paid plan prices at 8,000 subscribers (USD)",
+      "value": "At 8,000 subscribers: Comfort $69/month or $62.10/month billed yearly; Power $99/month or $89.10/month billed yearly",
+      "quote": "Pricing tier 8,000 subscribers: Comfort USD $69/month ($62.10/month billed yearly); Power USD $99/month ($89.10/month billed yearly).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-price-10000",
+      "provider": "MailerLite",
+      "claim": "Paid plan prices at 10,000 subscribers (USD)",
+      "value": "At 10,000 subscribers: Comfort $89/month or $80.10/month billed yearly; Power $129/month or $116.10/month billed yearly",
+      "quote": "Pricing tier 10,000 subscribers: Comfort USD $89/month ($80.10/month billed yearly); Power USD $129/month ($116.10/month billed yearly).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-comfort-automations",
+      "provider": "MailerLite",
+      "claim": "Comfort plan automation allowance",
+      "value": "50 automations; 100 steps per workflow",
+      "quote": "Comfort plan card: 50 automations; Automation steps per workflow: 100 (Comfort)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-comfort-landing",
+      "provider": "MailerLite",
+      "claim": "Comfort plan landing pages and forms",
+      "value": "10 landing pages; 10 forms",
+      "quote": "Comfort plan card: 10 forms / 10 landing pages; Landing pages: 10 (Comfort); Signup forms: 10 (Comfort)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-comfort-seats",
+      "provider": "MailerLite",
+      "claim": "Comfort plan user seats",
+      "value": "3 user seats",
+      "quote": "Comfort plan card: 3 user seats; User seats: 3 (Comfort)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-comfort-emails",
+      "provider": "MailerLite",
+      "claim": "Comfort monthly email sends",
+      "value": "10x the subscriber tier each month",
+      "quote": "Comfort gives 10× the limit of your subscriber tier each month. The multiplier is based on the top of ...",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-comfort-features",
+      "provider": "MailerLite",
+      "claim": "Comfort plan feature set",
+      "value": "Full toolset with unlimited templates, dynamic emails, campaign auto-resend, multivariate testing, unsubscribe page builder, preference center, AI writing assistant and smart sending",
+      "quote": "The Comfort plan (starting $12/month) is the full toolset at the right size for solopreneurs and small teams. You get everything in Free, plus unlimited templates, dynamic emails, campaign auto-resend, multivariate testing, the unsubscribe page builder, preference center, AI writing assistant, smart sending, and more, with sensible sending and usage limits.",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-power-automations",
+      "provider": "MailerLite",
+      "claim": "Power plan automation allowance",
+      "value": "Unlimited automations; 100 steps per workflow; multiple automation triggers",
+      "quote": "Power plan card: Unlimited automations; Automation steps per workflow: 100 (Power); FAQ: The Power plan (starting $25/month) is for busy marketers with several revenue streams and sales funnels. You get everything in Comfort, plus unlimited user seats, automations, forms, digital products and bookings, multiple automation triggers, partner discounts, 24/7 live chat support, and unlimited sending up to 200,000 subscribers (fair use policy applies).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-power-landing",
+      "provider": "MailerLite",
+      "claim": "Power plan landing pages and forms",
+      "value": "Unlimited landing pages; unlimited forms",
+      "quote": "Power plan card: Unlimited forms / Unlimited landing pages; Landing pages: Unlimited (Power); Signup forms: Unlimited (Power)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-power-seats",
+      "provider": "MailerLite",
+      "claim": "Power plan user seats",
+      "value": "Unlimited user seats",
+      "quote": "Power plan card: Unlimited user seats",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-power-emails",
+      "provider": "MailerLite",
+      "claim": "Power plan monthly email sends",
+      "value": "Unlimited monthly emails",
+      "quote": "Power plan card: Unlimited monthly emails",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-power-support",
+      "provider": "MailerLite",
+      "claim": "Power plan support",
+      "value": "24/7 live chat support; live chat and email support",
+      "quote": "Power plan card: Live chat & email support; FAQ: 24/7 live chat support",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-enterprise",
+      "provider": "MailerLite",
+      "claim": "Enterprise plan",
+      "value": "Custom pricing; 200K+ subscribers; dedicated IP; deliverability support",
+      "quote": "Enterprise: Custom / 200K+ subscribers / Custom sending volume / Priority support / Dedicated IP / Deliverability support",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-active-billing",
+      "provider": "MailerLite",
+      "claim": "How subscribers are counted for billing",
+      "value": "Active subscribers only; unsubscribed and bounced subscribers do not count",
+      "quote": "Billing is based on the number of active subscribers in your account which includes anyone with an \"active\" status. To keep things fair, we don't count the same subscriber more than once even if they appear in multiple groups and subscribers who have unsubscribed or bounced don't count.",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-overage",
+      "provider": "MailerLite",
+      "claim": "What happens when a plan limit is exceeded",
+      "value": "Paid plans move to the next pricing tier and charge a prorated rate; Free pauses sending and new subscriber imports above 250 active subscribers",
+      "quote": "On a paid plan, going over your subscriber limit automatically moves you to the next pricing tier and your payment method is charged at a prorated rate. ... On the Free plan, going over 250 active subscribers pauses sending (campaigns and automations) and new subscriber imports until you're back under the limit or you upgrade",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-nonprofit",
+      "provider": "MailerLite",
+      "claim": "Nonprofit discount",
+      "value": "30% off any paid plan",
+      "quote": "Nonprofits: 30% off any paid plan",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-auto-builder",
+      "provider": "MailerLite",
+      "claim": "Automation builder style",
+      "value": "Drag-and-drop automation builder with clean panels and test sends",
+      "quote": "Build out your automation, from start to finish, with an intuitive drag and drop builder. This makes creating and editing your automation a cinch!",
+      "source_url": "https://www.mailerlite.com/features/automation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-auto-triggers",
+      "provider": "MailerLite",
+      "claim": "Automation triggers",
+      "value": "Abandons cart; buys a specific product; buys any product; buys from category; joins group; clicks a link; completes a form; updates field; date-based triggers",
+      "quote": "Triggers listed on the automation page: Abandons cart, Buys a specific product, Buys any product, Buys from category, Joins group, Clicks a link, Completes a form, Updates field, Date based triggers",
+      "source_url": "https://www.mailerlite.com/features/automation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-auto-multitrigger",
+      "provider": "MailerLite",
+      "claim": "Multi-trigger automations",
+      "value": "Up to 3 triggers per automation",
+      "quote": "Experience next-level targeting by setting up multiple triggers to activate an automation. Add up to 3 triggers for each automation, enabling multiple entry points for one automation.",
+      "source_url": "https://www.mailerlite.com/features/automation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-auto-templates",
+      "provider": "MailerLite",
+      "claim": "Automation templates",
+      "value": "Welcome sequences, abandoned carts, webinar invitations and more",
+      "quote": "Immediately get your hands on welcome sequences, abandoned carts, webinar invitations, and so much more!",
+      "source_url": "https://www.mailerlite.com/features/automation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-auto-test",
+      "provider": "MailerLite",
+      "claim": "Test automation emails",
+      "value": "Send automation emails to your inbox before activating",
+      "quote": "Send all your automation emails to your inbox so you can check everything is in order before you click Activate.",
+      "source_url": "https://www.mailerlite.com/features/automation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-auto-ab",
+      "provider": "MailerLite",
+      "claim": "A/B testing on the automation page",
+      "value": "Test up to 3 variations without test limits",
+      "quote": "You can test up to 3 variations without test limits.",
+      "source_url": "https://www.mailerlite.com/features/automation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-landing-sections",
+      "provider": "MailerLite",
+      "claim": "Prebuilt landing page sections",
+      "value": "70+ prebuilt sections",
+      "quote": "Mix and match 70+ prebuilt sections",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-landing-ab",
+      "provider": "MailerLite",
+      "claim": "Landing page A/B testing",
+      "value": "Test up to 5 landing page versions",
+      "quote": "Test up to 5 landing page versions by splitting traffic between them.",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-landing-heatmaps",
+      "provider": "MailerLite",
+      "claim": "Landing page analytics",
+      "value": "Heatmaps and Google Analytics ID support",
+      "quote": "See what people click with heatmaps, and add your Google Analytics ID for deeper insights.",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-landing-ai",
+      "provider": "MailerLite",
+      "claim": "AI landing page generator",
+      "value": "Turns a prompt into a complete page with copy and images",
+      "quote": "Tell our AI landing page generator what your page is for, like a webinar signup or a product launch, and get a complete page with copy and images in place.",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-landing-stripe",
+      "provider": "MailerLite",
+      "claim": "Selling from landing pages",
+      "value": "Product blocks with payments through Stripe",
+      "quote": "Add product blocks to sell digital products, subscriptions and physical items, with payments through Stripe.",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-landing-domains",
+      "provider": "MailerLite",
+      "claim": "Custom domains on landing pages",
+      "value": "Unlimited custom domains on Comfort",
+      "quote": "Comfort card on the landing page builder page: Unlimited custom domains",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-landing-comfort-tools",
+      "provider": "MailerLite",
+      "claim": "Comfort landing page tools",
+      "value": "A/B split testing, click heatmap, AI writing assistant, email automation",
+      "quote": "Comfort card: 10 landing pages / Sell digital products & subscriptions / Unlimited custom domains / Unlimited newsletter templates / Email automation / A/B split testing / Click heatmap / AI writing assistant",
+      "source_url": "https://www.mailerlite.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-seg-groups",
+      "provider": "MailerLite",
+      "claim": "Tagging / groups",
+      "value": "Group (tagging) feature for customizable groups",
+      "quote": "Segment based on subscriber's interests and behaviors using our group (tagging) feature to build customizable groups tailored to your needs.",
+      "source_url": "https://www.mailerlite.com/features/segmentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-seg-prebuilt",
+      "provider": "MailerLite",
+      "claim": "Prebuilt segment templates",
+      "value": "Segments library of 7 pre-built templates",
+      "quote": "MailerLite makes targeting easy with a Segments library of 7 pre-built templates that automatically categorize your subscribers by engagement, geography, or time zone.",
+      "source_url": "https://www.mailerlite.com/features/segmentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-seg-auto",
+      "provider": "MailerLite",
+      "claim": "Segment updates",
+      "value": "Automatically updates each segment as the list grows",
+      "quote": "MailerLite automatically updates each segment as you grow your list.",
+      "source_url": "https://www.mailerlite.com/features/segmentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-seg-tags-unlimited",
+      "provider": "MailerLite",
+      "claim": "Interest groups (tags) and dynamic segments limits",
+      "value": "Unlimited on Free, Comfort and Power",
+      "quote": "Interest groups (tags): Unlimited (Power), Unlimited (Comfort), Unlimited (Free); Dynamic segments: Unlimited (Power), Unlimited (Comfort), Unlimited (Free)",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-seg-fb",
+      "provider": "MailerLite",
+      "claim": "Facebook custom audiences",
+      "value": "Sync subscriber segments with Facebook custom audiences",
+      "quote": "Sync subscriber segments with Facebook custom audiences.",
+      "source_url": "https://www.mailerlite.com/features/segmentation",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-inbox-report",
+      "provider": "MailerLite",
+      "claim": "Inbox insights and placement report availability",
+      "value": "Paid feature on Comfort and Power plans",
+      "quote": "Inbox insights and placement report is a paid feature available on the Comfort and Power plans.",
+      "source_url": "https://www.mailerlite.com/help/how-to-generate-an-inbox-insights-and-placement-report",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-inbox-providers",
+      "provider": "MailerLite",
+      "claim": "Email providers tracked in placement reports",
+      "value": "Gmail, Outlook, Microsoft 365, Yahoo, AOL, Mail.com, GMX, Zoho Mail, WP, Interia, Onet",
+      "quote": "Currently, these email providers are being tracked: Gmail, Outlook, Microsoft 365, Yahoo, AOL, Mail.com, GMX, Zoho Mail, WP, Interia, and Onet.",
+      "source_url": "https://www.mailerlite.com/help/how-to-generate-an-inbox-insights-and-placement-report",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-inbox-factors",
+      "provider": "MailerLite",
+      "claim": "Deliverability score factors",
+      "value": "Links, Domain, Content, Plain text version, Code",
+      "quote": "Links, Domain, Content, Plain text version, and Code are considered.",
+      "source_url": "https://www.mailerlite.com/help/how-to-generate-an-inbox-insights-and-placement-report",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-inbox-description",
+      "provider": "MailerLite",
+      "claim": "Inbox insights report purpose",
+      "value": "Pre-send deliverability check inside the campaign builder",
+      "quote": "Inbox insights and placement report is a pre-send deliverability check within the campaign builder. It scans your email for factors that affect deliverability and analyzes whether your campaign is likely to land in the inbox or the spam folder across major providers.",
+      "source_url": "https://www.mailerlite.com/help/how-to-generate-an-inbox-insights-and-placement-report",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-domain-auth",
+      "provider": "MailerLite",
+      "claim": "Domain authentication requirement",
+      "value": "Required when using a custom domain for sending; new accounts can send first campaigns during the 14-day trial without authenticating",
+      "quote": "In light of Google and Yahoo's new sender requirements for email senders, it is required to authenticate your domain if you are using a custom domain for sending. New MailerLite accounts can send their first campaigns without authenticating a domain during the 14 day trial period only.",
+      "source_url": "https://www.mailerlite.com/help/how-to-verify-and-authenticate-your-domain",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ml-mailercheck",
+      "provider": "MailerLite",
+      "claim": "MailerCheck email verification tool",
+      "value": "Instant email verification to clean and optimize a list",
+      "quote": "MailerCheck's instant verification cleans and optimizes your list in 3 simple steps. See if an email is valid and reach the inbox.",
+      "source_url": "https://www.mailerlite.com/features/email-verifier",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-rename",
+      "provider": "Kit",
+      "claim": "Kit is the current name of ConvertKit",
+      "value": "ConvertKit is now Kit",
+      "quote": "ConvertKit is now Kit—the email-first operating system for creators who mean business.",
+      "source_url": "https://kit.com/resources/blog/convertkit-is-now-kit",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-free-price",
+      "provider": "Kit",
+      "claim": "Free plan price and subscriber allowance",
+      "value": "$0/mo; up to 10,000 subscribers",
+      "quote": "Free / $0/mo / Free—up to 10,000 subscribers / For creators just starting out; feature matrix: Subscribers — Free: Up to 10,000",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-free-landing",
+      "provider": "Kit",
+      "claim": "Free plan landing pages and opt-in forms",
+      "value": "Unlimited landing pages; unlimited opt-in forms",
+      "quote": "Feature matrix: Create landing pages — Free: Unlimited; Create email opt-in forms — Free: Unlimited",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-free-tags",
+      "provider": "Kit",
+      "claim": "Free plan tagging and segmentation",
+      "value": "Subscriber tagging and subscriber segmentation included on Free",
+      "quote": "Feature matrix: Subscriber tagging — Free: included; Subscriber segmentation — Free: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-free-no-auto",
+      "provider": "Kit",
+      "claim": "Free plan automation availability",
+      "value": "Visual automation builder and automated email sequences are not included on Free",
+      "quote": "Feature matrix: Visual automation builder — Free: not included; Automated email sequences — Free: not included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-users",
+      "provider": "Kit",
+      "claim": "User seats by plan",
+      "value": "Free 1; Creator 2; Pro Unlimited",
+      "quote": "Feature matrix: Users — Free: 1; Creator: 2; Pro: Unlimited",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-trial",
+      "provider": "Kit",
+      "claim": "Free trial and migration",
+      "value": "14-day free trial; no credit card required; free migrations",
+      "quote": "14-day free trial. No credit card required. Free migrations.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-price-1000-creator",
+      "provider": "Kit",
+      "claim": "Creator plan price at 1,000 subscribers (USD)",
+      "value": "At 1,000 subscribers: Creator $39/month billed monthly or $33/month billed yearly ($390 billed annually; save $78 per year)",
+      "quote": "Creator: $33/mo; $390 billed annually—Save $78 per year; For 1,000 email subscribers. Monthly billing view: $39/mo (data-tier creator, data-cycle monthly).",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-price-1000-pro",
+      "provider": "Kit",
+      "claim": "Pro plan price at 1,000 subscribers (USD)",
+      "value": "At 1,000 subscribers: Pro $79/month billed monthly or $66/month billed yearly ($790 billed annually; save $158 per year)",
+      "quote": "Pro: $66/mo; $790 billed annually—Save $158 per year; For 1,000 email subscribers. Monthly billing view: $79/mo (data-tier pro, data-cycle monthly).",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-price-3k",
+      "provider": "Kit",
+      "claim": "Paid plan prices for 1,001–3,000 subscribers (USD monthly billing)",
+      "value": "For 1,001–3,000 subscribers: Creator $59/month; Pro $99/month",
+      "quote": "Pricing slider data on kit.com/pricing: creator {monthly: 59, min: 1001, max: 3000}; pro {monthly: 99, min: 1001, max: 3000}.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-price-5k",
+      "provider": "Kit",
+      "claim": "Paid plan prices for 3,001–5,000 subscribers (USD monthly billing)",
+      "value": "For 3,001–5,000 subscribers: Creator $89/month; Pro $139/month",
+      "quote": "Pricing slider data on kit.com/pricing: creator {monthly: 89, min: 3001, max: 5000}; pro {monthly: 139, min: 3001, max: 5000}.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-price-8k",
+      "provider": "Kit",
+      "claim": "Paid plan prices for 5,001–8,000 subscribers (USD monthly billing)",
+      "value": "For 5,001–8,000 subscribers: Creator $119/month; Pro $169/month",
+      "quote": "Pricing slider data on kit.com/pricing: creator {monthly: 119, min: 5001, max: 8000}; pro {monthly: 169, min: 5001, max: 8000}.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-price-10k",
+      "provider": "Kit",
+      "claim": "Paid plan prices for 8,001–10,000 subscribers (USD monthly billing)",
+      "value": "For 8,001–10,000 subscribers: Creator $139/month; Pro $189/month",
+      "quote": "Pricing slider data on kit.com/pricing: creator {monthly: 139, min: 8001, max: 10000}; pro {monthly: 189, min: 8001, max: 10000}.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-subscribers-unlimited",
+      "provider": "Kit",
+      "claim": "Paid plan subscriber allowance",
+      "value": "Unlimited on Creator and Pro (custom plan past 500,000 subscribers)",
+      "quote": "Feature matrix: Subscribers — Creator/Pro: Unlimited; tooltip: Growing past 500,000 subscribers? We'll build a custom plan for your list.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-creator-auto",
+      "provider": "Kit",
+      "claim": "Creator plan automation features",
+      "value": "Visual automation builder Unlimited; automated email sequences included; visual automation template library Unlimited",
+      "quote": "Feature matrix: Visual automation builder — Creator: Unlimited; Automated email sequences — Creator: included; Visual automation template library — Creator: Unlimited",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-pro-auto",
+      "provider": "Kit",
+      "claim": "Pro plan automation features",
+      "value": "Visual automation builder Unlimited; automated email sequences included",
+      "quote": "Feature matrix: Visual automation builder — Pro: Unlimited; Automated email sequences — Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-branding",
+      "provider": "Kit",
+      "claim": "Remove Kit branding",
+      "value": "Included on Creator and Pro",
+      "quote": "Feature matrix: Remove Kit branding — Creator: included; Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-ab",
+      "provider": "Kit",
+      "claim": "A/B split testing by plan",
+      "value": "Free and Creator: 2 subject lines; Pro: 5 subject lines; Advanced A/B split testing on Pro",
+      "quote": "Feature matrix: A/B split testing — Free: 2 subject lines; Creator: 2 subject lines; Pro: 5 subject lines; Advanced A/B split testing — Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-deliverability-reporting",
+      "provider": "Kit",
+      "claim": "Deliverability reporting availability",
+      "value": "Pro only",
+      "quote": "Feature matrix: Deliverability reporting — Pro: included. Tooltip: Catch deliverability issues before they hurt your revenue—see exactly which email providers or segments are underperforming.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-custom-tracking",
+      "provider": "Kit",
+      "claim": "Custom tracking domain availability",
+      "value": "Pro only (not included on Creator)",
+      "quote": "Feature matrix: Custom tracking domain — Creator: not included; Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-engagement",
+      "provider": "Kit",
+      "claim": "Engagement and audience analytics",
+      "value": "Subscriber engagement scoring, Subscriber Signals and Engagement analytics on Pro",
+      "quote": "Feature matrix: Subscriber engagement scoring — Pro: included; Subscriber Signals — Pro: included (available once your paid Pro plan begins); Engagement analytics — Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-support",
+      "provider": "Kit",
+      "claim": "Support by plan",
+      "value": "Free: Email support; Creator: 24/7 support (email & chat); Pro: 24/7 priority support (email & chat)",
+      "quote": "Feature matrix: Product support — Free: Email support; Creator: 24/7 support (email & chat); Pro: 24/7 priority support (email & chat)",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-migration",
+      "provider": "Kit",
+      "claim": "Free migration from another platform",
+      "value": "Included on Creator and Pro",
+      "quote": "Feature matrix: Free migration from another platform — Creator: included; Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-apps",
+      "provider": "Kit",
+      "claim": "Apps, MCP and RSS campaigns",
+      "value": "100+ direct apps, Kit MCP and RSS Campaigns on Creator and Pro",
+      "quote": "Feature matrix: 100+ direct apps — Creator/Pro: included; Kit MCP — Creator/Pro: included; RSS Campaigns — Creator/Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-landing-all",
+      "provider": "Kit",
+      "claim": "Landing page features on all plans",
+      "value": "Landing page and form templates, customizable domain, opt-in incentives and unlimited traffic",
+      "quote": "Feature matrix: Landing page and form templates — all plans included; Customizable domain — all plans included; Deliver opt-in incentives — all plans included; Unlimited traffic — all plans included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-landing-copy",
+      "provider": "Kit",
+      "claim": "Landing pages in Kit",
+      "value": "Flexible, on-brand landing pages created directly in Kit with no coding or third-party tools required",
+      "quote": "Create flexible, on-brand landing pages directly in Kit and connect every new subscriber to the rest of your setup automatically—no coding or third-party tools required.",
+      "source_url": "https://kit.com/features/landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-auto-builder",
+      "provider": "Kit",
+      "claim": "Visual automation builder",
+      "value": "Drag-and-drop builder for multi-step automations and clear visual workflows",
+      "quote": "Build multi-step automations with a drag-and-drop builder that turns complex funnels into clear visual workflows.",
+      "source_url": "https://kit.com/features/automations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-auto-triggers",
+      "provider": "Kit",
+      "claim": "Automation triggers",
+      "value": "Signs up, clicks a link, buys a product, goes inactive, or meets custom criteria",
+      "quote": "Trigger automated workflows when someone signs up, clicks a link, buys a product, goes inactive, or meets any custom criteria you design.",
+      "source_url": "https://kit.com/features/automations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-auto-branches",
+      "provider": "Kit",
+      "claim": "Branching and personalization",
+      "value": "Conditional content paths; send emails, apply tags, adjust segments or create delays",
+      "quote": "Use conditional content to create different paths based on how subscribers engage—so every person moves into the right sequence automatically. ... Send emails, apply tags, adjust segments, or create delays that move subscribers through funnels that feel tailored and personal.",
+      "source_url": "https://kit.com/features/automations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-auto-templates",
+      "provider": "Kit",
+      "claim": "Automation templates",
+      "value": "Pre-built workflows for welcomes, launches, evergreen funnels and course delivery",
+      "quote": "Launch faster with pre-built workflows for welcomes, launches, evergreen funnels, and course delivery.",
+      "source_url": "https://kit.com/features/automations",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-segmentation",
+      "provider": "Kit",
+      "claim": "Segmentation method",
+      "value": "Segment subscribers by grouping tags in the same category",
+      "quote": "Segment subscribers by grouping tags in the same category to personalize your communications.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-deliverability-claim",
+      "provider": "Kit",
+      "claim": "Kit's published deliverability and open-rate figures (vendor claims, not independently verified)",
+      "value": "99.8% delivery rate; 40% average open rate",
+      "quote": "Kit has an extremely high delivery rate of 99.8% and a healthy reputation with email providers which means your emails are more likely to end up in the inbox – where they belong. ... Last month, Kit sent over a billion messages with a delivery rate of 99.8%. ... 40% Average open rate",
+      "source_url": "https://kit.com/features/deliverability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-concierge",
+      "provider": "Kit",
+      "claim": "Growth Concierge team",
+      "value": "Pro: quarterly performance audits and access to in-house email strategist, deliverability specialist and solutions team",
+      "quote": "Feature matrix: Growth Concierge team — Pro: included. Tooltip: Get quarterly performance audits and direct access to our in-house email strategist, deliverability specialist, and solutions team, so you always have an action plan.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-commerce",
+      "provider": "Kit",
+      "claim": "Commerce features on all plans",
+      "value": "Sell digital products, paid newsletters, recurring subscriptions and virtual tip jars; transaction fees 3.5% + 30c",
+      "quote": "Feature matrix: Sell digital products — all plans included; Run paid newsletters — all plans included; Sell recurring subscriptions — all plans included; Set up virtual tip jars — all plans included; Low transaction fees — Free/Creator/Pro: 3.5% + 30c",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-paid-recommendations",
+      "provider": "Kit",
+      "claim": "Paid Recommendations and sponsorships",
+      "value": "Paid Recommendations, Newsletter sponsorships and Abandon checkout on Creator and Pro; Paid Recommendations fee 23.5%",
+      "quote": "Feature matrix: Paid Recommendations — Creator/Pro: included; Paid Recommendations fees — Creator/Pro: 23.5%; Newsletter sponsorships — Creator/Pro: included; Abandon checkout — Creator/Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-facebook-audiences",
+      "provider": "Kit",
+      "claim": "Facebook custom audiences",
+      "value": "Pro only",
+      "quote": "Feature matrix: Facebook custom audiences — Pro: included",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-referral",
+      "provider": "Kit",
+      "claim": "Newsletter referral system",
+      "value": "Pro: free SparkLoop plan (worth $99/mo) for a reward referral program",
+      "quote": "Feature matrix: Newsletter referral system — Pro: included. Tooltip: Get a free SparkLoop plan (worth $99/mo) to build a reward referral program to drive newsletter growth.",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Maintenance Plan Calculator — Free Website Care Plan Pricing Tool | Fieldnote</title>
+<meta name="description" content="Free web maintenance plan pricing calculator: enter monthly hours, plugin and hosting costs, updates, backups and a support buffer to see the suggested monthly price per site, profit, margin and effective hourly rate. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/web-maintenance-plan-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Web Maintenance Plan Calculator — Free Website Care Plan Pricing Tool | Fieldnote">
+<meta property="og:description" content="Free web maintenance plan pricing calculator: enter monthly hours, plugin and hosting costs, updates, backups and a support buffer to see the suggested monthly price per site, profit, margin and effective hourly rate. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/web-maintenance-plan-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Web Maintenance Plan Calculator — Free Website Care Plan Pricing Tool | Fieldnote">
+<meta name="twitter:description" content="Free web maintenance plan pricing calculator: enter monthly hours, plugin and hosting costs, updates, backups and a support buffer to see the suggested monthly price per site, profit, margin and effective hourly rate. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:14px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary .s strong{color:#fff}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-size:13px;background:#F1EDE5;padding:1px 5px;border-radius:5px;color:var(--ink)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .card,.cta-card2{padding:16px 14px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Free tools</a><span>/</span><span>Web Maintenance Plan Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Website care plan calculator · No sign-up</div>
+      <h1>Web Maintenance Plan Calculator</h1>
+      <p class="lede">Enter your monthly maintenance hours, plugin and hosting costs, update and backup time, support buffer, target margin and payment fees to see the suggested monthly price per site, monthly and annual profit, cost per site and your effective hourly revenue.</p>
+      <p class="hero-note">Every input is editable and the defaults are a common starting point, not a quote: 4 monthly maintenance hours across 1 site at an $85 hourly rate, $18 hosting, $4 plugin licences and $5 backup and monitoring tools per site; 3 plugin updates at 10 minutes each, 4 backup checks at 6 minutes plus a 15-minute restore test per site, 1 support request at 20 minutes with a 25% buffer, a 40% target margin and 3% payment fees. Hosting, plugin licences, update times and client support vary by site and host — enter the numbers from your own invoices, hosting plan and time log. The tool runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your maintenance plan</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Monthly hours</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="monthly-hours">Monthly maintenance hours</label>
+              <input id="monthly-hours" type="number" inputmode="decimal" step="0.25" min="0" value="4" placeholder="4">
+              <span class="hint">Planned proactive hours a month across all sites on the plan: reports, health checks, small fixes and admin.</span>
+            </div>
+            <div class="field">
+              <label for="hourly-rate">Hourly rate ($/hr)</label>
+              <input id="hourly-rate" type="number" inputmode="decimal" step="0.01" min="0.01" value="85" placeholder="85.00">
+              <span class="hint">What your time is worth per hour — your billable rate or internal cost rate.</span>
+            </div>
+            <div class="field">
+              <label for="sites">Sites covered by the plan</label>
+              <input id="sites" type="number" inputmode="numeric" step="1" min="1" value="1" placeholder="1">
+              <span class="hint">How many websites this monthly plan covers.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Plugin and hosting costs</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="hosting-cost">Hosting per site ($/mo)</label>
+              <input id="hosting-cost" type="number" inputmode="decimal" step="0.01" min="0" value="18" placeholder="18.00">
+              <span class="hint">Managed hosting or server cost you pay per site each month. Enter 0 if the client pays the host directly.</span>
+            </div>
+            <div class="field">
+              <label for="plugin-cost">Plugin / theme licences per site ($/mo)</label>
+              <input id="plugin-cost" type="number" inputmode="decimal" step="0.01" min="0" value="4" placeholder="4.00">
+              <span class="hint">Annual licences divided by 12 — page builder, forms, security, SEO or backup plugins you supply.</span>
+            </div>
+            <div class="field">
+              <label for="tools-cost">Backup storage &amp; monitoring per site ($/mo)</label>
+              <input id="tools-cost" type="number" inputmode="decimal" step="0.01" min="0" value="5" placeholder="5.00">
+              <span class="hint">Off-site backup storage, uptime monitoring, CDN or security scanning tools per site. Enter 0 if none.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="updates-per-site">Plugin / theme updates per site per month</label>
+              <input id="updates-per-site" type="number" inputmode="decimal" step="1" min="0" value="3" placeholder="3">
+              <span class="hint">Average update batches you apply to each site in a month. Enter 0 if updates are handled elsewhere.</span>
+            </div>
+            <div class="field">
+              <label for="minutes-per-update">Minutes per update</label>
+              <input id="minutes-per-update" type="number" inputmode="decimal" step="1" min="0" value="10" placeholder="10">
+              <span class="hint">Time to stage, apply, test and record one update batch, including a quick check of key pages.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Support buffer</div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="backups-per-site">Backup checks per site per month</label>
+              <input id="backups-per-site" type="number" inputmode="decimal" step="1" min="0" value="4" placeholder="4">
+              <span class="hint">How often you verify that a backup ran and looks healthy each month.</span>
+            </div>
+            <div class="field">
+              <label for="minutes-per-backup">Minutes per backup check</label>
+              <input id="minutes-per-backup" type="number" inputmode="decimal" step="1" min="0" value="6" placeholder="6">
+              <span class="hint">Time to confirm the backup, check the log and note the result.</span>
+            </div>
+            <div class="field">
+              <label for="restore-minutes">Restore test minutes per site per month</label>
+              <input id="restore-minutes" type="number" inputmode="decimal" step="1" min="0" value="15" placeholder="15">
+              <span class="hint">Monthly test restore to a staging copy or local environment to prove the backup works.</span>
+            </div>
+          </div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="support-requests">Support requests per site per month</label>
+              <input id="support-requests" type="number" inputmode="decimal" step="0.1" min="0" value="1" placeholder="1">
+              <span class="hint">Average client emails, content tweaks or small requests each site generates in a month.</span>
+            </div>
+            <div class="field">
+              <label for="minutes-per-request">Minutes per support request</label>
+              <input id="minutes-per-request" type="number" inputmode="decimal" step="1" min="0" value="20" placeholder="20">
+              <span class="hint">Average time to read, handle, reply and log one request.</span>
+            </div>
+            <div class="field">
+              <label for="support-buffer">Support buffer (%)</label>
+              <input id="support-buffer" type="number" inputmode="decimal" step="1" min="0" max="200" value="25" placeholder="25">
+              <span class="hint">Extra share of support time to plan for busy months and unexpected issues. Enter 0 for no buffer.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Margin and payment fees</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="target-margin">Target profit margin (%)</label>
+              <input id="target-margin" type="number" inputmode="decimal" step="1" min="0" max="95" value="40" placeholder="40">
+              <span class="hint">Share of the price you want left after every cost and payment fee.</span>
+            </div>
+            <div class="field">
+              <label for="fee-pct">Payment processing fees (%)</label>
+              <input id="fee-pct" type="number" inputmode="decimal" step="0.05" min="0" max="99" value="3" placeholder="3">
+              <span class="hint">Card, PayPal or invoice fees taken from the payment. Enter 0 if the client pays by bank transfer.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:14px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="starter" aria-pressed="true">Care plan starter</button>
+              <button type="button" class="preset-btn" data-preset="agency">Small agency · 5 sites</button>
+              <button type="button" class="preset-btn" data-preset="ecommerce">E-commerce care · 2 sites</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate plan price</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your maintenance plan price</h2>
+          <p class="panel-sub" id="results-sub">For 4 monthly maintenance hours across 1 site at an $85.00 hourly rate, $18.00 hosting, $4.00 plugin licences and $5.00 backup and monitoring tools per site, 3 updates at 10 minutes, 4 backup checks at 6 minutes plus 15 restore-test minutes, 1 support request at 20 minutes with a 25% buffer, a 40% target margin and 3% payment fees.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Suggested price per site</div>
+              <div class="v" id="out-price">—</div>
+              <div class="s" id="out-price-sub">Monthly price for your target margin after payment fees</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Monthly profit</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">Across every site after labour, software and payment fees</div>
+            </div>
+            <div class="stat">
+              <div class="k">Gross margin</div>
+              <div class="v" id="out-margin">—</div>
+              <div class="s" id="out-margin-sub">Monthly profit ÷ monthly revenue</div>
+            </div>
+            <div class="stat">
+              <div class="k">Hours per site per month</div>
+              <div class="v" id="out-hours">—</div>
+              <div class="s" id="out-hours-sub">Maintenance, updates, backups and support with buffer</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost per site per month</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">Labour plus hosting, plugin licences and tools</div>
+            </div>
+            <div class="stat">
+              <div class="k">Annual profit</div>
+              <div class="v" id="out-annual">—</div>
+              <div class="s" id="out-annual-sub">Monthly profit × 12 at these inputs</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Web maintenance plan price breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Monthly maintenance hours (plan total)</td><td class="num" id="bd-maint-total">—</td></tr>
+                <tr><td>Maintenance hours per site</td><td class="num" id="bd-maint">—</td></tr>
+                <tr><td>Plugin / theme update hours per site <span id="bd-updates-rate"></span></td><td class="num" id="bd-updates">—</td></tr>
+                <tr><td>Backup checks and restore test hours per site</td><td class="num" id="bd-backups">—</td></tr>
+                <tr><td>Support hours per site <span id="bd-support-rate"></span></td><td class="num" id="bd-support">—</td></tr>
+                <tr><td>Support buffer hours per site <span id="bd-buffer-rate"></span></td><td class="num" id="bd-buffer">—</td></tr>
+                <tr class="sub"><td>Total hours per site per month</td><td class="num" id="bd-total-hours-site">—</td></tr>
+                <tr><td>Sites covered</td><td class="num" id="bd-sites">—</td></tr>
+                <tr class="sub"><td>Total hours across all sites per month</td><td class="num" id="bd-total-hours">—</td></tr>
+                <tr><td>Labour cost per site <span id="bd-rate"></span></td><td class="num" id="bd-labor-site">—</td></tr>
+                <tr><td>Hosting per site</td><td class="num" id="bd-hosting">—</td></tr>
+                <tr><td>Plugin / theme licences per site</td><td class="num" id="bd-plugins">—</td></tr>
+                <tr><td>Backup storage and monitoring per site</td><td class="num" id="bd-tools">—</td></tr>
+                <tr><td>Software and tools subtotal per site</td><td class="num" id="bd-software-site">—</td></tr>
+                <tr class="sub"><td>Total cost per site per month</td><td class="num" id="bd-cost-site">—</td></tr>
+                <tr><td>Total cost across all sites per month</td><td class="num" id="bd-total-cost">—</td></tr>
+                <tr><td>Target profit margin</td><td class="num" id="bd-margin-rate">—</td></tr>
+                <tr><td>Payment processing fee</td><td class="num" id="bd-fee-rate">—</td></tr>
+                <tr class="total"><td>Suggested price per site per month</td><td class="num" id="bd-price-site">—</td></tr>
+                <tr><td>Monthly revenue across all sites</td><td class="num" id="bd-revenue">—</td></tr>
+                <tr><td>Payment processing fees per month</td><td class="num" id="bd-fees">—</td></tr>
+                <tr class="total"><td>Monthly profit (revenue − fees − total cost)</td><td class="num" id="bd-profit">—</td></tr>
+                <tr><td>Gross margin (monthly profit ÷ monthly revenue)</td><td class="num" id="bd-margin">—</td></tr>
+                <tr><td>Annual profit (monthly profit × 12)</td><td class="num" id="bd-annual-profit">—</td></tr>
+                <tr><td>Break-even price per site per month</td><td class="num" id="bd-breakeven">—</td></tr>
+                <tr><td>Effective revenue per delivered hour</td><td class="num" id="bd-eff-hourly">—</td></tr>
+                <tr><td>Profit per delivered hour</td><td class="num" id="bd-profit-hour">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates based on the settings you enter. Hosting prices, plugin licences, update times, support demand and payment fees vary by host, site and client — check your own invoices, contracts and time log before quoting. This tool is general information, not financial, tax or legal advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the web maintenance plan calculator works</h2><span>Formulas, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Monthly hours</h3>
+          <p><strong>Monthly maintenance hours</strong> are the planned proactive hours you spend across every site on the plan — reports, health checks, small fixes and admin. The calculator spreads them across the sites you cover:</p>
+          <p><code>Maintenance hours per site = monthly maintenance hours ÷ sites covered</code></p>
+          <p><code>Plugin update hours per site = updates per site × minutes per update ÷ 60</code></p>
+          <p><code>Backup hours per site = (backup checks per site × minutes per backup + restore test minutes) ÷ 60</code></p>
+          <p>Keeping maintenance hours as a plan total matches how most care plans work: one monthly block of time shared across a client's sites.</p>
+        </div>
+        <div class="card">
+          <h3>Plugin and hosting costs</h3>
+          <p><code>Software cost per site = hosting + plugin / theme licences + backup storage and monitoring tools</code></p>
+          <p><code>Labour cost per site = total hours per site × hourly rate</code></p>
+          <p><code>Cost per site = labour cost per site + software cost per site</code></p>
+          <p><code>Total cost per month = cost per site × sites covered</code></p>
+          <p>Enter the hosting, licence and tool costs you actually pay each month. If a client pays the host directly, set hosting to 0; if you resell hosting at cost, enter what it costs you.</p>
+        </div>
+        <div class="card">
+          <h3>Support buffer and price</h3>
+          <p><code>Support hours per site = support requests per site × minutes per request ÷ 60</code></p>
+          <p><code>Buffer hours per site = support hours per site × support buffer %</code></p>
+          <p><code>Total hours per site = maintenance + updates + backups + support + buffer</code></p>
+          <p><code>Suggested price per site = cost per site ÷ (1 − target margin % − payment fee %)</code></p>
+          <p><code>Monthly revenue = suggested price per site × sites covered</code>; <code>Payment fees = monthly revenue × payment fee %</code></p>
+          <p><code>Monthly profit = monthly revenue − payment fees − total cost per month</code>; <code>Gross margin = monthly profit ÷ monthly revenue</code></p>
+          <p><code>Break-even price per site = cost per site ÷ (1 − payment fee %)</code>; <code>Effective revenue per delivered hour = monthly revenue ÷ total hours</code> (shown as — when no hours are scheduled)</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li><strong>Your numbers, not ours.</strong> Defaults are an editable example: 4 monthly hours across 1 site, $85 an hour, $18 hosting, $4 plugin licences, $5 tools, 3 updates at 10 minutes, 4 backup checks at 6 minutes, 15 restore-test minutes, 1 support request at 20 minutes, a 25% buffer, 40% margin and 3% fees. Hosting, licences, update times and support demand differ by site and host.</li>
+            <li><strong>Time estimates are averages.</strong> One average update batch, backup check and support request is modeled. Fragile sites, big version jumps and emergency fixes take longer — the support buffer and your own time log are the place to allow for that.</li>
+            <li><strong>Payment fees apply to revenue.</strong> The fee is charged on the full price, so the price is grossed up to keep your target margin after fees. Flat per-transaction fees are not modeled separately; fold an estimate into the fee % if your processor charges a fixed amount.</li>
+            <li><strong>Margin is after payment fees.</strong> Because the fee is subtracted before profit, the suggested price solves <code>price × (1 − fee %) − cost = margin % × price</code>.</li>
+            <li><strong>Not modeled:</strong> your own taxes and income tax, client onboarding and migration time, emergency out-of-plan work, software price changes, bad debts, or the cost of your own tools (accounting, project management, password manager). Add those on top of the cost base if you want a fully loaded price.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two care plans you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: care plan starter (1 site)</h3>
+          <p>4 monthly maintenance hours across 1 site at $85.00 an hour; $18.00 hosting, $4.00 plugin licences and $5.00 backup and monitoring tools per site; 3 updates at 10 minutes, 4 backup checks at 6 minutes plus 15 restore-test minutes; 1 support request at 20 minutes with a 25% buffer; 40% target margin; 3% payment fees.</p>
+          <ul>
+            <li>Update hours per site: 3 × 10 ÷ 60 = <strong>0.50 h</strong></li>
+            <li>Backup and restore hours per site: (4 × 6 + 15) ÷ 60 = <strong>0.65 h</strong></li>
+            <li>Support hours per site: 1 × 20 ÷ 60 = <strong>0.33 h</strong>; buffer: 0.3333 × 25% = <strong>0.08 h</strong></li>
+            <li>Total hours per site: 4 + 0.50 + 0.65 + 0.3333 + 0.0833 = <strong>5.57 h</strong> a month</li>
+            <li>Labour cost per site: 5.5667 × $85.00 = <strong>$473.17</strong>; software: $18.00 + $4.00 + $5.00 = <strong>$27.00</strong></li>
+            <li>Total cost per site: <strong>$500.17</strong> a month</li>
+            <li>Suggested price per site: $500.17 ÷ (1 − 0.40 − 0.03) = $500.17 ÷ 0.57 = <strong>$877.49</strong></li>
+            <li>Monthly revenue $877.49; payment fees: $877.49 × 3% = <strong>$26.32</strong></li>
+            <li>Monthly profit: $877.49 − $26.32 − $500.17 = <strong>$350.99</strong> (40.0% gross margin); annual profit: <strong>$4,211.93</strong></li>
+            <li>Break-even price per site: $500.17 ÷ 0.97 = <strong>$515.64</strong>; effective revenue per delivered hour: $877.49 ÷ 5.5667 = <strong>$157.63</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: small agency plan (5 sites)</h3>
+          <p>10 monthly maintenance hours across 5 sites at $95.00 an hour; $15.00 hosting, $5.00 plugin licences and $4.00 tools per site; 4 updates at 12 minutes, 4 backup checks at 5 minutes plus 10 restore-test minutes; 1.5 support requests at 18 minutes with a 30% buffer; 45% target margin; 3% payment fees.</p>
+          <ul>
+            <li>Maintenance hours per site: 10 ÷ 5 = <strong>2.00 h</strong></li>
+            <li>Update hours per site: 4 × 12 ÷ 60 = <strong>0.80 h</strong>; backup and restore: (4 × 5 + 10) ÷ 60 = <strong>0.50 h</strong></li>
+            <li>Support hours per site: 1.5 × 18 ÷ 60 = <strong>0.45 h</strong>; buffer: 0.45 × 30% = <strong>0.14 h</strong></li>
+            <li>Total hours per site: 2 + 0.80 + 0.50 + 0.45 + 0.135 = <strong>3.89 h</strong>; across 5 sites: <strong>19.43 h</strong> a month</li>
+            <li>Labour cost per site: 3.885 × $95.00 = <strong>$369.08</strong>; software: $15.00 + $5.00 + $4.00 = <strong>$24.00</strong></li>
+            <li>Total cost per site: <strong>$393.08</strong>; across 5 sites: <strong>$1,965.38</strong> a month</li>
+            <li>Suggested price per site: $393.075 ÷ (1 − 0.45 − 0.03) = $393.075 ÷ 0.52 = <strong>$755.91</strong></li>
+            <li>Monthly revenue: 5 × $755.91 = <strong>$3,779.57</strong>; payment fees: <strong>$113.39</strong></li>
+            <li>Monthly profit: $3,779.57 − $113.39 − $1,965.38 = <strong>$1,700.81</strong> (45.0% gross margin); annual profit: <strong>$20,409.66</strong></li>
+            <li>Break-even price per site: $393.075 ÷ 0.97 = <strong>$405.23</strong>; effective revenue per delivered hour: $3,779.57 ÷ 19.425 = <strong>$194.57</strong></li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your maintenance business numbers organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track monthly retainer invoices, hosting and plugin costs, contractor payments and your own time in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step if you sell website care plans and want one place for every sale and expense.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function parseNumber(value, label, required) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      if (required) {
+        errors.push(label + " is required.");
+        return null;
+      }
+      return 0;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var monthlyHours = parseNumber(src.monthlyHours, "Monthly maintenance hours", true);
+  var hourlyRate = parseNumber(src.hourlyRate, "Hourly rate", true);
+  var sites = parseNumber(src.sites, "Sites covered", true);
+  var hostingCost = parseNumber(src.hostingCost, "Hosting per site", false);
+  var pluginCost = parseNumber(src.pluginCost, "Plugin / theme licences per site", false);
+  var toolsCost = parseNumber(src.toolsCost, "Backup storage and monitoring per site", false);
+  var updatesPerSite = parseNumber(src.updatesPerSite, "Plugin / theme updates per site", false);
+  var minutesPerUpdate = parseNumber(src.minutesPerUpdate, "Minutes per update", false);
+  var backupsPerSite = parseNumber(src.backupsPerSite, "Backup checks per site", false);
+  var minutesPerBackup = parseNumber(src.minutesPerBackup, "Minutes per backup check", false);
+  var restoreMinutes = parseNumber(src.restoreMinutes, "Restore test minutes per site", false);
+  var supportRequests = parseNumber(src.supportRequests, "Support requests per site", false);
+  var minutesPerRequest = parseNumber(src.minutesPerRequest, "Minutes per support request", false);
+  var supportBuffer = parseNumber(src.supportBuffer, "Support buffer %", false);
+  var targetMargin = parseNumber(src.targetMargin, "Target profit margin %", false);
+  var feePct = parseNumber(src.feePct, "Payment processing fee %", false);
+
+  if (monthlyHours !== null) {
+    if (monthlyHours < 0) errors.push("Monthly maintenance hours cannot be negative.");
+    else if (monthlyHours > 744) errors.push("Monthly maintenance hours must be 744 or less.");
+  }
+  if (hourlyRate !== null) {
+    if (hourlyRate <= 0) errors.push("Hourly rate must be greater than 0.");
+    else if (hourlyRate > 10000) errors.push("Hourly rate must be $10,000 or less.");
+  }
+  if (sites !== null) {
+    if (sites < 1) errors.push("Sites covered must be at least 1.");
+    else if (sites > 500) errors.push("Sites covered must be 500 or less.");
+    else if (Math.floor(sites) !== sites) errors.push("Sites covered must be a whole number.");
+  }
+  if (hostingCost !== null) {
+    if (hostingCost < 0) errors.push("Hosting per site cannot be negative.");
+    else if (hostingCost > 1000000) errors.push("Hosting per site must be $1,000,000 or less.");
+  }
+  if (pluginCost !== null) {
+    if (pluginCost < 0) errors.push("Plugin / theme licences per site cannot be negative.");
+    else if (pluginCost > 1000000) errors.push("Plugin / theme licences per site must be $1,000,000 or less.");
+  }
+  if (toolsCost !== null) {
+    if (toolsCost < 0) errors.push("Backup storage and monitoring per site cannot be negative.");
+    else if (toolsCost > 1000000) errors.push("Backup storage and monitoring per site must be $1,000,000 or less.");
+  }
+  if (updatesPerSite !== null) {
+    if (updatesPerSite < 0) errors.push("Plugin / theme updates per site cannot be negative.");
+    else if (updatesPerSite > 1000) errors.push("Plugin / theme updates per site must be 1,000 or less.");
+  }
+  if (minutesPerUpdate !== null) {
+    if (minutesPerUpdate < 0) errors.push("Minutes per update cannot be negative.");
+    else if (minutesPerUpdate > 1440) errors.push("Minutes per update must be 1,440 or less.");
+  }
+  if (backupsPerSite !== null) {
+    if (backupsPerSite < 0) errors.push("Backup checks per site cannot be negative.");
+    else if (backupsPerSite > 1000) errors.push("Backup checks per site must be 1,000 or less.");
+  }
+  if (minutesPerBackup !== null) {
+    if (minutesPerBackup < 0) errors.push("Minutes per backup check cannot be negative.");
+    else if (minutesPerBackup > 1440) errors.push("Minutes per backup check must be 1,440 or less.");
+  }
+  if (restoreMinutes !== null) {
+    if (restoreMinutes < 0) errors.push("Restore test minutes per site cannot be negative.");
+    else if (restoreMinutes > 10000) errors.push("Restore test minutes per site must be 10,000 or less.");
+  }
+  if (supportRequests !== null) {
+    if (supportRequests < 0) errors.push("Support requests per site cannot be negative.");
+    else if (supportRequests > 10000) errors.push("Support requests per site must be 10,000 or less.");
+  }
+  if (minutesPerRequest !== null) {
+    if (minutesPerRequest < 0) errors.push("Minutes per support request cannot be negative.");
+    else if (minutesPerRequest > 1440) errors.push("Minutes per support request must be 1,440 or less.");
+  }
+  if (supportBuffer !== null) {
+    if (supportBuffer < 0) errors.push("Support buffer % cannot be negative.");
+    else if (supportBuffer > 200) errors.push("Support buffer % must be 200 or less.");
+  }
+  if (targetMargin !== null) {
+    if (targetMargin < 0) errors.push("Target profit margin % cannot be negative.");
+    else if (targetMargin > 95) errors.push("Target profit margin % must be 95 or less.");
+  }
+  if (feePct !== null) {
+    if (feePct < 0) errors.push("Payment processing fee % cannot be negative.");
+    else if (feePct > 99) errors.push("Payment processing fee % must be 99 or less.");
+  }
+  if (targetMargin !== null && feePct !== null && targetMargin + feePct >= 100) {
+    errors.push("Target profit margin % plus payment fee % must be less than 100%.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var feeRate = feePct / 100;
+  var marginRate = targetMargin / 100;
+  var bufferRate = supportBuffer / 100;
+
+  var maintenanceHoursPerSite = monthlyHours / sites;
+  var updateHoursPerSite = updatesPerSite * minutesPerUpdate / 60;
+  var backupHoursPerSite = (backupsPerSite * minutesPerBackup + restoreMinutes) / 60;
+  var supportHoursPerSite = supportRequests * minutesPerRequest / 60;
+  var bufferHoursPerSite = supportHoursPerSite * bufferRate;
+  var totalSupportHoursPerSite = supportHoursPerSite + bufferHoursPerSite;
+  var totalHoursPerSite = maintenanceHoursPerSite + updateHoursPerSite + backupHoursPerSite + totalSupportHoursPerSite;
+  var totalHours = totalHoursPerSite * sites;
+
+  var laborCostPerSite = totalHoursPerSite * hourlyRate;
+  var laborCostTotal = laborCostPerSite * sites;
+  var softwareCostPerSite = hostingCost + pluginCost + toolsCost;
+  var softwareCostTotal = softwareCostPerSite * sites;
+  var costPerSite = laborCostPerSite + softwareCostPerSite;
+  var totalCost = costPerSite * sites;
+
+  var priceDenominator = 1 - marginRate - feeRate;
+  var pricePerSite = costPerSite / priceDenominator;
+  var monthlyRevenue = pricePerSite * sites;
+  var paymentFees = monthlyRevenue * feeRate;
+  var grossProfit = monthlyRevenue - paymentFees - totalCost;
+  var grossMargin = monthlyRevenue > 0 ? grossProfit / monthlyRevenue : null;
+  var annualRevenue = monthlyRevenue * 12;
+  var annualProfit = grossProfit * 12;
+  var annualCost = totalCost * 12;
+  var effectiveHourlyRevenue = totalHours > 0 ? monthlyRevenue / totalHours : null;
+  var profitPerHour = totalHours > 0 ? grossProfit / totalHours : null;
+  var breakEvenPricePerSite = feeRate < 1 ? costPerSite / (1 - feeRate) : null;
+  var laborShare = totalCost > 0 ? laborCostTotal / totalCost : 0;
+  var softwareShare = totalCost > 0 ? softwareCostTotal / totalCost : 0;
+  var supportHoursTotal = totalSupportHoursPerSite * sites;
+  var supportShare = totalHours > 0 ? supportHoursTotal / totalHours : 0;
+
+  function money(n) {
+    return (n < 0 ? "-$" : "$") + Math.abs(n).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  function hours(n) {
+    return n.toFixed(2) + " h";
+  }
+  var guidance = "This plan covers " + sites + " site" + (sites === 1 ? "" : "s") + " with " + hours(totalHoursPerSite) + " of work per site a month (" + hours(totalHours) + " in total): " + hours(maintenanceHoursPerSite) + " maintenance, " + hours(updateHoursPerSite) + " updates, " + hours(backupHoursPerSite) + " backup and restore checks, and " + hours(totalSupportHoursPerSite) + " support including buffer. ";
+  guidance += "At " + money(hourlyRate) + " an hour, labour is " + money(laborCostPerSite) + " per site and software and tools are " + money(softwareCostPerSite) + " per site, for a total cost of " + money(costPerSite) + " per site (" + money(totalCost) + " a month across all sites). ";
+  guidance += "To keep a " + targetMargin + "% margin after " + feePct + "% payment fees, charge " + money(pricePerSite) + " per site a month — " + money(monthlyRevenue) + " a month in revenue and " + money(grossProfit) + " in profit (" + (grossMargin === null ? "margin not available" : (grossMargin * 100).toFixed(1) + "%") + "), or " + money(annualProfit) + " a year. ";
+  if (effectiveHourlyRevenue === null) {
+    guidance += "No hours are scheduled, so the plan covers only software costs and there is no effective hourly rate.";
+  } else {
+    guidance += "That works out to " + money(effectiveHourlyRevenue) + " of revenue per delivered hour and " + money(profitPerHour) + " of profit per delivered hour; the break-even price per site is " + money(breakEvenPricePerSite) + ".";
+  }
+
+  if (totalHours === 0) {
+    warnings.push("No hours are scheduled for this plan, so the price covers only hosting, plugin and tool costs. Add monthly hours, updates, backups or support time to price your work.");
+  }
+  if (updatesPerSite === 0 && backupsPerSite === 0) {
+    warnings.push("No plugin updates or backup checks are scheduled. Most care plans include both — enter 0 only if another plan or service covers them.");
+  }
+  if (supportRequests > 0 && supportBuffer === 0) {
+    warnings.push("Support requests are estimated but the support buffer is 0%. Even a 15–30% buffer protects you from busy months.");
+  }
+  if (supportBuffer > 60) {
+    warnings.push("A support buffer above 60% adds " + hours(bufferHoursPerSite) + " per site a month. Check that the requests-per-site estimate is realistic before quoting.");
+  }
+  if (effectiveHourlyRevenue !== null && effectiveHourlyRevenue < hourlyRate) {
+    warnings.push("The suggested price earns " + money(effectiveHourlyRevenue) + " per delivered hour, below your " + money(hourlyRate) + " hourly rate — check the software costs, target margin and hours.");
+  }
+  if (grossMargin !== null && grossMargin < 0.15) {
+    warnings.push("This is a thin margin (" + (grossMargin * 100).toFixed(1) + "% of revenue). Check hosting, plugin and support assumptions before quoting.");
+  }
+  if (marginRate + feeRate > 0.8) {
+    warnings.push("Target margin and payment fees together take " + ((marginRate + feeRate) * 100).toFixed(1) + "% of the price, so small cost changes swing profit sharply.");
+  }
+  if (sites > 1 && maintenanceHoursPerSite < 1) {
+    warnings.push("Monthly maintenance hours work out to only " + hours(maintenanceHoursPerSite) + " per site. Confirm that is enough for reports, checks and small fixes.");
+  }
+  if (minutesPerUpdate > 60) {
+    warnings.push("Each plugin update is budgeted at " + minutesPerUpdate + " minutes. Slow or fragile sites often take longer — keep a buffer.");
+  }
+
+  var summary = [
+    "Web maintenance plan price estimate",
+    "Monthly maintenance hours (plan total): " + monthlyHours.toFixed(2),
+    "Hourly rate: " + money(hourlyRate),
+    "Sites covered: " + sites,
+    "Hosting per site: " + money(hostingCost),
+    "Plugin / theme licences per site: " + money(pluginCost),
+    "Backup storage and monitoring per site: " + money(toolsCost),
+    "Plugin / theme updates per site: " + updatesPerSite,
+    "Minutes per update: " + minutesPerUpdate,
+    "Backup checks per site: " + backupsPerSite,
+    "Minutes per backup check: " + minutesPerBackup,
+    "Restore test minutes per site: " + restoreMinutes,
+    "Support requests per site: " + supportRequests,
+    "Minutes per support request: " + minutesPerRequest,
+    "Support buffer %: " + supportBuffer + "%",
+    "Maintenance hours per site: " + hours(maintenanceHoursPerSite),
+    "Update hours per site: " + hours(updateHoursPerSite),
+    "Backup and restore hours per site: " + hours(backupHoursPerSite),
+    "Support hours per site: " + hours(supportHoursPerSite),
+    "Support buffer hours per site: " + hours(bufferHoursPerSite),
+    "Total hours per site: " + hours(totalHoursPerSite),
+    "Total hours across all sites: " + hours(totalHours),
+    "Labour cost per site: " + money(laborCostPerSite),
+    "Software and tools per site: " + money(softwareCostPerSite),
+    "Total cost per site: " + money(costPerSite),
+    "Total cost across all sites: " + money(totalCost),
+    "Target profit margin %: " + targetMargin + "%",
+    "Payment processing fee %: " + feePct + "%",
+    "Suggested price per site per month: " + money(pricePerSite),
+    "Monthly revenue: " + money(monthlyRevenue),
+    "Payment processing fees: " + money(paymentFees),
+    "Monthly profit: " + money(grossProfit),
+    "Gross margin: " + (grossMargin === null ? "not available" : (grossMargin * 100).toFixed(2) + "%"),
+    "Annual profit: " + money(annualProfit),
+    "Break-even price per site per month: " + money(breakEvenPricePerSite),
+    "Effective revenue per delivered hour: " + (effectiveHourlyRevenue === null ? "not available (no hours scheduled)" : money(effectiveHourlyRevenue)),
+    "Estimate only — check your own invoices, hosting and licence costs and time log before quoting."
+  ].join("\n");
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      monthlyHours: monthlyHours,
+      hourlyRate: hourlyRate,
+      sites: sites,
+      hostingCost: hostingCost,
+      pluginCost: pluginCost,
+      toolsCost: toolsCost,
+      updatesPerSite: updatesPerSite,
+      minutesPerUpdate: minutesPerUpdate,
+      backupsPerSite: backupsPerSite,
+      minutesPerBackup: minutesPerBackup,
+      restoreMinutes: restoreMinutes,
+      supportRequests: supportRequests,
+      minutesPerRequest: minutesPerRequest,
+      supportBuffer: supportBuffer,
+      targetMargin: targetMargin,
+      feePct: feePct,
+      feeRate: feeRate,
+      marginRate: marginRate,
+      bufferRate: bufferRate,
+      maintenanceHoursPerSite: maintenanceHoursPerSite,
+      updateHoursPerSite: updateHoursPerSite,
+      backupHoursPerSite: backupHoursPerSite,
+      supportHoursPerSite: supportHoursPerSite,
+      bufferHoursPerSite: bufferHoursPerSite,
+      totalSupportHoursPerSite: totalSupportHoursPerSite,
+      totalHoursPerSite: totalHoursPerSite,
+      totalHours: totalHours,
+      laborCostPerSite: laborCostPerSite,
+      laborCostTotal: laborCostTotal,
+      softwareCostPerSite: softwareCostPerSite,
+      softwareCostTotal: softwareCostTotal,
+      costPerSite: costPerSite,
+      totalCost: totalCost,
+      pricePerSite: pricePerSite,
+      monthlyRevenue: monthlyRevenue,
+      paymentFees: paymentFees,
+      grossProfit: grossProfit,
+      grossMargin: grossMargin,
+      annualRevenue: annualRevenue,
+      annualProfit: annualProfit,
+      annualCost: annualCost,
+      effectiveHourlyRevenue: effectiveHourlyRevenue,
+      profitPerHour: profitPerHour,
+      breakEvenPricePerSite: breakEvenPricePerSite,
+      laborShare: laborShare,
+      softwareShare: softwareShare,
+      supportHoursTotal: supportHoursTotal,
+      supportShare: supportShare,
+      guidance: guidance,
+      summary: summary
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = [
+    { el: $("monthly-hours"), key: "monthlyHours" },
+    { el: $("hourly-rate"), key: "hourlyRate" },
+    { el: $("sites"), key: "sites" },
+    { el: $("hosting-cost"), key: "hostingCost" },
+    { el: $("plugin-cost"), key: "pluginCost" },
+    { el: $("tools-cost"), key: "toolsCost" },
+    { el: $("updates-per-site"), key: "updatesPerSite" },
+    { el: $("minutes-per-update"), key: "minutesPerUpdate" },
+    { el: $("backups-per-site"), key: "backupsPerSite" },
+    { el: $("minutes-per-backup"), key: "minutesPerBackup" },
+    { el: $("restore-minutes"), key: "restoreMinutes" },
+    { el: $("support-requests"), key: "supportRequests" },
+    { el: $("minutes-per-request"), key: "minutesPerRequest" },
+    { el: $("support-buffer"), key: "supportBuffer" },
+    { el: $("target-margin"), key: "targetMargin" },
+    { el: $("fee-pct"), key: "feePct" }
+  ];
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var guidanceEl = $("guidance-note"), msgEl = $("result-message"), warnEl = $("warning-message"), copyStatus = $("copy-status");
+
+  var PRESETS = {
+    starter: { monthlyHours: "4", hourlyRate: "85", sites: "1", hostingCost: "18", pluginCost: "4", toolsCost: "5", updatesPerSite: "3", minutesPerUpdate: "10", backupsPerSite: "4", minutesPerBackup: "6", restoreMinutes: "15", supportRequests: "1", minutesPerRequest: "20", supportBuffer: "25", targetMargin: "40", feePct: "3" },
+    agency: { monthlyHours: "10", hourlyRate: "95", sites: "5", hostingCost: "15", pluginCost: "5", toolsCost: "4", updatesPerSite: "4", minutesPerUpdate: "12", backupsPerSite: "4", minutesPerBackup: "5", restoreMinutes: "10", supportRequests: "1.5", minutesPerRequest: "18", supportBuffer: "30", targetMargin: "45", feePct: "3" },
+    ecommerce: { monthlyHours: "8", hourlyRate: "120", sites: "2", hostingCost: "45", pluginCost: "12", toolsCost: "9", updatesPerSite: "6", minutesPerUpdate: "15", backupsPerSite: "8", minutesPerBackup: "8", restoreMinutes: "25", supportRequests: "3", minutesPerRequest: "25", supportBuffer: "35", targetMargin: "45", feePct: "2.9" }
+  };
+
+  function fmtUsd(n) {
+    var neg = n < 0;
+    var abs = Math.abs(n);
+    var s = abs.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return (neg ? "-$" : "$") + s;
+  }
+  function fmtPct(n) { return (n * 100).toFixed(2) + "%"; }
+  function fmtHours(n) { return n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " h"; }
+
+  function applyPreset(name) {
+    var p = PRESETS[name] || PRESETS.starter;
+    fields.forEach(function (f) { f.el.value = p[f.key]; });
+    presets.forEach(function (btn) { btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === name ? "true" : "false"); });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.innerHTML = "";
+    msgEl.hidden = errors.length === 0;
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    warnEl.innerHTML = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = ["out-price", "out-price-sub", "out-profit", "out-profit-sub", "out-margin", "out-margin-sub", "out-hours", "out-hours-sub", "out-cost", "out-cost-sub", "out-annual", "out-annual-sub",
+    "bd-maint-total", "bd-maint", "bd-updates-rate", "bd-updates", "bd-backups", "bd-support-rate", "bd-support", "bd-buffer-rate", "bd-buffer", "bd-total-hours-site", "bd-sites", "bd-total-hours", "bd-rate", "bd-labor-site", "bd-hosting", "bd-plugins", "bd-tools", "bd-software-site", "bd-cost-site", "bd-total-cost", "bd-margin-rate", "bd-fee-rate", "bd-price-site", "bd-revenue", "bd-fees", "bd-profit", "bd-margin", "bd-annual-profit", "bd-breakeven", "bd-eff-hourly", "bd-profit-hour"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-price-sub").textContent = "Monthly price for your target margin after payment fees";
+    $("out-profit-sub").textContent = "Across every site after labour, software and payment fees";
+    $("out-margin-sub").textContent = "Monthly profit ÷ monthly revenue";
+    $("out-hours-sub").textContent = "Maintenance, updates, backups and support with buffer";
+    $("out-cost-sub").textContent = "Labour plus hosting, plugin licences and tools";
+    $("out-annual-sub").textContent = "Monthly profit × 12 at these inputs";
+    guidanceEl.textContent = "Fix the inputs above to see the maintenance plan price breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var input = {};
+    fields.forEach(function (f) { input[f.key] = f.el.value; });
+    var result = window.calcTool(input);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid plan details to see the price breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "For " + v.monthlyHours + " monthly maintenance hours across " + v.sites + " site" + (v.sites === 1 ? "" : "s") + " at a " + fmtUsd(v.hourlyRate) + " hourly rate, " + fmtUsd(v.hostingCost) + " hosting, " + fmtUsd(v.pluginCost) + " plugin licences and " + fmtUsd(v.toolsCost) + " backup and monitoring tools per site, " + v.updatesPerSite + " updates at " + v.minutesPerUpdate + " minutes, " + v.backupsPerSite + " backup checks at " + v.minutesPerBackup + " minutes plus " + v.restoreMinutes + " restore-test minutes, " + v.supportRequests + " support request" + (v.supportRequests === 1 ? "" : "s") + " at " + v.minutesPerRequest + " minutes with a " + v.supportBuffer + "% buffer, a " + v.targetMargin + "% target margin and " + v.feePct + "% payment fees.";
+
+    $("out-price").textContent = fmtUsd(v.pricePerSite);
+    $("out-price-sub").textContent = "Per site per month for a " + v.targetMargin + "% margin after " + v.feePct + "% payment fees";
+    $("out-profit").textContent = fmtUsd(v.grossProfit);
+    $("out-profit-sub").textContent = v.grossProfit < 0 ? "Loss per month after labour, software and payment fees" : "Across " + v.sites + " site" + (v.sites === 1 ? "" : "s") + " after labour, software and payment fees";
+    $("out-margin").textContent = v.grossMargin === null ? "—" : fmtPct(v.grossMargin);
+    $("out-margin-sub").textContent = v.grossMargin === null ? "No revenue at these inputs" : "Monthly profit ÷ monthly revenue of " + fmtUsd(v.monthlyRevenue);
+    $("out-hours").textContent = fmtHours(v.totalHoursPerSite);
+    $("out-hours-sub").textContent = fmtHours(v.maintenanceHoursPerSite) + " maintenance + " + fmtHours(v.updateHoursPerSite) + " updates + " + fmtHours(v.backupHoursPerSite) + " backups + " + fmtHours(v.totalSupportHoursPerSite) + " support";
+    $("out-cost").textContent = fmtUsd(v.costPerSite);
+    $("out-cost-sub").textContent = fmtUsd(v.laborCostPerSite) + " labour + " + fmtUsd(v.softwareCostPerSite) + " software and tools";
+    $("out-annual").textContent = fmtUsd(v.annualProfit);
+    $("out-annual-sub").textContent = v.annualProfit < 0 ? "Projected annual loss at these inputs" : "Monthly profit × 12 at these inputs";
+    guidanceEl.textContent = v.guidance;
+
+    $("bd-maint-total").textContent = fmtHours(v.monthlyHours);
+    $("bd-maint").textContent = fmtHours(v.maintenanceHoursPerSite);
+    $("bd-updates-rate").textContent = "— " + v.updatesPerSite + " × " + v.minutesPerUpdate + " min ÷ 60";
+    $("bd-updates").textContent = fmtHours(v.updateHoursPerSite);
+    $("bd-backups").textContent = fmtHours(v.backupHoursPerSite);
+    $("bd-support-rate").textContent = "— " + v.supportRequests + " × " + v.minutesPerRequest + " min ÷ 60";
+    $("bd-support").textContent = fmtHours(v.supportHoursPerSite);
+    $("bd-buffer-rate").textContent = "— " + v.supportBuffer + "% of support hours";
+    $("bd-buffer").textContent = fmtHours(v.bufferHoursPerSite);
+    $("bd-total-hours-site").textContent = fmtHours(v.totalHoursPerSite);
+    $("bd-sites").textContent = String(v.sites);
+    $("bd-total-hours").textContent = fmtHours(v.totalHours);
+    $("bd-rate").textContent = "— " + fmtUsd(v.hourlyRate) + " an hour";
+    $("bd-labor-site").textContent = fmtUsd(v.laborCostPerSite);
+    $("bd-hosting").textContent = fmtUsd(v.hostingCost);
+    $("bd-plugins").textContent = fmtUsd(v.pluginCost);
+    $("bd-tools").textContent = fmtUsd(v.toolsCost);
+    $("bd-software-site").textContent = fmtUsd(v.softwareCostPerSite);
+    $("bd-cost-site").textContent = fmtUsd(v.costPerSite);
+    $("bd-total-cost").textContent = fmtUsd(v.totalCost);
+    $("bd-margin-rate").textContent = v.targetMargin + "%";
+    $("bd-fee-rate").textContent = v.feePct + "%";
+    $("bd-price-site").textContent = fmtUsd(v.pricePerSite);
+    $("bd-revenue").textContent = fmtUsd(v.monthlyRevenue);
+    $("bd-fees").textContent = fmtUsd(v.paymentFees);
+    $("bd-profit").textContent = fmtUsd(v.grossProfit);
+    $("bd-margin").textContent = v.grossMargin === null ? "—" : fmtPct(v.grossMargin);
+    $("bd-annual-profit").textContent = fmtUsd(v.annualProfit);
+    $("bd-breakeven").textContent = v.breakEvenPricePerSite === null ? "—" : fmtUsd(v.breakEvenPricePerSite);
+    $("bd-eff-hourly").textContent = v.effectiveHourlyRevenue === null ? "—" : fmtUsd(v.effectiveHourlyRevenue);
+    $("bd-profit-hour").textContent = v.profitPerHour === null ? "—" : fmtUsd(v.profitPerHour);
+
+    lastSummary = v.summary;
+    copyStatus.textContent = "";
+  }
+
+  fields.forEach(function (f) {
+    f.el.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+  });
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () { applyPreset(btn.getAttribute("data-preset")); calculate(); });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () { applyPreset("starter"); calculate(); copyStatus.textContent = ""; });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) { copyStatus.textContent = "Nothing to copy yet — fix the inputs first."; return; }
+    function done() { copyStatus.textContent = "Result copied to clipboard."; }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { copyStatus.textContent = "Copy failed — select the numbers and copy manually."; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  applyPreset("starter");
+  calculate();
+})();
+</script>
+</body>
+</html>

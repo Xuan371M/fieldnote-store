@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base64 Encoder / Decoder — UTF-8 &amp; URL-Safe | Fieldnote</title>
+<meta name="description" content="Free offline Base64 encoder and decoder with full UTF-8 support, URL-safe mode, byte sizes, clear error messages and a copy button. Runs in your browser — nothing is uploaded.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/base64-encoder-decoder.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Base64 Encoder / Decoder — UTF-8 &amp; URL-Safe | Fieldnote">
+<meta property="og:description" content="Free offline Base64 encoder and decoder with full UTF-8 support, URL-safe mode, byte sizes, clear error messages and a copy button. Runs in your browser — nothing is uploaded.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/base64-encoder-decoder.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Base64 Encoder / Decoder — UTF-8 &amp; URL-Safe | Fieldnote">
+<meta name="twitter:description" content="Free offline Base64 encoder and decoder with full UTF-8 support, URL-safe mode, byte sizes, clear error messages and a copy button. Runs in your browser — nothing is uploaded.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;--pass:#166534;--pass-bg:#E7F5EC;}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:6px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+.seg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:5px}
+.seg label{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14.5px;font-weight:700;padding:8px 10px;border-radius:9px;cursor:pointer;color:var(--muted);border:1.5px solid transparent}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--card);color:var(--ink);border-color:var(--teal);box-shadow:0 1px 3px rgba(15,61,58,.12)}
+.seg label:has(input:focus-visible){outline:3px solid var(--teal);outline-offset:2px}
+.check-field{display:flex;gap:10px;align-items:flex-start;margin-bottom:14px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.check-field input[type="checkbox"]{width:18px;height:18px;margin-top:3px;accent-color:var(--teal-dark);flex:0 0 auto;cursor:pointer}
+.check-field .check-text{display:grid;gap:2px;min-width:0}
+.check-field label{font-size:14px;font-weight:700;cursor:pointer}
+textarea{width:100%;min-width:0;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:10px 12px;line-height:1.5;resize:vertical}
+textarea:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+textarea[aria-invalid="true"]{border-color:var(--err)}
+textarea[readonly]{background:#FCFBF8}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note.ok{background:var(--pass-bg);border-left-color:#166534;color:#14532D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.output-box{margin-top:14px}
+.output-box label{display:block;margin-bottom:5px}
+.copy-status{font-size:13px;color:var(--muted);margin-top:8px;min-height:1.2em}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:0 4px;color:var(--ink);overflow-wrap:anywhere}
+.example-table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+.example-table th,.example-table td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.example-table th{font-size:11.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+.example-table td code{font-size:12.5px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,.crumbs,.skip-link,.copy-status{display:none!important}
+  .panel,.card,.cta-card2{border-color:#999;break-inside:avoid}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Base64 Encoder / Decoder</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Base64 encoder and decoder · No sign-up</div>
+      <h1>Base64 Encoder / Decoder</h1>
+      <p class="lede">Encode text to Base64 or decode Base64 back to text with full UTF-8 support, a URL-safe mode for tokens and URLs, exact byte sizes, clear error messages and a one-click copy button.</p>
+      <p class="hero-note">Everything runs locally in your browser — nothing is uploaded, stored or sent anywhere. Works offline from a saved file.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Text to convert</h2>
+          <p class="panel-sub">Pick a direction, type or paste, and the result updates live.</p>
+
+          <div class="field">
+            <span class="hint" id="mode-label" style="font-weight:700;color:var(--ink);font-size:14px">Direction</span>
+            <div class="seg" role="radiogroup" aria-labelledby="mode-label">
+              <label for="mode-encode"><input type="radio" id="mode-encode" name="mode" value="encode" checked>Encode to Base64</label>
+              <label for="mode-decode"><input type="radio" id="mode-decode" name="mode" value="decode">Decode to text</label>
+            </div>
+          </div>
+
+          <div class="check-field">
+            <input type="checkbox" id="url-safe">
+            <div class="check-text">
+              <label for="url-safe">URL-safe mode</label>
+              <span class="hint">Uses <code>-</code> and <code>_</code> instead of <code>+</code> and <code>/</code>, and drops <code>=</code> padding when encoding. When decoding, expects URL-safe characters.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="input-text" id="input-label">Input text</label>
+            <textarea id="input-text" rows="6" spellcheck="false" autocomplete="off" aria-describedby="input-hint">Hello, Fieldnote!</textarea>
+            <span class="hint" id="input-hint">UTF-8 characters are supported, including accents, symbols and emoji.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Encode</button>
+            <button type="button" class="btn ghost" id="example-btn">Load worked example</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The result</h2>
+          <p class="panel-sub" id="results-sub">Encoding “Hello, Fieldnote!” as standard Base64.</p>
+          <div class="note error" id="result-message" role="alert" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="output-box">
+            <label for="output-text" id="output-label">Base64 output</label>
+            <textarea id="output-text" class="mono" rows="5" readonly spellcheck="false" aria-describedby="copy-status">—</textarea>
+          </div>
+
+          <div class="btn-row" style="margin-top:12px">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <p class="copy-status" id="copy-status" aria-live="polite"></p>
+
+          <div class="result-cards" style="margin-top:16px">
+            <div class="stat primary">
+              <div class="k" id="stat-size-label">Output size</div>
+              <div class="v" id="out-output-bytes">—</div>
+              <div class="s" id="out-output-bytes-sub">Bytes in the output</div>
+            </div>
+            <div class="stat">
+              <div class="k" id="stat-input-label">Input size</div>
+              <div class="v" id="out-input-bytes">—</div>
+              <div class="s" id="out-input-bytes-sub">UTF-8 bytes in the input</div>
+            </div>
+            <div class="stat">
+              <div class="k">Output characters</div>
+              <div class="v" id="out-output-chars">—</div>
+              <div class="s" id="out-output-chars-sub">Length of the result string</div>
+            </div>
+            <div class="stat">
+              <div class="k">Padding</div>
+              <div class="v" id="out-padding">—</div>
+              <div class="s" id="out-padding-sub">Trailing = characters</div>
+            </div>
+          </div>
+
+          <div class="note" id="breakdown" hidden>
+            <p><strong>What this means</strong></p>
+            <p id="breakdown-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head">
+        <h2 id="how-heading">How Base64 works</h2>
+        <span>Formula, assumptions and worked examples</span>
+      </div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The rule</h3>
+          <p>Base64 turns raw bytes into 64 printable ASCII characters: <code>A–Z</code>, <code>a–z</code>, <code>0–9</code>, <code>+</code> and <code>/</code>, with <code>=</code> used only as padding at the end. It reads the input as a stream of 8-bit bytes, splits that stream into groups of 6 bits, and maps each 6-bit value to one character. Every 3 input bytes (24 bits) become exactly 4 Base64 characters.</p>
+          <p>When the input length is not a multiple of 3, the final group is padded with zero bits and one or two <code>=</code> characters are added so the output length stays a multiple of 4. For example, 5 bytes become 8 characters ending in one <code>=</code>; 1 byte becomes 4 characters ending in <code>==</code>.</p>
+        </div>
+        <div class="card">
+          <h3>UTF-8 and URL-safe mode</h3>
+          <p>This tool first converts your text to UTF-8 bytes, so characters such as <code>é</code> or <code>🙂</code> are handled correctly instead of breaking on Latin-1 assumptions. When decoding, the bytes must be valid UTF-8 text; binary data such as an image is rejected with a clear message rather than shown as garbled characters.</p>
+          <p><strong>URL-safe Base64</strong> (RFC 4648 §5) replaces <code>+</code> with <code>-</code> and <code>/</code> with <code>_</code>, and usually omits <code>=</code> padding. Use it for URL parameters, filenames, JWTs and other contexts where <code>+</code>, <code>/</code> and <code>=</code> need escaping. Standard Base64 is the right choice for email bodies, data URLs and most APIs.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>Text is encoded as UTF-8; there is no option for legacy single-byte encodings.</li>
+            <li>Whitespace and line breaks in Base64 input are ignored when decoding, so wrapped text can be pasted directly.</li>
+            <li>Missing <code>=</code> padding is accepted when decoding and added automatically with a note.</li>
+            <li>Decoded bytes must be valid UTF-8; binary payloads are reported as an error.</li>
+            <li>Encoding does not compress or encrypt anything. Base64 is an encoding, not a security measure.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Two worked examples</h3>
+          <p><strong>Example 1 — short ASCII text.</strong> “Hello” is 5 UTF-8 bytes: <code>48 65 6C 6C 6F</code>. Grouping into 6-bit values gives <code>SGVs</code> for the first three bytes and <code>bG8=</code> for the last two, so the standard output is <code>SGVsbG8=</code>. In URL-safe mode the padding is dropped: <code>SGVsbG8</code>.</p>
+          <p><strong>Example 2 — accented text and emoji.</strong> “café” is 5 UTF-8 bytes because <code>é</code> takes two bytes (<code>C3 A9</code>), so the standard output is <code>Y2Fmw6k=</code>. A single emoji “🙂” is 4 UTF-8 bytes (<code>F0 9F 99 82</code>), giving <code>8J+Zgg==</code> in standard Base64 and <code>8J-Zgg</code> in URL-safe mode.</p>
+        </div>
+      </div>
+      <div class="table-scroll" style="margin-top:16px">
+        <table class="example-table">
+          <thead>
+            <tr><th>Input</th><th>UTF-8 bytes</th><th>Standard Base64</th><th>URL-safe Base64</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Hello</td><td>5</td><td><code>SGVsbG8=</code></td><td><code>SGVsbG8</code></td></tr>
+            <tr><td>abc</td><td>3</td><td><code>YWJj</code></td><td><code>YWJj</code></td></tr>
+            <tr><td>café</td><td>5</td><td><code>Y2Fmw6k=</code></td><td><code>Y2Fmw6k</code></td></tr>
+            <tr><td>🙂</td><td>4</td><td><code>8J+Zgg==</code></td><td><code>8J-Zgg</code></td></tr>
+            <tr><td>Hello, Fieldnote!</td><td>17</td><td><code>SGVsbG8sIEZpZWxkbm90ZSE=</code></td><td><code>SGVsbG8sIEZpZWxkbm90ZSE</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head">
+        <h2 id="cta-heading">Put your notes in order</h2>
+        <span>From the Fieldnote store</span>
+      </div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template</div>
+          <h3>Obsidian Life OS Vault</h3>
+          <p>A calm plain-text system for your days, weeks, projects and goals: 21 markdown files, 6 templates and a Home dashboard that opens in Obsidian with zero plugins required. Handy for keeping API notes, tokens checklists and project snippets in one local folder.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <a class="btn small" href="../products/obsidian-life-os-vault.html">See what's inside</a>
+          </div>
+          <p class="hint">No checkout is started from this tool page. The product page shows the full contents and current purchase link.</p>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Keep working offline</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>This page saves and runs from your own device with no network requests. Browse the rest of the free calculators and converters, or read the Fieldnote guides for practical systems that work without an account.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../blog/index.html">Browse guides</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+          <p class="hint">Free tools, instant downloads and one-time purchases — no subscriptions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+window.calcTool = function calcTool(inputs) {
+  var mode = inputs && inputs.mode === "decode" ? "decode" : "encode";
+  var urlSafe = Boolean(inputs && inputs.urlSafe);
+  var raw = inputs && typeof inputs.text === "string" ? inputs.text : "";
+  var errors = [];
+  var warnings = [];
+  function failed() {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+  function hasLoneSurrogate(s) {
+    for (var i = 0; i < s.length; i++) {
+      var c = s.charCodeAt(i);
+      if (c >= 0xD800 && c <= 0xDBFF) {
+        var next = i + 1 < s.length ? s.charCodeAt(i + 1) : 0;
+        if (next >= 0xDC00 && next <= 0xDFFF) { i++; continue; }
+        return true;
+      }
+      if (c >= 0xDC00 && c <= 0xDFFF) return true;
+    }
+    return false;
+  }
+  if (raw.length === 0) {
+    errors.push(mode === "encode" ? "Enter some text to encode." : "Paste some Base64 to decode.");
+    return failed();
+  }
+
+  if (mode === "encode") {
+    if (hasLoneSurrogate(raw)) {
+      warnings.push("The input contains an unpaired UTF-16 surrogate; it was encoded as the Unicode replacement character (U+FFFD).");
+    }
+    var bytes = new TextEncoder().encode(raw);
+    var binary = "";
+    for (var i = 0; i < bytes.length; i++) binary += String.fromCharCode(bytes[i]);
+    var standard = btoa(binary);
+    var pad = (standard.match(/=+$/) || [""])[0].length;
+    var output = urlSafe ? standard.replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "") : standard;
+    var explanation = "Encoded " + bytes.length + " UTF-8 byte" + (bytes.length === 1 ? "" : "s") + " into " + output.length + " Base64 character" + (output.length === 1 ? "" : "s") + ". Base64 splits the byte stream into 6-bit groups, so every 3 input bytes become 4 characters." +
+      (urlSafe
+        ? " URL-safe mode replaced + with - and / with _ and removed the " + pad + " trailing = padding character" + (pad === 1 ? "" : "s") + "."
+        : " Standard mode uses the + and / alphabet and keeps " + pad + " trailing = padding character" + (pad === 1 ? "" : "s") + ".");
+    if (!urlSafe && pad > 0) explanation += " The last group was short, so " + pad + " padding character" + (pad === 1 ? " was" : "s were") + " added to reach a multiple of 4.";
+    return {
+      ok: true,
+      errors: errors,
+      warnings: warnings,
+      values: {
+        mode: "encode",
+        urlSafe: urlSafe,
+        output: output,
+        inputBytes: bytes.length,
+        outputBytes: output.length,
+        outputChars: output.length,
+        padding: urlSafe ? 0 : pad,
+        inputLabel: "Input size",
+        inputSub: "UTF-8 bytes in the input",
+        outputLabel: "Output size",
+        outputSub: "Bytes in the Base64 output",
+        outputFieldLabel: "Base64 output",
+        explanation: explanation,
+        copyText: output
+      }
+    };
+  }
+
+  var cleaned = raw.replace(/\s+/g, "");
+  if (cleaned !== raw) warnings.push("Whitespace and line breaks were ignored.");
+  if (cleaned.length === 0) {
+    errors.push("Paste some Base64 to decode.");
+    return failed();
+  }
+  var i, ch;
+  for (i = 0; i < cleaned.length; i++) {
+    ch = cleaned.charAt(i);
+    var isStd = (ch >= "A" && ch <= "Z") || (ch >= "a" && ch <= "z") || (ch >= "0" && ch <= "9") || ch === "+" || ch === "/" || ch === "=";
+    var isUrl = ch === "-" || ch === "_";
+    if (isUrl) {
+      if (!urlSafe) {
+        errors.push("URL-safe character \"" + ch + "\" found at position " + (i + 1) + ". Turn on URL-safe mode to decode it, or replace - with + and _ with / for standard Base64.");
+        return failed();
+      }
+    } else if (ch === "+" || ch === "/") {
+      if (urlSafe) {
+        errors.push("Standard Base64 character \"" + ch + "\" found at position " + (i + 1) + ". Turn off URL-safe mode to decode standard Base64.");
+        return failed();
+      }
+    } else if (!isStd) {
+      errors.push("Invalid Base64 character \"" + ch + "\" at position " + (i + 1) + ". Use only A–Z, a–z, 0–9, +, / and = (or - and _ in URL-safe mode).");
+      return failed();
+    }
+  }
+  var firstPad = cleaned.indexOf("=");
+  if (firstPad !== -1) {
+    for (i = firstPad; i < cleaned.length; i++) {
+      if (cleaned.charAt(i) !== "=") {
+        errors.push("Padding = may only appear at the end of the Base64 string (found \"" + cleaned.charAt(i) + "\" after = at position " + (i + 1) + ").");
+        return failed();
+      }
+    }
+  }
+  var padCount = firstPad === -1 ? 0 : cleaned.length - firstPad;
+  if (padCount > 2) {
+    errors.push("Too much padding: at most two = characters are allowed, found " + padCount + ".");
+    return failed();
+  }
+  var body = cleaned.slice(0, cleaned.length - padCount);
+  if (body.length % 4 === 1) {
+    errors.push("Base64 data length is invalid: the characters before padding add up to 1 mod 4 (" + body.length + " characters). Check for a missing or extra character.");
+    return failed();
+  }
+  var expectedPad = (4 - (body.length % 4)) % 4;
+  if (padCount > 0 && padCount !== expectedPad) {
+    errors.push("Padding is not valid for this length: expected " + expectedPad + " = character" + (expectedPad === 1 ? "" : "s") + " for " + body.length + " data characters, found " + padCount + ".");
+    return failed();
+  }
+  if (padCount === 0 && expectedPad > 0) {
+    warnings.push("Missing = padding was added automatically (" + expectedPad + " character" + (expectedPad === 1 ? "" : "s") + ").");
+  }
+  var b64 = body + new Array(expectedPad + 1).join("=");
+  if (urlSafe) b64 = b64.replace(/-/g, "+").replace(/_/g, "/");
+  var bin;
+  try {
+    bin = atob(b64);
+  } catch (err) {
+    errors.push("This is not valid Base64 data.");
+    return failed();
+  }
+  var outBytes = new Uint8Array(bin.length);
+  for (i = 0; i < bin.length; i++) outBytes[i] = bin.charCodeAt(i);
+  var text;
+  try {
+    text = new TextDecoder("utf-8", { fatal: true }).decode(outBytes);
+  } catch (err2) {
+    var hex = [];
+    for (i = 0; i < outBytes.length && i < 8; i++) hex.push(("0" + outBytes[i].toString(16).toUpperCase()).slice(-2));
+    errors.push("The Base64 data decodes to " + outBytes.length + " byte" + (outBytes.length === 1 ? "" : "s") + " that are not valid UTF-8 text (first bytes: " + hex.join(" ") + (outBytes.length > 8 ? " …" : "") + "). It may be binary data such as an image or file; this tool only displays UTF-8 text.");
+    return failed();
+  }
+  var explanation2 = "Decoded " + cleaned.length + " Base64 character" + (cleaned.length === 1 ? "" : "s") + " into " + outBytes.length + " byte" + (outBytes.length === 1 ? "" : "s") + ", which form valid UTF-8 text of " + text.length + " character" + (text.length === 1 ? "" : "s") + "." +
+    (urlSafe ? " URL-safe characters - and _ were converted back to + and /." : " Standard Base64 characters were used.") +
+    (expectedPad > 0 ? " " + expectedPad + " padding character" + (expectedPad === 1 ? " was" : "s were") + " applied." : "");
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      mode: "decode",
+      urlSafe: urlSafe,
+      output: text,
+      inputBytes: cleaned.length,
+      outputBytes: outBytes.length,
+      outputChars: text.length,
+      padding: expectedPad,
+      inputLabel: "Input size",
+      inputSub: "Base64 characters (ignoring whitespace)",
+      outputLabel: "Decoded size",
+      outputSub: "UTF-8 bytes after decoding",
+      outputFieldLabel: "Decoded text",
+      explanation: explanation2,
+      copyText: text
+    }
+  };
+};
+</script>
+
+<script>
+(function () {
+  var inputEl = document.getElementById("input-text");
+  var urlSafeEl = document.getElementById("url-safe");
+  var outputEl = document.getElementById("output-text");
+  var resultMsg = document.getElementById("result-message");
+  var warningMsg = document.getElementById("warning-message");
+  var breakdown = document.getElementById("breakdown");
+  var breakdownText = document.getElementById("breakdown-text");
+  var resultsSub = document.getElementById("results-sub");
+  var inputLabel = document.getElementById("input-label");
+  var inputHint = document.getElementById("input-hint");
+  var outputLabel = document.getElementById("output-label");
+  var calcBtn = document.getElementById("calc-btn");
+  var copyBtn = document.getElementById("copy-btn");
+  var copyStatus = document.getElementById("copy-status");
+  var statSizeLabel = document.getElementById("stat-size-label");
+  var statInputLabel = document.getElementById("stat-input-label");
+  var outOutputBytes = document.getElementById("out-output-bytes");
+  var outOutputBytesSub = document.getElementById("out-output-bytes-sub");
+  var outInputBytes = document.getElementById("out-input-bytes");
+  var outInputBytesSub = document.getElementById("out-input-bytes-sub");
+  var outOutputChars = document.getElementById("out-output-chars");
+  var outOutputCharsSub = document.getElementById("out-output-chars-sub");
+  var outPadding = document.getElementById("out-padding");
+  var outPaddingSub = document.getElementById("out-padding-sub");
+  var lastResult = null;
+
+  function currentMode() {
+    var checked = document.querySelector('input[name="mode"]:checked');
+    return checked ? checked.value : "encode";
+  }
+
+  function clearOutputs() {
+    lastResult = null;
+    outputEl.value = "—";
+    outOutputBytes.textContent = "—";
+    outOutputBytesSub.textContent = "Bytes in the output";
+    outInputBytes.textContent = "—";
+    outInputBytesSub.textContent = "UTF-8 bytes in the input";
+    outOutputChars.textContent = "—";
+    outOutputCharsSub.textContent = "Length of the result string";
+    outPadding.textContent = "—";
+    outPaddingSub.textContent = "Trailing = characters";
+    breakdown.hidden = true;
+    breakdownText.textContent = "";
+  }
+
+  function render() {
+    var mode = currentMode();
+    var urlSafe = urlSafeEl.checked;
+    inputEl.setAttribute("aria-invalid", "false");
+    resultMsg.hidden = true;
+    warningMsg.hidden = true;
+    copyStatus.textContent = "";
+    calcBtn.textContent = mode === "encode" ? "Encode" : "Decode";
+    inputLabel.textContent = mode === "encode" ? "Input text" : "Base64 input";
+    inputHint.textContent = mode === "encode"
+      ? "UTF-8 characters are supported, including accents, symbols and emoji."
+      : "Paste standard or URL-safe Base64. Spaces and line breaks are ignored.";
+    outputLabel.textContent = mode === "encode" ? "Base64 output" : "Decoded text";
+    statSizeLabel.textContent = mode === "encode" ? "Output size" : "Decoded size";
+    statInputLabel.textContent = mode === "encode" ? "Input size" : "Input size";
+    outOutputBytesSub.textContent = mode === "encode" ? "Bytes in the Base64 output" : "UTF-8 bytes after decoding";
+    outInputBytesSub.textContent = mode === "encode" ? "UTF-8 bytes in the input" : "Base64 characters (ignoring whitespace)";
+    outOutputCharsSub.textContent = mode === "encode" ? "Length of the Base64 string" : "Characters in the decoded text";
+    outPaddingSub.textContent = mode === "encode" ? "Trailing = characters" : "Padding applied to decode";
+
+    var result = window.calcTool({ mode: mode, urlSafe: urlSafe, text: inputEl.value });
+    resultsSub.textContent = (mode === "encode" ? "Encoding" : "Decoding") + " " + (inputEl.value.length > 60 ? inputEl.value.slice(0, 57) + "…" : (inputEl.value || "an empty input")) + (mode === "encode" ? (urlSafe ? " as URL-safe Base64." : " as standard Base64.") : (urlSafe ? " as URL-safe Base64." : " as standard Base64."));
+
+    if (!result.ok) {
+      clearOutputs();
+      inputEl.setAttribute("aria-invalid", "true");
+      resultMsg.textContent = result.errors.join(" ");
+      resultMsg.hidden = false;
+      if (result.warnings.length) {
+        warningMsg.textContent = result.warnings.join(" ");
+        warningMsg.hidden = false;
+      }
+      return;
+    }
+    var v = result.values;
+    lastResult = v;
+    outputEl.value = v.output;
+    outOutputBytes.textContent = v.outputBytes + " byte" + (v.outputBytes === 1 ? "" : "s");
+    outInputBytes.textContent = v.inputBytes + (mode === "encode" ? " byte" + (v.inputBytes === 1 ? "" : "s") : " char" + (v.inputBytes === 1 ? "" : "s"));
+    outOutputChars.textContent = String(v.outputChars);
+    outPadding.textContent = v.padding + " =";
+    breakdownText.textContent = v.explanation;
+    breakdown.hidden = false;
+    if (result.warnings.length) {
+      warningMsg.textContent = result.warnings.join(" ");
+      warningMsg.hidden = false;
+    }
+  }
+
+  function fallbackCopy(text) {
+    try {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(area);
+      copyStatus.textContent = ok ? "Result copied to the clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+    } catch (err) {
+      copyStatus.textContent = "Copy is not available in this browser — select the result text and copy it manually.";
+    }
+  }
+
+  document.querySelectorAll('input[name="mode"]').forEach(function (el) {
+    el.addEventListener("change", render);
+  });
+  urlSafeEl.addEventListener("change", render);
+  inputEl.addEventListener("input", render);
+  calcBtn.addEventListener("click", render);
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    document.getElementById("mode-encode").checked = true;
+    urlSafeEl.checked = false;
+    inputEl.value = "Hello, Fieldnote!";
+    render();
+  });
+  document.getElementById("example-btn").addEventListener("click", function () {
+    document.getElementById("mode-encode").checked = true;
+    urlSafeEl.checked = false;
+    inputEl.value = "Hello, Fieldnote!";
+    render();
+  });
+  document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+  copyBtn.addEventListener("click", function () {
+    if (!lastResult) {
+      copyStatus.textContent = "Fix the input error first, then copy the result.";
+      return;
+    }
+    var text = lastResult.copyText;
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(text).then(function () {
+        copyStatus.textContent = "Result copied to the clipboard.";
+      }).catch(function () {
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

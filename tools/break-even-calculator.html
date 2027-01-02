@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Break-Even Calculator — Units, Revenue &amp; Time to Break Even | Fieldnote</title>
+<meta name="description" content="Free break-even calculator: enter fixed costs, price per unit, variable cost per unit and expected monthly sales to see break-even units, break-even revenue, contribution margin, time to break even and a 3-price scenario table. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/break-even-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Break-Even Calculator — Units, Revenue &amp; Time to Break Even | Fieldnote">
+<meta property="og:description" content="Free break-even calculator: enter fixed costs, price per unit, variable cost per unit and expected monthly sales to see break-even units, break-even revenue, contribution margin, time to break even and a 3-price scenario table. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/break-even-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Break-Even Calculator — Units, Revenue &amp; Time to Break Even | Fieldnote">
+<meta name="twitter:description" content="Free break-even calculator: enter fixed costs, price per unit, variable cost per unit and expected monthly sales to see break-even units, break-even revenue, contribution margin, time to break even and a 3-price scenario table. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Break-Even Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Break-even calculator · No sign-up</div>
+      <h1>Break-Even Calculator</h1>
+      <p class="lede">Enter your monthly fixed costs, price per unit and variable cost per unit to see the break-even units and revenue, your contribution margin, when in the month you break even, and how the numbers shift at three different prices.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the numbers you type — taxes, financing costs and one-time purchases are not included.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your numbers</h2>
+          <p class="panel-sub">Fill in four values. The breakdown updates as you type.</p>
+
+          <div class="field" id="field-fixed">
+            <label for="fixed-costs">Monthly fixed costs ($)</label>
+            <input id="fixed-costs" type="number" inputmode="decimal" step="0.01" min="0" value="1500" placeholder="1500.00">
+            <span class="hint">Costs that stay the same whether you sell one unit or a thousand — rent, insurance, software, salaries.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-price">
+              <label for="price">Price per unit ($)</label>
+              <input id="price" type="number" inputmode="decimal" step="0.01" min="0.01" value="120" placeholder="120.00">
+              <span class="hint">What one customer pays for one unit (a visit, an item, an hour).</span>
+            </div>
+            <div class="field" id="field-variable">
+              <label for="variable-cost">Variable cost per unit ($)</label>
+              <input id="variable-cost" type="number" inputmode="decimal" step="0.01" min="0" value="29" placeholder="29.00">
+              <span class="hint">Materials, supplies, shipping and card fees that scale with each sale.</span>
+            </div>
+          </div>
+
+          <div class="field" id="field-units">
+            <label for="expected-units">Expected sales per month (units)</label>
+            <input id="expected-units" type="number" inputmode="decimal" step="1" min="1" value="25" placeholder="25">
+            <span class="hint">A realistic monthly volume, used for the time-to-break-even estimate, monthly profit and scenario table.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="cleaning">Cleaning service: $1,500 fixed, $120 price, $29 variable</button>
+              <button type="button" class="preset-btn" data-preset="candles">Candle studio: $1,200 fixed, $22 price, $8.40 variable</button>
+              <button type="button" class="preset-btn" data-preset="below">Price below variable cost: $11 price, $12 variable</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The break-even breakdown</h2>
+          <p class="panel-sub" id="results-sub">A $120.00 price with $29.00 variable cost and $1,500.00 monthly fixed costs.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Break-even units</div>
+              <div class="v" id="out-be-units">—</div>
+              <div class="s" id="out-be-units-sub">Fixed costs ÷ contribution margin</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even revenue</div>
+              <div class="v" id="out-be-revenue">—</div>
+              <div class="s" id="out-be-revenue-sub">Fixed costs ÷ contribution margin ratio</div>
+            </div>
+            <div class="stat">
+              <div class="k">Contribution margin</div>
+              <div class="v" id="out-cm">—</div>
+              <div class="s" id="out-cm-sub">Price − variable cost, per unit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Time to break even</div>
+              <div class="v" id="out-time">—</div>
+              <div class="s" id="out-time-sub">Day of the month at expected sales</div>
+            </div>
+            <div class="stat">
+              <div class="k">Monthly profit at expected sales</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">Expected units × contribution margin − fixed costs</div>
+            </div>
+            <div class="stat">
+              <div class="k">Expected monthly contribution</div>
+              <div class="v" id="out-contribution">—</div>
+              <div class="s" id="out-contribution-sub">Expected units × contribution margin</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Break-even calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Monthly fixed costs</td><td class="num" id="bd-fixed">—</td></tr>
+                <tr><td>Price per unit</td><td class="num" id="bd-price">—</td></tr>
+                <tr><td>Variable cost per unit</td><td class="num" id="bd-variable">—</td></tr>
+                <tr class="total"><td>Contribution margin per unit (price − variable cost)</td><td class="num" id="bd-cm">—</td></tr>
+                <tr><td>Contribution margin ratio (contribution ÷ price)</td><td class="num" id="bd-ratio">—</td></tr>
+                <tr><td>Break-even units (fixed costs ÷ contribution margin)</td><td class="num" id="bd-be-units">—</td></tr>
+                <tr class="sub"><td>Break-even units rounded up to whole units</td><td class="num" id="bd-be-units-whole">—</td></tr>
+                <tr><td>Break-even revenue (fixed costs ÷ contribution margin ratio)</td><td class="num" id="bd-be-revenue">—</td></tr>
+                <tr class="sub"><td>Break-even revenue at whole units</td><td class="num" id="bd-be-revenue-whole">—</td></tr>
+                <tr><td>Expected sales per month</td><td class="num" id="bd-units">—</td></tr>
+                <tr><td>Expected monthly contribution (units × contribution margin)</td><td class="num" id="bd-contribution">—</td></tr>
+                <tr class="total"><td>Monthly profit at expected sales</td><td class="num" id="bd-profit">—</td></tr>
+                <tr><td>Days to break even in a 30-day month</td><td class="num" id="bd-days">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are planning estimates based on the numbers you enter. Income tax, sales tax, financing, one-time equipment purchases and uneven sales across the month are not included — treat the result as a baseline, not a guarantee.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="scenario-heading">
+      <div class="panel">
+        <h2 id="scenario-heading">Scenario table: 3 prices</h2>
+        <p class="panel-sub">The same fixed costs, variable cost and expected monthly sales volume at 10% below your price, your price, and 10% above it. Break-even units are rounded up to whole units.</p>
+          <div class="table-scroll">
+            <table class="data" id="scenario-table">
+              <caption class="visually-hidden">Break-even at three different prices</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Scenario</th>
+                  <th scope="col" class="num">Price</th>
+                  <th scope="col" class="num">Contribution margin</th>
+                  <th scope="col" class="num">Break-even units</th>
+                  <th scope="col" class="num">Break-even revenue</th>
+                  <th scope="col" class="num">Monthly profit</th>
+                </tr>
+              </thead>
+              <tbody id="scenario-body">
+                <tr><td>Lower price (−10%)</td><td class="num" id="sc-price-0">—</td><td class="num" id="sc-cm-0">—</td><td class="num" id="sc-units-0">—</td><td class="num" id="sc-rev-0">—</td><td class="num" id="sc-profit-0">—</td></tr>
+                <tr class="is-current"><td>Your price</td><td class="num" id="sc-price-1">—</td><td class="num" id="sc-cm-1">—</td><td class="num" id="sc-units-1">—</td><td class="num" id="sc-rev-1">—</td><td class="num" id="sc-profit-1">—</td></tr>
+                <tr><td>Higher price (+10%)</td><td class="num" id="sc-price-2">—</td><td class="num" id="sc-cm-2">—</td><td class="num" id="sc-units-2">—</td><td class="num" id="sc-rev-2">—</td><td class="num" id="sc-profit-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+        <p class="hint" style="margin-top:8px">Monthly profit in the scenario table uses the same expected sales volume as your main calculation. A price that does not cover variable cost shows “Never” for break-even units and revenue.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the break-even calculator works</h2><span>One division once you know the margin</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Contribution margin</h3>
+          <p>The contribution margin is what one sale leaves behind to pay fixed costs. <code>Contribution margin = price per unit − variable cost per unit</code>. A $120 visit with $29 of supplies, fuel and card fees contributes $91. The contribution margin ratio expresses the same thing as a share of price: <code>$91 ÷ $120 = 75.83%</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Break-even units and revenue</h3>
+          <p>Divide your fixed costs by the contribution margin per unit to get break-even units. <code>Break-even units = fixed costs ÷ contribution margin per unit</code>. Multiply by the price (or divide fixed costs by the margin ratio) for break-even revenue: <code>Break-even revenue = fixed costs ÷ contribution margin ratio</code>. Round units up — you cannot sell part of a visit or a candle.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Time to break even in the month</h3>
+          <p>If you sell at a steady pace, the break-even unit volume translates into a point in the month: <code>days to break even = (break-even units ÷ expected monthly sales) × 30</code>. At 16.48 break-even units and 25 sales a month, that is 19.8 days — break-even around day 20 of a 30-day month. If expected monthly sales fall below break-even units, the calculator says so instead of showing a false date.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Fixed costs and sales volume cover the same period — the calculator treats them as monthly.</li>
+            <li>Price and variable cost per unit stay constant at every volume; discounts, overtime and bulk material savings are not modeled.</li>
+            <li>Variable cost must be lower than price. If price equals or falls below variable cost, no sales volume can break even and the calculator warns you.</li>
+            <li>Fixed costs of $0 are allowed: break-even is zero sales and every unit sold adds contribution margin.</li>
+            <li>The day-of-month estimate assumes sales are spread evenly across a 30-day month.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two businesses you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: mobile house-cleaning service</h3>
+          <ul>
+            <li>Fixed costs: $1,500 per month. Price: $120 per visit. Variable cost: $29 per visit.</li>
+            <li>Contribution margin: $120.00 − $29.00 = <strong>$91.00</strong> per visit (75.83% of price).</li>
+            <li>Break-even units: $1,500.00 ÷ $91.00 = 16.48, so <strong>17 visits</strong> a month.</li>
+            <li>Break-even revenue: $1,500.00 ÷ 0.7583 = <strong>$1,978.02</strong>, or $2,040.00 at 17 whole visits.</li>
+            <li>At 25 visits a month: contribution is $2,275.00, profit is <strong>$775.00</strong>, and break-even arrives about 19.8 days into a 30-day month (day 20).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: small-batch candle studio</h3>
+          <ul>
+            <li>Fixed costs: $1,200 per month. Price: $22 per candle. Variable cost: $8.40 per candle.</li>
+            <li>Contribution margin: $22.00 − $8.40 = <strong>$13.60</strong> per candle (61.82% of price).</li>
+            <li>Break-even units: $1,200.00 ÷ $13.60 = 88.24, so <strong>89 candles</strong> a month.</li>
+            <li>Break-even revenue: $1,200.00 ÷ 0.6182 = <strong>$1,941.18</strong>, or $1,958.00 at 89 whole candles.</li>
+            <li>At 95 candles a month: contribution is $1,292.00, profit is <strong>$92.00</strong>, and break-even arrives about 27.9 days into a 30-day month (day 28).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What the 3-price scenario table tells you</h3>
+          <p>For the cleaning service, charging 10% less ($108) lifts break-even to 19 whole visits and cuts monthly profit at 25 visits from $775.00 to $475.00. Charging 10% more ($132) lowers break-even to 15 whole visits and lifts monthly profit to $1,075.00. Use the table to see how much extra volume a discount demands before you offer one.</p>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, breakdown and scenario table update together. For a longer walkthrough of fixed versus variable costs and pricing decisions, read the <a href="../blog/break-even-calculator-guide.html">break-even calculator guide</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Track actual sales against your break-even target</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, cost of goods, fees and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step once you know your break-even units and revenue.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Try the <a href="markup-margin-calculator.html">markup vs. margin calculator</a> to price each unit, browse the <a href="../free/index.html">free printables</a>, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var DAYS_PER_MONTH = 30;
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var fixedCosts = readNumber("fixedCosts", {
+    min: 0, max: 1e12,
+    requiredMessage: "Fixed costs are required.",
+    numberMessage: "Fixed costs must be a number.",
+    minMessage: "Fixed costs cannot be negative.",
+    maxMessage: "Fixed costs must be $1,000,000,000,000 or less."
+  });
+  var price = readNumber("price", {
+    min: 0, max: 1e12,
+    requiredMessage: "Price per unit is required.",
+    numberMessage: "Price per unit must be a number.",
+    minMessage: "Price per unit must be greater than 0.",
+    maxMessage: "Price per unit must be $1,000,000,000,000 or less."
+  });
+  if (price === 0) errors.push("Price per unit must be greater than 0.");
+  var variableCost = readNumber("variableCost", {
+    min: 0, max: 1e12,
+    requiredMessage: "Variable cost per unit is required.",
+    numberMessage: "Variable cost per unit must be a number.",
+    minMessage: "Variable cost per unit cannot be negative.",
+    maxMessage: "Variable cost per unit must be $1,000,000,000,000 or less."
+  });
+  var expectedUnits = readNumber("expectedUnits", {
+    min: 0, max: 1e12,
+    requiredMessage: "Expected monthly sales are required.",
+    numberMessage: "Expected monthly sales must be a number.",
+    minMessage: "Expected monthly sales must be greater than 0.",
+    maxMessage: "Expected monthly sales must be 1,000,000,000,000 or less."
+  });
+  if (expectedUnits === 0) errors.push("Expected monthly sales must be greater than 0.");
+
+  var daysPerMonth = DAYS_PER_MONTH;
+  if (rawOf("daysPerMonth") !== "") {
+    var dp = Number(rawOf("daysPerMonth"));
+    if (!isFinite(dp) || dp < 1 || dp > 366) {
+      errors.push("Days per month must be a number between 1 and 366.");
+    } else {
+      daysPerMonth = dp;
+    }
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var contributionMargin = price - variableCost;
+  var achievable = contributionMargin > 0;
+  var contributionMarginRatio = contributionMargin / price;
+  var breakEvenUnits = achievable ? fixedCosts / contributionMargin : null;
+  var breakEvenUnitsRounded = achievable ? Math.ceil(breakEvenUnits - 1e-9) : null;
+  var breakEvenRevenue = achievable ? fixedCosts / contributionMarginRatio : null;
+  var breakEvenRevenueWhole = achievable ? breakEvenUnitsRounded * price : null;
+  var expectedMonthlyContribution = expectedUnits * contributionMargin;
+  var monthlyProfit = expectedMonthlyContribution - fixedCosts;
+  var reachesBreakEvenWithinMonth = false;
+  var timeToBreakEvenDays = null;
+  var timeToBreakEvenDay = null;
+  var shortfallUnitsPerMonth = null;
+
+  if (achievable) {
+    if (breakEvenUnits <= expectedUnits + 1e-9) {
+      reachesBreakEvenWithinMonth = true;
+      timeToBreakEvenDays = (breakEvenUnits / expectedUnits) * daysPerMonth;
+      timeToBreakEvenDay = breakEvenUnits <= 1e-9 ? 0 : Math.ceil(timeToBreakEvenDays - 1e-9);
+      shortfallUnitsPerMonth = 0;
+    } else {
+      shortfallUnitsPerMonth = breakEvenUnits - expectedUnits;
+    }
+  }
+
+  if (contributionMargin < 0) {
+    warnings.push("Price per unit (" + fmtMoney(price) + ") is below variable cost per unit (" + fmtMoney(variableCost) + "): every sale loses " + fmtMoney(Math.abs(contributionMargin)) + " before fixed costs, so no sales volume can break even at this price.");
+  } else if (contributionMargin === 0) {
+    warnings.push("Price per unit equals variable cost per unit, so each sale contributes $0.00 toward fixed costs and the business cannot break even at this price.");
+  } else if (fixedCosts === 0) {
+    warnings.push("Fixed costs are $0.00, so break-even is $0.00 at zero sales; every unit sold adds " + fmtMoney(contributionMargin) + " of contribution margin.");
+  } else if (!reachesBreakEvenWithinMonth) {
+    warnings.push("Expected monthly sales (" + fmtNum(expectedUnits) + " units) are " + fmtNum(shortfallUnitsPerMonth) + " units below the break-even volume of " + fmtNum(breakEvenUnits) + " units; at this sales rate the business stays below break even every month.");
+  }
+
+  var scenarioPrices = [price * 0.9, price, price * 1.1];
+  var scenarioLabels = ["Lower price (-10%)", "Your price", "Higher price (+10%)"];
+  var scenarios = [];
+  for (var i = 0; i < 3; i++) {
+    var sPrice = scenarioPrices[i];
+    var sCm = sPrice - variableCost;
+    var sAchievable = sCm > 0;
+    var sRatio = sCm / sPrice;
+    var sBeUnits = sAchievable ? fixedCosts / sCm : null;
+    var sBeUnitsRounded = sAchievable ? Math.ceil(sBeUnits - 1e-9) : null;
+    var sBeRevenue = sAchievable ? fixedCosts / sRatio : null;
+    var sBeRevenueWhole = sAchievable ? sBeUnitsRounded * sPrice : null;
+    var sMonthlyProfit = expectedUnits * sCm - fixedCosts;
+    var sTimeDays = sAchievable && sBeUnits <= expectedUnits + 1e-9 ? (sBeUnits / expectedUnits) * daysPerMonth : null;
+    scenarios.push({
+      label: scenarioLabels[i],
+      price: sPrice,
+      contributionMargin: sCm,
+      contributionMarginRatio: sRatio,
+      breakEvenUnits: sBeUnits,
+      breakEvenUnitsRounded: sBeUnitsRounded,
+      breakEvenRevenue: sBeRevenue,
+      breakEvenRevenueWhole: sBeRevenueWhole,
+      monthlyProfit: sMonthlyProfit,
+      achievable: sAchievable,
+      timeToBreakEvenDays: sTimeDays
+    });
+  }
+
+  var explanation;
+  if (!achievable) {
+    var perSale = contributionMargin < 0 ? "loses " + fmtMoney(Math.abs(contributionMargin)) + " before fixed costs" : "contributes $0.00 toward fixed costs";
+    explanation = "At a " + fmtMoney(price) + " price with " + fmtMoney(variableCost) + " of variable cost per unit, each sale " + perSale + ", so no sales volume breaks even at this price. At " + fmtNum(expectedUnits) + " units a month the business loses " + fmtMoney(Math.abs(monthlyProfit)) + " per month.";
+  } else if (fixedCosts === 0) {
+    explanation = "Fixed costs are $0.00, so break-even is immediate at zero sales. Each sale at " + fmtMoney(price) + " adds " + fmtMoney(contributionMargin) + " of contribution margin (" + fmtPct(contributionMarginRatio * 100) + " of price) after " + fmtMoney(variableCost) + " of variable cost. At " + fmtNum(expectedUnits) + " units a month the business finishes " + fmtMoney(monthlyProfit) + " ahead.";
+  } else if (!reachesBreakEvenWithinMonth) {
+    explanation = "Each sale at " + fmtMoney(price) + " brings in " + fmtMoney(contributionMargin) + " of contribution margin (" + fmtPct(contributionMarginRatio * 100) + " of the price) after " + fmtMoney(variableCost) + " of variable cost. Covering " + fmtMoney(fixedCosts) + " in monthly fixed costs takes " + fmtNum(breakEvenUnits) + " units — " + fmtNum(breakEvenUnitsRounded) + " whole units — or " + fmtMoney(breakEvenRevenue) + " in revenue (" + fmtMoney(breakEvenRevenueWhole) + " at " + fmtNum(breakEvenUnitsRounded) + " whole units). At " + fmtNum(expectedUnits) + " units a month, sales are " + fmtNum(shortfallUnitsPerMonth) + " units short of break-even, so the month ends " + fmtMoney(Math.abs(monthlyProfit)) + " behind.";
+  } else {
+    explanation = "Each sale at " + fmtMoney(price) + " brings in " + fmtMoney(contributionMargin) + " of contribution margin (" + fmtPct(contributionMarginRatio * 100) + " of the price) after " + fmtMoney(variableCost) + " of variable cost. Covering " + fmtMoney(fixedCosts) + " in monthly fixed costs takes " + fmtNum(breakEvenUnits) + " units — " + fmtNum(breakEvenUnitsRounded) + " whole units — or " + fmtMoney(breakEvenRevenue) + " in revenue (" + fmtMoney(breakEvenRevenueWhole) + " at " + fmtNum(breakEvenUnitsRounded) + " whole units). At " + fmtNum(expectedUnits) + " units a month, break-even lands about " + fmtNum(timeToBreakEvenDays) + " days into a " + fmtNum(daysPerMonth) + "-day month (day " + timeToBreakEvenDay + "), and the month finishes " + fmtMoney(monthlyProfit) + " ahead.";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      fixedCosts: fixedCosts,
+      price: price,
+      variableCost: variableCost,
+      expectedUnits: expectedUnits,
+      daysPerMonth: daysPerMonth,
+      contributionMargin: contributionMargin,
+      contributionMarginRatio: contributionMarginRatio,
+      achievable: achievable,
+      breakEvenUnits: breakEvenUnits,
+      breakEvenUnitsRounded: breakEvenUnitsRounded,
+      breakEvenRevenue: breakEvenRevenue,
+      breakEvenRevenueWhole: breakEvenRevenueWhole,
+      expectedMonthlyContribution: expectedMonthlyContribution,
+      monthlyProfit: monthlyProfit,
+      reachesBreakEvenWithinMonth: reachesBreakEvenWithinMonth,
+      timeToBreakEvenDays: timeToBreakEvenDays,
+      timeToBreakEvenDay: timeToBreakEvenDay,
+      shortfallUnitsPerMonth: shortfallUnitsPerMonth,
+      scenarios: scenarios,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["fixedCosts", "price", "variableCost", "expectedUnits"];
+  var FIELD_IDS = { fixedCosts: "fixed-costs", price: "price", variableCost: "variable-cost", expectedUnits: "expected-units" };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    cleaning: { fixedCosts: "1500", price: "120", variableCost: "29", expectedUnits: "25" },
+    candles: { fixedCosts: "1200", price: "22", variableCost: "8.4", expectedUnits: "95" },
+    below: { fixedCosts: "1000", price: "11", variableCost: "12", expectedUnits: "50" }
+  };
+  var DEFAULT_PRESET = PRESETS.cleaning;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-be-units", "out-be-units-sub", "out-be-revenue", "out-be-revenue-sub",
+    "out-cm", "out-cm-sub", "out-time", "out-time-sub", "out-profit", "out-profit-sub",
+    "out-contribution", "out-contribution-sub",
+    "bd-fixed", "bd-price", "bd-variable", "bd-cm", "bd-ratio", "bd-be-units",
+    "bd-be-units-whole", "bd-be-revenue", "bd-be-revenue-whole", "bd-units",
+    "bd-contribution", "bd-profit", "bd-days"
+  ];
+  var scenarioIds = ["price", "cm", "units", "rev", "profit"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-be-units-sub").textContent = "Fixed costs ÷ contribution margin";
+    $("out-be-revenue-sub").textContent = "Fixed costs ÷ contribution margin ratio";
+    $("out-cm-sub").textContent = "Price − variable cost, per unit";
+    $("out-time-sub").textContent = "Day of the month at expected sales";
+    $("out-profit-sub").textContent = "Expected units × contribution margin − fixed costs";
+    $("out-contribution-sub").textContent = "Expected units × contribution margin";
+    for (var i = 0; i < 3; i++) {
+      for (var j = 0; j < scenarioIds.length; j++) {
+        var el = $("sc-" + scenarioIds[j] + "-" + i);
+        el.textContent = "—";
+        el.className = "num";
+      }
+    }
+    guidanceEl.textContent = "Fix the inputs above to see the break-even breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all four fields to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "Fixed costs " + fmtUsd(v.fixedCosts) + " per month · price " + fmtUsd(v.price) + " per unit · variable cost " + fmtUsd(v.variableCost) + " per unit · expected " + fmtNum(v.expectedUnits) + " units per month.";
+
+    if (v.achievable) {
+      $("out-be-units").textContent = fmtNum(v.breakEvenUnits) + " units";
+      $("out-be-units-sub").textContent = "Rounded up: " + fmtNum(v.breakEvenUnitsRounded) + " whole units";
+      $("out-be-revenue").textContent = fmtUsd(v.breakEvenRevenue);
+      $("out-be-revenue-sub").textContent = "Or " + fmtUsd(v.breakEvenRevenueWhole) + " at " + fmtNum(v.breakEvenUnitsRounded) + " whole units";
+      $("out-cm").textContent = fmtUsd(v.contributionMargin);
+      $("out-cm-sub").textContent = fmtPct(v.contributionMarginRatio * 100) + " of the " + fmtUsd(v.price) + " price";
+      if (v.timeToBreakEvenDays === null) {
+        $("out-time").textContent = "Not within 1 month";
+        $("out-time-sub").textContent = "At " + fmtNum(v.expectedUnits) + " units/month, " + fmtNum(v.shortfallUnitsPerMonth) + " units short of break-even";
+      } else if (v.breakEvenUnits <= 1e-9) {
+        $("out-time").textContent = "Day 1";
+        $("out-time-sub").textContent = "No fixed costs to cover — break-even from the first sale";
+      } else {
+        $("out-time").textContent = "Day " + v.timeToBreakEvenDay;
+        $("out-time-sub").textContent = "About " + fmtNum(v.timeToBreakEvenDays) + " days into a " + fmtNum(v.daysPerMonth) + "-day month at " + fmtNum(v.expectedUnits) + " units/month";
+      }
+      $("out-profit").textContent = fmtUsd(v.monthlyProfit);
+      $("out-profit-sub").textContent = fmtNum(v.expectedUnits) + " × " + fmtUsd(v.contributionMargin) + " − " + fmtUsd(v.fixedCosts) + " fixed costs";
+      $("out-contribution").textContent = fmtUsd(v.expectedMonthlyContribution);
+      $("out-contribution-sub").textContent = fmtNum(v.expectedUnits) + " units × " + fmtUsd(v.contributionMargin) + " contribution margin";
+
+      $("bd-cm").textContent = fmtUsd(v.contributionMargin);
+      $("bd-ratio").textContent = fmtPct(v.contributionMarginRatio * 100);
+      $("bd-be-units").textContent = fmtNum(v.breakEvenUnits);
+      $("bd-be-units-whole").textContent = fmtNum(v.breakEvenUnitsRounded);
+      $("bd-be-revenue").textContent = fmtUsd(v.breakEvenRevenue);
+      $("bd-be-revenue-whole").textContent = fmtUsd(v.breakEvenRevenueWhole);
+      $("bd-days").textContent = v.timeToBreakEvenDays === null ? "Not reached at this sales rate" : fmtNum(v.timeToBreakEvenDays) + " days";
+    } else {
+      $("out-be-units").textContent = "Never";
+      $("out-be-units-sub").textContent = "Price does not cover variable cost";
+      $("out-be-revenue").textContent = "Never";
+      $("out-be-revenue-sub").textContent = "Each sale contributes " + fmtUsd(v.contributionMargin);
+      $("out-cm").textContent = fmtUsd(v.contributionMargin);
+      $("out-cm-sub").textContent = "Price " + fmtUsd(v.price) + " − variable cost " + fmtUsd(v.variableCost);
+      $("out-time").textContent = "Never";
+      $("out-time-sub").textContent = "No sales volume breaks even at this price";
+      $("out-profit").textContent = fmtUsd(v.monthlyProfit);
+      $("out-profit-sub").textContent = fmtNum(v.expectedUnits) + " × " + fmtUsd(v.contributionMargin) + " − " + fmtUsd(v.fixedCosts) + " fixed costs";
+      $("out-contribution").textContent = fmtUsd(v.expectedMonthlyContribution);
+      $("out-contribution-sub").textContent = fmtNum(v.expectedUnits) + " units × " + fmtUsd(v.contributionMargin) + " contribution margin";
+
+      $("bd-cm").textContent = fmtUsd(v.contributionMargin);
+      $("bd-ratio").textContent = fmtPct(v.contributionMarginRatio * 100);
+      $("bd-be-units").textContent = "Never";
+      $("bd-be-units-whole").textContent = "Never";
+      $("bd-be-revenue").textContent = "Never";
+      $("bd-be-revenue-whole").textContent = "Never";
+      $("bd-days").textContent = "Never";
+    }
+
+    $("bd-fixed").textContent = fmtUsd(v.fixedCosts);
+    $("bd-price").textContent = fmtUsd(v.price);
+    $("bd-variable").textContent = fmtUsd(v.variableCost);
+    $("bd-units").textContent = fmtNum(v.expectedUnits);
+    $("bd-contribution").textContent = fmtUsd(v.expectedMonthlyContribution);
+    $("bd-profit").textContent = fmtUsd(v.monthlyProfit);
+
+    for (var i = 0; i < 3; i++) {
+      var s = v.scenarios[i];
+      $("sc-price-" + i).textContent = fmtUsd(s.price);
+      var cmEl = $("sc-cm-" + i);
+      cmEl.textContent = fmtUsd(s.contributionMargin);
+      cmEl.className = "num" + (s.contributionMargin < 0 ? " neg" : "");
+      $("sc-units-" + i).textContent = s.achievable ? fmtNum(s.breakEvenUnitsRounded) + " units" : "Never";
+      $("sc-rev-" + i).textContent = s.achievable ? fmtUsd(s.breakEvenRevenueWhole) : "Never";
+      var pEl = $("sc-profit-" + i);
+      pEl.textContent = fmtUsd(s.monthlyProfit);
+      pEl.className = "num" + (s.monthlyProfit < 0 ? " neg" : s.monthlyProfit > 0 ? " pos" : "");
+    }
+
+    guidanceEl.textContent = v.explanation;
+
+    var lines = [
+      "Break-even estimate",
+      "Monthly fixed costs: " + fmtUsd(v.fixedCosts),
+      "Price per unit: " + fmtUsd(v.price),
+      "Variable cost per unit: " + fmtUsd(v.variableCost),
+      "Contribution margin per unit: " + fmtUsd(v.contributionMargin) + " (" + fmtPct(v.contributionMarginRatio * 100) + " of price)"
+    ];
+    if (v.achievable) {
+      lines.push("Break-even units: " + fmtNum(v.breakEvenUnits) + " (" + fmtNum(v.breakEvenUnitsRounded) + " whole units)");
+      lines.push("Break-even revenue: " + fmtUsd(v.breakEvenRevenue) + " (" + fmtUsd(v.breakEvenRevenueWhole) + " at whole units)");
+      lines.push("Expected monthly sales: " + fmtNum(v.expectedUnits) + " units");
+      lines.push("Time to break even: " + (v.timeToBreakEvenDays === null ? "not reached at this sales rate" : "day " + v.timeToBreakEvenDay + " (about " + fmtNum(v.timeToBreakEvenDays) + " days into a " + fmtNum(v.daysPerMonth) + "-day month)"));
+      lines.push("Monthly profit at expected sales: " + fmtUsd(v.monthlyProfit));
+      lines.push("Price scenarios (price → break-even units / monthly profit):");
+      v.scenarios.forEach(function (s) {
+        lines.push("  " + s.label + ": " + fmtUsd(s.price) + " → " + (s.achievable ? fmtNum(s.breakEvenUnitsRounded) + " units" : "never breaks even") + " / " + fmtUsd(s.monthlyProfit));
+      });
+    } else {
+      lines.push("Break-even: never at this price (price does not cover variable cost)");
+      lines.push("Expected monthly profit: " + fmtUsd(v.monthlyProfit));
+    }
+    lines.push("Estimate only — taxes, financing and one-time costs are not included.");
+    lastSummary = lines.join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(FIELD_IDS[field]).addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

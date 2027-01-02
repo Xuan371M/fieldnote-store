@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aspect Ratio Calculator: Video, Social &amp; Print Sizes</title>
+<meta name="description" content="Use this aspect ratio calculator method to resize video, social posts and prints: common ratios, dimension math and cropping vs letterboxing.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/aspect-ratio-calculator-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Aspect Ratio Calculator: Video, Social &amp; Print Sizes">
+<meta property="og:description" content="Use this aspect ratio calculator method to resize video, social posts and prints: common ratios, dimension math and cropping vs letterboxing.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/aspect-ratio-calculator-guide.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/social-media-template-pack.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aspect Ratio Calculator: Video, Social &amp; Print Sizes">
+<meta name="twitter:description" content="Use this aspect ratio calculator method to resize video, social posts and prints: common ratios, dimension math and cropping vs letterboxing.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Aspect Ratio Calculator: How to Size Video, Social Posts and Prints","description":"Use this aspect ratio calculator method to resize video, social posts and prints: common ratios, dimension math and cropping vs letterboxing.","image":"https://xuan371m.github.io/fieldnote-store/covers/social-media-template-pack.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/aspect-ratio-calculator-guide.html"},"about":"Aspect ratios for video, social media and print"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I use an aspect ratio calculator to find a new width or height?","acceptedAnswer":{"@type":"Answer","text":"Divide the width by the height to get the ratio as a decimal, then apply it to the dimension you know. New height equals new width divided by the ratio; new width equals new height multiplied by the ratio. For a 16:9 frame at 1280 pixels wide, 1280 divided by 1.7778 equals 720 pixels high. For a 4:5 frame at 1080 pixels wide, 1080 divided by 0.8 equals 1350 pixels high."}},{"@type":"Question","name":"What is the most common aspect ratio for video?","acceptedAnswer":{"@type":"Answer","text":"16:9 is the standard widescreen video ratio, used for 1280x720, 1920x1080 and 3840x2160 exports and listed by YouTube as the standard aspect ratio for YouTube on a computer. Vertical video uses 9:16 (1080x1920), square posts use 1:1, and older standard-definition television used 4:3."}},{"@type":"Question","name":"Should I crop or letterbox to fit a different aspect ratio?","acceptedAnswer":{"@type":"Answer","text":"Crop when the subject sits near the center and the frame can lose some edges to fill the target shape, such as turning a 16:9 clip into a 9:16 short. Letterbox when you need to keep the whole composition and accept bars. For YouTube, do not bake black bars or padding into the video file: YouTube's help page says padding interferes with the player's ability to adapt to your video size and the viewer's device, and the player adds padding itself when needed."}}]}</script>
+<style>
+.article-body .table-wrap { overflow-x: auto; margin: 6px 0 20px; }
+.article-body .table-wrap table { margin: 0; min-width: 540px; }
+.article-body .calc { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 10px 0 20px; }
+.article-body .calc p { margin: 0 0 8px; }
+.article-body .calc p:last-child { margin-bottom: 0; }
+.article-body .calc code { font-size: 14.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>Aspect Ratio Calculator</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">video, social &amp; print sizing</div>
+      <h1>Aspect Ratio Calculator: How to Size Video, Social Posts and Prints</h1>
+      <p class="dek">An aspect ratio calculator turns a width and height into a shape you can resize without guessing. This guide covers the ratios that matter for video, social posts and print, the arithmetic for finding new dimensions, and how to choose between cropping and letterboxing.</p>
+      <p class="byline">By Fieldnote · Last updated: December 31, 2026 · 10 min read</p>
+      <div class="article-body">
+<p>An <strong>aspect ratio calculator</strong> answers one deceptively simple question: if a frame is a certain shape, what width and height keep that shape at a new size? Every video, social post and printed photo is defined by its aspect ratio — the relationship between width and height, written as two numbers separated by a colon such as 16:9 or 4:5. Once you know the ratio, resizing is a short multiplication or division. The confusion comes from mixing up which dimension to change, rounding to the wrong pixel, or forcing one shape into another by stretching, cropping or adding bars. This guide walks through the common ratios, what the major platforms currently ask for, the dimension math with worked examples, and how to decide between cropping and letterboxing.</p>
+
+<h2>Common video ratios</h2>
+<p>Video ratios describe the shape of the frame, not the resolution. The same 16:9 shape can be 1280×720, 1920×1080 or 3840×2160; the pixel count changes while the proportions stay fixed. Knowing the ratio lets you move between resolutions cleanly and choose the right frame for the destination.</p>
+
+<h3>16:9 widescreen</h3>
+<p>16:9 (1.778) is the default landscape shape for modern video. YouTube's help page lists 16:9 as the standard aspect ratio for YouTube on a computer, with recommended resolutions of 1920×1080 for 1080p, 1280×720 for 720p, 2560×1440 for 1440p, 3840×2160 for 4K and 7680×4320 for 8K. Most phones shoot landscape video in 16:9 by default, and it is the safest ratio for presentations, embedded web video and horizontal social posts.</p>
+
+<h3>4:3 standard</h3>
+<p>4:3 (1.333) is the older standard-definition television shape and remains common for tablet screens, some compact camera modes and retro video. A 4:3 frame at 1440 pixels wide is 1080 pixels high. It feels narrower than 16:9 and leaves room for vertical content without going fully portrait.</p>
+
+<h3>1:1 square and 9:16 vertical</h3>
+<p>1:1 (1.0) is the square feed post and profile tile shape — 1080×1080 is a standard export. 9:16 (0.5625) is the full-screen vertical shape used for short-form video, stories and Reels, typically 1080×1920. Vertical frames fill a phone screen and disappear less of the screen to interface overlays than landscape clips do. YouTube supports 9:16 vertical videos, though its help page notes that on computer browsers it may add padding for optimal viewing.</p>
+
+<h3>Cinema and ultrawide ratios</h3>
+<p>Widescreen film goes further than 16:9. The two most common cinema shapes are 1.85:1 (flat widescreen) and 2.39:1 (scope, often written 2.35:1). Ultrawide monitors use 21:9 (2.333). These shapes look cinematic on a wide display but crop heavily when placed in 16:9 or vertical frames, so plan for the cut before you shoot or export. Photographers also work with 3:2 (1.5), the shape of 35mm film and most full-frame camera sensors, and 2:1, a middle ground between 16:9 and 21:9.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Ratio</th><th>Decimal</th><th>Common use</th><th>Example dimensions</th></tr>
+</thead>
+<tbody>
+<tr><td>16:9</td><td>1.778</td><td>HD and 4K landscape video</td><td>1920 × 1080</td></tr>
+<tr><td>4:3</td><td>1.333</td><td>Standard-definition TV, tablet screens</td><td>1440 × 1080</td></tr>
+<tr><td>1:1</td><td>1.000</td><td>Square social posts, profile tiles</td><td>1080 × 1080</td></tr>
+<tr><td>9:16</td><td>0.5625</td><td>Vertical video, stories, Reels</td><td>1080 × 1920</td></tr>
+<tr><td>3:2</td><td>1.500</td><td>35mm stills, 4 × 6 in prints</td><td>3000 × 2000</td></tr>
+<tr><td>4:5</td><td>0.800</td><td>Portrait feed posts, 8 × 10 in prints</td><td>1080 × 1350</td></tr>
+<tr><td>2.39:1</td><td>2.390</td><td>Scope cinema</td><td>2560 × 1071</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Social platform sizes</h2>
+<p>Social platforms change their specifications often, and different placements on the same platform use different shapes. The table below records what the platforms' own help pages said when checked on December 31, 2026. Treat the ratios as planning guidance and confirm the current numbers on the linked source page before a large export.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Platform and placement</th><th>Ratio</th><th>Published specification</th><th>Source</th></tr>
+</thead>
+<tbody>
+<tr><td>YouTube standard video</td><td>16:9</td><td>Standard aspect ratio for YouTube on a computer; 1920×1080 recommended for 1080p, 3840×2160 for 4K. Vertical 9:16 videos are supported and may get padding on computer browsers.</td><td><a href="https://support.google.com/youtube/answer/6375112?hl=en" rel="noopener">YouTube Help</a></td></tr>
+<tr><td>Instagram Reels</td><td>1.91:1 to 9:16</td><td>Reels can be uploaded with an aspect ratio between 1.91:1 and 9:16; minimum resolution 720 pixels and minimum frame rate 30 FPS. Recommended Reels cover size is 420×654 px (1:1.55).</td><td><a href="https://help.instagram.com/1038071743007909/" rel="noopener">Instagram Help Center</a></td></tr>
+<tr><td>Pinterest standard Pin</td><td>2:3</td><td>Pinterest recommends a 2:3 aspect ratio, or 1000×1500 pixels; pins with an aspect ratio greater than 2:3 might get cut off in people's feeds.</td><td><a href="https://help.pinterest.com/en/business/article/pinterest-product-specs" rel="noopener">Pinterest Business Help</a></td></tr>
+<tr><td>X image and video ads</td><td>1.91:1, 1:1, 16:9</td><td>Image ads: 800×418 px recommended for 1.91:1, 800×800 px for 1:1. Video ads: 1920×1080 px for 16:9, 1080×1080 px for 1:1.</td><td><a href="https://help.x.com/en/business-and-advertising/creative-ad-specifications" rel="noopener">X Ads creative specs</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The practical takeaway is that most social destinations cluster around four shapes: 16:9 for horizontal video, 9:16 for vertical video, 1:1 for square tiles and 2:3 or 4:5 for tall feed images. If you design once at a larger size and resize from the master, keep the important content inside the center of the frame so a tighter crop still works. For editable starting points sized to these shapes, the <a href="../products/social-media-template-pack.html">Social Media Template Pack</a> includes 20 SVG templates for Instagram, LinkedIn, X, YouTube and Pinterest that you can recolor and re-typeset in any vector editor.</p>
+
+<h2>Print ratios</h2>
+<p>Print ratios work the same way, but paper sizes come from a few different traditions, which is why a photo that fills one print perfectly can lose a big chunk of its width or height on another. Standard photo prints use 3:2 for 4×6 inches, 5:7 for 5×7 inches and 4:5 for 8×10 inches. A 4×6 print is 3:2, which matches most 35mm-style camera sensors; an 8×10 is 4:5, which is squarer and crops the sides of a 3:2 frame. Square 8×8 or 12×12 prints use 1:1.</p>
+
+<p>Documents and art papers add their own shapes. US Letter is 8.5×11 inches, a ratio of 17:22 (about 1:1.294), and US Legal is 8.5×14 inches (17:28). Tabloid is 11×17 inches. The ISO A-series used across most of the world is defined by the square root of two: every sheet keeps a 1:√2 ratio (about 1:1.414) as it is halved, with A4 measuring 210×297 mm and A3 measuring 297×420 mm. That fixed ratio is why an A4 design can scale down to A5 or up to A3 without changing its proportions.</p>
+
+<p>Worked example: a 4000×3000 pixel photo is 4:3. Printing it at 4×6 inches (3:2) means cropping the top and bottom to a 4000×2667 frame — about 11 percent of the height. Printing the same photo at 8×10 inches (4:5) means keeping the full height and cropping the width to 2400 pixels — 40 percent of the width is gone. Before ordering prints, check the crop with the free <a href="../tools/photo-print-size-calculator.html">Photo Print Size &amp; DPI Calculator</a>, which also reports the maximum print size from your pixel dimensions and target DPI.</p>
+
+<h2>Calculating dimensions</h2>
+<p>Every aspect ratio calculation comes from one fraction: ratio = width ÷ height. From that you can find a missing dimension at any size:</p>
+<div class="calc">
+<p><strong>New height = new width ÷ (original width ÷ original height)</strong></p>
+<p><strong>New width = new height × (original width ÷ original height)</strong></p>
+<p><strong>Simplified ratio = divide both dimensions by their greatest common divisor</strong></p>
+</div>
+
+<h3>Worked examples</h3>
+<ul>
+<li><strong>16:9 at 1280 wide:</strong> 1280 ÷ 1.7778 = 720, so the frame is 1280×720. At 3840 wide: 3840 ÷ 1.7778 = 2160, so 3840×2160.</li>
+<li><strong>9:16 at 1080 wide:</strong> 1080 ÷ 0.5625 = 1920, so 1080×1920.</li>
+<li><strong>4:5 at 1080 wide:</strong> 1080 ÷ 0.8 = 1350, so 1080×1350. At 800 wide: 800 ÷ 0.8 = 1000, so 800×1000.</li>
+<li><strong>2:3 at 1000 wide:</strong> 1000 ÷ 0.6667 = 1500, so 1000×1500 for a Pinterest Pin.</li>
+<li><strong>3:2 from a 1500-pixel height:</strong> 1500 × 1.5 = 2250, so 2250×1500.</li>
+</ul>
+
+<h3>Simplifying a ratio</h3>
+<p>If you know the pixel dimensions but not the ratio name, divide both numbers by their greatest common divisor. A 1920×1080 frame divides by 120 to give 16:9. A 2560×1440 frame divides by 160 to give 16:9 as well. A 1080×1350 frame divides by 270 to give 4:5, and a 1080×1920 frame divides by 120 to give 9:16. When the result is not a neat pair, the decimal form is just as useful: 1500 ÷ 1000 = 1.5, which is 3:2.</p>
+
+<h3>Rounding and pixel grids</h3>
+<p>Not every target size lands on a whole pixel. A 16:9 frame at 1080 pixels wide works out to 607.5 pixels high; rounding to 608 gives a ratio of about 1.776, close enough for screen work, and most encoders prefer even numbers for video. When you need exact proportions, pick the dimension that produces a whole number — for 16:9, widths that are multiples of 16 give whole-number heights (1280×720, 1600×900, 1920×1080, 2560×1440, 3840×2160). For print, work in the final unit: a 4×6 inch print at 300 DPI needs 1200×1800 pixels, and an 8×10 inch print at 300 DPI needs 2400×3000 pixels.</p>
+
+<h2>Cropping vs letterboxing</h2>
+<p>When the source and destination ratios differ, you have two honest options and one bad one. The bad option is stretching: changing width and height by different factors distorts faces, circles and type. The two good options are cropping and letterboxing.</p>
+
+<h3>Cropping</h3>
+<p>Cropping fills the destination frame edge to edge by cutting away part of the image. To crop to a target ratio, keep the dimension that already works and calculate the other: target width = height × target ratio, or target height = width ÷ target ratio. A 1920×1080 (16:9) clip converted to 9:16 keeps its 1080 height and crops the width to 1080 × 0.5625 = 607.5, or about 608×1080 — roughly two-thirds of the width is removed. A 4000×3000 (4:3) photo cropped to 1:1 becomes 3000×3000, losing a quarter of its width.</p>
+<p>Crop when the subject is centered or can be repositioned and the edges are expendable. For vertical video from a horizontal source, plan a center or subject-tracking crop, and keep captions and faces inside the middle third of the horizontal frame so they survive the cut. For print, check whether a wide photo can afford to lose its sides before choosing 8×10 over 4×6.</p>
+
+<h3>Letterboxing and pillarboxing</h3>
+<p>Letterboxing keeps the whole image and adds bars: horizontal bars above and below when wide content sits in a taller frame, and vertical bars on the left and right — pillarboxing — when narrow content sits in a wider frame. Bars preserve the composition, which matters for film, archival footage and any frame where cropping would cut a subject. The cost is that the picture occupies less of the screen, and on small phone screens bars waste valuable space.</p>
+<p>Do not bake bars into a file when the destination platform can add them itself. YouTube's help page says that for best results you should avoid adding padding or black bars directly to your video, because padding interferes with YouTube's ability to change the player dynamically to your video size and the viewer's device. YouTube adds padding itself when needed — white by default, dark gray in dark theme. Export the native ratio and let the player handle the rest. The same logic applies to responsive web images: size the asset to its natural ratio and let CSS crop it with object-fit.</p>
+
+<h3>A quick resize checklist</h3>
+<ul>
+<li><strong>Find the source ratio:</strong> divide width by height and simplify, or use the decimal.</li>
+<li><strong>Pick the destination ratio</strong> from the platform's current help page or the print size you are ordering.</li>
+<li><strong>Decide crop or letterbox</strong> before resizing: crop when the edges are expendable, letterbox when the whole frame matters.</li>
+<li><strong>Calculate the missing dimension</strong> with the formulas above and round to whole pixels, preferring even numbers for video.</li>
+<li><strong>Check the result visually</strong> at the final size, especially faces, text and anything near the edges.</li>
+</ul>
+<p>For video creators who also want to estimate ad revenue per thousand views, the <a href="../tools/youtube-rpm-estimator.html">YouTube RPM Estimator</a> pairs well with a properly sized 16:9 master. If you need scalable artwork for thumbnails, overlays and icons that stays crisp at any ratio, the <a href="../products/minimal-svg-icon-pack.html">Minimal SVG Icon Pack</a> is a useful companion, and the <a href="../free/index.html">free Fieldnote printables</a> give you a no-cost way to test print layouts before buying a pack.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How do I use an aspect ratio calculator to find a new width or height?</h3>
+<p>Divide the width by the height to get the ratio as a decimal, then apply it to the dimension you know. New height equals new width divided by the ratio; new width equals new height multiplied by the ratio. For a 16:9 frame at 1280 pixels wide, 1280 divided by 1.7778 equals 720 pixels high. For a 4:5 frame at 1080 pixels wide, 1080 divided by 0.8 equals 1350 pixels high.</p>
+<h3>What is the most common aspect ratio for video?</h3>
+<p>16:9 is the standard widescreen video ratio, used for 1280×720, 1920×1080 and 3840×2160 exports and listed by YouTube as the standard aspect ratio for YouTube on a computer. Vertical video uses 9:16 (1080×1920), square posts use 1:1, and older standard-definition television used 4:3.</p>
+<h3>Should I crop or letterbox to fit a different aspect ratio?</h3>
+<p>Crop when the subject sits near the center and the frame can lose some edges to fill the target shape, such as turning a 16:9 clip into a 9:16 short. Letterbox when you need to keep the whole composition and accept bars. For YouTube, do not bake black bars or padding into the video file: YouTube's help page says padding interferes with the player's ability to adapt to your video size and the viewer's device, and the player adds padding itself when needed.</p>
+<p><em>Last updated: December 31, 2026. Platform specifications were checked against the linked help pages on December 31, 2026 and can change; confirm current requirements before exporting. This article is general information, not professional advice.</em></p>
+      </div>
+      <div class="cta-card">
+        <img src="../covers/social-media-template-pack.png" alt="Social Media Template Pack cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote product</div>
+          <h2>Social Media Template Pack</h2>
+          <p>20 editable SVG templates for Instagram, LinkedIn, X, YouTube, Pinterest and link cards — open in Figma, Illustrator or Inkscape, change the text and colors, and export at the ratio each platform needs.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time</small></div>
+            <button class="btn small" data-product="social-media-template-pack" disabled data-checkout-url="https://buy.stripe.com/7sYdRa4Vbbfv9xy53O3ZL38">Buy now</button>
+            <a class="btn ghost small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Pairs with: <a href="../tools/photo-print-size-calculator.html">Photo Print Size &amp; DPI Calculator</a> · <a href="../products/minimal-svg-icon-pack.html">Minimal SVG Icon Pack</a> · <a href="../products/bundle.html">Everything Bundle</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

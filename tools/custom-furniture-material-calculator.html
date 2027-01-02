@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Furniture Material Calculator — Board Feet, Wood Cost, Hardware, Finish &amp; Labor | Fieldnote</title>
+<meta name="description" content="Free custom furniture material calculator: work out board feet and wood cost, add hardware and finish, enter labor hours and a target margin, and see a suggested quote for bookshelves, dining tables, desks, kitchen islands, bed frames and benches. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/custom-furniture-material-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Custom Furniture Material Calculator — Board Feet, Wood Cost, Hardware, Finish &amp; Labor | Fieldnote">
+<meta property="og:description" content="Free custom furniture material calculator: work out board feet and wood cost, add hardware and finish, enter labor hours and a target margin, and see a suggested quote for bookshelves, dining tables, desks, kitchen islands, bed frames and benches. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/custom-furniture-material-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Custom Furniture Material Calculator — Board Feet, Wood Cost, Hardware, Finish &amp; Labor | Fieldnote">
+<meta name="twitter:description" content="Free custom furniture material calculator: work out board feet and wood cost, add hardware and finish, enter labor hours and a target margin, and see a suggested quote for bookshelves, dining tables, desks, kitchen islands, bed frames and benches. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../tools/index.html">Free tools</a><span>/</span><span>Custom Furniture Material Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Furniture shop calculator · No sign-up</div>
+      <h1>Custom Furniture Material Calculator</h1>
+      <p class="lede">Work out the board feet and wood cost for a piece, add hardware and finish, enter labor hours and a target margin, and see a suggested quote for bookshelves, dining tables, desks, kitchen islands, bed frames and benches.</p>
+      <p class="hero-note">Illustrative starting numbers you can replace with your own lumber price, hardware list, finish cost, shop rate and margin. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Build the quote</h2>
+          <p class="panel-sub">Results update as you type. Changing the furniture type loads illustrative defaults you can edit.</p>
+
+          <div class="field">
+            <label for="furniture-type">Furniture type</label>
+            <select id="furniture-type">
+              <option value="bookshelf" selected>Bookshelf (4 shelves)</option>
+              <option value="dining-table">Dining table (solid top)</option>
+              <option value="desk">Writing desk (top + two side panels)</option>
+              <option value="kitchen-island">Kitchen island (butcher block top)</option>
+              <option value="bed-frame">Bed frame (queen, rails + slats)</option>
+              <option value="bench">Entry bench (seat + legs)</option>
+            </select>
+            <span class="hint">Defaults are illustrative planning figures, not a quote. Edit every field to match your cut list and supplier prices.</span>
+          </div>
+
+          <div class="form-subhead">Board feet &amp; wood cost</div>
+          <div class="field">
+            <label for="species">Wood species</label>
+            <select id="species">
+              <option value="red-oak" selected>Red oak</option>
+              <option value="hard-maple">Hard maple</option>
+              <option value="white-ash">White ash</option>
+              <option value="cherry">Cherry</option>
+              <option value="walnut">Walnut</option>
+              <option value="baltic-birch">Baltic birch plywood</option>
+            </select>
+            <span class="hint">Choosing a species loads its illustrative price per board foot below; you can overwrite it with your supplier's price.</span>
+          </div>
+          <div class="input-row-3">
+            <div class="field">
+              <label for="thickness">Thickness (in)</label>
+              <input id="thickness" type="number" inputmode="decimal" step="0.05" min="0.05" max="12" value="0.75" placeholder="0.75">
+            </div>
+            <div class="field">
+              <label for="width">Width (in)</label>
+              <input id="width" type="number" inputmode="decimal" step="0.1" min="0.1" max="120" value="10" placeholder="10">
+            </div>
+            <div class="field">
+              <label for="length">Length (in)</label>
+              <input id="length" type="number" inputmode="decimal" step="0.1" min="0.1" max="240" value="72" placeholder="72">
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="pieces">Pieces</label>
+              <input id="pieces" type="number" inputmode="numeric" step="1" min="1" max="200" value="4" placeholder="4">
+            </div>
+            <div class="field">
+              <label for="waste-pct">Waste allowance (%)</label>
+              <input id="waste-pct" type="number" inputmode="decimal" step="1" min="0" max="50" value="15" placeholder="15">
+            </div>
+          </div>
+          <div class="field">
+            <label for="price-bd-ft">Price per board foot ($)</label>
+            <input id="price-bd-ft" type="number" inputmode="decimal" step="0.05" min="0" max="500" value="8.40" placeholder="8.40">
+            <span class="hint">Board feet per piece = thickness × width × length ÷ 144. Waste is added on top of net board feet.</span>
+          </div>
+
+          <div class="form-subhead">Hardware &amp; finish</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="hardware-qty">Hardware quantity</label>
+              <input id="hardware-qty" type="number" inputmode="numeric" step="1" min="0" max="500" value="12" placeholder="12">
+            </div>
+            <div class="field">
+              <label for="hardware-unit-cost">Hardware cost each ($)</label>
+              <input id="hardware-unit-cost" type="number" inputmode="decimal" step="0.05" min="0" max="500" value="1.75" placeholder="1.75">
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="finish-coats">Finish coats</label>
+              <input id="finish-coats" type="number" inputmode="numeric" step="1" min="0" max="20" value="3" placeholder="3">
+            </div>
+            <div class="field">
+              <label for="finish-cost-per-coat">Finish cost per coat ($)</label>
+              <input id="finish-cost-per-coat" type="number" inputmode="decimal" step="0.5" min="0" max="500" value="18" placeholder="18.00">
+            </div>
+          </div>
+
+          <div class="form-subhead">Labor</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="labor-hours">Labor hours</label>
+              <input id="labor-hours" type="number" inputmode="decimal" step="0.25" min="0" max="400" value="6.5" placeholder="6.5">
+            </div>
+            <div class="field">
+              <label for="hourly-rate">Shop hourly rate ($)</label>
+              <input id="hourly-rate" type="number" inputmode="decimal" step="1" min="0" max="500" value="55" placeholder="55.00">
+            </div>
+          </div>
+
+          <div class="form-subhead">Target margin</div>
+          <div class="field">
+            <label for="margin-pct">Target profit margin (%)</label>
+            <input id="margin-pct" type="number" inputmode="decimal" step="1" min="0" max="85" value="30" placeholder="30">
+            <span class="hint">Suggested quote = total cost ÷ (1 − margin ÷ 100). Set it to 0 to quote at cost.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate quote</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The quote breakdown</h2>
+          <p class="panel-sub" id="results-sub">For a bookshelf (4 shelves) in red oak with 4 pieces at 0.75 × 10 × 72 in, 15% waste, 6.5 labor hours at $55.00/hour and a 30% target margin.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Suggested quote</div>
+              <div class="v" id="out-quote">—</div>
+              <div class="s" id="out-quote-sub">Total cost + profit at target margin</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total cost</div>
+              <div class="v" id="out-total">—</div>
+              <div class="s" id="out-total-sub">Wood + hardware + finish + labor</div>
+            </div>
+            <div class="stat">
+              <div class="k">Board feet</div>
+              <div class="v" id="out-boardfeet">—</div>
+              <div class="s" id="out-boardfeet-sub">Including waste allowance</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit at quote</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">Quote minus total cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Wood cost</div>
+              <div class="v" id="out-wood">—</div>
+              <div class="s" id="out-wood-sub">Board feet × price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Hardware</div>
+              <div class="v" id="out-hardware">—</div>
+              <div class="s" id="out-hardware-sub">Quantity × cost each</div>
+            </div>
+            <div class="stat">
+              <div class="k">Finish</div>
+              <div class="v" id="out-finish">—</div>
+              <div class="s" id="out-finish-sub">Coats × cost per coat</div>
+            </div>
+            <div class="stat">
+              <div class="k">Labor</div>
+              <div class="v" id="out-labor">—</div>
+              <div class="s" id="out-labor-sub">Hours × shop rate</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Custom furniture material calculator breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th><th scope="col" class="num">Share of cost</th></tr>
+              </thead>
+              <tbody>
+                <tr><td id="bd-wood-label">Wood</td><td class="num" id="bd-wood">—</td><td class="num" id="bd-wood-share">—</td></tr>
+                <tr><td id="bd-hardware-label">Hardware</td><td class="num" id="bd-hardware">—</td><td class="num" id="bd-hardware-share">—</td></tr>
+                <tr><td id="bd-finish-label">Finish</td><td class="num" id="bd-finish">—</td><td class="num" id="bd-finish-share">—</td></tr>
+                <tr><td id="bd-labor-label">Labor</td><td class="num" id="bd-labor">—</td><td class="num" id="bd-labor-share">—</td></tr>
+                <tr class="total"><td>Total cost</td><td class="num" id="bd-total">—</td><td class="num" id="bd-total-share">—</td></tr>
+                <tr class="sub"><td id="bd-quote-label">Suggested quote</td><td class="num" id="bd-quote">—</td><td class="num" id="bd-profit-share">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">Estimate only — not a professional quote, a supplier price or a promise of price. Lumber grades, milling, delivery, hardware, finish, shop overhead and taxes vary. Confirm cut lists, board feet and prices with your supplier before ordering stock.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the custom furniture material calculator works</h2><span>Simple, transparent arithmetic</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formulas</h3>
+          <p><strong>Board feet per piece = thickness (in) × width (in) × length (in) ÷ 144.</strong> <strong>Board feet with waste = board feet per piece × pieces × (1 + waste% ÷ 100).</strong> <strong>Wood cost = board feet with waste × price per board foot.</strong> <strong>Hardware = quantity × cost each</strong> and <strong>finish = coats × cost per coat</strong>. <strong>Labor = hours × shop rate.</strong> <strong>Total cost</strong> is the sum of wood, hardware, finish and labor. <strong>Suggested quote = total cost ÷ (1 − margin% ÷ 100)</strong>, so the margin is a share of the quoted price, not a markup on cost.</p>
+        </div>
+        <div class="card">
+          <h3>What each line covers</h3>
+          <ul>
+            <li><strong>Board feet &amp; wood cost</strong> — the rough lumber or sheet stock for every piece in the cut list, plus a waste allowance for milling, defects and offcuts.</li>
+            <li><strong>Hardware</strong> — hinges, slides, pulls, fasteners, dowels or brackets, counted as quantity × cost each.</li>
+            <li><strong>Finish</strong> — stain, oil, lacquer or paint and applicators, counted as coats × cost per coat.</li>
+            <li><strong>Labor</strong> — milling, joinery, assembly, sanding and finishing hours at your shop rate.</li>
+            <li><strong>Target margin</strong> — the share of the final quote that remains after materials and labor, before overhead, tax and profit allocation.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Default figures are illustrative planning examples, not market averages or a survey of local lumber yards.</li>
+            <li>Board feet are calculated from finished dimensions. Rough lumber is thicker than its milled size, so confirm board feet with your supplier's tally.</li>
+            <li>Delivery, milling charges, sales tax, shop overhead, tooling and any outsourced work are not included unless you add them to a line.</li>
+            <li>Margin is a share of the quote, not a markup on cost: a 30% margin is a 42.86% markup on cost.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Edge cases</h3>
+          <ul>
+            <li><strong>Reclaimed or shop stock at $0:</strong> valid — the wood line shows $0.00 and the other lines still calculate.</li>
+            <li><strong>Margin at 0%:</strong> the suggested quote equals total cost, with a warning that the margin is zero.</li>
+            <li><strong>Every line at $0:</strong> shows a $0.00 quote with a warning instead of dividing by zero.</li>
+            <li><strong>Blank, negative or non-numeric inputs:</strong> rejected with a clear message instead of showing a broken number.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="reading-heading">
+      <div class="sec-head"><h2 id="reading-heading">Planning a furniture quote from a cut list</h2><span>What to check before you send it</span></div>
+      <div class="card">
+        <p>A furniture quote is easiest to defend when every line can be traced back to a cut list. Start with the pieces you actually need to cut: for each part, write the finished thickness, width and length in inches, and count how many of each you need. That gives the net board feet. Add a waste allowance — 10% to 20% is a common planning range for solid wood, more for figured stock or sheet goods with large parts — and multiply by the price per board foot for the species you intend to buy.</p>
+        <div class="table-scroll">
+          <table class="data">
+            <thead>
+              <tr><th scope="col">Furniture type</th><th scope="col">Typical pieces to count</th><th scope="col">What moves the quote most</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Bookshelf</td><td>Shelves, sides, back panel, face frame or edging</td><td>Number of shelves and the species price per board foot</td></tr>
+              <tr><td>Dining table</td><td>Glued-up top, aprons, legs or trestle</td><td>Top thickness and width, waste on wide glue-ups, finish coats</td></tr>
+              <tr><td>Writing desk</td><td>Top, side panels or legs, drawer fronts, stretchers</td><td>Joinery time and hardware (slides, pulls)</td></tr>
+              <tr><td>Kitchen island</td><td>Butcher block top, base panels, shelves, drawer boxes</td><td>Top board feet and the labor hours in the base</td></tr>
+              <tr><td>Bed frame</td><td>Rails, slats, headboard and footboard parts</td><td>Slat count, hardware quantity and finish coats</td></tr>
+              <tr><td>Entry bench</td><td>Seat, legs, stretchers, edging</td><td>Species price and any joinery beyond simple butt joints</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:10px">For a fuller walkthrough of cut lists, kerf and waste, read the <a href="../blog/woodworking-cut-list-guide.html">woodworking cut list guide</a>, or use the free <a href="../tools/lumber-board-foot-calculator.html">lumber board foot calculator</a> to check board feet piece by piece.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two quotes you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: bookshelf (4 shelves)</h3>
+          <p>Red oak at $8.40 per board foot. Each shelf is 0.75 × 10 × 72 in; 4 pieces; 15% waste. Hardware 12 × $1.75, finish 3 coats × $18.00, labor 6.5 h × $55.00/hour, target margin 30%.</p>
+          <ul>
+            <li>Board feet per piece: 0.75 × 10 × 72 ÷ 144 = <strong>3.75 bd ft</strong></li>
+            <li>Net board feet: 3.75 × 4 = <strong>15.00 bd ft</strong>; with 15% waste = <strong>17.25 bd ft</strong></li>
+            <li>Wood: 17.25 × $8.40 = <strong>$144.90</strong></li>
+            <li>Hardware: 12 × $1.75 = <strong>$21.00</strong>; finish: 3 × $18.00 = <strong>$54.00</strong>; labor: 6.5 × $55.00 = <strong>$357.50</strong></li>
+            <li>Total cost: $144.90 + $21.00 + $54.00 + $357.50 = <strong>$577.40</strong></li>
+            <li>Suggested quote at 30% margin: $577.40 ÷ 0.70 = <strong>$824.86</strong> (profit $247.46)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: dining table (solid top)</h3>
+          <p>Hard maple at $9.60 per board foot. Top blank 1.75 × 40 × 84 in; 1 piece; 10% waste. Hardware 8 × $2.50, finish 4 coats × $22.00, labor 14 h × $55.00/hour, target margin 25%.</p>
+          <ul>
+            <li>Board feet per piece: 1.75 × 40 × 84 ÷ 144 = <strong>40.8333 bd ft</strong></li>
+            <li>With 10% waste: 40.8333 × 1.10 = <strong>44.9167 bd ft</strong></li>
+            <li>Wood: 44.9167 × $9.60 = <strong>$431.20</strong></li>
+            <li>Hardware: 8 × $2.50 = <strong>$20.00</strong>; finish: 4 × $22.00 = <strong>$88.00</strong>; labor: 14 × $55.00 = <strong>$770.00</strong></li>
+            <li>Total cost: $431.20 + $20.00 + $88.00 + $770.00 = <strong>$1,309.20</strong></li>
+            <li>Suggested quote at 25% margin: $1,309.20 ÷ 0.75 = <strong>$1,745.60</strong> (profit $436.40)</li>
+          </ul>
+          <p>Type these numbers into the calculator above to confirm the same results.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Quote the job, then keep the books that pay for it</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Turn furniture quotes into clean books: a 9-sheet Excel workbook with a single transactions ledger that feeds a 12-month profit &amp; loss, cash flow, sales tax log, balance sheet snapshot and dashboard — built for shops, studios and solo LLCs.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and small-business workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../tools/index.html">Free tools</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var SPECIES = {
+    "red-oak": { label: "Red oak", pricePerBoardFoot: 8.40 },
+    "hard-maple": { label: "Hard maple", pricePerBoardFoot: 9.60 },
+    "white-ash": { label: "White ash", pricePerBoardFoot: 9.20 },
+    "cherry": { label: "Cherry", pricePerBoardFoot: 11.50 },
+    "walnut": { label: "Walnut", pricePerBoardFoot: 14.80 },
+    "baltic-birch": { label: "Baltic birch plywood", pricePerBoardFoot: 5.40 }
+  };
+  var FURNITURE_TYPES = {
+    "bookshelf": { label: "Bookshelf (4 shelves)", species: "red-oak", thicknessIn: 0.75, widthIn: 10, lengthIn: 72, pieces: 4, wastePct: 15, hardwareQty: 12, hardwareUnitCost: 1.75, finishCoats: 3, finishCostPerCoat: 18, laborHours: 6.5, hourlyRate: 55, marginPct: 30 },
+    "dining-table": { label: "Dining table (solid top)", species: "hard-maple", thicknessIn: 1.75, widthIn: 40, lengthIn: 84, pieces: 1, wastePct: 10, hardwareQty: 8, hardwareUnitCost: 2.50, finishCoats: 4, finishCostPerCoat: 22, laborHours: 14, hourlyRate: 55, marginPct: 25 },
+    "desk": { label: "Writing desk (top + two side panels)", species: "white-ash", thicknessIn: 1.0, widthIn: 30, lengthIn: 60, pieces: 3, wastePct: 12, hardwareQty: 10, hardwareUnitCost: 1.90, finishCoats: 3, finishCostPerCoat: 20, laborHours: 9, hourlyRate: 55, marginPct: 30 },
+    "kitchen-island": { label: "Kitchen island (butcher block top)", species: "cherry", thicknessIn: 1.5, widthIn: 36, lengthIn: 72, pieces: 1, wastePct: 12, hardwareQty: 14, hardwareUnitCost: 3.20, finishCoats: 4, finishCostPerCoat: 26, laborHours: 16, hourlyRate: 60, marginPct: 28 },
+    "bed-frame": { label: "Bed frame (queen, rails + slats)", species: "red-oak", thicknessIn: 1.0, widthIn: 8, lengthIn: 80, pieces: 6, wastePct: 15, hardwareQty: 24, hardwareUnitCost: 1.40, finishCoats: 2, finishCostPerCoat: 24, laborHours: 8, hourlyRate: 55, marginPct: 30 },
+    "bench": { label: "Entry bench (seat + legs)", species: "walnut", thicknessIn: 1.5, widthIn: 16, lengthIn: 48, pieces: 2, wastePct: 12, hardwareQty: 6, hardwareUnitCost: 2.10, finishCoats: 3, finishCostPerCoat: 16, laborHours: 5, hourlyRate: 55, marginPct: 35 }
+  };
+
+  function round2(x) {
+    return Math.round((x + Number.EPSILON) * 100) / 100;
+  }
+  function usd(x) {
+    var n = Math.abs(x) < 0.005 ? 0 : x;
+    return "$" + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  function pct(x) {
+    return (Math.abs(x) < 0.005 ? 0 : x).toFixed(2) + "%";
+  }
+  function parseNumber(value, label) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      errors.push(label + " is required.");
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var typeKey = src.furnitureType === null || src.furnitureType === undefined ? "" : String(src.furnitureType).trim();
+  if (typeKey === "") errors.push("Furniture type is required.");
+  else if (!Object.prototype.hasOwnProperty.call(FURNITURE_TYPES, typeKey)) errors.push("Choose a valid furniture type from the list.");
+
+  var speciesKey = src.species === null || src.species === undefined ? "" : String(src.species).trim();
+  if (speciesKey === "") errors.push("Wood species is required.");
+  else if (!Object.prototype.hasOwnProperty.call(SPECIES, speciesKey)) errors.push("Choose a valid wood species from the list.");
+
+  var thicknessIn = parseNumber(src.thicknessIn, "Board thickness");
+  var widthIn = parseNumber(src.widthIn, "Board width");
+  var lengthIn = parseNumber(src.lengthIn, "Board length");
+  var pieces = parseNumber(src.pieces, "Pieces");
+  var wastePct = parseNumber(src.wastePct, "Waste allowance");
+  var pricePerBoardFoot = parseNumber(src.pricePerBoardFoot, "Price per board foot");
+  var hardwareQty = parseNumber(src.hardwareQty, "Hardware quantity");
+  var hardwareUnitCost = parseNumber(src.hardwareUnitCost, "Hardware cost each");
+  var finishCoats = parseNumber(src.finishCoats, "Finish coats");
+  var finishCostPerCoat = parseNumber(src.finishCostPerCoat, "Finish cost per coat");
+  var laborHours = parseNumber(src.laborHours, "Labor hours");
+  var hourlyRate = parseNumber(src.hourlyRate, "Shop hourly rate");
+  var marginPct = parseNumber(src.marginPct, "Target margin");
+
+  if (thicknessIn !== null) {
+    if (thicknessIn <= 0) errors.push("Board thickness must be greater than 0.");
+    else if (thicknessIn > 12) errors.push("Board thickness must be 12 inches or less.");
+  }
+  if (widthIn !== null) {
+    if (widthIn <= 0) errors.push("Board width must be greater than 0.");
+    else if (widthIn > 120) errors.push("Board width must be 120 inches or less.");
+  }
+  if (lengthIn !== null) {
+    if (lengthIn <= 0) errors.push("Board length must be greater than 0.");
+    else if (lengthIn > 240) errors.push("Board length must be 240 inches or less.");
+  }
+  if (pieces !== null) {
+    if (pieces < 1) errors.push("Pieces must be at least 1.");
+    else if (Math.abs(pieces - Math.round(pieces)) > 1e-9) errors.push("Pieces must be a whole number.");
+    else if (pieces > 200) errors.push("Pieces must be 200 or fewer.");
+  }
+  if (wastePct !== null) {
+    if (wastePct < 0) errors.push("Waste allowance cannot be negative.");
+    else if (wastePct > 50) errors.push("Waste allowance must be 50% or less.");
+  }
+  if (pricePerBoardFoot !== null) {
+    if (pricePerBoardFoot < 0) errors.push("Price per board foot cannot be negative.");
+    else if (pricePerBoardFoot > 500) errors.push("Price per board foot must be $500 or less.");
+  }
+  if (hardwareQty !== null) {
+    if (hardwareQty < 0) errors.push("Hardware quantity cannot be negative.");
+    else if (Math.abs(hardwareQty - Math.round(hardwareQty)) > 1e-9) errors.push("Hardware quantity must be a whole number.");
+    else if (hardwareQty > 500) errors.push("Hardware quantity must be 500 or fewer.");
+  }
+  if (hardwareUnitCost !== null) {
+    if (hardwareUnitCost < 0) errors.push("Hardware cost each cannot be negative.");
+    else if (hardwareUnitCost > 500) errors.push("Hardware cost each must be $500 or less.");
+  }
+  if (finishCoats !== null) {
+    if (finishCoats < 0) errors.push("Finish coats cannot be negative.");
+    else if (Math.abs(finishCoats - Math.round(finishCoats)) > 1e-9) errors.push("Finish coats must be a whole number.");
+    else if (finishCoats > 20) errors.push("Finish coats must be 20 or fewer.");
+  }
+  if (finishCostPerCoat !== null) {
+    if (finishCostPerCoat < 0) errors.push("Finish cost per coat cannot be negative.");
+    else if (finishCostPerCoat > 500) errors.push("Finish cost per coat must be $500 or less.");
+  }
+  if (laborHours !== null) {
+    if (laborHours < 0) errors.push("Labor hours cannot be negative.");
+    else if (laborHours > 400) errors.push("Labor hours must be 400 or fewer.");
+  }
+  if (hourlyRate !== null) {
+    if (hourlyRate < 0) errors.push("Shop hourly rate cannot be negative.");
+    else if (hourlyRate > 500) errors.push("Shop hourly rate must be $500 per hour or less.");
+  }
+  if (marginPct !== null) {
+    if (marginPct < 0) errors.push("Target margin cannot be negative.");
+    else if (marginPct > 85) errors.push("Target margin must be 85% or less.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null, explanation: "" };
+  }
+
+  var type = FURNITURE_TYPES[typeKey];
+  var species = SPECIES[speciesKey];
+  var pieceCount = Math.round(pieces);
+  var hwCount = Math.round(hardwareQty);
+  var coats = Math.round(finishCoats);
+
+  var boardFeetPerPiece = (thicknessIn * widthIn * lengthIn) / 144;
+  var netBoardFeet = boardFeetPerPiece * pieceCount;
+  var totalBoardFeet = netBoardFeet * (1 + wastePct / 100);
+  var woodCost = round2(totalBoardFeet * pricePerBoardFoot);
+  var hardwareCost = round2(hwCount * hardwareUnitCost);
+  var finishCost = round2(coats * finishCostPerCoat);
+  var laborCost = round2(laborHours * hourlyRate);
+  var totalCost = round2(woodCost + hardwareCost + finishCost + laborCost);
+  var suggestedQuote = round2(totalCost / (1 - marginPct / 100));
+  var profit = round2(suggestedQuote - totalCost);
+
+  var woodSharePct = totalCost > 0 ? (woodCost / totalCost) * 100 : 0;
+  var hardwareSharePct = totalCost > 0 ? (hardwareCost / totalCost) * 100 : 0;
+  var finishSharePct = totalCost > 0 ? (finishCost / totalCost) * 100 : 0;
+  var laborSharePct = totalCost > 0 ? (laborCost / totalCost) * 100 : 0;
+
+  if (totalCost === 0) {
+    warnings.push("Every cost line is $0. Enter wood, hardware, finish or labor to see a real quote.");
+  }
+  if (wastePct > 30) {
+    warnings.push("Waste is over 30%. Confirm the cut list before quoting this much extra stock.");
+  }
+  if (marginPct === 0) {
+    warnings.push("Target margin is 0%, so the quote equals cost. Add a margin to cover overhead and profit.");
+  }
+  if (laborHours > 40) {
+    warnings.push("Labor is over 40 hours. Break the build into phases and confirm the hours before quoting.");
+  }
+  if (hourlyRate < 25 && hourlyRate > 0) {
+    warnings.push("Shop rate is below $25 per hour. Confirm this is the rate you intend to quote.");
+  }
+  if (totalBoardFeet > 300) {
+    warnings.push("This project needs over 300 board feet. Confirm board availability and milling costs with your supplier.");
+  }
+
+  var guidance;
+  if (totalCost === 0) {
+    guidance = "Enter board feet, hardware, finish or labor to see a suggested quote.";
+  } else if (woodCost >= laborCost && woodCost >= hardwareCost && woodCost >= finishCost) {
+    guidance = "Wood is the largest cost at " + usd(woodCost) + " (" + pct(woodSharePct) + " of total cost). Confirm board feet, waste allowance and the price per board foot with your supplier before quoting.";
+  } else if (laborCost >= woodCost && laborCost >= hardwareCost && laborCost >= finishCost) {
+    guidance = "Labor is the largest cost at " + usd(laborCost) + " (" + pct(laborSharePct) + " of total cost). Confirm the hours and shop rate before quoting — a small change in hours moves the quote most.";
+  } else if (hardwareCost >= woodCost && hardwareCost >= finishCost) {
+    guidance = "Hardware is the largest cost at " + usd(hardwareCost) + " (" + pct(hardwareSharePct) + " of total cost). Confirm the hardware list and unit prices before quoting.";
+  } else {
+    guidance = "Finish is the largest cost at " + usd(finishCost) + " (" + pct(finishSharePct) + " of total cost). Confirm the number of coats and finish cost per coat before quoting.";
+  }
+
+  var explanation = type.label + " in " + species.label.toLowerCase() + ": " + pieceCount + " piece(s) at " + thicknessIn + " × " + widthIn + " × " + lengthIn + " in = " + totalBoardFeet.toFixed(2) + " bd ft incl. " + wastePct + "% waste, wood " + usd(woodCost) + "; hardware " + hwCount + " × " + usd(hardwareUnitCost) + " = " + usd(hardwareCost) + "; finish " + coats + " × " + usd(finishCostPerCoat) + " = " + usd(finishCost) + "; labor " + laborHours + " h × " + usd(hourlyRate) + "/h = " + usd(laborCost) + "; total cost " + usd(totalCost) + "; suggested quote at " + marginPct + "% margin = " + usd(suggestedQuote) + " (profit " + usd(profit) + ").";
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    explanation: explanation,
+    values: {
+      furnitureType: typeKey,
+      furnitureTypeLabel: type.label,
+      species: speciesKey,
+      speciesLabel: species.label,
+      thicknessIn: thicknessIn,
+      widthIn: widthIn,
+      lengthIn: lengthIn,
+      pieces: pieceCount,
+      wastePct: wastePct,
+      pricePerBoardFoot: pricePerBoardFoot,
+      boardFeetPerPiece: boardFeetPerPiece,
+      netBoardFeet: netBoardFeet,
+      totalBoardFeet: totalBoardFeet,
+      woodCost: woodCost,
+      hardwareQty: hwCount,
+      hardwareUnitCost: hardwareUnitCost,
+      hardwareCost: hardwareCost,
+      finishCoats: coats,
+      finishCostPerCoat: finishCostPerCoat,
+      finishCost: finishCost,
+      laborHours: laborHours,
+      hourlyRate: hourlyRate,
+      laborCost: laborCost,
+      totalCost: totalCost,
+      marginPct: marginPct,
+      suggestedQuote: suggestedQuote,
+      profit: profit,
+      woodSharePct: woodSharePct,
+      hardwareSharePct: hardwareSharePct,
+      finishSharePct: finishSharePct,
+      laborSharePct: laborSharePct,
+      guidance: guidance
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+if (typeof window !== "undefined") window.FURNITURE_SPECIES = {
+  "red-oak": { label: "Red oak", pricePerBoardFoot: 8.40 },
+  "hard-maple": { label: "Hard maple", pricePerBoardFoot: 9.60 },
+  "white-ash": { label: "White ash", pricePerBoardFoot: 9.20 },
+  "cherry": { label: "Cherry", pricePerBoardFoot: 11.50 },
+  "walnut": { label: "Walnut", pricePerBoardFoot: 14.80 },
+  "baltic-birch": { label: "Baltic birch plywood", pricePerBoardFoot: 5.40 }
+};
+if (typeof window !== "undefined") window.FURNITURE_PRESETS = {
+  "bookshelf": { label: "Bookshelf (4 shelves)", species: "red-oak", thicknessIn: 0.75, widthIn: 10, lengthIn: 72, pieces: 4, wastePct: 15, hardwareQty: 12, hardwareUnitCost: 1.75, finishCoats: 3, finishCostPerCoat: 18, laborHours: 6.5, hourlyRate: 55, marginPct: 30 },
+  "dining-table": { label: "Dining table (solid top)", species: "hard-maple", thicknessIn: 1.75, widthIn: 40, lengthIn: 84, pieces: 1, wastePct: 10, hardwareQty: 8, hardwareUnitCost: 2.50, finishCoats: 4, finishCostPerCoat: 22, laborHours: 14, hourlyRate: 55, marginPct: 25 },
+  "desk": { label: "Writing desk (top + two side panels)", species: "white-ash", thicknessIn: 1.0, widthIn: 30, lengthIn: 60, pieces: 3, wastePct: 12, hardwareQty: 10, hardwareUnitCost: 1.90, finishCoats: 3, finishCostPerCoat: 20, laborHours: 9, hourlyRate: 55, marginPct: 30 },
+  "kitchen-island": { label: "Kitchen island (butcher block top)", species: "cherry", thicknessIn: 1.5, widthIn: 36, lengthIn: 72, pieces: 1, wastePct: 12, hardwareQty: 14, hardwareUnitCost: 3.20, finishCoats: 4, finishCostPerCoat: 26, laborHours: 16, hourlyRate: 60, marginPct: 28 },
+  "bed-frame": { label: "Bed frame (queen, rails + slats)", species: "red-oak", thicknessIn: 1.0, widthIn: 8, lengthIn: 80, pieces: 6, wastePct: 15, hardwareQty: 24, hardwareUnitCost: 1.40, finishCoats: 2, finishCostPerCoat: 24, laborHours: 8, hourlyRate: 55, marginPct: 30 },
+  "bench": { label: "Entry bench (seat + legs)", species: "walnut", thicknessIn: 1.5, widthIn: 16, lengthIn: 48, pieces: 2, wastePct: 12, hardwareQty: 6, hardwareUnitCost: 2.10, finishCoats: 3, finishCostPerCoat: 16, laborHours: 5, hourlyRate: 55, marginPct: 35 }
+};
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pctFmt = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var numFmt = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var SPECIES = window.FURNITURE_SPECIES;
+  var PRESETS = window.FURNITURE_PRESETS;
+
+  var typeEl = $("furniture-type"), speciesEl = $("species");
+  var thicknessEl = $("thickness"), widthEl = $("width"), lengthEl = $("length");
+  var piecesEl = $("pieces"), wasteEl = $("waste-pct"), priceEl = $("price-bd-ft");
+  var hwQtyEl = $("hardware-qty"), hwCostEl = $("hardware-unit-cost");
+  var coatsEl = $("finish-coats"), coatCostEl = $("finish-cost-per-coat");
+  var hoursEl = $("labor-hours"), rateEl = $("hourly-rate"), marginEl = $("margin-pct");
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pctFmt.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return numFmt.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtHours(x) { return String(Math.round(x * 100) / 100); }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  function clearOutputs() {
+    ["out-quote", "out-total", "out-boardfeet", "out-profit", "out-wood", "out-hardware", "out-finish", "out-labor"].forEach(function (id) { $(id).textContent = "—"; });
+    ["bd-wood", "bd-wood-share", "bd-hardware", "bd-hardware-share", "bd-finish", "bd-finish-share", "bd-labor", "bd-labor-share", "bd-total", "bd-total-share", "bd-quote", "bd-profit-share"].forEach(function (id) { $(id).textContent = "—"; });
+    guidanceEl.textContent = "Fix the highlighted inputs to see quote guidance.";
+  }
+
+  var lastSummary = "";
+
+  function applyTypeDefaults() {
+    var preset = PRESETS[typeEl.value];
+    if (!preset) return;
+    speciesEl.value = preset.species;
+    priceEl.value = String(SPECIES[preset.species].pricePerBoardFoot);
+    thicknessEl.value = String(preset.thicknessIn);
+    widthEl.value = String(preset.widthIn);
+    lengthEl.value = String(preset.lengthIn);
+    piecesEl.value = String(preset.pieces);
+    wasteEl.value = String(preset.wastePct);
+    hwQtyEl.value = String(preset.hardwareQty);
+    hwCostEl.value = String(preset.hardwareUnitCost);
+    coatsEl.value = String(preset.finishCoats);
+    coatCostEl.value = String(preset.finishCostPerCoat);
+    hoursEl.value = String(preset.laborHours);
+    rateEl.value = String(preset.hourlyRate);
+    marginEl.value = String(preset.marginPct);
+  }
+
+  function calculate() {
+    var result = window.calcTool({
+      furnitureType: typeEl.value,
+      species: speciesEl.value,
+      thicknessIn: thicknessEl.value,
+      widthIn: widthEl.value,
+      lengthIn: lengthEl.value,
+      pieces: piecesEl.value,
+      wastePct: wasteEl.value,
+      pricePerBoardFoot: priceEl.value,
+      hardwareQty: hwQtyEl.value,
+      hardwareUnitCost: hwCostEl.value,
+      finishCoats: coatsEl.value,
+      finishCostPerCoat: coatCostEl.value,
+      laborHours: hoursEl.value,
+      hourlyRate: rateEl.value,
+      marginPct: marginEl.value
+    });
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid material, hardware, finish, labor and margin details to see the quote breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "For a " + v.furnitureTypeLabel.toLowerCase() + " in " + v.speciesLabel.toLowerCase() + " with " + v.pieces + " piece(s) at " + v.thicknessIn + " × " + v.widthIn + " × " + v.lengthIn + " in, " + v.wastePct + "% waste, " + fmtHours(v.laborHours) + " labor hours at " + fmtUsd(v.hourlyRate) + "/hour and a " + v.marginPct + "% target margin.";
+
+    $("out-quote").textContent = fmtUsd(v.suggestedQuote);
+    $("out-quote-sub").textContent = v.totalCost > 0 ? fmtUsd(v.totalCost) + " cost + " + fmtUsd(v.profit) + " profit" : "No billable cost lines yet";
+    $("out-total").textContent = fmtUsd(v.totalCost);
+    $("out-total-sub").textContent = fmtUsd(v.woodCost) + " wood + " + fmtUsd(v.hardwareCost) + " hardware + " + fmtUsd(v.finishCost) + " finish + " + fmtUsd(v.laborCost) + " labor";
+    $("out-boardfeet").textContent = fmtNum(v.totalBoardFeet) + " bd ft";
+    $("out-boardfeet-sub").textContent = v.pieces + " pcs × " + fmtNum(v.boardFeetPerPiece) + " bd ft/pc · incl. " + v.wastePct + "% waste";
+    $("out-profit").textContent = fmtUsd(v.profit);
+    $("out-profit-sub").textContent = "Target margin " + v.marginPct + "%";
+    $("out-wood").textContent = fmtUsd(v.woodCost);
+    $("out-wood-sub").textContent = fmtPct(v.woodSharePct) + " of total cost";
+    $("out-hardware").textContent = fmtUsd(v.hardwareCost);
+    $("out-hardware-sub").textContent = fmtPct(v.hardwareSharePct) + " of total cost";
+    $("out-finish").textContent = fmtUsd(v.finishCost);
+    $("out-finish-sub").textContent = fmtPct(v.finishSharePct) + " of total cost";
+    $("out-labor").textContent = fmtUsd(v.laborCost);
+    $("out-labor-sub").textContent = fmtPct(v.laborSharePct) + " of total cost";
+    guidanceEl.textContent = v.guidance;
+
+    $("bd-wood-label").textContent = "Wood (" + fmtNum(v.totalBoardFeet) + " bd ft × " + fmtUsd(v.pricePerBoardFoot) + ")";
+    $("bd-wood").textContent = fmtUsd(v.woodCost);
+    $("bd-wood-share").textContent = fmtPct(v.woodSharePct);
+    $("bd-hardware-label").textContent = "Hardware (" + v.hardwareQty + " × " + fmtUsd(v.hardwareUnitCost) + ")";
+    $("bd-hardware").textContent = fmtUsd(v.hardwareCost);
+    $("bd-hardware-share").textContent = fmtPct(v.hardwareSharePct);
+    $("bd-finish-label").textContent = "Finish (" + v.finishCoats + " coats × " + fmtUsd(v.finishCostPerCoat) + ")";
+    $("bd-finish").textContent = fmtUsd(v.finishCost);
+    $("bd-finish-share").textContent = fmtPct(v.finishSharePct);
+    $("bd-labor-label").textContent = "Labor (" + fmtHours(v.laborHours) + " h × " + fmtUsd(v.hourlyRate) + "/h)";
+    $("bd-labor").textContent = fmtUsd(v.laborCost);
+    $("bd-labor-share").textContent = fmtPct(v.laborSharePct);
+    $("bd-total").textContent = fmtUsd(v.totalCost);
+    $("bd-total-share").textContent = v.totalCost > 0 ? "100.00%" : "0.00%";
+    $("bd-quote-label").textContent = "Suggested quote (margin " + v.marginPct + "%)";
+    $("bd-quote").textContent = fmtUsd(v.suggestedQuote);
+    $("bd-profit-share").textContent = "profit " + fmtUsd(v.profit);
+
+    lastSummary = [
+      "Custom furniture material quote",
+      "Furniture: " + v.furnitureTypeLabel + " · " + v.speciesLabel,
+      "Board feet: " + fmtNum(v.totalBoardFeet) + " bd ft incl. " + v.wastePct + "% waste (" + v.pieces + " pcs × " + fmtNum(v.boardFeetPerPiece) + " bd ft/pc)",
+      "Wood: " + fmtUsd(v.woodCost) + " (" + fmtPct(v.woodSharePct) + ")",
+      "Hardware: " + v.hardwareQty + " × " + fmtUsd(v.hardwareUnitCost) + " = " + fmtUsd(v.hardwareCost) + " (" + fmtPct(v.hardwareSharePct) + ")",
+      "Finish: " + v.finishCoats + " × " + fmtUsd(v.finishCostPerCoat) + " = " + fmtUsd(v.finishCost) + " (" + fmtPct(v.finishSharePct) + ")",
+      "Labor: " + fmtHours(v.laborHours) + " h × " + fmtUsd(v.hourlyRate) + "/h = " + fmtUsd(v.laborCost) + " (" + fmtPct(v.laborSharePct) + ")",
+      "Total cost: " + fmtUsd(v.totalCost),
+      "Suggested quote: " + fmtUsd(v.suggestedQuote) + " at " + v.marginPct + "% margin (profit " + fmtUsd(v.profit) + ")",
+      "Guidance: " + v.guidance,
+      "Estimate only — not a professional quote. Confirm cut lists, board feet, supplier prices, labor and taxes before ordering stock."
+    ].join("\n");
+  }
+
+  typeEl.addEventListener("change", function () {
+    applyTypeDefaults();
+    copyStatus.textContent = "";
+    calculate();
+  });
+  speciesEl.addEventListener("change", function () {
+    var sp = SPECIES[speciesEl.value];
+    if (sp) priceEl.value = String(sp.pricePerBoardFoot);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  [thicknessEl, widthEl, lengthEl, piecesEl, wasteEl, priceEl, hwQtyEl, hwCostEl, coatsEl, coatCostEl, hoursEl, rateEl, marginEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+  });
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    typeEl.value = "bookshelf";
+    applyTypeDefaults();
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyTypeDefaults();
+  calculate();
+})();
+</script>
+</body>
+</html>

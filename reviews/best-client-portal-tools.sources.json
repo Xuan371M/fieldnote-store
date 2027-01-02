@@ -1,0 +1,636 @@
+{
+  "page": "store/site/reviews/best-client-portal-tools.html",
+  "primary_keyword": "client portal tools small agencies",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan-limit, client-seat, file-sharing, approval, invoicing, payment-fee and branding claims were checked against the providers' official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices are shown in USD as displayed on the providers' US pages. Where a page displays more than one price or fee for the same plan (HoneyBook), both are recorded and flagged. Moxo's pricing URL resolved to its homepage with no published prices; its Team plan price is taken from Moxo's own blog post and marked as such.",
+  "methodology": "Only facts appearing on the providers' own official pages are included, each with the source URL, checked date, displayed value and exact quoted text. No accounts were created and no products were tested hands-on. Pros, cons, best-pick-by-size framing and the verdict are Fieldnote editorial assessments of the cited facts. Copilot is treated as Assembly (formerly Copilot) based on Assembly's official rebrand announcement dated September 29, 2025. No ratings, reviews, customer counts, revenue claims or testimonials are published.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate accounts are connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. Prices and features were checked against the providers’ official pages on December 31, 2026; always confirm current pricing on the provider’s site before buying. This is general information, not legal, tax or accounting advice.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:suitedash:pricing}}",
+      "program": "SuiteDash",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five platform links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:assembly:pricing}}",
+      "program": "Assembly",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five platform links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:moxo:pricing}}",
+      "program": "Moxo",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five platform links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:honeybook:pricing}}",
+      "program": "HoneyBook",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five platform links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:notion:pricing}}",
+      "program": "Notion",
+      "destination": "pricing",
+      "rel": "sponsored nofollow",
+      "placements": [
+        "Verdict CTA row (all five platform links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commission amounts are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing, feature and help pages in the Sources checked list are plain citation links and are not affiliate links.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "SuiteDash Pricing",
+      "url": "https://suitedash.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "SuiteDash Features",
+      "url": "https://suitedash.com/features/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor features page"
+    },
+    {
+      "id": "S3",
+      "name": "SuiteDash Client Portal",
+      "url": "https://suitedash.com/client-portal/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S4",
+      "name": "SuiteDash File Sharing",
+      "url": "https://suitedash.com/file-sharing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S5",
+      "name": "SuiteDash E-Signing",
+      "url": "https://suitedash.com/e-signing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S6",
+      "name": "SuiteDash Invoicing",
+      "url": "https://suitedash.com/invoicing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S7",
+      "name": "Assembly Pricing",
+      "url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S8",
+      "name": "Assembly Homepage",
+      "url": "https://assembly.com/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S9",
+      "name": "Assembly Blog: Copilot rebrand announcement",
+      "url": "https://assembly.com/blog/copilot-rebrand-assembly",
+      "checked_date": "2026-12-31",
+      "type": "official vendor announcement (published September 29, 2025)"
+    },
+    {
+      "id": "S10",
+      "name": "Moxo Pricing URL (resolves to homepage, no prices displayed)",
+      "url": "https://www.moxo.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "vendor pricing URL"
+    },
+    {
+      "id": "S11",
+      "name": "Moxo Client Portal",
+      "url": "https://www.moxo.com/client-portal",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S12",
+      "name": "Moxo Blog: White-label client portal pricing",
+      "url": "https://www.moxo.com/blog/white-label-client-portal-pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor blog"
+    },
+    {
+      "id": "S13",
+      "name": "HoneyBook Pricing",
+      "url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S14",
+      "name": "Notion Pricing",
+      "url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S15",
+      "name": "Notion Forms",
+      "url": "https://www.notion.com/product/forms",
+      "checked_date": "2026-12-31",
+      "type": "official vendor product page"
+    },
+    {
+      "id": "S16",
+      "name": "Notion Help: Manage members, admins & guests in Notion",
+      "url": "https://www.notion.com/help/add-members-admins-guests-and-groups",
+      "checked_date": "2026-12-31",
+      "type": "official vendor help page"
+    }
+  ],
+  "claims": [
+    {
+      "id": "suitedash-unlimited",
+      "provider": "SuiteDash",
+      "claim": "Client and staff limits",
+      "value": "Every plan includes unlimited clients and staff; adding clients does not change the plan price (Start $19, Thrive $49, Pinnacle $99 per month); storage is the main limit",
+      "quote": "Every SuiteDash plan includes unlimited Clients and Staff, so adding clients does not change the plan price: Start $19, Thrive $49, Pinnacle $99 per month. Storage is the main limit to watch (100GB, 500GB and 2TB), with extra storage at $5/month per 250GB.",
+      "source_url": "https://suitedash.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-start",
+      "provider": "SuiteDash",
+      "claim": "Start plan price and inclusions",
+      "value": "Start $19/mo or $180/yr; unlimited CRM contacts, staff and portals, Extreme White Labeling, installable branded web app (PWA), email marketing campaigns, 100GB file storage",
+      "quote": "START $ 19 mo ... Foundational Business Tools UNLIMITED CRM Contacts UNLIMITED Staff/Team UNLIMITED Portals Extreme White Labeling Installable branded web app (PWA) Email Marketing Campaigns 100GB File Storage ... START $ 180 yr",
+      "source_url": "https://suitedash.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-thrive",
+      "provider": "SuiteDash",
+      "claim": "Thrive plan price and inclusions",
+      "value": "Thrive $49/mo or $480/yr; adds autoresponder drip marketing, dynamic proposals toolkit, custom folder generators, advanced custom menus, deal stage pipelines, client-side live chat, 500GB file storage",
+      "quote": "THRIVE $ 49 mo ... Everything in Start + Autoresponder Drip Marketing Dynamic Proposals Toolkit Custom Folder Generators Advanced Custom Menus Deal Stage Pipelines Client-Side Live Chat Total of 500GB File Storage ... THRIVE $ 480 yr",
+      "source_url": "https://suitedash.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-pinnacle",
+      "provider": "SuiteDash",
+      "claim": "Pinnacle plan price and inclusions",
+      "value": "Pinnacle $99/mo or $960/yr; adds complete automation toolkit, FLOWs onboarding toolkit, LMS learning management, support tickets toolkit, HR toolkit, task dependencies, client/customer journeys, 2TB file storage",
+      "quote": "PINNACLE $ 99 mo ... Everything in Thrive + Complete Automation Toolkit FLOWs Onboarding Toolkit LMS Learning Management Support Tickets Toolkit HR Toolkit Task Dependencies Client/Customer Journeys** Total of 2TB File Storage ... PINNACLE $ 960 yr",
+      "source_url": "https://suitedash.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-trial",
+      "provider": "SuiteDash",
+      "claim": "Free trial",
+      "value": "30-day free trial on full Pinnacle features; no credit card required and no commitment or contracts",
+      "quote": "It doesn’t matter which “30-day free trial” button above you click, you’ll be on the PINNACLE plan during your 30 day Trial. You don’t need to enter a credit card, and there’s absolutely no commitment or contracts of any kind",
+      "source_url": "https://suitedash.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-storage-addon",
+      "provider": "SuiteDash",
+      "claim": "Extra storage price",
+      "value": "$5/month ($60/year) per 250GB, stackable",
+      "quote": "Additional storage is available for $5/month ($60/year) per 250GB. You can stack this offer to extend your storage as much as you need!",
+      "source_url": "https://suitedash.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-whitelabel",
+      "provider": "SuiteDash",
+      "claim": "White-label depth",
+      "value": "Custom domain with automatic SSL, branded login page with five layout options, branded PWA, branded notification emails via domain-verified sending or own SMTP, logos and colors across dashboards, login and email, custom loading animation and custom CSS",
+      "quote": "The client-facing side of SuiteDash can be presented entirely as your own product. That includes a custom domain with automatic SSL provisioning, a branded login page with five layout options, a branded mobile experience delivered as a progressive web app, and every notification email sent under your brand through domain-verified sending or your own SMTP. Platform-wide theming covers logos and colors across dashboards, login and email, plus a customizable loading animation and custom CSS.",
+      "source_url": "https://suitedash.com/features/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-portal-brand",
+      "provider": "SuiteDash",
+      "claim": "Client portal branding",
+      "value": "White Labeling changes the portal's logo, colors, Custom URL, login page and notification identity; clients sign in on your own login page on your Custom URL; white-label mobile app is a Progressive Web App installed from the Custom URL (not a native App Store/Play app)",
+      "quote": "White Labeling changes presentation, such as the Portal’s logo, colors, Custom URL, login page, and notification identity. ... Clients sign in on your own login page, on your Custom URL once you set one up ... SuiteDash documents it as a Progressive Web App. When Custom URL, Custom Login, and an App Icon are configured, users can install the experience from the Custom URL on a supported device; it is not published as an Apple App Store or Google Play native app",
+      "source_url": "https://suitedash.com/client-portal/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-files",
+      "provider": "SuiteDash",
+      "claim": "File sharing and requests",
+      "value": "Shared Folders assigned to clients, Circles or staff with view or edit capability; Project Files separate Public (client-visible) and Private files; File Requests send upload links to contacts or people without an account; File Transfer sends download links with optional password, download limit and expiry; browser previews and Add a New Version in editable Shared Folders",
+      "quote": "Shared Folders can be assigned to one or more clients, Circles or staff. A shared folder can grant view or edit capability. ... File Requests collect documents from a contact, staff member or even someone without an account. The sender receives an upload link, and the returned files are placed in the selected folder. ... File Transfer sends a file package through a download link. The current Help describes optional password, download-limit and expiry controls, plus delivery history for that package. The recipient does not need a SuiteDash account. ... SuiteDash Help documents browser previews for supported file types and an Add a New Version action in editable Shared Folders.",
+      "source_url": "https://suitedash.com/file-sharing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-esign",
+      "provider": "SuiteDash",
+      "claim": "E-signatures and audit trail",
+      "value": "Build contracts from Document Templates, merge Client data, send for eSignature; audit trail of views, IP addresses and timestamps; clients sign in Documents, Forms, FLOWs and Proposals or without a login when allowed; direct signing link with configurable expiration by click count and days",
+      "quote": "SuiteDash e-signing lets you build contracts from Document Templates, merge Client data, send them for eSignature and keep the signed document and its audit trail of views, IP addresses and timestamps in the same platform as your CRM, proposals and client portal. Clients can sign in Documents, Forms, FLOWs and Proposals, and from Checklists through a linked Form, or without a login when you allow it. ... SuiteDash supports signing without login for contacts who have not yet been invited to the portal. When enabled in document security settings, a direct link is generated that allows the signer to access and sign the document without creating a portal account. Link expiration is configurable by click count and number of days.",
+      "source_url": "https://suitedash.com/e-signing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-invoicing",
+      "provider": "SuiteDash",
+      "claim": "Invoicing and recurring billing",
+      "value": "Invoices can contain Items, Add-ons, Packages, Discounts, Taxes, One-Time Charges and Subscription Charges; recurring Invoice Generators create invoices on a cycle; Subscription Plans auto-charge stored cards; approved Estimates convert to Invoices",
+      "quote": "An Invoice can contain Items, Add-ons, Packages, Discounts, Taxes, One-Time Charges, and Subscription Charges. It can be assigned to one or more Clients; SuiteDash creates a unique Invoice for each selected Client. ... Recurring Invoice Generators create Invoices on a cycle. Subscription Plans are different: after the initial Invoice, the Client’s card is automatically charged according to the Plan. Estimates are a pre-billing approval path; an approved Estimate converts to an Invoice.",
+      "source_url": "https://suitedash.com/invoicing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-gateways",
+      "provider": "SuiteDash",
+      "claim": "Payment gateways",
+      "value": "An account can connect more than one gateway; Stripe, Stripe ACH, Braintree and Authorize.net support standard invoice and subscription payments; PayPal supports standard invoice payments but cannot be used for Subscription Payments",
+      "quote": "An account can connect more than one Gateway. ... Stripe | Supported | Supported ... Stripe ACH | Supported where eligible | Supported ... Braintree | Supported | Supported ... Authorize.net | Supported | Supported ... PayPal | Supported | Not supported | PayPal cannot be used for Subscription Payments.",
+      "source_url": "https://suitedash.com/invoicing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "suitedash-billing-boundary",
+      "provider": "SuiteDash",
+      "claim": "Payment gateway requirement",
+      "value": "Online payment requires a configured Payment Gateway; without one, online payments are disabled for the invoice and a third-party payment link must be recorded manually",
+      "quote": "Billing is not enabled merely by creating an Invoice. Online payment requires a configured Payment Gateway, and gateway capabilities determine which payment methods and subscription options are available. ... If no Gateway is configured, online payments are disabled for that Invoice. A third-party payment link can be used instead, but that payment is not tracked automatically and must be recorded manually.",
+      "source_url": "https://suitedash.com/invoicing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-rebrand",
+      "provider": "Assembly",
+      "claim": "Product name and rebrand",
+      "value": "Copilot's client portal product is now Assembly at assembly.com; rebrand announced September 29, 2025",
+      "quote": "Today we’re changing our name from Copilot to Assembly and rolling out our largest release yet — including our first step into AI Agents.",
+      "source_url": "https://assembly.com/blog/copilot-rebrand-assembly",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-free",
+      "provider": "Assembly",
+      "claim": "Free plan",
+      "value": "Free $0/month forever: 5 active contacts, 1 internal user, 3 apps included, 50 build credits/mo; includes CRM, client portal, messaging and team inbox, invoices and payment links, proposals and contracts, file sharing and forms, app builder, 30+ pre-made apps",
+      "quote": "Free | For getting started | $ | 0 | /month | Free forever ... Fundamentals | 5 active contacts | 1 internal user | 3 apps included | 50 build credits/mo | Includes | CRM | Client portal | Messaging and team inbox | Invoices and payment links | Proposals and contracts | File sharing and forms | App builder | 30+ pre-made apps",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-starter",
+      "provider": "Assembly",
+      "claim": "Starter plan",
+      "value": "Starter $39/mo billed yearly ($468/yr; $69/mo billed monthly): 50 active contacts, 1 internal user, 5 apps included, extra apps +$8/app, 200 build credits/mo, ChatGPT and Claude apps, API and MCP access, reduced payment fees",
+      "quote": "Starter | For solo operators | $ | 3 | 9 | /month | Billed yearly at | $468 ... Fundamentals | 50 active contacts | 1 internal user | 5 apps included | Extra apps: +$8/app | 200 build credits/mo | Everything in Free, plus | ChatGPT and Claude apps | API and MCP access | Reduced payment fees ... Starter is $39/month billed annually vs. $69 billed monthly, a saving of $360 a year.",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-professional",
+      "provider": "Assembly",
+      "claim": "Professional plan",
+      "value": "Professional $149/mo billed yearly ($1,788/yr): 500 active contacts, 3 internal users included, extra users +$39/user, 10 apps included, 500 build credits/mo, custom domain and email domain, automation builder, lower payment fees, multi-company clients, app visibility",
+      "quote": "Professional | For small teams | $ | 1 | 4 | 9 | /month | Billed yearly at | $1,788 ... Fundamentals | 500 active contacts | 3 internal users included | Extra users: +$39/user | 10 apps included | Extra apps: +$8/app | 500 build credits/mo | Everything in Starter, plus | Custom domain and email domain | Automation builder | Lower payment fees | Multi-company clients | App visibility",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-advanced",
+      "provider": "Assembly",
+      "claim": "Advanced plan",
+      "value": "Advanced $399/mo billed yearly ($4,788/yr): unlimited active contacts, 5 internal users included, extra users +$59/user, unlimited apps and building, full white-labeling, audit log, client access permissions, enforced MFA, HIPAA compliance (BAA), lowest payment fees",
+      "quote": "Advanced | For scaling businesses | $ | 3 | 9 | 9 | /month | Billed yearly at | $4,788 ... Fundamentals | Unlimited active contacts | 5 internal users included | Extra users: +$59/user | Unlimited apps | Unlimited building | Everything in Professional, plus | Full white-labeling | Audit log | Client access permissions | Enforced MFA | HIPAA compliance (BAA) | Lowest payment fees",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-enterprise",
+      "provider": "Assembly",
+      "claim": "Enterprise plan",
+      "value": "Enterprise from $2,000/month starting price: unlimited active contacts, internal users, apps and building; custom SSO, advanced security controls, sandbox workspace, dedicated success manager, implementation service, shared Slack channel",
+      "quote": "Enterprise | For custom needs | $ | 2 | , | 0 | 0 | 0 | /month | Starting price ... Fundamentals | Unlimited active contacts | Unlimited internal users | Unlimited apps | Unlimited building | Everything in Advanced, plus | Custom SSO | Advanced security controls | Sandbox workspace ... Dedicated success manager | Implementation service | Shared Slack channel",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-trial",
+      "provider": "Assembly",
+      "claim": "Free trial",
+      "value": "14-day Professional trial with no card required; on day 14 choose a plan or move to Free and keep your work",
+      "quote": "Start with a 14-day Professional trial. No card needed. ... Every new workspace gets 14 days of Professional, with no card required. On day 14 you choose a plan, and we recommend one based on how you used the trial. If you don't pick a paid plan, you move to Free and keep your work.",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-fees",
+      "provider": "Assembly",
+      "claim": "Payment processing fees",
+      "value": "Payment processing fees apply only when you collect payments through Assembly; rates improve on higher plans; no setup, hosting or per-client charges",
+      "quote": "Only if you charge clients through Assembly: payment processing fees apply when you collect payments, and the rates improve as you move up plans — the full breakdown is in the plan details above. There are no setup fees, hosting fees, or per-client charges.",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-active-contact",
+      "provider": "Assembly",
+      "claim": "Active contact definition",
+      "value": "Active contacts are client records in the CRM who can sign into the client experience; team members are internal users counted separately",
+      "quote": "Active contacts are the client records in your CRM (the people who can sign into your client experience). Your team members are internal users and counted separately.",
+      "source_url": "https://assembly.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "assembly-portal",
+      "provider": "Assembly",
+      "claim": "Client portal capabilities",
+      "value": "Clients onboard, sign, collaborate and pay in a branded client portal, with a CRM for the team, 30+ ready-made apps and an AI app builder; on your branded domain clients message you, share files, sign and pay",
+      "quote": "Let clients onboard, sign, collaborate, and pay in a branded client portal, with a CRM for your team. Start with 30+ apps, then use AI to build what's missing. ... Contacts and companies in one CRM. On your branded domain, clients message you, share files, sign, pay, and more.",
+      "source_url": "https://assembly.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moxo-pricing-redirect",
+      "provider": "Moxo",
+      "claim": "Pricing page state",
+      "value": "moxo.com/pricing resolved to the Moxo homepage on 2026-12-31; no plan prices or pricing table are displayed (page text contains no dollar prices)",
+      "quote": "Moxo | Human-AI process orchestration for business operations ... Moxo is human-AI process orchestration for operations teams.",
+      "source_url": "https://www.moxo.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moxo-team",
+      "provider": "Moxo",
+      "claim": "Team plan price and capacity",
+      "value": "Team plan $5,000/year including 100 flows/year, an AI allowance, unlimited seats, human actions such as approvals and file requests, and Magic Link access; Scale and Enterprise use custom quotes based on processes, AI capacity, portals, integrations and services",
+      "quote": "The current Team plan is $5,000 per year and includes 100 flows per year, an AI allowance, unlimited seats, human actions such as approvals and file requests, and Magic Link access. Scale and Enterprise use custom quotes based on the processes, AI capacity, portals, integrations, and services required.",
+      "source_url": "https://www.moxo.com/blog/white-label-client-portal-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moxo-portal",
+      "provider": "Moxo",
+      "claim": "Portal promise",
+      "value": "One secure place where clients track projects, send documents, sign and pay, while AI agents handle prep, chasing and follow-up",
+      "quote": "One secure place where clients track projects, send documents, sign, and pay — while your AI agents handle the prep, the chasing, and the follow-up.",
+      "source_url": "https://www.moxo.com/client-portal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moxo-brand",
+      "provider": "Moxo",
+      "claim": "Branding",
+      "value": "Every portal reflects the firm's brand: logo, colors and voice; clients and vendors can each receive their own branded portal",
+      "quote": "Every portal reflects your firm's brand — your logo, your colors, your voice. ... Clients see one portal, vendors see another — each branded, each running its own processes",
+      "source_url": "https://www.moxo.com/client-portal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moxo-actions",
+      "provider": "Moxo",
+      "claim": "Collect, approve, meet, transact",
+      "value": "Collect document requests, forms and uploads with intelligent alerts; approve eSignatures, approvals and acknowledgements; meet via scheduling, video calls and secure messaging; transact invoices, payments and identity checks in the same place",
+      "quote": "Collect | Document requests, forms, and uploads, with intelligent alerts. | Approve | eSignatures, approvals, and acknowledgements, and more. | Meet | Scheduling, video calls, and secure messaging. | Transact | Invoices, payments, and identity checks, all in the same place.",
+      "source_url": "https://www.moxo.com/client-portal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moxo-magiclink",
+      "provider": "Moxo",
+      "claim": "Client access",
+      "value": "Clients open one secure link with no accounts, passwords or downloads, on any device",
+      "quote": "No accounts, no passwords, nothing download required. Clients open one secure link and everything they need is waiting — on any device.",
+      "source_url": "https://www.moxo.com/client-portal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moxo-security",
+      "provider": "Moxo",
+      "claim": "Security controls",
+      "value": "SOC 2 Type II, GDPR, SAML SSO, audit trail, data encryption and role-based access",
+      "quote": "It includes every control enterprise teams expect: SOC 2 Type II, GDPR, SAML SSO, audit trail, data encryption, role-based access, and more.",
+      "source_url": "https://www.moxo.com/client-portal",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-trial",
+      "provider": "HoneyBook",
+      "claim": "Free trial",
+      "value": "30-day free trial, no credit card required; minor limitations based on eligibility for some advanced features",
+      "quote": "You can try virtually every feature on HoneyBook free for 30 days, no credit card required. There are minor limitations based on eligibility for some advanced features.",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-clients",
+      "provider": "HoneyBook",
+      "claim": "Clients and projects",
+      "value": "Unlimited clients and projects on all plans",
+      "quote": "Unlimited. That’s right, you can add as many clients and projects as you need with any of our plans. We’ll never charge you to add more leads, projects, or clients.",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-starter",
+      "provider": "HoneyBook",
+      "claim": "Starter price",
+      "value": "Starter $30/mo billed annually (list $36); the same page also displays $29/mo billed yearly",
+      "quote": "$ 30 /month (billed annually) $36 15% off Starter ... $ 29 /month (billed yearly) Starter",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-essentials",
+      "provider": "HoneyBook",
+      "claim": "Essentials price",
+      "value": "Essentials $38/mo billed annually (list $59); the same page also displays $49/mo billed yearly",
+      "quote": "$ 38 /month (billed annually) $59 15% off $59 35% off Most Popular Essentials ... $ 49 /month (billed yearly) Most Popular Essentials",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-premium",
+      "provider": "HoneyBook",
+      "claim": "Premium price",
+      "value": "Premium $83/mo billed annually (list $129); the same page also displays $109/mo billed yearly",
+      "quote": "$ 83 /month (billed annually) $129 15% off $129 35% off Premium ... $ 109 /month (billed yearly) Premium",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-portal",
+      "provider": "HoneyBook",
+      "claim": "Client portal",
+      "value": "Client portal provides a dedicated page to access files and project details; listed on all plans",
+      "quote": "Client portal | Provide a dedicated page to access files and project details.",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-files",
+      "provider": "HoneyBook",
+      "claim": "Contracts, proposals, forms and file tracking",
+      "value": "Contracts collect eSignatures on contracts and forms; proposals let clients book, sign and pay from a single file; forms and questionnaires save responses by project; file tracking shows status and progress of sent documents",
+      "quote": "Contracts | Collect eSignatures on contracts and forms. ... Proposals | Let clients book, sign, and pay from a single file. ... Forms and questionnaires | Collect client info and save responses by project. ... File tracking | View the status and progress of all sent documents.",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-invoices",
+      "provider": "HoneyBook",
+      "claim": "Invoicing and payments",
+      "value": "Invoices and payments included on all plans; card payments and ACH bank transfers; invoicing on one-time, recurring or custom schedules; payment tracking and reminders",
+      "quote": "What’s included: | Unlimited clients and projects | Invoices and payments | Proposals and contracts ... | Card payments | Accept all major credit and debit cards. | ACH payments | Accept bank transfer payments. | Invoicing | Send invoices on one-time, recurring, or custom schedules.",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-fees",
+      "provider": "HoneyBook",
+      "claim": "Processing fees",
+      "value": "Card fees start at 2.7% + 10¢; bank transfer fees 1.5%; the plan comparison table on the same page separately displays 'Fees starting at 2.9% + 25¢'",
+      "quote": "Card fees start at 2.7% + 10¢ ... Bank transfer fees are 1.5% ... Fees starting at 2.9% + 25¢ | 1.5% processing fee",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-branding",
+      "provider": "HoneyBook",
+      "claim": "Branding and white-label controls",
+      "value": "Custom branding sets brand colors, imagery, fonts and logos; custom URLs use your subdomain for all HoneyBook links sent to clients; removing 'Powered by HoneyBook' from emails, forms and client portal is listed on Essentials and Premium, not Starter",
+      "quote": "Custom branding | Set brand colors, imagery, fonts, and logos. ... Custom URLs | Use your subdomain for all HoneyBook links sent to clients. ... Remove \"Powered by HoneyBook\" | Hide this label on your emails, forms, and client portal.",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "honeybook-team",
+      "provider": "HoneyBook",
+      "claim": "Team members and lead forms by plan",
+      "value": "Starter includes up to 2 live lead forms; Essentials adds up to 2 team members, up to 10 live lead forms, scheduler, automations and QuickBooks Online integration; Premium includes unlimited team members and unlimited live lead forms",
+      "quote": "Up to 2 live lead forms ... Up to 2 team members | Up to 10 live lead forms ... Unlimited team members ... Unlimited live lead forms",
+      "source_url": "https://www.honeybook.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-free",
+      "provider": "Notion",
+      "claim": "Free plan",
+      "value": "Free $0 per seat/month; limited storage, trial of Notion AI, basic forms and basic sites",
+      "quote": "$0 per seat / month For individuals to organize personal projects and life. ... Trial of Notion AI ... Basic forms ... Basic sites",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-plus",
+      "provider": "Notion",
+      "claim": "Plus plan",
+      "value": "Plus $10 per seat/month; removes Notion branding from public forms, custom forms, custom sites, charts",
+      "quote": "$10 per seat / month For small teams and professionals to work together. ... Remove Notion branding from public forms | Custom forms ... Custom sites ... Charts",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-business",
+      "provider": "Notion",
+      "claim": "Business plan",
+      "value": "Business $20 per seat/month; includes Notion Agent, SAML SSO, granular database permissions and private teamspaces",
+      "quote": "$20 per seat / month For growing businesses to streamline teamwork. ... Notion Agent ... SAML SSO ... Granular database permissions ... Private teamspaces",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-enterprise",
+      "provider": "Notion",
+      "claim": "Enterprise plan",
+      "value": "Enterprise custom pricing; includes user provisioning (SCIM), audit log and advanced security and controls",
+      "quote": "Enterprise | Custom pricing | For organizations to operate with scalability, control, and security. ... User provisioning (SCIM) ... Audit log ... Advanced security & controls",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-guests",
+      "provider": "Notion",
+      "claim": "Guest access",
+      "value": "Guests are free of charge but can only access individual pages they are invited to",
+      "quote": "Guests are free of charge – but they can only access individual pages they are invited to.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-guests-help",
+      "provider": "Notion",
+      "claim": "Adding guests",
+      "value": "Guests can be added to individual pages, not to an entire workspace",
+      "quote": "Remember that guests can be added to individual pages, not to an entire workspace.",
+      "source_url": "https://www.notion.com/help/add-members-admins-guests-and-groups",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-guest-limit",
+      "provider": "Notion",
+      "claim": "External guest limit",
+      "value": "Pricing table lists an external guest limit of 10",
+      "quote": "Guests are external collaborators outside your organization, such as agencies, partners, contractors, or vendors. | External guest limit | 10",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-forms",
+      "provider": "Notion",
+      "claim": "Forms",
+      "value": "Create and share unlimited forms for free in Notion, with unlimited forms and responses; share privately with teammates or publicly with anyone even without a Notion account",
+      "quote": "Create and share unlimited forms for free, right in Notion. ... Unlimited forms & responses. For free. ... Share with just your teammates or with anyone in the world — even if they don’t have a Notion account.",
+      "source_url": "https://www.notion.com/product/forms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-forms-logic",
+      "provider": "Notion",
+      "claim": "Conditional logic",
+      "value": "Conditional logic on forms is marked 'Coming soon'",
+      "quote": "Conditional logic | Show or hide questions based on how someone responds. | Coming soon",
+      "source_url": "https://www.notion.com/product/forms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "notion-domain",
+      "provider": "Notion",
+      "claim": "Custom domain and branding removal",
+      "value": "Custom domain and Notion-branding removal costs $8/month per domain paid annually or $10/month per domain paid monthly",
+      "quote": "Connect a custom domain to your Site and remove Notion branding for $8/month/domain paid annually, or $10/month per domain paid monthly.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

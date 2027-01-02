@@ -1,0 +1,544 @@
+{
+  "page": "store/site/reviews/cursor-review.html",
+  "primary_keyword": "cursor review",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, plan terms, model rates, feature descriptions, limits and privacy statements were checked against Cursor's official pricing, help, docs, security and data-use pages listed in each claim on 2026-12-31 (America/Los_Angeles). Cursor's referral program status comes from a Cursor staff reply on the official community forum. Prices, plans, model line-ups, features and policies change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Cursor's official pricing, help, docs, security, data-use or corporate pages (plus the official community forum for referral program status) are included. Each claim records the provider, the value used on the page, exact quoted wording from the source, the source URL and the checked date. Worked monthly cost examples are arithmetic using the cited list rates, labeled as examples, and exclude taxes and any usage inside the included pool unless stated. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, star ratings, user surveys or testimonials. No user counts, revenue figures, review scores or income claims are made. This review is documentation-based: no account was created and no live coding session was run for this page.",
+  "affiliate_disclosure": "No live affiliate links are used. Cursor's referral discount program is officially closed as of July 23, 2026 according to a Cursor staff reply on the official community forum, and cursor.com/affiliates returned a 404 page on 2026-12-31. No live affiliate IDs or tracking links are included in this file. The placeholder token below is reserved in case an affiliate program opens later.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:cursor:signup}}",
+      "program": "Cursor",
+      "destination": "signup",
+      "status": "inactive placeholder - Cursor referral discount program officially closed 2026-07-23 (Cursor staff forum reply); no public affiliate program found on official pages on 2026-12-31; token not used as a live link on the page"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cur-spacex",
+      "provider": "Cursor",
+      "claim": "Cursor was acquired by SpaceX",
+      "value": "Cursor has officially been acquired by SpaceX, completing a process announced in April 2026",
+      "quote": "Cursor has officially been acquired by SpaceX. This completes the acquisition process that started in April, when we announced our partnership with SpaceXAI to accelerate our model training efforts.",
+      "source_url": "https://cursor.com/blog/joining-spacex",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-brand-docs",
+      "provider": "Cursor",
+      "claim": "Official docs brand the product Grok Build by SpaceXSI",
+      "value": "The documentation site titles pages 'SpaceXSI Docs' and calls the app 'Grok Build', while cursor.com still brands it Cursor",
+      "quote": "Grok Build is a coding agent for building ambitious software. Use it to understand your codebase, plan and build features, fix bugs, review changes, and work with the tools you already use.",
+      "source_url": "https://cursor.com/docs",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-x-sub",
+      "provider": "Cursor",
+      "claim": "Cursor is sold as part of The X Subscription",
+      "value": "Grok Build is sold as part of The X Subscription, one subscription for Grok, Grok Build, and X",
+      "quote": "Grok Build is sold as part of The X Subscription, one subscription for Grok, Grok Build, and X. Paid plans include a weekly pool of usage for included models, shared across Grok and Grok Build. Third-party models aren't included; on Premium and above you can use them at API list price, paid from prepaid credit.",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-plans",
+      "provider": "Cursor",
+      "claim": "Current individual plan prices and usage multiples",
+      "value": "Free $0 limited; Plus $8/mo base; Premium $30/mo 4x Plus; Super $100/mo 15x Plus; Ultra $200/mo 50x Plus; Teams $30, $100, or $200 per seat/mo",
+      "quote": "| Plan | Price | Included usage | | Free | $0 | Limited | | Plus | $8/mo | Base | | Premium | $30/mo | 4x Plus | | Super | $100/mo | 15x Plus | | Ultra | $200/mo | 50x Plus | | Teams | $30, $100, or $200 per seat/mo | Matches the seat's tier |",
+      "source_url": "https://cursor.com/help/account-and-billing/pricing",
+      "secondary_source_url": "https://cursor.com/en-US/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-annual",
+      "provider": "Cursor",
+      "claim": "Annual billing prices",
+      "value": "Annual billing is $80/yr Plus, $300/yr Premium, $1,000/yr Super, $2,000/yr Ultra; prices exclude tax",
+      "quote": "Annual billing is $80/yr for Plus, $300/yr for Premium, $1,000/yr for Super, and $2,000/yr for Ultra. Prices exclude tax.",
+      "source_url": "https://cursor.com/help/account-and-billing/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-pool",
+      "provider": "Cursor",
+      "claim": "Weekly shared usage pool",
+      "value": "Each paid plan includes one pool of usage for included models, shared across the editor Agent, TUI, Cloud Agents, Grok Bot and Grok apps, refreshing weekly",
+      "quote": "Each paid plan includes one pool of usage for included models. The pool is shared across everything on your subscription: Agent in the editor, the Grok Build TUI, Cloud Agents, Grok Bot, and the Grok apps. It refreshes weekly, so one heavy day doesn't use up your month.",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-plan-details",
+      "provider": "Cursor",
+      "claim": "What each plan includes",
+      "value": "Free has limited Agent and Chat. Plus adds first-party Grok/Composer models at fixed settings but no Auto, Cloud Agents, Automations, Bugbot, Origin or third-party models. Premium adds 4x usage plus Cloud Agents, Automations, Origin, Bugbot, third-party models at API list price and Grok Bot. Super adds 15x and priority access; Ultra adds 50x and earliest access",
+      "quote": "Free. Agent and Chat with limited usage. | Plus. Agent with Grok Build's own models (Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5) at fixed settings: Fast is off, effort is medium, and Grok 4.7 uses the 256k context window. Also Grok Chat, Voice, Imagine, Build, and Grok API access. No Auto, Cloud Agents, Automations, Bugbot, Origin, third-party models, or your own API keys. | Premium. Everything in Plus, with 4x the usage. Adds Cloud Agents and Automations, code hosting on Origin, code review with Bugbot, third-party models at API list price, and Grok Bot. | Super. Everything in Premium, with 15x Plus usage and priority model access at peak times. | Ultra. Everything in Super, with 50x Plus usage and earliest access to new products and models.",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-thirdparty-billing",
+      "provider": "Cursor",
+      "claim": "How third-party models are billed",
+      "value": "Third-party models such as Claude and Gemini are not in the included pool; on Premium and above they are billed at API list price from prepaid credit from the first request; Plus and Free do not include them",
+      "quote": "Third-party models like Claude and Gemini aren't part of the included pool. On Premium and above, they're available in Grok Build at the model's API list price from the first request, paid from your prepaid credit. Plus and Free don't include third-party models.",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-pricing-faq",
+      "provider": "Cursor",
+      "claim": "Models supported by plan",
+      "value": "Plus includes Grok models only; Premium and above include Grok usage but no allowance for third-party models, which remain available at API list price with spending caps",
+      "quote": "Plus includes Grok models only. Premium and above include generous usage of Grok models but do not include an allowance for third-party models. Third-party models remain available in Cursor at API list price. You pay for exactly what you use, and you can set spending caps to manage costs.",
+      "source_url": "https://cursor.com/en-US/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-pricing-tax",
+      "provider": "Cursor",
+      "claim": "Taxes, third-party usage and cancellation terms on the pricing page",
+      "value": "Prices exclude tax; third-party model usage is not included in monthly prices and must be purchased separately; cancel at least 24 hours before renewal; prices subject to change",
+      "quote": "Prices shown do not include applicable taxes or fees (e.g. VAT). Third Party model usage in Cursor is not included in the monthly prices shown and must be purchased separately. View usage charges. Cancel anytime, at least 24 hours prior to renewal to avoid additional charges. Prices subject to change.",
+      "source_url": "https://cursor.com/en-US/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-reseller",
+      "provider": "Cursor",
+      "claim": "Reseller warning on the pricing FAQ",
+      "value": "Subscriptions are only sold directly through X Subscription Corp; resold accounts are unauthorized and may be suspended",
+      "quote": "No. Subscriptions are only sold directly through X Subscription Corp. We do not authorize any resellers or third-party sellers. Subscriptions purchased from any other source are unauthorized and may be fraudulent, insecure, or obtained through abuse of our systems. These accounts may be suspended or terminated at any time. To protect your access and security, purchase the X Subscription only through our official website.",
+      "source_url": "https://cursor.com/en-US/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-teams-features",
+      "provider": "Cursor",
+      "claim": "Teams and Enterprise features",
+      "value": "Teams adds centralized billing and administration, usage analytics, team-wide privacy settings, custom Chat data retention, SAML/OIDC SSO, mix-and-match seat types and a team marketplace. Enterprise adds invoice/PO billing, SCIM, granular spend controls, audit logs and service accounts",
+      "quote": "Centralized billing and administration | Usage analytics | Team-wide privacy settings | Custom Chat data retention | SAML/OIDC SSO | Mix and match seat types | Team marketplace for internal rules, skills, and plugins ... Invoice/PO billing | SCIM seat management | Granular spend controls | Group-level settings and spend limits | Auto-run, browser, and network controls | Repository, model, and MCP access controls | Audit logs and service accounts",
+      "source_url": "https://cursor.com/en-US/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-enterprise-help",
+      "provider": "Cursor",
+      "claim": "Enterprise plan scope",
+      "value": "Enterprise plans include pooled usage across Grok and Grok Build, SCIM provisioning, audit logs, advanced admin controls and invoice billing",
+      "quote": "Enterprise plans include pooled usage across Grok and Grok Build, SCIM provisioning, audit logs, advanced admin controls, and invoice billing. Contact sales to get started.",
+      "source_url": "https://cursor.com/help/account-and-billing/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-legacy",
+      "provider": "Cursor",
+      "claim": "Legacy plan prices and equivalents",
+      "value": "Legacy plans are Hobby free, Start (India only) ₹649/mo tax inclusive, Pro $20/mo, Pro+ $60/mo, Ultra $200/mo, Teams Standard $40/user/mo, Teams Premium $120/user/mo",
+      "quote": "| Hobby | Free | Free | | Start (India only) | ₹649/mo, tax inclusive | Plus | | Pro | $20/mo | Premium | | Pro+ | $60/mo | Super | | Ultra | $200/mo | Ultra | | Teams Standard | $40/user/mo | Teams, Premium seat | | Teams Premium | $120/user/mo | Teams, Super seat |",
+      "source_url": "https://cursor.com/help/account-and-billing/pricing",
+      "secondary_source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-legacy-keep",
+      "provider": "Cursor",
+      "claim": "Legacy plans keep working and switching is optional",
+      "value": "Legacy plans keep working as they are; switching to The X Subscription is optional and permanent; legacy plans have two monthly usage pools and on-demand usage",
+      "quote": "Switching to The X Subscription is optional and permanent. Your legacy plan, price, and features continue unless you change or cancel.",
+      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-legacy-pools",
+      "provider": "Cursor",
+      "claim": "Legacy plan usage pools vs The X Subscription",
+      "value": "Legacy plans split included usage into two monthly pools (first-party models and Other Models) and bill on-demand usage monthly in arrears; The X Subscription uses one weekly pool and prepaid top-ups",
+      "quote": "| Included usage | Two monthly pools: First-party models and Other Models | One weekly pool for first-party models, shared with Grok | | Usage reset | Monthly, with your billing cycle | Weekly | | Third-party models | Included through the Other Models pool on Pro, Pro+, Ultra, and Teams | Not included. Billed at API list price from prepaid credit on Premium and above | | Extra usage | On-demand usage, billed in arrears each month | Top-ups that add prepaid credit, with optional Auto Top-up |",
+      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-switch-refund",
+      "provider": "Cursor",
+      "claim": "Switching to The X Subscription cancels and refunds legacy plans",
+      "value": "Switching cancels the legacy subscription with a prorated refund for unused time and the change is permanent",
+      "quote": "Your eligible Grok Build and Grok subscriptions are cancelled at checkout and you receive a prorated refund for unused time.",
+      "source_url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans",
+      "secondary_source_url": "https://cursor.com/help/account-and-billing/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-auto-router",
+      "provider": "Cursor",
+      "claim": "Auto and Grok Build Router billing modes",
+      "value": "Auto has Cost, Balance and Intelligence modes; Cost mode draws from the weekly pool whatever model serves it; Teams and Enterprise with Router on bill Balance and Intelligence routes at the routed model's list price; individual plans have Cost mode only; Router launches for Teams and Enterprise",
+      "quote": "Auto balances intelligence, cost, and reliability through Grok Build Router. Cost mode (classic Auto) bills as a first-party-model request and draws from your weekly pool whatever model serves it. On Teams and Enterprise with Grok Build Router on, Balance and Intelligence bill at the routed model's list price ... Individual plans have Cost mode only.",
+      "source_url": "https://cursor.com/help/account-and-billing/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-included-models",
+      "provider": "Cursor",
+      "claim": "Models included in the weekly pool",
+      "value": "The pool covers Grok 4.7, Grok 4.6, Grok 4.5 and Composer 2.5; Grok 5 Beta has limited beta availability",
+      "quote": "The pool covers Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5. ... Grok 5 Beta has limited beta availability. Only accounts with beta access can use it.",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-model-rates",
+      "provider": "Cursor",
+      "claim": "First-party model list rates per million tokens",
+      "value": "Composer 2.5 $0.50 input / $0.20 cache read / $2.50 output; Grok 4.7 $2 input / $0.50 cache read / $6 output; Fast variants double the rate",
+      "quote": "Composer 2.5 SpaceXSI Input $0.5 Cache read $0.2 Output $2.5 ... Grok 4.7 SpaceXSI Input $2 Cache read $0.5 Output $6 ... Grok 4.7, Grok 4.7 (Fast), Grok 4.7 500k, Grok 4.7 500k (Fast): Fast mode is available at 2x pricing",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-model-context",
+      "provider": "Cursor",
+      "claim": "Long-context and beta pricing rules",
+      "value": "Grok 4.7 models bill long context over 256k input tokens at 2x standard rates up to 500k; Fast mode for long context bills at 3x standard rates; Grok 5 Beta has a 50% promotional discount during beta",
+      "quote": "Grok 4.7, Grok 4.7 (Fast), Grok 4.7 500k, Grok 4.7 500k (Fast): Long context (>256k input tokens) is billed at 2x standard rates, up to 500k ... Fast mode for long context (>256k) is billed at 3x standard rates ... Grok 5 Beta, Grok 5 Beta 576k: Promotional pricing: rates include a 50% discount during the beta period",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-thirdparty-rates",
+      "provider": "Cursor",
+      "claim": "Selected third-party model list rates per million tokens",
+      "value": "Claude Sonnet 5.6 $2 input / $10 output; Claude Opus 5.6 $4 / $20; Claude Haiku 5.5 $0.10 / $0.50; Claude Fable 5.2 $8 / $40; GPT-6.3 Astra $8 / $40; GPT-6.2 Sol $2 / $10; GPT-6.1 Terra $1 / $5; Gemini 4 Argon $4 / $20; Gemini 3.1 Pro $2 / $12; Meta Muse Ember 1.1 free; Muse Wonder $4 / $20",
+      "quote": "Claude Sonnet 5.6 Anthropic Input $2 Cache write $2.5 Cache read $0.1 Output $10 ... Claude Opus 5.6 Anthropic Input $4 Cache write $5 Cache read $0.2 Output $20 ... GPT-6.3 Astra OpenAI Input $8 Cache write $10 Cache read $0.4 Output $40 ... Gemini 4 Argon Google Input $4 Cache read $0.2 Output $20 ... Gemini 3.1 Pro Google Input $2 Cache read $0.2 Output $12 US data residency No ... Muse Ember 1.1 Meta Input Free Cache read Free Output Free US data residency No",
+      "source_url": "https://cursor.com/docs/models-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-model-choices",
+      "provider": "Cursor",
+      "claim": "Frontier model providers available",
+      "value": "Cursor supports models from OpenAI, Anthropic, Gemini, SpaceXAI and Cursor",
+      "quote": "Choose between every cutting-edge model from OpenAI, Anthropic, Gemini, SpaceXAI, and Cursor.",
+      "source_url": "https://cursor.com/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-agent",
+      "provider": "Cursor",
+      "claim": "What the Agent does and how it is opened",
+      "value": "Agent completes complex coding tasks independently, runs terminal commands and edits code; opened in the sidepane with Cmd+I / Ctrl+I; there is no limit on tool calls",
+      "quote": "Agent is Grok Build's assistant that can complete complex coding tasks independently, run terminal commands, and edit code. Access in sidepane with Cmd+I / Ctrl+I. ... There is no limit on the number of tool calls Agent can make during a task.",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-agent-tools",
+      "provider": "Cursor",
+      "claim": "Agent tools and checkpoints",
+      "value": "Agent tools include file and folder search, web search, reading files including images, editing files, running shell commands, browser control, image generation and asking clarifying questions; checkpoints snapshot files before significant changes and can be restored",
+      "quote": "Tools are the building blocks of Agent. They are used to search your codebase and the web to find relevant information, make edits to your files, run terminal commands, and more. ... Checkpoints save snapshots of your codebase during an Agent session. Agent automatically creates them before making significant changes, capturing the state of all modified files.",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-tab",
+      "provider": "Cursor",
+      "claim": "Tab autocomplete capabilities",
+      "value": "Tab suggests code as you type based on recent edits, surrounding code and linter errors; it can modify multiple lines, add imports and suggest coordinated edits, jump to the next edit location and predict cross-file edits",
+      "quote": "Tab is Grok Build's AI-powered autocomplete. It suggests code as you type, based on your recent edits, surrounding code, and linter errors. ... Tab can modify multiple lines, add missing import statements, and suggest coordinated edits across related code. ... Tab predicts cross-file edits when changes in one file need updates in another.",
+      "source_url": "https://cursor.com/docs/tab/overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-agents-window",
+      "provider": "Cursor",
+      "claim": "Agents Window capabilities and release",
+      "value": "Agents Window is an agent-first interface with multi-workspace support, a new diffs view, parallel cloud agents, local/cloud handoff, cloud subagents and worktrees; generally available with Cursor 3, released April 2, 2026",
+      "quote": "The Agents Window is Cursor's agent-first interface. It provides a unified workspace to build with agents across repos and environments, including local, cloud, remote SSH, and more. ... Agents Window is generally available with Cursor 3, released on April 2, 2026.",
+      "source_url": "https://cursor.com/docs/agent/agents-window",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-plan-mode",
+      "provider": "Cursor",
+      "claim": "Plan Mode behavior",
+      "value": "Plan Mode researches the codebase, asks clarifying questions and generates a reviewable plan you can edit before building; entered with Shift+Tab; plans saved in home directory by default with a Save to workspace option; TUI has a /plan command and approval screen",
+      "quote": "Plan Mode creates detailed implementation plans before writing any code. Agent researches your codebase, asks clarifying questions, and generates a reviewable plan you can edit before building. ... Press Shift+Tab from the chat input to rotate to Plan Mode. ... Plans are saved by default in your home directory. Click \"Save to workspace\" to move it to your workspace",
+      "source_url": "https://cursor.com/docs/agent/plan-mode",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-debug-mode",
+      "provider": "Cursor",
+      "claim": "Debug Mode behavior",
+      "value": "Debug Mode generates hypotheses, adds instrumentation that sends data to a local debug server, asks you to reproduce the bug, analyzes logs, makes a targeted fix and removes instrumentation",
+      "quote": "Debug Mode helps you find root causes and fix tricky bugs that are hard to reproduce or understand. Instead of immediately writing code, the agent generates hypotheses, adds log statements, and uses runtime information to pinpoint the exact issue before making a targeted fix.",
+      "source_url": "https://cursor.com/docs/agent/debug-mode",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-design-mode",
+      "provider": "Cursor",
+      "claim": "Design Mode behavior",
+      "value": "Design Mode lets you annotate elements, areas, text and CSS in the running app's browser; each note sends element details and a screenshot to the agent; Cursor recommends Composer 2.5 for interface work",
+      "quote": "Design Mode lets you direct agents by leaving notes on your running app. Open the browser in the Agents Window, click Annotate, and point at what you want changed: an element, an area, or text on the page. ... Each note includes the details of what you picked and a screenshot, so the agent can find the right code. ... This flow works best with a fast model that is strong at interface work. Grok Build recommends Composer 2.5.",
+      "source_url": "https://cursor.com/docs/agent/design-mode",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-cloud-agents",
+      "provider": "Cursor",
+      "claim": "Cloud Agents run in isolated cloud VMs",
+      "value": "Cloud agents run in isolated VMs in the cloud with full development environments, can run in parallel up to the plan's cap, are multiplayer across Slack, Teams, Jira, Linear and GitHub, support MCP and hooks, and can run in multi-repo environments",
+      "quote": "Cloud agents use the same agent fundamentals but run in isolated VMs in the cloud with full development environments instead of on your local machine. ... You can run many agents in parallel, up to your plan's cap on concurrent cloud agents ... Cloud Agents are built to be multiplayer, so teammates can collaboratively steer the same agent from shared surfaces like Slack, Microsoft Teams, Jira, Linear, and GitHub.",
+      "source_url": "https://cursor.com/docs/cloud-agent",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-cloud-artifacts",
+      "provider": "Cursor",
+      "claim": "Cloud Agent artifacts and remote desktop",
+      "value": "Cloud agents produce merge-ready PRs with artifacts (screenshots, videos, logs) and support remote desktop control",
+      "quote": "Cloud agents produce merge-ready PRs with artifacts to demo their changes. You can also control the agent's remote desktop to use the modified software. ... Artifacts: Agents produce screenshots, videos, and logs so you can see exactly what changed and how the agent verified its work.",
+      "source_url": "https://cursor.com/docs/cloud-agent",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-bugbot",
+      "provider": "Cursor",
+      "claim": "Bugbot AI code review on GitHub PRs",
+      "value": "Bugbot automatically reviews new PRs in GitHub, comments on issues and offers fixes; it supports custom Bugbot Rules; Cursor's page claims 70%+ of flags get resolved before merge and more than half of bugs found are ultimately fixed",
+      "quote": "When enabled, Bugbot automatically runs AI code review in the background on new PRs. ... Bugbot optimizes for bugs that get fixed. 70%+ of flags get resolved before merge. ... Bugbot uses a combination of frontier and in-house models to review code. More than half of the bugs that we find are ultimately fixed by engineers.",
+      "source_url": "https://cursor.com/bugbot",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-bugbot-price",
+      "provider": "Cursor",
+      "claim": "Bugbot billing",
+      "value": "Bugbot is usage-based on Individual and Teams plans with no separate subscription; average review costs $1.00–$1.50 depending on PR size and complexity; Enterprise trials via account team",
+      "quote": "Bugbot is usage-based on Individual and Teams plans, so there's no separate Bugbot subscription. On Individual plans, reviews use your plan's included usage first, then on-demand usage if you've turned it on. On Teams plans, reviews bill from on-demand usage. The average review costs $1.00–$1.50, depending on PR size and complexity.",
+      "source_url": "https://cursor.com/bugbot",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-rules",
+      "provider": "Cursor",
+      "claim": "Rules types",
+      "value": "Rules provide system-level instructions; types are project rules in .cursor/rules (.mdc), user rules, team rules and AGENTS.md",
+      "quote": "Rules provide system-level instructions to Agent. ... Grok Build supports four types of rules: Project Rules Stored in .cursor/rules, version-controlled and scoped to your codebase. User Rules Global to your Grok Build environment. Used by Agent (Chat). Team Rules Team-wide rules managed from the dashboard. Available on Team and Enterprise plans. AGENTS.md Agent instructions in markdown format.",
+      "source_url": "https://cursor.com/docs/rules",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-mcp",
+      "provider": "Cursor",
+      "claim": "MCP support and transports",
+      "value": "MCP connects Cursor to external tools and data; supports stdio, SSE and Streamable HTTP transports, OAuth, and MCP Apps interactive UI; servers configured in mcp.json or .cursor/mcp.json",
+      "quote": "Model Context Protocol (MCP) enables Grok Build to connect to external tools and data sources. ... Grok Build supports three transport methods: stdio ... SSE ... Streamable HTTP ... Grok Build supports the MCP Apps extension. MCP tools can return interactive UI along with standard tool output.",
+      "source_url": "https://cursor.com/docs/mcp",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-subagents",
+      "provider": "Cursor",
+      "claim": "Subagents isolate context and run in parallel",
+      "value": "Subagents are specialized assistants the agent delegates to; each has its own context window, can run foreground or background, and built-ins include Explore and Browser; custom subagents live in .cursor/agents",
+      "quote": "Subagents are specialized AI assistants that Grok Build's agent can delegate tasks to. Each subagent operates in its own context window, handles specific types of work, and returns its result to the parent agent. ... Grok Build includes two built-in subagents ... Explore ... Browser.",
+      "source_url": "https://cursor.com/docs/subagents",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-security-defaults",
+      "provider": "Cursor",
+      "claim": "Agent security defaults",
+      "value": "By default sensitive actions require manual approval; reading files and searching code do not require approval; agents can modify workspace files without approval except configuration files; terminal commands need approval by default; MCP tool calls need individual approval",
+      "quote": "By default, sensitive actions require your manual approval. ... Reading files and searching code don't require approval. ... Agents can modify workspace files without approval, except for configuration files. ... By default, terminal commands need your approval. ... All MCP connections need your approval. After you approve an MCP connection, each tool call still needs individual approval before running.",
+      "source_url": "https://cursor.com/docs/agent/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-run-modes",
+      "provider": "Cursor",
+      "claim": "Run Modes and Auto-review",
+      "value": "Run Modes are Auto-review, Allowlist and Run Everything; Auto-review runs allowlisted calls, sandboxes shell commands when possible, and sends other calls to a classifier; Auto-review is not a security boundary",
+      "quote": "Run Modes control how the Grok Build agent runs tool calls, and when Grok Build interrupts you for approval. ... Auto-review | Allowlisted calls run immediately. Other shell commands run in the sandbox when possible. Calls that do not use the sandbox go to the Auto-review classifier. ... Auto-review is not a security boundary. The classifier can make mistakes.",
+      "source_url": "https://cursor.com/docs/agent/security/run-modes",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-auto-review-model",
+      "provider": "Cursor",
+      "claim": "Auto-review classifier models",
+      "value": "Auto-review's classifier runs on small Cursor-managed models, today Gemini 3.5 Flash Lite with Haiku as fallback; enterprise model controls apply to both",
+      "quote": "Auto-review's classifier runs on small Grok Build-managed models. Today it uses Gemini 3.5 Flash Lite, with Haiku as the fallback. Enterprise model access controls apply to both.",
+      "source_url": "https://cursor.com/docs/agent/security/run-modes",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-network-limits",
+      "provider": "Cursor",
+      "claim": "Default network restrictions for agent tools",
+      "value": "Agent tools only make network requests to GitHub, direct link retrieval and web search providers by default; agents cannot make arbitrary network requests with default settings",
+      "quote": "Grok Build's tools only make network requests to: GitHub, Direct link retrieval, Web search providers. Agents cannot make arbitrary network requests with default settings.",
+      "source_url": "https://cursor.com/docs/agent/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-ignore-trust",
+      "provider": "Cursor",
+      "claim": ".cursorignore and workspace trust",
+      "value": ".cursorignore can block agent access to specific files; workspace trust is supported but disabled by default, and restricted mode breaks AI features",
+      "quote": "Use .cursorignore to block agent access to specific files. ... Grok Build supports workspace trust, but it's disabled by default. When enabled, it prompts you to choose between normal or restricted mode for new workspaces. Restricted mode breaks AI features.",
+      "source_url": "https://cursor.com/docs/agent/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-surfaces",
+      "provider": "Cursor",
+      "claim": "Per-surface differences between Agents Window and Terminal UI",
+      "value": "Rules and MCP configuration differ between the Agents Window and Terminal UI; the TUI reads *.md in .grok/rules and config.toml for MCP servers while the Agents Window uses .mdc project rules and mcp.json",
+      "quote": "Rules work differently on each surface. These are real per-surface differences, not documentation drift. | Files read | .mdc files in .cursor/rules | *.md files in .grok/rules/, plus *.md and .mdc files in .cursor/rules/ and *.md files in .claude/rules/ for compatibility",
+      "source_url": "https://cursor.com/docs/rules",
+      "secondary_source_url": "https://cursor.com/docs/mcp",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-privacy-security",
+      "provider": "Cursor",
+      "claim": "Privacy Mode availability and training guarantee on the Security page",
+      "value": "Privacy Mode can be enabled in settings or by a team or enterprise admin; available to anyone (free or Pro); new team members inherit team settings; when enabled, Cursor will not train on your data and implements technical and contractual requirements with model providers",
+      "quote": "Privacy Mode can be enabled in settings or by a team or enterprise admin. Privacy Mode is available to anyone (free or Pro). New team members inherit the team's Privacy Mode settings. When enabled, we will not train on your data. We also implement technical controls and contractual requirements with our model providers to protect your data.",
+      "source_url": "https://cursor.com/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-privacy-help",
+      "provider": "Cursor",
+      "claim": "What Privacy Mode is and how to enable it",
+      "value": "Privacy Mode ensures your code is never used for training by Cursor/Grok Build or other AI model providers; enable via Settings (Cmd+Shift+J / Ctrl+Shift+J) → General → Privacy Mode; teams have it on by default and admins can enforce it org-wide so members cannot disable it; Enterprise on by default",
+      "quote": "Privacy Mode ensures your code is never used for training by Grok Build or other AI model providers. ... Open Grok Build Settings with Cmd+Shift+J / Ctrl+Shift+J ... Click General in the sidebar ... Toggle Privacy Mode on ... For teams, Privacy Mode is enabled by default for all team members. Admins can enforce it organization-wide in grok.com/dashboard/workspace-settings so members cannot disable it. ... Privacy Mode is on by default for Enterprise teams.",
+      "source_url": "https://cursor.com/help/security-and-privacy/privacy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-datause-privacy",
+      "provider": "Cursor",
+      "claim": "Data handling with Privacy Mode enabled",
+      "value": "With Privacy Mode enabled, Customer Data will not be used for training by Cursor; Cursor maintains ZDR agreements with all providers and model providers will not store or train on data; providers including Cursor may run risk classifiers and store flagged data for investigation per retention policies; non-ZDR models are designated or require admin opt-in",
+      "quote": "If you enable 'Privacy Mode' in Cursor's settings: Customer Data will not be used for training by Cursor. Cursor maintains zero data retention (ZDR) agreements with all providers, and AI model providers will not store or train on your data. However, please note that subject to their policies, model providers (including Cursor) may run risk classifiers to detect violations of terms and usage policies, and if your prompts or conversations trigger abuse detectors your data may be stored for investigation and deleted in accordance with their retention policies. Non-ZDR models will be designated as such or require an admin to opt-in to enable the model for your workspace.",
+      "source_url": "https://cursor.com/data-use",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-datause-off",
+      "provider": "Cursor",
+      "claim": "Data handling with Privacy Mode off",
+      "value": "With Privacy Mode off, Cursor may use and store codebase data, prompts, editor actions, code snippets and other code data to improve AI features and train models; some inference providers may temporarily access and store inputs and outputs to improve inference performance, deleted after use",
+      "quote": "If you choose to turn off 'Privacy Mode': we may use and store codebase data, prompts, editor actions, code snippets, and other code data and actions to improve our AI features and train our models. Some of our inference providers may temporarily access and store model inputs and outputs to improve our inference performance; this data is deleted after use.",
+      "source_url": "https://cursor.com/data-use",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-datause-apikey-cache",
+      "provider": "Cursor",
+      "claim": "API key requests and temporary file cache",
+      "value": "Even with your own API key requests go through Cursor's backend; file contents are temporarily cached encrypted with unique client-generated keys that exist only during a request, never permanently stored and never used for training when Privacy Mode is enabled",
+      "quote": "Even if you use your API key, your requests will still go through our backend! That's where we do our final prompt building. ... We temporarily cache file contents on our servers to reduce latency and network usage. The files are encrypted using unique client-generated keys, and these encryption keys only exist on our servers for the duration of a request. All cached file contents are temporary, never permanently stored, and never used as training data when privacy mode is enabled.",
+      "source_url": "https://cursor.com/data-use",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-privacy-exceptions",
+      "provider": "Cursor",
+      "claim": "Privacy Mode exceptions and scope",
+      "value": "ZDR does not apply when you use your own API keys; some models require data retention and are off by default with admin approval; Privacy Mode covers the editor and not Grok Bot, which has separate data flows; DPA applies to Teams and Enterprise, not individual plans; Self-Hosted Machines apply Privacy Mode the same as managed Cloud Agents",
+      "quote": "ZDR doesn't apply when you use your own API keys. In that case, your data handling follows your provider's privacy policy. ... Some models also require data retention with their provider and fall outside Grok Build's ZDR agreements. These models are off by default and require admin approval before use. ... Privacy Mode in the Grok Build editor prevents your code from being used for training by Grok Build or model providers. Grok Bot runs on a separate product surface with its own data flows. ... If you are on an individual plan, the DPA does not apply; your data handling follows the Privacy Policy.",
+      "source_url": "https://cursor.com/help/security-and-privacy/privacy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-cloud-storage",
+      "provider": "Cursor",
+      "claim": "Cloud Agents are the only feature that stores code",
+      "value": "LLM requests send prompts and code context to model providers; Cloud Agents are the only feature that requires Cursor to store code, in encrypted copies on isolated VMs; Cloud Agents are optional and can be left off",
+      "quote": "Cloud Agents are the only feature that requires Grok Build to store code. Unlike LLM requests, Cloud Agents need access to your repository over time to make changes. ... What gets stored: Encrypted copies of repositories that Cloud Agents work on ... Cloud Agents are optional. If your security policy prohibits code storage, don't enable Cloud Agents. You can still use all other Grok Build features.",
+      "source_url": "https://cursor.com/docs/enterprise/privacy-and-data-governance",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-fable-retention",
+      "provider": "Cursor",
+      "claim": "Models with data retention (Claude Fable)",
+      "value": "Most models run under ZDR agreements; Claude Fable 5.2, 5.1 and 5 require data retention with Anthropic for automatic and human harm-prevention reviews, not used for training or product improvement; for Enterprise and Privacy Mode customers requests fail until the model's retention policy is approved from the dashboard; opting in applies to the whole team",
+      "quote": "Most models run under Grok Build's ZDR agreements, so providers don't store inputs or outputs or train on your data ... A few models require data retention with the provider and fall outside these agreements. For Enterprise customers, Teams with Privacy Mode enabled, and individual customers with Privacy Mode enabled, Grok Build requires admin approval before use. Claude Fable 5.2, Claude Fable 5.1, and Claude Fable 5 work this way. Anthropic stores their inputs and outputs to run automatic and human harm-prevention reviews. This data is not used for training or product improvement. For Enterprise customers and customers with Privacy Mode enabled, requests to these models fail until the model's data retention policy is approved from the dashboard.",
+      "source_url": "https://cursor.com/docs/enterprise/privacy-and-data-governance",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-voice-zdr",
+      "provider": "Cursor",
+      "claim": "Voice chat runs under ZDR",
+      "value": "Voice chat runs on Grok Voice with SpaceXAI as an authorized subprocessor under Cursor's ZDR agreement; admins can control availability separately from text model allowlists",
+      "quote": "Voice chat runs on Grok Voice with SpaceXAI as an authorized subprocessor under Grok Build's zero data retention (ZDR) agreement. ... Team admins control availability with the Enable voice chat setting in Team Settings, separate from the text model allowlist under model access control.",
+      "source_url": "https://cursor.com/docs/enterprise/privacy-and-data-governance",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-certifications",
+      "provider": "Cursor",
+      "claim": "Certifications and third-party assessments",
+      "value": "Cursor holds AIUC-1, ISO/IEC 27001:2022 and ISO/IEC 42001:2023 certifications plus a SOC 2 Type II attestation, and commits to at-least-annual third-party penetration testing",
+      "quote": "Cursor holds AIUC-1, ISO/IEC 27001:2022, and ISO/IEC 42001:2023 certifications, along with a SOC 2 Type II attestation. Certificates and reports are available on request at trust.cursor.com. ... We commit to at-least-annual penetration testing by reputable third parties.",
+      "source_url": "https://cursor.com/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-infra-china",
+      "provider": "Cursor",
+      "claim": "No infrastructure in China",
+      "value": "Cursor does not use or maintain infrastructure in China and does not use companies headquartered in China as subprocessors",
+      "quote": "Cursor does not use or maintain any infrastructure in China. We do not use any companies headquartered in China as subprocessors, and to our knowledge none of our subprocessors do either.",
+      "source_url": "https://cursor.com/security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-encryption",
+      "provider": "Cursor",
+      "claim": "Encryption, CMEK and data residency",
+      "value": "Cursor encrypts data with TLS 1.2+ in transit and AES-256 at rest; Enterprise can use CMEK for Cloud Agent data; US-only data residency is available to Enterprise customers per team and incurs a 10% uplift on model pricing for eligible models",
+      "quote": "Grok Build encrypts data for all infrastructure, including: TLS 1.2+ in transit ... AES-256 at rest. Enterprise customers can use Customer Managed Encryption Keys (CMEK) ... US-only data residency is available to Enterprise customers and is enabled per team. ... US-only data residency incurs a 10% uplift on Model pricing for eligible Models.",
+      "source_url": "https://cursor.com/docs/enterprise/privacy-and-data-governance",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-enterprise-controls",
+      "provider": "Cursor",
+      "claim": "Enterprise privacy controls",
+      "value": "Enterprise adds AI code tracking API and audit logs, granular admin and model controls, and CMEK for Cloud Agent data",
+      "quote": "Enterprise plans include additional controls beyond Privacy Mode: AI code tracking API and audit logs ... Granular admin and model controls ... Compliance certifications ... Customer Managed Encryption Keys (CMEK): Encrypt Cloud Agent data with your own keys, with full control over key rotation and access.",
+      "source_url": "https://cursor.com/help/security-and-privacy/privacy",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-referral-closed",
+      "provider": "Cursor Community Forum (staff reply)",
+      "claim": "Cursor referral discount program status",
+      "value": "A Cursor staff reply states the referral discount program is officially closed as of July 23, 2026; new invites and rewards are unavailable; earned credits stay; no plans to bring referral discounts back right now",
+      "quote": "Yes, the referral discount program is officially closed as of July 23, 2026. The message 'This offer has expired. Referral discounts are no longer available.' is correct and expected. ... Since the program ended, new invites and rewards aren't available anymore. If you earned referral credits before, they'll stay on your account and you can use them as usual. ... There are no plans to bring referral discounts back right now",
+      "source_url": "https://forum.cursor.com/t/is-the-cursor-referral-discount-program-over-will-there-be-future-referral-campaigns/166990",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cur-affiliate-404",
+      "provider": "Cursor",
+      "claim": "No public affiliate page on cursor.com",
+      "value": "cursor.com/affiliates returned a 404 page on the checked date",
+      "quote": "The page you're looking for has wandered off, but don't worry!",
+      "source_url": "https://cursor.com/affiliates",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

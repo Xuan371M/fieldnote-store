@@ -1,0 +1,585 @@
+{
+  "page": "store/site/reviews/framer-vs-webflow.html",
+  "slug": "framer-vs-webflow",
+  "primary_keyword": "framer vs webflow",
+  "checked_date": "2026-12-31",
+  "disclosure": "Visible affiliate disclosure at the top of the article body, before the first paragraph: Fieldnote may earn a commission if a reader signs up for Framer or Webflow through a link on the page, at no extra cost; Fieldnote is not affiliated with either company.",
+  "methodology": "Comparison criteria: pricing and site limits; design canvas and responsiveness; CMS and blog features; SEO and performance; verdict by team skills. Every factual claim below was read from the vendor's official pricing page, help center article or feature page on the checked date and is quoted verbatim. Recommendations in the verdict are Fieldnote's assessment of those cited facts; no lab benchmarks, user surveys, star ratings or testimonials are used.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:framer:pricing}}",
+      "program": "framer",
+      "destination": "pricing",
+      "purpose": "Framer pricing page link in the pricing section and the best free option verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:framer:signup}}",
+      "program": "framer",
+      "destination": "signup",
+      "purpose": "Framer free-plan signup link in the design-led verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    },
+    {
+      "token": "{{AFFILIATE:webflow:pricing}}",
+      "program": "webflow",
+      "destination": "pricing",
+      "purpose": "Webflow pricing page link in the pricing section and the content-heavy verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 2
+    },
+    {
+      "token": "{{AFFILIATE:webflow:signup}}",
+      "program": "webflow",
+      "destination": "signup",
+      "purpose": "Webflow free-plan signup link in the developer-led verdict",
+      "rel": "sponsored nofollow",
+      "count_in_page": 1
+    }
+  ],
+  "affiliate_token_rules": "All outbound commercial links use only the placeholder tokens listed above with rel=\"sponsored nofollow\". No live affiliate URLs, tracking IDs or commission figures appear in the page. The integration pass replaces each token with the approved tracking link for the matching program.",
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Framer",
+      "title": "Framer: Pricing",
+      "url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S02",
+      "publisher": "Framer Help",
+      "title": "Framer site plans overview",
+      "url": "https://www.framer.com/help/articles/site-plans-explained/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S03",
+      "publisher": "Framer Help",
+      "title": "Comparing Framer pricing plans: Free, Basic, Pro, and Enterprise",
+      "url": "https://www.framer.com/help/articles/best-use-cases-for-each-framer-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S04",
+      "publisher": "Framer",
+      "title": "Framer: AI CMS for dynamic websites",
+      "url": "https://www.framer.com/features/cms/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S05",
+      "publisher": "Framer",
+      "title": "Framer SEO: Built-in SEO tools with AI assistance",
+      "url": "https://www.framer.com/seo/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S06",
+      "publisher": "Framer",
+      "title": "Framer: AI web design tool for responsive websites",
+      "url": "https://www.framer.com/design/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S07",
+      "publisher": "Framer",
+      "title": "Framer: Build fast sites with built-in performance",
+      "url": "https://www.framer.com/performance/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S08",
+      "publisher": "Framer",
+      "title": "Framer: Fast hosting infrastructure for modern sites",
+      "url": "https://www.framer.com/hosting/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S09",
+      "publisher": "Framer Help",
+      "title": "Adding a layout grid",
+      "url": "https://www.framer.com/help/articles/layout-grids/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S10",
+      "publisher": "Framer Help",
+      "title": "Previewing your site",
+      "url": "https://www.framer.com/help/articles/how-to-preview-your-site/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S11",
+      "publisher": "Framer Help",
+      "title": "Using text styles",
+      "url": "https://www.framer.com/help/articles/how-to-use-text-styles/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S12",
+      "publisher": "Webflow",
+      "title": "Plans & pricing",
+      "url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S13",
+      "publisher": "Webflow Help Center",
+      "title": "Updated pricing and simplified plans for May 2026",
+      "url": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S14",
+      "publisher": "Webflow",
+      "title": "Build scalable websites visually with the Webflow CMS",
+      "url": "https://webflow.com/feature/cms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S15",
+      "publisher": "Webflow",
+      "title": "AI-Powered SEO & AEO tools to get you discovered",
+      "url": "https://webflow.com/feature/seo",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S16",
+      "publisher": "Webflow",
+      "title": "Website Design Tools & Software",
+      "url": "https://webflow.com/feature/design",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S17",
+      "publisher": "Webflow",
+      "title": "Website Hosting: Fast, Reliable Hosting with Webflow",
+      "url": "https://webflow.com/feature/hosting",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S18",
+      "publisher": "Webflow Help Center",
+      "title": "Breakpoints overview",
+      "url": "https://help.webflow.com/hc/en-us/articles/33961300305811-Breakpoints-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "S19",
+      "publisher": "Webflow Help Center",
+      "title": "Dynamic content limits",
+      "url": "https://help.webflow.com/hc/en-us/articles/33961370432275-Dynamic-content-limits",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F01",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's Free plan is listed at $0 with a free Framer domain, 500 AI credits per month, 5 GB bandwidth and 1 automation.",
+      "quote": "Free $0 €0 Free Framer domain 500 AI credits / month Design pages MCP server 5 GB bandwidth 1 automation",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F02",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's Basic plan is listed at $10 per month ($10 / €10 on the page) with a free custom domain, 2 CMS collections, 50 GB bandwidth, 3 automations, 1,000 AI credits per month and built-in SEO.",
+      "quote": "Basic Creative personal sites $10 €10 per month Free custom domain 1,000 AI credits / month 2× AI credits first month 2 CMS collections 50 GB bandwidth 3 automations Built-in SEO Localization (add-on)",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F03",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's Pro plan is listed at $30 per month ($30 / €30 on the page) with a free custom domain, 10 CMS collections, 100 GB bandwidth, 10 automations, 3,000 AI credits per month, site redirects, staging environment, branching with previews, and Advanced Hosting and A/B testing as add-ons.",
+      "quote": "Pro Growing professional sites $30 €30 per month Free custom domain 3,000 AI credits / month 2× AI credits first month 10 CMS collections 100 GB bandwidth 10 automations Site redirects Staging environment Branching with previews Advanced hosting (add-on) A/B testing (add-on)",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F04",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's pricing page states that all prices are monthly and billed according to the billing cycle selected at checkout, with sales tax added at checkout.",
+      "quote": "All prices are monthly and billed according to the billing cycle selected at checkout. Any applicable sales tax will be added at checkout based on your location.",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F05",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's pricing comparison lists 30 site pages, 2 CMS collections, 1,000 CMS items and 50 GB included bandwidth for Basic, and 150 site pages, 10 CMS collections, 2,500 CMS items and 100 GB included bandwidth for Pro.",
+      "quote": "Site pages Create custom designed pages 30 150 then $20 per 100 (700 max) ... CMS collections Store content in CMS collections 2 10 then $40 per 10 (40 max) ... CMS items Add CMS items to your collections 1,000 2,500 then $20 per 10,000 (40,000 max) ... Bandwidth Monthly bandwidth with overage alerts 50 GB included then $6 per 10 GB ... 100 GB included then $6 per 10 GB",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F06",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer lists overage rates of $20 per 100 pages (700 max), $40 per 10 CMS collections (40 max), $20 per 10,000 CMS items (40,000 max) and $6 per 10 GB bandwidth, plus a bandwidth add-on at $4 per 10 GB (2 TB max).",
+      "quote": "then $20 per 100 (700 max) ... then $40 per 10 (40 max) ... then $20 per 10,000 (40,000 max) ... then $6 per 10 GB ... Bandwidth add-on Add monthly bandwidth at a discounted rate $4 €4 per 10 GB (2 TB max)",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F07",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's pricing FAQ says add-ons on Pro can raise limits to 40,000 CMS items, 40 CMS collections, 2 TB of bandwidth, 700 pages and 1.5M events.",
+      "quote": "With add-ons you can have up to 40,000 CMS items, 40 CMS collections, 2 TB of bandwidth, 700 pages, and 1.5M events on the Pro plan.",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F08",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's pricing FAQ says Free plan projects include 10 CMS collections, 1,000 pages, 5 MB file uploads and one free locale, and describes the Free plan as ideal for non-commercial use.",
+      "quote": "Projects on the Free plan include access to 10 CMS collections, 1,000 pages, 5 MB file uploads, and one free locale to try. ... Our Free plan is ideal for non-commercial use.",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F09",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer help says Basic and Pro allow up to 10 users with edit access in a workspace; the workspace owner is free, additional editors cost $20 per month and viewers are free.",
+      "quote": "Basic and Pro Site plans both allow up to 10 users with edit access in a Workspace. The workspace owner is free, additional editors cost $20 per month, and viewers are always free. Enterprise plans include unlimited editors with custom pricing.",
+      "source_url": "https://www.framer.com/help/articles/site-plans-explained/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F10",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer help says Basic supports 2 CMS collections and 30 pages, and Pro adds staging and hosting .well-known files, with A/B testing or Advanced Hosting available as add-ons.",
+      "quote": "You can add up to 20 Locales (add-on), 2 CMS collections, and 30 pages. ... The Pro plan ... comes with features like staging, hosting .well-known files and more. It can grow with you and lets you add A/B testing or Advanced Hosting, which supports reverse proxy setups, as add-ons.",
+      "source_url": "https://www.framer.com/help/articles/best-use-cases-for-each-framer-plan/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F11",
+      "product": "framer",
+      "section": "Pricing and site limits",
+      "claim": "Framer's pricing comparison table lists site redirects with 50 redirects and a staging environment in the Pro column.",
+      "quote": "Site redirects Add redirects to maintain search engine rankings 50 ... Staging environment Test changes in staging before publishing",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F12",
+      "product": "framer",
+      "section": "Design canvas and responsiveness",
+      "claim": "Framer describes a freeform canvas with auto-layout stacks and customizable grids, and says an agent can adapt layouts across breakpoints by adjusting stacks, type sizes, spacing and image crops.",
+      "quote": "Flexible layouts. Build responsive layouts with auto-layout stacks and fully customizable grids. Everything snaps, scales, and responds exactly how you'd expect it to. ... Make any design responsive. Ask the agent to \"Make this responsive for tablet and phone.\" It adapts your layouts across breakpoints, adjusting stacks, type sizes, spacing, and image crops until everything works.",
+      "source_url": "https://www.framer.com/design/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F13",
+      "product": "framer",
+      "section": "Design canvas and responsiveness",
+      "claim": "Framer help says text styles can add breakpoint-specific settings for Desktop (L), Tablet (M) and Mobile (S).",
+      "quote": "Configure styles for Desktop (L), Tablet (M), and Mobile (S). ... Each breakpoint can have its own typography settings while remaining part of the same text style.",
+      "source_url": "https://www.framer.com/help/articles/how-to-use-text-styles/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F14",
+      "product": "framer",
+      "section": "Design canvas and responsiveness",
+      "claim": "Framer help says layout grids work on every breakpoint and each breakpoint can have its own grid settings.",
+      "quote": "They work on every breakpoint in Framer's website builder, so you can check your layout for desktop, tablet, and phone. ... Each breakpoint can have its own grid settings, including grid type, gap, margins, and width.",
+      "source_url": "https://www.framer.com/help/articles/layout-grids/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F15",
+      "product": "framer",
+      "section": "Design canvas and responsiveness",
+      "claim": "Framer help says preview mode lets you resize the viewport to verify responsive layouts and test breakpoint behavior, and preview a specific breakpoint at its width.",
+      "quote": "While in preview mode, resize the viewport to see how your site adapts to different screen sizes. ... Verify responsive layouts ... Test breakpoint behavior ... The preview opens using the selected breakpoint width, making it easier to test a specific device layout.",
+      "source_url": "https://www.framer.com/help/articles/how-to-preview-your-site/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F16",
+      "product": "framer",
+      "section": "CMS and blog features",
+      "claim": "Framer's CMS page says a CSV file can be dropped in so the agent reads the columns, creates the collection schema, maps every field and populates the items.",
+      "quote": "Turn spreadsheets into dynamic website pages. Drop in a .csv file and the agent reads your columns, creates the collection schema, maps every field, and populates all items.",
+      "source_url": "https://www.framer.com/features/cms/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F17",
+      "product": "framer",
+      "section": "CMS and blog features",
+      "claim": "Framer's CMS page lists rich field types (text, images, rich text, dates, references), drafts and publishing with previews, and automatic SEO for CMS pages with dynamic titles and descriptions, schema and open graph tags.",
+      "quote": "Rich field types. Text, images, rich text, dates, references, and more. ... Drafts & publishing. Write and stage content without it going live. Preview your changes first, then publish when ready, whether you're working solo or with a team. ... Automatic SEO. Optimize every CMS page automatically, from dynamic titles and descriptions to schema and open graph tags.",
+      "source_url": "https://www.framer.com/features/cms/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F18",
+      "product": "framer",
+      "section": "CMS and blog features",
+      "claim": "Framer's CMS page lists dynamic filters and built-in localization, and advertises \"Up to 100K items\" on its CMS marketing page.",
+      "quote": "Dynamic Filters. Filter CMS lists with search, tabs, toggles, and dropdowns. ... Built-in localization. Translate content across languages and serve the right version to the right audience automatically. ... The list goes on — Up to 100K items",
+      "source_url": "https://www.framer.com/features/cms/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F19",
+      "product": "framer",
+      "section": "SEO and performance",
+      "claim": "Framer's SEO page lists auto-generated sitemaps and robots.txt, indexing controls, custom URLs and slugs, dynamic metadata variables, canonical URLs, semantic HTML markup, 301 redirects, JSON-LD structured data and Open Graph images.",
+      "quote": "Sitemaps & robots.txt. Auto-generated for easier crawling. ... Indexing controls. Choose which pages appear in search. ... Custom URLs and slugs. Create clear, SEO-friendly paths. ... Dynamic metadata. Use variables like {{Title}} and {{Description}} to render unique SEO strings per CMS entry. ... Canonical URLs. Set the preferred version search engines should index. ... Structure your site with semantic HTML tags like <header>, <nav>, and <article> ... Framer automatically handles 301 redirects between old and new URLs. ... Implement structured data using JSON-LD for articles, products, and events ... Open Graph images. Set the share image for perfect previews.",
+      "source_url": "https://www.framer.com/seo/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F20",
+      "product": "framer",
+      "section": "SEO and performance",
+      "claim": "Framer's SEO page says images are served as WebP through a global CDN, and Framer's performance page says sites combine Traffic-aware Pre-Rendering and Static Site Generation, compress large assets at the edge to WebP and AVIF, and deploy across a worldwide edge network.",
+      "quote": "Image optimization & CDN. Serve WebP images through a global CDN for fast, SEO-friendly performance. ... Framer websites combine Traffic-aware Pre-Rendering (TPR) and Static Site Generation (SSG) to intelligently pre-render your top pages to deliver the fastest page load speed. ... Large assets are compressed at the edge to WebP and AVIF without quality loss. ... Published sites deploy across a worldwide edge network, reducing latency and keeping response times fast for visitors in every region.",
+      "source_url": "https://www.framer.com/performance/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F21",
+      "product": "framer",
+      "section": "SEO and performance",
+      "claim": "Framer's hosting page claims 99.99% uptime, automated SSL provisioning and renewal, staging environments, atomic deploys and instant rollbacks.",
+      "quote": "99.99% uptime. Infrastructure is monitored around the clock with real-time status updates. ... Automated SSL. Zero configuration. We provision and renew certificates automatically via providers like Let's Encrypt. ... Atomic deploys. Every publish is immutable, isolated, and swapped live with zero downtime. ... Instant rollbacks. Revert to any healthy version in seconds with full deployment history.",
+      "source_url": "https://www.framer.com/hosting/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F22",
+      "product": "framer",
+      "section": "SEO and performance",
+      "claim": "Framer's SEO page says root-level and /.well-known/ files such as robots.txt, security.txt and llms.txt can be uploaded directly.",
+      "quote": "Add root-level and /.well-known/ files for search, security, and AI discovery. Support standards like robots.txt, security.txt, and llms.txt directly in Framer.",
+      "source_url": "https://www.framer.com/seo/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "F23",
+      "product": "framer",
+      "section": "SEO and performance",
+      "claim": "Framer's pricing FAQ says the Advanced Hosting add-on adds up to 6 rewrites, 6 firewall rules and custom Permissions-Policy, Referrer-Policy and X-Frame-Options header values.",
+      "quote": "With the Advanced Hosting add-on, you can add up to 6 rewrites, 6 Firewall rules, and set custom values for the Permissions-Policy, Referrer-Policy, and X-Frame-Options headers.",
+      "source_url": "https://www.framer.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W01",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's Starter plan is free with a webflow.io domain, limited Webflow CMS, 2 static pages, 1 GB bandwidth and 50 form submissions.",
+      "quote": "Starter For exploring and experimenting with Webflow. Free Webflow.io domain Limited Webflow CMS 2 static pages 1 GB bandwidth 50 form submissions Webflow AI MCP server Webflow Cloud app hosting",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W02",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's Basic plan is listed at $15/mo billed yearly with a custom domain, 300 static pages, 10 GB bandwidth, unlimited form submissions and password protection.",
+      "quote": "Basic For simple sites that don't need a CMS. $ 15 /mo billed yearly Custom domain 300 static pages 10 GB bandwidth Unlimited form submissions Password protection",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W03",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's Premium plan is listed at $25/mo billed yearly with Webflow CMS, 50 GB to 2.5 TB bandwidth, code components, site search, form file upload and well-known files.",
+      "quote": "Premium For content-rich sites with robust CMS and traffic needs. New $ 25 /mo billed yearly Everything in Basic, plus: Webflow CMS 50 GB 100 GB 150 GB 200 GB 300 GB 400 GB 500 GB 750 GB 1 TB 1.5 TB 2 TB 2.5 TB bandwidth Code components Site search Form file upload Well-known files",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W04",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's Team plan is listed at $2500/mo with an annual contract required, and Enterprise pricing is custom.",
+      "quote": "Team For growing teams that need more control without complexity. New $ 2500 /mo Annual contract required ... Enterprise For organizations that need a flexible, fully customizable solution.",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W05",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow help says the Basic plan price is $15/month (yearly) or $25/month (monthly) with a 300 static page limit, and the former CMS plan is now Premium at $25/month (yearly) or $39/month (monthly) with 300 static pages, 20,000 CMS items and 40 CMS Collections.",
+      "quote": "I'm on a Basic plan — what's changing for me? ... Plan price — increases to $15/month (yearly) or $25/month (monthly) ... Static page limit — increases from 150 to 300 pages ... I'm on the CMS plan — what's changing for me? ... Plan price — increases to $25/month (yearly) or $39/month (monthly) ... Static pages — increases from 150 to 300 ... CMS items — increases from 2,000 to 20,000 ... CMS Collections — increases from 20 to 40",
+      "source_url": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W06",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's May 2026 plan update combined the CMS and Business Site plans into a unified Premium Site plan and says the Premium plan now includes 20,000 CMS items.",
+      "quote": "Combining CMS and Business Site plans into a unified plan called the Premium Site plan ... The Premium plan now includes 20,000 CMS items — enough to cover what the add-ons were previously available for.",
+      "source_url": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W07",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's pricing feature table lists 50 CMS items on Starter, no CMS on Basic and 20,000 CMS items on Premium; 20 CMS Collections on Starter, none on Basic and 40 on Premium; and content management APIs at 60 RPM on Starter and 120 RPM on Premium.",
+      "quote": "CMS items ... 50 — 20,000 ... CMS Collections ... 20 — 40 ... Content management APIs ... 60 RPM — 120 RPM",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W08",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's pricing feature table lists static site pages as 2 on Starter, 300 on Basic and 300 on Premium; form submissions as 50/site on Starter and unlimited on Basic; and bandwidth as 1 GB/month on Starter, 10 GB/month on Basic and up to 2.5 TB/month on Premium.",
+      "quote": "Static site pages ... 2 300 ... Form submissions ... 50/site Unlimited ... Bandwidth ... 1 GB/month 10 GB/month Up to 2.5 TB/month",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W09",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow help says the Team plan includes a site with 100 CMS Collections and 10 seats.",
+      "quote": "It includes a site with 100 CMS Collections, 10 seats, Webflow Localize, and features previously not available on self-serve like our new AEO agents, page branching, single-page publishing, and so much more.",
+      "source_url": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W10",
+      "product": "webflow",
+      "section": "Pricing and site limits",
+      "claim": "Webflow's pricing page states all prices are in USD, per site, plus applicable taxes added at checkout.",
+      "quote": "All prices in USD, per site, plus applicable taxes added at checkout.",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W11",
+      "product": "webflow",
+      "section": "Design canvas and responsiveness",
+      "claim": "Webflow's design page says the canvas supports flexbox and grid layouts, responsive and accessible design previews across modern devices, and code components for advanced UI.",
+      "quote": "Build flexbox and grid layouts, then style every element to perfection. ... Design responsively — and accessibly. Easily preview and adjust layouts for a wide array of modern devices — plus make sure all your designs meet accessibility standards. ... Add advanced UI elements like dynamic ROI calculators, locators, and data integrations using code.",
+      "source_url": "https://webflow.com/feature/design",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W12",
+      "product": "webflow",
+      "section": "Design canvas and responsiveness",
+      "claim": "Webflow help says styles cascade bidirectionally from the desktop breakpoint, with default breakpoints for desktop, tablet (991px and below), mobile landscape (767px and below) and mobile portrait (479px and below), plus optional larger breakpoints at 1280px, 1440px and 1920px.",
+      "quote": "Styles cascade bidirectionally from the desktop breakpoint — meaning they flow both up to larger breakpoints and down to smaller ones. ... 1920px — applies to screens 1920px wide and above ... 1440px ... 1280px ... Desktop (base) — applies to all devices unless overridden at other breakpoints; Tablet — applies to screens 991px wide and below; Mobile landscape — applies to screens 767px wide and below; Mobile portrait — applies to screens 479px wide and below ... You can enable three larger breakpoints: 1280px, 1440px, and 1920px.",
+      "source_url": "https://help.webflow.com/hc/en-us/articles/33961300305811-Breakpoints-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W13",
+      "product": "webflow",
+      "section": "Design canvas and responsiveness",
+      "claim": "Webflow help says expand canvas shows desktop, tablet, mobile landscape, mobile portrait and added large breakpoints side by side, and you can drag the canvas edge to test more viewport widths.",
+      "quote": "To compare every breakpoint side by side instead of switching between them one at a time, use expand canvas. It shows desktop, tablet, mobile landscape, mobile portrait, and any large breakpoints you've added, all in one view ... To test more viewport widths beyond the defaults, you can click and drag the edge of the canvas on any breakpoint.",
+      "source_url": "https://help.webflow.com/hc/en-us/articles/33961300305811-Breakpoints-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W14",
+      "product": "webflow",
+      "section": "CMS and blog features",
+      "claim": "Webflow's CMS page says content can be launched with draft previews and granular publishing, teams can collaborate with edit mode and comment threads, and content can be edited visually in context.",
+      "quote": "Only launch polished content with draft previews and granular publishing. ... Collaborate using edit mode, comment threads, and more. ... With Webflow's visual canvas, teams can build and edit site content in context — and see changes rendered in real time — without relying on developer resources.",
+      "source_url": "https://webflow.com/feature/cms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W15",
+      "product": "webflow",
+      "section": "CMS and blog features",
+      "claim": "Webflow's pricing feature table lists per-item and multi-item publishing, scheduled publishing and RSS feeds for CMS collections on Premium.",
+      "quote": "Per-item publishing & unpublishing ... Multi-item publishing & unpublishing ... Scheduled publishing ... RSS feeds Auto-generate RSS feeds for your CMS Collections.",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W16",
+      "product": "webflow",
+      "section": "CMS and blog features",
+      "claim": "Webflow help says each page can have up to 40 Collection lists including nested lists, up to ten nested Collection lists and up to three levels of nesting, and a Collection list displays up to 100 items by default unless pagination or Skip is used.",
+      "quote": "Each page can have: Up to 40 Collection lists, including nested Collection lists; Up to ten nested Collection lists (i.e., a Collection list inside another Collection list); Up to three levels of nested Collection lists ... By default, a Collection list displays up to 100 items. ... Pagination — splits your items across multiple pages, with up to 100 items per page.",
+      "source_url": "https://help.webflow.com/hc/en-us/articles/33961370432275-Dynamic-content-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W17",
+      "product": "webflow",
+      "section": "SEO and performance",
+      "claim": "Webflow's SEO page lists automatic meta titles and descriptions from CMS fields, XML sitemap generation, 301 redirect management, schema markup and alt text editing.",
+      "quote": "Automatically define meta titles and descriptions from CMS fields, or use Webflow AI to fill in missing metadata instantly. ... Auto generate an XML sitemap so search engines and AI systems can easily find and crawl your pages. ... Migrate or relink your site URLs easily by creating and publishing 301 redirects — no engineering help required. ... Generate schema markup with the help of Webflow AI, add it on your own, and easily edit it ... Generate missing alt text one-off or en mass with Webflow AI",
+      "source_url": "https://webflow.com/feature/seo",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W18",
+      "product": "webflow",
+      "section": "SEO and performance",
+      "claim": "Webflow's pricing feature table lists on-page SEO controls (metadata, alt text, Open Graph, CMS item indexing control) and technical SEO controls (canonical tags, sitemap controls, crawler access controls, robots.txt & LLMs.txt, schema markup support, 301 redirects).",
+      "quote": "On-page SEO ... SEO metadata control ... Alt text control ... Open Graph settings ... CMS item indexing control ... Technical SEO ... Canonical tags ... Sitemap controls ... Crawler access controls ... Robots.txt & LLMs.txt ... Schema markup support ... 301 redirects",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W19",
+      "product": "webflow",
+      "section": "SEO and performance",
+      "claim": "Webflow's hosting page says hosting is included with all paid Site plans, powered by AWS and Cloudflare with global CDN delivery and automatic SSL certificates, and claims it reaches 95% of the world in less than 50 milliseconds and processes tens of billions of page views a month.",
+      "quote": "Webflow's enterprise-grade hosting securely processes tens of billions of page views a month. Reach 95% of the world in less than 50 milliseconds with Webflow hosting. ... Every Site plan automatically includes SSL and TLS. ... Yes, hosting is included with all paid Webflow Site plans, providing a completely managed solution powered by AWS and Cloudflare.",
+      "source_url": "https://webflow.com/feature/hosting",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W20",
+      "product": "webflow",
+      "section": "SEO and performance",
+      "claim": "Webflow's hosting page says responsive images come with every plan, with easy conversion to WebP and AVIF, and that backups, versioning and staging domains are included.",
+      "quote": "Responsive images come with every plan, and we offer easy conversion to WebP and AVIF formats for even more streamlined performance. ... Backups and versioning. Preview and restore your site from ongoing, automatic backups — or create save points to mark progress and track changes. ... Staging domains. Stage your site for testing and approval before hitting publish",
+      "source_url": "https://webflow.com/feature/hosting",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "W21",
+      "product": "webflow",
+      "section": "SEO and performance",
+      "claim": "Webflow's pricing feature table lists a global CDN and a standard uptime agreement under site usage.",
+      "quote": "CDN Routes each visitor to the nearest server for faster page load times. Global ... Uptime — Standard agreement",
+      "source_url": "https://webflow.com/pricing",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "notes": [
+    "Framer's pricing page displays both USD and EUR amounts ($10/€10 for Basic and $30/€30 for Pro) and states that all prices are monthly and billed according to the billing cycle selected at checkout. Third-party pages describe separate monthly and yearly rates, but this comparison uses only the figures shown on Framer's official pricing page on 2026-12-31.",
+    "Framer's pricing FAQ says Free plan projects include 10 CMS collections, 1,000 pages and 5 MB file uploads, which is higher than the 30 pages and 2 CMS collections listed for Basic in the comparison table; the FAQ also says the Free plan is ideal for non-commercial use. Both figures are quoted as Framer states them.",
+    "Framer's CMS marketing page says \"Up to 100K items\" under \"The list goes on\", while the pricing table and FAQ cap Pro at 40,000 CMS items with add-ons and offer custom Enterprise limits. This comparison uses the pricing-table caps and notes the marketing figure as a vendor claim.",
+    "The Core Web Vitals figures shown on Framer's SEO and performance pages (for example LCP 1.1s, INP 95ms, CLS 0.01) appear inside product demo mockups for a fictional product and are not used as benchmark claims in this article.",
+    "Webflow's pricing page shows Basic at $15/mo and Premium at $25/mo \"billed yearly\"; Webflow's help center article on the May 2026 plan changes lists the monthly equivalents as $25/month for Basic and $39/month for Premium. Both figures are recorded in the claims above.",
+    "Webflow's hosting feature page cites \"Fastly CDN\" in its CMS feature copy and \"AWS and Cloudflare\" in its hosting FAQ; this article quotes only the hosting FAQ wording and does not attempt to resolve the infrastructure detail.",
+    "No user counts, customer logos, star ratings, G2 scores or testimonials from either vendor are used as evidence. Vendor performance and uptime figures are labelled as vendor claims, not independently measured results."
+  ]
+}

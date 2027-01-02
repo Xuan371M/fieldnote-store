@@ -1,0 +1,689 @@
+{
+  "page": "store/site/reviews/best-static-site-hosting.html",
+  "primary_keyword": "best static site hosting",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan-limit, bandwidth, build, custom-domain, SSL, preview-deploy and CI claims were checked against the providers' official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices are shown in USD as displayed on the providers' US pages. Netlify's plans are credit-based and billed monthly; Render workspace prices are shown as '+ compute'; Vercel's pricing page displayed a Holiday Bundle promotion alongside its regular Pro price, and both are recorded and flagged rather than picking one silently.",
+  "methodology": "Only facts appearing on the providers' own official pages are included, each with the source URL, checked date, displayed value and exact quoted text. No accounts were created and no products were tested hands-on. Pros, cons, best-pick-by-project-type framing, the verdict and the one derived bandwidth calculation (300 credits at 20 credits per GB) are Fieldnote editorial assessments of the cited facts. No ratings, reviews, customer counts, revenue claims or testimonials are published.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains placeholder affiliate links (shown as {{AFFILIATE:...}} tokens until the affiliate accounts are connected). If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. Prices, plan limits and features were checked against the providers’ official pages on December 31, 2026; always confirm current pricing on the provider’s site before buying. This is general information, not legal, tax or accounting advice.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:netlify:pricing}}",
+      "program": "Netlify",
+      "destination": "pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all five provider links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:vercel:pricing}}",
+      "program": "Vercel",
+      "destination": "pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all five provider links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:cloudflare-pages:pricing}}",
+      "program": "Cloudflare Pages",
+      "destination": "pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all five provider links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:github-pages:pricing}}",
+      "program": "GitHub Pages",
+      "destination": "pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all five provider links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:render:pricing}}",
+      "program": "Render",
+      "destination": "pricing",
+      "rel": "sponsored nofollow noopener",
+      "placements": [
+        "Verdict CTA row (all five provider links in one row)"
+      ],
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commission amounts are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing, feature and help pages in the Sources checked list are plain citation links and are not affiliate links.",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Netlify Pricing",
+      "url": "https://www.netlify.com/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S2",
+      "name": "Netlify Docs: How credits work",
+      "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S3",
+      "name": "Netlify Docs: Credit-based pricing plans",
+      "url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S4",
+      "name": "Netlify Docs: HTTPS (SSL)",
+      "url": "https://docs.netlify.com/manage/domains/secure-domains-with-https/https-ssl/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S5",
+      "name": "Netlify Docs: Deploy Previews",
+      "url": "https://docs.netlify.com/deploy/deploy-types/deploy-previews/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S6",
+      "name": "Netlify Docs: Frameworks overview",
+      "url": "https://docs.netlify.com/build/frameworks/overview/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S7",
+      "name": "Vercel Pricing",
+      "url": "https://vercel.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S8",
+      "name": "Vercel Docs: Fair Use Guidelines",
+      "url": "https://vercel.com/docs/limits/fair-use-guidelines",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation (last updated December 15, 2026)"
+    },
+    {
+      "id": "S9",
+      "name": "Vercel Docs: Limits",
+      "url": "https://vercel.com/docs/limits",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S10",
+      "name": "Vercel Docs: Frameworks",
+      "url": "https://vercel.com/docs/frameworks",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation (last updated December 15, 2026)"
+    },
+    {
+      "id": "S11",
+      "name": "Vercel Docs: Environments",
+      "url": "https://vercel.com/docs/deployments/environments",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S12",
+      "name": "Vercel Docs: Add a Domain",
+      "url": "https://vercel.com/docs/domains/working-with-domains/add-a-domain",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation (last updated December 1, 2026)"
+    },
+    {
+      "id": "S13",
+      "name": "Vercel Docs: Working with SSL Certificates",
+      "url": "https://vercel.com/docs/domains/working-with-ssl",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation (last updated December 11, 2026)"
+    },
+    {
+      "id": "S14",
+      "name": "Cloudflare Pages Docs: Limits",
+      "url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S15",
+      "name": "Cloudflare Pages Docs: Functions pricing",
+      "url": "https://developers.cloudflare.com/pages/functions/pricing/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S16",
+      "name": "Cloudflare Pages Docs: Build configuration",
+      "url": "https://developers.cloudflare.com/pages/configuration/build-configuration/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S17",
+      "name": "Cloudflare Pages Docs: Preview deployments",
+      "url": "https://developers.cloudflare.com/pages/configuration/preview-deployments/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S18",
+      "name": "Cloudflare Pages Docs: Git integration",
+      "url": "https://developers.cloudflare.com/pages/get-started/git-integration/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S19",
+      "name": "Cloudflare Pages Docs: Direct Upload",
+      "url": "https://developers.cloudflare.com/pages/get-started/direct-upload/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S20",
+      "name": "Cloudflare Pages Docs: Custom domains",
+      "url": "https://developers.cloudflare.com/pages/configuration/custom-domains/",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S21",
+      "name": "GitHub Docs: What is GitHub Pages?",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S22",
+      "name": "GitHub Docs: GitHub Pages limits",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S23",
+      "name": "GitHub Docs: Managing a custom domain for your GitHub Pages site",
+      "url": "https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S24",
+      "name": "GitHub Docs: Securing your GitHub Pages site with HTTPS",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S25",
+      "name": "Render Pricing",
+      "url": "https://render.com/pricing",
+      "checked_date": "2026-12-31",
+      "type": "official vendor pricing page"
+    },
+    {
+      "id": "S26",
+      "name": "Render Docs: Static Sites",
+      "url": "https://render.com/docs/static-sites",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S27",
+      "name": "Render Docs: Deploy for Free",
+      "url": "https://render.com/docs/free",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S28",
+      "name": "Render Docs: Build Pipeline",
+      "url": "https://render.com/docs/build-pipeline",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S29",
+      "name": "Render Docs: Outbound Bandwidth",
+      "url": "https://render.com/docs/outbound-bandwidth",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    },
+    {
+      "id": "S30",
+      "name": "Render Docs: Service Previews",
+      "url": "https://render.com/docs/service-previews",
+      "checked_date": "2026-12-31",
+      "type": "official vendor documentation"
+    }
+  ],
+  "claims": [
+    {
+      "id": "netlify-free-plan",
+      "provider": "Netlify",
+      "claim": "Free plan price and inclusions",
+      "value": "Free $0/forever; unlimited deploy previews; your own domain, fast and secure; built-in database, storage, and AI; global CDN; 300 credit limit",
+      "quote": "Free forever. ... Build and deploy free forever. ... $0 / forever ... Unlimited deploy previews ... Your own domain, fast and secure ... Built-in database, storage, and AI ... Global CDN ... 300 credit limit",
+      "source_url": "https://www.netlify.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-paid-plans",
+      "provider": "Netlify",
+      "claim": "Personal and Pro plan prices and credit tiers",
+      "value": "Personal $9/month with 1,000 included credits; Pro $20/month with unlimited members and monthly credits starting at 3,000 up to 20,000 credits per month",
+      "quote": "Personal ... $9 ... / month ... 1,000 credits included ... Pro ... $20 ... / month with ... unlimited members ... Starting with 3,000 credits per month, choose a Pro tier up to 20,000 credits per month.",
+      "source_url": "https://www.netlify.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-credits-pool",
+      "provider": "Netlify",
+      "claim": "Single credit pool",
+      "value": "One credit pool covers deploys, compute, bandwidth, and requests",
+      "quote": "One credit pool covers deploys, compute, bandwidth, and requests, so you don’t have to watch multiple cost meters.",
+      "source_url": "https://www.netlify.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-free-concurrency",
+      "provider": "Netlify",
+      "claim": "Concurrent builds and team member limits",
+      "value": "Concurrent builds: Free 1; Personal 1 then $40 each; Pro 3 then $40 each; Free members limited to 1 free member with free and unlimited Git contributors on public repos; Pro includes unlimited members with free and unlimited Git contributors on all repos",
+      "quote": "Concurrent builds ... Run more than one build at the same time so that new commits to a project are built even if existing builds aren’t yet finished. ... 1 ... (then $40 each) ... 3 ... (then $40 each) ... Limited to 1 free member, with free & unlimited Git Contributors on public repos. ... $20/month ... for unlimited members, with free & unlimited Git Contributors on all repos.",
+      "source_url": "https://www.netlify.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-badge",
+      "provider": "Netlify",
+      "claim": "Free plan Powered by Netlify badge",
+      "value": "The Powered by Netlify badge shows by default on new public projects on the Free plan and removing it is not included on Free",
+      "quote": "Remove Powered by Netlify badge ... Hide the Powered by Netlify badge that new public projects on the Free plan show by default. ... — Not included",
+      "source_url": "https://www.netlify.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-every-plan",
+      "provider": "Netlify",
+      "claim": "Features included on every plan",
+      "value": "Branch and pull request previews and one-click rollbacks are listed under features on every plan",
+      "quote": "Branch and pull request previews ... Deploy a live preview of your site, enable reviewers to leave high-quality, visual feedback, and sync feedback to the pull request and productivity tools. ... One-click rollbacks ... Instantly roll back your production environment to a previous version of your site.",
+      "source_url": "https://www.netlify.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-credit-hard-limit",
+      "provider": "Netlify",
+      "claim": "Free credit allowance and overage behavior",
+      "value": "Free includes 300 credits/month as a hard limit; once the balance is used up, all web projects are paused and visitors see a Site not available page at each project URL",
+      "quote": "300 credits/month ... Hard limit ... Once your credit balance is completely used up, all of your web projects (sites/apps) are paused and visitors to your web projects will find a Site not available page at each of your web project’s URLs.",
+      "source_url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-credit-rates",
+      "provider": "Netlify",
+      "claim": "Credit consumption rates",
+      "value": "Production deploys 15 credits each (build minutes no longer calculated); Deploy Previews and branch deploys 0 credits; bandwidth 20 credits per GB; web requests 2 credits per 10,000 requests",
+      "quote": "Production deploys ... 15 credits each ... Deploying your project to production, build minutes no longer calculated ... Deploy Previews ... or branch deploys ... 0 credits ... Bandwidth ... 20 credits per GB ... Web requests ... 2 credits per 10,000 requests",
+      "source_url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-credit-launch",
+      "provider": "Netlify",
+      "claim": "Credit-based plans effective date and non-metered previews",
+      "value": "All new Netlify accounts use credit-based pricing plans from September 4, 2025; accounts created with a Free, Starter or Pro plan before that date are considered Legacy pricing plans with the option to switch; deploy previews are non-metered; Free plan includes 300 credits/month with a credit hard limit",
+      "quote": "Starting on September 4, 2025, all new Netlify accounts will use the new credit-based pricing plans. ... If you've created your Netlify account with a Free, Starter, or Pro plan before September 4, 2025, then your pricing plan is now considered a Legacy pricing plan. There is no action required for you. You have the option to switch to a credit-based plan. ... Non-metered functionality ... Deploy previews for experimenting and previewing changes ... The Free plan includes 300 credits/month with a hard limit and no auto recharge option.",
+      "source_url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-https",
+      "provider": "Netlify",
+      "claim": "HTTPS and certificates",
+      "value": "Free HTTPS on all sites with automatic certificate creation and renewal; custom domains get an automatic Let's Encrypt certificate, generated and renewed as needed",
+      "quote": "Netlify offers free HTTPS ... on all sites, including automatic certificate creation and renewal. ... If you add a custom domain, we will automatically provision a certificate with Let’s Encrypt, enabling HTTPS on your domain. Certificates are generated and renewed automatically as needed.",
+      "source_url": "https://docs.netlify.com/manage/domains/secure-domains-with-https/https-ssl/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-previews",
+      "provider": "Netlify",
+      "claim": "Deploy Previews from pull/merge requests",
+      "value": "Netlify automatically builds a Deploy Preview for pull/merge requests in a connected repository; preview URLs follow deploy-preview-<PR>--<site>.netlify.app; Netlify adds an X-Robots-Tag: noindex header to Deploy Previews",
+      "quote": "When you open a pull / merge request in a connected site repository from GitHub, GitLab, Bitbucket, Azure DevOps, or Grok Origin, Netlify automatically builds a Deploy Preview for you. ... Netlify adds an X-Robots-Tag: noindex header to Deploy Previews. ... For previews built from pull / merge requests, the URL follows the pattern: https://deploy-preview-1234--my-site.netlify.app.",
+      "source_url": "https://docs.netlify.com/deploy/deploy-types/deploy-previews/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "netlify-frameworks",
+      "provider": "Netlify",
+      "claim": "Framework detection and support",
+      "value": "Netlify automatically detects and configures projects based on the framework; docs cover Angular, Astro, Eleventy, Gatsby, Hugo, Jekyll, MkDocs, Next.js and more; Next.js major features are supported with zero configuration",
+      "quote": "Netlify automatically detects and configures your project based on the framework you’re using. ... Netlify supports all major Next.js features—including App Router, SSR, ISR, middleware, image optimization, and more—with zero configuration.",
+      "source_url": "https://docs.netlify.com/build/frameworks/overview/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-hobby-price",
+      "provider": "Vercel",
+      "claim": "Hobby plan price and inclusions",
+      "value": "Hobby $0/mo; includes importing a repo and deploying in seconds, automatic CI/CD, Web Application Firewall, global automated CDN, Fluid compute, DDoS mitigation, 1M CDN requests/month included, 100 GB Fast Data Transfer/month included, 1M function invocations/month included, 4 hours Fluid Active CPU/month included, 360 GB-hrs Fluid Provisioned Memory/month included, build minutes on Basic machines included, unlimited deployments, and 1 developer seat",
+      "quote": "$0/mo. ... The perfect starting place for your web app. ... Import your repo, deploy in seconds ... Automatic CI/CD ... Web Application Firewall ... Global, automated CDN ... Fluid compute ... DDoS Mitigation ... CDN Requests ... 1M / month included ... Fast Data Transfer ... 100 GB / month included ... Fluid Active CPU ... 4 hours / month included ... Fluid Provisioned Memory ... 360 GB-hrs / month included ... Function Invocations ... 1M / month included ... Build minutes ... Basic machines ... Included ... Unlimited Deployments ... Developer seat ... 1",
+      "source_url": "https://vercel.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-pro-price",
+      "provider": "Vercel",
+      "claim": "Pro plan price and Holiday Bundle promotion",
+      "value": "Pro regular price $25/month; on 2026-12-31 the pricing page displayed a Holiday Bundle promotion showing $10 and $20/mo figures with a note that the Holiday Bundle renews at $25/month until canceled, plus additional usage and taxes; flagged as a temporary promotion rather than treated as the regular price",
+      "quote": "$10 Regular price $25 first month $20/mo. ... Holiday Bundle ... Holiday Bundle renews at $25/month until canceled, plus additional usage and taxes.",
+      "source_url": "https://vercel.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-pro-features",
+      "provider": "Vercel",
+      "claim": "Pro plan features",
+      "value": "Pro adds $20 of included usage credit, Flat Rate CDN with traffic spike protection, advanced spend management, team collaboration and free viewer seats, cold start prevention and a free custom domain; developer seat listed at $20/month",
+      "quote": "All Hobby features, plus: ... $20 of included usage credit ... Flat Rate CDN with traffic spike protection ... Advanced spend management ... Team collaboration & free viewer seats ... Cold start prevention ... Free custom domain ... Developer seat ... 1 ... $20 / month",
+      "source_url": "https://vercel.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-hobby-usage",
+      "provider": "Vercel",
+      "claim": "Hobby included usage allowances",
+      "value": "Fast Data Transfer first 100 GB; Function Invocations first 1,000,000; Fast Origin Transfer first 10 GB; Active CPU 4 hours; Provisioned Memory 360 GB-hrs; Image Optimization Transformations 5K/month; Image Optimization Cache Reads 300K/month; Image Optimization Cache Writes 100K/month",
+      "quote": "Typical monthly usage guidelines ... Fast Data Transfer ... First 100 GB ... Function Invocations ... First 1,000,000 ... Fast Origin Transfer ... First 10 GB ... Active CPU ... 4 hours ... Provisioned Memory ... 360 GB-hrs ... Image Optimization Transformations ... 5K/month ... Image Optimization Cache Reads ... 300K/month ... Image Optimization Cache Writes ... 100K/month",
+      "source_url": "https://vercel.com/docs/limits/fair-use-guidelines",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-fairuse-pause",
+      "provider": "Vercel",
+      "claim": "Hobby overage pause and fair use examples",
+      "value": "Vercel can pause a Hobby team that exceeds its included usage limits; in most cases a Hobby team must wait until 30 days have passed before it can use the feature whose limit it exceeded; Static sites and Blogs, ecommerce, and marketing sites are listed as examples of fair use; page last updated December 15, 2026",
+      "quote": "Examples of fair use ... Static sites ... Blogs, ecommerce, and marketing sites ... Vercel can pause a Hobby team that exceeds its included usage limits. In most cases, a Hobby team must wait until 30 days have passed before it can use the feature whose limit it exceeded ... Last updated December 15, 2026",
+      "source_url": "https://vercel.com/docs/limits/fair-use-guidelines",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-limits",
+      "provider": "Vercel",
+      "claim": "Hobby account limits",
+      "value": "Hobby: 200 projects, 100 deployments created per day, 45-minute build time limit, 100 MB static file uploads, 1 concurrent deployment, 64 GB disk; CLI deployments accept up to 15,000 source files (use --archive=tgz for more)",
+      "quote": "Projects ... 200 ... Deployments Created per Day ... 100 ... Build Time per Deployment (Minutes) ... 45 ... Static File uploads ... 100 MB ... Concurrent Deployments ... 1 ... Disk Size (GB) ... 64 ... The maximum duration of the Build Step is 45 minutes. ... The maximum number of files that can be uploaded when creating a CLI Deployment is 15,000 for source files. ... To deploy more files, use the --archive=tgz option.",
+      "source_url": "https://vercel.com/docs/limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-frameworks",
+      "provider": "Vercel",
+      "claim": "Framework detection and support",
+      "value": "Vercel detects the framework and configures the build, often with no setup; supported frameworks include Next.js, SvelteKit, Nuxt, Hono, FastAPI, Astro, Remix, Vite, TanStack and Create React App; page last updated December 15, 2026",
+      "quote": "Build with Next.js, SvelteKit, Nuxt, Hono, FastAPI, or another supported framework. Vercel detects your framework and configures the build for you, often with no setup. ... Vercel has first-class support for a wide range of the most popular frameworks. ... Astro ... Remix ... Vite ... Create React App ... Last updated December 15, 2026",
+      "source_url": "https://vercel.com/docs/frameworks",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-environments",
+      "provider": "Vercel",
+      "claim": "Preview deployments and custom environments",
+      "value": "By default Vercel creates a preview deployment when you push a commit to a non-production branch, create a pull request, or deploy with the CLI without --prod; each deployment gets an automatically generated URL, with branch-specific and commit-specific URLs; preview deployments get X-Robots-Tag: noindex by default; custom environments are available on Pro and Enterprise",
+      "quote": "Preview environments allow you to deploy and test changes in a live setting, without affecting your production site. By default, Vercel creates a preview deployment when you: ... Push a commit to a branch that is not your production branch ... Create a pull request (PR) on GitHub, GitLab, Bitbucket, or Origin ... Deploy using the CLI without the --prod flag ... Each deployment gets an automatically generated URL ... Branch-specific URL ... Commit-specific URL ... No, not by default. Vercel adds an X-Robots-Tag: noindex response header to preview deployments ... Custom environments are available on Enterprise and Pro plans",
+      "source_url": "https://vercel.com/docs/deployments/environments",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-domains",
+      "provider": "Vercel",
+      "claim": "Custom domains on Hobby",
+      "value": "Every deployment has a vercel.app URL; Hobby teams have a limit of 50 custom domains per project; page last updated December 1, 2026",
+      "quote": "Every deployment has a vercel.app URL. ... Hobby teams have a limit of 50 custom domains per project. ... Last updated December 1, 2026",
+      "source_url": "https://vercel.com/docs/domains/working-with-domains/add-a-domain",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vercel-ssl",
+      "provider": "Vercel",
+      "claim": "SSL certificates",
+      "value": "Vercel automatically tries to generate a certificate for every domain added to a project; uses Let's Encrypt by default with automatic failover to Google Trust Services and then ZeroSSL; renews certificates 14 to 30 days before expiry; only Enterprise teams can configure custom SSL; page last updated December 11, 2026",
+      "quote": "Vercel will automatically try to generate a certificate for every domain once it is added to a project, regardless of if it was registered through Vercel or not. ... Vercel uses Let's Encrypt by default for custom domain certificates and fails over automatically to Google Trust Services and then ZeroSSL. ... Vercel automatically attempts to renew the SSL certificates it issues for your custom domains 14 to 30 days before they expire. ... Only Enterprise teams can configure custom SSL. ... Last updated December 11, 2026",
+      "source_url": "https://vercel.com/docs/domains/working-with-ssl",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-build-limits",
+      "provider": "Cloudflare Pages",
+      "claim": "Build limits by plan",
+      "value": "Free: 1 build at a time, 500 builds/month; Pro: 5 concurrent builds, 5,000 builds/month; Business: 20 concurrent builds, 20,000 builds/month; builds time out after 20 minutes; concurrent builds are counted per account",
+      "quote": "Builds ... 1 build at a time ... 5 concurrent builds ... 20 concurrent builds ... Builds per month ... 500 ... 5,000 ... 20,000 ... Builds time out after 20 minutes. Concurrent builds are counted per account.",
+      "source_url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-custom-domain-limits",
+      "provider": "Cloudflare Pages",
+      "claim": "Custom domain limits per project",
+      "value": "Free 100, Pro 250, Business 500, Enterprise 5001 custom domains per Pages project",
+      "quote": "Custom domains ... Based on your Cloudflare plan type, a Pages project is limited to a specific number of custom domains. This limit is on a per-project basis. ... 100 ... 250 ... 500 ... 5001",
+      "source_url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-deployment-retention",
+      "provider": "Cloudflare Pages",
+      "claim": "Deployment retention",
+      "value": "Deployments are kept 30 days; the 100 most recent deployments plus the current production deployment are always kept; both production and preview deployments count",
+      "quote": "Deployment retention ... 30 days ... Deployments always kept ... 100 most recent, plus your current production deployment ... It is one of the project's 100 most recent deployments. Both production and preview deployments count.",
+      "source_url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-files-limits",
+      "provider": "Cloudflare Pages",
+      "claim": "Files, project and user limits",
+      "value": "Free up to 20,000 files; paid plans up to 100,000 files; max single asset 25 MiB; 100 projects per account; unlimited dashboard users; Pages Functions requests count toward Workers plan request quota and CPU limits",
+      "quote": "Cloudflare Pages sites can contain up to 20,000 files on the Free plan. ... Paid plans (such as Pro, Business, and Enterprise plans) can have up to 100,000 files per site. ... The maximum file size for a single Cloudflare Pages site asset is 25 MiB. ... Requests to Pages Functions count toward your Workers plan request quota and CPU limits. ... Your Pages site can be managed by an unlimited number of users via the Cloudflare dashboard. ... Cloudflare Pages has a limit of 100 projects ... per account.",
+      "source_url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-static-free",
+      "provider": "Cloudflare Pages",
+      "claim": "Static asset request pricing",
+      "value": "On free and paid plans, requests to static assets are free and unlimited when they do not invoke Functions; Pages Functions requests count toward the Workers Free plan's 100,000 daily request usage, which resets at midnight UTC",
+      "quote": "On both free and paid plans, requests to static assets are free and unlimited. A request is considered static when it does not invoke Functions. ... Requests to your Pages Functions count towards your quota for the Workers Free plan. For example, you could use 50,000 Functions requests and 50,000 Workers requests to use your full 100,000 daily request usage. The free plan daily request limit resets at midnight UTC.",
+      "source_url": "https://developers.cloudflare.com/pages/functions/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-frameworks",
+      "provider": "Cloudflare Pages",
+      "claim": "Framework presets",
+      "value": "Cloudflare maintains build presets for popular frameworks including React (Vite), Next.js (Static HTML Export), Nuxt, SvelteKit, Astro, Eleventy, Gatsby, Hugo, Jekyll, Docusaurus, VitePress and Zola; with no build step, leave the Build command field blank",
+      "quote": "Cloudflare maintains a list of build configurations for popular frameworks and tools. ... If you are not using a preset and do not need a build step, leave the Build command field blank ... React (Vite) ... Next.js (Static HTML Export) ... SvelteKit ... Astro ... Eleventy ... Hugo ... Jekyll ... VitePress ... Zola",
+      "source_url": "https://developers.cloudflare.com/pages/configuration/build-configuration/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-previews",
+      "provider": "Cloudflare Pages",
+      "claim": "Preview deployments and indexing",
+      "value": "Every new pull request on a GitHub repository gets a unique preview URL that stays updated as commits are pushed; preview deployments include X-Robots-Tag: noindex by default; preview URLs are hash-based <hash>.<project>.pages.dev",
+      "quote": "Every time you open a new pull request on your GitHub repository, Cloudflare Pages will create a unique preview URL, which will stay updated as you continue to push new commits to the branch. ... When a preview deployment is published, it is given a unique, hash-based address — for example, <hash>.<project>.pages.dev. ... By default, every preview deployment generated by Cloudflare Pages includes the X-Robots-Tag: noindex HTTP response header.",
+      "source_url": "https://developers.cloudflare.com/pages/configuration/preview-deployments/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-git",
+      "provider": "Cloudflare Pages",
+      "claim": "Git integration",
+      "value": "Git integration automatically builds and deploys on every push to connected GitHub or GitLab repositories; private and public repositories are supported",
+      "quote": "The Git integration enables automatic builds and deployments every time you push a change to your connected GitHub or GitLab repository. ... Both private and public repositories are supported.",
+      "source_url": "https://developers.cloudflare.com/pages/get-started/git-integration/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-direct",
+      "provider": "Cloudflare Pages",
+      "claim": "Direct Upload and CI integration",
+      "value": "Direct Upload deploys prebuilt assets via Wrangler (npx wrangler pages deploy <BUILD_OUTPUT_DIRECTORY>) or drag-and-drop, for teams integrating their own build platform; branch alias <BRANCH_NAME>.<PROJECT_NAME>.pages.dev; Wrangler limit 20,000 files and 25 MiB per file, drag-and-drop 1,000 files",
+      "quote": "Direct Upload enables you to upload your prebuilt assets to Pages and deploy them to the Cloudflare global network. You should choose Direct Upload over Git integration if you want to integrate your own build platform or upload from your local computer. ... npx wrangler pages deploy <BUILD_OUTPUT_DIRECTORY> ... For every branch you create, a branch alias will be available to you at <BRANCH_NAME>.<PROJECT_NAME>.pages.dev. ... 20,000 files ... 25 MiB ... 1,000 files",
+      "source_url": "https://developers.cloudflare.com/pages/get-started/direct-upload/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "cf-domains",
+      "provider": "Cloudflare Pages",
+      "claim": "Custom domains and certificate issuance",
+      "value": "Cloudflare provisions <YOUR_SITE>.pages.dev at project creation, and custom domains and subdomains can point to a Pages project; apex domains require the domain to be a Cloudflare zone with Cloudflare nameservers, while subdomains use a CNAME to <YOUR_SITE>.pages.dev; CAA records must allow Cloudflare to issue a certificate (examples allow letsencrypt.org, pki.goog and ssl.com)",
+      "quote": "When deploying your Pages project, you can point custom domains (or subdomains) to your site. ... You can attach a custom domain to a Pages project before its first deployment because Cloudflare provisions <YOUR_SITE>.pages.dev at project creation. ... If you are deploying to an apex domain (for example, example.com), then you will need to add your site as a Cloudflare zone and configure your nameservers. ... If you are deploying to a subdomain, it is not necessary for your site to be a Cloudflare zone. You will need to add a custom CNAME record to point the domain to your Cloudflare Pages site. ... This record should point to your custom Pages subdomain, for example, <YOUR_SITE>.pages.dev. ... To resolve this, add the necessary CAA records to allow Cloudflare to issue a certificate for your custom domain. ... letsencrypt.org ... pki.goog ... ssl.com",
+      "source_url": "https://developers.cloudflare.com/pages/configuration/custom-domains/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gh-what",
+      "provider": "GitHub Pages",
+      "claim": "What GitHub Pages is and who can use it",
+      "value": "GitHub Pages is a static site hosting service that serves HTML, CSS and JavaScript from a repository, optionally through a build process; available in public repositories with GitHub Free and Free for organizations, and in public and private repositories with GitHub Pro, Team, Enterprise Cloud and Enterprise Server; one user/org site per account and one project site per repo; can use the github.io domain or a custom domain",
+      "quote": "GitHub Pages is a static site hosting service that takes HTML, CSS, and JavaScript files straight from a repository on GitHub, optionally runs the files through a build process, and publishes a website. ... GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server. ... Maximum of one pages site per account ... Maximum of one pages site per repository ... You can host your site on GitHub's github.io domain or your own custom domain.",
+      "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gh-prohibited",
+      "provider": "GitHub Pages",
+      "claim": "Commercial-use restriction",
+      "value": "GitHub Pages is not intended for or allowed to be used as a free web-hosting service to run an online business, e-commerce site, or any other website primarily directed at facilitating commercial transactions or providing commercial SaaS; sites shouldn't be used for sensitive transactions like sending passwords or credit card numbers",
+      "quote": "GitHub Pages is not intended for or allowed to be used as a free web-hosting service to run your online business, e-commerce site, or any other website that is primarily directed at either facilitating commercial transactions or providing commercial software as a service (SaaS). GitHub Pages sites shouldn't be used for sensitive transactions like sending passwords or credit card numbers.",
+      "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gh-limits",
+      "provider": "GitHub Pages",
+      "claim": "Usage limits",
+      "value": "One user or organization site per account; source repositories have a recommended limit of 1 GB; published sites may be no larger than 1 GB; deployments time out after 10 minutes; soft bandwidth limit of 100 GB/month; soft limit of 10 builds per hour (does not apply when building and publishing with a custom GitHub Actions workflow); HTTP 429 rate limits may apply; exceeding quotas may mean GitHub cannot serve the site",
+      "quote": "You can only create one user or organization site for each account on GitHub. ... GitHub Pages source repositories have a recommended limit of 1 GB. ... Published GitHub Pages sites may be no larger than 1 GB. ... GitHub Pages deployments will timeout if they take longer than 10 minutes. ... GitHub Pages sites have a soft bandwidth limit of 100 GB per month. ... GitHub Pages sites have a soft limit of 10 builds per hour. This limit does not apply if you build and publish your site with a custom GitHub Actions workflow. ... an HTTP status code of 429 ... If your site exceeds these usage quotas, we may not be able to serve your site",
+      "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gh-domain",
+      "provider": "GitHub Pages",
+      "claim": "Custom domain DNS setup",
+      "value": "Apex domains need an ALIAS, ANAME or A record (GitHub Pages A records: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; AAAA: 2606:50c0:8000::153 to 2606:50c0:8003::153); subdomains use a CNAME; branch publishing creates a CNAME file in the source branch; DNS changes can take up to 24 hours; Enforce HTTPS can take up to 24 hours to become available",
+      "quote": "To set up an apex domain, such as example.com, you must configure a custom domain in your repository settings and at least one ALIAS, ANAME, or A record with your DNS provider. ... If you are publishing your site from a branch, this will create a commit that adds a CNAME file directly to the root of your source branch. ... 185.199.108.153 ... 185.199.109.153 ... 185.199.110.153 ... 185.199.111.153 ... 2606:50c0:8000::153 ... 2606:50c0:8003::153 ... DNS changes can take up to 24 hours to propagate. ... Optionally, to enforce HTTPS encryption for your site, select Enforce HTTPS. It can take up to 24 hours before this option is available.",
+      "source_url": "https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gh-https",
+      "provider": "GitHub Pages",
+      "claim": "HTTPS and certificate provisioning",
+      "value": "All GitHub Pages sites, including custom domains, support HTTPS and HTTPS enforcement; github.io sites created after June 15, 2016 are served over HTTPS automatically; after a DNS check GitHub queues a Let's Encrypt certificate; GitHub Pages sites are publicly available even if the repository is private; sites shouldn't be used for sensitive transactions",
+      "quote": "All GitHub Pages sites, including sites that are correctly configured with a custom domain, support HTTPS and HTTPS enforcement. ... GitHub Pages sites created after June 15, 2016, and using github.io domains are served over HTTPS automatically. ... GitHub Pages sites shouldn't be used for sensitive transactions like sending passwords or credit card numbers. ... GitHub Pages sites are publicly available on the internet, even if the repository for the site is private ... If the check is successful, GitHub queues a job to request a TLS certificate from Let's Encrypt.",
+      "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-hobby",
+      "provider": "Render",
+      "claim": "Hobby workspace price and inclusions",
+      "value": "Hobby $0/mo + compute; deploy up to 25 services; 5 GB bandwidth included; single-service previews; global regions and CDN; custom domains; firewall and DDoS mitigation; chat support",
+      "quote": "Hobby ... For individuals building personal projects and prototypes. ... $0/mo ... + compute ... Deploy up to 25 services ... 5 GB of bandwidth included ... Single-service previews ... Global regions & CDN ... Custom domains ... Firewall & DDoS mitigation ... Chat support",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-pro",
+      "provider": "Render",
+      "claim": "Pro workspace price and inclusions",
+      "value": "Pro $25/mo + compute; unlimited users and services; 25 GB bandwidth included; full-stack previews; horizontal autoscaling; isolated environments",
+      "quote": "Pro ... For teams deploying production-grade apps and agents. ... $25/mo ... + compute ... Unlimited users & services ... 25 GB bandwidth included ... Full-stack previews ... Horizontal autoscaling ... Isolated environments",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-static-free",
+      "provider": "Render",
+      "claim": "Static site pricing and inclusions",
+      "value": "Static sites are always free to deploy; includes lightning-fast CDN, automatic continuous deploys from Git, instant cache invalidation and custom domains with fully managed TLS; free compute instance starts at $0/month with 512 MB RAM and limitations apply",
+      "quote": "Static Sites ... Always free to deploy ... Lightning-fast CDN ... Automatic continuous deploys from Git ... Instant cache invalidation ... Custom domains with fully managed TLS ... Free (limitations apply) ... $0/month ... 512 MB RAM",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-pricing-bandwidth",
+      "provider": "Render",
+      "claim": "Pricing table bandwidth, domain and build-minute overages",
+      "value": "Bandwidth: 5 GB included per month then $0.15 per GB on Hobby; custom domains: 2 included then $0.25/domain/month on Hobby; standard build pipeline: 500 mins per month then $5 per 1K mins on Hobby",
+      "quote": "Bandwidth ... 5 GB included per month ... then $0.15 per GB ... Custom domains ... 2 included ... then $0.25/domain/month ... Standard build pipeline ... 500 mins per month ... then $5 per 1K mins",
+      "source_url": "https://render.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-static-docs",
+      "provider": "Render",
+      "claim": "Static sites docs: Git deploys, domains, TLS and features",
+      "value": "Static sites are free to deploy and update on every push to the specified branch; creating a static site involves connecting a repository, specifying build details including the branch, and clicking Deploy Static Site; each gets a unique onrender.com URL and can add custom domains; static sites count against workspace outbound bandwidth and pipeline minutes; included custom domains: Hobby 2, Pro 15, Scale 25, then $0.25/month each; TLS certificates issued and renewed free via Let's Encrypt and Google Trust Services; includes PR previews, redirects and rewrites, custom headers, immediate cache invalidation, DDoS protection, Brotli and HTTP/2; automatic HTTP to HTTPS redirect",
+      "quote": "Static sites are fast and free to deploy. After you link your site's Git repo, Render automatically updates your site with every push to your specified branch. Each site receives a unique onrender.com URL, and you can add your own custom domains. ... Connect your repo, specify your build details (including which Git branch to deploy), and click Deploy Static Site. ... Static sites count against your workspace's monthly included amounts of outbound bandwidth and pipeline minutes. ... Plan ... Included domains ... Hobby ... 2 ... Pro ... 15 ... Scale ... 25 ... Each custom domain you add beyond this amount costs $0.25 per month. ... Render uses Let's Encrypt and Google Trust Services to automatically issue and renew TLS certificates for every site and service. There is no additional setup, and TLS certificates are always included for free. ... Render automatically redirects HTTP traffic to HTTPS. ... Render provides free denial-of-service protection to all static sites and web services. ... Render serves your content with Brotli compression ... All Render sites and web services support HTTP/2 by default",
+      "source_url": "https://render.com/docs/static-sites",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-free",
+      "provider": "Render",
+      "claim": "Free static sites and free web service limitations",
+      "value": "Static sites can be deployed on Render for free and count against monthly outbound bandwidth and pipeline minutes; free web services spin down after 15 minutes without inbound traffic and get 750 free instance hours per workspace per month; static sites are free to deploy and listed separately from free web service limitations",
+      "quote": "You can also deploy static sites on Render for free. ... Web services and static sites count against your monthly included amounts of outbound bandwidth and pipeline minutes. ... Render spins down a Free web service that goes 15 minutes without receiving any inbound traffic. ... Render grants 750 Free instance hours to each workspace per calendar month ... Static sites are free to deploy on Render. As with web services, they count against your monthly included amounts of outbound bandwidth and pipeline minutes.",
+      "source_url": "https://render.com/docs/free",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-pipeline",
+      "provider": "Render",
+      "claim": "Build pipeline minutes and overage behavior",
+      "value": "Hobby workspaces always use the Starter tier (2 CPU, 8 GB RAM); included Starter pipeline minutes per month: Hobby 500, Pro 1000, Scale 5000; if minutes run out, Render automatically purchases supplementary minutes unless the monthly spend limit is reached or no payment method is on file, in which case Render stops running pipeline tasks (including service builds) for the rest of the month",
+      "quote": "Hobby workspaces always use the Starter tier. ... 2 CPU ... 8 GB RAM ... Hobby: 500 minutes ... Pro: 1000 minutes ... Scale: 5000 minutes ... If you run out of pipeline minutes during a given month, you automatically purchase a supplementary amount of minutes for your current tier, unless: ... You've reached your monthly spend limit, or ... You haven't added a payment method. ... In the above cases, Render stops running pipeline tasks (including service builds!) for the remainder of the current month.",
+      "source_url": "https://render.com/docs/build-pipeline",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-bandwidth",
+      "provider": "Render",
+      "claim": "Included outbound bandwidth and overage rate",
+      "value": "Included monthly outbound bandwidth: Hobby 5 GB, Pro 25 GB, Scale 1 TB; overage billed at $0.15 per GB for traffic sent over the public internet; unused bandwidth does not roll over",
+      "quote": "Each month, your workspace receives an included amount of outbound bandwidth based on its plan. ... $0.15 per GB for traffic sent over the public internet ... Unused bandwidth does not roll over to the next month. ... Hobby ... 5 GB ... Pro ... 25 GB ... Scale ... 1 TB",
+      "source_url": "https://render.com/docs/outbound-bandwidth",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "render-previews",
+      "provider": "Render",
+      "claim": "Service previews and PR preview behavior",
+      "value": "Render service previews create a separate temporary instance with its own onrender.com URL served over HTTP/2 with full TLS and X-Robots-Tag: noindex; by default Render does not create PR previews (manual mode: add the render-preview label or include [render preview] in the PR title; automatic mode is available); PR previews of a free static site are also free",
+      "quote": "Render service previews enable you to test out proposed changes to a web service or static site before you deploy those changes to production. ... For each service preview, Render creates a separate, temporary instance of your service with its own onrender.com URL (served over HTTP/2 with full TLS) ... Render automatically sets the HTTP response header X-Robots-Tag: noindex for all preview instances. ... By default, Render does not create PR previews. ... Add the label render-preview to the PR (GitHub/GitLab only). ... Manual: Add the render-preview label or include [render preview] in the title of each PR you want to preview. ... If your base service is a free static site, its PR previews are also free.",
+      "source_url": "https://render.com/docs/service-previews",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

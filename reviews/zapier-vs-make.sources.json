@@ -1,0 +1,1395 @@
+{
+  "page": "store/site/reviews/zapier-vs-make.html",
+  "slug": "zapier-vs-make",
+  "title": "Zapier vs Make: Pricing, Task Limits and Features (2026)",
+  "primary_keyword": "zapier vs make",
+  "checked_date": "2026-12-31",
+  "currency": "USD",
+  "region": "United States",
+  "methodology": "Source-verified comparison of Zapier and Make using only the providers' official pricing pages, task/credit usage pages and help-center articles listed on each claim, checked on 2026-12-31. Zapier prices are taken from https://zapier.com/pricing as displayed in USD on the default annual view (Professional from $19.99/month billed annually with 750 tasks; Team from $69/month billed annually with 2,000 tasks) and again after switching the billing toggle to monthly ($29.99/month and $103.50/month at the same default slider positions); the Free plan shows $0/month with 100 tasks. Make prices are taken from https://www.make.com/en/pricing at the default 10,000 credits/month slider position with annual billing selected ('Save 25%': Core $12/mo, Pro $21/mo, Teams $38/mo) and again after switching to monthly billing (Core $16/mo, Pro $28/mo, Teams $51/mo); Free shows $0/mo with 1,000 credits/month. Zapier tasks and Make credits are defined by each vendor and are not converted into one another. Feature, trigger, log and error-handling descriptions are quoted from the official pages. Pros, cons and the verdict are Fieldnote editorial assessment based on the cited facts. The reviewer did not create an account or test either product hands-on. No star ratings, customer reviews, testimonials, user counts or vendor performance statistics are used.",
+  "checked_date_note": "All pricing, plan-limit, builder, trigger, log and error-handling claims were checked on 2026-12-31 (America/Los_Angeles) against the official URLs recorded on each claim. Zapier's pricing page was read in its default annual view and after clicking the 'Pay monthly' toggle; its help-center articles were read on the checked date. Make's pricing page was read in its default annual view and after clicking the 'Monthly billing' toggle at the default 10,000 credits/month slider position; its help-center articles were read on the checked date. Promotions, prices and plan limits change frequently; re-verify before publishing or purchasing.",
+  "affiliate_disclosure": "Shown at the top of the page before the H1: 'Affiliate disclosure: This page contains affiliate placeholder tokens (for example AFFILIATE:zapier:https://zapier.com/pricing) that will become affiliate links once the affiliate accounts are connected. If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. We are not affiliated with Zapier or Make, and our assessment is based on the official pricing and help-center pages cited on this page, checked December 31, 2026.'",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:zapier:https://zapier.com/}}",
+      "program": "Zapier",
+      "destination": "https://zapier.com/",
+      "status": "placeholder — affiliate program/tracking link not connected",
+      "placements": [
+        "Which should you choose? verdict CTA row (See Zapier)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:zapier:https://zapier.com/pricing}}",
+      "program": "Zapier",
+      "destination": "https://zapier.com/pricing",
+      "status": "placeholder — affiliate program/tracking link not connected",
+      "placements": [
+        "intro CTA row after the price summary (See Zapier pricing)",
+        "CTA card compare-the-tools row (See Zapier pricing)"
+      ]
+    },
+    {
+      "token": "{{AFFILIATE:make:https://www.make.com/en/pricing}}",
+      "program": "Make",
+      "destination": "https://www.make.com/en/pricing",
+      "status": "placeholder — affiliate program/tracking link not connected",
+      "placements": [
+        "intro CTA row after the price summary (See Make pricing)",
+        "Which should you choose? verdict CTA row (Check Make pricing)",
+        "CTA card compare-the-tools row (See Make pricing)"
+      ]
+    }
+  ],
+  "affiliate_tokens_note": "Tokens are documented template tokens only; no live affiliate IDs, tracking links or commissions are present. Integration replaces each token with an approved tracking URL when the affiliate rail exists. Source links to official pricing and help pages in the Sources and checked dates section are plain citation links with rel='nofollow noopener' and are not affiliate links.",
+  "claims": [
+    {
+      "id": "zapier-free-price",
+      "provider": "Zapier",
+      "claim": "Free plan price",
+      "value": "$0/month",
+      "quote": "Free Free forever $0/month 100 tasks For anyone starting out with small projects and first automations.",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-free-tasks",
+      "provider": "Zapier",
+      "claim": "Free plan monthly task allowance",
+      "value": "100 tasks",
+      "quote": "Free forever $0/month 100 tasks",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-free-steps",
+      "provider": "Zapier",
+      "claim": "Free plan workflow limit",
+      "value": "Two-step Zaps",
+      "quote": "Free features: Next Gen Zaps Beta Zapier MCP Zapier SDK Beta Two-step Zaps",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits",
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-pro-price-annual",
+      "provider": "Zapier",
+      "claim": "Professional starting price on annual billing (default slider position)",
+      "value": "$19.99/month billed annually",
+      "quote": "Professional Starting from $19.99/month, billed annually 750 tasks",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-pro-price-monthly",
+      "provider": "Zapier",
+      "claim": "Professional starting price on monthly billing (default slider position)",
+      "value": "$29.99/month",
+      "quote": "Professional Starting from $29.99/month 750 tasks",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-pro-tasks",
+      "provider": "Zapier",
+      "claim": "Professional starting task allowance",
+      "value": "750 tasks",
+      "quote": "Professional Starting from $19.99/month, billed annually 750 tasks",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-pro-features",
+      "provider": "Zapier",
+      "claim": "Professional added features",
+      "value": "Multi-step Zaps, unlimited premium apps, webhooks, email and live chat support",
+      "quote": "Everything in Free, plus: Multi-step Zaps Unlimited Premium apps Webhooks Agentic Management NEW Email and live chat* support",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits",
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-team-price-annual",
+      "provider": "Zapier",
+      "claim": "Team starting price on annual billing (default slider position)",
+      "value": "$69/month billed annually",
+      "quote": "Team Starting from $69/month, billed annually 2,000 tasks",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-team-price-monthly",
+      "provider": "Zapier",
+      "claim": "Team starting price on monthly billing (default slider position)",
+      "value": "$103.50/month",
+      "quote": "Team Starting from $103.50/month 2,000 tasks",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-team-users",
+      "provider": "Zapier",
+      "claim": "Team plan included users",
+      "value": "25 users",
+      "quote": "Everything in Professional, plus: 25 users Shared Zaps and folders Shared app connections SAML SSO Priority support",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-enterprise-price",
+      "provider": "Zapier",
+      "claim": "Enterprise plan price display",
+      "value": "Contact for pricing",
+      "quote": "Enterprise Contact for pricing For organizations scaling automation and AI agents across every team.",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-yearly-save",
+      "provider": "Zapier",
+      "claim": "Annual billing discount shown",
+      "value": "Save 33%",
+      "quote": "Pay monthly Pay yearly Save 33%",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-polling-free",
+      "provider": "Zapier",
+      "claim": "Free plan polling interval",
+      "value": "15 minutes",
+      "quote": "The interval depends on your Zapier plan. Free 15 minutes Professional 2 minutes Team 1 minute Enterprise 1 minute",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-polling-pro",
+      "provider": "Zapier",
+      "claim": "Professional polling interval",
+      "value": "2 minutes",
+      "quote": "Professional 2 minutes",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-polling-team-ent",
+      "provider": "Zapier",
+      "claim": "Team and Enterprise polling interval",
+      "value": "1 minute",
+      "quote": "Team 1 minute Enterprise 1 minute",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-code-runtime",
+      "provider": "Zapier",
+      "claim": "Code by Zapier step runtime allowance by plan",
+      "value": "1 second per step on Free, 30 seconds per step on Professional and Team, 2 minutes per step on Enterprise",
+      "quote": "Code by Zapier steps 1 sec / step 30 sec / step 30 sec / step 2 min / step",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-versions",
+      "provider": "Zapier",
+      "claim": "Zap version history retention by plan",
+      "value": "1 month Professional, 6 months Team, 1 year Enterprise",
+      "quote": "Versions 1 month 6 months 1 year",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-steps-limit",
+      "provider": "Zapier",
+      "claim": "Classic Zap step limit",
+      "value": "100 steps including all steps within paths",
+      "quote": "Classic Zaps are limited to 100 steps, including all steps within paths.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496181445261-Classic-Zap-limits",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-task-definition",
+      "provider": "Zapier",
+      "claim": "Task definition",
+      "value": "Almost every action Zapier takes in one of your apps uses one task",
+      "quote": "Tasks are how Zapier counts work. Almost every action Zapier takes for you in one of your apps—like sending an email or creating a contact—uses one task.",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-task-success-only",
+      "provider": "Zapier",
+      "claim": "Only successful actions count as tasks",
+      "value": "Only successful actions count toward task usage",
+      "quote": "A task is any successful action that runs in Zapier. Only successful actions count toward your task usage.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-task-free-steps",
+      "provider": "Zapier",
+      "claim": "Steps that do not use tasks",
+      "value": "Triggers, filters, paths and certain built-in tools use no tasks",
+      "quote": "A task is counted each time an action step in your Classic Zap runs successfully. Trigger, filter, and certain built-in tool steps do not count as tasks.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496181445261-Classic-Zap-limits",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-task-ai",
+      "provider": "Zapier",
+      "claim": "AI by Zapier task rates",
+      "value": "1 task for standard models, 3 tasks for advanced models, 5 tasks for premium models per AI step",
+      "quote": "Standard models 1 task Not available Bring your own model 1 task 1 task Advanced models 3 tasks 3 tasks Premium models 5 tasks 5 tasks",
+      "source_url": "https://zapier.com/pricing/rates",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-task-code",
+      "provider": "Zapier",
+      "claim": "Code by Zapier task rates",
+      "value": "1 task per step; extended runtime uses 1 task per 30 seconds beyond plan allowance",
+      "quote": "Code steps 1 task per step Extended runtime 1 task per 30 seconds beyond plan allowance",
+      "source_url": "https://zapier.com/pricing/rates",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-task-mcp",
+      "provider": "Zapier",
+      "claim": "Zapier MCP tool call task rate",
+      "value": "0 tasks per call for a limited time, free through Jan. 5, 2027",
+      "quote": "Tool calls Promo ~~2 tasks per call~~ 0 tasks per call* *Zapier MCP tool calls are free for a limited time.",
+      "source_url": "https://zapier.com/pricing/rates",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-mcp-promo",
+      "provider": "Zapier",
+      "claim": "Zapier MCP promotion end date shown on pricing page",
+      "value": "Free through Jan. 5, 2027",
+      "quote": "Free Zapier MCP usage Connect your AI agent to 10,000+ apps and put it to work. Free through Jan. 5, 2027",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-task-pool",
+      "provider": "Zapier",
+      "claim": "Shared task pool",
+      "value": "Zaps, AI steps, code, MCP and SDK draw from one shared task allocation",
+      "quote": "Tasks are shared across your account. Zaps, AI steps, code, MCP, and SDK all draw from the same task allocation, with no separate task budgets by product.",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-task-limit-behavior",
+      "provider": "Zapier",
+      "claim": "What happens at the task limit",
+      "value": "Extra tasks are charged under pay-per-task billing where available; otherwise new runs are held until the billing cycle resets",
+      "quote": "Once your plan reaches its task limit, you'll be charged for any extra tasks. ... If your plan does not include pay-per-task billing or if you have turned it off, when your plan reaches its task limit Zapier will hold any new Zap runs until your billing cycle resets.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-triggers-polling",
+      "provider": "Zapier",
+      "claim": "Polling trigger behavior",
+      "value": "Zapier periodically asks the app for data",
+      "quote": "With polling triggers, Zapier periodically asks your app for data. This is called polling for new data.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-triggers-instant",
+      "provider": "Zapier",
+      "claim": "Instant trigger behavior",
+      "value": "Apps send new data as each trigger event occurs, using webhooks",
+      "quote": "With instant triggers, apps automatically send new data as each trigger event occurs, using webhooks.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-trigger-type-fixed",
+      "provider": "Zapier",
+      "claim": "Trigger type is fixed by the app",
+      "value": "The trigger type is fixed and cannot be changed",
+      "quote": "The trigger type is fixed - you cannot change it.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-trigger-old-data",
+      "provider": "Zapier",
+      "claim": "Triggers do not fire for old data",
+      "value": "Classic Zaps only trigger for new or updated data, not old data",
+      "quote": "Classic Zaps will only trigger for new data (or updated data if your trigger supports them). They will not trigger for old data, including data that was created in your app before the Classic Zap was turned on.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496244568589-How-Classic-Zap-triggers-work",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-zap-history",
+      "provider": "Zapier",
+      "claim": "Zap history run list",
+      "value": "Up to 10 Classic Zap runs per page with filters for date, Zap name, apps, folder, owner and status",
+      "quote": "On the Zap history page, the Zap runs tab displays up to 10 Classic Zap runs per page. ... filter Classic Zap runs by the: Date. Zap name. Apps used in Classic Zap. Folder Classic Zap is located in. Classic Zap owner. Classic Zap status.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496291148685-View-and-manage-your-Zap-history",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-zap-history-storage",
+      "provider": "Zapier",
+      "claim": "Zap history retention and display limits",
+      "value": "Guaranteed maximum 60 days of Classic Zap run data, up to 10,000 runs displayed",
+      "quote": "Zapier can only guarantee a maximum of 60 days of Classic Zap run data in your Zap history and will display up to 10,000 runs.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496291148685-View-and-manage-your-Zap-history",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-error-statuses",
+      "provider": "Zapier",
+      "claim": "Run status categories",
+      "value": "Errored, safely halted, on hold, handled error and scheduled",
+      "quote": "Errored — The run encountered an issue and did not complete. If a Classic Zap errors repeatedly, it will automatically turn off. ... Safely halted — The run purposely stopped ... On hold — The run is waiting for an issue to be fixed ... Handled error — A step errored, but a custom error handler ran an alternative workflow. ... Scheduled — The run errored but Autoreplay is enabled, so Zapier will automatically retry it.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496037690637-How-to-troubleshoot-errors-in-Classic-Zaps",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-ai-troubleshoot",
+      "provider": "Zapier",
+      "claim": "AI troubleshooting in Zap history",
+      "value": "AI-powered troubleshooting explains errored runs in Zap history and the Zap editor",
+      "quote": "You can identify and troubleshoot errored runs using AI-powered troubleshooting in your Zap history or the Zap editor. This feature explains the issue and provides step-by-step instructions to resolve it.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496037690637-How-to-troubleshoot-errors-in-Classic-Zaps",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-http-log",
+      "provider": "Zapier",
+      "claim": "HTTP log details for an errored step",
+      "value": "Logs tab shows HTTP status code, error message and API endpoint, with method, endpoint, parameters, headers and request body",
+      "quote": "Zapier will display the: HTTP status code Error message API endpoint ... In the Request information dropdown menu, you can find detailed log, including: HTTP method API endpoint Parameters Headers Request body",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496037690637-How-to-troubleshoot-errors-in-Classic-Zaps",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-autoreplay-plans",
+      "provider": "Zapier",
+      "claim": "Autoreplay plan availability",
+      "value": "Professional, Team and Enterprise; not Free",
+      "quote": "Available on plans: Free (grey X) Professional (green checkmark) Team (green checkmark) Enterprise (green checkmark)",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496241726989-Replay-Classic-Zap-runs",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-autoreplay-retries",
+      "provider": "Zapier",
+      "claim": "Autoreplay retry schedule",
+      "value": "Up to 5 attempts at 5 minutes, 30 minutes, 1 hour, 3 hours and 6 hours; final replay about 10 hours 35 minutes after the first error",
+      "quote": "Zapier will attempt to replay the step up to 5 times. ... First 5 minutes after initial trigger event ... Second 30 minutes after last attempt ... Third 1 hour after last attempt ... Fourth 3 hours after last attempt ... Fifth 6 hours after last attempt ... The final replay will occur about 10 hours, 35 minutes after the first error.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496241726989-Replay-Classic-Zap-runs",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-error-handler",
+      "provider": "Zapier",
+      "claim": "Custom error handler path",
+      "value": "Adds an alternative error path to any step except the trigger and Paths steps; actions in the path run only if that step errors and can map the error message",
+      "quote": "You can add an error handler to any step of your Classic Zap. ... You can add an error handler to any step in your Classic Zap except for the trigger and any Paths step. ... When an error handler runs, the original errored step does not count towards the Classic Zap's error ratio.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/22495436062605-Set-up-custom-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-error-handler-limits",
+      "provider": "Zapier",
+      "claim": "Custom error handler trade-offs",
+      "value": "One handler per step; publishing a handler turns off Autoreplay for that Zap; runs with handlers cannot be manually replayed at step level; no error notification emails when a handler runs",
+      "quote": "You can have multiple error handlers in a Classic Zap, but only 1 per Classic Zap step. ... Once published, autoreplay for the Classic Zap will turn off to enable error handling. ... You cannot manually replay Classic Zap runs that have error handlers. ... Zapier will not send any error notification emails when an error handler runs.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/22495436062605-Set-up-custom-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-auto-off",
+      "provider": "Zapier",
+      "claim": "Automatic Zap turn-off rule",
+      "value": "Turns off when a Zap errors 95% of the time it runs and has run more than 20 times in the past 7 days; Team gets a 24-hour grace period, Enterprise 72 hours",
+      "quote": "Zapier will automatically turn off your Classic Zap if it: Errors 95% of the time it runs. Has run more than 20 times in the past 7 days. ... Enterprise plan accounts have a 72-hour grace period and Team plan accounts have a 24-hour grace period.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496216132621-Classic-Zap-is-not-running",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-error-ratio-override",
+      "provider": "Zapier",
+      "claim": "Error ratio override availability",
+      "value": "Professional, Team and Enterprise; 'Keep running if errors occur' keeps the Zap on",
+      "quote": "Available on plans: Professional Team Enterprise ... Keep running if errors occur: this allows you to override the default setting so the Classic Zap stays on even if it errors repeatedly.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496216132621-Classic-Zap-is-not-running",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Zapier logs and error handling"
+      ]
+    },
+    {
+      "id": "zapier-paid-features-examples",
+      "provider": "Zapier",
+      "claim": "Examples of paid features",
+      "value": "Multi-step Classic Zaps, paths and premium apps are paid features",
+      "quote": "Examples of paid features are multi-step Classic Zaps (Classic Zaps with more than one action step), paths, and premium apps.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496216132621-Classic-Zap-is-not-running",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-apps",
+      "provider": "Zapier",
+      "claim": "App catalog size",
+      "value": "10,000+ apps",
+      "quote": "Connect your AI agent to 10,000+ apps and put it to work. ... Authenticated access to 10,000+ apps through one interface",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-nextgen-beta",
+      "provider": "Zapier",
+      "claim": "Next Gen Zaps status",
+      "value": "Beta",
+      "quote": "Next Gen Zaps are in beta. The Zaps you've already built keep running exactly as they do today.",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-mcp-sdk",
+      "provider": "Zapier",
+      "claim": "MCP and SDK availability",
+      "value": "Zapier MCP and Zapier SDK (Beta) are listed among Free features",
+      "quote": "Free features: Next Gen Zaps Beta Zapier MCP Zapier SDK Beta Two-step Zaps",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-tables",
+      "provider": "Zapier",
+      "claim": "Zapier Tables limits",
+      "value": "2,500 records Free, 100,000 Professional, 500,000 Team; 100 fields per table; 3 views per table Free, 50 per table paid",
+      "quote": "Records 2,500 100,000 500,000 Contact sales Views 3 / table 50 / table 50 / table 50+ / table Fields 100 / table 100 / table 100 / table 100 / table",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-live-chat",
+      "provider": "Zapier",
+      "claim": "Live chat support threshold",
+      "value": "Live chat included starting at the Professional 2,000 task tier and up",
+      "quote": "* Live chat is included starting at the Professional 2,000 task tier and up.",
+      "source_url": "https://zapier.com/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Zapier pricing and task limits"
+      ]
+    },
+    {
+      "id": "zapier-instant-rate-limit",
+      "provider": "Zapier",
+      "claim": "Rate limits for instant and polling triggers",
+      "value": "Instant triggers return 429 errors above 20,000 requests every 5 minutes per user; Free or trial polling Zaps are held above 200 requests every 10 minutes per Classic Zap",
+      "quote": "Classic Zaps with instant triggers will encounter 429 errors if they exceed 20,000 requests every 5 minutes per user. ... If you're on a Free or trial Zapier plan, Classic Zaps with polling triggers will be held if they exceed 200 requests every 10 minutes per Classic Zap.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496181445261-Classic-Zap-limits",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-flood-protection",
+      "provider": "Zapier",
+      "claim": "Flood protection behavior",
+      "value": "Polling triggers hold 100+ simultaneous events for confirmation; instant triggers are not subject to flood protection",
+      "quote": "Instant triggers are not subject to flood protection, as each item is sent to the trigger individually. ... For Classic Zaps that use polling triggers, if you have 100+ events that trigger a Classic Zap at once, Zapier will hold them for you.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496181445261-Classic-Zap-limits",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "zapier-private-app",
+      "provider": "Zapier",
+      "claim": "Private app rate limits",
+      "value": "100 requests every 60 seconds on Free and Professional; 5,000 requests every 60 seconds on Team and Enterprise",
+      "quote": "Free and Professional plans: 100 requests every 60 seconds. Team and Enterprise plans: 5,000 requests every 60 seconds.",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/8496181445261-Classic-Zap-limits",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Zapier builder and triggers"
+      ]
+    },
+    {
+      "id": "make-free-price",
+      "provider": "Make",
+      "claim": "Free plan price and included features",
+      "value": "$0/mo with 1,000 credits/month, no-code visual workflow builder, 3,500+ apps, routers and filters, and a 15-minute minimum interval between runs",
+      "quote": "Free $0 /mo Exploring visual-first automation Free includes: 1,000 credits/month No-code visual workflow builder 3,500+ apps Routers & filters Customer support 15-minute minimum interval between runs",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-core-annual",
+      "provider": "Make",
+      "claim": "Core price with annual billing at 10,000 credits/month",
+      "value": "$12/mo ($1.20 per 1,000 credits)",
+      "quote": "Core Save 25% $12 /mo Automating fundamental use cases $1.20 /1,000 credits",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-pro-annual",
+      "provider": "Make",
+      "claim": "Pro price with annual billing at 10,000 credits/month",
+      "value": "$21/mo ($2.10 per 1,000 credits)",
+      "quote": "Pro Save 25% Popular $21 /mo Automating advanced use cases $2.10 /1,000 credits",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-teams-annual",
+      "provider": "Make",
+      "claim": "Teams price with annual billing at 10,000 credits/month",
+      "value": "$38/mo ($3.80 per 1,000 credits)",
+      "quote": "Teams Save 25% $38 /mo Automating & collaborating across teams $3.80 /1,000 credits",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-core-monthly",
+      "provider": "Make",
+      "claim": "Core price with monthly billing at 10,000 credits/month",
+      "value": "$16/mo ($1.60 per 1,000 credits)",
+      "quote": "Core $16 /mo Automating fundamental use cases $1.60 /1,000 credits",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-pro-monthly",
+      "provider": "Make",
+      "claim": "Pro price with monthly billing at 10,000 credits/month",
+      "value": "$28/mo ($2.80 per 1,000 credits)",
+      "quote": "Pro Popular $28 /mo Automating advanced use cases $2.80 /1,000 credits",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-teams-monthly",
+      "provider": "Make",
+      "claim": "Teams price with monthly billing at 10,000 credits/month",
+      "value": "$51/mo ($5.10 per 1,000 credits)",
+      "quote": "Teams $51 /mo Automating & collaborating across teams $5.10 /1,000 credits",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-enterprise",
+      "provider": "Make",
+      "claim": "Enterprise plan price display",
+      "value": "Custom",
+      "quote": "Enterprise Custom Scaling powerful automation across departments",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-credit-definition",
+      "provider": "Make",
+      "claim": "Credit definition",
+      "value": "Each module action in a scenario counts as one credit",
+      "quote": "Each module action in your scenario, like adding a Google Sheet row or fetching Gmail account data, counts as one credit.",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-apps",
+      "provider": "Make",
+      "claim": "App catalog size",
+      "value": "3,500+ apps",
+      "quote": "3,500+ standard apps Included Included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-free-active",
+      "provider": "Make",
+      "claim": "Active scenario limits",
+      "value": "2 active scenarios on Free; unlimited on Core and above",
+      "quote": "Maximum number of active scenarios Maximum number of scenarios that can be active and running at one time. 2 unlimited unlimited unlimited unlimited",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-interval",
+      "provider": "Make",
+      "claim": "Minimum interval between scheduled scenarios by plan",
+      "value": "15 minutes Free, 1 minute Core and above",
+      "quote": "Minimum interval between scheduled scenarios Minimum time (in minutes) between scheduled scenario executions. 15 1 1 1 1",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-max-runtime",
+      "provider": "Make",
+      "claim": "Maximum scenario execution time by plan",
+      "value": "5 minutes Free, 40 minutes Core and above",
+      "quote": "Maximum scenario execution time (minutes) Maximum run time of a single scenario execution. 5 40 40 40 40",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-file-size",
+      "provider": "Make",
+      "claim": "Maximum file size by plan",
+      "value": "5 MB Free, 100 MB Core, 250 MB Pro, 500 MB Teams, 1,000 MB Enterprise",
+      "quote": "Maximum file size (MB) Maximum size of file that you can automate and process. 5 100 250 500 1000",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-log-storage",
+      "provider": "Make",
+      "claim": "Execution log storage by plan",
+      "value": "7 days Free, 30 days Core, Pro and Teams, 60 days Enterprise",
+      "quote": "Execution log storage (days) Number of days that detailed execution logs are available. 7 30 30 30 60",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits",
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-fulltext-search",
+      "provider": "Make",
+      "claim": "Full-text execution log search availability",
+      "value": "Pro and higher",
+      "quote": "Full-text execution log search ... Not included Not included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-fulltext-history-note",
+      "provider": "Make",
+      "claim": "Full-text search plan requirement",
+      "value": "Available on Pro and higher plans",
+      "quote": "Available on Pro and higher plans. If you upgrade from lower tiers, Fulltext search will only display executions that were run after the upgrade.",
+      "source_url": "https://help.make.com/scenario-history",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-priority",
+      "provider": "Make",
+      "claim": "Priority scenario execution by plan",
+      "value": "High on Pro, Priority on Teams and Enterprise",
+      "quote": "Priority scenario execution Execute your scenarios during peak usage times to minimize queuing time. Not included Not included High Priority Priority",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-api-rate",
+      "provider": "Make",
+      "claim": "Make API endpoint rate limits by plan",
+      "value": "60 calls/minute Core, 120 Pro, 240 Teams, 1,000 Enterprise; not included on Free",
+      "quote": "Access to 300+ Make API endpoints (rate call limit/minute) ... Not included 60 120 240 1000",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-data-transfer",
+      "provider": "Make",
+      "claim": "Data transfer allowance",
+      "value": "5 GB per 10,000 monthly credits; Free 512 MB",
+      "quote": "Data transfer Your allowed usage scales proportionally: 5 GB of data transfers per 10,000 monthly credits. 512MB 5GB 5GB 5GB 5GB",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-code-app",
+      "provider": "Make",
+      "claim": "Make Code App credit rate",
+      "value": "2 credits per 1 second of code execution on Core and above; not included on Free",
+      "quote": "Make Code App Run custom JavaScript or Python in Make to add advanced logic, transform data, and power AI-driven workflows. Not included 2 credits per 1 sec of code execution time 2 credits per 1 sec of code execution time 2 credits per 1 sec of code execution time 2 credits per 1 sec of code execution time. Extended resources",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-maia",
+      "provider": "Make",
+      "claim": "Maia by Make availability",
+      "value": "Included on all plans",
+      "quote": "Maia by Make Build automations and AI agents through natural conversation Included Included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-ai-agents",
+      "provider": "Make",
+      "claim": "Make AI Agents status and availability",
+      "value": "Beta, included on all plans",
+      "quote": "Make AI Agents Beta Build and manage AI Agents in Make with our AI Provider (all plans) or your own LLM key Included Included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-mcp",
+      "provider": "Make",
+      "claim": "Make MCP server availability",
+      "value": "Included on all plans",
+      "quote": "MCP server Connect your AI to your Make scenarios from anywhere with Make MCP Server. Included Included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-custom-apps",
+      "provider": "Make",
+      "claim": "Custom apps availability",
+      "value": "Included on all plans",
+      "quote": "Custom apps Create your own custom apps and share with users in your organization. Included Included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-operation-definition",
+      "provider": "Make",
+      "claim": "Operation definition",
+      "value": "An operation is a single module run to process data or check for new data",
+      "quote": "An operation is a single module run to process data or check for new data.",
+      "source_url": "https://help.make.com/operations",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-trigger-operation",
+      "provider": "Make",
+      "claim": "Trigger operation counting",
+      "value": "A trigger module run results in 1 operation regardless of the number of bundles returned",
+      "quote": "The exception to this rule is trigger modules. When they run to check for or retrieve data, each run results in 1 operation, regardless of the number of bundles returned.",
+      "source_url": "https://help.make.com/operations",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-bundle-multiplier",
+      "provider": "Make",
+      "claim": "Bundle effect on operations",
+      "value": "Each bundle triggers its own module run, multiplying operations",
+      "quote": "Modules process each bundle separately, meaning each bundle triggers its own module run.",
+      "source_url": "https://help.make.com/operations",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-builder",
+      "provider": "Make",
+      "claim": "Visual builder and routers",
+      "value": "No-code visual drag-and-drop workflow builder with routers and filters",
+      "quote": "No-code workflow builder Design, build, and automate with a visual drag-and-drop interface. Included Included Included Included Included ... Routers & filters",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-module-types",
+      "provider": "Make",
+      "claim": "Module types",
+      "value": "Triggers, searches, actions and universal modules",
+      "quote": "There are four types of modules in Make based on what they do with data: Triggers Searches Actions Universal modules",
+      "source_url": "https://help.make.com/types-of-modules",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-polling-trigger",
+      "provider": "Make",
+      "claim": "Polling trigger behavior",
+      "value": "Checks for new data since the last scenario run, based on the scenario's schedule",
+      "quote": "A polling trigger checks for new data in a service account since the last scenario run, based on the scenario's schedule.",
+      "source_url": "https://help.make.com/types-of-modules",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-instant-trigger",
+      "provider": "Make",
+      "claim": "Instant trigger behavior",
+      "value": "An instant trigger is a webhook; the service notifies Make and the scenario starts immediately",
+      "quote": "With an instant trigger, the service notifies Make when new data arrives, starting the scenario immediately. In essence, an instant trigger is a webhook: a link that the service uses to send new data to Make.",
+      "source_url": "https://help.make.com/types-of-modules",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-schedule-options",
+      "provider": "Make",
+      "claim": "Scenario schedule options",
+      "value": "At regular intervals, once, daily, weekdays, weekly, monthly, specified dates or on demand",
+      "quote": "You can select the following schedule options: At regular intervals Once Daily Weekdays (Mon-Fri) Weekly Monthly Specified dates On demand",
+      "source_url": "https://help.make.com/schedule-a-scenario",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-default-schedule",
+      "provider": "Make",
+      "claim": "Default scenario schedule",
+      "value": "Every 15 minutes",
+      "quote": "By default, a scenario runs every 15 minutes, but you can customize the run schedule and interval in this panel.",
+      "source_url": "https://help.make.com/schedule-a-scenario",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-scenario-rate-limit",
+      "provider": "Make",
+      "claim": "Instant trigger scenario rate limit",
+      "value": "Default 100 runs per minute, configurable; excess requests are queued",
+      "quote": "The default scenario rate limit is 100. ... In Maximum runs to start per minute, specify a maximum number of runs per minute or leave the field blank to remove the limit. ... Once a scenario reaches its maximum runs per minute, Make stores subsequent requests in a queue and processes them gradually as the limit allows.",
+      "source_url": "https://help.make.com/schedule-a-scenario",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-process-order",
+      "provider": "Make",
+      "claim": "Process data in order option",
+      "value": "Waits for the previous execution to complete before starting the next one",
+      "quote": "With Process data in order enabled, Make waits until the previous execution is complete before starting the next one.",
+      "source_url": "https://help.make.com/webhooks",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-webhook-queue",
+      "provider": "Make",
+      "claim": "Webhook queue capacity",
+      "value": "Up to 667 items per webhook per 10,000 monthly credits; maximum 10,000 items",
+      "quote": "For every 10,000 credits licensed per month, you can have up to 667 items in each webhook's queue. The maximum number is 10,000 items in the webhook's queue.",
+      "source_url": "https://help.make.com/webhooks",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-webhook-rate",
+      "provider": "Make",
+      "claim": "Incoming webhook rate limit",
+      "value": "Up to 300 incoming webhook requests per 10-second interval; excess returns 429",
+      "quote": "Make can process up to 300 incoming webhook requests per 10 second interval. If you send more, the system returns an error with status code 429.",
+      "source_url": "https://help.make.com/webhooks",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-webhook-inactive",
+      "provider": "Make",
+      "claim": "Inactive webhook deactivation",
+      "value": "Deactivated after 5 days (120 hours) not connected to a scenario and returns 410 Gone",
+      "quote": "Make automatically deactivates webhooks that are not connected to any scenario for more than 5 days (120 hours). The hook return 410 Gone status code.",
+      "source_url": "https://help.make.com/webhooks",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-webhook-logs",
+      "provider": "Make",
+      "claim": "Webhook log retention",
+      "value": "3 days; 30 days on Enterprise",
+      "quote": "Make stores webhook logs for 3 days. For the organizations on the Enterprise plan, Make keeps the webhook logs for 30 days.",
+      "source_url": "https://help.make.com/webhooks",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Builder and triggers > Make builder and triggers"
+      ]
+    },
+    {
+      "id": "make-webhook-error",
+      "provider": "Make",
+      "claim": "Webhook scenario error behavior",
+      "value": "Stops immediately when set to run immediately; stops after 3 unsuccessful attempts when scheduled",
+      "quote": "When there is an error in your scenario with a webhook, the scenario: stops immediately - when the scenario is set to run Immediately. stops after 3 unsuccessful attempts (3 errors) - when the scenario is set to run as scheduled.",
+      "source_url": "https://help.make.com/webhooks",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-history-fields",
+      "provider": "Make",
+      "claim": "Scenario history fields",
+      "value": "Run date and time, run name, trigger type, status (Success, Warning, Error), duration, operations completed, credits consumed, transferred data size, source run, replay and details",
+      "quote": "In the Scenario history, scenario run entries include the following information: Run date and time Run name Trigger or activity type Status (Success, Warning, Error) Run duration Operations completed Credits consumed Size of transferred data Source run Scenario run replay Details",
+      "source_url": "https://help.make.com/scenario-history",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-history-details",
+      "provider": "Make",
+      "claim": "Scenario history details view",
+      "value": "Shows output bundles for a module, general run info, and a simple or advanced log",
+      "quote": "In Details, you can: 1. Check the output bundles of a specific module from that scenario run. 2. See general information about the scenario run. 3. Switch between a simple log and an advanced log.",
+      "source_url": "https://help.make.com/scenario-history",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-history-csv",
+      "provider": "Make",
+      "claim": "Scenario history export",
+      "value": "Export scenario history as a CSV file",
+      "quote": "You can export your scenario history as a CSV file for a deeper analysis.",
+      "source_url": "https://help.make.com/scenario-history",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-explain-error",
+      "provider": "Make",
+      "claim": "Error help in scenario history",
+      "value": "Explain error, Resolve error with Maia and Get help options",
+      "quote": "In a scenario run entry, use any of these options to understand or resolve an error: Explain error ... Resolve error with Maia ... Get help",
+      "source_url": "https://help.make.com/scenario-history",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-error-handlers",
+      "provider": "Make",
+      "claim": "Error handler types",
+      "value": "Five error handlers: Skip, Retry, Resume, Commit and Rollback",
+      "quote": "There are five error handlers in Make: Skip ... Retry ... Resume ... Commit ... Rollback",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-skip",
+      "provider": "Make",
+      "claim": "Skip error handler",
+      "value": "Skips the error, removes the affected bundle and marks the run successful",
+      "quote": "The Skip error handler skips the error and removes the affected bundle from the scenario flow, allowing the scenario to continue with the next bundle. ... It prevents the scenario from stopping and marks the run as successful, even if an error occurs.",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-retry",
+      "provider": "Make",
+      "claim": "Retry error handler",
+      "value": "Stores an incomplete execution, continues other bundles and ends with Warning status",
+      "quote": "The Retry error handler removes the failing bundle from the scenario flow. It stores the error details and remaining steps as an incomplete execution, and allows the rest of the scenario to continue running. Make retries the incomplete scenario runs according to your configuration or stores them until you resolve them yourself. ... The scenario ends with a Warning status.",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-resume",
+      "provider": "Make",
+      "claim": "Resume error handler",
+      "value": "Replaces the failed module's output with a predefined substitute output and continues",
+      "quote": "The Resume error handler replaces the failed module's output with a predefined substitute output when an error occurs. If the module fails, the scenario continues to run using the substitute value in the subsequent steps.",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-commit",
+      "provider": "Make",
+      "claim": "Commit error handler",
+      "value": "Stops the scenario and commits changes made in transactional apps; ends with Warning status",
+      "quote": "The Commit error handler stops the scenario run and commits all changes made up to that point in the database apps. ... Make doesn't process the rest of the modules in the scenario flow. The scenario ends with a Warning status.",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-rollback",
+      "provider": "Make",
+      "claim": "Rollback error handler and default behavior",
+      "value": "Stops and reverts transactional changes, deactivates after repeated errors and ends with Error status; default when no error handler is set and incomplete executions are disabled",
+      "quote": "Make stops the scenario run and reverts any changes in modules that support transactions. The remaining modules are not processed, the scenario is deactivated after repeated runs with errors, and the run ends with an error status. Rollback is the default error handling if you don't set any error handling and when you keep incomplete executions disabled.",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-error-route-free",
+      "provider": "Make",
+      "claim": "Cost of error handling routes",
+      "value": "Error handling routes do not consume operations",
+      "quote": "When an error handler activates, it doesn't consume operations. Make doesn't bill you for handling unexpected events in your scenario.",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-automatic-retry",
+      "provider": "Make",
+      "claim": "Automatic retries for temporary errors",
+      "value": "Make automatically retries ConnectionError and RateLimitError when incomplete executions are enabled",
+      "quote": "Make automatically retries the most frequent temporary errors, the ConnectionError and RateLimitError. You don't need the Retry error handler to automatically retry these types of errors. To automatically retry the ConnectionError and RateLimitError, you only need to enable incomplete executions in scenario settings.",
+      "source_url": "https://help.make.com/retry-error-handler",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-incomplete-executions",
+      "provider": "Make",
+      "claim": "Incomplete executions behavior",
+      "value": "When incomplete executions are on, a failed execution moves to the Incomplete executions tab for manual or automatic retry",
+      "quote": "If you have incomplete executions ON, your scenario stops and the execution is moved to the Incomplete executions tab.",
+      "source_url": "https://help.make.com/Overview-of-error-handling",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Logs and error handling > Make logs and error handling"
+      ]
+    },
+    {
+      "id": "make-onprem-enterprise",
+      "provider": "Make",
+      "claim": "On-prem agent availability",
+      "value": "Enterprise only",
+      "quote": "On-prem agent Securely access local networks and use core business apps like SAP in your automations. Not included Not included Not included Not included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-event-subscriptions",
+      "provider": "Make",
+      "claim": "Event subscriptions allowance",
+      "value": "3 on Teams, unlimited on Enterprise; not included below Teams",
+      "quote": "Event subscriptions Deliver events from Make to a public HTTPS endpoint you control. Not included Not included Not included 3 unlimited",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-audit-logs",
+      "provider": "Make",
+      "claim": "Audit logs availability",
+      "value": "Enterprise only",
+      "quote": "Audit logs Log of defined user actions performed within Make. Not included Not included Not included Not included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-overage-protection",
+      "provider": "Make",
+      "claim": "Credits overage protection availability",
+      "value": "Enterprise only",
+      "quote": "Credits overage protection Get uninterrupted scenario execution once credits limit is reached. Not included Not included Not included Not included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-custom-variables",
+      "provider": "Make",
+      "claim": "Custom variables availability",
+      "value": "Pro and above",
+      "quote": "Custom variables Edit and manage your data across multiple scenarios at once. Not included Not included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-teams-roles",
+      "provider": "Make",
+      "claim": "Teams and team roles availability",
+      "value": "Teams and Enterprise",
+      "quote": "Teams and team roles Manage unlimited team permissions for scenario apps, templates, and connections. Not included Not included Not included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    },
+    {
+      "id": "make-unlimited-users",
+      "provider": "Make",
+      "claim": "User allowance",
+      "value": "Unlimited users included on all plans",
+      "quote": "Unlimited users Share access with users in your organization to collaborate on workflows. Included Included Included Included Included",
+      "source_url": "https://www.make.com/en/pricing",
+      "checked_date": "2026-12-31",
+      "placements": [
+        "Pricing and task limits > Make pricing and credit limits"
+      ]
+    }
+  ],
+  "quote_note": "Quotes are whitespace-normalized excerpts from the rendered official pages. Where a pricing or plan comparison row label and adjacent cells are quoted together, the fragments appear in the order displayed and are separated by spaces or ' ... '. Zapier's annual and monthly figures come from the same pricing page with different billing toggles selected; Make's annual and monthly figures come from the same pricing page with different billing toggles selected at the default 10,000 credits/month slider position."
+}

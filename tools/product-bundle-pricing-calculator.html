@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Bundle Pricing Calculator — Bundle Price, Discount &amp; Margin | Fieldnote</title>
+<meta name="description" content="Free product bundle pricing calculator: add each item's cost, separate price and quantity, set a bundle discount and target margin, and compare bundle profit and margin against selling separately. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/product-bundle-pricing-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Product Bundle Pricing Calculator — Bundle Price, Discount &amp; Margin | Fieldnote">
+<meta property="og:description" content="Free product bundle pricing calculator: add each item's cost, separate price and quantity, set a bundle discount and target margin, and compare bundle profit and margin against selling separately. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/product-bundle-pricing-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product Bundle Pricing Calculator — Bundle Price, Discount &amp; Margin | Fieldnote">
+<meta name="twitter:description" content="Free product bundle pricing calculator: add each item's cost, separate price and quantity, set a bundle discount and target margin, and compare bundle profit and margin against selling separately. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 8px}
+.sub-head:first-of-type{margin-top:8px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"]{width:100%;min-width:0;font:inherit;font-size:15.5px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:8px 11px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:13.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 13px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.item-list{display:grid;gap:10px}
+.item-row{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.78fr) minmax(0,.82fr) 56px 34px;gap:8px;align-items:end;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+.item-cell{display:grid;gap:3px;min-width:0}
+.item-cell label{font-size:11.5px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.item-cell input{font-size:14.5px;padding:7px 9px;border-radius:8px}
+.item-remove{align-self:end;height:36px;width:34px;border-radius:9px;border:1.5px solid #CFC8BA;background:#fff;color:var(--muted);font-size:18px;line-height:1;cursor:pointer;font-family:inherit}
+.item-remove:hover{border-color:var(--err);color:var(--err)}
+.item-remove:disabled{opacity:.4;cursor:not-allowed}
+.items-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px}
+.items-count{font-size:12.5px;color:var(--muted)}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data td.neg{color:var(--err)}
+table.data td.pos{color:var(--teal-dark);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.card table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}
+.card table th,.card table td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left;color:var(--muted)}
+.card table th{font-size:11px;letter-spacing:.4px;text-transform:uppercase}
+.card table td.num,.card table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.card table tr.total td{font-weight:700;color:var(--ink);border-top:2px solid var(--ink)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:640px){
+  .item-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 64px 34px;padding:9px 10px}
+  .item-row .item-cell.name{grid-column:1 / -1}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+  .item-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 60px 32px;gap:6px}
+  .item-row .item-cell.name{grid-column:1 / -1}
+  .item-row .item-cell.qty{grid-column:1 / 2}
+  .item-row .item-remove{width:32px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.item-remove,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Product Bundle Pricing Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Bundle pricing · No sign-up</div>
+      <h1>Product Bundle Pricing Calculator</h1>
+      <p class="lede">Add up what each item in a bundle costs you and what it sells for on its own, choose a bundle discount and a target margin, and see the bundle price, bundle profit and exactly how the bundle margin compares with selling the items separately.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are planning estimates based on the numbers you type — they are not financial, tax or legal advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Build your bundle</h2>
+          <p class="panel-sub">List each item with its unit cost, separate price and quantity. The comparison updates as you type.</p>
+
+          <div class="sub-head">Bundle items</div>
+          <div class="item-list" id="items"></div>
+          <div class="items-foot">
+            <button type="button" class="btn ghost small" id="add-item-btn">+ Add item</button>
+            <span class="items-count" id="items-count">3 items</span>
+          </div>
+
+          <div class="sub-head">Bundle discount &amp; target</div>
+          <div class="input-row">
+            <div class="field" id="field-discount">
+              <label for="bundle-discount">Bundle discount (% off separate prices)</label>
+              <input id="bundle-discount" type="number" inputmode="decimal" step="0.1" min="0" max="95" value="20" placeholder="20">
+              <span class="hint">The discount a customer gets when they buy the bundle instead of the items one by one.</span>
+            </div>
+            <div class="field" id="field-target">
+              <label for="target-margin">Target bundle margin (%)</label>
+              <input id="target-margin" type="number" inputmode="decimal" step="0.1" min="0" max="99" value="50" placeholder="50">
+              <span class="hint">Profit as a share of the bundle price. Used to suggest the lowest bundle price that still hits your target.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="digital" aria-pressed="true">Digital product bundle: 3 items, 20% off, 50% target</button>
+              <button type="button" class="preset-btn" data-preset="course" aria-pressed="false">Course + template bundle: 2 items with quantities, 25% off, 40% target</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate bundle price</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your bundle price and margin</h2>
+          <p class="panel-sub" id="results-sub">Three items with a 20.00% bundle discount and a 50.00% target margin.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Bundle price</div>
+              <div class="v" id="out-bundle-price">—</div>
+              <div class="s" id="out-bundle-price-sub">Separate total − bundle discount</div>
+            </div>
+            <div class="stat">
+              <div class="k">Bundle margin</div>
+              <div class="v" id="out-bundle-margin">—</div>
+              <div class="s" id="out-bundle-margin-sub">Bundle profit ÷ bundle price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Bundle profit</div>
+              <div class="v" id="out-bundle-profit">—</div>
+              <div class="s" id="out-bundle-profit-sub">Bundle price − total item cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Margin vs separate</div>
+              <div class="v" id="out-margin-change">—</div>
+              <div class="s" id="out-margin-change-sub">Bundle margin − separate margin</div>
+            </div>
+            <div class="stat">
+              <div class="k">Separate total</div>
+              <div class="v" id="out-separate-total">—</div>
+              <div class="s" id="out-separate-total-sub">Sum of price × quantity</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total item cost</div>
+              <div class="v" id="out-total-cost">—</div>
+              <div class="s" id="out-total-cost-sub">Sum of cost × quantity</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Product bundle pricing calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Separate total (sum of price × quantity)</td><td class="num" id="bd-separate-total">—</td></tr>
+                <tr><td>Total item cost (sum of cost × quantity)</td><td class="num" id="bd-total-cost">—</td></tr>
+                <tr class="sub"><td>Profit selling separately</td><td class="num" id="bd-separate-profit">—</td></tr>
+                <tr><td>Margin selling separately</td><td class="num" id="bd-separate-margin">—</td></tr>
+                <tr><td>Bundle discount</td><td class="num" id="bd-discount-pct">—</td></tr>
+                <tr><td>Discount amount per bundle</td><td class="num" id="bd-discount-amount">—</td></tr>
+                <tr class="total"><td>Bundle price</td><td class="num" id="bd-bundle-price">—</td></tr>
+                <tr><td>Profit per bundle</td><td class="num" id="bd-bundle-profit">—</td></tr>
+                <tr class="total"><td>Bundle margin</td><td class="num" id="bd-bundle-margin">—</td></tr>
+                <tr><td>Margin change vs selling separately</td><td class="num" id="bd-margin-change">—</td></tr>
+                <tr><td>Profit change per bundle vs selling separately</td><td class="num" id="bd-profit-change">—</td></tr>
+                <tr><td>Break-even bundle price (zero profit)</td><td class="num" id="bd-break-even">—</td></tr>
+                <tr><td>Target bundle margin</td><td class="num" id="bd-target-margin">—</td></tr>
+                <tr><td>Suggested bundle price for target margin</td><td class="num" id="bd-suggested-price">—</td></tr>
+                <tr><td>Maximum discount that keeps target margin</td><td class="num" id="bd-max-discount">—</td></tr>
+                <tr class="total"><td>Current bundle price vs target margin</td><td class="num" id="bd-meets-target">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="sub-head">Item-by-item breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="items-table">
+              <caption class="visually-hidden">Per-item cost, price, profit and share of the separate total</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Item</th><th scope="col" class="num">Qty</th><th scope="col" class="num">Unit cost</th>
+                  <th scope="col" class="num">Unit price</th><th scope="col" class="num">Extended price</th>
+                  <th scope="col" class="num">Extended cost</th><th scope="col" class="num">Profit</th>
+                  <th scope="col" class="num">Margin</th><th scope="col" class="num">Share</th>
+                </tr>
+              </thead>
+              <tbody id="items-table-body">
+                <tr><td colspan="9">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are planning estimates based on the numbers you enter. They are not financial, tax or legal advice — confirm your item costs, fees, taxes and target margin with your own records and a qualified professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the bundle pricing calculator works</h2><span>From item costs to bundle margin</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Add up the separate prices and costs</h3>
+          <p>Start with what the bundle would earn if every item sold on its own: <code>Separate total = Σ (unit price × quantity)</code>, and what the items cost you: <code>Total item cost = Σ (unit cost × quantity)</code>. Include delivery, packaging or fulfilment cost per unit in the unit cost so the margin is real. Selling separately, the profit is <code>Separate total − total item cost</code> and the margin is <code>profit ÷ separate total</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Apply the bundle discount</h3>
+          <p>A bundle discount is a percentage off the separate total: <code>Discount amount = separate total × discount %</code> and <code>Bundle price = separate total − discount amount</code>. A 20% discount on $40.00 of separate prices is $8.00 off, so the bundle price is $32.00. The discount is also the profit you give up on every bundle compared with selling the items separately.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Compare bundle and separate margins</h3>
+          <p>Bundle profit is <code>Bundle price − total item cost</code> and bundle margin is <code>bundle profit ÷ bundle price</code>. At $32.00 for $12.50 of cost, profit is $19.50 and margin is 60.94%, versus 68.75% at separate prices — a drop of 7.81 percentage points. The margin falls faster than the price because the cost stays the same while the revenue shrinks.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4: Work back from a target margin</h3>
+          <p>To find the lowest bundle price that still hits your target margin, divide cost by one minus the margin: <code>Suggested price = total item cost ÷ (1 − target margin)</code>. At 50% margin, $12.50 ÷ 0.50 = $25.00, which means the biggest discount you can offer is 37.50% off $40.00. If the suggested price is above your separate total, your separate prices already miss the target and no discount can fix it.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:18px">
+        <h2>Assumptions to check</h2>
+        <p class="panel-sub">What the math includes, and what it deliberately leaves out.</p>
+        <ul style="margin:6px 0 0 18px;display:grid;gap:6px;color:var(--muted);font-size:14px;line-height:1.55">
+          <li><strong>Margin is on price, not cost.</strong> A 50% bundle margin means half the bundle price is gross profit, which is a 100% markup on cost. The calculator uses margin on price throughout so the target and the comparison match.</li>
+          <li><strong>Unit cost should include fulfilment.</strong> Add packaging, shipping, payment fees or delivery cost per item if you want the bundle margin to reflect the full cost of delivering it. Fixed costs such as software subscriptions are not included.</li>
+          <li><strong>Discounts apply to the whole separate total.</strong> The calculator applies one percentage discount to every item in the bundle. If you discount only one item, list the discounted price as that item's separate price or build a separate bundle.</li>
+          <li><strong>Quantities multiply both price and cost.</strong> A bundle with two seats of one product and three of another adds 2 × price and 2 × cost for the first item, and 3 × each for the second.</li>
+          <li><strong>Break-even and suggested prices are before tax and marketplace fees.</strong> Sales tax, VAT, Gumroad or marketplace fees and advertising reduce what you keep; add them to cost or treat the margin as a pre-fee margin.</li>
+          <li><strong>Estimates only — not financial, tax or legal advice.</strong> Use the output as a starting point and check it against your own records and a qualified professional.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two bundles you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: digital product bundle (20% off)</h3>
+          <ul>
+            <li>Three items: Starter Workbook (cost $6.00, price $18.00), Template Pack (cost $4.50, price $14.00) and Checklist Set (cost $2.00, price $8.00), one of each.</li>
+            <li>Separate total <strong>$40.00</strong>; total item cost <strong>$12.50</strong>; profit selling separately $27.50 (<strong>68.75%</strong> margin).</li>
+            <li>20% bundle discount: $8.00 off, bundle price <strong>$32.00</strong>; bundle profit $19.50; bundle margin <strong>60.94%</strong> — 7.81 points below selling separately.</li>
+            <li>At a 50% target margin, suggested bundle price $12.50 ÷ 0.50 = <strong>$25.00</strong> (maximum discount 37.50%). The $32.00 bundle clears the target by $7.00.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: course + template bundle (25% off)</h3>
+          <ul>
+            <li>Two items: Mini Course (cost $8.00, price $20.00, quantity 2) and Template Vault (cost $3.00, price $10.00, quantity 3).</li>
+            <li>Separate total 2 × $20.00 + 3 × $10.00 = <strong>$70.00</strong>; total item cost 2 × $8.00 + 3 × $3.00 = <strong>$25.00</strong>; profit selling separately $45.00 (<strong>64.29%</strong> margin).</li>
+            <li>25% bundle discount: $17.50 off, bundle price <strong>$52.50</strong>; bundle profit $27.50; bundle margin <strong>52.38%</strong> — 11.90 points below selling separately.</li>
+            <li>At a 40% target margin, suggested bundle price $25.00 ÷ 0.60 = <strong>$41.67</strong> (maximum discount 40.48%). The $52.50 bundle clears the target by $10.83.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its items and discount, then change any cost, price, quantity, discount or target to see the cards, breakdown and per-item table update together. To check a single product's margin or markup, try the <a href="markup-margin-calculator.html">markup vs. margin calculator</a>, and to work back from a selling price, use the <a href="wholesale-price-calculator.html">wholesale price calculator</a>.</p>
+        </div>
+        <div class="card">
+          <h3>When a bundle loses money</h3>
+          <p>A bundle price below total item cost loses money on every sale, no matter how many units you sell. Watch the margin comparison: if the bundle margin falls below your target, either lower the discount, raise the bundle price to the suggested price, or move the weakest-margin item out of the bundle. The warning notes above the breakdown flag both cases as soon as they happen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Price your bundle, then track the profit</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Once your bundle is priced, record every sale, fee and refund in one cash-basis ledger: a transactions sheet feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard — a practical next step for product sellers and small studios.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Pairs with: <a href="../blog/wholesale-pricing-guide.html">Wholesale pricing guide</a> · <a href="../blog/small-business-bookkeeping-basics.html">Small business bookkeeping basics</a> · <a href="../tools/etsy-fee-profit-calculator.html">Etsy fee &amp; profit calculator</a></p>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">More free Fieldnote tools</div>
+          <h3>Keep your pricing honest</h3>
+          <p>Check a single product's margin with the <a href="markup-margin-calculator.html">markup &amp; margin calculator</a>, estimate platform fees with the <a href="etsy-fee-profit-calculator.html">Etsy fee &amp; profit calculator</a> or the <a href="shopify-profit-calculator.html">Shopify profit calculator</a>, compare unit prices with the <a href="unit-price-comparison-calculator.html">unit price comparison calculator</a>, or browse the <a href="../free/index.html">free printables</a> and the full <a href="../index.html">Fieldnote storefront</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var MAX_ITEMS = 12;
+  var MAX_DISCOUNT_PCT = 95;
+  var MAX_TARGET_MARGIN_PCT = 99;
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtPts(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2);
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function rawOf(v) {
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(rawValue, opts) {
+    var raw = rawOf(rawValue);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var itemsRaw = src.items;
+  var items = [];
+  if (!Array.isArray(itemsRaw) || itemsRaw.length === 0) {
+    errors.push("Add at least one item to the bundle.");
+  } else if (itemsRaw.length > MAX_ITEMS) {
+    errors.push("A bundle can have at most " + MAX_ITEMS + " items.");
+  } else {
+    itemsRaw.forEach(function (item, idx) {
+      var label = "Item " + (idx + 1);
+      var row = item || {};
+      var name = rawOf(row.name);
+      if (!name) name = label;
+      var cost = readNumber(row.cost, {
+        requiredMessage: label + " cost is required.",
+        numberMessage: label + " cost must be a number.",
+        min: 0,
+        minMessage: label + " cost cannot be negative.",
+        max: 1e7,
+        maxMessage: label + " cost is unrealistically high."
+      });
+      var price = readNumber(row.price, {
+        requiredMessage: label + " separate price is required.",
+        numberMessage: label + " separate price must be a number.",
+        min: 0,
+        minMessage: label + " separate price cannot be negative.",
+        max: 1e7,
+        maxMessage: label + " separate price is unrealistically high."
+      });
+      if (price !== null && price <= 0) {
+        errors.push(label + " separate price must be greater than $0.");
+        price = null;
+      }
+      var qty = readNumber(row.qty, {
+        requiredMessage: label + " quantity is required.",
+        numberMessage: label + " quantity must be a number.",
+        min: 1,
+        minMessage: label + " quantity must be a whole number of at least 1.",
+        max: 100000,
+        maxMessage: label + " quantity is unrealistically high."
+      });
+      if (qty !== null && Math.floor(qty) !== qty) {
+        errors.push(label + " quantity must be a whole number of at least 1.");
+        qty = null;
+      }
+      if (cost !== null && price !== null && qty !== null) {
+        items.push({ name: name, cost: cost, price: price, qty: qty });
+      }
+    });
+  }
+
+  var bundleDiscountPct = readNumber(src.bundleDiscountPct, {
+    requiredMessage: "Bundle discount is required.",
+    numberMessage: "Bundle discount must be a number.",
+    min: 0,
+    minMessage: "Bundle discount cannot be negative.",
+    max: MAX_DISCOUNT_PCT,
+    maxMessage: "Bundle discount must be between 0% and " + MAX_DISCOUNT_PCT + "% — a 100% discount gives the bundle away."
+  });
+  var targetMarginPct = readNumber(src.targetMarginPct, {
+    requiredMessage: "Target margin is required.",
+    numberMessage: "Target margin must be a number.",
+    min: 0,
+    minMessage: "Target margin cannot be negative.",
+    max: MAX_TARGET_MARGIN_PCT,
+    maxMessage: "Target margin must be less than 100% — at 100% no price covers cost."
+  });
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      warnings: warnings,
+      values: null,
+      explanation: "Fix the inputs above to calculate your bundle price and margin."
+    };
+  }
+
+  var separateTotal = 0;
+  var totalCost = 0;
+  var totalUnits = 0;
+  var breakdown = [];
+  items.forEach(function (it) {
+    var extendedPrice = it.price * it.qty;
+    var extendedCost = it.cost * it.qty;
+    var profit = extendedPrice - extendedCost;
+    var marginPct = extendedPrice > 0 ? (profit / extendedPrice) * 100 : null;
+    separateTotal += extendedPrice;
+    totalCost += extendedCost;
+    totalUnits += it.qty;
+    breakdown.push({
+      name: it.name,
+      cost: it.cost,
+      price: it.price,
+      qty: it.qty,
+      extendedPrice: extendedPrice,
+      extendedCost: extendedCost,
+      profit: profit,
+      marginPct: marginPct,
+      sharePct: 0
+    });
+  });
+  breakdown.forEach(function (b) {
+    b.sharePct = separateTotal > 0 ? (b.extendedPrice / separateTotal) * 100 : 0;
+  });
+
+  var separateProfit = separateTotal - totalCost;
+  var separateMarginPct = separateTotal > 0 ? (separateProfit / separateTotal) * 100 : null;
+  var discountRate = bundleDiscountPct / 100;
+  var discountAmount = separateTotal * discountRate;
+  var bundlePrice = separateTotal - discountAmount;
+  var bundleProfit = bundlePrice - totalCost;
+  var bundleMarginPct = bundlePrice > 0 ? (bundleProfit / bundlePrice) * 100 : null;
+  var marginChangePts = bundleMarginPct !== null && separateMarginPct !== null ? bundleMarginPct - separateMarginPct : null;
+  var profitChange = bundleProfit - separateProfit;
+  var breakEvenPrice = totalCost;
+  var targetRate = targetMarginPct / 100;
+  var suggestedBundlePrice = totalCost / (1 - targetRate);
+  var maxDiscountAtTargetPct = separateTotal > 0 ? (1 - suggestedBundlePrice / separateTotal) * 100 : null;
+  var priceGap = suggestedBundlePrice - bundlePrice;
+  var meetsTargetMargin = bundleMarginPct !== null && bundleMarginPct >= targetMarginPct - 1e-9;
+
+  if (bundleDiscountPct === 0) {
+    warnings.push("Bundle discount is 0%, so the bundle price equals the separate total.");
+  }
+  if (bundleProfit < -1e-9) {
+    warnings.push(
+      "Bundle price " + fmtMoney(bundlePrice) + " is below total item cost " + fmtMoney(totalCost) +
+      " — every bundle sold loses " + fmtMoney(Math.abs(bundleProfit)) + "."
+    );
+  } else if (separateMarginPct !== null && separateMarginPct < targetMarginPct - 1e-9) {
+    warnings.push(
+      "Even at separate prices the margin is " + fmtPct(separateMarginPct) + ", below your " + fmtPct(targetMarginPct) +
+      " target — there is no room for a discount at this target."
+    );
+  } else if (bundleMarginPct !== null && bundleMarginPct < targetMarginPct - 1e-9) {
+    warnings.push(
+      "Bundle margin " + fmtPct(bundleMarginPct) + " is below your " + fmtPct(targetMarginPct) + " target. Price the bundle at " +
+      fmtMoney(suggestedBundlePrice) + " or more (a discount of " + fmtPct(Math.max(0, maxDiscountAtTargetPct)) + " or less)."
+    );
+  }
+
+  var explanation = "Your " + items.length + " item" + (items.length === 1 ? "" : "s") + " sell separately for " + fmtMoney(separateTotal) +
+    " and cost " + fmtMoney(totalCost) + ", a " + fmtPct(separateMarginPct) + " margin (" + fmtMoney(separateProfit) + " profit). " +
+    "A " + fmtPct(bundleDiscountPct) + " bundle discount makes the bundle " + fmtMoney(bundlePrice) +
+    " (" + fmtMoney(discountAmount) + " off), leaving " + fmtMoney(bundleProfit) + " profit at a " + fmtPct(bundleMarginPct) + " margin";
+  if (marginChangePts === null) {
+    explanation += ".";
+  } else if (marginChangePts < -1e-9) {
+    explanation += " — " + fmtPts(Math.abs(marginChangePts)) + " points below the separate-price margin.";
+  } else if (marginChangePts > 1e-9) {
+    explanation += " — " + fmtPts(marginChangePts) + " points above the separate-price margin.";
+  } else {
+    explanation += " — the same margin as selling separately.";
+  }
+  if (suggestedBundlePrice > 0) {
+    explanation += " To keep a " + fmtPct(targetMarginPct) + " target margin, price the bundle at " + fmtMoney(suggestedBundlePrice) + " or more";
+    if (maxDiscountAtTargetPct >= -1e-9) {
+      explanation += " (a discount of " + fmtPct(Math.max(0, maxDiscountAtTargetPct)) + " or less).";
+    } else {
+      explanation += " — that is above the separate total, so no discount reaches this target.";
+    }
+  } else {
+    explanation += " With $0 item cost there is no minimum price for a " + fmtPct(targetMarginPct) + " target margin.";
+  }
+  if (meetsTargetMargin) {
+    explanation += " The current bundle price meets the " + fmtPct(targetMarginPct) + " target margin.";
+  } else if (bundleMarginPct !== null) {
+    explanation += " The current bundle price is below the " + fmtPct(targetMarginPct) + " target margin.";
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      itemCount: items.length,
+      totalUnits: totalUnits,
+      separateTotal: separateTotal,
+      totalCost: totalCost,
+      separateProfit: separateProfit,
+      separateMarginPct: separateMarginPct,
+      bundleDiscountPct: bundleDiscountPct,
+      discountAmount: discountAmount,
+      bundlePrice: bundlePrice,
+      bundleProfit: bundleProfit,
+      bundleMarginPct: bundleMarginPct,
+      marginChangePts: marginChangePts,
+      profitChange: profitChange,
+      breakEvenPrice: breakEvenPrice,
+      targetMarginPct: targetMarginPct,
+      suggestedBundlePrice: suggestedBundlePrice,
+      maxDiscountAtTargetPct: maxDiscountAtTargetPct,
+      priceGap: priceGap,
+      meetsTargetMargin: meetsTargetMargin,
+      items: breakdown
+    },
+    explanation: explanation
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var MAX_ITEMS = 12;
+
+  var PRESETS = {
+    digital: {
+      discount: "20",
+      target: "50",
+      items: [
+        { name: "Starter Workbook", cost: "6", price: "18", qty: "1" },
+        { name: "Template Pack", cost: "4.5", price: "14", qty: "1" },
+        { name: "Checklist Set", cost: "2", price: "8", qty: "1" }
+      ]
+    },
+    course: {
+      discount: "25",
+      target: "40",
+      items: [
+        { name: "Mini Course", cost: "8", price: "20", qty: "2" },
+        { name: "Template Vault", cost: "3", price: "10", qty: "3" }
+      ]
+    }
+  };
+  var DEFAULT_PRESET = "digital";
+  var rows = [];
+  var itemsEl = $("items");
+  var addBtn = $("add-item-btn");
+  var itemsCountEl = $("items-count");
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+  var itemsTableBody = $("items-table-body");
+  var lastSummary = "";
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtSignedUsd(x) {
+    if (Math.abs(x) < 0.005) return "$0.00";
+    return (x > 0 ? "+" : "-") + "$" + usd.format(Math.abs(x)).slice(1);
+  }
+  function fmtSignedPts(x) {
+    if (Math.abs(x) < 0.005) return "0.00 pts";
+    return (x > 0 ? "+" : "-") + pct.format(Math.abs(x)) + " pts";
+  }
+
+  function makeCell(labelText, inputType, value, ariaLabel, extraClass) {
+    var cell = document.createElement("div");
+    cell.className = "item-cell" + (extraClass ? " " + extraClass : "");
+    var label = document.createElement("label");
+    label.textContent = labelText;
+    var input = document.createElement("input");
+    input.type = inputType;
+    if (inputType === "number") {
+      input.inputMode = "decimal";
+      input.step = "any";
+      input.min = "0";
+    }
+    input.value = value;
+    input.setAttribute("aria-label", ariaLabel);
+    input.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+    cell.appendChild(label);
+    cell.appendChild(input);
+    return { cell: cell, input: input };
+  }
+
+  function addItemRow(item, focusName) {
+    if (rows.length >= MAX_ITEMS) return null;
+    var rowEl = document.createElement("div");
+    rowEl.className = "item-row";
+    var index = rows.length + 1;
+    var nameCell = makeCell("Item name", "text", item && item.name ? item.name : "", "Item " + index + " name", "name");
+    var costCell = makeCell("Unit cost ($)", "number", item && item.cost !== undefined ? item.cost : "", "Item " + index + " unit cost");
+    var priceCell = makeCell("Separate price ($)", "number", item && item.price !== undefined ? item.price : "", "Item " + index + " separate price");
+    var qtyCell = makeCell("Qty", "number", item && item.qty !== undefined ? item.qty : "1", "Item " + index + " quantity", "qty");
+    var removeBtn = document.createElement("button");
+    removeBtn.type = "button";
+    removeBtn.className = "item-remove";
+    removeBtn.setAttribute("aria-label", "Remove item " + index);
+    removeBtn.title = "Remove item";
+    removeBtn.textContent = "×";
+    removeBtn.addEventListener("click", function () {
+      if (rows.length <= 1) return;
+      var pos = rows.indexOf(row);
+      if (pos >= 0) rows.splice(pos, 1);
+      itemsEl.removeChild(rowEl);
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      refreshRowState();
+      calculate();
+    });
+    rowEl.appendChild(nameCell.cell);
+    rowEl.appendChild(costCell.cell);
+    rowEl.appendChild(priceCell.cell);
+    rowEl.appendChild(qtyCell.cell);
+    rowEl.appendChild(removeBtn);
+    itemsEl.appendChild(rowEl);
+    var row = { el: rowEl, name: nameCell.input, cost: costCell.input, price: priceCell.input, qty: qtyCell.input, remove: removeBtn };
+    rows.push(row);
+    refreshRowState();
+    if (focusName) nameCell.input.focus();
+    return row;
+  }
+
+  function refreshRowState() {
+    rows.forEach(function (r, i) {
+      r.remove.disabled = rows.length <= 1;
+      r.remove.setAttribute("aria-label", "Remove item " + (i + 1));
+      r.name.setAttribute("aria-label", "Item " + (i + 1) + " name");
+      r.cost.setAttribute("aria-label", "Item " + (i + 1) + " unit cost");
+      r.price.setAttribute("aria-label", "Item " + (i + 1) + " separate price");
+      r.qty.setAttribute("aria-label", "Item " + (i + 1) + " quantity");
+    });
+    addBtn.disabled = rows.length >= MAX_ITEMS;
+    itemsCountEl.textContent = rows.length + (rows.length === 1 ? " item" : " items") + (rows.length >= MAX_ITEMS ? " (maximum)" : "");
+  }
+
+  function clearRows() {
+    rows.forEach(function (r) { itemsEl.removeChild(r.el); });
+    rows = [];
+  }
+
+  function applyPreset(key) {
+    var preset = PRESETS[key];
+    if (!preset) return;
+    clearRows();
+    preset.items.forEach(function (item) { addItemRow(item, false); });
+    $("bundle-discount").value = preset.discount;
+    $("target-margin").value = preset.target;
+    presets.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === key ? "true" : "false");
+    });
+  }
+
+  function collectInputs() {
+    return {
+      items: rows.map(function (r) {
+        return { name: r.name.value, cost: r.cost.value, price: r.price.value, qty: r.qty.value };
+      }),
+      bundleDiscountPct: $("bundle-discount").value,
+      targetMarginPct: $("target-margin").value
+    };
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-bundle-price", "out-bundle-price-sub", "out-bundle-margin", "out-bundle-margin-sub",
+    "out-bundle-profit", "out-bundle-profit-sub", "out-margin-change", "out-margin-change-sub",
+    "out-separate-total", "out-separate-total-sub", "out-total-cost", "out-total-cost-sub",
+    "bd-separate-total", "bd-total-cost", "bd-separate-profit", "bd-separate-margin",
+    "bd-discount-pct", "bd-discount-amount", "bd-bundle-price", "bd-bundle-profit", "bd-bundle-margin",
+    "bd-margin-change", "bd-profit-change", "bd-break-even", "bd-target-margin", "bd-suggested-price",
+    "bd-max-discount", "bd-meets-target"
+  ];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-bundle-price-sub").textContent = "Separate total − bundle discount";
+    $("out-bundle-margin-sub").textContent = "Bundle profit ÷ bundle price";
+    $("out-bundle-profit-sub").textContent = "Bundle price − total item cost";
+    $("out-margin-change-sub").textContent = "Bundle margin − separate margin";
+    $("out-separate-total-sub").textContent = "Sum of price × quantity";
+    $("out-total-cost-sub").textContent = "Sum of cost × quantity";
+    guidanceEl.textContent = "Fix the inputs above to see the bundle price and margin breakdown.";
+    itemsTableBody.innerHTML = "";
+    var tr = document.createElement("tr");
+    var td = document.createElement("td");
+    td.colSpan = 9;
+    td.textContent = "—";
+    tr.appendChild(td);
+    itemsTableBody.appendChild(tr);
+  }
+
+  function setNumClass(el, value) {
+    el.className = "num";
+    if (value < -0.005) el.className = "num neg";
+    else if (value > 0.005) el.className = "num pos";
+  }
+
+  function renderItemsTable(items) {
+    itemsTableBody.innerHTML = "";
+    items.forEach(function (it) {
+      var tr = document.createElement("tr");
+      var cells = [
+        { text: it.name, num: false },
+        { text: fmtNum(it.qty), num: true },
+        { text: fmtUsd(it.cost), num: true },
+        { text: fmtUsd(it.price), num: true },
+        { text: fmtUsd(it.extendedPrice), num: true },
+        { text: fmtUsd(it.extendedCost), num: true },
+        { text: fmtUsd(it.profit), num: true },
+        { text: it.marginPct === null ? "n/a" : fmtPct(it.marginPct), num: true },
+        { text: fmtPct(it.sharePct), num: true }
+      ];
+      cells.forEach(function (c) {
+        var td = document.createElement("td");
+        td.textContent = c.text;
+        if (c.num) td.className = "num";
+        tr.appendChild(td);
+      });
+      itemsTableBody.appendChild(tr);
+    });
+  }
+
+  function calculate() {
+    var inputs = collectInputs();
+    var res = window.calcTool(inputs);
+    showMessages(res.errors, res.warnings);
+    if (!res.ok) {
+      clearOutputs();
+      lastSummary = "";
+      $("results-sub").textContent = "Enter valid item costs, prices, quantities, discount and target margin to calculate.";
+      return;
+    }
+    var v = res.values;
+
+    $("out-bundle-price").textContent = fmtUsd(v.bundlePrice);
+    $("out-bundle-price-sub").textContent = fmtUsd(v.separateTotal) + " separate − " + fmtUsd(v.discountAmount) + " discount";
+    $("out-bundle-margin").textContent = fmtPct(v.bundleMarginPct);
+    $("out-bundle-margin-sub").textContent = fmtUsd(v.bundleProfit) + " profit ÷ " + fmtUsd(v.bundlePrice) + " price";
+    $("out-bundle-profit").textContent = fmtUsd(v.bundleProfit);
+    $("out-bundle-profit-sub").textContent = fmtUsd(v.bundlePrice) + " price − " + fmtUsd(v.totalCost) + " cost";
+    $("out-margin-change").textContent = fmtSignedPts(v.marginChangePts);
+    $("out-margin-change-sub").textContent = fmtPct(v.bundleMarginPct) + " bundle vs " + fmtPct(v.separateMarginPct) + " separate";
+    setNumClass($("out-margin-change"), v.marginChangePts);
+    $("out-margin-change").classList.add("v");
+    $("out-separate-total").textContent = fmtUsd(v.separateTotal);
+    $("out-separate-total-sub").textContent = fmtNum(v.totalUnits) + " unit" + (v.totalUnits === 1 ? "" : "s") + " across " + fmtNum(v.itemCount) + " item" + (v.itemCount === 1 ? "" : "s");
+    $("out-total-cost").textContent = fmtUsd(v.totalCost);
+    $("out-total-cost-sub").textContent = "Sum of cost × quantity";
+
+    $("bd-separate-total").textContent = fmtUsd(v.separateTotal);
+    $("bd-total-cost").textContent = fmtUsd(v.totalCost);
+    $("bd-separate-profit").textContent = fmtUsd(v.separateProfit);
+    $("bd-separate-margin").textContent = fmtPct(v.separateMarginPct);
+    $("bd-discount-pct").textContent = fmtPct(v.bundleDiscountPct);
+    $("bd-discount-amount").textContent = fmtUsd(v.discountAmount);
+    $("bd-bundle-price").textContent = fmtUsd(v.bundlePrice);
+    $("bd-bundle-profit").textContent = fmtUsd(v.bundleProfit);
+    $("bd-bundle-margin").textContent = fmtPct(v.bundleMarginPct);
+    $("bd-margin-change").textContent = fmtSignedPts(v.marginChangePts);
+    $("bd-profit-change").textContent = fmtSignedUsd(v.profitChange);
+    $("bd-break-even").textContent = fmtUsd(v.breakEvenPrice);
+    $("bd-target-margin").textContent = fmtPct(v.targetMarginPct);
+    $("bd-suggested-price").textContent = fmtUsd(v.suggestedBundlePrice);
+    if (v.maxDiscountAtTargetPct < -1e-9) {
+      $("bd-max-discount").textContent = "None — separate prices already miss target";
+    } else {
+      $("bd-max-discount").textContent = fmtPct(Math.max(0, v.maxDiscountAtTargetPct));
+    }
+    $("bd-meets-target").textContent = v.meetsTargetMargin ? "Meets target" : "Below target";
+    $("bd-meets-target").className = v.meetsTargetMargin ? "num pos" : "num neg";
+    $("bd-margin-change").className = v.marginChangePts < -0.005 ? "num neg" : v.marginChangePts > 0.005 ? "num pos" : "num";
+    $("bd-profit-change").className = v.profitChange < -0.005 ? "num neg" : v.profitChange > 0.005 ? "num pos" : "num";
+
+    renderItemsTable(v.items);
+    guidanceEl.textContent = res.explanation;
+    $("results-sub").textContent = fmtNum(v.itemCount) + " item" + (v.itemCount === 1 ? "" : "s") + " with a " + fmtPct(v.bundleDiscountPct) +
+      " bundle discount and a " + fmtPct(v.targetMarginPct) + " target margin.";
+
+    var lines = [];
+    lines.push("Product Bundle Pricing Calculator — result");
+    lines.push("Items: " + v.items.map(function (it) { return it.name + " (" + fmtNum(it.qty) + " × " + fmtUsd(it.price) + " price, " + fmtUsd(it.cost) + " cost)"; }).join("; "));
+    lines.push("Separate total: " + fmtUsd(v.separateTotal));
+    lines.push("Total item cost: " + fmtUsd(v.totalCost));
+    lines.push("Profit selling separately: " + fmtUsd(v.separateProfit) + " (" + fmtPct(v.separateMarginPct) + " margin)");
+    lines.push("Bundle discount: " + fmtPct(v.bundleDiscountPct) + " (" + fmtUsd(v.discountAmount) + " off)");
+    lines.push("Bundle price: " + fmtUsd(v.bundlePrice));
+    lines.push("Bundle profit: " + fmtUsd(v.bundleProfit) + " (" + fmtPct(v.bundleMarginPct) + " margin)");
+    lines.push("Margin change vs separate: " + fmtSignedPts(v.marginChangePts));
+    lines.push("Profit change per bundle vs separate: " + fmtSignedUsd(v.profitChange));
+    lines.push("Break-even bundle price: " + fmtUsd(v.breakEvenPrice));
+    lines.push("Target margin: " + fmtPct(v.targetMarginPct) + " → suggested bundle price " + fmtUsd(v.suggestedBundlePrice) +
+      (v.maxDiscountAtTargetPct < -1e-9 ? " (no discount reaches target)" : " (max discount " + fmtPct(Math.max(0, v.maxDiscountAtTargetPct)) + ")"));
+    lines.push("Target status: " + (v.meetsTargetMargin ? "meets target" : "below target") + " (suggested price gap " + fmtSignedUsd(-v.priceGap) + " from current bundle price)");
+    lines.push(res.explanation);
+    lastSummary = lines.join("\n");
+  }
+
+  function copySummary() {
+    if (!lastSummary) {
+      copyStatus.textContent = "Nothing to copy yet — fix the inputs first.";
+      return;
+    }
+    var done = function () { copyStatus.textContent = "Result copied to clipboard."; };
+    var fail = function () {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = lastSummary;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        copyStatus.textContent = ok ? "Result copied to clipboard." : "Copy not available in this browser — select the breakdown to copy.";
+      } catch (e) {
+        copyStatus.textContent = "Copy not available in this browser — select the breakdown to copy.";
+      }
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastSummary).then(done, fail);
+      } else {
+        fail();
+      }
+    } catch (e) {
+      fail();
+    }
+  }
+
+  addBtn.addEventListener("click", function () {
+    var row = addItemRow({ name: "", cost: "", price: "", qty: "1" }, true);
+    if (row) {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    }
+  });
+  ["bundle-discount", "target-margin"].forEach(function (id) {
+    var el = $(id);
+    el.addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      calculate();
+    });
+    el.addEventListener("change", calculate);
+  });
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPreset(btn.getAttribute("data-preset"));
+      calculate();
+    });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("copy-btn").addEventListener("click", copySummary);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

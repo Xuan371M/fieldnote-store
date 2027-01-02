@@ -1,0 +1,710 @@
+{
+  "page": "store/site/reviews/best-stock-photo-subscriptions.html",
+  "primary_keyword": "best stock photo subscriptions",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, download limits, library sizes and license terms were checked against the providers' official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only claims appearing on the providers' official pricing, license or FAQ pages are included. Each claim records the source URL, checked date, the exact value displayed on the page and the exact quoted text from the source. Currency is reported as displayed on each provider's page (Shutterstock displayed euros; the other providers displayed US dollars). Pros, cons, best-pick framing and the verdict are editorial assessments based on these cited facts, not independent lab tests, user surveys or ratings.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you subscribe through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:adobe-stock:plans}}",
+      "program": "Adobe Stock",
+      "destination": "plans",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:shutterstock:pricing}}",
+      "program": "Shutterstock",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:getty-images:plans-and-pricing}}",
+      "program": "Getty Images",
+      "destination": "plans-and-pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:depositphotos:subscribe}}",
+      "program": "Depositphotos",
+      "destination": "subscribe",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:envato-elements:pricing}}",
+      "program": "Envato Elements",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "adobe-price-10",
+      "provider": "Adobe Stock",
+      "claim": "Entry metered plan price: 10 stock credits per month",
+      "value": "US$29.99/mo",
+      "quote": "10 Stock credits/mo\nUS$29.99/mo",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-10-allowance",
+      "provider": "Adobe Stock",
+      "claim": "Entry plan download allowance",
+      "value": "up to 10 images, vectors, music or templates per month",
+      "quote": "Images, vectors, music, templates - up to 10 per month\n- Videos - up to 1 per month",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-price-10-ai",
+      "provider": "Adobe Stock",
+      "claim": "10-credit AI Studio plan price",
+      "value": "US$34.99/mo",
+      "quote": "10 Stock credits/mo\n AI Studio\nUS$34.99/mo",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-trial",
+      "provider": "Adobe Stock",
+      "claim": "7-day free trial on the AI Studio 10-credit plan",
+      "value": "7-day free trial",
+      "quote": "Start 7-day free trial",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-price-40-ai",
+      "provider": "Adobe Stock",
+      "claim": "40-credit AI Studio plan price",
+      "value": "US$89.99/mo",
+      "quote": "40 Stock credits/mo\n AI Studio\nUS$89.99/mo",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-40-allowance",
+      "provider": "Adobe Stock",
+      "claim": "40-credit plan download allowance",
+      "value": "up to 40 images, vectors, music or templates per month",
+      "quote": "Images, vectors, music, templates - up to 40 per month\n- Videos - up to 6 per month",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-price-unlimited",
+      "provider": "Adobe Stock",
+      "claim": "Unlimited Stock + AI Studio plan price",
+      "value": "US$129.99/mo",
+      "quote": "Unlimited Stock\n AI Studio\nUS$129.99/mo",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-unlimited-scope",
+      "provider": "Adobe Stock",
+      "claim": "Unlimited plan includes unlimited downloads of standard assets and videos",
+      "value": "900M+ videos, standard images, vectors, music, and more",
+      "quote": "Unlimited stock downloads of 900M+ videos, standard images, vectors, music, and more.",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-library",
+      "provider": "Adobe Stock",
+      "claim": "Adobe Stock library size",
+      "value": "900M+",
+      "quote": "900M+ stock images, videos, and more that you can make your own with AI Studio",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-license",
+      "provider": "Adobe Stock",
+      "claim": "License types included with metered vs Unlimited plans and Extended license discount",
+      "value": "Standard License / Enhanced License",
+      "quote": "Metered plans include a Standard License, while the Unlimited plan includes an Enhanced License. You may purchase Extended licenses with some subscriptions at a 20% discount.",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-license-print",
+      "provider": "Adobe Stock",
+      "claim": "Standard license print-run cap and resale exclusion",
+      "value": "500,000",
+      "quote": "Standard licenses allow you to use the licensed image perpetually, but your print runs can't exceed 500,000 and you can't use the image in any items you're going to sell.",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-indemnity",
+      "provider": "Adobe Stock",
+      "claim": "Adobe indemnification on Adobe Stock licenses",
+      "value": "US$10,000",
+      "quote": "Adobe Indemnification - Protection on Adobe Stock License\nUp to US$10,000",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-rollover",
+      "provider": "Adobe Stock",
+      "claim": "Unused credit rollover rules",
+      "value": "Metered plans roll over; Unlimited does not use credits",
+      "quote": "Metered plans allow unused credits to roll over (rollover amount varies by plan), but the Unlimited plan does not use credits or offer rollover.",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-adobe-credit-packs",
+      "provider": "Adobe Stock",
+      "claim": "Credit packs last one year from purchase",
+      "value": "one year",
+      "quote": "Credits last for one year from purchase.",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "adobe-teams",
+      "provider": "Adobe Stock",
+      "claim": "Teams and Enterprise pooled licenses",
+      "value": "Pooled licenses across team members",
+      "quote": "Teams\nDesigned for small to midsize businesses\nPooled licenses across team members",
+      "source_url": "https://stock.adobe.com/plans",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-image-price",
+      "provider": "Shutterstock",
+      "claim": "Image download plan price shown in euros, billed yearly",
+      "value": "€18/month",
+      "quote": "€18/month\n\nBilled yearly at €216",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-image-limits",
+      "provider": "Shutterstock",
+      "claim": "Image plan download range per month",
+      "value": "10-750 image downloads per month",
+      "quote": "10-750 image downloads per month",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-standard-license",
+      "provider": "Shutterstock",
+      "claim": "Standard license included with image plans",
+      "value": "standard license for creative and digital use",
+      "quote": "Standard license for creative and digital use",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutterstock-image-library",
+      "provider": "Shutterstock",
+      "claim": "Image plans download from the full image library",
+      "value": "full image library",
+      "quote": "Download from our full image library",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-unlimited-images-price",
+      "provider": "Shutterstock",
+      "claim": "Unlimited Images plan price shown in euros, billed yearly",
+      "value": "€19/month",
+      "quote": "€19/month\n\nBilled yearly at €228",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-unlimited-images-library",
+      "provider": "Shutterstock",
+      "claim": "Unlimited Images library size",
+      "value": "83+ million of our best images",
+      "quote": "83+ million of our best images",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-unlimited-plus-price",
+      "provider": "Shutterstock",
+      "claim": "Unlimited Plus plan price shown in euros, billed yearly",
+      "value": "€49/month",
+      "quote": "€49/month\n\nBilled yearly at €588",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-unlimited-plus-library",
+      "provider": "Shutterstock",
+      "claim": "Unlimited Plus library size",
+      "value": "100+ million of our best assets",
+      "quote": "100+ million of our best assets",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-fair-use",
+      "provider": "Shutterstock",
+      "claim": "Unlimited plans subject to fair use policy",
+      "value": "fair use policy",
+      "quote": "Terms and conditions and fair use policy apply.",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-packs",
+      "provider": "Shutterstock",
+      "claim": "Image packs entry price and download range",
+      "value": "€21",
+      "quote": "Image packs\n\nFor one-off image projects when you don't need a subscription.\n\n- Download from our full image library\n- 2-25 image downloads\n- No commitment\n- Single seat\n\nImage downloads\n\n€21",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutter-license-single",
+      "provider": "Shutterstock",
+      "claim": "Single-seat license and multi-seat upgrade requirement",
+      "value": "single seat license",
+      "quote": "THIS IS A SINGLE SEAT LICENSE AUTHORIZING ONE NATURAL PERSON TO ACCESS YOUR ACCOUNT, USE THE SHUTTERSTOCK TOOLS AND SERVICES, AND LICENSE, DOWNLOAD AND USE CONTENT.",
+      "source_url": "https://www.shutterstock.com/license",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-shutter-multiseat",
+      "provider": "Shutterstock",
+      "claim": "Multi-seat access requires Team Subscription or Premier Platform",
+      "value": "TEAM SUBSCRIPTION or PREMIER PLATFORM",
+      "quote": "FOR MULTI-SEAT ACCESS AND USE RIGHTS, YOU MUST UPGRADE TO A “TEAM SUBSCRIPTION” OR “PREMIER PLATFORM” ACCOUNT.",
+      "source_url": "https://www.shutterstock.com/license",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "shutterstock-teams",
+      "provider": "Shutterstock",
+      "claim": "Teams and Enterprise member management, DAM, API and SSO features",
+      "value": "Add or remove up to 10 members at any time",
+      "quote": "Add or remove up to 10 members at any time",
+      "source_url": "https://www.shutterstock.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-editorial-price",
+      "provider": "Getty Images",
+      "claim": "Editorial subscription price and allowance",
+      "value": "$167/month",
+      "quote": "Editorial\n- Single seat\n- 10 downloads per month\n$167/month",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-creative-price",
+      "provider": "Getty Images",
+      "claim": "Creative subscription price and allowance",
+      "value": "$225/month",
+      "quote": "Creative\n- Single seat\n- 10 downloads per month\n$225/month",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-rollover",
+      "provider": "Getty Images",
+      "claim": "Unused download rollover on subscriptions",
+      "value": "Roll over up to 50 unused downloads per month",
+      "quote": "Roll over up to 50 unused downloads per month",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-ultrapack-single",
+      "provider": "Getty Images",
+      "claim": "UltraPack single large image or 4K/HD video price",
+      "value": "$499",
+      "quote": "Large images 4K and HD videos\n\n- Single\n\n$499 per download",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-ultrapack-medium",
+      "provider": "Getty Images",
+      "claim": "UltraPack single medium image price",
+      "value": "$375",
+      "quote": "Medium images\n\n- Single\n\n$375 per download",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-ultrapack-single-small",
+      "provider": "Getty Images",
+      "claim": "UltraPack single small image or low-res video price",
+      "value": "$175",
+      "quote": "Small images Low-res videos\n\n- Single\n\n$175 per download",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-getty-ultrapack-packs",
+      "provider": "Getty Images",
+      "claim": "UltraPack 5-, 10- and 15-pack pricing",
+      "value": "$1,750 / $3,300 / $4,500 large; $1,495 / $2,700 / $3,750 medium; $750 / $1,400 / $1,950 small; small 15-pack $130 per download",
+      "quote": "5 pack $1,750\n\n$350 per download\n- 10 pack $3,300\n\n$330 per download\n- 15 pack $4,500\n\n$300 per download",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31",
+      "extra_quote": "Small images Low-res videos\n- 15 pack $1,950\n\n$130 per download",
+      "value_note": "Small 15-pack price of $130 per download is quoted in extra_quote from the same page."
+    },
+    {
+      "id": "getty-pack-license",
+      "provider": "Getty Images",
+      "claim": "Editorial images restriction on UltraPacks",
+      "value": "editorial images can't be used for print covers or commercial uses with packs",
+      "quote": "Packs include any combination of royalty-free creative photos, illustrations, vectors, royalty-free videos, and most editorial images (editorial images can’t be used for print covers or commercial uses with packs).",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-license",
+      "provider": "Getty Images",
+      "claim": "Usage rights by subscription: Editorial use only vs Commercial use",
+      "value": "Editorial use only / Commercial use",
+      "quote": "Usage | Editorial use only | Commercial useCommercial use only | CustomizableCustom",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-legal",
+      "provider": "Getty Images",
+      "claim": "Legal coverage per file by plan",
+      "value": "Up to $10,000 USD per file",
+      "quote": "Legal coverage | Up to $10,000 USD per file | Up to $10,000 USD per file | $250,000 - uncapped",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-library-editorial",
+      "provider": "Getty Images",
+      "claim": "Getty Images editorial library size",
+      "value": "47+ million",
+      "quote": "Getty Images Editorial images\n47+ million news, sports, entertainment, and archival photos captured by our award-winning staff photographers",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-library-partner",
+      "provider": "Getty Images",
+      "claim": "Content partner collections size",
+      "value": "200+ million",
+      "quote": "Content Partner Collections and Coverage\n200+ million editorial and archival images, including contributor coverage and content from AFP, BBC Studios, NBC News Archives, and more",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-library-creative",
+      "provider": "Getty Images",
+      "claim": "Creative images library size",
+      "value": "168+ million",
+      "quote": "Creative Images\n168+ million commercial-ready photos and illustrations",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-library-premium",
+      "provider": "Getty Images",
+      "claim": "Premium creative images size",
+      "value": "55+ million",
+      "quote": "Premium creative images\n55+ million premier images, hand-curated by our visual experts and fueled by industry-leading creative insights",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-library-video",
+      "provider": "Getty Images",
+      "claim": "Video library size",
+      "value": "37+ million",
+      "quote": "Video\n37+ million premium 4K/HD creative and editorial clips",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-enterprise",
+      "provider": "Getty Images",
+      "claim": "Enterprise seats, downloads and pricing",
+      "value": "Unlimited seats",
+      "quote": "Enterprise\n- Unlimited seats\n- Customizable downloads\nCustom pricing available",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-price",
+      "provider": "Depositphotos",
+      "claim": "Individual Unlimited Downloads starting price per FAQ",
+      "value": "$29/month",
+      "quote": "Unlimited Downloads: The most affordable subscription option for customers who regularly need stock images. Starting at $29/month, it provides unlimited downloads from a dedicated collection of over 190 million photos, vectors, illustrations, and PNG files, with unlimited AI image generation.",
+      "source_url": "https://depositphotos.com/faq/purchasing/article/360007317734.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-from-price",
+      "provider": "Depositphotos",
+      "claim": "Unlimited product page advertised starting price",
+      "value": "From $25/month",
+      "quote": "From $25/month",
+      "source_url": "https://depositphotos.com/unlimited.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-library",
+      "provider": "Depositphotos",
+      "claim": "Unlimited collection size and formats",
+      "value": "190M+ photos, vectors, illustrations, and PNG files",
+      "quote": "Unlimited downloads: 190M+ photos, vectors, illustrations, and PNG files",
+      "source_url": "https://depositphotos.com/unlimited.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-full-library",
+      "provider": "Depositphotos",
+      "claim": "Full Depositphotos library size available in packs",
+      "value": "334M+",
+      "quote": "Image Packs: Prepaid downloads for customers who need images occasionally or want access to the full Depositphotos library of 334M+ files, including content outside the Unlimited collection.",
+      "source_url": "https://depositphotos.com/faq/purchasing/article/360007317734.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-ai",
+      "provider": "Depositphotos",
+      "claim": "Unlimited AI image generation included",
+      "value": "Unlimited AI image generation",
+      "quote": "Unlimited AI image generation",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-license",
+      "provider": "Depositphotos",
+      "claim": "Individual Standard License with commercial use and lifetime rights",
+      "value": "Individual Standard License. Commercial use allowed. Lifetime rights for downloaded files.",
+      "quote": "Individual Standard License. Commercial use allowed. Lifetime rights for downloaded files.",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-license-print",
+      "provider": "Depositphotos",
+      "claim": "Standard License print-run cap",
+      "value": "no more than 500,000 copies",
+      "quote": "If you have a Standard License, you can print no more than 500,000 copies of material created using a downloaded file.",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-extended",
+      "provider": "Depositphotos",
+      "claim": "Extended License resale and distribution rights",
+      "value": "Extended License",
+      "quote": "The Extended License allows you to use the downloaded files for resale or free distribution (posters, postcards, cups, T-shirts, fabrics, or artworks).",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-dp-plans",
+      "provider": "Depositphotos",
+      "claim": "Unlimited plan billing options (month-to-month, 12-month commitment with monthly or upfront payment)",
+      "value": "month-to-month, annual with monthly payments, or annual paid upfront",
+      "quote": "Unlimited Monthly\n\nUnlimited\n\nPay monthly\n\nUnlimited\n\nPay upfront\n\nPacks\n\nCommitment type\n\nMonth-to-Month\n\n12-month commitment\n\n12-month commitment\n\nPrepaid pack",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-dp-pack-validity",
+      "provider": "Depositphotos",
+      "claim": "Prepaid packs valid for one year and available with Standard or Extended license",
+      "value": "valid for one year",
+      "quote": "Available for 1 year from purchase",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-dp-refund",
+      "provider": "Depositphotos",
+      "claim": "30-day refund window if no files downloaded",
+      "value": "30 days",
+      "quote": "After purchasing a subscription or Pack, you have 30 days to change your mind and get a full refund. You are eligible for a refund if you have not downloaded any files.",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-dp-responsible-usage",
+      "provider": "Depositphotos",
+      "claim": "Responsible usage policy may activate automated protection for unusually intensive activity",
+      "value": "responsible usage policy",
+      "quote": "To maintain reliable platform performance for all customers, unusually intensive download activity may temporarily activate automated protection measures.",
+      "source_url": "https://depositphotos.com/subscribe.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-business",
+      "provider": "Depositphotos",
+      "claim": "Business plan entry price and user limit",
+      "value": "$50.70/mo",
+      "quote": "Subscription\n\nPhotos & vectors of any size, within your monthly limit\n\nSave 12%\n\n- Annual Monthly\n- Annual Upfront\n- Downloads /month\n- 30\n- 50\n- 75\n- 150\n- 500\n\nUnused downloads rollover\n\n$50.70 /mo\n\nUp to 10 Users",
+      "source_url": "https://depositphotos.com/subscribe/corporate.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-business-includes",
+      "provider": "Depositphotos",
+      "claim": "Business plan includes business licensing and legal protection up to $25K",
+      "value": "Legal protection up to $25K",
+      "quote": "Business licensing for 330M+ photos & vectors\nLegal protection up to $25K",
+      "source_url": "https://depositphotos.com/subscribe/corporate.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dp-business-pack",
+      "provider": "Depositphotos",
+      "claim": "Business pack price and user limit",
+      "value": "$199 total",
+      "quote": "Packs\n\nPhotos & vectors of any size, within one year\n\nStand. License\nExt. License\n\nTotal downloads\n\n30\n50\n75\n100\n500\n\n$199 total\n\nUp to 10 Users",
+      "source_url": "https://depositphotos.com/subscribe/corporate.html",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-core-price",
+      "provider": "Envato Elements",
+      "claim": "Core plan price billed annually or monthly",
+      "value": "$16.50/month",
+      "quote": "### $16.50\n\n/month\n\n billed annually or monthly for USD $39",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-library",
+      "provider": "Envato Elements",
+      "claim": "Envato Elements library size",
+      "value": "30+ million",
+      "quote": "Unlimited downloads of 30+ million creative assets",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-plus-price",
+      "provider": "Envato Elements",
+      "claim": "Plus plan price billed annually or monthly",
+      "value": "$39",
+      "quote": "### $39\n\n/month\n\n billed annually or monthly for USD $59",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-ultimate-price",
+      "provider": "Envato Elements",
+      "claim": "Ultimate plan price billed annually or monthly",
+      "value": "$168",
+      "quote": "### $168\n\n/month\n\n billed annually or monthly for USD $259",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-envato-ai-credits",
+      "provider": "Envato Elements",
+      "claim": "AI credits and parallel generations by plan",
+      "value": "20 / 200 / 1,000 AI credits per month",
+      "quote": "Core Plan: Individual, Team and Student plan customers on the Core plan will receive 20 AI credits a month.\n- Plus Plan: Individual and Team plan customers on the Plus plan will receive 200 AI credits a month.\n- Ultimate Plan: Individual and Team plan customers on the Ultimate plan will be able to choose 500, 1000 or 2000 AI credits to suit their needs.",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-envato-lifetime-license",
+      "provider": "Envato Elements",
+      "claim": "Lifetime commercial license for stock assets and AI generations",
+      "value": "Lifetime commercial license for all stock assets & AI generations",
+      "quote": "Lifetime commercial license for all stock assets & AI generations",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-fair-use",
+      "provider": "Envato Elements",
+      "claim": "Unlimited stock downloads subject to Fair Use Policy",
+      "value": "Fair Use Policy",
+      "quote": "Stock Catalog: Subject to our Fair Use Policy, no limits apply to downloads of stock assets! Your Envato subscription allows you to download any asset you want, as many times as you like.",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-envato-bots",
+      "provider": "Envato Elements",
+      "claim": "Fair use policy prohibits scripts or bots for mass downloads",
+      "value": "cannot use scripts or bots to mass download assets",
+      "quote": "You cannot use scripts or bots to mass download assets or mass generate content, or engage in activities that suggests inappropriate, excessive, or unusual use patterns (including sharing of accounts, or engaging in excessively high downloads in a short period of time).",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-license",
+      "provider": "Envato Elements",
+      "claim": "License is for a single specified project use",
+      "value": "single, specified project use",
+      "quote": "Each time you download an item, you get an ongoing commercial license for a single, specified project use.",
+      "source_url": "https://elements.envato.com/license-terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-license-restrictions",
+      "provider": "Envato Elements",
+      "claim": "License restrictions: no resale or redistribution, no on-demand services, no merchandising",
+      "value": "can't re-sell, or re-distribute items",
+      "quote": "You can't re-sell, or re-distribute items;\n- You can't use items in on-demand services;\n- You generally can't use items as the basis for merchandising.",
+      "source_url": "https://elements.envato.com/license-terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-envato-license-future",
+      "provider": "Envato Elements",
+      "claim": "Existing registered uses remain covered after unsubscribing",
+      "value": "existing uses that you registered are still covered",
+      "quote": "If you unsubscribe, you can no longer use items from Envato. However, any existing uses that you registered are still covered.",
+      "source_url": "https://elements.envato.com/license-terms",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-teams",
+      "provider": "Envato Elements",
+      "claim": "Teams discount and shared access",
+      "value": "up to 34% off compared to individual plans",
+      "quote": "For teams that don't need Enterprise - get shared access, team management, and up to 34% off compared to individual plans.",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "x-envato-teams-detail",
+      "provider": "Envato Elements",
+      "claim": "Teams shared access, team management and discount",
+      "value": "shared access, team management, and up to 34% off",
+      "quote": "For teams that don't need Enterprise - get shared access, team management, and up to 34% off compared to individual plans.",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "envato-enterprise",
+      "provider": "Envato Elements",
+      "claim": "Enterprise custom number of seats",
+      "value": "Custom number of seats",
+      "quote": "Custom number of seats",
+      "source_url": "https://elements.envato.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "getty-ultrapack-small-15",
+      "provider": "Getty Images",
+      "claim": "UltraPack 15-pack small image or low-res video per-download price",
+      "value": "$130",
+      "quote": "Small images Low-res videos\n\n- Single\n\n$175 per download\n- 5 pack $750\n\n$150 per download\n- 10 pack $1,400\n\n$140 per download\n- 15 pack $1,950\n\n$130 per download",
+      "source_url": "https://www.gettyimages.com/plans-and-pricing",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

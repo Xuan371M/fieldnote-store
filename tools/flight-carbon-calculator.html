@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Flight Carbon Footprint Calculator — CO2 &amp; RFI Estimate | Fieldnote</title>
+<meta name="description" content="Free flight carbon footprint calculator: enter a route or distance, cabin class, passengers and round trip to estimate CO2, RFI-adjusted emissions and rail or car comparison. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/flight-carbon-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Flight Carbon Footprint Calculator — CO2 &amp; RFI Estimate | Fieldnote">
+<meta property="og:description" content="Free flight carbon footprint calculator: enter a route or distance, cabin class, passengers and round trip to estimate CO2, RFI-adjusted emissions and rail or car comparison. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/flight-carbon-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flight Carbon Footprint Calculator — CO2 &amp; RFI Estimate | Fieldnote">
+<meta name="twitter:description" content="Free flight carbon footprint calculator: enter a route or distance, cabin class, passengers and round trip to estimate CO2, RFI-adjusted emissions and rail or car comparison. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.check-field{display:flex;align-items:flex-start;gap:10px;margin-top:14px;padding:11px 13px;border:1.5px solid #CFC8BA;border-radius:12px;background:#fff}
+.check-field input[type="checkbox"]{width:18px;height:18px;margin-top:3px;accent-color:var(--teal-dark);flex:none}
+.check-field label{font-size:14px;font-weight:700;line-height:1.4;cursor:pointer}
+.check-field .hint{display:block;font-weight:400;margin-top:2px}
+.mode-toggle{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:14px}
+.mode-option{display:flex;align-items:center;gap:8px;border:1.5px solid #CFC8BA;border-radius:12px;padding:10px 12px;background:#fff;cursor:pointer}
+.mode-option input[type="radio"]{width:17px;height:17px;accent-color:var(--teal-dark);flex:none}
+.mode-option span{font-size:13.5px;font-weight:700;line-height:1.3}
+.mode-option:has(input:checked){border-color:var(--teal-dark);background:var(--teal-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.highlight td{background:var(--teal-soft);font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-size:13px;background:#F1EDE5;padding:1px 5px;border-radius:5px;color:var(--ink)}
+.card.wide{grid-column:1 / -1}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+[hidden]{display:none!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .mode-toggle{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.mode-toggle,.tool-hero .hero-note,.copy-status,.panel:first-child{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Flight Carbon Footprint Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Flight emissions estimator · No sign-up</div>
+      <h1>Flight Carbon Footprint Calculator</h1>
+      <p class="lede">Estimate the climate cost of a flight from its distance, cabin class and passenger count. See direct CO<sub>2</sub>e, a radiative-forcing-adjusted estimate and how the same trip compares with rail and car travel per passenger-km.</p>
+      <p class="hero-note">Pick a route for a great-circle distance or enter kilometres manually, then choose the flight type and cabin class. The calculator uses the UK Government (DESNZ/DEFRA) 2025 business-travel conversion factors, shows both direct and RF-adjusted figures, and explains every assumption. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your flight</h2>
+          <p class="panel-sub">Results update as you change the inputs.</p>
+
+          <span class="field-label" id="mode-label">Distance source</span>
+          <div class="mode-toggle" role="radiogroup" aria-labelledby="mode-label">
+            <label class="mode-option" for="mode-route"><input id="mode-route" type="radio" name="mode" value="route" checked><span>Route preset (great-circle km)</span></label>
+            <label class="mode-option" for="mode-manual"><input id="mode-manual" type="radio" name="mode" value="manual"><span>Manual distance (km)</span></label>
+          </div>
+
+          <div id="route-fields">
+            <div class="field">
+              <label for="origin">Origin airport</label>
+              <select id="origin"></select>
+            </div>
+            <div class="field">
+              <label for="destination">Destination airport</label>
+              <select id="destination"></select>
+              <span class="hint">Distance is calculated as the great-circle distance between airport coordinates, rounded to the nearest kilometre.</span>
+            </div>
+          </div>
+
+          <div id="manual-fields" hidden>
+            <div class="field">
+              <label for="distance-km">Distance (kilometres, one way)</label>
+              <input id="distance-km" type="number" inputmode="decimal" step="1" min="1" max="20000" value="1000" placeholder="1000">
+              <span class="hint">Enter the one-way distance between origin and destination, from 1 to 20,000 km. Tick round trip below to double it.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="haul">Flight type (DEFRA haul category)</label>
+            <select id="haul">
+              <option value="domestic">Domestic — within one country</option>
+              <option value="short">Short-haul — to/from UK, within Europe</option>
+              <option value="long">Long-haul — to/from UK, outside Europe</option>
+              <option value="international">International — between non-UK destinations</option>
+            </select>
+            <span class="hint" id="haul-hint">Route presets pick a category automatically; you can override it if your itinerary does not match.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="cabin">Cabin class</label>
+              <select id="cabin">
+                <option value="economy">Economy</option>
+                <option value="premium">Premium economy</option>
+                <option value="business">Business</option>
+                <option value="first">First</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="passengers">Passengers</label>
+              <input id="passengers" type="number" inputmode="numeric" step="1" min="1" max="500" value="1" placeholder="1">
+            </div>
+          </div>
+
+          <div class="check-field">
+            <input id="round-trip" type="checkbox">
+            <label for="round-trip">Round trip — count the return leg too
+              <span class="hint">Multiplies passenger-km and emissions by two using the same distance and cabin class in both directions.</span>
+            </label>
+          </div>
+
+          <div class="field" style="margin-top:14px">
+            <label for="car-occupancy">Car occupancy for the comparison (people per car)</label>
+            <input id="car-occupancy" type="number" inputmode="decimal" step="0.1" min="1" max="8" value="1.5" placeholder="1.5">
+            <span class="hint">Used only for the car comparison row: the average-car factor is per vehicle-km, so it is divided by this occupancy. 1.5 is a common average; enter 1 for a solo driver.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate emissions</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset worked example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your flight emissions estimate</h2>
+          <p class="panel-sub" id="results-sub">For London Heathrow (LHR) to New York John F. Kennedy (JFK), 5,540 km one-way, long-haul, economy, 1 passenger.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Direct CO<sub>2</sub>e estimate</div>
+              <div class="v" id="out-co2">—</div>
+              <div class="s" id="out-co2-sub">Without radiative forcing</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">RF-adjusted CO<sub>2</sub>e estimate</div>
+              <div class="v" id="out-rf">—</div>
+              <div class="s" id="out-rf-sub">With radiative forcing included</div>
+            </div>
+            <div class="stat">
+              <div class="k">Passenger-kilometres</div>
+              <div class="v" id="out-pkm">—</div>
+              <div class="s" id="out-pkm-sub">Distance × passengers × trips</div>
+            </div>
+            <div class="stat">
+              <div class="k">Radiative forcing index applied</div>
+              <div class="v" id="out-rfi">—</div>
+              <div class="s" id="out-rfi-sub">With-RF factor ÷ direct factor</div>
+            </div>
+          </div>
+
+          <div class="note" id="route-note"></div>
+          <div class="note" id="cabin-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Flight emissions estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Route</td><td class="num" id="bd-route">—</td></tr>
+                <tr><td>Distance (one way)</td><td class="num" id="bd-distance">—</td></tr>
+                <tr><td>Trips</td><td class="num" id="bd-trips">—</td></tr>
+                <tr><td>Passengers</td><td class="num" id="bd-passengers">—</td></tr>
+                <tr class="sub"><td>Passenger-kilometres</td><td class="num" id="bd-pkm">—</td></tr>
+                <tr><td>Flight type (DEFRA haul)</td><td class="num" id="bd-haul">—</td></tr>
+                <tr><td>Cabin class and factor row used</td><td class="num" id="bd-cabin">—</td></tr>
+                <tr><td>Direct factor (no radiative forcing)</td><td class="num" id="bd-factor-direct">—</td></tr>
+                <tr><td>RF-adjusted factor (with radiative forcing)</td><td class="num" id="bd-factor-rf">—</td></tr>
+                <tr class="sub"><td>Direct CO<sub>2</sub>e estimate</td><td class="num" id="bd-direct">—</td></tr>
+                <tr><td>Radiative forcing uplift</td><td class="num" id="bd-rfi">—</td></tr>
+                <tr class="total"><td>RF-adjusted CO<sub>2</sub>e estimate</td><td class="num" id="bd-rf">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="comparison-table">
+              <caption class="visually-hidden">Comparison with rail and car per passenger-kilometre</caption>
+              <thead>
+                <tr><th scope="col">Mode</th><th scope="col" class="num">kg CO<sub>2</sub>e / passenger-km</th><th scope="col" class="num">Total kg CO<sub>2</sub>e</th><th scope="col" class="num">vs direct flight</th></tr>
+              </thead>
+              <tbody>
+                <tr class="highlight"><td>Flight — direct CO<sub>2</sub>e (this estimate)</td><td class="num" id="cmp-air-direct-rate">—</td><td class="num" id="cmp-air-direct-total">—</td><td class="num">baseline</td></tr>
+                <tr><td>Flight — RF-adjusted (this estimate)</td><td class="num" id="cmp-air-rf-rate">—</td><td class="num" id="cmp-air-rf-total">—</td><td class="num" id="cmp-air-rf-diff">—</td></tr>
+                <tr><td>Rail — national rail average</td><td class="num" id="cmp-rail-rate">—</td><td class="num" id="cmp-rail-total">—</td><td class="num" id="cmp-rail-diff">—</td></tr>
+                <tr><td>Car — average car at entered occupancy</td><td class="num" id="cmp-car-rate">—</td><td class="num" id="cmp-car-total">—</td><td class="num" id="cmp-car-diff">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates for awareness and planning, not a certified carbon accounting figure. Real emissions vary with aircraft, load factor, routing, seating layout and the climate metric used. See the methodology and caveats below.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="method-heading">
+      <div class="sec-head"><h2 id="method-heading">How the formula works</h2><span>Methodology &amp; sources</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Distance and passenger-kilometres</h3>
+          <p>For a route preset, the calculator takes the latitude and longitude of both airports and computes the great-circle distance with the haversine formula using an Earth radius of 6,371 km, rounded to the nearest kilometre. For manual entry it uses the kilometres you type.</p>
+          <p><code>passenger-km = distance (km) × passengers × trips</code>, where trips is 1 for one-way and 2 for round trip. Great-circle distance ignores actual flight routing, air traffic control vectors and holding patterns, so real flights often cover slightly more distance.</p>
+        </div>
+        <div class="card">
+          <h3>Emission factors and radiative forcing</h3>
+          <p>Air factors are the UK Government (DESNZ/DEFRA) 2025 business-travel conversion factors, in kg CO<sub>2</sub>e per passenger-km. Two sets are published: <strong>without RF</strong> (direct CO<sub>2</sub>, CH<sub>4</sub> and N<sub>2</sub>O) and <strong>with RF</strong>, which adds the indirect climate effects of aviation such as contrails, water vapour and nitrogen oxides. DESNZ applies the indirect effects as an uplift to the CO<sub>2</sub> factor of about 70%, so the ratio between the with-RF and direct factors is roughly 1.69–1.70.</p>
+          <p><code>direct CO<sub>2</sub>e = passenger-km × direct factor</code><br><code>RF-adjusted CO<sub>2</sub>e = passenger-km × with-RF factor</code></p>
+          <p>DEFRA factors are defined for UK-linked haul categories: Domestic (within the UK), Short-haul (to/from the UK, within Europe), Long-haul (to/from the UK, outside Europe) and International (between non-UK destinations). The Domestic factor is used here as a proxy for short domestic flights in other countries; choose the category that best fits your itinerary.</p>
+        </div>
+        <div class="card">
+          <h3>Rail and car comparison</h3>
+          <p>Rail uses the DESNZ/DEFRA 2025 national rail factor of <strong>0.03546 kg CO<sub>2</sub>e per passenger-km</strong>. Car uses the average-car factor of <strong>0.17304 kg CO<sub>2</sub>e per vehicle-km</strong>, divided by the occupancy you enter to put it on a per-passenger-km basis.</p>
+          <p>The comparison applies the same distance, passengers and trips to rail and car, so it answers a simple question: if this trip were made by train or by car instead, roughly how would the emissions compare? It does not account for detours, rail electricity mix changes, car size, fuel type or occupancy differences beyond the number you enter.</p>
+        </div>
+        <div class="card">
+          <h3>Caveats and assumptions</h3>
+          <ul>
+            <li>Results are estimates, not audited or certified emissions figures.</li>
+            <li>Radiative forcing is scientifically uncertain; DEFRA notes the indirect effects are an active area of research. Pick direct or RF-adjusted consistently when comparing trips.</li>
+            <li>Cabin-class factors reflect average seating density and load factors for each class. DEFRA publishes no separate premium-economy or First-class factor for short-haul, so Business class is used for those selections; domestic flights use only the average-passenger factor.</li>
+            <li>Non-CO<sub>2</sub> effects vary by altitude, latitude, time of day and season and are not modelled beyond the DEFRA with-RF uplift.</li>
+            <li>The car comparison is per passenger using average occupancy; a solo driver, a larger vehicle or an electric car will differ.</li>
+            <li>Factors are from the 2025 UK conversion factor set (published June 2025) and are updated annually.</li>
+          </ul>
+        </div>
+        <div class="card wide">
+          <h3>Worked examples</h3>
+          <p><strong>Worked example 1 — London Heathrow (LHR) to New York John F. Kennedy (JFK), Economy, 1 passenger, one-way.</strong> Great-circle distance = 5,540 km. Long-haul, Economy class: direct factor 0.06926 and with-RF factor 0.11704 kg CO<sub>2</sub>e per passenger-km. Direct CO<sub>2</sub>e = 5,540 × 0.06926 = <strong>383.70 kg</strong>. RF-adjusted = 5,540 × 0.11704 = <strong>648.40 kg</strong>. Rail at 0.03546 = 196.45 kg; car at occupancy 1.5 (0.17304 ÷ 1.5 = 0.11536 per passenger-km) = 639.09 kg.</p>
+          <p><strong>Worked example 2 — manual distance 1,000 km, Short-haul, Business class, 2 passengers, round trip.</strong> Passenger-km = 1,000 × 2 × 2 = 4,000. Short-haul Business factors: direct 0.11152 and with-RF 0.18863 kg CO<sub>2</sub>e per passenger-km. Direct CO<sub>2</sub>e = 4,000 × 0.11152 = <strong>446.08 kg</strong>. RF-adjusted = 4,000 × 0.18863 = <strong>754.52 kg</strong>. Rail = 4,000 × 0.03546 = 141.84 kg; car at occupancy 2 (0.17304 ÷ 2 = 0.08652 per passenger-km) = 346.08 kg.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Plan the trip before you book</h2><span>Fieldnote tools</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote printable</div>
+          <h3>Travel Planner Printable Pack</h3>
+          <p>Eight printable pages to plan the trip, pack smart, track the budget and keep the memories — US Letter, print at home.</p>
+          <div class="buy-row">
+            <div class="price">$7<small>one-time</small></div>
+            <a class="btn small" href="../products/travel-planner-printables.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free Fieldnote resources</div>
+          <h3>More free tools &amp; checklists</h3>
+          <p>Use the <a href="../free/travel-packing-checklist.html">travel packing checklist</a>, read the <a href="../blog/backpacking-base-weight-guide.html">backpacking base weight guide</a>, or browse the rest of the free Fieldnote calculators and printable cheat sheets.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free resources</a>
+            <a class="btn ghost small" href="../index.html">Storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+(function () {
+  function isBlank(v) {
+    return v === undefined || v === null || (typeof v === "string" && v.trim() === "");
+  }
+  function parseNumber(v) {
+    if (typeof v === "number") return Number.isFinite(v) ? v : NaN;
+    if (typeof v === "string") {
+      var t = v.trim();
+      if (t === "") return NaN;
+      var n = Number(t);
+      return Number.isFinite(n) ? n : NaN;
+    }
+    return NaN;
+  }
+  function round(n, places) {
+    var f = Math.pow(10, places);
+    return Math.round((n + Number.EPSILON) * f) / f;
+  }
+
+  var AIRPORTS = [
+    { code: "JFK", name: "New York John F. Kennedy (JFK)", city: "New York", country: "United States", region: "North America", lat: 40.6413, lon: -73.7781 },
+    { code: "LAX", name: "Los Angeles (LAX)", city: "Los Angeles", country: "United States", region: "North America", lat: 33.9416, lon: -118.4085 },
+    { code: "ORD", name: "Chicago O'Hare (ORD)", city: "Chicago", country: "United States", region: "North America", lat: 41.9742, lon: -87.9073 },
+    { code: "SFO", name: "San Francisco (SFO)", city: "San Francisco", country: "United States", region: "North America", lat: 37.6213, lon: -122.3790 },
+    { code: "YYZ", name: "Toronto Pearson (YYZ)", city: "Toronto", country: "Canada", region: "North America", lat: 43.6777, lon: -79.6248 },
+    { code: "GRU", name: "S\u00e3o Paulo Guarulhos (GRU)", city: "S\u00e3o Paulo", country: "Brazil", region: "South America", lat: -23.4356, lon: -46.4731 },
+    { code: "LHR", name: "London Heathrow (LHR)", city: "London", country: "United Kingdom", region: "Europe", lat: 51.4700, lon: -0.4543 },
+    { code: "CDG", name: "Paris Charles de Gaulle (CDG)", city: "Paris", country: "France", region: "Europe", lat: 49.0097, lon: 2.5479 },
+    { code: "AMS", name: "Amsterdam Schiphol (AMS)", city: "Amsterdam", country: "Netherlands", region: "Europe", lat: 52.3105, lon: 4.7683 },
+    { code: "FRA", name: "Frankfurt (FRA)", city: "Frankfurt", country: "Germany", region: "Europe", lat: 50.0379, lon: 8.5622 },
+    { code: "MAD", name: "Madrid Barajas (MAD)", city: "Madrid", country: "Spain", region: "Europe", lat: 40.4983, lon: -3.5676 },
+    { code: "FCO", name: "Rome Fiumicino (FCO)", city: "Rome", country: "Italy", region: "Europe", lat: 41.8003, lon: 12.2389 },
+    { code: "DXB", name: "Dubai (DXB)", city: "Dubai", country: "United Arab Emirates", region: "Asia", lat: 25.2532, lon: 55.3657 },
+    { code: "DEL", name: "Delhi (DEL)", city: "Delhi", country: "India", region: "Asia", lat: 28.5562, lon: 77.1000 },
+    { code: "SIN", name: "Singapore Changi (SIN)", city: "Singapore", country: "Singapore", region: "Asia", lat: 1.3644, lon: 103.9915 },
+    { code: "HND", name: "Tokyo Haneda (HND)", city: "Tokyo", country: "Japan", region: "Asia", lat: 35.5494, lon: 139.7798 },
+    { code: "SYD", name: "Sydney (SYD)", city: "Sydney", country: "Australia", region: "Oceania", lat: -33.9399, lon: 151.1753 },
+    { code: "JNB", name: "Johannesburg O. R. Tambo (JNB)", city: "Johannesburg", country: "South Africa", region: "Africa", lat: -26.1367, lon: 28.2411 }
+  ];
+
+  // UK Government (DESNZ/DEFRA) 2025 business-travel conversion factors, kg CO2e per passenger.km.
+  var AIR_FACTORS = {
+    domestic: {
+      label: "Domestic (within one country)",
+      shortLabel: "Domestic",
+      averageOnly: true,
+      average: { withoutRf: 0.13552, withRf: 0.22928 },
+      classes: null,
+      classNote: "DEFRA publishes only an average-passenger factor for domestic flights, so the cabin class you chose does not change the domestic estimate."
+    },
+    short: {
+      label: "Short-haul (to/from UK, within Europe)",
+      shortLabel: "Short-haul",
+      classes: {
+        economy: { withoutRf: 0.07435, withRf: 0.12576, label: "Economy class" },
+        premium: { withoutRf: 0.11152, withRf: 0.18863, label: "Business class (no premium-economy factor is published for short-haul)" },
+        business: { withoutRf: 0.11152, withRf: 0.18863, label: "Business class" },
+        first: { withoutRf: 0.11152, withRf: 0.18863, label: "Business class (no First-class factor is published for short-haul)" }
+      }
+    },
+    long: {
+      label: "Long-haul (to/from UK, outside Europe)",
+      shortLabel: "Long-haul",
+      classes: {
+        economy: { withoutRf: 0.06926, withRf: 0.11704, label: "Economy class" },
+        premium: { withoutRf: 0.11081, withRf: 0.18726, label: "Premium economy class" },
+        business: { withoutRf: 0.20083, withRf: 0.3394, label: "Business class" },
+        first: { withoutRf: 0.27701, withRf: 0.46814, label: "First class" }
+      }
+    },
+    international: {
+      label: "International (between non-UK destinations)",
+      shortLabel: "International",
+      classes: {
+        economy: { withoutRf: 0.06449, withRf: 0.10916, label: "Economy class" },
+        premium: { withoutRf: 0.10318, withRf: 0.17465, label: "Premium economy class" },
+        business: { withoutRf: 0.18701, withRf: 0.31656, label: "Business class" },
+        first: { withoutRf: 0.25794, withRf: 0.43663, label: "First class" }
+      }
+    }
+  };
+  var CABIN_LABELS = { economy: "Economy", premium: "Premium economy", business: "Business", first: "First" };
+  var RAIL_FACTOR = 0.03546;
+  var CAR_FACTOR = 0.17304;
+  var EARTH_RADIUS_KM = 6371;
+
+  function airportByCode(code) {
+    var c = String(code || "").trim().toUpperCase();
+    for (var i = 0; i < AIRPORTS.length; i++) {
+      if (AIRPORTS[i].code === c) return AIRPORTS[i];
+    }
+    return null;
+  }
+  function haversineKm(a, b) {
+    var toRad = function (d) { return (d * Math.PI) / 180; };
+    var dLat = toRad(b.lat - a.lat);
+    var dLon = toRad(b.lon - a.lon);
+    var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    return 2 * EARTH_RADIUS_KM * Math.asin(Math.sqrt(h));
+  }
+  function inferHaul(originCode, destCode) {
+    var a = airportByCode(originCode);
+    var b = airportByCode(destCode);
+    if (!a || !b || a.code === b.code) return "";
+    if (a.country === b.country) return "domestic";
+    if (a.region === "Europe" && b.region === "Europe") return "short";
+    if (a.country === "United Kingdom" || b.country === "United Kingdom") return "long";
+    return "international";
+  }
+  function suggestHaulForDistance(km) {
+    return km > 3700 ? "long" : "short";
+  }
+
+  function calcTool(inputs) {
+    inputs = inputs || {};
+    var errors = [];
+    var warnings = [];
+
+    function readField(key, label, min, max, required, integer) {
+      var raw = inputs[key];
+      if (isBlank(raw)) {
+        if (required) errors.push(label + " is required.");
+        return null;
+      }
+      var n = parseNumber(raw);
+      if (!Number.isFinite(n)) {
+        errors.push(label + " must be a number.");
+        return null;
+      }
+      if (n < 0) {
+        errors.push(label + " cannot be negative.");
+        return null;
+      }
+      if (n < min) {
+        errors.push(label + " must be at least " + min + ".");
+        return null;
+      }
+      if (n > max) {
+        errors.push(label + " must be " + max + " or less.");
+        return null;
+      }
+      if (integer && Math.abs(n - Math.round(n)) > 1e-9) {
+        errors.push(label + " must be a whole number.");
+        return null;
+      }
+      return n;
+    }
+
+    var mode = String(inputs.mode || "route").trim().toLowerCase();
+    if (mode !== "route" && mode !== "manual") {
+      errors.push("Calculation mode must be route or manual.");
+      mode = "";
+    }
+
+    var distanceKm = null;
+    var origin = null;
+    var dest = null;
+    var distanceSource = "";
+    if (mode === "route") {
+      origin = airportByCode(inputs.origin);
+      dest = airportByCode(inputs.destination);
+      if (isBlank(inputs.origin)) errors.push("Origin airport is required.");
+      else if (!origin) errors.push("Choose a valid origin airport.");
+      if (isBlank(inputs.destination)) errors.push("Destination airport is required.");
+      else if (!dest) errors.push("Choose a valid destination airport.");
+      if (origin && dest) {
+        if (origin.code === dest.code) {
+          errors.push("Origin and destination must be different airports.");
+        } else {
+          distanceKm = Math.round(haversineKm(origin, dest));
+          distanceSource = "great-circle distance from airport coordinates";
+          if (distanceKm < 1) {
+            errors.push("Calculated distance is less than 1 km; choose different airports or enter a manual distance.");
+            distanceKm = null;
+          }
+        }
+      }
+    } else if (mode === "manual") {
+      distanceKm = readField("distanceKm", "Distance", 1, 20000, true, false);
+      distanceSource = "manual entry";
+    }
+
+    var haulKey = String(inputs.haul || "").trim().toLowerCase();
+    var haul = AIR_FACTORS[haulKey] ? haulKey : null;
+    if (isBlank(inputs.haul)) errors.push("Flight type is required.");
+    else if (!haul) errors.push("Flight type must be domestic, short, long or international.");
+
+    var cabinKey = String(inputs.cabin || "").trim().toLowerCase();
+    var cabinValid = CABIN_LABELS[cabinKey] !== undefined;
+    if (isBlank(inputs.cabin)) errors.push("Cabin class is required.");
+    else if (!cabinValid) errors.push("Cabin class must be economy, premium, business or first.");
+
+    var passengers = readField("passengers", "Passengers", 1, 500, true, true);
+
+    var occupancyRaw = inputs.carOccupancy;
+    var carOccupancy = null;
+    if (isBlank(occupancyRaw)) {
+      carOccupancy = 1.5;
+    } else {
+      carOccupancy = readField("carOccupancy", "Car occupancy", 1, 8, false, false);
+    }
+
+    var roundTrip = inputs.roundTrip === true || inputs.roundTrip === "true" || inputs.roundTrip === 1 || inputs.roundTrip === "1";
+
+    if (errors.length) {
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+
+    var trips = roundTrip ? 2 : 1;
+    var passengerKm = distanceKm * passengers * trips;
+    var factorRow;
+    if (haul === "domestic") {
+      factorRow = AIR_FACTORS.domestic.average;
+    } else {
+      factorRow = AIR_FACTORS[haul].classes[cabinKey];
+    }
+    var factorClassLabel = haul === "domestic" ? "Average passenger" : factorRow.label;
+    var factorWithoutRf = factorRow.withoutRf;
+    var factorWithRf = factorRow.withRf;
+
+    var co2Kg = passengerKm * factorWithoutRf;
+    var rfKg = passengerKm * factorWithRf;
+    var rfiUpliftKg = rfKg - co2Kg;
+    var rfiMultiplier = rfKg / co2Kg;
+    var rfiUpliftPct = (rfiMultiplier - 1) * 100;
+
+    var railKg = passengerKm * RAIL_FACTOR;
+    var carPerPkm = CAR_FACTOR / carOccupancy;
+    var carKg = passengerKm * carPerPkm;
+    var railDiffKg = railKg - co2Kg;
+    var carDiffKg = carKg - co2Kg;
+    var rfDiffKg = rfKg - co2Kg;
+
+    var originLabel = origin ? origin.name : "Manual distance";
+    var destLabel = dest ? dest.name : "";
+    var routeLabel = mode === "route" ? origin.name + " \u2192 " + dest.name : "Manual distance (" + distanceKm + " km one way)";
+
+    var cabinNote = "";
+    if (haul === "domestic") {
+      cabinNote = AIR_FACTORS.domestic.classNote;
+    } else if (haul === "short" && (cabinKey === "premium" || cabinKey === "first")) {
+      cabinNote = "DEFRA publishes no " + (cabinKey === "premium" ? "premium-economy" : "First-class") + " factor for short-haul flights, so the Business class factor is used as the closest published premium cabin.";
+    } else {
+      cabinNote = "Factor row used: " + AIR_FACTORS[haul].shortLabel + ", " + factorClassLabel + ".";
+    }
+
+    if (haul === "long" && distanceKm < 500) {
+      warnings.push("A long-haul factor is applied to a flight under 500 km \u2014 check that the flight type matches the route.");
+    }
+    if (haul === "short" && distanceKm > 5000) {
+      warnings.push("A short-haul factor is applied to a flight over 5,000 km \u2014 check that the flight type matches the route.");
+    }
+    if (haul === "domestic" && distanceKm > 3000) {
+      warnings.push("Domestic flights are usually short; check the distance and the flight type.");
+    }
+    if (distanceKm >= 19000) {
+      warnings.push("This distance is close to the maximum great-circle distance on Earth; check the route or distance.");
+    }
+    if (distanceKm < 150 && haul !== "domestic") {
+      warnings.push("Very short flight: take-off and landing dominate emissions, and rail or car may be lower-carbon alternatives.");
+    }
+
+    var values = {
+      mode: mode,
+      distanceKm: distanceKm,
+      distanceSource: distanceSource,
+      originCode: origin ? origin.code : "",
+      originName: origin ? origin.name : "",
+      destCode: dest ? dest.code : "",
+      destName: dest ? dest.name : "",
+      routeLabel: routeLabel,
+      haul: haul,
+      haulLabel: AIR_FACTORS[haul].label,
+      haulShortLabel: AIR_FACTORS[haul].shortLabel,
+      cabin: cabinKey,
+      cabinLabel: CABIN_LABELS[cabinKey],
+      factorClassLabel: factorClassLabel,
+      cabinNote: cabinNote,
+      passengers: passengers,
+      roundTrip: roundTrip,
+      trips: trips,
+      passengerKm: round(round(passengerKm, 4), 4),
+      factorWithoutRf: factorWithoutRf,
+      factorWithRf: factorWithRf,
+      co2Kg: co2Kg,
+      rfKg: rfKg,
+      rfiUpliftKg: rfiUpliftKg,
+      rfiMultiplier: round(rfiMultiplier, 4),
+      rfiUpliftPct: round(rfiUpliftPct, 1),
+      railFactor: RAIL_FACTOR,
+      railKg: railKg,
+      carFactor: CAR_FACTOR,
+      carOccupancy: carOccupancy,
+      carPerPkm: round(carPerPkm, 5),
+      carKg: carKg,
+      railDiffKg: railDiffKg,
+      carDiffKg: carDiffKg,
+      rfDiffKg: rfDiffKg
+    };
+
+    var tripText = roundTrip ? "round trip" : "one-way";
+    var summary = "Flight carbon estimate: " + routeLabel + ", " + distanceKm.toLocaleString("en-US") + " km " + tripText + ", " + AIR_FACTORS[haul].shortLabel.toLowerCase() + ", " + CABIN_LABELS[cabinKey] + ", " + passengers + " passenger" + (passengers === 1 ? "" : "s") + " (" + passengerKm.toLocaleString("en-US") + " passenger-km). Direct CO2e: " + values.co2Kg.toFixed(2) + " kg; RF-adjusted CO2e: " + values.rfKg.toFixed(2) + " kg (RFI " + values.rfiMultiplier.toFixed(2) + "x, uplift " + values.rfiUpliftKg.toFixed(2) + " kg). Rail: " + values.railKg.toFixed(2) + " kg; car at occupancy " + carOccupancy + ": " + values.carKg.toFixed(2) + " kg. Factors: UK DESNZ/DEFRA 2025 business travel conversion factors.";
+
+    return { ok: true, errors: errors, warnings: warnings, values: values, summary: summary };
+  }
+
+  if (typeof window !== "undefined") {
+    window.calcTool = calcTool;
+    window.AIRPORTS = AIRPORTS;
+    window.AIR_FACTORS = AIR_FACTORS;
+    window.RAIL_FACTOR = RAIL_FACTOR;
+    window.CAR_FACTOR = CAR_FACTOR;
+    window.inferHaul = inferHaul;
+    window.suggestHaulForDistance = suggestHaulForDistance;
+    window.haversineKm = haversineKm;
+  }
+})();
+</script>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var originEl = $("origin"), destEl = $("destination"), distanceEl = $("distance-km"), haulEl = $("haul"), cabinEl = $("cabin");
+  var passengersEl = $("passengers"), roundTripEl = $("round-trip"), occupancyEl = $("car-occupancy");
+  var copyStatus = $("copy-status");
+  var lastSummary = "";
+  var lastResult = null;
+  var DEFAULTS = { mode: "route", origin: "LHR", destination: "JFK", distanceKm: "1000", haul: "long", cabin: "economy", passengers: "1", roundTrip: false, carOccupancy: "1.5" };
+
+  function fmt(n, places) {
+    if (!Number.isFinite(n)) return "\u2014";
+    return n.toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
+  }
+  function fmtInt(n) { return Number.isFinite(n) ? Math.round(n).toLocaleString("en-US") : "\u2014"; }
+  function fmtRate(n, places) { return Number.isFinite(n) ? n.toFixed(places) : "\u2014"; }
+  function esc(s) {
+    return String(s).replace(/[<>&]/g, function (c) { return { "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]; });
+  }
+  function currentMode() {
+    var checked = document.querySelector('input[name="mode"]:checked');
+    return checked ? checked.value : "route";
+  }
+
+  function buildAirportOptions() {
+    var list = (window.AIRPORTS || []).slice();
+    var html = "";
+    for (var i = 0; i < list.length; i++) {
+      html += '<option value="' + list[i].code + '">' + esc(list[i].name) + "</option>";
+    }
+    originEl.innerHTML = html;
+    destEl.innerHTML = html;
+  }
+
+  function syncMode() {
+    var mode = currentMode();
+    var isRoute = mode === "route";
+    $("route-fields").hidden = !isRoute;
+    $("manual-fields").hidden = isRoute;
+    $("haul-hint").textContent = isRoute
+      ? "Route presets pick a category automatically; you can override it if your itinerary does not match."
+      : "For manual distance, the category is suggested from the distance (long-haul above 3,700 km, short-haul below); change it to match your route.";
+    if (!isRoute) {
+      var km = parseFloat(distanceEl.value);
+      if (Number.isFinite(km) && km > 0 && typeof window.suggestHaulForDistance === "function") {
+        haulEl.value = window.suggestHaulForDistance(km);
+      }
+    }
+  }
+
+  function syncRouteHaul() {
+    if (currentMode() !== "route") return;
+    var inferred = window.inferHaul ? window.inferHaul(originEl.value, destEl.value) : "";
+    if (inferred) haulEl.value = inferred;
+  }
+
+  function readInputs() {
+    return {
+      mode: currentMode(),
+      origin: originEl.value,
+      destination: destEl.value,
+      distanceKm: distanceEl.value,
+      haul: haulEl.value,
+      cabin: cabinEl.value,
+      passengers: passengersEl.value,
+      roundTrip: roundTripEl.checked,
+      carOccupancy: occupancyEl.value
+    };
+  }
+
+  function clearOutputs() {
+    ["out-co2", "out-rf", "out-pkm", "out-rfi"].forEach(function (id) { $(id).textContent = "\u2014"; });
+    ["out-co2-sub", "out-rf-sub", "out-pkm-sub", "out-rfi-sub"].forEach(function (id) { $(id).textContent = "\u2014"; });
+    ["bd-route", "bd-distance", "bd-trips", "bd-passengers", "bd-pkm", "bd-haul", "bd-cabin", "bd-factor-direct", "bd-factor-rf", "bd-direct", "bd-rfi", "bd-rf"].forEach(function (id) { $(id).textContent = "\u2014"; });
+    ["cmp-air-direct-rate", "cmp-air-direct-total", "cmp-air-rf-rate", "cmp-air-rf-total", "cmp-air-rf-diff", "cmp-rail-rate", "cmp-rail-total", "cmp-rail-diff", "cmp-car-rate", "cmp-car-total", "cmp-car-diff"].forEach(function (id) { $(id).textContent = "\u2014"; });
+  }
+
+  function signed(n, places) {
+    if (!Number.isFinite(n)) return "\u2014";
+    var sign = n > 0 ? "+" : n < 0 ? "\u2212" : "";
+    return sign + fmt(Math.abs(n), places) + " kg";
+  }
+
+  function calculate() {
+    var result = window.calcTool(readInputs());
+    lastResult = result;
+    var msgEl = $("result-message");
+    var warnEl = $("warning-message");
+    var v = result.values;
+
+    if (!result.ok) {
+      msgEl.hidden = false;
+      msgEl.innerHTML = "<strong>Check your inputs:</strong> " + result.errors.map(function (e) { return "<span>" + esc(e) + "</span>"; }).join(" ");
+      warnEl.hidden = true;
+      $("results-sub").textContent = "Fix the highlighted inputs to see a flight emissions estimate.";
+      $("route-note").textContent = "Enter a valid route or distance, flight type, cabin class and passenger count to see the estimate.";
+      $("cabin-note").textContent = "The factor row and cabin notes appear here once the inputs are valid.";
+      clearOutputs();
+      lastSummary = "";
+      return;
+    }
+
+    msgEl.hidden = true;
+    if (result.warnings.length) {
+      warnEl.hidden = false;
+      warnEl.innerHTML = "<strong>Worth a look:</strong> " + result.warnings.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ");
+    } else {
+      warnEl.hidden = true;
+    }
+
+    var tripText = v.roundTrip ? "round trip" : "one-way";
+    $("results-sub").textContent = "For " + v.routeLabel + ", " + fmtInt(v.distanceKm) + " km " + tripText + ", " + v.haulLabel.toLowerCase() + ", " + v.cabinLabel.toLowerCase() + ", " + v.passengers + " passenger" + (v.passengers === 1 ? "" : "s") + ".";
+
+    $("out-co2").textContent = fmt(v.co2Kg, 2) + " kg";
+    $("out-co2-sub").textContent = "CO\u2082e without radiative forcing";
+    $("out-rf").textContent = fmt(v.rfKg, 2) + " kg";
+    $("out-rf-sub").textContent = "Includes radiative forcing (RFI " + v.rfiMultiplier.toFixed(2) + "\u00d7)";
+    $("out-pkm").textContent = fmtInt(v.passengerKm) + " km";
+    $("out-pkm-sub").textContent = fmtInt(v.distanceKm) + " km \u00d7 " + v.passengers + " passenger" + (v.passengers === 1 ? "" : "s") + " \u00d7 " + v.trips + " trip" + (v.trips === 1 ? "" : "s");
+    $("out-rfi").textContent = v.rfiMultiplier.toFixed(2) + "\u00d7";
+    $("out-rfi-sub").textContent = "Uplift " + fmt(v.rfiUpliftKg, 2) + " kg (" + v.rfiUpliftPct.toFixed(1) + "%)";
+
+    $("route-note").textContent = v.mode === "route"
+      ? "Distance calculated by great-circle route between " + v.originName + " and " + v.destName + " (" + fmtInt(v.distanceKm) + " km one way)."
+      : "Distance entered manually: " + fmtInt(v.distanceKm) + " km one way.";
+
+    $("cabin-note").textContent = v.cabinNote;
+
+    $("bd-route").textContent = v.routeLabel;
+    $("bd-distance").textContent = fmtInt(v.distanceKm) + " km";
+    $("bd-trips").textContent = v.trips + " (" + (v.roundTrip ? "round trip" : "one-way") + ")";
+    $("bd-passengers").textContent = String(v.passengers);
+    $("bd-pkm").textContent = fmtInt(v.passengerKm) + " passenger-km";
+    $("bd-haul").textContent = v.haulShortLabel;
+    $("bd-cabin").textContent = v.cabinLabel + " \u2192 " + v.factorClassLabel;
+    $("bd-factor-direct").textContent = fmtRate(v.factorWithoutRf, 5) + " kg/passenger-km";
+    $("bd-factor-rf").textContent = fmtRate(v.factorWithRf, 5) + " kg/passenger-km";
+    $("bd-direct").textContent = fmt(v.co2Kg, 2) + " kg";
+    $("bd-rfi").textContent = "+" + fmt(v.rfiUpliftKg, 2) + " kg (" + v.rfiMultiplier.toFixed(2) + "\u00d7, +" + v.rfiUpliftPct.toFixed(1) + "%)";
+    $("bd-rf").textContent = fmt(v.rfKg, 2) + " kg";
+
+    $("cmp-air-direct-rate").textContent = fmtRate(v.factorWithoutRf, 5);
+    $("cmp-air-direct-total").textContent = fmt(v.co2Kg, 2) + " kg";
+    $("cmp-air-rf-rate").textContent = fmtRate(v.factorWithRf, 5);
+    $("cmp-air-rf-total").textContent = fmt(v.rfKg, 2) + " kg";
+    $("cmp-air-rf-diff").textContent = signed(v.rfDiffKg, 2);
+    $("cmp-rail-rate").textContent = fmtRate(v.railFactor, 5);
+    $("cmp-rail-total").textContent = fmt(v.railKg, 2) + " kg";
+    $("cmp-rail-diff").textContent = signed(v.railDiffKg, 2);
+    $("cmp-car-rate").textContent = fmtRate(v.carPerPkm, 5);
+    $("cmp-car-total").textContent = fmt(v.carKg, 2) + " kg";
+    $("cmp-car-diff").textContent = signed(v.carDiffKg, 2);
+
+    lastSummary = result.summary;
+  }
+
+  document.querySelectorAll('input[name="mode"]').forEach(function (el) {
+    el.addEventListener("change", function () {
+      copyStatus.textContent = "";
+      syncMode();
+      if (currentMode() === "route") syncRouteHaul();
+      calculate();
+    });
+  });
+  [originEl, destEl].forEach(function (el) {
+    el.addEventListener("change", function () {
+      copyStatus.textContent = "";
+      syncRouteHaul();
+      calculate();
+    });
+  });
+  [distanceEl, haulEl, cabinEl, passengersEl, occupancyEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      copyStatus.textContent = "";
+      calculate();
+    });
+    el.addEventListener("change", function () {
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+  roundTripEl.addEventListener("change", function () {
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("reset-btn").addEventListener("click", function () {
+    document.querySelector('input[name="mode"][value="route"]').checked = true;
+    originEl.value = DEFAULTS.origin;
+    destEl.value = DEFAULTS.destination;
+    distanceEl.value = DEFAULTS.distanceKm;
+    haulEl.value = DEFAULTS.haul;
+    cabinEl.value = DEFAULTS.cabin;
+    passengersEl.value = DEFAULTS.passengers;
+    roundTripEl.checked = DEFAULTS.roundTrip;
+    occupancyEl.value = DEFAULTS.carOccupancy;
+    syncMode();
+    syncRouteHaul();
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed \u2014 select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed \u2014 select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  buildAirportOptions();
+  originEl.value = DEFAULTS.origin;
+  destEl.value = DEFAULTS.destination;
+  haulEl.value = DEFAULTS.haul;
+  syncMode();
+  syncRouteHaul();
+  calculate();
+})();
+</script>
+</body>
+</html>

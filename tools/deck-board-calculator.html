@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deck Board &amp; Joist Calculator — Boards, Joists, Screws &amp; Waste | Fieldnote</title>
+<meta name="description" content="Free deck board and joist calculator: enter deck length and width, board width and gap, board length, joist spacing and waste to get board rows, boards to buy, joist count, joist stock pieces, screws and boxes. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/deck-board-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Deck Board &amp; Joist Calculator — Boards, Joists, Screws &amp; Waste | Fieldnote">
+<meta property="og:description" content="Free deck board and joist calculator: enter deck length and width, board width and gap, board length, joist spacing and waste to get board rows, boards to buy, joist count, joist stock pieces, screws and boxes. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/deck-board-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deck Board &amp; Joist Calculator — Boards, Joists, Screws &amp; Waste | Fieldnote">
+<meta name="twitter:description" content="Free deck board and joist calculator: enter deck length and width, board width and gap, board length, joist spacing and waste to get board rows, boards to buy, joist count, joist stock pieces, screws and boxes. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[type="number"]:disabled{background:#F1EDE5;color:var(--muted);cursor:not-allowed}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 15px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.preset-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Deck Board Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Deck board &amp; joist calculator · No sign-up</div>
+      <h1>Deck Board &amp; Joist Calculator</h1>
+      <p class="lede">Work out how many deck boards, joists and screws to buy before you order lumber. Enter the deck length and width, board width and gap, stock board length, joist spacing and waste allowance to get board rows, boards to buy, joist count, joist stock pieces, screws and boxes.</p>
+      <p class="hero-note">Planning estimate only: framing requirements vary by deck height, load, span, joist species and local building code. Check your span tables and permits with a licensed contractor or building department before cutting or building. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your deck</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">Deck dimensions</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="length">Deck length (ft)</label>
+              <input id="length" type="number" inputmode="decimal" step="0.1" min="0" value="12" placeholder="12">
+              <span class="hint">The run parallel to the deck boards (joists are spaced along this direction).</span>
+            </div>
+            <div class="field">
+              <label for="width">Deck width (ft)</label>
+              <input id="width" type="number" inputmode="decimal" step="0.1" min="0" value="16" placeholder="16">
+              <span class="hint">The direction the joists span, perpendicular to the boards.</span>
+            </div>
+          </div>
+          <p class="hint">Measure the full rectangular footprint of the deck. For an L-shaped or angled deck, split it into rectangles and add the results together.</p>
+
+          <div class="form-subhead">Boards</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="board-width">Board width (in)</label>
+              <input id="board-width" type="number" inputmode="decimal" step="0.05" min="0" value="5.5" placeholder="5.5">
+              <span class="hint">Typical deck boards: 5.5 in (5/4×6) or 3.5 in (1×4).</span>
+            </div>
+            <div class="field">
+              <label for="gap">Gap between boards (in)</label>
+              <input id="gap" type="number" inputmode="decimal" step="0.05" min="0" value="0.25" placeholder="0.25">
+              <span class="hint">Common gaps are 1/8–3/8 in. Enter 0 for tight boards.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="board-length">Stock board length (ft)</label>
+              <input id="board-length" type="number" inputmode="decimal" step="1" min="0" value="16" placeholder="16">
+              <div class="preset-row" style="margin-top:6px" role="group" aria-label="Board length presets">
+                <button type="button" class="preset-btn" data-board-length="8" aria-pressed="false">8 ft</button>
+                <button type="button" class="preset-btn" data-board-length="12" aria-pressed="false">12 ft</button>
+                <button type="button" class="preset-btn" data-board-length="16" aria-pressed="true">16 ft</button>
+                <button type="button" class="preset-btn" data-board-length="20" aria-pressed="false">20 ft</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="waste">Waste allowance (%)</label>
+              <input id="waste" type="number" inputmode="decimal" step="1" min="0" max="50" value="10" placeholder="10">
+              <span class="hint">Covers offcuts, defects and mistakes. 5–15% is common; enter 0 to skip waste.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Joists and screws</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="joist-spacing">Joist spacing (in, on center)</label>
+              <input id="joist-spacing" type="number" inputmode="decimal" step="1" min="0" value="16" placeholder="16">
+              <div class="preset-row" style="margin-top:6px" role="group" aria-label="Joist spacing presets">
+                <button type="button" class="preset-btn" data-joist-spacing="12" aria-pressed="false">12 in</button>
+                <button type="button" class="preset-btn" data-joist-spacing="16" aria-pressed="true">16 in</button>
+                <button type="button" class="preset-btn" data-joist-spacing="24" aria-pressed="false">24 in</button>
+              </div>
+              <span class="hint">12 or 16 in is typical for composite and many wood decks; 24 in only where span tables allow.</span>
+            </div>
+            <div class="field">
+              <label for="joist-length">Stock joist length (ft)</label>
+              <input id="joist-length" type="number" inputmode="decimal" step="1" min="0" value="16" placeholder="16">
+              <span class="hint">The length you can buy for each joist run. Joists span the deck width.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="screws-per-box">Screws per box</label>
+            <input id="screws-per-box" type="number" inputmode="numeric" step="1" min="1" value="350" placeholder="350">
+            <span class="hint">Check the label on the deck screw box — a 5 lb box is often around 300–400 screws. The estimate assumes 2 screws per board at every joist crossing.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your materials estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 12 ft × 16 ft deck with 5.5 in boards and 0.25 in gaps, 16 ft stock boards, joists at 16 in on center, 10% waste.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat">
+              <div class="k">Deck area</div>
+              <div class="v" id="out-area">—</div>
+              <div class="s" id="out-area-sub">square feet</div>
+            </div>
+            <div class="stat">
+              <div class="k">Boards to buy</div>
+              <div class="v" id="out-boards">—</div>
+              <div class="s" id="out-boards-sub">deck boards</div>
+            </div>
+            <div class="stat">
+              <div class="k">Joists to buy</div>
+              <div class="v" id="out-joists">—</div>
+              <div class="s" id="out-joists-sub">stock pieces</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Screw boxes</div>
+              <div class="v" id="out-screws">—</div>
+              <div class="s" id="out-screws-sub">boxes</div>
+            </div>
+          </div>
+
+          <div class="note" id="purchase-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Deck board and joist calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Deck dimensions</td><td class="num" id="bd-dims">—</td></tr>
+                <tr><td>Deck area (length × width)</td><td class="num" id="bd-area">—</td></tr>
+                <tr><td>Deck width in inches</td><td class="num" id="bd-width-in">—</td></tr>
+                <tr><td>Board pitch (board + gap)</td><td class="num" id="bd-pitch">—</td></tr>
+                <tr><td>Board rows across the width</td><td class="num" id="bd-rows">—</td></tr>
+                <tr><td>Boards per row (length ÷ stock length)</td><td class="num" id="bd-per-row">—</td></tr>
+                <tr><td>Base boards (rows × boards per row)</td><td class="num" id="bd-base-boards">—</td></tr>
+                <tr><td>Waste boards (rounded up)</td><td class="num" id="bd-waste-boards">—</td></tr>
+                <tr><td>Boards to buy</td><td class="num" id="bd-boards">—</td></tr>
+                <tr><td>Board linear feet ordered</td><td class="num" id="bd-board-lf">—</td></tr>
+                <tr><td>Board surface ordered</td><td class="num" id="bd-board-sqft">—</td></tr>
+                <tr><td>Joist spacing</td><td class="num" id="bd-joist-spacing">—</td></tr>
+                <tr><td>Joist count (floor + 1 end joist)</td><td class="num" id="bd-joist-count">—</td></tr>
+                <tr><td>Joist linear feet (joists × width)</td><td class="num" id="bd-joist-lf">—</td></tr>
+                <tr><td>Joist waste allowance</td><td class="num" id="bd-joist-waste">—</td></tr>
+                <tr><td>Joist stock pieces (rounded up)</td><td class="num" id="bd-joist-pieces">—</td></tr>
+                <tr><td>Joist linear feet ordered</td><td class="num" id="bd-joist-order">—</td></tr>
+                <tr><td>Screws needed (2 per board per joist)</td><td class="num" id="bd-screws-needed">—</td></tr>
+                <tr><td>Screw boxes (rounded up)</td><td class="num" id="bd-screw-boxes">—</td></tr>
+                <tr class="total"><td>Screws in full boxes</td><td class="num" id="bd-screws-bought">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="worked-note" hidden></div>
+          <p class="hint" style="margin-top:10px">Board, joist and screw counts are planning estimates, not construction or engineering advice. Joist spans, footing size, attachment, flashing, guard rails and permits depend on your deck height, load, lumber species and local building code — confirm the framing plan and span tables with a licensed contractor or your building department before you buy or build.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the deck board math works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Deck dimensions</h3>
+          <p>Deck area (sq ft) = deck length × deck width. The calculator treats the deck as a rectangle: <strong>length</strong> is the run parallel to the boards, and <strong>width</strong> is the direction the joists span. Convert the width to inches (width × 12) before laying out board rows.</p>
+          <p>For an L-shaped deck, split it into two rectangles, run the calculator for each and add the board and joist counts together.</p>
+        </div>
+        <div class="card">
+          <h3>Board count</h3>
+          <p>Each row of decking takes one board width plus one gap. <strong>Board rows = width in inches ÷ (board width + gap)</strong>, rounded up to the next whole row.</p>
+          <p><strong>Boards per row = deck length ÷ stock board length</strong>, rounded up. <strong>Base boards = rows × boards per row</strong>. Then <strong>waste boards = base boards × waste %</strong>, rounded up, and <strong>boards to buy = base boards + waste boards</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Joist count</h3>
+          <p>Joists run perpendicular to the boards, so they are spaced along the deck length. <strong>Joist count = floor(deck length × 12 ÷ joist spacing) + 1</strong>. The extra one is the end joist at the far edge.</p>
+          <p><strong>Joist linear feet = joist count × deck width</strong>. Add the waste allowance, divide by the stock joist length and round up: <strong>joist stock pieces = (joist linear feet + waste) ÷ stock joist length</strong>, rounded up.</p>
+        </div>
+        <div class="card">
+          <h3>Screws and waste</h3>
+          <p>The screw estimate assumes <strong>2 screws per board at every joist crossing</strong>. Each row of decking crosses every joist once, so <strong>screws needed = board rows × joist count × 2</strong>.</p>
+          <p><strong>Screw boxes = screws needed ÷ screws per box</strong>, rounded up. The waste allowance covers offcuts and defects on boards and joists; screws are ordered in full boxes, which already leaves spares.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 12 ft × 16 ft deck</h3>
+          <p>12 ft × 16 ft deck, 5.5 in boards with 0.25 in gaps, 16 ft stock boards, joists at 16 in on center, 16 ft joists, 10% waste, 350 screws per box:</p>
+          <ul>
+            <li>Deck area = 12 × 16 = <strong>192.00 sq ft</strong></li>
+            <li>Rows = 192 in ÷ 5.75 in = 33.39 → <strong>34 rows</strong>; boards per row = 12 ÷ 16 → <strong>1</strong>; base boards = <strong>34</strong></li>
+            <li>Waste = 34 × 10% = 3.4 → <strong>4 boards</strong>; buy <strong>38 boards</strong> (608 linear ft)</li>
+            <li>Joists = floor(144 ÷ 16) + 1 = <strong>10 joists</strong> → 160 linear ft; with 10% waste = 176 ft → <strong>11 stock pieces</strong></li>
+            <li>Screws = 34 rows × 10 joists × 2 = <strong>680 screws</strong> → 680 ÷ 350 = 1.94 → <strong>2 boxes</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — 20 ft × 12 ft deck</h3>
+          <p>20 ft × 12 ft deck, 3.5 in boards with 0.25 in gaps, 10 ft stock boards, joists at 12 in on center, 12 ft joists, 5% waste, 200 screws per box:</p>
+          <ul>
+            <li>Deck area = 20 × 12 = <strong>240.00 sq ft</strong></li>
+            <li>Rows = 144 in ÷ 3.75 in = 38.4 → <strong>39 rows</strong>; boards per row = 20 ÷ 10 = <strong>2</strong>; base boards = <strong>78</strong></li>
+            <li>Waste = 78 × 5% = 3.9 → <strong>4 boards</strong>; buy <strong>82 boards</strong> (820 linear ft)</li>
+            <li>Joists = floor(240 ÷ 12) + 1 = <strong>21 joists</strong> → 252 linear ft; with 5% waste = 264.6 ft → <strong>23 stock pieces</strong></li>
+            <li>Screws = 39 rows × 21 joists × 2 = <strong>1,638 screws</strong> → 1,638 ÷ 200 = 8.19 → <strong>9 boxes</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep the job paperwork as tidy as the deck</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Keep receipts, purchase dates and warranty dates for your tools, appliances and outdoor gear in one formula-driven Excel workbook — handy when a warranty claim or insurance list comes up.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote free tools</div>
+          <h3>More project calculators</h3>
+          <p>Planning the rest of the yard? Browse the other free Fieldnote calculators and printables, or see every workbook in the storefront.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../index.html#products">Browse all products</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  var MAX_WASTE_PCT = 50;
+  var SCREWS_PER_CROSSING = 2;
+
+  function parseNumber(raw, label, allowZero) {
+    if (raw === null || raw === undefined) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be a number.");
+      return null;
+    }
+    if (value < 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      return null;
+    }
+    if (!allowZero && value === 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be greater than 0.");
+      return null;
+    }
+    return value;
+  }
+
+  function ceilSafe(value) {
+    return Math.ceil(value - 1e-9);
+  }
+
+  function blankResult() {
+    return {
+      ok: false,
+      errors: errors,
+      deckLengthFt: null,
+      deckWidthFt: null,
+      deckAreaSqFt: null,
+      boardWidthIn: null,
+      boardGapIn: null,
+      boardLengthFt: null,
+      joistSpacingIn: null,
+      joistLengthFt: null,
+      wastePct: null,
+      screwsPerBox: null,
+      screwsPerCrossing: SCREWS_PER_CROSSING,
+      deckWidthIn: null,
+      boardPitchIn: null,
+      rows: null,
+      boardsPerRow: null,
+      baseBoards: null,
+      wasteBoards: null,
+      boardsToBuy: null,
+      boardLinearFt: null,
+      boardSurfaceSqFt: null,
+      joistCount: null,
+      joistLinearFt: null,
+      joistWasteFt: null,
+      joistPieces: null,
+      joistOrderFt: null,
+      screwsNeeded: null,
+      screwBoxes: null,
+      screwsBought: null
+    };
+  }
+
+  var length = parseNumber(inputs.length, "deck length in feet", true);
+  var width = parseNumber(inputs.width, "deck width in feet", true);
+  var boardWidth = parseNumber(inputs.boardWidth, "board width in inches", false);
+  var gap = parseNumber(inputs.gap, "gap between boards in inches", true);
+  var boardLength = parseNumber(inputs.boardLength, "stock board length in feet", false);
+  var joistSpacing = parseNumber(inputs.joistSpacing, "joist spacing in inches", false);
+  var joistLength = parseNumber(inputs.joistLength, "stock joist length in feet", false);
+  var wastePct = parseNumber(inputs.wastePct, "waste allowance in percent", true);
+  if (wastePct !== null && wastePct > MAX_WASTE_PCT) {
+    errors.push("Waste allowance must be between 0 and " + MAX_WASTE_PCT + " percent.");
+  }
+  var screwsPerBox = parseNumber(inputs.screwsPerBox, "screws per box", false);
+  if (screwsPerBox !== null && (Math.floor(screwsPerBox) !== screwsPerBox || screwsPerBox < 1)) {
+    errors.push("Screws per box must be a whole number of at least 1.");
+  }
+
+  if (errors.length) {
+    return blankResult();
+  }
+
+  var deckArea = length * width;
+  var deckWidthIn = width * 12;
+  var boardPitch = boardWidth + gap;
+  var zeroDeck = length === 0 || width === 0;
+  var rows = 0;
+  var boardsPerRow = 0;
+  var baseBoards = 0;
+  var wasteBoards = 0;
+  var boardsToBuy = 0;
+  var boardLinearFt = 0;
+  var boardSurfaceSqFt = 0;
+  var joistCount = 0;
+  var joistLinearFt = 0;
+  var joistWasteFt = 0;
+  var joistPieces = 0;
+  var joistOrderFt = 0;
+  var screwsNeeded = 0;
+  var screwBoxes = 0;
+  var screwsBought = 0;
+
+  if (!zeroDeck) {
+    rows = ceilSafe(deckWidthIn / boardPitch);
+    boardsPerRow = ceilSafe(length / boardLength);
+    baseBoards = rows * boardsPerRow;
+    wasteBoards = ceilSafe((baseBoards * wastePct) / 100);
+    boardsToBuy = baseBoards + wasteBoards;
+    boardLinearFt = boardsToBuy * boardLength;
+    boardSurfaceSqFt = (boardsToBuy * boardLength * boardWidth) / 12;
+    joistCount = Math.floor((length * 12) / joistSpacing + 1e-9) + 1;
+    joistLinearFt = joistCount * width;
+    joistWasteFt = (joistLinearFt * wastePct) / 100;
+    joistPieces = ceilSafe((joistLinearFt + joistWasteFt) / joistLength);
+    joistOrderFt = joistPieces * joistLength;
+    screwsNeeded = rows * joistCount * SCREWS_PER_CROSSING;
+    screwBoxes = ceilSafe(screwsNeeded / screwsPerBox);
+    screwsBought = screwBoxes * screwsPerBox;
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    deckLengthFt: length,
+    deckWidthFt: width,
+    deckAreaSqFt: deckArea,
+    boardWidthIn: boardWidth,
+    boardGapIn: gap,
+    boardLengthFt: boardLength,
+    joistSpacingIn: joistSpacing,
+    joistLengthFt: joistLength,
+    wastePct: wastePct,
+    screwsPerBox: screwsPerBox,
+    screwsPerCrossing: SCREWS_PER_CROSSING,
+    deckWidthIn: deckWidthIn,
+    boardPitchIn: boardPitch,
+    rows: rows,
+    boardsPerRow: boardsPerRow,
+    baseBoards: baseBoards,
+    wasteBoards: wasteBoards,
+    boardsToBuy: boardsToBuy,
+    boardLinearFt: boardLinearFt,
+    boardSurfaceSqFt: boardSurfaceSqFt,
+    joistCount: joistCount,
+    joistLinearFt: joistLinearFt,
+    joistWasteFt: joistWasteFt,
+    joistPieces: joistPieces,
+    joistOrderFt: joistOrderFt,
+    screwsNeeded: screwsNeeded,
+    screwBoxes: screwBoxes,
+    screwsBought: screwsBought
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function fmtNum(x, digits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+  function fmtInt(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toLocaleString("en-US", { maximumFractionDigits: 0 });
+  }
+  function fmtTrim(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var r = Math.round(x * 100) / 100;
+    return String(r);
+  }
+
+  var boardLengthPresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-board-length]"));
+  var spacingPresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-joist-spacing]"));
+  var lengthEl = $("length"), widthEl = $("width"), boardEl = $("board-width"), gapEl = $("gap");
+  var boardLengthEl = $("board-length"), wasteEl = $("waste"), spacingEl = $("joist-spacing");
+  var joistLengthEl = $("joist-length"), screwsBoxEl = $("screws-per-box");
+  var msgEl = $("result-message"), purchaseNote = $("purchase-note"), workedNote = $("worked-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function setPressed(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+  function setBlankResults() {
+    ["out-area", "out-boards", "out-joists", "out-screws", "bd-dims", "bd-area", "bd-width-in", "bd-pitch", "bd-rows", "bd-per-row", "bd-base-boards", "bd-waste-boards", "bd-boards", "bd-board-lf", "bd-board-sqft", "bd-joist-spacing", "bd-joist-count", "bd-joist-lf", "bd-joist-waste", "bd-joist-pieces", "bd-joist-order", "bd-screws-needed", "bd-screw-boxes", "bd-screws-bought"].forEach(function (id) {
+      $(id).textContent = "—";
+    });
+    $("out-area-sub").textContent = "square feet";
+    $("out-boards-sub").textContent = "deck boards";
+    $("out-joists-sub").textContent = "stock pieces";
+    $("out-screws-sub").textContent = "boxes";
+    purchaseNote.hidden = true;
+    workedNote.hidden = true;
+  }
+
+  function calculate() {
+    var inputs = {
+      length: lengthEl.value,
+      width: widthEl.value,
+      boardWidth: boardEl.value,
+      gap: gapEl.value,
+      boardLength: boardLengthEl.value,
+      joistSpacing: spacingEl.value,
+      joistLength: joistLengthEl.value,
+      wastePct: wasteEl.value,
+      screwsPerBox: screwsBoxEl.value
+    };
+
+    var boardLengthVal = parseFloat(boardLengthEl.value);
+    setPressed(boardLengthPresets, "data-board-length", isFinite(boardLengthVal) ? boardLengthVal : -1);
+    var spacingVal = parseFloat(spacingEl.value);
+    setPressed(spacingPresets, "data-joist-spacing", isFinite(spacingVal) ? spacingVal : -1);
+
+    var result = calcTool(inputs);
+    lastResult = result;
+
+    if (!result.ok) {
+      showErrors(result.errors);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your materials estimate.";
+      return;
+    }
+    showErrors([]);
+
+    var r = result;
+    $("out-area").textContent = fmtNum(r.deckAreaSqFt, 2);
+    $("out-area-sub").textContent = "sq ft (" + fmtTrim(r.deckLengthFt) + " ft × " + fmtTrim(r.deckWidthFt) + " ft)";
+    $("out-boards").textContent = fmtInt(r.boardsToBuy);
+    $("out-boards-sub").textContent = "boards (" + fmtInt(r.baseBoards) + " + " + fmtInt(r.wasteBoards) + " waste) · " + fmtInt(r.boardLinearFt) + " lin ft";
+    $("out-joists").textContent = fmtInt(r.joistPieces);
+    $("out-joists-sub").textContent = "pieces of " + fmtTrim(r.joistLengthFt) + " ft (" + fmtInt(r.joistCount) + " joists, " + fmtInt(r.joistOrderFt) + " lin ft)";
+    $("out-screws").textContent = fmtInt(r.screwBoxes);
+    $("out-screws-sub").textContent = "boxes (" + fmtInt(r.screwsNeeded) + " screws at " + fmtInt(r.screwsPerBox) + " per box)";
+
+    $("results-sub").textContent = "For a " + fmtTrim(r.deckLengthFt) + " ft × " + fmtTrim(r.deckWidthFt) + " ft deck with " + fmtTrim(r.boardWidthIn) + " in boards and " + fmtTrim(r.boardGapIn) + " in gaps, " + fmtTrim(r.boardLengthFt) + " ft stock boards, joists at " + fmtTrim(r.joistSpacingIn) + " in on center, " + fmtTrim(r.wastePct) + "% waste.";
+
+    $("bd-dims").textContent = fmtTrim(r.deckLengthFt) + " ft × " + fmtTrim(r.deckWidthFt) + " ft";
+    $("bd-area").textContent = fmtNum(r.deckAreaSqFt, 2) + " sq ft";
+    $("bd-width-in").textContent = fmtTrim(r.deckWidthIn) + " in";
+    $("bd-pitch").textContent = fmtTrim(r.boardWidthIn) + " in + " + fmtTrim(r.boardGapIn) + " in = " + fmtTrim(r.boardPitchIn) + " in";
+    $("bd-rows").textContent = fmtInt(r.rows);
+    $("bd-per-row").textContent = fmtTrim(r.deckLengthFt) + " ft ÷ " + fmtTrim(r.boardLengthFt) + " ft → " + fmtInt(r.boardsPerRow);
+    $("bd-base-boards").textContent = fmtInt(r.baseBoards);
+    $("bd-waste-boards").textContent = fmtInt(r.wasteBoards) + " (" + fmtTrim(r.wastePct) + "% of " + fmtInt(r.baseBoards) + ")";
+    $("bd-boards").textContent = fmtInt(r.boardsToBuy) + " boards";
+    $("bd-board-lf").textContent = fmtInt(r.boardLinearFt) + " lin ft";
+    $("bd-board-sqft").textContent = fmtNum(r.boardSurfaceSqFt, 2) + " sq ft";
+    $("bd-joist-spacing").textContent = fmtTrim(r.joistSpacingIn) + " in on center";
+    $("bd-joist-count").textContent = fmtInt(r.joistCount) + " joists";
+    $("bd-joist-lf").textContent = fmtInt(r.joistLinearFt) + " lin ft";
+    $("bd-joist-waste").textContent = fmtNum(r.joistWasteFt, 2) + " lin ft";
+    $("bd-joist-pieces").textContent = fmtInt(r.joistPieces) + " × " + fmtTrim(r.joistLengthFt) + " ft";
+    $("bd-joist-order").textContent = fmtInt(r.joistOrderFt) + " lin ft";
+    $("bd-screws-needed").textContent = fmtInt(r.screwsNeeded) + " screws";
+    $("bd-screw-boxes").textContent = fmtInt(r.screwBoxes) + " boxes";
+    $("bd-screws-bought").textContent = fmtInt(r.screwsBought) + " screws";
+
+    purchaseNote.textContent = "";
+    var pp = document.createElement("p");
+    var ps = document.createElement("strong");
+    ps.textContent = "Materials list: ";
+    pp.appendChild(ps);
+    var purchaseText;
+    if (r.boardsToBuy === 0) {
+      purchaseText = "no materials needed — the deck area is zero.";
+    } else {
+      purchaseText = fmtInt(r.boardsToBuy) + " deck boards (" + fmtTrim(r.boardLengthFt) + " ft × " + fmtTrim(r.boardWidthIn) + " in, " + fmtInt(r.boardLinearFt) + " linear ft), " + fmtInt(r.joistPieces) + " joist pieces (" + fmtTrim(r.joistLengthFt) + " ft, " + fmtInt(r.joistOrderFt) + " linear ft) and " + fmtInt(r.screwBoxes) + " box" + (r.screwBoxes === 1 ? "" : "es") + " of screws (" + fmtInt(r.screwsBought) + " screws for " + fmtInt(r.screwsNeeded) + " needed).";
+    }
+    pp.appendChild(document.createTextNode(purchaseText));
+    purchaseNote.appendChild(pp);
+    purchaseNote.hidden = false;
+
+    var step = [];
+    if (r.boardsToBuy === 0) {
+      step.push("Deck area is 0 sq ft, so board, joist and screw counts are all zero.");
+    } else {
+      step.push("Deck area: " + fmtTrim(r.deckLengthFt) + " ft × " + fmtTrim(r.deckWidthFt) + " ft = " + fmtNum(r.deckAreaSqFt, 2) + " sq ft.");
+      step.push("Board rows: " + fmtTrim(r.deckWidthIn) + " in ÷ " + fmtTrim(r.boardPitchIn) + " in = " + fmtNum(r.deckWidthIn / r.boardPitchIn, 2) + " → " + fmtInt(r.rows) + " rows; boards per row: " + fmtTrim(r.deckLengthFt) + " ft ÷ " + fmtTrim(r.boardLengthFt) + " ft = " + fmtNum(r.deckLengthFt / r.boardLengthFt, 2) + " → " + fmtInt(r.boardsPerRow) + ".");
+      step.push("Boards: " + fmtInt(r.rows) + " × " + fmtInt(r.boardsPerRow) + " = " + fmtInt(r.baseBoards) + " base boards + " + fmtInt(r.wasteBoards) + " waste (" + fmtTrim(r.wastePct) + "%) = " + fmtInt(r.boardsToBuy) + " boards = " + fmtInt(r.boardLinearFt) + " linear ft.");
+      step.push("Joists: floor(" + fmtTrim(r.deckLengthFt) + " ft × 12 ÷ " + fmtTrim(r.joistSpacingIn) + " in) + 1 = " + fmtInt(r.joistCount) + " joists × " + fmtTrim(r.deckWidthFt) + " ft = " + fmtInt(r.joistLinearFt) + " linear ft; + " + fmtNum(r.joistWasteFt, 2) + " ft waste = " + fmtNum(r.joistLinearFt + r.joistWasteFt, 2) + " ft → " + fmtInt(r.joistPieces) + " pieces of " + fmtTrim(r.joistLengthFt) + " ft.");
+      step.push("Screws: " + fmtInt(r.rows) + " rows × " + fmtInt(r.joistCount) + " joists × 2 = " + fmtInt(r.screwsNeeded) + " screws ÷ " + fmtInt(r.screwsPerBox) + " per box = " + fmtNum(r.screwsNeeded / r.screwsPerBox, 2) + " → " + fmtInt(r.screwBoxes) + " boxes.");
+    }
+    workedNote.textContent = "";
+    var wp = document.createElement("p");
+    var ws = document.createElement("strong");
+    ws.textContent = "Worked calculation: ";
+    wp.appendChild(ws);
+    wp.appendChild(document.createTextNode(step.join(" ")));
+    workedNote.appendChild(wp);
+    workedNote.hidden = false;
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Deck Board & Joist Calculator — enter valid deck dimensions to calculate a materials estimate.";
+    } else {
+      var r = lastResult;
+      text = [
+        "Deck Board & Joist Calculator",
+        "Deck: " + fmtTrim(r.deckLengthFt) + " ft × " + fmtTrim(r.deckWidthFt) + " ft (" + fmtNum(r.deckAreaSqFt, 2) + " sq ft)",
+        "Boards: " + fmtTrim(r.boardWidthIn) + " in wide, " + fmtTrim(r.boardGapIn) + " in gaps, " + fmtTrim(r.boardLengthFt) + " ft stock",
+        "Board rows: " + fmtInt(r.rows) + " · boards per row: " + fmtInt(r.boardsPerRow) + " · base boards: " + fmtInt(r.baseBoards),
+        "Waste: " + fmtTrim(r.wastePct) + "% · waste boards: " + fmtInt(r.wasteBoards),
+        "Boards to buy: " + fmtInt(r.boardsToBuy) + " (" + fmtInt(r.boardLinearFt) + " linear ft)",
+        "Joists: " + fmtInt(r.joistCount) + " at " + fmtTrim(r.joistSpacingIn) + " in on center · " + fmtInt(r.joistLinearFt) + " linear ft",
+        "Joist stock pieces to buy: " + fmtInt(r.joistPieces) + " × " + fmtTrim(r.joistLengthFt) + " ft (" + fmtInt(r.joistOrderFt) + " linear ft)",
+        "Screws needed: " + fmtInt(r.screwsNeeded) + " · screw boxes to buy: " + fmtInt(r.screwBoxes) + " (" + fmtInt(r.screwsBought) + " screws)"
+      ].join("\n");
+    }
+    function done(ok) {
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  boardLengthPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      boardLengthEl.value = btn.getAttribute("data-board-length");
+      calculate();
+    });
+  });
+  spacingPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      spacingEl.value = btn.getAttribute("data-joist-spacing");
+      calculate();
+    });
+  });
+  [lengthEl, widthEl, boardEl, gapEl, boardLengthEl, wasteEl, spacingEl, joistLengthEl, screwsBoxEl].forEach(function (el) { el.addEventListener("input", calculate); });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    lengthEl.value = "12";
+    widthEl.value = "16";
+    boardEl.value = "5.5";
+    gapEl.value = "0.25";
+    boardLengthEl.value = "16";
+    wasteEl.value = "10";
+    spacingEl.value = "16";
+    joistLengthEl.value = "16";
+    screwsBoxEl.value = "350";
+    copyNote.hidden = true;
+    calculate();
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

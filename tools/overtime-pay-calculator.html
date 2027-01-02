@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overtime Pay Calculator — Regular, Overtime &amp; Gross Pay | Fieldnote</title>
+<meta name="description" content="Free overtime pay calculator: enter hourly rate, regular hours, overtime hours, overtime multiplier and shift differential to get regular pay, overtime pay, total gross pay, effective hourly rate and a pay-stub check checklist. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/overtime-pay-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Overtime Pay Calculator — Regular, Overtime &amp; Gross Pay | Fieldnote">
+<meta property="og:description" content="Free overtime pay calculator: enter hourly rate, regular hours, overtime hours, overtime multiplier and shift differential to get regular pay, overtime pay, total gross pay, effective hourly rate and a pay-stub check checklist. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/overtime-pay-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Overtime Pay Calculator — Regular, Overtime &amp; Gross Pay | Fieldnote">
+<meta name="twitter:description" content="Free overtime pay calculator: enter hourly rate, regular hours, overtime hours, overtime multiplier and shift differential to get regular pay, overtime pay, total gross pay, effective hourly rate and a pay-stub check checklist. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.checklist{list-style:none;display:grid;gap:8px;margin:0}
+.checklist li{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px;min-width:0}
+.checklist input[type="checkbox"]{width:18px;height:18px;margin-top:2px;flex:0 0 auto;accent-color:var(--teal)}
+.checklist label{font-size:14px;font-weight:600;line-height:1.5;cursor:pointer;overflow-wrap:anywhere}
+.checklist .chk-note{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:2px}
+.check-progress{font-size:13px;color:var(--muted);margin-top:10px}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status,.checklist input{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card,.checklist li{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Overtime Pay Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Overtime pay calculator · No sign-up</div>
+      <h1>Overtime Pay Calculator</h1>
+      <p class="lede">Enter your hourly rate, regular hours, overtime hours, overtime multiplier and shift differential to see regular pay, overtime pay, total estimated gross pay and your effective hourly rate — plus a checklist for verifying a pay stub.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. Results are estimates based on the numbers you type — taxes, deductions, rounding rules and pay-period rules are not included.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your hours and rate</h2>
+          <p class="panel-sub">Fill in five values. The breakdown updates as you type.</p>
+
+          <div class="field" id="field-rate">
+            <label for="hourly-rate">Hourly rate ($ per hour)</label>
+            <input id="hourly-rate" type="number" inputmode="decimal" step="0.01" min="0" value="20" placeholder="20.00">
+            <span class="hint">Your base straight-time rate before any shift differential or overtime premium.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-regular">
+              <label for="regular-hours">Regular hours</label>
+              <input id="regular-hours" type="number" inputmode="decimal" step="0.25" min="0" max="744" value="40" placeholder="40">
+              <span class="hint">Hours paid at your regular rate in this pay period.</span>
+            </div>
+            <div class="field" id="field-overtime">
+              <label for="overtime-hours">Overtime hours</label>
+              <input id="overtime-hours" type="number" inputmode="decimal" step="0.25" min="0" max="744" value="5" placeholder="5">
+              <span class="hint">Hours paid at the overtime multiplier.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-multiplier">
+              <label for="overtime-multiplier">Overtime multiplier</label>
+              <input id="overtime-multiplier" type="number" inputmode="decimal" step="0.05" min="1" max="10" value="1.5" placeholder="1.5">
+              <span class="hint">1.5 is time and a half; 2 is double time. Enter what your employer uses.</span>
+            </div>
+            <div class="field" id="field-differential">
+              <label for="shift-differential">Shift differential ($ per hour)</label>
+              <input id="shift-differential" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0.00">
+              <span class="hint">Extra hourly pay for evenings, nights or weekends, if any.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="standard">Standard week: $20/hr, 40 regular + 5 overtime at 1.5&times;</button>
+              <button type="button" class="preset-btn" data-preset="night">Night shift: $18.50/hr, 38 + 6 overtime at 1.5&times;, +$2.00/hr differential</button>
+              <button type="button" class="preset-btn" data-preset="double">Double time: $25/hr, 40 + 10 overtime at 2&times;, +$1.50/hr differential</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your estimated pay breakdown</h2>
+          <p class="panel-sub" id="results-sub">A $20.00/hour base rate with 40 regular hours, 5 overtime hours at 1.5&times; and a $0.00 shift differential.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Total estimated gross pay</div>
+              <div class="v" id="out-total">—</div>
+              <div class="s" id="out-total-sub">Regular pay + overtime pay</div>
+            </div>
+            <div class="stat">
+              <div class="k">Regular pay</div>
+              <div class="v" id="out-regular">—</div>
+              <div class="s" id="out-regular-sub">Combined regular rate &times; regular hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Overtime pay</div>
+              <div class="v" id="out-overtime">—</div>
+              <div class="s" id="out-overtime-sub">Overtime rate &times; overtime hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Effective hourly rate</div>
+              <div class="v" id="out-effective">—</div>
+              <div class="s" id="out-effective-sub">Total gross pay &divide; total hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Overtime hourly rate</div>
+              <div class="v" id="out-ot-rate">—</div>
+              <div class="s" id="out-ot-rate-sub">Combined regular rate &times; overtime multiplier</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total hours</div>
+              <div class="v" id="out-hours">—</div>
+              <div class="s" id="out-hours-sub">Regular hours + overtime hours</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="form-subhead">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Overtime pay calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Base hourly rate</td><td class="num" id="bd-rate">—</td></tr>
+                <tr><td>Shift differential per hour</td><td class="num" id="bd-differential">—</td></tr>
+                <tr class="sub"><td>Combined regular rate (base + differential)</td><td class="num" id="bd-combined">—</td></tr>
+                <tr><td>Regular hours</td><td class="num" id="bd-regular-hours">—</td></tr>
+                <tr><td>Regular pay (combined regular rate &times; regular hours)</td><td class="num" id="bd-regular-pay">—</td></tr>
+                <tr><td>Overtime hours</td><td class="num" id="bd-ot-hours">—</td></tr>
+                <tr><td>Overtime multiplier</td><td class="num" id="bd-multiplier">—</td></tr>
+                <tr><td>Overtime hourly rate (combined regular rate &times; multiplier)</td><td class="num" id="bd-ot-rate">—</td></tr>
+                <tr><td>Overtime pay (overtime rate &times; overtime hours)</td><td class="num" id="bd-ot-pay">—</td></tr>
+                <tr class="sub"><td>Overtime premium included above (extra half-time portion)</td><td class="num" id="bd-premium">—</td></tr>
+                <tr class="total"><td>Total estimated gross pay</td><td class="num" id="bd-total">—</td></tr>
+                <tr><td>Total hours (regular + overtime)</td><td class="num" id="bd-total-hours">—</td></tr>
+                <tr><td>Effective hourly rate (total gross &divide; total hours)</td><td class="num" id="bd-effective">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates based on the numbers you enter. Income tax, payroll deductions, rounding rules, overtime eligibility, paid breaks and pay-period rules are not included — treat the result as a planning baseline, not a guarantee of pay.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="checklist-heading">
+      <div class="panel">
+        <h2 id="checklist-heading">Pay-stub check checklist</h2>
+        <p class="panel-sub">Work through these checks when your pay stub arrives. Ticks stay in this browser tab only and are not saved.</p>
+        <ul class="checklist" id="paystub-checklist">
+          <li>
+            <input type="checkbox" id="chk-1">
+            <label for="chk-1">Confirm the base hourly rate on the stub matches your offer letter or contract.<span class="chk-note">A small rate error repeats every pay period.</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-2">
+            <label for="chk-2">Confirm the shift differential, if any, is listed and matches your policy.<span class="chk-note">Check whether it is paid on every hour worked or only on qualifying shifts.</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-3">
+            <label for="chk-3">Add up regular hours and overtime hours and compare them with your own time records.<span class="chk-note">Include approved overtime, training time and time worked during breaks.</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-4">
+            <label for="chk-4">Check the overtime rate: combined regular rate &times; the overtime multiplier.<span class="chk-note">For example, $20.00 &times; 1.5 = $30.00 per overtime hour.</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-5">
+            <label for="chk-5">Re-calculate regular pay and overtime pay yourself and compare with the stub.<span class="chk-note">Use the breakdown above or a calculator, then check rounding to the cent.</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-6">
+            <label for="chk-6">Confirm the pay period start and end dates and the number of hours in the period.<span class="chk-note">A stub that covers two weeks should include both weeks of hours.</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-7">
+            <label for="chk-7">Compare gross pay with the total of regular pay, overtime pay and any other taxable earnings.<span class="chk-note">Gross pay is before taxes and deductions; net pay is after.</span></label>
+          </li>
+          <li>
+            <input type="checkbox" id="chk-8">
+            <label for="chk-8">Keep the stub and your time records, and ask payroll about any difference before the next pay period.<span class="chk-note">Ask which rounding rule and overtime policy they apply so you can check it again.</span></label>
+          </li>
+        </ul>
+        <p class="check-progress" id="check-progress" role="status">0 of 8 checks complete</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the overtime pay calculator works</h2><span>Multiply, add, then divide for the effective rate</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Combined regular rate</h3>
+          <p>The calculator adds any shift differential to your base rate first: <code>combined regular rate = hourly rate + shift differential</code>. A $20.00 base rate with a $2.00 differential gives a $22.00 combined regular rate. This calculator applies the overtime multiplier to the combined rate for every hour worked; check your employer's policy if it treats the differential differently.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Regular pay and overtime pay</h3>
+          <p>Regular pay is the combined regular rate times regular hours: <code>regular pay = combined regular rate &times; regular hours</code>. Overtime pay uses the overtime rate: <code>overtime rate = combined regular rate &times; overtime multiplier</code>, then <code>overtime pay = overtime rate &times; overtime hours</code>. Total estimated gross pay is the two added together.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Effective hourly rate</h3>
+          <p>Overtime raises your average pay per hour worked. Divide total gross pay by all hours worked: <code>effective hourly rate = total gross pay &divide; (regular hours + overtime hours)</code>. At $20.00/hour for 40 regular hours plus 5 overtime hours at 1.5&times;, total gross is $950.00 for 45 hours — an effective rate of about $21.11 per hour.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>The shift differential is included in the regular rate for both regular and overtime hours. Some employers apply the multiplier to the base rate only or pay the differential as a separate flat amount.</li>
+            <li>The overtime multiplier applies to every overtime hour entered. Different rules can apply to weekends, holidays, seventh-day work or collective agreements.</li>
+            <li>Hours are entered for one pay period and are not split into workweeks. Overtime rules often work on a weekly basis, so a two-week period may need two separate calculations.</li>
+            <li>Hourly rate and shift differential may be $0.00; negative values, empty fields and non-numeric entries are rejected with an error message.</li>
+            <li>Taxes, withholdings, benefit deductions, overtime eligibility, meal-break rules and employer rounding policies are not modeled.</li>
+            <li>This tool is a general estimate and not legal, tax or payroll advice. Check your pay stub, employee handbook or payroll team for the rules that apply to you.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two paychecks you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: standard week with 5 overtime hours</h3>
+          <ul>
+            <li>Base rate: $20.00/hour. Regular hours: 40. Overtime hours: 5. Multiplier: 1.5&times;. Shift differential: $0.00.</li>
+            <li>Combined regular rate: $20.00 + $0.00 = <strong>$20.00</strong>.</li>
+            <li>Regular pay: $20.00 &times; 40 = <strong>$800.00</strong>.</li>
+            <li>Overtime rate: $20.00 &times; 1.5 = $30.00. Overtime pay: $30.00 &times; 5 = <strong>$150.00</strong>.</li>
+            <li>Total estimated gross pay: $800.00 + $150.00 = <strong>$950.00</strong> for 45 hours, an effective rate of $950.00 &divide; 45 = <strong>$21.11/hour</strong>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: night shift with a $2.00 differential</h3>
+          <ul>
+            <li>Base rate: $18.50/hour. Regular hours: 38. Overtime hours: 6. Multiplier: 1.5&times;. Shift differential: $2.00/hour.</li>
+            <li>Combined regular rate: $18.50 + $2.00 = <strong>$20.50</strong>.</li>
+            <li>Regular pay: $20.50 &times; 38 = <strong>$779.00</strong>.</li>
+            <li>Overtime rate: $20.50 &times; 1.5 = $30.75. Overtime pay: $30.75 &times; 6 = <strong>$184.50</strong>.</li>
+            <li>Total estimated gross pay: $779.00 + $184.50 = <strong>$963.50</strong> for 44 hours, an effective rate of $963.50 &divide; 44 = <strong>$21.90/hour</strong>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: double time on a long week</h3>
+          <ul>
+            <li>Base rate: $25.00/hour. Regular hours: 40. Overtime hours: 10. Multiplier: 2&times;. Shift differential: $1.50/hour.</li>
+            <li>Combined regular rate: $25.00 + $1.50 = <strong>$26.50</strong>.</li>
+            <li>Regular pay: $26.50 &times; 40 = <strong>$1,060.00</strong>.</li>
+            <li>Overtime rate: $26.50 &times; 2 = $53.00. Overtime pay: $53.00 &times; 10 = <strong>$530.00</strong>.</li>
+            <li>Total estimated gross pay: $1,060.00 + $530.00 = <strong>$1,590.00</strong> for 50 hours, an effective rate of <strong>$31.80/hour</strong>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, breakdown and guidance update together. When your stub arrives, use the pay-stub check checklist above to compare each line. To plan what happens to the gross pay after bills and savings, the <a href="../products/monthly-budget-debt-payoff.html">Monthly Budget &amp; Debt Payoff Workbook</a> has a monthly budget and spending tracker.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Put your paycheck to work</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>Plan a monthly budget, track actual spending and see your debt-free date with snowball or avalanche payoff schedules in one Excel workbook. A practical next step once you know your estimated take-home pay.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the <a href="../free/index.html">free printables</a>, read the <a href="../blog/index.html">Fieldnote guides</a>, or see the full <a href="../index.html">storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var MAX_RATE = 1000000;
+  var MAX_HOURS = 744;
+  var MAX_MULTIPLIER = 10;
+
+  var hourlyRate = readNumber("hourlyRate", {
+    min: 0, max: MAX_RATE,
+    requiredMessage: "Hourly rate is required.",
+    numberMessage: "Hourly rate must be a number.",
+    minMessage: "Hourly rate cannot be negative.",
+    maxMessage: "Hourly rate must be $1,000,000 per hour or less."
+  });
+  var regularHours = readNumber("regularHours", {
+    min: 0, max: MAX_HOURS,
+    requiredMessage: "Regular hours are required.",
+    numberMessage: "Regular hours must be a number.",
+    minMessage: "Regular hours cannot be negative.",
+    maxMessage: "Regular hours must be 744 hours or less."
+  });
+  var overtimeHours = readNumber("overtimeHours", {
+    min: 0, max: MAX_HOURS,
+    requiredMessage: "Overtime hours are required.",
+    numberMessage: "Overtime hours must be a number.",
+    minMessage: "Overtime hours cannot be negative.",
+    maxMessage: "Overtime hours must be 744 hours or less."
+  });
+  var overtimeMultiplier = readNumber("overtimeMultiplier", {
+    min: 1, max: MAX_MULTIPLIER,
+    requiredMessage: "Overtime multiplier is required.",
+    numberMessage: "Overtime multiplier must be a number.",
+    minMessage: "Overtime multiplier must be at least 1.",
+    maxMessage: "Overtime multiplier must be 10 or less."
+  });
+  var shiftDifferential = readNumber("shiftDifferential", {
+    min: 0, max: MAX_RATE,
+    requiredMessage: "Shift differential is required (enter 0 if there is none).",
+    numberMessage: "Shift differential must be a number.",
+    minMessage: "Shift differential cannot be negative.",
+    maxMessage: "Shift differential must be $1,000,000 per hour or less."
+  });
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var combinedRegularRate = hourlyRate + shiftDifferential;
+  var regularPay = combinedRegularRate * regularHours;
+  var overtimeRate = combinedRegularRate * overtimeMultiplier;
+  var overtimePay = overtimeRate * overtimeHours;
+  var totalGross = regularPay + overtimePay;
+  var totalHours = regularHours + overtimeHours;
+  var effectiveHourlyRate = totalHours > 0 ? totalGross / totalHours : 0;
+  var overtimePremium = combinedRegularRate * (overtimeMultiplier - 1) * overtimeHours;
+  var baseRegularPay = hourlyRate * regularHours;
+  var differentialRegularPay = shiftDifferential * regularHours;
+  var baseOvertimePay = hourlyRate * overtimeMultiplier * overtimeHours;
+  var differentialOvertimePay = shiftDifferential * overtimeMultiplier * overtimeHours;
+
+  if (hourlyRate === 0 && totalHours > 0) {
+    warnings.push("Hourly rate is $0.00, so every pay amount in this estimate is $0.00.");
+  }
+  if (overtimeHours > 0 && overtimeMultiplier < 1.5) {
+    warnings.push("Overtime multiplier is " + fmtNum(overtimeMultiplier) + "×, below the common 1.5× time-and-a-half rate. Confirm your employer's overtime policy or contract before relying on this estimate.");
+  }
+  if (regularHours > 40 && overtimeHours === 0) {
+    warnings.push("Regular hours exceed 40 with no overtime hours entered. If those hours fall in one workweek, check whether some should be paid at an overtime rate.");
+  }
+  if (totalHours > 168) {
+    warnings.push("Total hours (" + fmtNum(totalHours) + ") exceed 168 hours in a single week. Double-check the entries or split the calculation by workweek.");
+  }
+
+  var explanation;
+  if (totalHours === 0) {
+    explanation = "No hours are entered, so total estimated gross pay is $0.00 and the effective hourly rate is $0.00. Enter your regular and overtime hours to see the breakdown.";
+  } else {
+    explanation = "With a " + fmtMoney(hourlyRate) + "/hour base rate and a " + fmtMoney(shiftDifferential) + "/hour shift differential, the combined regular rate is " + fmtMoney(combinedRegularRate) + "/hour. Regular pay for " + fmtNum(regularHours) + " hours is " + fmtMoney(regularPay) + ". Overtime at " + fmtNum(overtimeMultiplier) + "× is " + fmtMoney(overtimeRate) + "/hour, so " + fmtNum(overtimeHours) + " overtime hours add " + fmtMoney(overtimePay) + ". Total estimated gross pay is " + fmtMoney(totalGross) + " for " + fmtNum(totalHours) + " hours, an effective hourly rate of " + fmtMoney(effectiveHourlyRate) + ".";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      hourlyRate: hourlyRate,
+      regularHours: regularHours,
+      overtimeHours: overtimeHours,
+      overtimeMultiplier: overtimeMultiplier,
+      shiftDifferential: shiftDifferential,
+      combinedRegularRate: combinedRegularRate,
+      regularPay: regularPay,
+      overtimeRate: overtimeRate,
+      overtimePay: overtimePay,
+      totalGross: totalGross,
+      totalHours: totalHours,
+      effectiveHourlyRate: effectiveHourlyRate,
+      overtimePremium: overtimePremium,
+      baseRegularPay: baseRegularPay,
+      differentialRegularPay: differentialRegularPay,
+      baseOvertimePay: baseOvertimePay,
+      differentialOvertimePay: differentialOvertimePay,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+/* CALC_TOOL_END */
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["hourlyRate", "regularHours", "overtimeHours", "overtimeMultiplier", "shiftDifferential"];
+  var FIELD_IDS = { hourlyRate: "hourly-rate", regularHours: "regular-hours", overtimeHours: "overtime-hours", overtimeMultiplier: "overtime-multiplier", shiftDifferential: "shift-differential" };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+  var checkboxes = Array.prototype.slice.call(document.querySelectorAll("#paystub-checklist input[type=checkbox]"));
+  var checkProgress = $("check-progress");
+
+  var PRESETS = {
+    standard: { hourlyRate: "20", regularHours: "40", overtimeHours: "5", overtimeMultiplier: "1.5", shiftDifferential: "0" },
+    night: { hourlyRate: "18.5", regularHours: "38", overtimeHours: "6", overtimeMultiplier: "1.5", shiftDifferential: "2" },
+    double: { hourlyRate: "25", regularHours: "40", overtimeHours: "10", overtimeMultiplier: "2", shiftDifferential: "1.5" }
+  };
+  var DEFAULT_PRESET = PRESETS.standard;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-total", "out-total-sub", "out-regular", "out-regular-sub", "out-overtime", "out-overtime-sub",
+    "out-effective", "out-effective-sub", "out-ot-rate", "out-ot-rate-sub", "out-hours", "out-hours-sub",
+    "bd-rate", "bd-differential", "bd-combined", "bd-regular-hours", "bd-regular-pay", "bd-ot-hours",
+    "bd-multiplier", "bd-ot-rate", "bd-ot-pay", "bd-premium", "bd-total", "bd-total-hours", "bd-effective"
+  ];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-total-sub").textContent = "Regular pay + overtime pay";
+    $("out-regular-sub").textContent = "Combined regular rate × regular hours";
+    $("out-overtime-sub").textContent = "Overtime rate × overtime hours";
+    $("out-effective-sub").textContent = "Total gross pay ÷ total hours";
+    $("out-ot-rate-sub").textContent = "Combined regular rate × overtime multiplier";
+    $("out-hours-sub").textContent = "Regular hours + overtime hours";
+    guidanceEl.textContent = "Fix the inputs above to see the pay breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all five fields to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "A " + fmtUsd(v.hourlyRate) + "/hour base rate with " + fmtNum(v.regularHours) + " regular hours, " + fmtNum(v.overtimeHours) + " overtime hours at " + fmtNum(v.overtimeMultiplier) + "× and a " + fmtUsd(v.shiftDifferential) + " shift differential.";
+
+    $("out-total").textContent = fmtUsd(v.totalGross);
+    $("out-total-sub").textContent = fmtUsd(v.regularPay) + " regular + " + fmtUsd(v.overtimePay) + " overtime";
+    $("out-regular").textContent = fmtUsd(v.regularPay);
+    $("out-regular-sub").textContent = fmtUsd(v.combinedRegularRate) + " combined rate × " + fmtNum(v.regularHours) + " hours";
+    $("out-overtime").textContent = fmtUsd(v.overtimePay);
+    $("out-overtime-sub").textContent = fmtUsd(v.overtimeRate) + "/hour × " + fmtNum(v.overtimeHours) + " hours";
+    $("out-effective").textContent = fmtUsd(v.effectiveHourlyRate);
+    $("out-effective-sub").textContent = fmtUsd(v.totalGross) + " ÷ " + fmtNum(v.totalHours) + " total hours";
+    $("out-ot-rate").textContent = fmtUsd(v.overtimeRate);
+    $("out-ot-rate-sub").textContent = fmtUsd(v.combinedRegularRate) + " combined rate × " + fmtNum(v.overtimeMultiplier) + "×";
+    $("out-hours").textContent = fmtNum(v.totalHours) + " hours";
+    $("out-hours-sub").textContent = fmtNum(v.regularHours) + " regular + " + fmtNum(v.overtimeHours) + " overtime";
+
+    $("bd-rate").textContent = fmtUsd(v.hourlyRate);
+    $("bd-differential").textContent = fmtUsd(v.shiftDifferential);
+    $("bd-combined").textContent = fmtUsd(v.combinedRegularRate);
+    $("bd-regular-hours").textContent = fmtNum(v.regularHours);
+    $("bd-regular-pay").textContent = fmtUsd(v.regularPay);
+    $("bd-ot-hours").textContent = fmtNum(v.overtimeHours);
+    $("bd-multiplier").textContent = fmtNum(v.overtimeMultiplier) + "×";
+    $("bd-ot-rate").textContent = fmtUsd(v.overtimeRate);
+    $("bd-ot-pay").textContent = fmtUsd(v.overtimePay);
+    $("bd-premium").textContent = fmtUsd(v.overtimePremium);
+    $("bd-total").textContent = fmtUsd(v.totalGross);
+    $("bd-total-hours").textContent = fmtNum(v.totalHours);
+    $("bd-effective").textContent = fmtUsd(v.effectiveHourlyRate);
+
+    guidanceEl.textContent = v.explanation;
+
+    var lines = [
+      "Overtime pay estimate",
+      "Base hourly rate: " + fmtUsd(v.hourlyRate),
+      "Shift differential: " + fmtUsd(v.shiftDifferential) + " per hour",
+      "Combined regular rate: " + fmtUsd(v.combinedRegularRate) + " per hour",
+      "Regular hours: " + fmtNum(v.regularHours),
+      "Regular pay: " + fmtUsd(v.regularPay),
+      "Overtime hours: " + fmtNum(v.overtimeHours),
+      "Overtime multiplier: " + fmtNum(v.overtimeMultiplier) + "×",
+      "Overtime hourly rate: " + fmtUsd(v.overtimeRate),
+      "Overtime pay: " + fmtUsd(v.overtimePay),
+      "Total estimated gross pay: " + fmtUsd(v.totalGross),
+      "Total hours: " + fmtNum(v.totalHours),
+      "Effective hourly rate: " + fmtUsd(v.effectiveHourlyRate),
+      "Estimate only — taxes, deductions, eligibility rules and pay-period rules are not included."
+    ];
+    lastSummary = lines.join("\n");
+  }
+
+  function updateCheckProgress() {
+    var done = checkboxes.filter(function (cb) { return cb.checked; }).length;
+    checkProgress.textContent = done + " of " + checkboxes.length + " checks complete";
+  }
+
+  checkboxes.forEach(function (cb) { cb.addEventListener("change", updateCheckProgress); });
+
+  FIELDS.forEach(function (field) {
+    $(FIELD_IDS[field]).addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+  updateCheckProgress();
+})();
+</script>
+</body>
+</html>

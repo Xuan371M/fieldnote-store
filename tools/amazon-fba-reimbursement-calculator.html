@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon FBA Reimbursement Calculator — Lost &amp; Damaged Inventory Estimate | Fieldnote</title>
+<meta name="description" content="Free Amazon FBA reimbursement calculator: enter lost and damaged units, unit cost, reimbursement rate, recovery per damaged unit and any amount already reimbursed to estimate your outstanding inventory reimbursement. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/amazon-fba-reimbursement-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Amazon FBA Reimbursement Calculator — Lost &amp; Damaged Inventory Estimate | Fieldnote">
+<meta property="og:description" content="Free Amazon FBA reimbursement calculator: enter lost and damaged units, unit cost, reimbursement rate, recovery per damaged unit and any amount already reimbursed to estimate your outstanding inventory reimbursement. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/amazon-fba-reimbursement-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amazon FBA Reimbursement Calculator — Lost &amp; Damaged Inventory Estimate | Fieldnote">
+<meta name="twitter:description" content="Free Amazon FBA reimbursement calculator: enter lost and damaged units, unit cost, reimbursement rate, recovery per damaged unit and any amount already reimbursed to estimate your outstanding inventory reimbursement. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:900px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary .s strong{color:#fff}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.note ul{margin:4px 0 0 18px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  .panel{padding:16px 14px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Amazon FBA Reimbursement Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Amazon FBA inventory claims · No sign-up</div>
+      <h1>Amazon FBA Reimbursement Calculator</h1>
+      <p class="lede">Enter the lost and damaged units, your unit cost and the reimbursement assumptions you want to model to estimate what an FBA inventory claim could be worth — gross reimbursement, recovery from damaged units, any amount already reimbursed and what is still outstanding.</p>
+      <p class="hero-note">Every rate and value below is an editable assumption, not an official Amazon reimbursement quote or a decision on your claim. Amazon's reimbursement policies, eligibility rules and reimbursement amounts change and depend on your marketplace and account — confirm the current policy in Seller Central before filing. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your inventory claim</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="lost-units">Lost units</label>
+              <input id="lost-units" type="number" inputmode="numeric" step="1" min="0" value="12" placeholder="12">
+              <span class="hint">Units that went missing in a fulfillment center or inbound shipment. Whole units.</span>
+            </div>
+            <div class="field">
+              <label for="damaged-units">Damaged units</label>
+              <input id="damaged-units" type="number" inputmode="numeric" step="1" min="0" value="5" placeholder="5">
+              <span class="hint">Units returned or marked unsellable because they were damaged. Whole units.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="unit-cost">Unit cost ($)</label>
+              <input id="unit-cost" type="number" inputmode="decimal" step="0.01" min="0.01" value="18.50" placeholder="18.50">
+              <span class="hint">Your cost basis per unit: landed cost including freight, duties and prep.</span>
+            </div>
+            <div class="field">
+              <label for="reimbursement-rate">Reimbursement rate (% of unit cost)</label>
+              <input id="reimbursement-rate" type="number" inputmode="decimal" step="1" min="0" max="100" value="100" placeholder="100">
+              <span class="hint">Share of unit cost reimbursed. A sample assumption — use the rate that applies to your case.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="recovery-per-unit">Recovery per damaged unit ($)</label>
+              <input id="recovery-per-unit" type="number" inputmode="decimal" step="0.01" min="0" value="4.00" placeholder="4.00">
+              <span class="hint">What you can still get for a damaged unit (liquidation, refurbishment or resale). Enter 0 if none.</span>
+            </div>
+            <div class="field">
+              <label for="already-reimbursed">Already reimbursed ($)</label>
+              <input id="already-reimbursed" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0">
+              <span class="hint">Credits or reimbursements already received for these units. Enter 0 if none.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:10px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="mixed" aria-pressed="true">Mixed claim</button>
+              <button type="button" class="preset-btn" data-preset="lost">Lost carton</button>
+              <button type="button" class="preset-btn" data-preset="partial">Partial rate + credit</button>
+              <button type="button" class="preset-btn" data-preset="damaged">Damaged only</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate reimbursement</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The reimbursement estimate</h2>
+          <p class="panel-sub" id="results-sub">Reimbursement, recovery and what is still outstanding for these units.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Estimated reimbursement still due</div>
+              <div class="v" id="out-net">—</div>
+              <div class="s" id="out-net-sub">Total estimated recovery minus any amount already reimbursed</div>
+            </div>
+            <div class="stat">
+              <div class="k">Gross reimbursement estimate</div>
+              <div class="v" id="out-gross">—</div>
+              <div class="s" id="out-gross-sub">Lost units + damaged units at the reimbursement rate</div>
+            </div>
+            <div class="stat">
+              <div class="k">Recovery from damaged units</div>
+              <div class="v" id="out-recovery">—</div>
+              <div class="s" id="out-recovery-sub">Damaged units × recovery per damaged unit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total estimated recovery</div>
+              <div class="v" id="out-total">—</div>
+              <div class="s">Gross reimbursement + recovery from damaged units</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost basis of affected units</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">Units affected × unit cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Recovery rate</div>
+              <div class="v" id="out-rate">—</div>
+              <div class="s">Total estimated recovery ÷ cost basis</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Amazon FBA reimbursement estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Lost units</td><td class="num" id="bd-lost-units">—</td></tr>
+                <tr><td>Lost units reimbursement <span id="bd-lost-label"></span></td><td class="num" id="bd-lost">—</td></tr>
+                <tr><td>Damaged units</td><td class="num" id="bd-damaged-units">—</td></tr>
+                <tr><td>Damaged units reimbursement <span id="bd-damaged-label"></span></td><td class="num" id="bd-damaged">—</td></tr>
+                <tr class="sub"><td>Gross reimbursement estimate</td><td class="num" id="bd-gross">—</td></tr>
+                <tr><td>Recovery from damaged units <span id="bd-recovery-label"></span></td><td class="num" id="bd-recovery">—</td></tr>
+                <tr class="sub"><td>Total estimated recovery</td><td class="num" id="bd-total">—</td></tr>
+                <tr><td>Less: already reimbursed</td><td class="num" id="bd-already">—</td></tr>
+                <tr class="total"><td>Estimated reimbursement still due</td><td class="num" id="bd-net">—</td></tr>
+                <tr><td>Units affected</td><td class="num" id="bd-units">—</td></tr>
+                <tr><td>Cost basis of affected units</td><td class="num" id="bd-cost">—</td></tr>
+                <tr><td>Recovery rate (total recovery ÷ cost basis)</td><td class="num" id="bd-rate">—</td></tr>
+                <tr><td>Average recovery per affected unit</td><td class="num" id="bd-avg">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">This is an estimate based on the cost, quantities and rates you enter. It does not determine whether Amazon will reimburse a claim, how much Amazon will approve, or which policy applies to your marketplace and account. Confirm the current FBA inventory reimbursement policy in Seller Central and keep your cost documentation ready before filing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the reimbursement calculator works</h2><span>Simple, transparent arithmetic</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The inputs</h3>
+          <p><strong>Lost units</strong> and <strong>damaged units</strong> are whole-unit counts. <strong>Unit cost</strong> is your cost basis per unit — the landed cost you can document with an invoice. <strong>Reimbursement rate</strong> is the share of that unit cost you want to model as reimbursed. <strong>Recovery per damaged unit</strong> is what a damaged unit is still worth to you, and <strong>already reimbursed</strong> is any credit you have received for these units.</p>
+        </div>
+        <div class="card">
+          <h3>Gross reimbursement estimate</h3>
+          <p><strong>Lost units reimbursement = lost units × unit cost × reimbursement rate.</strong> <strong>Damaged units reimbursement = damaged units × unit cost × reimbursement rate.</strong> Adding the two gives the <strong>gross reimbursement estimate</strong> before any recovery from selling damaged units and before credits already received.</p>
+        </div>
+        <div class="card">
+          <h3>Recovery, credits and what is still due</h3>
+          <p><strong>Recovery from damaged units = damaged units × recovery per damaged unit.</strong> <strong>Total estimated recovery = gross reimbursement estimate + recovery from damaged units.</strong> <strong>Estimated reimbursement still due = total estimated recovery − already reimbursed.</strong> If already reimbursed is higher than the total estimate, the result is shown as a negative number with a warning so you can check the credit.</p>
+        </div>
+        <div class="card">
+          <h3>Cost basis and recovery rate</h3>
+          <p><strong>Cost basis = (lost units + damaged units) × unit cost.</strong> <strong>Recovery rate = total estimated recovery ÷ cost basis</strong>, shown as a percentage so you can see whether the claim recovers more or less than the units cost you. <strong>Average recovery per affected unit = total estimated recovery ÷ units affected.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="assumptions-heading">
+      <div class="sec-head"><h2 id="assumptions-heading">Assumptions to check before you file</h2><span>What this tool does and does not do</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>What this calculator does not do</h3>
+          <ul>
+            <li>It does not decide whether your units are eligible for reimbursement or which Amazon policy applies.</li>
+            <li>It does not use official Amazon reimbursement rates, formulas or fee schedules. The rate is whatever you enter.</li>
+            <li>It does not account for marketplace-specific rules, exclusions, caps, deductibles, restocking fees, taxes or currency conversion.</li>
+            <li>It does not replace the reimbursement reports, shipment details or case history in Seller Central.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What to gather before filing</h3>
+          <ul>
+            <li>Shipment IDs, FNSKU/SKU and the dates the inventory was sent or reported lost or damaged.</li>
+            <li>Cost documentation for the units: supplier invoices or purchase orders that match your landed unit cost.</li>
+            <li>Any case IDs, reimbursement reports or credits already issued for the same units so you do not double-count.</li>
+            <li>The current FBA inventory reimbursement policy and help page in Seller Central, checked at the time you file.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Two cases you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: mixed lost and damaged claim</h3>
+          <p>12 lost units and 5 damaged units at an $18.50 unit cost, 100% reimbursement rate, $4.00 recovery per damaged unit, $0 already reimbursed.</p>
+          <ul>
+            <li>Lost units reimbursement: 12 × $18.50 × 100% = <strong>$222.00</strong></li>
+            <li>Damaged units reimbursement: 5 × $18.50 × 100% = <strong>$92.50</strong></li>
+            <li>Gross reimbursement estimate: $222.00 + $92.50 = <strong>$314.50</strong></li>
+            <li>Recovery from damaged units: 5 × $4.00 = <strong>$20.00</strong></li>
+            <li>Total estimated recovery: $314.50 + $20.00 = <strong>$334.50</strong></li>
+            <li>Cost basis: 17 × $18.50 = <strong>$314.50</strong>; recovery rate: $334.50 ÷ $314.50 = <strong>106.4%</strong></li>
+            <li>Average recovery per affected unit: $334.50 ÷ 17 = <strong>$19.68</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: partial rate and a credit already received</h3>
+          <p>6 lost units and 3 damaged units at a $42.00 unit cost, 80% reimbursement rate, $8.00 recovery per damaged unit, $100.00 already reimbursed.</p>
+          <ul>
+            <li>Lost units reimbursement: 6 × $42.00 × 80% = <strong>$201.60</strong></li>
+            <li>Damaged units reimbursement: 3 × $42.00 × 80% = <strong>$100.80</strong></li>
+            <li>Gross reimbursement estimate: $201.60 + $100.80 = <strong>$302.40</strong></li>
+            <li>Recovery from damaged units: 3 × $8.00 = <strong>$24.00</strong></li>
+            <li>Total estimated recovery: $302.40 + $24.00 = <strong>$326.40</strong></li>
+            <li>Still due after $100.00 already reimbursed: $326.40 − $100.00 = <strong>$226.40</strong></li>
+            <li>Cost basis: 9 × $42.00 = <strong>$378.00</strong>; recovery rate: $326.40 ÷ $378.00 = <strong>86.3%</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your seller numbers organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, Amazon fees, product costs, inventory purchases and reimbursements in one Excel workbook: a 500-row transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log, balance sheet snapshot and dashboard. A practical next step if you sell on Amazon, Etsy or Shopify and want one place for every order, fee and credit.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free web tools · No sign-up</div>
+          <h3>More free Fieldnote seller tools</h3>
+          <p>Model your unit economics before you order inventory with the <a href="amazon-fba-fee-estimator.html">Amazon FBA Fee Estimator</a>, or browse the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and inventory workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="amazon-fba-fee-estimator.html">FBA fee estimator</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  function parseNumber(value, label, required) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      if (required) {
+        errors.push(label + " is required.");
+        return null;
+      }
+      return 0;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var lostUnits = parseNumber(src.lostUnits, "Lost units", true);
+  var damagedUnits = parseNumber(src.damagedUnits, "Damaged units", true);
+  var unitCost = parseNumber(src.unitCost, "Unit cost", true);
+  var reimbursementRate = parseNumber(src.reimbursementRate, "Reimbursement rate", true);
+  var recoveryPerUnit = parseNumber(src.recoveryPerDamagedUnit, "Recovery per damaged unit", false);
+  var alreadyReimbursed = parseNumber(src.alreadyReimbursed, "Already reimbursed", false);
+
+  if (lostUnits !== null) {
+    if (!Number.isInteger(lostUnits)) errors.push("Lost units must be a whole number.");
+    else if (lostUnits < 0) errors.push("Lost units cannot be negative.");
+    else if (lostUnits > 10000000) errors.push("Lost units must be 10,000,000 or less.");
+  }
+  if (damagedUnits !== null) {
+    if (!Number.isInteger(damagedUnits)) errors.push("Damaged units must be a whole number.");
+    else if (damagedUnits < 0) errors.push("Damaged units cannot be negative.");
+    else if (damagedUnits > 10000000) errors.push("Damaged units must be 10,000,000 or less.");
+  }
+  if (lostUnits !== null && damagedUnits !== null && Number.isInteger(lostUnits) && Number.isInteger(damagedUnits) && lostUnits >= 0 && damagedUnits >= 0 && lostUnits + damagedUnits === 0) {
+    errors.push("Enter at least one lost or damaged unit.");
+  }
+  if (unitCost !== null) {
+    if (unitCost < 0) errors.push("Unit cost cannot be negative.");
+    else if (unitCost === 0) errors.push("Unit cost must be greater than 0.");
+    else if (unitCost > 10000000) errors.push("Unit cost must be $10,000,000 or less.");
+  }
+  if (reimbursementRate !== null) {
+    if (reimbursementRate < 0 || reimbursementRate > 100) errors.push("Reimbursement rate must be between 0 and 100.");
+  }
+  if (recoveryPerUnit !== null) {
+    if (recoveryPerUnit < 0) errors.push("Recovery per damaged unit cannot be negative.");
+    else if (recoveryPerUnit > 10000000) errors.push("Recovery per damaged unit must be $10,000,000 or less.");
+  }
+  if (alreadyReimbursed !== null) {
+    if (alreadyReimbursed < 0) errors.push("Already reimbursed cannot be negative.");
+    else if (alreadyReimbursed > 1000000000) errors.push("Already reimbursed must be $1,000,000,000 or less.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var totalUnits = lostUnits + damagedUnits;
+  var rateFraction = reimbursementRate / 100;
+  var lostReimbursement = lostUnits * unitCost * rateFraction;
+  var damagedReimbursement = damagedUnits * unitCost * rateFraction;
+  var grossReimbursement = lostReimbursement + damagedReimbursement;
+  var damagedRecovery = damagedUnits * recoveryPerUnit;
+  var totalEstimatedRecovery = grossReimbursement + damagedRecovery;
+  var netOutstanding = totalEstimatedRecovery - alreadyReimbursed;
+  var totalCostBasis = totalUnits * unitCost;
+  var recoveryRate = totalCostBasis > 0 ? totalEstimatedRecovery / totalCostBasis : null;
+  var averagePerUnit = totalUnits > 0 ? totalEstimatedRecovery / totalUnits : null;
+
+  if (reimbursementRate === 0) {
+    warnings.push("A 0% reimbursement rate produces a $0 reimbursement estimate. Raise the rate if your claim reimburses part of the unit cost.");
+  }
+  if (recoveryPerUnit > unitCost) {
+    warnings.push("Recovery per damaged unit ($" + recoveryPerUnit.toFixed(2) + ") is higher than the unit cost ($" + unitCost.toFixed(2) + "). Confirm the resale or liquidation value you entered.");
+  }
+  if (alreadyReimbursed > totalEstimatedRecovery) {
+    warnings.push("Already reimbursed ($" + alreadyReimbursed.toFixed(2) + ") is higher than the total estimated recovery ($" + totalEstimatedRecovery.toFixed(2) + "). The amount still due is negative — check whether the credit belongs to these units.");
+  }
+  if (netOutstanding === 0 && totalEstimatedRecovery > 0) {
+    warnings.push("Already reimbursed equals the total estimated recovery, so nothing is estimated as still due.");
+  }
+
+  var guidance = "For " + lostUnits + " lost unit" + (lostUnits === 1 ? "" : "s") + " and " + damagedUnits + " damaged unit" + (damagedUnits === 1 ? "" : "s") + " at $" + unitCost.toFixed(2) + " unit cost and a " + reimbursementRate + "% reimbursement rate, the gross reimbursement estimate is $" + grossReimbursement.toFixed(2) + ". Adding $" + damagedRecovery.toFixed(2) + " of recovery from damaged units gives a total estimated recovery of $" + totalEstimatedRecovery.toFixed(2) + " (" + (recoveryRate === null ? "n/a" : (recoveryRate * 100).toFixed(1) + "%") + " of the $" + totalCostBasis.toFixed(2) + " cost basis).";
+  if (alreadyReimbursed > 0) {
+    guidance += " After $" + alreadyReimbursed.toFixed(2) + " already reimbursed, an estimated $" + netOutstanding.toFixed(2) + " is still due.";
+  } else {
+    guidance += " No amount has been reimbursed yet, so the full estimate is shown as still due.";
+  }
+  if (averagePerUnit !== null) {
+    guidance += " That averages $" + averagePerUnit.toFixed(2) + " per affected unit across " + totalUnits + " unit" + (totalUnits === 1 ? "" : "s") + ".";
+  }
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      lostUnits: lostUnits,
+      damagedUnits: damagedUnits,
+      totalUnits: totalUnits,
+      unitCost: unitCost,
+      reimbursementRate: reimbursementRate,
+      reimbursementRateFraction: rateFraction,
+      lostReimbursement: lostReimbursement,
+      damagedReimbursement: damagedReimbursement,
+      grossReimbursement: grossReimbursement,
+      recoveryPerDamagedUnit: recoveryPerUnit,
+      damagedRecovery: damagedRecovery,
+      totalEstimatedRecovery: totalEstimatedRecovery,
+      alreadyReimbursed: alreadyReimbursed,
+      netOutstanding: netOutstanding,
+      totalCostBasis: totalCostBasis,
+      recoveryRate: recoveryRate,
+      averagePerUnit: averagePerUnit,
+      guidance: guidance
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+<script>
+(function () {
+  "use strict";
+  function $(id) { return document.getElementById(id); }
+  var lostEl = $("lost-units");
+  var damagedEl = $("damaged-units");
+  var costEl = $("unit-cost");
+  var rateEl = $("reimbursement-rate");
+  var recoveryEl = $("recovery-per-unit");
+  var alreadyEl = $("already-reimbursed");
+
+  var DEFAULT_INPUTS = { lost: 12, damaged: 5, cost: 18.50, rate: 100, recovery: 4.00, already: 0 };
+
+  var PRESETS = {
+    mixed: { lost: 12, damaged: 5, cost: 18.50, rate: 100, recovery: 4.00, already: 0 },
+    lost: { lost: 12, damaged: 0, cost: 18.50, rate: 100, recovery: 0, already: 0 },
+    partial: { lost: 6, damaged: 3, cost: 42, rate: 80, recovery: 8, already: 100 },
+    damaged: { lost: 0, damaged: 9, cost: 26, rate: 100, recovery: 6, already: 0 }
+  };
+
+  function fmtUsd(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var neg = n < 0;
+    var abs = Math.abs(n);
+    var fixed = abs.toFixed(2);
+    var parts = fixed.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "−$" : "$") + parts.join(".");
+  }
+  function fmtPct(frac) {
+    if (frac === null || frac === undefined || !isFinite(frac)) return "n/a";
+    return (frac * 100).toFixed(1) + "%";
+  }
+  function fmtPlain(n, digits) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    return Number(n).toLocaleString("en-US", { maximumFractionDigits: digits === undefined ? 2 : digits });
+  }
+
+  function currentInputs() {
+    return {
+      lostUnits: lostEl.value,
+      damagedUnits: damagedEl.value,
+      unitCost: costEl.value,
+      reimbursementRate: rateEl.value,
+      recoveryPerDamagedUnit: recoveryEl.value,
+      alreadyReimbursed: alreadyEl.value
+    };
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var r = window.calcTool(currentInputs());
+    var errBox = $("result-message");
+    var warnBox = $("warning-message");
+    var guidanceBox = $("guidance-note");
+
+    if (!r.ok) {
+      errBox.hidden = false;
+      errBox.innerHTML = "<strong>Check your inputs:</strong><ul>" + r.errors.map(function (e) { return "<li>" + e.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</li>"; }).join("") + "</ul>";
+      warnBox.hidden = true;
+      guidanceBox.hidden = true;
+      lastSummary = "";
+      ["out-net", "out-gross", "out-recovery", "out-total", "out-cost", "out-rate"].forEach(function (id) { $(id).textContent = "—"; });
+      ["bd-lost-units", "bd-lost", "bd-damaged-units", "bd-damaged", "bd-gross", "bd-recovery", "bd-total", "bd-already", "bd-net", "bd-units", "bd-cost", "bd-rate", "bd-avg"].forEach(function (id) { $(id).textContent = "—"; });
+      $("out-net-sub").textContent = "Fix the highlighted inputs to see a result";
+      $("results-sub").textContent = "Enter valid values to see the reimbursement estimate.";
+      return;
+    }
+
+    var v = r.values;
+    errBox.hidden = true;
+    if (r.warnings.length) {
+      warnBox.hidden = false;
+      warnBox.innerHTML = r.warnings.map(function (w) { return "<p>" + w.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</p>"; }).join("");
+    } else {
+      warnBox.hidden = true;
+    }
+
+    $("results-sub").textContent = v.lostUnits + " lost and " + v.damagedUnits + " damaged unit" + (v.totalUnits === 1 ? "" : "s") + " at " + fmtUsd(v.unitCost) + " unit cost, " + fmtPlain(v.reimbursementRate, 2) + "% reimbursement rate, " + fmtUsd(v.recoveryPerDamagedUnit) + " recovery per damaged unit.";
+
+    $("out-net").textContent = fmtUsd(v.netOutstanding);
+    $("out-net-sub").textContent = v.alreadyReimbursed > 0 ? "Total estimate " + fmtUsd(v.totalEstimatedRecovery) + " minus " + fmtUsd(v.alreadyReimbursed) + " already reimbursed" : "No amount reimbursed yet — total estimate still due";
+    $("out-gross").textContent = fmtUsd(v.grossReimbursement);
+    $("out-gross-sub").textContent = fmtUsd(v.lostReimbursement) + " lost + " + fmtUsd(v.damagedReimbursement) + " damaged";
+    $("out-recovery").textContent = fmtUsd(v.damagedRecovery);
+    $("out-recovery-sub").textContent = v.damagedUnits + " damaged × " + fmtUsd(v.recoveryPerDamagedUnit);
+    $("out-total").textContent = fmtUsd(v.totalEstimatedRecovery);
+    $("out-cost").textContent = fmtUsd(v.totalCostBasis);
+    $("out-cost-sub").textContent = v.totalUnits + " unit" + (v.totalUnits === 1 ? "" : "s") + " × " + fmtUsd(v.unitCost);
+    $("out-rate").textContent = fmtPct(v.recoveryRate);
+
+    guidanceBox.hidden = false;
+    guidanceBox.textContent = v.guidance;
+
+    $("bd-lost-units").textContent = fmtPlain(v.lostUnits, 0);
+    $("bd-lost-label").textContent = "(" + fmtPlain(v.lostUnits, 0) + " × " + fmtUsd(v.unitCost) + " × " + fmtPlain(v.reimbursementRate, 2) + "%)";
+    $("bd-lost").textContent = fmtUsd(v.lostReimbursement);
+    $("bd-damaged-units").textContent = fmtPlain(v.damagedUnits, 0);
+    $("bd-damaged-label").textContent = "(" + fmtPlain(v.damagedUnits, 0) + " × " + fmtUsd(v.unitCost) + " × " + fmtPlain(v.reimbursementRate, 2) + "%)";
+    $("bd-damaged").textContent = fmtUsd(v.damagedReimbursement);
+    $("bd-gross").textContent = fmtUsd(v.grossReimbursement);
+    $("bd-recovery-label").textContent = "(" + fmtPlain(v.damagedUnits, 0) + " × " + fmtUsd(v.recoveryPerDamagedUnit) + ")";
+    $("bd-recovery").textContent = fmtUsd(v.damagedRecovery);
+    $("bd-total").textContent = fmtUsd(v.totalEstimatedRecovery);
+    $("bd-already").textContent = fmtUsd(v.alreadyReimbursed);
+    $("bd-net").textContent = fmtUsd(v.netOutstanding);
+    $("bd-units").textContent = fmtPlain(v.totalUnits, 0);
+    $("bd-cost").textContent = fmtUsd(v.totalCostBasis);
+    $("bd-rate").textContent = fmtPct(v.recoveryRate);
+    $("bd-avg").textContent = fmtUsd(v.averagePerUnit);
+
+    lastSummary = [
+      "Amazon FBA reimbursement estimate",
+      "Lost units: " + v.lostUnits,
+      "Damaged units: " + v.damagedUnits,
+      "Unit cost: " + fmtUsd(v.unitCost),
+      "Reimbursement rate: " + fmtPlain(v.reimbursementRate, 2) + "%",
+      "Lost units reimbursement: " + fmtUsd(v.lostReimbursement),
+      "Damaged units reimbursement: " + fmtUsd(v.damagedReimbursement),
+      "Gross reimbursement estimate: " + fmtUsd(v.grossReimbursement),
+      "Recovery from damaged units: " + fmtUsd(v.damagedRecovery) + " (" + v.damagedUnits + " × " + fmtUsd(v.recoveryPerDamagedUnit) + ")",
+      "Total estimated recovery: " + fmtUsd(v.totalEstimatedRecovery),
+      "Already reimbursed: " + fmtUsd(v.alreadyReimbursed),
+      "Estimated reimbursement still due: " + fmtUsd(v.netOutstanding),
+      "Units affected: " + v.totalUnits,
+      "Cost basis of affected units: " + fmtUsd(v.totalCostBasis),
+      "Recovery rate: " + fmtPct(v.recoveryRate),
+      "Average recovery per affected unit: " + fmtUsd(v.averagePerUnit),
+      "Estimate only — confirm current Amazon FBA reimbursement policy in Seller Central."
+    ].join("\n");
+  }
+
+  function clearPressed() {
+    document.querySelectorAll(".preset-btn").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+  }
+
+  function applyPreset(name) {
+    var p = PRESETS[name];
+    if (!p) return;
+    lostEl.value = p.lost;
+    damagedEl.value = p.damaged;
+    costEl.value = p.cost;
+    rateEl.value = p.rate;
+    recoveryEl.value = p.recovery;
+    alreadyEl.value = p.already;
+    clearPressed();
+    var btn = document.querySelector('.preset-btn[data-preset="' + name + '"]');
+    if (btn) btn.setAttribute("aria-pressed", "true");
+  }
+
+  [lostEl, damagedEl, costEl, rateEl, recoveryEl, alreadyEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      clearPressed();
+      calculate();
+    });
+  });
+
+  document.querySelectorAll(".preset-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPreset(btn.getAttribute("data-preset"));
+      $("copy-status").textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    $("copy-status").textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset("mixed");
+    $("copy-status").textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    var status = $("copy-status");
+    if (!lastSummary) {
+      status.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      status.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (status.textContent === "Result copied to clipboard.") status.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { status.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        status.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset("mixed");
+  calculate();
+})();
+</script>
+</body>
+</html>

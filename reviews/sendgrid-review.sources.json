@@ -1,0 +1,744 @@
+{
+  "page": "store/site/reviews/sendgrid-review.html",
+  "provider": "sendgrid",
+  "reviewed": "Twilio SendGrid",
+  "checked_date": "2026-12-31",
+  "methodology": "All pricing, plan, feature, limit, deliverability-tool and partner-program facts were checked on 2026-12-31 against Twilio SendGrid's official pricing pages, product pages, developer documentation, help docs and legal pages. Each claim records the source URL, a short quote or close paraphrase of the source wording, and the checked date. Vendor marketing claims (SLA, delivery speed, deliverability percentage and customer case-study figures) are labelled as vendor claims and were not independently tested. Pros, cons and the verdict are editorial assessment based on these cited facts, not independent lab tests, user surveys, star ratings or testimonials. Third-party affiliate directories are noted as unverified and were not relied on for any claim other than recording that the listing exists.",
+  "affiliate_tokens": {
+    "{{AFFILIATE:sendgrid:pricing}}": {
+      "provider": "sendgrid",
+      "status": "placeholder",
+      "destination": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "note": "Placeholder only. No open self-serve SendGrid affiliate signup was found on official Twilio/SendGrid pages on 2026-12-31; referral incentives sit inside the application-based Twilio Partner Program. Replace with a real tracking URL only after a partner or affiliate account is approved and connected."
+    },
+    "{{AFFILIATE:sendgrid:free-trial}}": {
+      "provider": "sendgrid",
+      "status": "placeholder",
+      "destination": "https://signup.sendgrid.com/",
+      "note": "Placeholder only. No live affiliate ID, tracking link or commission amount is asserted."
+    }
+  },
+  "affiliate_program": {
+    "open_public_affiliate_found": false,
+    "checked_date": "2026-12-31",
+    "evidence_claim_ids": [
+      "partner-program",
+      "partner-referral-terms",
+      "no-public-affiliate",
+      "affiliate-thirdparty"
+    ],
+    "summary": "Official Twilio pages describe an application-based Twilio Partner Program (consulting and technology tracks) with referral incentives for top partner tiers. The Twilio Partner Referral Addendum (last updated May 4, 2026) pays 10% of the Minimum Spend Amount for a single-service closed opportunity or 15% for a multi-service closed opportunity, capped at $500,000, with an order form term of at least 12 months and a minimum spend of at least $25,000/year — an enterprise partner arrangement, not a self-serve affiliate program. No open, public self-serve affiliate signup page was found on twilio.com or sendgrid.com on 2026-12-31. Third-party directories (CommissionDex) list a 15% Impact affiliate program, but it could not be confirmed on official pages, so this review uses placeholder affiliate tokens only."
+  },
+  "claims": [
+    {
+      "id": "site-consolidation",
+      "provider": "sendgrid",
+      "claim": "Where SendGrid pricing and product information now live",
+      "value": "SendGrid marketing pages have moved to Twilio.com; signup remains at signup.sendgrid.com",
+      "quote": "SendGrid ❤️ Twilio. We moved in together on Twilio.com! We merged our websites to make things simpler. You can now find all our trusted email solutions, plus everything else Twilio offers, over on Twilio.com.",
+      "source_url": "https://www.twilio.com/en-us/sendgrid",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "free-trial",
+      "provider": "sendgrid",
+      "claim": "Email API free trial",
+      "value": "$0/mo for 60 days, 100 emails/day, no credit card required",
+      "quote": "Free trial lets you send 100 emails/day for 60 days ... No credit card, no commitment. ... Free Trial $0/mo for 60 days",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "essentials-pricing",
+      "provider": "sendgrid",
+      "claim": "Essentials plan volume pricing",
+      "value": "Essentials 50k: $19.95/mo; Essentials 100k: $34.95/mo; starting at $19.95/mo",
+      "quote": "Essentials 50k ... 50,000 emails/mo ... $19.95/mo ... Essentials 100k ... 100,000 emails/mo ... $34.95/mo ... Essentials plan starts at $19.95 per month",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pro-pricing",
+      "provider": "sendgrid",
+      "claim": "Pro plan volume pricing",
+      "value": "Pro 100k: $89.95/mo; 300k: $249.00/mo; 700k: $499.00/mo; 1.5M: $799.00/mo; 2.5M: $1,099.00/mo; starting at $89.95/mo",
+      "quote": "Pro 100k ... 100,000 emails/mo ... $89.95/mo ... Pro 300k ... 300,000 emails/mo ... $249.00/mo ... Pro 700k ... 700,000 emails/mo ... $499.00/mo ... Pro 1.5M ... 1,500,000 emails/mo ... $799.00/mo ... Pro 2.5M ... 2,500,000 emails/mo ... $1,099.00/mo ... Pro plan starts at $89.95 per month",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "premier-pricing",
+      "provider": "sendgrid",
+      "claim": "Premier plan pricing",
+      "value": "Custom pricing",
+      "quote": "Premier — Customize your plan for exactly what you need — Custom pricing",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "plan-volume-ranges",
+      "provider": "sendgrid",
+      "claim": "Monthly email volume ranges per plan",
+      "value": "Essentials: 50,000–100,000 emails/mo; Pro: 100,000–2,500,000 emails/mo; Premier: custom",
+      "quote": "Essentials — Send 50,000 - 100,000 emails/mo ... Pro — Send 100,000 - 2,500,000 emails/mo ... Premier — Customize your plan for exactly what you need",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "essentials-summary",
+      "provider": "sendgrid",
+      "claim": "What Essentials is positioned for",
+      "value": "Core sending, tracking and deliverability tools for smaller programs",
+      "quote": "Essentials: Core sending, tracking, and deliverability tools for smaller programs",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pro-summary",
+      "provider": "sendgrid",
+      "claim": "What Pro adds",
+      "value": "Dedicated IPs, subuser management, single sign-on and email testing",
+      "quote": "Pro: Dedicated IPs, subuser management, single sign-on, and email testing",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "premier-summary",
+      "provider": "sendgrid",
+      "claim": "What Premier adds",
+      "value": "Custom volume, more email validations and expert program management",
+      "quote": "Premier: Custom volume, more email validations, and expert program management",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dedicated-ip-included",
+      "provider": "sendgrid",
+      "claim": "Dedicated IP included with Pro and Premier",
+      "value": "1 dedicated IP included on Pro and Premier; additional IPs purchasable as an add-on",
+      "quote": "Pro and premier plans include dedicated IPs, with option to purchase more ... Dedicated IP Addresses | | | 1 included* | 1 included* ... *You can purchase additional IPs as an add-on",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-validation-allowance",
+      "provider": "sendgrid",
+      "claim": "Email Address Validation allowance by plan",
+      "value": "0 included on Free Trial and Essentials; 2,500 free validations on Pro; 5,000 on Premier",
+      "quote": "Email Address Validation API | | | 2,500 free validations included | 5,000 free validations included ... Email validation: 0 (Free Trial and Essentials volume cards)",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "event-webhook-included",
+      "provider": "sendgrid",
+      "claim": "Event webhook allowance by plan",
+      "value": "1 included on Free Trial, 2 on Essentials, 5 on Pro, 5 on Premier",
+      "quote": "Event Webhook | 1 included | 2 included | 5 included | 5 included",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-activity-history",
+      "provider": "sendgrid",
+      "claim": "Searchable Email Activity history by plan",
+      "value": "3 days included on Free Trial and Essentials; 7 days on Pro and Premier; additional history available for purchase",
+      "quote": "Searchable Email Activity | 3 days included | 3 days included | 7 days of history | 7 days of history ... Additional Email Activity History | | Available for purchase | Available for purchase | Available for purchase*",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "teammates",
+      "provider": "sendgrid",
+      "claim": "Teammate limits by plan",
+      "value": "1 teammate on Free Trial and Essentials; 1,000 teammates on Pro and Premier",
+      "quote": "Teammate Permissions | 1 teammate | 1 teammate | 1,000 teammates | 1,000 teammates ... Additional teammates: 1 ... 1,000",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "pro-included",
+      "provider": "sendgrid",
+      "claim": "What Pro and Premier include",
+      "value": "Analytics and deliverability optimization, dedicated IPs included, subuser management, single sign-on (SSO)",
+      "quote": "What's included: Analytics & deliverability optimization; Dedicated IPs included; Subuser management; Single sign-on (SSO)",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dynamic-templates",
+      "provider": "sendgrid",
+      "claim": "Dynamic templates by plan",
+      "value": "Editor on Free Trial and Essentials; Editor and testing on Pro and Premier",
+      "quote": "Dynamic templates: Editor ... Editor and testing",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-content-testing",
+      "provider": "sendgrid",
+      "claim": "Email content testing credits",
+      "value": "60 credits/mo on Pro and Premier (more for purchase)",
+      "quote": "Email Content Testing | | | 60 credits/mo (more for purchase) | 60 credits/mo (more for purchase)",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "support-paid",
+      "provider": "sendgrid",
+      "claim": "Support and professional services",
+      "value": "Personalized support and professional services available for purchase on paid plans; expert email program management available for purchase on Premier",
+      "quote": "Access to Personalized Support | | Available for purchase | Available for purchase | Available for purchase ... Expert Email Program Management | | | | Available for purchase",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "overage-policy",
+      "provider": "sendgrid",
+      "claim": "Overage charges",
+      "value": "Overage charges may apply; taxes and overages may apply; upgrading usually beats paying overages",
+      "quote": "Send past what your plan includes and overage charges may apply on top of your monthly rate. If you're regularly pushing your limit, upgrading to the next tier usually beats paying overages. ... Taxes and overages may apply.",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "upgrade-anytime",
+      "provider": "sendgrid",
+      "claim": "Upgrading plans",
+      "value": "Upgrade any time after the free account is set up",
+      "quote": "You can upgrade any time after your free account is set up.",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "volume-discounts",
+      "provider": "sendgrid",
+      "claim": "Volume discounts",
+      "value": "Volume discounts apply as volume scales",
+      "quote": "Volume discounts kick in as you scale.",
+      "source_url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mc-free-trial",
+      "provider": "sendgrid",
+      "claim": "Marketing Campaigns free trial",
+      "value": "$0/mo for 60 days; up to 100 contacts and 100 emails/day; full feature set",
+      "quote": "Free Trial lets you store up to 100 contacts and send up to 100 emails/day ... The Marketing Campaigns free trial runs $0 for 60 days, with no credit card required to sign up. You get up to 100 contacts, 100 emails a day, and the full feature set: design editors, segmentation, A/B testing, and automation.",
+      "source_url": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mc-basic-pricing",
+      "provider": "sendgrid",
+      "claim": "Marketing Campaigns Basic plan",
+      "value": "Starting at $15/mo; up to 100,000 contacts and 300,000 emails/mo; 10 testing credits, 5 signup forms, 1 teammate, ticket/chat/phone support",
+      "quote": "Basic starting at $15/mo ... If you have a list up to 100,000 contacts, then Basic at $15/mo. ... Basic's 100,000 and 300,000 ... Email testing credits: 10; Signup forms: 5; Additional teammates: 1; Support type: Ticket, chat, phone",
+      "source_url": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mc-advanced-pricing",
+      "provider": "sendgrid",
+      "claim": "Marketing Campaigns Advanced plan",
+      "value": "Starting at $60/mo; up to 200,000 contacts and 1M emails/mo; dedicated IP; 60 testing credits; 15 signup forms; 1,000 teammates; guaranteed support response times",
+      "quote": "Advanced starting at $60/mo ... Advanced buys scale and support: up to 200,000 contacts and 1M emails a month (versus Basic's 100,000 and 300,000), a dedicated IP, 60 email testing credits, and guaranteed support response times.",
+      "source_url": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mc-separate-plans",
+      "provider": "sendgrid",
+      "claim": "Marketing Campaigns and Email API plans",
+      "value": "One account gives access to both products, but they run on separate plans",
+      "quote": "One Twilio SendGrid account gets you access to both, but they run on separate plans because they do different jobs: Marketing Campaigns handles your marketing email, the Email API handles transactional and programmatic sending.",
+      "source_url": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mc-custom",
+      "provider": "sendgrid",
+      "claim": "Marketing Campaigns Custom tier",
+      "value": "Custom pricing above Advanced",
+      "quote": "Plans run from a free 60-day trial to Basic at $15/mo and Advanced at $60/mo, with custom pricing above that.",
+      "source_url": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendor-sla-scale",
+      "provider": "sendgrid",
+      "claim": "Vendor SLA and scale claims on the Email API product page",
+      "value": "99.99% uptime SLA, 205+ billion monthly emails, 1.9-second median delivery speed (vendor claims, not independently verified)",
+      "quote": "Get reliable, fast delivery backed by a 99.99% uptime SLA, 205+ billion monthly emails, a 1.9-second median delivery speed, and a free 60-day trial.",
+      "source_url": "https://www.twilio.com/en-us/products/email-api",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendor-deliverability",
+      "provider": "sendgrid",
+      "claim": "Vendor deliverability claim on the Email API product page",
+      "value": "Industry-leading 99% deliverability rate (vendor claim, not independently verified)",
+      "quote": "Industry-leading 99% deliverability rate — The SendGrid Email API leverages advanced infrastructure, authentication standards, and reputation management to land more emails where they belong—in the inbox.",
+      "source_url": "https://www.twilio.com/en-us/products/email-api",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "vendor-customer-stories",
+      "provider": "sendgrid",
+      "claim": "Vendor-published customer metrics",
+      "value": "Shopify: 99.5% average delivery rate, 91.3% inbox placement rate, 1.7M merchants; Nextdoor: 99% delivery rate, 95% latency reduction, <1 engineer managing email (vendor-published case studies, not independently verified)",
+      "quote": "Shopify uses SendGrid's Email API to help their 1.7 million merchants ... 99.5% average delivery rate ... 91.3% inbox placement rate ... Nextdoor's email volume skyrocketed ... 99% delivery rate ... 95% reduction in latency ... <1 engineer managing email",
+      "source_url": "https://www.twilio.com/en-us/products/email-api",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "domain-auth-records",
+      "provider": "sendgrid",
+      "claim": "DNS records for domain authentication",
+      "value": "Automated security ON: 1 CNAME for SPF/DKIM, 2 CNAMEs for link branding, 1 TXT for DMARC; automated security OFF: 1 MX plus 3 TXT records (SPF, DKIM, DMARC)",
+      "quote": "Twilio SendGrid generates four DNS resource records. ... One CNAME record that points mail from your branded URL to the Twilio SendGrid email service and supports SPF and DKIM. ... Two CNAME records that point servers that support link branding. ... One TXT record that provides the DMARC record. ... If you turned off Use automated security ... One MX record ... Three TXT records that provide the SPF, DKIM, and DMARC records.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "domain-auth-limits",
+      "provider": "sendgrid",
+      "claim": "Authenticated domain and link branding limits",
+      "value": "Up to 3,000 authenticated domains and 3,000 link brandings per user and per subuser",
+      "quote": "Each user may have a maximum of 3,000 authenticated domains and 3,000 link brandings. The limit applies to each individual user and subuser: each Subuser belonging to a parent account may have its own 3,000 authenticated domains and 3,000 link brandings.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "domain-auth-benefit",
+      "provider": "sendgrid",
+      "claim": "What domain authentication changes in the message",
+      "value": "Removes the 'via sendgrid.net' tagline after the from address and improves trust with receiving servers",
+      "quote": "It removes tagline `via sendgrid.net` (or `via eu.sendgrid.net` for Regional customers) after the from address in your email messages. It improves the trust in the legitimacy of your messages for both receiving email servers and human recipients.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "eu-pinned-requirement",
+      "provider": "sendgrid",
+      "claim": "EU-pinned domains and link branding requirement",
+      "value": "EU-pinned domains or link branding require Email API Pro (or higher) or Marketing Campaigns Advanced (or higher)",
+      "quote": "To use EU-pinned domains or link branding, your account must be on the Email API Pro (or higher) plan or the Marketing Campaigns Advanced (or higher) plan.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dedicated-ip-shared",
+      "provider": "sendgrid",
+      "claim": "Shared IP pools on Trial and Essentials",
+      "value": "Trial and Essentials customers send from shared IP pools that can change without notice",
+      "quote": "Trial and Essentials customers of Twilio SendGrid send their messages from groups of shared IP addresses. ... These shared IP addresses can change without notice if your reputation changes or if Twilio can improve deliverability through changes to the IP groups.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/dedicated-ip-addresses",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dedicated-ip-plans",
+      "provider": "sendgrid",
+      "claim": "Dedicated IP allocation and purchases",
+      "value": "One dedicated IP with Pro Email API and Advanced Marketing Campaigns; additional IPs are paid add-ons; one IP can be added per month through the console",
+      "quote": "Twilio allocates one dedicated IP address with the Pro Email API and Advanced Marketing Campaigns plans. ... Each additional dedicated IP address incurs an additional monthly charge. ... Using the Console, you may add one IP address to your account per month.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/dedicated-ip-addresses",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "dedicated-ip-guidance",
+      "provider": "sendgrid",
+      "claim": "Dedicated IP sizing guidance",
+      "value": "At 250,000 messages/month use at least two dedicated IPs (one marketing, one transactional); one IP per 3–4 million messages/day",
+      "quote": "When your volume reaches 250,000 messages each month, allocate a minimum of two dedicated IP addresses. Use one for your marketing email and another for your transactional emails. ... allocate one dedicated IP address for every three to four million messages sent each day.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/dedicated-ip-addresses",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "warmup-required",
+      "provider": "sendgrid",
+      "claim": "When IP warmup is required",
+      "value": "Warm up new dedicated IPs; warm up again after 30+ days without sending; Free and Essentials shared pools do not require warmup",
+      "quote": "If you haven't sent email messages through your IP address in more than 30 days, warm it up again. ... SendGrid Free and Essentials customers leverage our shared pools and therefore don't require a warm up strategy.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/concepts/reputation/warm-up-ip-addresses",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "warmup-schedule",
+      "provider": "sendgrid",
+      "claim": "Automated IP warmup hourly schedule",
+      "value": "Hourly limit: 20 (day 0), 1,000 (day 12), 484,029 (day 30), 19,601,056 (day 41); IP removed from warmup after day 41",
+      "quote": "Warmup age (days) | Hourly email limit: 0 | 20 ... 12 | 1,000 ... 30 | 484,029 ... 41 | 19,601,056 ... Upon completion of day 41 in the warmup schedule, automated warmup removes these IP addresses.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/concepts/reputation/warm-up-ip-addresses",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "warmup-marketing-only",
+      "provider": "sendgrid",
+      "claim": "Which email types need warmup",
+      "value": "Strict warmup is for marketing email; transactional email does not follow a warmup schedule",
+      "quote": "Warm up only applies to marketing email messaging. If you send transactional emails, don't focus on a strict IP warmup schedule. You can't control the rate at which transactional emails trigger.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/concepts/reputation/warm-up-ip-addresses",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "warmup-overflow",
+      "provider": "sendgrid",
+      "claim": "Automated warmup overflow and retries",
+      "value": "Warming IP sends across available IPs and stops at its hourly limit; needs another warm IP to handle overflow; messages retried up to 72 hours",
+      "quote": "When using automated warmup, you need at least one other warm IP address. This other IP address handles the overflow traffic from the IP address warming up. ... If you lack other available IP addresses, Twilio retries sending the messages for 72 hours.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/dedicated-ip-addresses",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "deliverability-insights-tabs",
+      "provider": "sendgrid",
+      "claim": "Deliverability Insights dashboard and data lag",
+      "value": "Four tabs: Overview, Mailbox Providers, Bounced & blocked, Spam & Unsubscribes; dashboards up to 48 hours behind real time; Event Webhook for real-time data",
+      "quote": "Deliverability Insights provides four view tabs ... Overview, Mailbox Providers, Bounced & blocked, Spam & Unsubscribes. ... Deliverability Insights data is not provided in real-time. You should expect your dashboards to be up to 48 hours behind real-time data. For real-time event data, you can use the Twilio SendGrid Event Webhook.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/deliverability-insights",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "deliverability-insights-metrics",
+      "provider": "sendgrid",
+      "claim": "Deliverability Insights overview metrics",
+      "value": "Processed, Delivered, Bounce & Blocked, Unique Opens",
+      "quote": "Processed: How much mail you tried to send. Delivered: How much of your mail actually got delivered. Bounce & Blocked: How much of your mail failed to deliver. Unique Opens: How much of your mail was opened.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/deliverability-insights",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "event-webhook-retry",
+      "provider": "sendgrid",
+      "claim": "Event Webhook retries and security",
+      "value": "Non-2xx responses are retried at increasing intervals for up to a rolling 24 hours; signature verification and OAuth verification are available",
+      "quote": "If your web server does not return a 2xx response type, SendGrid will retry the POST request until it receives a 2xx response or the maximum time has elapsed. All events are re-tried at increasing intervals for up to 24 hours after the event occurs. ... The Event Webhook allows you to verify that the POST requests are coming from SendGrid with either or both Signature Verification and OAuth Verification.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/tracking-events/getting-started-event-webhook",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "event-webhook-pii",
+      "provider": "sendgrid",
+      "claim": "Event Webhook PII warning",
+      "value": "Categories and Unique Arguments are stored as 'Not PII' and generally cannot be redacted or removed",
+      "quote": "Categories and Unique Arguments will be stored as a \"Not PII\" field and may be used for counting or other operations as SendGrid runs its systems. These fields generally cannot be redacted or removed.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/tracking-events/getting-started-event-webhook",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-validation-plans",
+      "provider": "sendgrid",
+      "claim": "Email Address Validation plan availability and key",
+      "value": "Available to Email API Pro and Premier accounts only; requires a separate API key with Email Address Validation permissions",
+      "quote": "Email Address Validation is available to Email API Pro and Premier level accounts only. ... Before you can use any of the Email Address Validation API endpoints, you need an API key with Email Address Validation permissions.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/managing-contacts/email-address-validation/real-time-email-address-validation-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-validation-realtime",
+      "provider": "sendgrid",
+      "claim": "Real-time Email Address Validation behaviour",
+      "value": "One address per request; 7 requests/second; verdicts Valid/Risky/Invalid; score 0–1; dashboard shows the past 30 days",
+      "quote": "The Real Time Email Address Validation API endpoint only accepts one email address at a time. ... The Real Time Email Address Validation API endpoint's rate limit is seven requests per second. ... This field contains one of three categories: \"Valid\", \"Risky\", or \"Invalid\". ... This number from 0 to 1 represents the likelihood the email address is valid ... This Validation dashboard gives you access to all the Real Time Email Address Validation results from the past 30 days",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/managing-contacts/email-address-validation/real-time-email-address-validation-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-validation-bulk",
+      "provider": "sendgrid",
+      "claim": "Bulk Email Address Validation behaviour",
+      "value": "Up to 1 million addresses or 50 MB CSV; about 350 addresses/second; results emailed as CSV; CSV needs one column headed emails",
+      "quote": "The Bulk Email Address Validation API allows you to asynchronously validate up to one million email addresses. ... the Bulk Email Address Validation API validates approximately 350 email addresses per second. ... The file must be less than 50MB and contain less than 1 million email addresses. ... There must be one column with the heading `emails`",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/managing-contacts/email-address-validation/bulk-email-address-validation-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-validation-checks",
+      "provider": "sendgrid",
+      "claim": "Email Address Validation checks and typo suggestions",
+      "value": "Checks: valid syntax, MX/A record, suspected disposable address, suspected role address, known bounces, suspected bounces; domain typo suggestion field",
+      "quote": "has_valid_address_syntax ... has_mx_or_a_record ... is_suspected_disposable_address ... is_suspected_role_address ... has_known_bounces ... has_suspected_bounces ... If a possible typo is detected, the `suggestion` field in the response contains a suggestion for the correct domain.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/managing-contacts/email-address-validation/real-time-email-address-validation-overview",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "smtp-setup",
+      "provider": "sendgrid",
+      "claim": "SMTP relay settings",
+      "value": "Host smtp.sendgrid.net; username 'apikey'; password is the API key; ports 25, 2525 or 587 (TLS) or 465 (SSL); TLS on 587 typically recommended",
+      "quote": "Set the server host in your email client or application to `smtp.sendgrid.net`. ... Set your username to the string `apikey`. ... Set your password to the API key generated in step one. ... For an unencrypted or a TLS connection, use port `25`, `2525`, or `587`. For a SSL connection, use port `465`. ... If you are unsure which port to use, a TLS connection on port 587 is typically recommended.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/integrating-with-the-smtp-api",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "smtp-limits",
+      "provider": "sendgrid",
+      "claim": "SMTP connection limits",
+      "value": "Up to 5,000 messages per SMTP connection; up to 10,000 concurrent connections from a single server",
+      "quote": "You may send up to 5k messages per SMTP connection. ... You may open up to 10k concurrent connections from a single server.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/integrating-with-the-smtp-api",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mail-send-limits",
+      "provider": "sendgrid",
+      "claim": "v3 Mail Send payload limits",
+      "value": "Total email size under 30 MB including attachments; max 1,000 recipients per request; custom arguments under 10,000 bytes; reply_to_list max 1,000",
+      "quote": "The total size of your email, including attachments, must be less than 30MB. ... The total number of recipients must be no more than 1,000. ... The total length of custom arguments must be less than 10,000 bytes. ... There is a limit of 1,000 reply_to_list emails per Mail Send request.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/api-reference/mail-send",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mail-send-rate",
+      "provider": "sendgrid",
+      "claim": "v3 Mail Send request rate",
+      "value": "Up to 10,000 requests per second; each email up to 1,000 recipients",
+      "quote": "There are rate limits on how frequently you can call the v3 Mail Send endpoint. You may make up to 10,000 requests per second to the endpoint. Each email you send may include up to 1000 recipients.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/v3-mail-send-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mail-send-plans",
+      "provider": "sendgrid",
+      "claim": "v3 Mail Send plan availability",
+      "value": "Available on all SendGrid pricing plans, subject to plan volume limits",
+      "quote": "The v3 Mail Send endpoint is available on all SendGrid pricing plans. The same plan based limitations on the volume of email you may send still apply to the v3 Mail Send endpoint.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/v3-mail-send-faq",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "api-rate-limits",
+      "provider": "sendgrid",
+      "claim": "API rate limit headers and 429 behaviour",
+      "value": "Each endpoint permits a fixed number of requests per refresh period; responses include X-RateLimit-Limit, X-RateLimit-Remaining and X-RateLimit-Reset; exceeding returns HTTP 429",
+      "quote": "Each Web API response includes rate-limit headers that indicate how many requests remain in the current refresh period. Each endpoint permits a fixed number of requests per refresh period. If you exceed that limit, the API returns an HTTP `429` (Too Many Requests) status code.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/rate-limits",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-activity-api",
+      "provider": "sendgrid",
+      "claim": "Email Activity API access and rate limit",
+      "value": "Requires purchasing additional email activity history; limited to 6 requests per minute; HTTP 429 on exceed",
+      "quote": "To gain access to the Email Activity Feed API, purchase additional email activity history. ... The limit is 6 requests per minute. If your integration exceeds this limit, the API returns an HTTP `429 too many requests` response.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/api-reference/email-activity",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-activity-feed",
+      "provider": "sendgrid",
+      "claim": "Email Activity Feed retention and export",
+      "value": "With the Email Activity history add-on the feed retains events up to 30 days; CSV export limited to the last one million events",
+      "quote": "If you purchase the Email Activity history add-on, the feed retains events for up to 30 days. ... You can only export the last one million events. If you purchased the Email Activity Feed add-on, you can export events up to 30 days, but limited to the last one million events.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/email-activity",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "email-activity-storage-us",
+      "provider": "sendgrid",
+      "claim": "Email Activity storage location and access exceptions",
+      "value": "Twilio stores all Email Activity data in the United States; reseller and extra-high-volume accounts cannot access the new Email Activity Feed",
+      "quote": "Reseller accounts and extra-high-volume accounts can't access the new Email Activity Feed. They can view Legacy Email Activity. ... Twilio stores all Email Activity data in the United States.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/email-activity",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affirmative-consent",
+      "provider": "sendgrid",
+      "claim": "Affirmative consent requirement",
+      "value": "Required for all non-transactional email; five principles: explicit permission, state identity and content, withdrawal method, retain proof, never transfer consent",
+      "quote": "Twilio SendGrid requires affirmative consent for all non-transactional emails. ... Obtain explicit permission from recipients where that permission was freely given, informed, and unambiguous. ... State your identity and email content to recipients. ... Provide an way for them to withdraw consent. ... Retain proof of consent. ... Never transfer consent to affiliates.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "deliverability-identify",
+      "provider": "sendgrid",
+      "claim": "Identifying yourself and offering opt-out",
+      "value": "Place company name in subject line, physical mailing address and phone in footer; subscription tracking inserts an unsubscribe link and maintains the unsubscribe list",
+      "quote": "Place your company name in the subject line of your email messages. ... Include your physical mailing address and phone number in your email footers. ... Subscription tracking inserts an unsubscribe link into all your emails and maintains the Unsubscribe list.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "deliverability-separate-streams",
+      "provider": "sendgrid",
+      "claim": "Separating marketing and transactional streams",
+      "value": "Separate marketing and transactional email streams; for example a subuser account with its own dedicated IP for marketing",
+      "quote": "Separate your email streams make a huge difference over the long run. ... To prevent this possible outcome, create a subuser account with an additional dedicated IP address for only your marketing email messages.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "deliverability-link-text",
+      "provider": "sendgrid",
+      "claim": "Click-tracking link text advice",
+      "value": "Use descriptive link text rather than the raw URL so click-tracked links do not look like phishing",
+      "quote": "This might resemble phishing emails and place these messages in the spam folder rather than the inbox. To get around this, use something descriptive for the link text rather than the link itself in your messages",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "deliverability-images",
+      "provider": "sendgrid",
+      "claim": "Hosting images and attachments",
+      "value": "Host images at public-facing URLs and link to hosted files rather than sending attachments",
+      "quote": "Host all images on a public-facing server for the HTML <img> tag. ... Link to hosted files rather than using attachments. ... This prevents a receiving email server from blocking your message or attachments.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "deliverability-thirdparty",
+      "provider": "sendgrid",
+      "claim": "Third-party deliverability troubleshooting tools recommended by SendGrid",
+      "value": "SendGrid points to isnotspam.com, mail-tester.com and SenderScore for troubleshooting deliverability",
+      "quote": "Some third-party services can provide some idea of how inbox providers analyze your emails: isnotspam.com, mail-tester.com ... Senderscore is another great resource you can use to get a good idea of how the internet email community ranks the IP address you send mail from.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "partner-program",
+      "provider": "sendgrid",
+      "claim": "Twilio Partner Program structure and referral incentives",
+      "value": "Application-based partner program with consulting and technology tracks; referral incentives are for top partner tiers",
+      "quote": "Twilio's Partner Program brings together businesses to help customers buy, design, build, launch, and scale customer engagement solutions. ... Receive referral incentives for identifying and introducing new customer opportunities to Twilio—exclusively for our top partner tiers.",
+      "source_url": "https://www.twilio.com/en-us/partners/become-a-partner",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "partner-referral-terms",
+      "provider": "sendgrid",
+      "claim": "Twilio Partner Referral Addendum terms",
+      "value": "10% of Minimum Spend Amount for a single-service closed opportunity; 15% for multi-service; max $500,000; order form term at least 12 months; minimum spend at least $25,000/year; paid within 90 days (multi-service 10% then 5% after adoption)",
+      "quote": "Twilio will pay Partner a \"Referral Fee\" as follows: (a) ten percent (10%) of the Minimum Spend Amount following the start date set forth in the applicable Order Form ... for a Closed Opportunity for each a single Twilio Service ... and (b) fifteen percent (15%) of the Minimum Spend Amount ... for a Closed Opportunity for multiple Twilio Services ... the Referral Fee will not exceed a maximum of five hundred thousand dollars ($500,000 USD); (y) the Order Form term must be at least twelve (12) months; and (z) the Minimum Spend Amount must be at least equal to twenty-five thousand dollars ($25,000 USD) per year. ... Twilio will pay Partner the applicable Referral Fee within ninety (90) days of the Order Form Start Date",
+      "source_url": "https://www.twilio.com/en-us/legal/twilio-partner-referral-addendum",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-public-affiliate",
+      "provider": "sendgrid",
+      "claim": "Whether an open self-serve affiliate program was found",
+      "value": "No open, public self-serve affiliate signup page was found on twilio.com or sendgrid.com when checked 2026-12-31; official referral incentives sit inside the application-based Twilio Partner Program",
+      "quote": "No open, public self-serve affiliate signup page was found on twilio.com or sendgrid.com when checked on 2026-12-31; official pages describe the application-based Twilio Partner Program and the Twilio Partner Referral Addendum.",
+      "source_url": "https://www.twilio.com/en-us/partners/become-a-partner",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "affiliate-thirdparty",
+      "provider": "sendgrid",
+      "claim": "Third-party directory listing for a SendGrid affiliate program",
+      "value": "CommissionDex lists a SendGrid affiliate program on the Impact network: 15% of customer spend for 12 months, 30-day cookie, $100 minimum payout (third-party directory, not confirmed on official Twilio/SendGrid pages)",
+      "quote": "Network: Impact ... 15% of customer spend for 12 months ... Cookie Duration 30 days ... Min. Payout $100 ... Approval medium",
+      "source_url": "https://commissiondex.com/programs/sendgrid/",
+      "checked_date": "2026-12-31"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.twilio.com/en-us/sendgrid",
+      "title": "SendGrid Email API and Email Marketing Campaigns | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/en-us/products/email-api/pricing",
+      "title": "Email API Pricing | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/en-us/products/email-api",
+      "title": "Twilio SendGrid Email API | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/en-us/products/marketing-campaigns/pricing",
+      "title": "Marketing Campaigns Pricing | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/ui/sending-email/deliverability",
+      "title": "Improve deliverability | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/how-to-set-up-domain-authentication",
+      "title": "Configure domain authentication | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/deliverability-insights",
+      "title": "Deliverability Insights | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/dedicated-ip-addresses",
+      "title": "Dedicated IP addresses | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/concepts/reputation/warm-up-ip-addresses",
+      "title": "Warm up an IP address | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/ui/managing-contacts/email-address-validation/real-time-email-address-validation-overview",
+      "title": "Real Time Email Address Validation Overview | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/ui/managing-contacts/email-address-validation/bulk-email-address-validation-overview",
+      "title": "Bulk Email Address Validation Overview | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/integrating-with-the-smtp-api",
+      "title": "Integrating with the SMTP API | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/rate-limits",
+      "title": "Rate Limits | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/api-reference/mail-send",
+      "title": "Mail Send API Overview | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/v3-mail-send-faq",
+      "title": "v3 Mail Send FAQ | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/api-reference/email-activity",
+      "title": "Email Activity | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/ui/analytics-and-reporting/email-activity",
+      "title": "Email Activity Feed | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/for-developers/tracking-events/getting-started-event-webhook",
+      "title": "Getting started with the Event Webhook | SendGrid Docs | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/en-us/partners/become-a-partner",
+      "title": "Build your business as a Twilio partner | Twilio",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.twilio.com/en-us/legal/twilio-partner-referral-addendum",
+      "title": "Twilio Partner Referral Addendum | Twilio (Last Updated: May 4, 2026)",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "url": "https://commissiondex.com/programs/sendgrid/",
+      "title": "CommissionDex — SendGrid Affiliate Program Overview (third-party directory, unverified)",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running Pace Calculator — Pace per KM &amp; Mile, Splits, Finish Time | Fieldnote</title>
+<meta name="description" content="Free running pace calculator: enter a distance (5K, 10K, half, marathon or custom) and a finish time or pace to get pace per km and per mile, speed in km/h and mph, and an even-pace split table.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/running-pace-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Running Pace Calculator — Pace per KM &amp; Mile, Splits, Finish Time | Fieldnote">
+<meta property="og:description" content="Free running pace calculator: enter a distance (5K, 10K, half, marathon or custom) and a finish time or pace to get pace per km and per mile, speed in km/h and mph, and an even-pace split table.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/running-pace-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Running Pace Calculator — Pace per KM &amp; Mile, Splits, Finish Time | Fieldnote">
+<meta name="twitter:description" content="Free running pace calculator: enter a distance (5K, 10K, half, marathon or custom) and a finish time or pace to get pace per km and per mile, speed in km/h and mph, and an even-pace split table.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:6px;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:auto}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input:disabled,select:disabled{background:#F3F0EA;color:#8A8F98;cursor:not-allowed}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.input-row-time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mode-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:6px}
+.mode-option{position:relative;display:block;min-width:0}
+.mode-option input{position:absolute;opacity:0;width:1px;height:1px}
+.mode-option span{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13.5px;font-weight:700;line-height:1.3;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 10px;background:#fff;color:var(--ink);cursor:pointer}
+.mode-option input:checked + span{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.mode-option input:focus-visible + span{outline:3px solid var(--teal);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note ul{margin:4px 0 0 18px;display:grid;gap:3px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.split-table td:first-child,table.split-table th:first-child{white-space:nowrap}
+table.split-table tr.partial td{font-style:italic;color:var(--muted)}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.card code{background:#F1EDE5;border-radius:5px;padding:1px 5px;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.status-line{font-size:13px;color:var(--muted);margin-top:10px;min-height:20px}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3,.input-row-time,.mode-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .wrap{padding:0 14px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 16px;font-size:14px}
+  h1{font-size:30px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,.cta-grid,.skip-link,.mode-row{display:none!important}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+  .panel,.card{border:1px solid #999;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free library</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Running Pace Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Running pace &amp; splits · No sign-up</div>
+      <h1>Running Pace Calculator</h1>
+      <p class="lede">Enter a distance and either your finish time or your pace to get pace per kilometer and per mile, speed in km/h and mph, and an even-pace split table for 5K, 10K, half marathon, marathon or any custom distance.</p>
+      <p class="hero-note">Results are even-pace estimates for planning and training — they assume no stops, hills or extra distance from weaving. Works entirely in your browser and runs offline; nothing is uploaded or saved.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your run</h2>
+          <p class="panel-sub">Results update as you type. Pick a distance, then enter a finish time or a pace.</p>
+
+          <div class="form-subhead">Distance</div>
+          <div class="field">
+            <label for="distance">Distance</label>
+            <select id="distance">
+              <option value="5k" selected>5K (5 km)</option>
+              <option value="10k">10K (10 km)</option>
+              <option value="half">Half marathon (21.0975 km)</option>
+              <option value="marathon">Marathon (42.195 km)</option>
+              <option value="custom">Custom distance</option>
+            </select>
+          </div>
+          <div class="input-row" id="custom-distance-row">
+            <div class="field">
+              <label for="custom-distance">Custom distance</label>
+              <input id="custom-distance" type="number" inputmode="decimal" step="0.01" min="0" value="10" placeholder="10" disabled>
+            </div>
+            <div class="field">
+              <label for="custom-unit">Distance unit</label>
+              <select id="custom-unit" disabled>
+                <option value="km" selected>Kilometers (km)</option>
+                <option value="mi">Miles (mi)</option>
+              </select>
+            </div>
+          </div>
+          <p class="hint" id="custom-hint" style="margin:-6px 0 14px">Choose <strong>Custom distance</strong> above to enter your own distance in kilometers or miles.</p>
+
+          <div class="form-subhead">What do you know?</div>
+          <div class="mode-row" role="radiogroup" aria-label="Input mode">
+            <label class="mode-option" for="mode-time"><input id="mode-time" type="radio" name="input-mode" value="time" checked><span>I know my finish time</span></label>
+            <label class="mode-option" for="mode-pace"><input id="mode-pace" type="radio" name="input-mode" value="pace"><span>I know my pace</span></label>
+          </div>
+
+          <div id="time-fields">
+            <div class="field">
+              <span class="field-label" id="time-label">Finish time (hours : minutes : seconds)</span>
+              <div class="input-row-time" role="group" aria-labelledby="time-label">
+                <div class="field">
+                  <label for="time-h">Hours</label>
+                  <input id="time-h" type="number" inputmode="numeric" step="1" min="0" max="48" value="0" placeholder="0">
+                </div>
+                <div class="field">
+                  <label for="time-m">Minutes</label>
+                  <input id="time-m" type="number" inputmode="numeric" step="1" min="0" max="59" value="25" placeholder="25">
+                </div>
+                <div class="field">
+                  <label for="time-s">Seconds</label>
+                  <input id="time-s" type="number" inputmode="numeric" step="1" min="0" max="59" value="0" placeholder="0">
+                </div>
+              </div>
+              <span class="hint">Leave hours blank for runs under an hour. Example: 25:00 is 0 hours, 25 minutes, 0 seconds.</span>
+            </div>
+          </div>
+
+          <div id="pace-fields" hidden>
+            <div class="field">
+              <span class="field-label" id="pace-label">Pace (minutes : seconds per unit)</span>
+              <div class="input-row-time" role="group" aria-labelledby="pace-label">
+                <div class="field">
+                  <label for="pace-m">Pace minutes</label>
+                  <input id="pace-m" type="number" inputmode="numeric" step="1" min="0" max="180" value="5" placeholder="5">
+                </div>
+                <div class="field">
+                  <label for="pace-s">Pace seconds</label>
+                  <input id="pace-s" type="number" inputmode="numeric" step="1" min="0" max="59" value="0" placeholder="0">
+                </div>
+                <div class="field">
+                  <label for="pace-unit">Pace per</label>
+                  <select id="pace-unit">
+                    <option value="km" selected>Kilometer (km)</option>
+                    <option value="mi">Mile (mi)</option>
+                  </select>
+                </div>
+              </div>
+              <span class="hint">Example: a 5:00 per km pace is 5 minutes, 0 seconds, per kilometer.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Split table</div>
+          <div class="field">
+            <label for="split-unit">Show splits per</label>
+            <select id="split-unit">
+              <option value="km" selected>Kilometer (km)</option>
+              <option value="mi">Mile (mi)</option>
+            </select>
+            <span class="hint">Every split is at the same even pace. The last row is marked partial when the distance does not divide evenly.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate pace</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your pace and splits</h2>
+          <p class="panel-sub" id="results-sub">For 5 km in 25:00 at an even pace.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note" id="note" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Finish time</div>
+              <div class="v" id="out-finish">—</div>
+              <div class="s" id="out-finish-sub">Even pace for the full distance</div>
+            </div>
+            <div class="stat">
+              <div class="k">Pace per km</div>
+              <div class="v" id="out-pace-km">—</div>
+              <div class="s" id="out-pace-km-sub">Minutes per kilometer</div>
+            </div>
+            <div class="stat">
+              <div class="k">Pace per mile</div>
+              <div class="v" id="out-pace-mi">—</div>
+              <div class="s" id="out-pace-mi-sub">Minutes per mile</div>
+            </div>
+            <div class="stat">
+              <div class="k">Speed</div>
+              <div class="v" id="out-speed">—</div>
+              <div class="s" id="out-speed-sub">Kilometers and miles per hour</div>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Running pace breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Distance</td><td class="num" id="bd-distance">—</td></tr>
+                <tr><td>Finish time</td><td class="num" id="bd-finish">—</td></tr>
+                <tr><td>Pace per kilometer</td><td class="num" id="bd-pace-km">—</td></tr>
+                <tr><td>Pace per mile</td><td class="num" id="bd-pace-mi">—</td></tr>
+                <tr><td>Speed</td><td class="num" id="bd-speed-kmh">—</td></tr>
+                <tr><td>Speed</td><td class="num" id="bd-speed-mph">—</td></tr>
+                <tr class="total"><td>Splits in table</td><td class="num" id="bd-splits">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="sec-head" style="margin:18px 0 8px">
+            <h3 style="font-size:19px">Even-pace splits</h3>
+            <span id="split-caption" style="font-size:13px;color:var(--muted)">Splits per kilometer</span>
+          </div>
+          <div class="table-scroll" style="margin-top:0">
+            <table class="data split-table" id="split-table">
+              <caption class="visually-hidden">Even-pace split table</caption>
+              <thead>
+                <tr><th scope="col">Split</th><th scope="col" class="num">Distance (km)</th><th scope="col" class="num">Distance (mi)</th><th scope="col" class="num">Split time</th><th scope="col" class="num">Cumulative time</th></tr>
+              </thead>
+              <tbody id="split-body">
+                <tr><td colspan="5">Enter a valid distance and time or pace to see splits.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <p class="status-line" id="copy-status" role="status"></p>
+          <p class="hint" style="margin-top:6px">Pace is rounded to the nearest second for display; the underlying math uses exact seconds. 1 mile = 1.609344 km. Results assume an even effort on a measured course — they are planning estimates, not medical or coaching advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the pace math works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1 — Convert the distance</h3>
+          <p>All distances are converted to kilometers first using <code>1 mile = 1.609344 km</code>. The standard presets are 5 km for a 5K, 10 km for a 10K, 21.0975 km for a half marathon and 42.195 km for a marathon.</p>
+          <p>Miles are then <code>distance (km) ÷ 1.609344</code>, so a 5K is 3.1069 miles and a marathon is 26.2188 miles.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2 — Pace from finish time</h3>
+          <p>Convert the finish time to seconds, then divide by distance: <code>pace per km = total seconds ÷ distance (km)</code> and <code>pace per mile = total seconds ÷ distance (mi)</code>. For example, 25:00 is 1,500 seconds, so a 5K at 25:00 is <code>1,500 ÷ 5 = 300 seconds = 5:00 per km</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3 — Finish time from pace</h3>
+          <p>Multiply the pace by the distance in the matching unit: <code>total seconds = pace per km × distance (km)</code> or <code>pace per mile × distance (mi)</code>. A 5:00 per km pace over a half marathon is <code>300 × 21.0975 = 6,329.25 seconds = 1:45:29</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4 — Speed and splits</h3>
+          <p>Speed is distance divided by time in hours: <code>km/h = distance (km) ÷ (total seconds ÷ 3,600)</code>, and <code>mph = distance (mi) ÷ (total seconds ÷ 3,600)</code>. Each split row is the split distance multiplied by the even pace; cumulative time adds those splits up to the finish.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — 5K in 25:00</h3>
+          <p>Distance: 5 km = 3.1069 mi. Pace: <code>1,500 ÷ 5 = 300 s = 5:00 /km</code>; per mile <code>1,500 ÷ 3.1069 = 482.8 s = 8:03 /mi</code>. Speed: <code>5 ÷ 0.4167 = 12.00 km/h</code> = <strong>7.46 mph</strong>. Splits per km: five rows of 5:00, cumulative 5:00, 10:00, 15:00, 20:00 and 25:00.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — 10 miles at 9:00 per mile</h3>
+          <p>Distance: 10 mi = 16.09344 km. Finish time: <code>540 × 10 = 5,400 s = 1:30:00</code>. Pace per km: <code>540 ÷ 1.609344 = 335.5 s = 5:36 /km</code>. Speed: <code>10 ÷ 1.5 = 6.67 mph</code> = <strong>10.73 km/h</strong>. Per-mile splits: ten rows of 9:00 up to 1:30:00.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>The run is at an even pace with no walking breaks, stops, hills or headwind — real races vary by kilometer.</li>
+            <li>Distances are the nominal course lengths; GPS watches often record slightly more from weaving and tangents.</li>
+            <li>Paces and times are rounded to the nearest second for display, so adding displayed splits may differ by a second from the displayed finish time.</li>
+            <li>Custom distances are limited to 200 km (124.3 mi) and finish times to 48 hours.</li>
+            <li>This tool gives arithmetic estimates for planning and training only; it is not medical, coaching or race-qualifying advice.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Training and planning printables</h2><span>From the Fieldnote free library</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Free library · No email required</div>
+          <h3>Browse the free Fieldnote printables</h3>
+          <p>Weekly planners, checklists and budgeting cheat sheets you can print and keep beside your training log. Everything in the free library downloads instantly with no sign-up.</p>
+          <div class="buy-row">
+            <a class="btn small" href="../free/index.html">Open the free library</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free web tool · Offline ready</div>
+          <h3>Plan the rest of your week</h3>
+          <p>Use the free weekly planner to block out easy runs, long runs and rest days, then come back to this pace calculator to check your target splits before race day.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/student-weekly-planner.html">See the weekly planner</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free library</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-tool">
+(function (root) {
+  "use strict";
+  var KM_PER_MILE = 1.609344;
+  var PRESETS = { "5k": 5, "10k": 10, "half": 21.0975, "marathon": 42.195 };
+  var MAX_DISTANCE_KM = 200;
+  var MAX_FINISH_SECONDS = 48 * 3600;
+
+  function isBlank(value) {
+    return value === null || value === undefined || (typeof value === "string" && value.trim() === "");
+  }
+  function toNumber(value) {
+    if (isBlank(value)) return NaN;
+    var n = typeof value === "number" ? value : Number(String(value).trim());
+    return isFinite(n) ? n : NaN;
+  }
+  function roundTo(x, digits) {
+    var f = Math.pow(10, digits);
+    return Math.round((x + Number.EPSILON * Math.abs(x)) * f) / f;
+  }
+  function pad2(n) {
+    return n < 10 ? "0" + n : String(n);
+  }
+  function formatClock(totalSeconds) {
+    if (typeof totalSeconds !== "number" || !isFinite(totalSeconds) || totalSeconds < 0) return null;
+    var total = Math.round(totalSeconds);
+    var h = Math.floor(total / 3600);
+    var m = Math.floor((total % 3600) / 60);
+    var s = total % 60;
+    if (h > 0) return h + ":" + pad2(m) + ":" + pad2(s);
+    return m + ":" + pad2(s);
+  }
+  function formatPace(seconds) {
+    if (typeof seconds !== "number" || !isFinite(seconds) || seconds <= 0) return null;
+    var total = Math.round(seconds);
+    var m = Math.floor(total / 60);
+    var s = total % 60;
+    return m + ":" + pad2(s);
+  }
+  function optionalNumber(raw, label, errors, opts) {
+    if (isBlank(raw)) return 0;
+    var n = toNumber(raw);
+    if (isNaN(n)) {
+      errors.push("Enter a valid number of " + label + ".");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      return null;
+    }
+    if (opts && opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage || (label.charAt(0).toUpperCase() + label.slice(1) + " must be " + opts.max + " or less."));
+      return null;
+    }
+    return n;
+  }
+
+  function calcTool(inputs) {
+    var src = inputs || {};
+    var errors = [];
+    var notes = [];
+    var distanceKey = src.distanceKey || "5k";
+    var customUnit = src.customUnit === "mi" ? "mi" : "km";
+    var inputMode = src.inputMode === "pace" ? "pace" : "time";
+    var paceUnit = src.paceUnit === "mi" ? "mi" : "km";
+    var splitUnit = src.splitUnit === "mi" ? "mi" : "km";
+
+    var distanceKm = null;
+    if (Object.prototype.hasOwnProperty.call(PRESETS, distanceKey)) {
+      distanceKm = PRESETS[distanceKey];
+    } else if (distanceKey === "custom") {
+      var custom = toNumber(src.customDistance);
+      if (isNaN(custom)) {
+        errors.push("Enter a custom distance as a number.");
+      } else if (custom <= 0) {
+        errors.push("Enter a custom distance greater than 0.");
+      } else {
+        var km = customUnit === "mi" ? custom * KM_PER_MILE : custom;
+        if (km < 0.01) {
+          errors.push("Enter a custom distance of at least 0.01 km (0.01 mi).");
+        } else if (km > MAX_DISTANCE_KM + 1e-9) {
+          errors.push("Enter a custom distance of 200 km (124.3 mi) or less.");
+        } else {
+          distanceKm = km;
+        }
+      }
+    } else {
+      errors.push("Choose a distance: 5K, 10K, half marathon, marathon or custom.");
+    }
+
+    var finishSeconds = null;
+    var paceInputSeconds = null;
+    if (inputMode === "time") {
+      var hours = optionalNumber(src.hours, "hours", errors, { max: 48, maxMessage: "Enter a finish time of 48 hours or less." });
+      var minutes = optionalNumber(src.minutes, "minutes", errors, { max: 59, maxMessage: "Minutes must be less than 60." });
+      var seconds = optionalNumber(src.seconds, "seconds", errors, { max: 59, maxMessage: "Seconds must be less than 60." });
+      if (hours !== null && minutes !== null && seconds !== null) {
+        var total = hours * 3600 + minutes * 60 + seconds;
+        if (total <= 0) {
+          errors.push("Enter a finish time greater than 0.");
+        } else if (total > MAX_FINISH_SECONDS) {
+          errors.push("Enter a finish time of 48 hours or less.");
+        } else {
+          finishSeconds = total;
+        }
+      }
+    } else {
+      var paceMinutes = optionalNumber(src.paceMinutes, "pace minutes", errors, { max: 180, maxMessage: "Pace minutes must be 180 or less." });
+      var paceSeconds = optionalNumber(src.paceSeconds, "pace seconds", errors, { max: 59, maxMessage: "Pace seconds must be less than 60." });
+      if (paceMinutes !== null && paceSeconds !== null) {
+        var paceTotal = paceMinutes * 60 + paceSeconds;
+        if (paceTotal <= 0) {
+          errors.push("Enter a pace greater than 0.");
+        } else {
+          paceInputSeconds = paceTotal;
+        }
+      }
+    }
+
+    var ok = errors.length === 0 && distanceKm !== null;
+    if (!ok) {
+      return {
+        ok: false,
+        errors: errors,
+        notes: notes,
+        inputMode: inputMode,
+        distanceKey: distanceKey,
+        splitUnit: splitUnit,
+        paceUnit: paceUnit,
+        distanceKm: null,
+        distanceMi: null,
+        totalSeconds: null,
+        pacePerKmSec: null,
+        pacePerMiSec: null,
+        speedKmh: null,
+        speedMph: null,
+        finishTime: null,
+        pacePerKm: null,
+        pacePerMi: null,
+        speedKmhText: null,
+        speedMphText: null,
+        distanceKmText: null,
+        distanceMiText: null,
+        splits: []
+      };
+    }
+
+    var distanceMi = distanceKm / KM_PER_MILE;
+    var totalSeconds;
+    var pacePerKmSec;
+    var pacePerMiSec;
+    if (inputMode === "time") {
+      totalSeconds = finishSeconds;
+      pacePerKmSec = totalSeconds / distanceKm;
+      pacePerMiSec = totalSeconds / distanceMi;
+    } else if (paceUnit === "mi") {
+      pacePerMiSec = paceInputSeconds;
+      pacePerKmSec = paceInputSeconds / KM_PER_MILE;
+      totalSeconds = pacePerMiSec * distanceMi;
+    } else {
+      pacePerKmSec = paceInputSeconds;
+      pacePerMiSec = paceInputSeconds * KM_PER_MILE;
+      totalSeconds = pacePerKmSec * distanceKm;
+    }
+    var speedKmh = distanceKm / (totalSeconds / 3600);
+    var speedMph = distanceMi / (totalSeconds / 3600);
+
+    var splitTotal = splitUnit === "mi" ? distanceMi : distanceKm;
+    var paceForSplit = splitUnit === "mi" ? pacePerMiSec : pacePerKmSec;
+    var full = Math.floor(splitTotal + 1e-9);
+    var splits = [];
+    for (var i = 1; i <= full; i++) {
+      var splitSec = paceForSplit;
+      var cumSec = i * paceForSplit;
+      splits.push({
+        index: i,
+        partial: false,
+        label: String(i) + (splitUnit === "mi" ? " mi" : " km"),
+        distanceKm: splitUnit === "mi" ? i * KM_PER_MILE : i,
+        distanceMi: splitUnit === "mi" ? i : i / KM_PER_MILE,
+        splitSeconds: roundTo(splitSec, 2),
+        cumulativeSeconds: roundTo(cumSec, 2),
+        splitTime: formatClock(splitSec),
+        cumulativeTime: formatClock(cumSec)
+      });
+    }
+    var remainder = splitTotal - full;
+    if (remainder > 1e-9) {
+      var partialSeconds = remainder * paceForSplit;
+      splits.push({
+        index: splits.length + 1,
+        partial: true,
+        label: "Finish (" + roundTo(remainder, 2).toFixed(2) + (splitUnit === "mi" ? " mi" : " km") + ")",
+        distanceKm: splitUnit === "mi" ? splitTotal * KM_PER_MILE : splitTotal,
+        distanceMi: splitUnit === "mi" ? splitTotal : splitTotal / KM_PER_MILE,
+        splitSeconds: roundTo(partialSeconds, 2),
+        cumulativeSeconds: roundTo(totalSeconds, 2),
+        splitTime: formatClock(partialSeconds),
+        cumulativeTime: formatClock(totalSeconds)
+      });
+      notes.push("The last split is partial because the distance does not divide evenly into whole " + (splitUnit === "mi" ? "miles" : "kilometers") + ".");
+    }
+
+    return {
+      ok: true,
+      errors: errors,
+      notes: notes,
+      inputMode: inputMode,
+      distanceKey: distanceKey,
+      splitUnit: splitUnit,
+      paceUnit: paceUnit,
+      distanceKm: roundTo(distanceKm, 4),
+      distanceMi: roundTo(distanceMi, 4),
+      totalSeconds: roundTo(totalSeconds, 2),
+      pacePerKmSec: roundTo(pacePerKmSec, 2),
+      pacePerMiSec: roundTo(pacePerMiSec, 2),
+      speedKmh: roundTo(speedKmh, 2),
+      speedMph: roundTo(speedMph, 2),
+      finishTime: formatClock(totalSeconds),
+      pacePerKm: formatPace(pacePerKmSec),
+      pacePerMi: formatPace(pacePerMiSec),
+      speedKmhText: roundTo(speedKmh, 2).toFixed(2) + " km/h",
+      speedMphText: roundTo(speedMph, 2).toFixed(2) + " mph",
+      distanceKmText: roundTo(distanceKm, 3).toFixed(3) + " km",
+      distanceMiText: roundTo(distanceMi, 3).toFixed(3) + " mi",
+      splits: splits
+    };
+  }
+
+  root.calcTool = calcTool;
+})(typeof window !== "undefined" ? window : globalThis);
+</script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var distanceEl = $("distance");
+  var customRow = $("custom-distance-row");
+  var customInput = $("custom-distance");
+  var customUnit = $("custom-unit");
+  var customHint = $("custom-hint");
+  var modeTime = $("mode-time");
+  var modePace = $("mode-pace");
+  var timeFields = $("time-fields");
+  var paceFields = $("pace-fields");
+  var timeH = $("time-h");
+  var timeM = $("time-m");
+  var timeS = $("time-s");
+  var paceM = $("pace-m");
+  var paceS = $("pace-s");
+  var paceUnit = $("pace-unit");
+  var splitUnit = $("split-unit");
+  var calcBtn = $("calc-btn");
+  var resetBtn = $("reset-btn");
+  var copyBtn = $("copy-btn");
+  var printBtn = $("print-btn");
+  var copyStatus = $("copy-status");
+  var resultMessage = $("result-message");
+  var noteEl = $("note");
+  var resultsSub = $("results-sub");
+  var outFinish = $("out-finish");
+  var outFinishSub = $("out-finish-sub");
+  var outPaceKm = $("out-pace-km");
+  var outPaceKmSub = $("out-pace-km-sub");
+  var outPaceMi = $("out-pace-mi");
+  var outPaceMiSub = $("out-pace-mi-sub");
+  var outSpeed = $("out-speed");
+  var outSpeedSub = $("out-speed-sub");
+  var bdDistance = $("bd-distance");
+  var bdFinish = $("bd-finish");
+  var bdPaceKm = $("bd-pace-km");
+  var bdPaceMi = $("bd-pace-mi");
+  var bdSpeedKmh = $("bd-speed-kmh");
+  var bdSpeedMph = $("bd-speed-mph");
+  var bdSplits = $("bd-splits");
+  var splitBody = $("split-body");
+  var splitCaption = $("split-caption");
+  var lastResult = null;
+
+  function currentInputs() {
+    return {
+      distanceKey: distanceEl.value,
+      customDistance: customInput.value,
+      customUnit: customUnit.value,
+      inputMode: modePace.checked ? "pace" : "time",
+      hours: timeH.value,
+      minutes: timeM.value,
+      seconds: timeS.value,
+      paceMinutes: paceM.value,
+      paceSeconds: paceS.value,
+      paceUnit: paceUnit.value,
+      splitUnit: splitUnit.value
+    };
+  }
+
+  function syncDistanceFields() {
+    var isCustom = distanceEl.value === "custom";
+    customInput.disabled = !isCustom;
+    customUnit.disabled = !isCustom;
+    customHint.style.display = isCustom ? "none" : "block";
+  }
+
+  function syncModeFields() {
+    var isPace = modePace.checked;
+    timeFields.hidden = isPace;
+    paceFields.hidden = !isPace;
+  }
+
+  function setDash() {
+    outFinish.textContent = "—";
+    outPaceKm.textContent = "—";
+    outPaceMi.textContent = "—";
+    outSpeed.textContent = "—";
+    outFinishSub.textContent = "Even pace for the full distance";
+    outPaceKmSub.textContent = "Minutes per kilometer";
+    outPaceMiSub.textContent = "Minutes per mile";
+    outSpeedSub.textContent = "Kilometers and miles per hour";
+    bdDistance.textContent = "—";
+    bdFinish.textContent = "—";
+    bdPaceKm.textContent = "—";
+    bdPaceMi.textContent = "—";
+    bdSpeedKmh.textContent = "—";
+    bdSpeedMph.textContent = "—";
+    bdSplits.textContent = "—";
+  }
+
+  function renderSplits(result) {
+    while (splitBody.firstChild) splitBody.removeChild(splitBody.firstChild);
+    if (!result.ok) {
+      var tr = document.createElement("tr");
+      var td = document.createElement("td");
+      td.colSpan = 5;
+      td.textContent = "Enter a valid distance and time or pace to see splits.";
+      tr.appendChild(td);
+      splitBody.appendChild(tr);
+      splitCaption.textContent = "Splits per " + (result.splitUnit === "mi" ? "mile" : "kilometer");
+      return;
+    }
+    result.splits.forEach(function (s) {
+      var row = document.createElement("tr");
+      if (s.partial) row.className = "partial";
+      var cells = [
+        { text: s.label, num: false },
+        { text: s.distanceKm.toFixed(3), num: true },
+        { text: s.distanceMi.toFixed(3), num: true },
+        { text: s.splitTime, num: true },
+        { text: s.cumulativeTime, num: true }
+      ];
+      cells.forEach(function (c) {
+        var td = document.createElement("td");
+        td.textContent = c.text;
+        if (c.num) td.className = "num";
+        row.appendChild(td);
+      });
+      splitBody.appendChild(row);
+    });
+    splitCaption.textContent = result.splits.length + " split" + (result.splits.length === 1 ? "" : "s") + " · even pace per " + (result.splitUnit === "mi" ? "mile" : "kilometer");
+  }
+
+  function render(result) {
+    lastResult = result;
+    if (!result.ok) {
+      setDash();
+      resultMessage.hidden = false;
+      resultMessage.innerHTML = "";
+      var strong = document.createElement("strong");
+      strong.textContent = "Check your inputs:";
+      resultMessage.appendChild(strong);
+      var ul = document.createElement("ul");
+      result.errors.forEach(function (e) {
+        var li = document.createElement("li");
+        li.textContent = e;
+        ul.appendChild(li);
+      });
+      resultMessage.appendChild(ul);
+      noteEl.hidden = true;
+      resultsSub.textContent = "Enter valid inputs to see your pace and splits.";
+      renderSplits(result);
+      return;
+    }
+    resultMessage.hidden = true;
+    resultMessage.innerHTML = "";
+    var distanceLabel = result.distanceKmText;
+    if (result.inputMode === "time") {
+      resultsSub.textContent = "For " + distanceLabel + " in " + result.finishTime + " at an even pace.";
+      outFinishSub.textContent = "Even pace over " + result.distanceKmText + " (" + result.distanceMiText + ")";
+      outPaceKmSub.textContent = "Minutes per kilometer";
+      outPaceMiSub.textContent = "Minutes per mile";
+    } else {
+      resultsSub.textContent = "For " + distanceLabel + " at " + (result.paceUnit === "mi" ? result.pacePerMi + " /mi" : result.pacePerKm + " /km") + ".";
+      outFinishSub.textContent = "Even pace over " + result.distanceKmText + " (" + result.distanceMiText + ")";
+      outPaceKmSub.textContent = "Minutes per kilometer";
+      outPaceMiSub.textContent = "Minutes per mile";
+    }
+    outFinish.textContent = result.finishTime;
+    outPaceKm.textContent = result.pacePerKm + " /km";
+    outPaceMi.textContent = result.pacePerMi + " /mi";
+    outSpeed.textContent = result.speedKmhText;
+    outSpeedSub.textContent = result.speedMphText;
+    bdDistance.textContent = result.distanceKmText + " · " + result.distanceMiText;
+    bdFinish.textContent = result.finishTime;
+    bdPaceKm.textContent = result.pacePerKm + " /km";
+    bdPaceMi.textContent = result.pacePerMi + " /mi";
+    bdSpeedKmh.textContent = result.speedKmhText;
+    bdSpeedMph.textContent = result.speedMphText;
+    bdSplits.textContent = String(result.splits.length);
+    if (result.notes.length) {
+      noteEl.hidden = false;
+      noteEl.textContent = result.notes.join(" ");
+    } else {
+      noteEl.hidden = true;
+      noteEl.textContent = "";
+    }
+    renderSplits(result);
+  }
+
+  function calculate() {
+    var result = window.calcTool(currentInputs());
+    render(result);
+    return result;
+  }
+
+  function copySummary() {
+    if (!lastResult || !lastResult.ok) {
+      copyStatus.textContent = "Fix the input errors first, then copy the result.";
+      return;
+    }
+    var r = lastResult;
+    var lines = [
+      "Fieldnote Running Pace Calculator",
+      "Distance: " + r.distanceKmText + " (" + r.distanceMiText + ")",
+      "Finish time: " + r.finishTime,
+      "Pace per km: " + r.pacePerKm + " /km",
+      "Pace per mile: " + r.pacePerMi + " /mi",
+      "Speed: " + r.speedKmhText + " (" + r.speedMphText + ")",
+      "Splits (" + r.splits.length + " per " + (r.splitUnit === "mi" ? "mile" : "km") + "):"
+    ];
+    r.splits.forEach(function (s) {
+      lines.push(s.label + "  " + s.splitTime + "  (cumulative " + s.cumulativeTime + ")");
+    });
+    var text = lines.join("\n");
+    function done(msg) { copyStatus.textContent = msg; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        done("Copied result to clipboard.");
+      }, function () {
+        fallbackCopy(text, done);
+      });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(ok ? "Copied result to clipboard." : "Copy is not available in this browser — select the result text to copy.");
+    } catch (err) {
+      done("Copy is not available in this browser — select the result text to copy.");
+    }
+  }
+
+  function resetExample() {
+    distanceEl.value = "5k";
+    customInput.value = "10";
+    customUnit.value = "km";
+    modeTime.checked = true;
+    modePace.checked = false;
+    timeH.value = "0";
+    timeM.value = "25";
+    timeS.value = "0";
+    paceM.value = "5";
+    paceS.value = "0";
+    paceUnit.value = "km";
+    splitUnit.value = "km";
+    copyStatus.textContent = "";
+    syncDistanceFields();
+    syncModeFields();
+    calculate();
+  }
+
+  [distanceEl, customInput, customUnit, modeTime, modePace, timeH, timeM, timeS, paceM, paceS, paceUnit, splitUnit].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", function () {
+      syncDistanceFields();
+      syncModeFields();
+      calculate();
+    });
+  });
+  calcBtn.addEventListener("click", calculate);
+  resetBtn.addEventListener("click", resetExample);
+  copyBtn.addEventListener("click", copySummary);
+  printBtn.addEventListener("click", function () { window.print(); });
+
+  syncDistanceFields();
+  syncModeFields();
+  calculate();
+})();
+</script>
+</body>
+</html>

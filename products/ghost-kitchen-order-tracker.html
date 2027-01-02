@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Kitchen Order Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A ghost kitchen order tracker for delivery orders, platform fees, recipe-level prep costs, menu pricing and daily profit — with automatic lookups, per-order fee math and a day-by-day profit view in one formula-driven workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/ghost-kitchen-order-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Ghost Kitchen Order Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A ghost kitchen order tracker for delivery orders, platform fees, recipe-level prep costs, menu pricing and daily profit — with automatic lookups, per-order fee math and a day-by-day profit view in one formula-driven workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/ghost-kitchen-order-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/ghost-kitchen-order-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ghost Kitchen Order Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A ghost kitchen order tracker for delivery orders, platform fees, recipe-level prep costs, menu pricing and daily profit — with automatic lookups, per-order fee math and a day-by-day profit view in one formula-driven workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Ghost Kitchen Order Tracker","description":"A ghost kitchen order tracker for delivery orders, platform fees, recipe-level prep costs, menu pricing and daily profit — with automatic lookups, per-order fee math and a day-by-day profit view in one formula-driven workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/ghost-kitchen-order-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/ghost-kitchen-order-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/ghost-kitchen-order-tracker.html","price":"14.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Excel to use it?","acceptedAnswer":{"@type":"Answer","text":"It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins."}},{"@type":"Question","name":"How are platform fees calculated?","acceptedAnswer":{"@type":"Answer","text":"Each platform on Platform fees has commission %, payment processing %, marketing/other % and a fixed fee per order. Effective fee % is the sum of the three percentages; the fixed fee is added once per order number, on its first line. An order's platform fee is net sales × effective fee % plus that fixed fee."}},{"@type":"Question","name":"What happens with multi-item orders?","acceptedAnswer":{"@type":"Answer","text":"Repeat the same order number on each line — one line per item. Platform fees apply to each line's net sales, and the fixed per-order fee is charged only on the first line of that order number. The completed-order count also counts the order once."}},{"@type":"Question","name":"How does prep cost reach Menu pricing?","acceptedAnswer":{"@type":"Answer","text":"Each component line on Prep costs has an Item ID, quantity per portion, unit cost and waste %. Cost including waste = quantity × unit cost × (1 + waste %). Menu pricing sums every component for the item's Item ID, then adds prep labor and packaging to get the total plate cost."}},{"@type":"Question","name":"Why does an item show \"Review\"?","acceptedAnswer":{"@type":"Answer","text":"Menu pricing compares each item's margin % with your target contribution margin % (65% by default, set on Instructions). Anything below the target is flagged \"Review\", and the price at target food cost column shows what the item would need to sell for at your target food cost %."}},{"@type":"Question","name":"Which orders count in Daily profit?","acceptedAnswer":{"@type":"Answer","text":"Only lines with status Completed. Cancelled and refunded orders stay in the Order log for history but are excluded from sales, fees, costs and profit in the daily view and the completed-order snapshot."}},{"@type":"Question","name":"Are the example rows real data?","acceptedAnswer":{"@type":"Answer","text":"No. All platform names, fee rates, menu items, recipes, unit costs, orders, discounts, customer labels and dates are fictional sample data for illustration. The sample fee rates are not real marketplace quotes. Delete them before adding your own."}},{"@type":"Question","name":"Is this accounting or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook is a planning and record-keeping template, not accounting, tax, legal or food-safety advice. Check your platform contracts, tax treatment and food-safety requirements with a qualified professional in your area."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Ghost Kitchen Order Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Ghost Kitchen Order Tracker</h1>
+        <p class="lede">A ghost kitchen order tracker for delivery orders, platform fees, recipe-level prep costs, menu pricing and daily profit — with automatic lookups, per-order fee math and a day-by-day profit view in one formula-driven workbook.</p>
+        <ul class="checks">
+          <li>6 sheets: Instructions, Order log, Platform fees, Prep costs, Menu pricing, Daily profit</li>
+          <li>Automatic Order line, Platform, Prep and Item IDs built from ROW()</li>
+          <li>Platform fees: commission, payment processing, marketing/other and fixed fee per order, with effective fee % and fee on a $25 order</li>
+          <li>Order log: platform and menu lookups, gross and net sales, per-order platform fees (fixed fee charged once per order number), prep cost, labor, packaging, total costs, profit and margin %</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$14<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="ghost-kitchen-order-tracker" disabled data-checkout-url="https://buy.stripe.com/00w7sM1IZ6Zf8tucwg3ZK3n">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/ghost-kitchen-order-tracker.png" alt="Ghost Kitchen Order Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Ghost kitchen operators, virtual brands and commissary kitchens, food trucks with delivery and pickup, small restaurants adding online ordering, multi-brand delivery kitchens, and anyone who wants to see what each order actually earns after platform fees, food cost, labor and packaging.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>a one-page guide, editable settings (as-of date, target food cost %, target contribution margin %, currency), sheet guide, formula notes, a self-check table with expected values for the sample rows, and a plain-language disclaimer</p>
+        </div>
+        <div class="card">
+          <h3>Order log</h3>
+          <p>200 order-line rows: automatic Order line ID, order number, date, platform dropdown, platform lookup, status dropdown, item dropdown, menu item lookup, quantity, menu price lookup, gross sales, discount, net sales, effective fee %, platform fees (fixed fee once per order), prep cost, prep labor, packaging, total costs, profit, margin %, completed-order count flag and notes, plus eight summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Platform fees</h3>
+          <p>12 platform rows: automatic Platform ID, platform name, commission %, payment processing %, marketing/other %, fixed fee per order, effective fee %, fee on a $25 order and notes, plus four summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Prep costs</h3>
+          <p>60 component rows: automatic Prep ID, Item ID dropdown, menu item lookup, component, quantity per portion, unit dropdown, unit cost, cost per portion, waste %, cost including waste and supplier notes, plus four summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Menu pricing</h3>
+          <p>20 menu-item rows: automatic Item ID, menu item, category dropdown, menu price, prep cost per portion (summed from Prep costs), prep labor, packaging, total plate cost, food cost %, gross margin, margin %, target margin %, margin status (OK / Review), price at target food cost, status dropdown and notes, plus six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Daily profit</h3>
+          <p>31 dated rows: day label, completed orders, items sold, gross sales, discounts, net sales, platform fees, prep cost, prep labor, packaging, total costs, profit, margin % and average profit per order, plus eight month-summary tiles</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A delivery-first kitchen makes money one order at a time, and the margin disappears in the details: a 25% marketplace commission plus processing plus a fixed fee, a combo priced below its real plate cost, packaging that was never counted, a discount that quietly ate the profit on the whole ticket. Most kitchens track this across a marketplace dashboard, a supplier invoice and a notes app — so the daily picture stays fuzzy. This workbook connects all of it in one Excel file so every fee, cost, margin and daily total updates as you type.</p>
+<p>Start with <strong>Platform fees</strong> and list each marketplace or ordering channel you sell through — delivery marketplaces, your own website, phone and walk-in, catering invoices — with commission %, payment processing %, marketing or other %, and any fixed fee per order. The effective fee % and the fee on a $25 order calculate automatically, and every order looks these rates up by Platform ID.</p>
+<p><strong>Menu pricing</strong> holds up to 20 menu items. Enter the menu price, prep labor per portion and packaging cost per portion; the prep cost per portion pulls from Prep costs by Item ID. Plate cost, food cost %, gross margin, margin % and a price at target food cost fill in automatically, and any item below your target margin is flagged &quot;Review&quot; so you can see at a glance which item needs a price change.</p>
+<p><strong>Prep costs</strong> is the recipe-cost sheet: up to 60 component lines with item, component, quantity per portion, unit, unit cost and waste %. Cost per portion and cost including waste calculate for every line and feed Menu pricing by Item ID.</p>
+<p><strong>Order log</strong> holds up to 200 order lines. Log the order number, date, platform, status, item, quantity and any discount; the platform name, menu price, gross sales, net sales, effective fee %, platform fees, prep cost, prep labor, packaging, total costs, profit and margin fill in. Repeat the same order number for multi-item orders — the fixed per-order fee is charged once on the first line, not once per item. Cancelled and refunded orders stay in the log for history but are excluded from the completed-order totals.</p>
+<p><strong>Daily profit</strong> turns completed orders into a 31-day view: orders, items sold, gross sales, discounts, net sales, platform fees, prep cost, prep labor, packaging, total costs, profit, margin % and average profit per order, with month summary tiles for net sales, profit, orders, average order profit, best day, fees, costs and overall margin.</p>
+<h3>How it works</h3>
+<p>Each working sheet starts with fictional example rows shaded in yellow and labelled as sample data, so every lookup, fee, cost, margin and daily total is alive on day one. Delete the sample rows and add your own data; the blank rows below them already contain the formulas, number formats and dropdown validation.</p>
+<p>Dropdowns keep entries consistent across sheets: platform IDs, item IDs, order statuses, menu categories, units and item statuses. Cross-sheet lookups use INDEX/MATCH-style VLOOKUP wrapped in IFERROR so an unrecognised ID shows a blank or zero instead of an error. Every calculated cell is a live formula, not a pasted number. No macros, no external links, no add-ins. Update the settings on Instructions whenever your targets or review month change.</p>
+<h3>Good for</h3>
+<p>Ghost kitchen operators, virtual brands and commissary kitchens, food trucks with delivery and pickup, small restaurants adding online ordering, multi-brand delivery kitchens, and anyone who wants to see what each order actually earns after platform fees, food cost, labor and packaging.</p>
+<p><strong>A note on the sample data:</strong> the platform names, fee rates, menu items, recipes, unit costs, orders, discounts, customer labels and dates are fictional sample data for illustration only. The sample fee rates are not quotes from any marketplace — enter the rates from your own contracts and statements. This workbook is a planning and record-keeping template, not accounting, tax, legal or food-safety advice; confirm your platform contracts, tax treatment and food-safety obligations with a qualified professional in your area.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Excel to use it?</h3>
+          <p>It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins.</p>
+        </div>
+        <div class="qa">
+          <h3>How are platform fees calculated?</h3>
+          <p>Each platform on Platform fees has commission %, payment processing %, marketing/other % and a fixed fee per order. Effective fee % is the sum of the three percentages; the fixed fee is added once per order number, on its first line. An order&#39;s platform fee is net sales × effective fee % plus that fixed fee.</p>
+        </div>
+        <div class="qa">
+          <h3>What happens with multi-item orders?</h3>
+          <p>Repeat the same order number on each line — one line per item. Platform fees apply to each line&#39;s net sales, and the fixed per-order fee is charged only on the first line of that order number. The completed-order count also counts the order once.</p>
+        </div>
+        <div class="qa">
+          <h3>How does prep cost reach Menu pricing?</h3>
+          <p>Each component line on Prep costs has an Item ID, quantity per portion, unit cost and waste %. Cost including waste = quantity × unit cost × (1 + waste %). Menu pricing sums every component for the item&#39;s Item ID, then adds prep labor and packaging to get the total plate cost.</p>
+        </div>
+        <div class="qa">
+          <h3>Why does an item show &quot;Review&quot;?</h3>
+          <p>Menu pricing compares each item&#39;s margin % with your target contribution margin % (65% by default, set on Instructions). Anything below the target is flagged &quot;Review&quot;, and the price at target food cost column shows what the item would need to sell for at your target food cost %.</p>
+        </div>
+        <div class="qa">
+          <h3>Which orders count in Daily profit?</h3>
+          <p>Only lines with status Completed. Cancelled and refunded orders stay in the Order log for history but are excluded from sales, fees, costs and profit in the daily view and the completed-order snapshot.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the example rows real data?</h3>
+          <p>No. All platform names, fee rates, menu items, recipes, unit costs, orders, discounts, customer labels and dates are fictional sample data for illustration. The sample fee rates are not real marketplace quotes. Delete them before adding your own.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or tax advice?</h3>
+          <p>No. The workbook is a planning and record-keeping template, not accounting, tax, legal or food-safety advice. Check your platform contracts, tax treatment and food-safety requirements with a qualified professional in your area.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mulch &amp; Soil Calculator — Cubic Yards, Bags &amp; Depth Guide | Fieldnote</title>
+<meta name="description" content="Free mulch and soil calculator for garden beds and planters: enter a rectangle or circle bed, depth and bag size to get area, cubic feet, cubic yards, bags needed and depth guidance. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/mulch-soil-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Mulch &amp; Soil Calculator — Cubic Yards, Bags &amp; Depth Guide | Fieldnote">
+<meta property="og:description" content="Free mulch and soil calculator for garden beds and planters: enter a rectangle or circle bed, depth and bag size to get area, cubic feet, cubic yards, bags needed and depth guidance. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/mulch-soil-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mulch &amp; Soil Calculator — Cubic Yards, Bags &amp; Depth Guide | Fieldnote">
+<meta name="twitter:description" content="Free mulch and soil calculator for garden beds and planters: enter a rectangle or circle bed, depth and bag size to get area, cubic feet, cubic yards, bags needed and depth guidance. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.form-subhead:first-of-type{margin-top:0;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input[type="number"]:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input[type="number"]:disabled{background:#F1EDE5;color:var(--muted);cursor:not-allowed}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 15px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.seg-row{display:flex;flex-wrap:wrap;gap:8px}
+.seg{position:relative;display:inline-flex}
+.seg-input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.seg-label{font-size:14.5px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 16px;cursor:pointer;line-height:1.3;user-select:none}
+.seg-label:hover{border-color:var(--teal)}
+.seg-input:checked + .seg-label{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.seg-input:focus-visible + .seg-label{outline:3px solid var(--teal);outline-offset:2px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card p + p{margin-top:8px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 16px;font-size:14px}
+}
+@media print{
+  .site-header,.crumbs,.site-footer,.btn-row,.preset-row,.skip-link,.cta-grid,.tool-hero .hero-note{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .panel,.card{break-inside:avoid;border-color:#999}
+  .tool-grid,.explain-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Mulch &amp; Soil Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Mulch &amp; soil calculator · No sign-up</div>
+      <h1>Mulch &amp; Soil Calculator</h1>
+      <p class="lede">Work out how much mulch, topsoil or compost a garden bed or planter needs. Choose a rectangle or circle bed, enter its dimensions, depth and bag size to get the area, volume in cubic feet and cubic yards, and the number of bags to buy — with depth guidance for mulch versus soil.</p>
+      <p class="hero-note">Estimates only: bag sizes and settling vary, so check the bag label and round up. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your bed</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="form-subhead">What are you spreading?</div>
+          <div class="seg-row" role="radiogroup" aria-label="Material">
+            <span class="seg">
+              <input class="seg-input" type="radio" name="use" id="use-mulch" value="mulch" checked>
+              <label class="seg-label" for="use-mulch">Mulch</label>
+            </span>
+            <span class="seg">
+              <input class="seg-input" type="radio" name="use" id="use-soil" value="soil">
+              <label class="seg-label" for="use-soil">Soil / topsoil</label>
+            </span>
+          </div>
+          <p class="hint" id="use-hint" style="margin-top:8px">Mulch: spread 2–4 in deep (3 in is typical). Keep mulch a couple of inches away from trunks and stems.</p>
+
+          <div class="form-subhead">Bed shape</div>
+          <div class="seg-row" role="radiogroup" aria-label="Bed shape">
+            <span class="seg">
+              <input class="seg-input" type="radio" name="shape" id="shape-rectangle" value="rectangle" checked>
+              <label class="seg-label" for="shape-rectangle">Rectangle</label>
+            </span>
+            <span class="seg">
+              <input class="seg-input" type="radio" name="shape" id="shape-circle" value="circle">
+              <label class="seg-label" for="shape-circle">Circle</label>
+            </span>
+          </div>
+
+          <div id="rect-fields" style="margin-top:14px">
+            <div class="input-row">
+              <div class="field">
+                <label for="length">Length (ft)</label>
+                <input id="length" type="number" inputmode="decimal" step="0.1" min="0" value="10" placeholder="10">
+              </div>
+              <div class="field">
+                <label for="width">Width (ft)</label>
+                <input id="width" type="number" inputmode="decimal" step="0.1" min="0" value="4" placeholder="4">
+              </div>
+            </div>
+          </div>
+
+          <div id="circle-fields" style="margin-top:14px" hidden>
+            <div class="field">
+              <label for="diameter">Diameter (ft)</label>
+              <input id="diameter" type="number" inputmode="decimal" step="0.1" min="0" value="6" placeholder="6">
+              <span class="hint">Measure across the widest part of the circle. Area = π × (diameter ÷ 2)².</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:14px">
+            <label for="depth">Depth (in)</label>
+            <input id="depth" type="number" inputmode="decimal" step="0.1" min="0" value="3" placeholder="3">
+            <div class="preset-row" style="margin-top:6px" role="group" aria-label="Depth presets">
+              <button type="button" class="preset-btn" data-depth="2" aria-pressed="false">2 in</button>
+              <button type="button" class="preset-btn" data-depth="3" aria-pressed="true">3 in</button>
+              <button type="button" class="preset-btn" data-depth="4" aria-pressed="false">4 in</button>
+              <button type="button" class="preset-btn" data-depth="6" aria-pressed="false">6 in</button>
+            </div>
+            <span class="hint" id="depth-hint">Typical mulch depth is 3 in. Soil for new beds is usually 4–6 in.</span>
+          </div>
+
+          <div class="field" style="margin-top:14px">
+            <label for="bag-size">Bag size (cu ft per bag)</label>
+            <input id="bag-size" type="number" inputmode="decimal" step="0.1" min="0.1" value="2" placeholder="2">
+            <div class="preset-row" style="margin-top:6px" role="group" aria-label="Bag size presets">
+              <button type="button" class="preset-btn" data-bag="1.5" aria-pressed="false">1.5 cu ft</button>
+              <button type="button" class="preset-btn" data-bag="2" aria-pressed="true">2 cu ft</button>
+              <button type="button" class="preset-btn" data-bag="3" aria-pressed="false">3 cu ft</button>
+            </div>
+            <span class="hint">Check the bag label — bagged mulch and soil commonly come in 1.5, 2 or 3 cu ft bags. Bulk delivery is sold by the cubic yard.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <div class="note" id="copy-note" hidden></div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your estimate</h2>
+          <p class="panel-sub" id="results-sub">For a 10 ft × 4 ft rectangle bed at 3 in deep, using 2 cu ft bags.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat">
+              <div class="k">Bed area</div>
+              <div class="v" id="out-area">—</div>
+              <div class="s" id="out-area-sub">square feet</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Bags needed</div>
+              <div class="v" id="out-bags">—</div>
+              <div class="s" id="out-bags-sub">rounded up to whole bags</div>
+            </div>
+            <div class="stat">
+              <div class="k">Volume</div>
+              <div class="v" id="out-cuyd">—</div>
+              <div class="s" id="out-cuyd-sub">cubic yards</div>
+            </div>
+            <div class="stat">
+              <div class="k">Volume</div>
+              <div class="v" id="out-cuft">—</div>
+              <div class="s" id="out-cuft-sub">cubic feet</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note" hidden></div>
+          <div class="note warn" id="depth-warning" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Mulch and soil calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Bed shape</td><td class="num" id="bd-shape">—</td></tr>
+                <tr><td id="bd-dims-label">Dimensions</td><td class="num" id="bd-dims">—</td></tr>
+                <tr><td>Area</td><td class="num" id="bd-area">—</td></tr>
+                <tr><td>Depth</td><td class="num" id="bd-depth">—</td></tr>
+                <tr><td>Volume (cu ft)</td><td class="num" id="bd-cuft">—</td></tr>
+                <tr><td>Volume (cu yd)</td><td class="num" id="bd-cuyd">—</td></tr>
+                <tr><td>Bag size</td><td class="num" id="bd-bag">—</td></tr>
+                <tr class="total"><td>Bags needed (rounded up)</td><td class="num" id="bd-bags">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note" id="worked-note" hidden></div>
+          <p class="hint" style="margin-top:10px">Depth guidance is general gardening guidance, not professional landscaping or soil advice. Local conditions, bag settling and spillage vary — buy a little extra for safety.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the mulch &amp; soil math works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Area of the bed</h3>
+          <p><strong>Rectangle:</strong> area (sq ft) = length × width.</p>
+          <p><strong>Circle:</strong> area (sq ft) = π × (diameter ÷ 2)². Measure the diameter across the widest part of the bed.</p>
+        </div>
+        <div class="card">
+          <h3>Volume in cubic feet and cubic yards</h3>
+          <p>Convert depth from inches to feet by dividing by 12, then multiply by area: volume (cu ft) = area × (depth ÷ 12).</p>
+          <p>There are 27 cubic feet in a cubic yard, so volume (cu yd) = volume (cu ft) ÷ 27. Bulk mulch and soil is usually ordered in cubic yards.</p>
+        </div>
+        <div class="card">
+          <h3>Bags needed</h3>
+          <p>Bags needed = volume (cu ft) ÷ bag size (cu ft), rounded <em>up</em> to the next whole bag. The decimal result is shown in the breakdown so you can see how much the rounding adds.</p>
+          <p>Example: 10 cu ft ÷ 2 cu ft per bag = 5 bags exactly. 10 cu ft ÷ 3 cu ft per bag = 3.33, so buy 4 bags.</p>
+        </div>
+        <div class="card">
+          <h3>Depth guidance by use</h3>
+          <ul>
+            <li><strong>Mulch:</strong> 2–4 in deep, with 3 in a good default. Keep mulch a couple of inches back from trunks, stems and walls.</li>
+            <li><strong>Soil / topsoil:</strong> 4–6 in for new beds and lawns; 2–3 in for top-dressing or leveling low spots.</li>
+            <li><strong>Too deep:</strong> more than 4 in of mulch can keep water and air from reaching roots. More than 6 in of soil is usually only needed for raised beds or fill — check your plan.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — rectangle mulch bed</h3>
+          <p>A 10 ft × 4 ft bed at 3 in deep with 2 cu ft bags:</p>
+          <ul>
+            <li>Area = 10 × 4 = <strong>40 sq ft</strong></li>
+            <li>Volume = 40 × (3 ÷ 12) = 40 × 0.25 = <strong>10 cu ft</strong></li>
+            <li>Cubic yards = 10 ÷ 27 = <strong>0.37 cu yd</strong></li>
+            <li>Bags = 10 ÷ 2 = 5.00 → <strong>5 bags</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — circle soil bed</h3>
+          <p>A 6 ft diameter circular bed at 6 in deep with 1.5 cu ft bags:</p>
+          <ul>
+            <li>Radius = 6 ÷ 2 = 3 ft; area = π × 3² = <strong>28.27 sq ft</strong></li>
+            <li>Volume = 28.27 × (6 ÷ 12) = <strong>14.14 cu ft</strong></li>
+            <li>Cubic yards = 14.14 ÷ 27 = <strong>0.52 cu yd</strong></li>
+            <li>Bags = 14.14 ÷ 1.5 = 9.42 → <strong>10 bags</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Plan the bed before you buy the bags</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $9</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Keep receipts, purchase dates and warranty dates for your tools, appliances and garden gear in one formula-driven Excel workbook — handy when a new tool or a warranty claim comes up.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote planner · Garden season</div>
+          <h3>Garden Planner &amp; Planting Calendar</h3>
+          <p>Map beds, plan what to plant and keep a season calendar so mulch, soil and planting days line up with the rest of your garden plan.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../products/garden-planner-planting-calendar.html">View the garden planner</a>
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  inputs = inputs || {};
+  var errors = [];
+  function parseNumber(raw, label, allowZero) {
+    if (raw === null || raw === undefined) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var text = String(raw).trim();
+    if (text === "") {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var value = Number(text);
+    if (!isFinite(value) || isNaN(value)) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be a number.");
+      return null;
+    }
+    if (value < 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " cannot be negative.");
+      return null;
+    }
+    if (!allowZero && value === 0) {
+      errors.push(label.charAt(0).toUpperCase() + label.slice(1) + " must be greater than 0.");
+      return null;
+    }
+    return value;
+  }
+
+  var shape = inputs.shape === undefined || inputs.shape === null || inputs.shape === "" ? "rectangle" : String(inputs.shape).toLowerCase();
+  if (shape !== "rectangle" && shape !== "circle") {
+    errors.push("Choose a bed shape: rectangle or circle.");
+  }
+  var use = inputs.use === undefined || inputs.use === null || inputs.use === "" ? "mulch" : String(inputs.use).toLowerCase();
+  if (use !== "mulch" && use !== "soil") {
+    errors.push("Choose a material: mulch or soil.");
+  }
+
+  var length = null, width = null, diameter = null;
+  if (shape === "rectangle") {
+    length = parseNumber(inputs.length, "length in feet", true);
+    width = parseNumber(inputs.width, "width in feet", true);
+  } else if (shape === "circle") {
+    diameter = parseNumber(inputs.diameter, "diameter in feet", true);
+  }
+  var depth = parseNumber(inputs.depth, "depth in inches", true);
+  var bagSize = parseNumber(inputs.bagSize, "bag size in cubic feet", false);
+
+  var guidance = {
+    mulch: {
+      label: "Mulch",
+      range: "2–4 in deep (3 in typical)",
+      note: "Spread mulch 2–4 inches deep, keeping it a couple of inches away from trunks, stems and walls. More than 4 inches can keep water and air from reaching roots."
+    },
+    soil: {
+      label: "Soil / topsoil",
+      range: "4–6 in for new beds; 2–3 in for top-dressing",
+      note: "Use 4–6 inches of soil for new beds and lawns, or 2–3 inches to top-dress and level low spots. Raised beds and fill projects may need more — check your plan."
+    }
+  };
+
+  if (errors.length) {
+    return {
+      ok: false,
+      errors: errors,
+      shape: shape,
+      use: use,
+      areaSqFt: null,
+      volumeCuFt: null,
+      volumeCuYd: null,
+      bagSizeCuFt: null,
+      bagsExact: null,
+      bagsNeeded: null,
+      depthIn: null,
+      depthGuidance: guidance[use] || guidance.mulch,
+      depthStatus: null
+    };
+  }
+
+  var area = shape === "rectangle" ? length * width : Math.PI * Math.pow(diameter / 2, 2);
+  var volumeCuFt = area * (depth / 12);
+  var volumeCuYd = volumeCuFt / 27;
+  var bagsExact = volumeCuFt / bagSize;
+  var bagsNeeded = volumeCuFt === 0 ? 0 : Math.ceil(bagsExact - 1e-9);
+
+  var depthStatus;
+  if (use === "mulch") {
+    if (depth < 2) depthStatus = "below";
+    else if (depth <= 4) depthStatus = "within";
+    else depthStatus = "above";
+  } else {
+    if (depth < 2) depthStatus = "below";
+    else if (depth < 4) depthStatus = "topdress";
+    else if (depth <= 6) depthStatus = "within";
+    else depthStatus = "above";
+  }
+
+  return {
+    ok: true,
+    errors: [],
+    shape: shape,
+    use: use,
+    length: length,
+    width: width,
+    diameter: diameter,
+    depthIn: depth,
+    bagSizeCuFt: bagSize,
+    areaSqFt: area,
+    volumeCuFt: volumeCuFt,
+    volumeCuYd: volumeCuYd,
+    bagsExact: bagsExact,
+    bagsNeeded: bagsNeeded,
+    depthGuidance: guidance[use],
+    depthStatus: depthStatus
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  function round2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+  function fmtNum(x, digits) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    return Number(x).toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+  function fmtTrim(x) {
+    if (x === null || x === undefined || !isFinite(x)) return "—";
+    var r = Math.round(x * 100) / 100;
+    return String(r);
+  }
+
+  var useRadios = Array.prototype.slice.call(document.querySelectorAll('input[name="use"]'));
+  var shapeRadios = Array.prototype.slice.call(document.querySelectorAll('input[name="shape"]'));
+  var depthPresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-depth]"));
+  var bagPresets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn[data-bag]"));
+  var lengthEl = $("length"), widthEl = $("width"), diameterEl = $("diameter"), depthEl = $("depth"), bagEl = $("bag-size");
+  var msgEl = $("result-message"), guidanceNote = $("guidance-note"), depthWarning = $("depth-warning");
+  var workedNote = $("worked-note"), copyNote = $("copy-note");
+  var lastResult = null;
+
+  function currentUse() {
+    for (var i = 0; i < useRadios.length; i++) if (useRadios[i].checked) return useRadios[i].value;
+    return "mulch";
+  }
+  function currentShape() {
+    for (var i = 0; i < shapeRadios.length; i++) if (shapeRadios[i].checked) return shapeRadios[i].value;
+    return "rectangle";
+  }
+  function setPressed(buttons, attr, value) {
+    buttons.forEach(function (btn) {
+      var active = Math.abs(parseFloat(btn.getAttribute(attr)) - value) < 1e-9;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+  function showErrors(errors) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+  }
+  function setBlankResults() {
+    ["out-area", "out-bags", "out-cuyd", "out-cuft", "bd-shape", "bd-dims", "bd-area", "bd-depth", "bd-cuft", "bd-cuyd", "bd-bag", "bd-bags"].forEach(function (id) {
+      $(id).textContent = "—";
+    });
+    guidanceNote.hidden = true;
+    depthWarning.hidden = true;
+    workedNote.hidden = true;
+  }
+
+  function calculate() {
+    var use = currentUse();
+    var shape = currentShape();
+    var inputs = {
+      shape: shape,
+      use: use,
+      depth: depthEl.value,
+      bagSize: bagEl.value
+    };
+    if (shape === "rectangle") {
+      inputs.length = lengthEl.value;
+      inputs.width = widthEl.value;
+    } else {
+      inputs.diameter = diameterEl.value;
+    }
+
+    $("rect-fields").hidden = shape !== "rectangle";
+    $("circle-fields").hidden = shape !== "circle";
+
+    var depthVal = parseFloat(depthEl.value);
+    setPressed(depthPresets, "data-depth", isFinite(depthVal) ? depthVal : -1);
+    var bagVal = parseFloat(bagEl.value);
+    setPressed(bagPresets, "data-bag", isFinite(bagVal) ? bagVal : -1);
+
+    $("use-hint").textContent = use === "soil"
+      ? "Soil / topsoil: 4–6 in deep for new beds and lawns; 2–3 in to top-dress or level low spots."
+      : "Mulch: spread 2–4 in deep (3 in is typical). Keep mulch a couple of inches away from trunks and stems.";
+    $("depth-hint").textContent = use === "soil"
+      ? "Typical soil depth is 4–6 in for new beds, or 2–3 in for top-dressing."
+      : "Typical mulch depth is 3 in (2–4 in range).";
+
+    var result = calcTool(inputs);
+    lastResult = result;
+
+    if (!result.ok) {
+      showErrors(result.errors);
+      setBlankResults();
+      $("results-sub").textContent = "Fix the highlighted inputs to see your estimate.";
+      return;
+    }
+    showErrors([]);
+
+    var unit = use === "soil" ? "soil" : "mulch";
+    var shapeLabel = shape === "rectangle" ? "Rectangle" : "Circle";
+    var dimsLabel = shape === "rectangle"
+      ? fmtTrim(result.length) + " ft × " + fmtTrim(result.width) + " ft"
+      : fmtTrim(result.diameter) + " ft diameter";
+    var dimsValue = shape === "rectangle"
+      ? fmtTrim(result.length) + " × " + fmtTrim(result.width) + " ft"
+      : "Ø " + fmtTrim(result.diameter) + " ft";
+
+    $("out-area").textContent = fmtNum(result.areaSqFt, 2);
+    $("out-area-sub").textContent = "square feet (" + shapeLabel.toLowerCase() + ")";
+    $("out-bags").textContent = result.bagsNeeded === 1 ? "1 bag" : fmtNum(result.bagsNeeded, 0) + " bags";
+    $("out-bags-sub").textContent = result.bagsNeeded === 0
+      ? "nothing to cover"
+      : "at " + fmtTrim(result.bagSizeCuFt) + " cu ft per bag (rounds up from " + fmtNum(result.bagsExact, 2) + ")";
+    $("out-cuyd").textContent = fmtNum(result.volumeCuYd, 2);
+    $("out-cuyd-sub").textContent = "cubic yards (bulk order)";
+    $("out-cuft").textContent = fmtNum(result.volumeCuFt, 2);
+    $("out-cuft-sub").textContent = "cubic feet";
+
+    $("bd-shape").textContent = shapeLabel;
+    $("bd-dims-label").textContent = shape === "rectangle" ? "Dimensions (length × width)" : "Diameter";
+    $("bd-dims").textContent = dimsValue;
+    $("bd-area").textContent = fmtNum(result.areaSqFt, 2) + " sq ft";
+    $("bd-depth").textContent = fmtTrim(result.depthIn) + " in";
+    $("bd-cuft").textContent = fmtNum(result.volumeCuFt, 2) + " cu ft";
+    $("bd-cuyd").textContent = fmtNum(result.volumeCuYd, 2) + " cu yd";
+    $("bd-bag").textContent = fmtTrim(result.bagSizeCuFt) + " cu ft";
+    $("bd-bags").textContent = result.bagsNeeded + (result.bagsNeeded === 1 ? " bag" : " bags");
+
+    $("results-sub").textContent = "For a " + dimsLabel + " " + shapeLabel.toLowerCase() + " bed at " + fmtTrim(result.depthIn) + " in deep, using " + fmtTrim(result.bagSizeCuFt) + " cu ft bags.";
+
+    guidanceNote.textContent = "";
+    var gp = document.createElement("p");
+    var gs = document.createElement("strong");
+    gs.textContent = result.depthGuidance.label + " depth guidance: ";
+    gp.appendChild(gs);
+    gp.appendChild(document.createTextNode(result.depthGuidance.range + ". " + result.depthGuidance.note));
+    guidanceNote.appendChild(gp);
+    guidanceNote.hidden = false;
+
+    if (result.depthStatus === "below" || result.depthStatus === "above") {
+      var warningText;
+      if (use === "mulch") {
+        warningText = result.depthStatus === "below"
+          ? "Your " + fmtTrim(result.depthIn) + " in depth is below the usual 2–4 in mulch range. A thin layer is fine for light refreshing, but 2–4 in gives better weed control and moisture retention."
+          : "Your " + fmtTrim(result.depthIn) + " in depth is above the usual 2–4 in mulch range. Thick mulch can keep water and air from reaching roots — consider spreading it in two thinner layers or reducing the depth.";
+      } else {
+        warningText = result.depthStatus === "below"
+          ? "Your " + fmtTrim(result.depthIn) + " in depth is below the usual 4–6 in soil range for new beds. That can work for top-dressing, but new beds usually need 4–6 in."
+          : "Your " + fmtTrim(result.depthIn) + " in depth is above the usual 4–6 in soil range. That is deep for most beds — fine for raised beds or fill if your plan calls for it.";
+      }
+      depthWarning.textContent = warningText;
+      depthWarning.hidden = false;
+    } else if (result.depthStatus === "topdress") {
+      depthWarning.textContent = "Your " + fmtTrim(result.depthIn) + " in depth is in the 2–3 in top-dressing range. Use 4–6 in if you are building a new bed.";
+      depthWarning.hidden = false;
+    } else {
+      depthWarning.hidden = true;
+      depthWarning.textContent = "";
+    }
+
+    var step = [];
+    if (shape === "rectangle") {
+      step.push("Area: " + fmtTrim(result.length) + " ft × " + fmtTrim(result.width) + " ft = " + fmtNum(result.areaSqFt, 2) + " sq ft.");
+    } else {
+      step.push("Radius: " + fmtTrim(result.diameter) + " ft ÷ 2 = " + fmtTrim(result.diameter / 2) + " ft; area: π × " + fmtTrim(result.diameter / 2) + "² = " + fmtNum(result.areaSqFt, 2) + " sq ft.");
+    }
+    step.push("Depth in feet: " + fmtTrim(result.depthIn) + " in ÷ 12 = " + fmtTrim(result.depthIn / 12) + " ft.");
+    step.push("Volume: " + fmtNum(result.areaSqFt, 2) + " sq ft × " + fmtTrim(result.depthIn / 12) + " ft = " + fmtNum(result.volumeCuFt, 2) + " cu ft = " + fmtNum(result.volumeCuYd, 2) + " cu yd (÷ 27).");
+    step.push("Bags: " + fmtNum(result.volumeCuFt, 2) + " cu ft ÷ " + fmtTrim(result.bagSizeCuFt) + " cu ft per bag = " + fmtNum(result.bagsExact, 2) + " → " + result.bagsNeeded + (result.bagsNeeded === 1 ? " bag" : " bags") + " of " + unit + ".");
+    workedNote.textContent = "";
+    var wp = document.createElement("p");
+    var ws = document.createElement("strong");
+    ws.textContent = "Worked calculation: ";
+    wp.appendChild(ws);
+    wp.appendChild(document.createTextNode(step.join(" ")));
+    workedNote.appendChild(wp);
+    workedNote.hidden = false;
+    copyNote.hidden = true;
+  }
+
+  function copyResult() {
+    var text;
+    if (!lastResult || !lastResult.ok) {
+      text = "Mulch & Soil Calculator — enter valid bed dimensions to calculate an estimate.";
+    } else {
+      var r = lastResult;
+      var dims = r.shape === "rectangle"
+        ? fmtTrim(r.length) + " ft × " + fmtTrim(r.width) + " ft rectangle"
+        : fmtTrim(r.diameter) + " ft diameter circle";
+      text = [
+        "Mulch & Soil Calculator — " + r.depthGuidance.label,
+        "Bed: " + dims + " at " + fmtTrim(r.depthIn) + " in deep",
+        "Area: " + fmtNum(r.areaSqFt, 2) + " sq ft",
+        "Volume: " + fmtNum(r.volumeCuFt, 2) + " cu ft (" + fmtNum(r.volumeCuYd, 2) + " cu yd)",
+        "Bag size: " + fmtTrim(r.bagSizeCuFt) + " cu ft",
+        "Bags needed: " + r.bagsNeeded + (r.bagsNeeded === 1 ? " bag" : " bags"),
+        "Depth guidance: " + r.depthGuidance.range
+      ].join("\n");
+    }
+    function done(ok) {
+      copyNote.textContent = ok ? "Result copied to your clipboard." : "Copy is not available in this browser — select the result text and copy it manually.";
+      copyNote.hidden = false;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(!!ok);
+    } catch (e) {
+      done(false);
+    }
+  }
+
+  useRadios.forEach(function (el) { el.addEventListener("change", calculate); });
+  shapeRadios.forEach(function (el) { el.addEventListener("change", calculate); });
+  depthPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      depthEl.value = btn.getAttribute("data-depth");
+      calculate();
+    });
+  });
+  bagPresets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      bagEl.value = btn.getAttribute("data-bag");
+      calculate();
+    });
+  });
+  [lengthEl, widthEl, diameterEl, depthEl, bagEl].forEach(function (el) { el.addEventListener("input", calculate); });
+  $("calc-btn").addEventListener("click", calculate);
+  $("copy-btn").addEventListener("click", copyResult);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("reset-btn").addEventListener("click", function () {
+    $("shape-rectangle").checked = true;
+    $("shape-circle").checked = false;
+    $("use-mulch").checked = true;
+    $("use-soil").checked = false;
+    lengthEl.value = "10";
+    widthEl.value = "4";
+    diameterEl.value = "6";
+    depthEl.value = "3";
+    bagEl.value = "2";
+    copyNote.hidden = true;
+    calculate();
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

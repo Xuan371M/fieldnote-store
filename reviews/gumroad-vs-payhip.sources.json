@@ -1,0 +1,475 @@
+{
+  "page": "store/site/reviews/gumroad-vs-payhip.html",
+  "primary_keyword": "gumroad vs payhip",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, fees, payout schedules, feature descriptions and policy statements were checked against Gumroad's and Payhip's official pricing, help-center and feature pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans, fees and features change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Gumroad's or Payhip's official pricing, help-center or feature pages are included. Each claim records the provider, the value used on the page, exact quoted wording from the source, the source URL and the checked date. Worked fee examples and break-even sales levels are arithmetic using the cited rates, labeled as examples, and exclude payment-processor fees except where stated. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, star ratings, user surveys or testimonials. No user counts, revenue figures or review scores are claimed.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:gumroad:pricing}}",
+      "program": "Gumroad",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:gumroad:signup}}",
+      "program": "Gumroad",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:payhip:pricing}}",
+      "program": "Payhip",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:payhip:signup}}",
+      "program": "Payhip",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "gr-direct-fee",
+      "provider": "Gumroad",
+      "claim": "Gumroad fee on direct sales",
+      "value": "10% + $0.50 per transaction for sales through the creator's profile or direct links; no monthly fee",
+      "quote": "For sales made on Gumroad's website, we charge a 10% + $0.50 fee per transaction. | 10% + $0.50 Per transaction for all sales through your profile or direct links to your customers.",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "secondary_source_url": "https://gumroad.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-processing-excluded",
+      "provider": "Gumroad",
+      "claim": "Payment processing excluded from Gumroad direct fee",
+      "value": "The 10% + $0.50 direct fee does not include credit card processing (2.9% + $0.30) or PayPal fees",
+      "quote": "This does not include: Credit card processing (2.9% + $0.30) PayPal fees",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-discover-fee",
+      "provider": "Gumroad",
+      "claim": "Gumroad Discover marketplace fee",
+      "value": "30% flat per transaction on sales through the Discover marketplace; includes all processing fees",
+      "quote": "Sales made through Gumroad's marketplace (discovery sales via Gumroad.com) are subject to a flat 30% fee, which includes all processing fees.",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "secondary_source_url": "https://gumroad.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-no-monthly",
+      "provider": "Gumroad",
+      "claim": "Gumroad monthly fees",
+      "value": "No monthly payments or hidden charges",
+      "quote": "There are no monthly payments or other hidden charges. | No hidden fees, no monthly charges.",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "secondary_source_url": "https://gumroad.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-high-volume",
+      "provider": "Gumroad",
+      "claim": "Gumroad high-volume direct-sale discount",
+      "value": "Once paid sales reach $20,000 in a calendar month, new direct sales that month are 5% + $0.50 instead of 10% + $0.50; resets on the 1st; Discover stays 30%",
+      "quote": "Once your paid sales in a calendar month reach $20,000, new direct sales that month are 5% + $0.50 instead of 10% + $0.50. This resets on the 1st of each month. | The discount does not change anything else: Discover marketplace sales stay at 30%, the $0.50 per-sale fee stays, and a custom fee already set on your account still takes precedence.",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-refunds",
+      "provider": "Gumroad",
+      "claim": "Gumroad fee treatment on refunds",
+      "value": "Gumroad's own fee on the refunded portion is returned; the underlying payment-processing portion is retained",
+      "quote": "When a sale is refunded, Gumroad's own fee on the refunded portion is returned to you; only the underlying payment-processing portion of the fee is retained, because payment processors do not return it on a refund.",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-merchant-of-record",
+      "provider": "Gumroad",
+      "claim": "Gumroad merchant-of-record tax handling",
+      "value": "Gumroad is merchant of record and automatically handles all sales tax collection and remittance worldwide since January 1, 2025",
+      "quote": "Since January 1, 2025, Gumroad handles ALL your tax obligations. Yes, you read that right – we manage sales tax collection and remittance worldwide. | Gumroad is your merchant of record, which means we automatically handle all sales tax collection and remittance worldwide.",
+      "source_url": "https://gumroad.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-tax-separate",
+      "provider": "Gumroad",
+      "claim": "Tax treatment relative to Gumroad fees",
+      "value": "Tax is separate from Gumroad's fee; in the US and Canada the buyer pays any tax on top of the price; outside the US and Canada the creator decides whether VAT/GST is included or added",
+      "quote": "Tax is separate from our fee. In the US and Canada, the buyer pays any tax on top of your price. Outside the US and Canada, you decide whether VAT or GST is included in your price or added at checkout.",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-payout-schedule",
+      "provider": "Gumroad",
+      "claim": "Gumroad payout schedules and holding period",
+      "value": "Creators choose daily, weekly, monthly or quarterly payouts; daily payouts are US-only with eligible bank accounts and at least 4 prior payouts; payouts include sales through the previous Friday (UTC); weekly, monthly and quarterly schedules have a minimum 7-day holding period",
+      "quote": "You can choose to get paid daily, weekly, monthly, or quarterly, and set your own payout threshold. Daily payouts are only available for US users with eligible bank accounts and at least 4 prior payouts. | Payouts include sales made through the previous Friday (UTC). On the weekly, monthly, and quarterly schedules, a sale has a minimum 7-day holding period in your Gumroad balance before it becomes eligible for payout.",
+      "source_url": "https://gumroad.com/help/article/13-getting-paid",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-payout-day",
+      "provider": "Gumroad",
+      "claim": "Gumroad payout days by method",
+      "value": "US bank accounts and US debit cards are paid on Thursday; PayPal and creators paid through their own connected Stripe account on Friday; other bank accounts vary by country (Tuesday or Wednesday groups)",
+      "quote": "Thursday | US bank accounts and US debit cards | Friday | PayPal, and creators paid through their own connected Stripe account",
+      "source_url": "https://gumroad.com/help/article/13-getting-paid",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-instant-payouts",
+      "provider": "Gumroad",
+      "claim": "Gumroad instant payouts",
+      "value": "US creators can get paid within minutes for amounts up to $10K with a 3% fee, after at least one payout and 60 days of Stripe processing with Gumroad",
+      "quote": "Creators from the US can get paid within minutes for amounts up to $10K and a 3% fee. Instant payouts are available only to creators from the US who have completed at least one payout and whose Stripe account has been processing with Gumroad for at least 60 days.",
+      "source_url": "https://gumroad.com/help/article/13-getting-paid",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-paypal-payout-fee",
+      "provider": "Gumroad",
+      "claim": "Gumroad PayPal payout timing and fee",
+      "value": "PayPal payouts are processed in USD, usually arrive within 1-3 business days, and carry a 2% payout fee",
+      "quote": "All PayPal payouts are processed in USD and usually arrive within 1–3 business days. PayPal payouts have a 2% payout fee.",
+      "source_url": "https://gumroad.com/help/article/13-getting-paid",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-bank-processing",
+      "provider": "Gumroad",
+      "claim": "Gumroad bank payout processing time",
+      "value": "Bank payouts can take 2-7 business days depending on country and may be delayed around bank holidays",
+      "quote": "Depending on your country, bank payouts can take 2-7 business days to process, and can be delayed around bank holidays.",
+      "source_url": "https://gumroad.com/help/article/13-getting-paid",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-custom-domain",
+      "provider": "Gumroad",
+      "claim": "Gumroad custom domains",
+      "value": "Custom domains can be set for an entire profile or for an individual product; original Gumroad links keep working; free SSL certificate",
+      "quote": "Custom domains for profiles allow you to set a domain for your entire profile. This means your profile and the products within it will all show up under your custom domain. | Custom domains for products allow you to set a custom domain for just an individual product. | Adding a custom domain is additive — it does not replace, break, or redirect your existing username.gumroad.com URLs. | We also provide your custom domain with a free SSL certificate",
+      "source_url": "https://gumroad.com/help/article/153-setting-up-a-custom-domain",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-custom-landing",
+      "provider": "Gumroad",
+      "claim": "Gumroad custom product landing pages",
+      "value": "A per-product custom landing page can replace the product page with the creator's own HTML; checkout remains Gumroad's",
+      "quote": "A custom landing page lets you replace a single product's page with your own design, written as HTML. It is per-product and separate from your custom profile page, which replaces your whole store front page. | A published landing page replaces the entire product page at your product's usual URL, including the price and the native \"I want this!\" button. | the checkout itself is still Gumroad's.",
+      "source_url": "https://gumroad.com/help/article/353-custom-product-landing-pages",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-discover",
+      "provider": "Gumroad",
+      "claim": "Gumroad Discover marketplace",
+      "value": "Products can appear on Gumroad's site-wide Discover marketplace, which recommends products from search",
+      "quote": "With Discover, your products can appear on our site-wide marketplace. Discover works by recommending your products from search and getting you more customers beyond your typical audience.",
+      "source_url": "https://gumroad.com/help/article/64-is-gumroad-for-me",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-email-workflows",
+      "provider": "Gumroad",
+      "claim": "Gumroad email gating",
+      "value": "Emails cannot be sent until the creator has earned $100 after fees and received a payout",
+      "quote": "Note: You cannot send emails until you've earned $100 after fees and received a payout. This limitation is in place to prevent spam and protect Gumroad's email reputation.",
+      "source_url": "https://gumroad.com/help/article/131-using-workflows-to-send-automated-updates",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-email-sender",
+      "provider": "Gumroad",
+      "claim": "Gumroad email sender address",
+      "value": "Emails are sent from the creator's name but with a @gumroad.com address; a custom sending email is not possible",
+      "quote": "The emails will be addressed from you (specifically, the name you have entered in your profile settings), but with a @gumroad.com email. Unfortunately, it is not possible to use a custom email here as of now",
+      "source_url": "https://gumroad.com/help/article/131-using-workflows-to-send-automated-updates",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-email-audience",
+      "provider": "Gumroad",
+      "claim": "Gumroad email audiences and subscribe page",
+      "value": "Creators can send emails to subscribers, customers, affiliates or everyone, and grow followers with a subscribe page",
+      "quote": "Under Audience, you can choose to send this email to your Subscribers only, to your Customers only, Affiliates only, or to Everyone. | You can grow your following without creating a product, and your followers don't need to create Gumroad accounts to learn about what you're up to.",
+      "source_url": "https://gumroad.com/help/article/170-audience",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-affiliates",
+      "provider": "Gumroad",
+      "claim": "Gumroad affiliate program tools",
+      "value": "Creators can set affiliate commissions between 1% and 75%; own-affiliate links use a 30-day cookie; affiliates are paid out after 7 days; affiliates must have Gumroad accounts; Gumroad Affiliates pays a fixed 10% fee with a 7-day cookie",
+      "quote": "You can set a commission between 1% and 75%. | When a customer clicks that link, their browser is \"cookied\" for 30 days. | After 7 days, your affiliate can be paid out for that sale. The same payout rules apply! | Your affiliates create a Gumroad account (to get paid!). | Gumroad Affiliates (formerly Global Affiliates) - anyone can choose to be an affiliate and spread the word about your products! They get a fixed 10% fee as a reward. | Links generated through the Gumroad Affiliates program use a shorter 7-day cookie.",
+      "source_url": "https://gumroad.com/help/article/333-affiliates-on-gumroad",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-affiliate-fee-split",
+      "provider": "Gumroad",
+      "claim": "Gumroad affiliate fee split",
+      "value": "On affiliate purchases, fees are split between affiliate and creator proportional to the affiliate's commission",
+      "quote": "For affiliates, fees on affiliate purchases are split between the affiliate and the creator proportional to the affiliate's commission. For example, if an affiliate's commission is 30%, they'll be responsible for 30% of the fees on the purchase.",
+      "source_url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-pdf-stamping",
+      "provider": "Gumroad",
+      "claim": "Gumroad PDF stamping",
+      "value": "PDF stamping adds the buyer's email address and Gumroad's logo to the bottom-right corner of the first page of each PDF; it is not DRM; encrypted or password-protected PDFs are skipped",
+      "quote": "Add a customer-specific stamp to your work with PDF stamping. | The PDF stamp will add the customer's email address and Gumroad's logo to the bottom-right corner of the first page of your PDF. | This is not the same thing as DRM protection. Gumroad does not have DRM solutions for authors wishing to license their products to customers. | PDFs we can't stamp, such as encrypted or password-protected files, are skipped.",
+      "source_url": "https://gumroad.com/help/article/130-pdf-stamping",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-content-protection",
+      "provider": "Gumroad",
+      "claim": "Gumroad download links",
+      "value": "All download links on Gumroad are unique",
+      "quote": "All download links are unique",
+      "source_url": "https://gumroad.com/help/article/42-content-security",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-license-keys",
+      "provider": "Gumroad",
+      "claim": "Gumroad license keys",
+      "value": "License keys are intended for software creators to verify purchases and authorize or revoke access; they do not limit access to digital audio, video or ebook files",
+      "quote": "License keys are primarily used by creators selling software. License keys can help creators verify purchases through their application and authorize or revoke access to the software they have created. | License keys will NOT help you limit access to digital audio, video, or ebook files that you are selling on Gumroad.",
+      "source_url": "https://gumroad.com/help/article/76-license-keys",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "gr-memberships",
+      "provider": "Gumroad",
+      "claim": "Gumroad memberships support",
+      "value": "Gumroad supports memberships and subscriptions",
+      "quote": "Yes! Whether it's for a podcast, online course, or SaaS subscriptions, Gumroad makes it easy to manage memberships.",
+      "source_url": "https://gumroad.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-plans",
+      "provider": "Payhip",
+      "claim": "Payhip plans and transaction fees",
+      "value": "Free Forever $0/mo with 5% transaction fee; Plus $29/mo with 2% transaction fee; Pro $99/mo with no transaction fee; all plans list all features, unlimited products and unlimited revenue",
+      "quote": "Free Forever $ 0 /mo +5% transaction fee - All features - Unlimited products - Unlimited revenue | Plus $ 29 /mo +2% transaction fee - All features - Unlimited products - Unlimited revenue | Pro $ 99 /mo No transaction fee - All features - Unlimited products - Unlimited revenue",
+      "source_url": "https://payhip.com/pricing",
+      "secondary_source_url": "https://help.payhip.com/article/102-billing-and-upgrading",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-processor-fees",
+      "provider": "Payhip",
+      "claim": "Payhip payment processor fees",
+      "value": "PayPal and Stripe still charge their standard rates on all plans",
+      "quote": "Yes, PayPal and Stripe will still charge at their standard rates once they complete a transaction. This applies for all plans.",
+      "source_url": "https://payhip.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-features-same",
+      "provider": "Payhip",
+      "claim": "Payhip feature availability across plans",
+      "value": "All plans include the same features; plans differ in Payhip's transaction fee",
+      "quote": "At Payhip, our goal is to make pricing as simple and transparent as possible. So, no feature-gating here! You'll have access to all of our amazing features to help you grow your business, even on our free plan. | The Free Forever, Plus, and Pro plans all include the same features, unlimited products, and unlimited revenue. You don't need to upgrade to a paid plan to access additional features. The plans differ in their Payhip transaction fee.",
+      "source_url": "https://payhip.com/pricing",
+      "secondary_source_url": "https://help.payhip.com/article/102-billing-and-upgrading",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-payout-immediate",
+      "provider": "Payhip",
+      "claim": "Payhip payout wording on pricing page",
+      "value": "Payhip's pricing page says sales are deposited immediately after a transaction is completed",
+      "quote": "We will deposit your sales to you immediately after a transaction has been completed. Not quite the speed of light, but close.",
+      "source_url": "https://payhip.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-payout-timing",
+      "provider": "Payhip",
+      "claim": "Payhip payout timing depends on payment processor",
+      "value": "Funds are instantly credited to the connected payment processor, but time to reach the bank depends on the processor and its payout schedule",
+      "quote": "When a customer makes a purchase, the funds are instantly credited to the payment processor connected to your Payhip account. However, the time it takes for the funds to reach your bank account depends on the payment processor you've connected and its payout schedule.",
+      "source_url": "https://help.payhip.com/article/396-resolve-payment-issues-as-a-seller",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-payout-stripe",
+      "provider": "Payhip",
+      "claim": "Payhip Stripe payouts",
+      "value": "Stripe payouts are sent to the connected bank account daily by default after Stripe's approval process for the first transaction",
+      "quote": "Payouts will be sent to your connected bank account on a daily basis by default. Note that if this is your first transaction via Stripe on Payhip, Stripe payments will stay pending for a few days as you go through Stripe's approval process.",
+      "source_url": "https://help.payhip.com/article/65-connecting-your-stripe-account",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-payout-paypal",
+      "provider": "Payhip",
+      "claim": "Payhip PayPal payouts",
+      "value": "PayPal payout frequency can be set to daily, biweekly, weekly, bimonthly or monthly; first PayPal transaction may be delayed by approval, after which payments are sent instantly to PayPal",
+      "quote": "You have the option to set the automatic payout frequency to daily, biweekly, weekly, bimonthly, or monthly. Note that if this is your first transaction via PayPal on Payhip, it will go through an automatic approval process that may delay your payout. Once approved, all future payments will be sent instantly to your PayPal account.",
+      "source_url": "https://help.payhip.com/article/64-connecting-your-paypal-account",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-tax",
+      "provider": "Payhip",
+      "claim": "Payhip tax collection and remittance",
+      "value": "Payhip automatically collects, reports and remits digital EU/UK VAT and US/Canadian sales tax; other taxes can be set up and are reported to the seller",
+      "quote": "Payhip automatically collects, reports and remits digital EU/UK VAT as well as US/Canadian sales tax on your behalf. You can also set up any other taxes with Payhip and we report these to you.",
+      "source_url": "https://payhip.com/pricing",
+      "secondary_source_url": "https://payhip.com/features/sell-online",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-store-builder",
+      "provider": "Payhip",
+      "claim": "Payhip store builder",
+      "value": "Payhip's store builder allows customizing colors, fonts, sections and pages to match the seller's brand",
+      "quote": "Payhip's store builder allows you to fully customize the design of your store to match your brand. From customizing colors and fonts, to adding new sections and pages, the store builder does it all.",
+      "source_url": "https://help.payhip.com/article/129-store-builder",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-custom-domain",
+      "provider": "Payhip",
+      "claim": "Payhip custom domain",
+      "value": "Custom Domain connects the seller's domain so all pages of the Payhip store appear under it; Payhip generates the SSL certificate",
+      "quote": "Our Custom Domain feature allows you to connect your domain to Payhip. This allows all pages of your Payhip store to be shown under your own domain. | Yes, Payhip automatically generates the SSL certificate for you when you connect your domain.",
+      "source_url": "https://help.payhip.com/article/206-custom-domain",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-visibility",
+      "provider": "Payhip",
+      "claim": "Payhip product visibility options",
+      "value": "Payhip offers three product visibility options: Visible, Invisible and Unlisted",
+      "quote": "There are three visibility options: Visible, Invisible, and Unlisted.",
+      "source_url": "https://help.payhip.com/article/351-product-visibility",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-checkout-links",
+      "provider": "Payhip",
+      "claim": "Payhip direct checkout links",
+      "value": "Payhip supports direct checkout links that skip the product page",
+      "quote": "If you want your buyers to go directly to the checkout page and skip the intermediary Payhip product page, you can construct URLs to do this for you.",
+      "source_url": "https://help.payhip.com/article/126-direct-checkout-link",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-features-unlimited",
+      "provider": "Payhip",
+      "claim": "Payhip storage and product limits",
+      "value": "Payhip's feature page says there are no limits on storage, products, customers or revenue",
+      "quote": "Unlimited everything — No limits on storage, products, customers, or revenue.",
+      "source_url": "https://payhip.com/features/sell-online",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-features-marketplace",
+      "provider": "Payhip",
+      "claim": "Payhip built-in marketplace description",
+      "value": "Payhip's feature page describes a built-in marketplace for digital products and advertises no extra fees on that page",
+      "quote": "Online marketplace for digital product sellers — Reach millions of potential buyers through Payhip's built-in marketplace. | No extra fees | Publish in seconds | More sales potential from millions of buyers | Fully integrated with your store",
+      "source_url": "https://payhip.com/features/sell-online",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-delivery-instant",
+      "provider": "Payhip",
+      "claim": "Payhip digital delivery",
+      "value": "Buyers can download files immediately from the download page after purchase and receive an email receipt with a download link",
+      "quote": "Yes, once the purchase is completed, customers will be able to download their files immediately from the download page. They will also receive an email receipt with a download link for future access.",
+      "source_url": "https://help.payhip.com/article/59-adding-a-digital-product",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-product-updates",
+      "provider": "Payhip",
+      "claim": "Payhip product updates",
+      "value": "Sellers can send updated files or download links to customers so they always have the latest version",
+      "quote": "Product updates — Send updated files or download links anytime, so customers always have the latest version.",
+      "source_url": "https://payhip.com/features/sell-online",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-pdf-stamping",
+      "provider": "Payhip",
+      "claim": "Payhip PDF stamping",
+      "value": "Payhip PDF stamping adds the buyer's email address and purchase date to the top left of every page of the PDF; only works for portrait-mode PDFs",
+      "quote": "With PDF stamping, once a customer purchases your product their email address and date of purchase will be stamped on the top left of every page of your PDF files. | Please note that our stamping feature only works for PDF files that are in portrait mode at this time.",
+      "source_url": "https://help.payhip.com/article/79-protecting-your-products",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-download-limit",
+      "provider": "Payhip",
+      "claim": "Payhip download limit default",
+      "value": "Payhip sets a download limit of 5 by default, configurable in Advanced Settings; the feature page also lists automatically expiring links",
+      "quote": "By default we set the download limit as 5, but to update this number you can go to “Account” > “Settings” > “Advanced Settings” and scroll down to | Download limits & automatically expiring links",
+      "source_url": "https://help.payhip.com/article/79-protecting-your-products",
+      "secondary_source_url": "https://payhip.com/features/sell-online",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-license-keys",
+      "provider": "Payhip",
+      "claim": "Payhip license keys",
+      "value": "Sellers can upload pre-generated license keys or let Payhip automatically generate keys per order; up to 10,000 keys per upload with a maximum key length of 100 characters; enforcement is up to the seller via API calls",
+      "quote": "You can easily sell software by either uploading your existing license keys or letting Payhip automatically generate license keys for each order. | You can also upload up to 10,000 keys at a time, with each key having a maximum length of 100 characters. | When it comes to License key enforcement, this is completely up to you.",
+      "source_url": "https://help.payhip.com/article/317-software-license-keys-new",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-mailing-lists",
+      "provider": "Payhip",
+      "claim": "Payhip mailing list integrations",
+      "value": "Payhip links to external email service providers so buyers are automatically added to a mailing list; new subscribers are pushed to the provider every 10 minutes",
+      "quote": "You're able to link your email service provider to Payhip so that, when your products are purchased, the customer will automatically be added to one of your mailing lists. | We push new subscribers to the email service provider every 10 minutes.",
+      "source_url": "https://help.payhip.com/article/90-mailing-lists",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-mailing-providers",
+      "provider": "Payhip",
+      "claim": "Payhip supported email service providers",
+      "value": "Supported mailing-list integrations listed include ActiveCampaign, AWeber, Campaign Monitor, ConvertKit, Drip, Elastic Email, EmailOctopus, Flodesk, GetResponse, Klaviyo, Mad Mimi, MailerLite, MailChimp and SendFox, with Zapier as a fallback",
+      "quote": "Active Campaign | AWeber | Campaign Monitor | ConvertKit | Drip | Elastic Email | EmailOctopus | Flodesk | GetResponse | Klaviyo | Mad Mimi | MailerLite and MailerLite Classic | MailChimp | SendFox | Not seeing your email service provider in our list? Not to worry! You most likely can integrate it via Zapier.",
+      "source_url": "https://help.payhip.com/article/90-mailing-lists",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-newsletters",
+      "provider": "Payhip",
+      "claim": "Payhip newsletters and pre-purchase signup forms",
+      "value": "The store builder has a Newsletter section that adds emails to Payhip followers for manual export; capturing emails automatically into a mailing list before purchase requires embedding the seller's own email-provider form, which requires a custom domain",
+      "quote": "In the store builder, you can add a Newsletter section that will add the person's email to your list of followers on Payhip, from which they can be manually exported into your email software. | To capture emails and have them automatically added to your mailing list before the customer makes a purchase, you'll want to embed your own form from your email service provider. | Please note that, before getting started, you'll need to make sure that your store is at a custom domain (e.g. yourstorename.com rather than payhip.com).",
+      "source_url": "https://help.payhip.com/article/265-newsletters",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ph-affiliates",
+      "provider": "Payhip",
+      "claim": "Payhip affiliate program tools",
+      "value": "Payhip offers a free affiliate marketing tool with a 30-day cookie and last-touch attribution; the seller sets the commission percentage; Payhip cannot pay affiliates automatically, so sellers pay affiliates themselves using monthly sales reports",
+      "quote": "This article is to guide Payhip sellers who want to set up their own affiliate programs using Payhip's free marketing tool. | Please note that the cookie duration is 30 days and commissions are attributed to the last touchpoint where a lead has converted from. | At this point in time, Payhip is not able to pay your affiliates for you, so you will need to handle making payments to affiliates yourself. We do provide monthly affiliate sales reports that include the PayPal email of the affiliate and the commission they earned for each month.",
+      "source_url": "https://help.payhip.com/article/95-affiliates",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

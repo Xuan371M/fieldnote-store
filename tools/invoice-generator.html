@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Invoice Generator — Print or Save as PDF | Fieldnote</title>
+<meta name="description" content="Build a clean, professional invoice in your browser: business and client details, editable line items, tax, discount and notes, then print or save as PDF. Free, no sign-up, works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/invoice-generator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Free Invoice Generator — Print or Save as PDF | Fieldnote">
+<meta property="og:description" content="Build a clean invoice in your browser with editable line items, tax and discount, then print or save as PDF. No sign-up.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/invoice-generator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Invoice Generator — Print or Save as PDF | Fieldnote">
+<meta name="twitter:description" content="Build a clean invoice in your browser with editable line items, tax and discount, then print or save as PDF.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Invoice Generator","url":"https://xuan371m.github.io/fieldnote-store/tools/invoice-generator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Fieldnote"},"description":"Free browser-based invoice builder with print and save-as-PDF support."}</script>
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.panel h3{font-size:17px;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.panel h3:first-of-type{margin-top:4px;padding-top:0;border-top:none}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],input[type="email"],input[type="date"],select,textarea{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+textarea{min-height:78px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2;margin:0;padding:0;border:none}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Invoice builder */
+.items-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.items-head h3{margin:0;padding:0;border:none}
+.item-row{display:grid;grid-template-columns:minmax(0,1fr) 62px 84px 82px 34px;gap:6px;align-items:end;padding:10px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:var(--bg)}
+.item-cell{display:grid;gap:3px;min-width:0}
+.item-cell label,.item-cell .item-label{font-size:10.5px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.item-row input{padding:8px 8px;border-radius:8px}
+.item-amount{padding:8px 2px;font-weight:700;font-size:14.5px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.icon-btn{width:34px;height:36px;border-radius:9px;border:1.5px solid var(--line);background:#fff;color:var(--err);font-weight:700;cursor:pointer;font-size:18px;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-family:inherit}
+.icon-btn:hover{border-color:var(--err);background:var(--err-bg)}
+.invoice-preview-panel{position:sticky;top:18px}
+.invoice-sheet{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px;box-shadow:0 18px 40px rgba(15,23,42,.08);font-size:13.5px;line-height:1.5;color:var(--ink);max-width:100%;overflow-wrap:break-word}
+.inv-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.inv-biz{min-width:0;flex:1 1 180px}
+.inv-biz-name{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:600;line-height:1.15;overflow-wrap:anywhere}
+.inv-contact{color:var(--muted);font-size:12.5px;margin-top:4px;overflow-wrap:anywhere}
+.inv-contact div{overflow-wrap:anywhere}
+.inv-label{font-size:10.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:800;color:var(--teal)}
+.inv-number{font-family:Georgia,"Times New Roman",serif;font-size:18px;font-weight:600;text-align:right;overflow-wrap:anywhere}
+.inv-meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;margin-top:16px}
+.inv-meta-label{font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:800;color:var(--muted);margin-bottom:3px}
+.inv-client-name{font-weight:700;font-size:14.5px;overflow-wrap:anywhere}
+.inv-dates{text-align:right;font-size:12.5px;color:var(--muted);display:grid;gap:2px;align-content:start}
+.inv-dates strong{color:var(--ink)}
+.inv-table{width:100%;border-collapse:collapse;margin-top:18px;font-size:12.5px;table-layout:fixed}
+.inv-table th{text-align:left;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);padding:6px 4px;background:transparent}
+.inv-table td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.inv-table th.num,.inv-table td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.inv-table th:nth-child(2),.inv-table td:nth-child(2){width:44px}
+.inv-table th:nth-child(3),.inv-table td:nth-child(3){width:80px}
+.inv-table th:nth-child(4),.inv-table td:nth-child(4){width:90px}
+.inv-totals{margin-top:14px;margin-left:auto;width:min(270px,100%);display:grid;gap:5px;font-size:13px}
+.inv-total-row{display:flex;justify-content:space-between;gap:14px}
+.inv-total-row[hidden]{display:none}
+.inv-total-row span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.inv-total-row.grand{border-top:2px solid var(--ink);margin-top:4px;padding-top:7px;font-weight:700;font-size:15.5px}
+.inv-notes{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+  .invoice-preview-panel{position:static}
+}
+@media (max-width:560px){
+  .input-row,.input-row.three{grid-template-columns:minmax(0,1fr)}
+  .item-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 34px;grid-template-areas:"desc desc desc remove" "qty rate amount amount";padding:8px;gap:6px}
+  .item-cell.desc{grid-area:desc}
+  .item-cell.qty{grid-area:qty}
+  .item-cell.rate{grid-area:rate}
+  .item-cell.amount-cell{grid-area:amount}
+  .item-remove{grid-area:remove;align-self:end}
+  .invoice-sheet{padding:16px 14px;border-radius:12px}
+  .inv-biz-name{font-size:20px}
+  .inv-number{font-size:16px}
+  .inv-meta{grid-template-columns:minmax(0,1fr);gap:10px}
+  .inv-dates{text-align:left}
+  .inv-table{font-size:11.5px}
+  .inv-table th:nth-child(2),.inv-table td:nth-child(2){width:30px}
+  .inv-table th:nth-child(3),.inv-table td:nth-child(3){width:60px}
+  .inv-table th:nth-child(4),.inv-table td:nth-child(4){width:70px}
+  .inv-table th,.inv-table td{padding:6px 3px}
+}
+@media print{
+  @page{margin:0.55in}
+  html,body{background:#fff !important}
+  .skip-link,.site-header,.crumbs,.tool-hero,.invoice-form-panel,.explain-section,.cta-section,.site-footer,.no-print{display:none !important}
+  .wrap{max-width:none;padding:0}
+  main{display:block}
+  section{padding:0 !important}
+  .tool-grid{display:block !important}
+  .invoice-preview-panel{position:static !important;border:0 !important;padding:0 !important;background:#fff !important;border-radius:0 !important;box-shadow:none !important}
+  .invoice-preview-panel > h2,.invoice-preview-panel > .panel-sub{display:none !important}
+  .invoice-sheet{box-shadow:none !important;border:0 !important;border-radius:0 !important;padding:0 !important;margin:0 !important;max-width:none !important;width:100% !important;font-size:12.5px}
+  .inv-table th{background:#fff !important;color:#000 !important;border-bottom:2px solid #000 !important}
+  .inv-table th,.inv-table td{color:#000 !important}
+  .inv-contact,.inv-dates,.inv-notes,.inv-meta-label{color:#333 !important}
+  .inv-total-row.grand{border-top:2px solid #000}
+  a{color:#000 !important;text-decoration:none !important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Invoice Generator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Print or save as PDF · No sign-up</div>
+      <h1>Invoice Generator</h1>
+      <p class="lede">Fill in your business and client details, add line items, tax and an optional discount, then print a clean invoice or save it as a PDF straight from your browser.</p>
+      <p class="hero-note">Everything stays in your browser. Draft details are saved locally on this device when storage is available; nothing is uploaded.</p>
+    </section>
+
+    <section aria-labelledby="builder-heading">
+      <h2 id="builder-heading" class="visually-hidden">Invoice builder</h2>
+      <div class="tool-grid">
+        <div class="panel invoice-form-panel">
+          <h2>Invoice details</h2>
+          <p class="panel-sub">The preview on the right updates as you type.</p>
+
+          <h3>Your business</h3>
+          <div class="field">
+            <label for="biz-name">Business name</label>
+            <input id="biz-name" type="text" autocomplete="organization" placeholder="Your business name">
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="biz-email">Business email</label>
+              <input id="biz-email" type="email" autocomplete="email" placeholder="hello@yourbusiness.com">
+            </div>
+            <div class="field">
+              <label for="biz-phone">Phone</label>
+              <input id="biz-phone" type="text" autocomplete="tel" placeholder="(555) 555-0100">
+            </div>
+          </div>
+          <div class="field">
+            <label for="biz-address">Business address</label>
+            <input id="biz-address" type="text" autocomplete="street-address" placeholder="Street, city, state ZIP">
+          </div>
+
+          <h3>Bill to</h3>
+          <div class="field">
+            <label for="client-name">Client name</label>
+            <input id="client-name" type="text" autocomplete="off" placeholder="Client or company name">
+          </div>
+          <div class="field">
+            <label for="client-email">Client email</label>
+            <input id="client-email" type="email" autocomplete="off" placeholder="billing@client.com">
+          </div>
+          <div class="field">
+            <label for="client-address">Client address</label>
+            <input id="client-address" type="text" autocomplete="off" placeholder="Street, city, state ZIP">
+          </div>
+
+          <h3>Invoice number and dates</h3>
+          <div class="input-row three">
+            <div class="field">
+              <label for="invoice-number">Invoice number</label>
+              <input id="invoice-number" type="text" placeholder="INV-001">
+            </div>
+            <div class="field">
+              <label for="invoice-date">Invoice date</label>
+              <input id="invoice-date" type="date">
+            </div>
+            <div class="field">
+              <label for="due-date">Due date</label>
+              <input id="due-date" type="date">
+            </div>
+          </div>
+
+          <div class="items-head">
+            <h3>Line items</h3>
+            <button type="button" class="btn ghost small" id="add-item">+ Add line item</button>
+          </div>
+          <div id="items" aria-label="Invoice line items"></div>
+
+          <h3>Discount and tax</h3>
+          <div class="input-row three">
+            <div class="field">
+              <label for="discount-type">Discount type</label>
+              <select id="discount-type">
+                <option value="percent" selected>Percent (%)</option>
+                <option value="fixed">Dollar amount ($)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="discount-value">Discount</label>
+              <input id="discount-value" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0">
+            </div>
+            <div class="field">
+              <label for="tax-rate">Tax rate (%)</label>
+              <input id="tax-rate" type="number" inputmode="decimal" step="0.01" min="0" value="0" placeholder="0">
+            </div>
+          </div>
+          <p class="hint">Discount applies to the subtotal before tax. Tax is calculated on the discounted subtotal.</p>
+
+          <div class="field" style="margin-top:14px">
+            <label for="notes">Notes or payment terms</label>
+            <textarea id="notes" placeholder="Payment terms, thank-you note or bank details"></textarea>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="print-btn">Print / Save as PDF</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset invoice</button>
+          </div>
+          <p class="hint" style="margin-top:10px">In the print dialog, choose "Save as PDF" as the destination to download a PDF copy. The form controls are hidden when printing.</p>
+        </div>
+
+        <div class="panel invoice-preview-panel" aria-label="Invoice preview">
+          <h2>Preview</h2>
+          <p class="panel-sub">This is what prints.</p>
+          <div class="invoice-sheet" id="invoice-sheet">
+            <div class="inv-top">
+              <div class="inv-biz">
+                <div class="inv-biz-name" id="pv-biz-name">Your Business</div>
+                <div class="inv-contact" id="pv-biz-contact"></div>
+              </div>
+              <div>
+                <div class="inv-label">Invoice</div>
+                <div class="inv-number" id="pv-number">INV-001</div>
+              </div>
+            </div>
+            <div class="inv-meta">
+              <div>
+                <div class="inv-meta-label">Bill to</div>
+                <div class="inv-client-name" id="pv-client-name">Client name</div>
+                <div class="inv-contact" id="pv-client-contact"></div>
+              </div>
+              <div class="inv-dates">
+                <div>Invoice date: <strong id="pv-date">—</strong></div>
+                <div>Due date: <strong id="pv-due">—</strong></div>
+              </div>
+            </div>
+            <table class="inv-table">
+              <thead>
+                <tr><th scope="col">Description</th><th scope="col" class="num">Qty</th><th scope="col" class="num">Rate</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody id="pv-items"></tbody>
+            </table>
+            <div class="inv-totals" aria-live="polite">
+              <div class="inv-total-row"><span>Subtotal</span><span id="pv-subtotal">$0.00</span></div>
+              <div class="inv-total-row" id="pv-discount-row" hidden><span id="pv-discount-label">Discount</span><span id="pv-discount">$0.00</span></div>
+              <div class="inv-total-row"><span id="pv-tax-label">Tax (0%)</span><span id="pv-tax">$0.00</span></div>
+              <div class="inv-total-row grand"><span>Total</span><span id="pv-total">$0.00</span></div>
+            </div>
+            <div class="inv-notes" id="pv-notes"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explain-section" aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the invoice math works</h2><span>Simple, transparent totals</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Line items and subtotal</h3>
+          <p>Each line amount is quantity × rate. The subtotal is the sum of all line amounts. Blank or zero quantities and rates count as $0.00, and negative entries are treated as $0.00.</p>
+        </div>
+        <div class="card">
+          <h3>Discount, tax and total</h3>
+          <p>A percentage discount is a share of the subtotal; a dollar discount is capped at the subtotal so the total never goes negative. Tax is calculated on the discounted subtotal, and total = subtotal − discount + tax.</p>
+        </div>
+        <div class="card">
+          <h3>Printing and saving a PDF</h3>
+          <p>The Print / Save as PDF button opens your browser's print dialog. Choose your printer or "Save as PDF" / "Microsoft Print to PDF". Print styles hide the form, header, footer and CTA so only the invoice sheet prints.</p>
+        </div>
+        <div class="card">
+          <h3>Your data stays local</h3>
+          <p>No account, no upload and no network requests. If your browser allows local storage, your draft is remembered on this device; if storage is blocked (for example in some private modes), the generator still works and simply skips saving.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Send invoices that match your brand</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template pack · $14</div>
+          <h3>Freelance Invoice &amp; Quote Template Pack</h3>
+          <p>A live Excel invoice generator plus 8 print-ready PDF templates, a 100-row tracker and a payment dashboard — for invoices and quotes you can reuse every month.</p>
+          <div class="buy-row">
+            <div class="price">$14<small>one-time · Excel + PDF</small></div>
+            <a class="btn small" href="../products/freelance-invoice-quote-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>Freelance Tax Set-Aside Cheat Sheet</h3>
+          <p>Before you send the invoice, know how much to move to tax savings. The free two-page cheat sheet covers the set-aside formula, planning rates and quarterly due dates. See also the <a href="../blog/freelance-invoice-template-guide.html">invoice template guide</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Get the free cheat sheet</a>
+            <a class="btn ghost small" href="../products/freelance-income-tax-tracker.html">Income &amp; Tax Tracker</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var STORAGE_KEY = "fieldnote-invoice-v1";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function fmt(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function num(v) { var n = parseFloat(v); return isFinite(n) ? n : 0; }
+  function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+  function isoDate(offsetDays) {
+    var d = new Date();
+    d.setDate(d.getDate() + (offsetDays || 0));
+    return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
+  }
+  function formatDate(iso) {
+    if (!iso) return "—";
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+    if (!m) return iso;
+    var y = parseInt(m[1], 10), mo = parseInt(m[2], 10), day = parseInt(m[3], 10);
+    if (mo < 1 || mo > 12 || day < 1 || day > 31) return iso;
+    return MONTHS[mo - 1] + " " + day + ", " + y;
+  }
+  function formatQty(q) {
+    if (Math.abs(q - Math.round(q)) < 1e-9) return String(Math.round(q));
+    return q.toFixed(2).replace(/0+$/, "").replace(/\.$/, "");
+  }
+  function formatRate(r) {
+    if (Math.abs(r - Math.round(r)) < 1e-9) return String(Math.round(r));
+    return r.toFixed(2).replace(/0+$/, "").replace(/\.$/, "");
+  }
+  function defaultState() {
+    return {
+      bizName: "Marlow Design Studio",
+      bizEmail: "hello@marlowstudio.com",
+      bizPhone: "(503) 555-0142",
+      bizAddress: "123 Alder St, Portland, OR 97205",
+      clientName: "Acme & Co.",
+      clientEmail: "billing@acme.example",
+      clientAddress: "500 Market St, San Francisco, CA 94105",
+      invoiceNumber: "INV-2026-001",
+      invoiceDate: isoDate(0),
+      dueDate: isoDate(14),
+      items: [
+        { description: "Brand identity design — concepts & final files", qty: 1, rate: 1200 },
+        { description: "Landing page copywriting", qty: 4, rate: 150 }
+      ],
+      discountType: "percent",
+      discountValue: 0,
+      taxRate: 0,
+      notes: "Payment due within 14 days. Thank you for your business!"
+    };
+  }
+  var $ = function (id) { return document.getElementById(id); };
+  var fields = {
+    "biz-name": "bizName", "biz-email": "bizEmail", "biz-phone": "bizPhone", "biz-address": "bizAddress",
+    "client-name": "clientName", "client-email": "clientEmail", "client-address": "clientAddress",
+    "invoice-number": "invoiceNumber", "invoice-date": "invoiceDate", "due-date": "dueDate",
+    "discount-type": "discountType", "discount-value": "discountValue", "tax-rate": "taxRate", "notes": "notes"
+  };
+  var itemsEl = $("items");
+  var sheet = $("invoice-sheet");
+
+  function makeItemRow(item) {
+    var row = document.createElement("div");
+    row.className = "item-row";
+    row.setAttribute("data-item", "");
+
+    function makeCell(cls, labelText, inputEl) {
+      var cell = document.createElement("div");
+      cell.className = "item-cell " + cls;
+      var lab = document.createElement("label");
+      lab.textContent = labelText;
+      cell.appendChild(lab);
+      cell.appendChild(inputEl);
+      return cell;
+    }
+    var desc = document.createElement("input");
+    desc.type = "text"; desc.className = "item-desc"; desc.placeholder = "Service or product";
+    desc.value = item && item.description != null ? String(item.description) : "";
+    var qty = document.createElement("input");
+    qty.type = "number"; qty.className = "item-qty"; qty.step = "0.01"; qty.min = "0"; qty.inputMode = "decimal"; qty.placeholder = "1";
+    qty.value = item && item.qty != null ? String(item.qty) : "1";
+    var rate = document.createElement("input");
+    rate.type = "number"; rate.className = "item-rate"; rate.step = "0.01"; rate.min = "0"; rate.inputMode = "decimal"; rate.placeholder = "0";
+    rate.value = item && item.rate != null ? String(item.rate) : "0";
+
+    var amountCell = document.createElement("div");
+    amountCell.className = "item-cell amount-cell";
+    var amountLab = document.createElement("span");
+    amountLab.className = "item-label";
+    amountLab.textContent = "Amount";
+    var amount = document.createElement("div");
+    amount.className = "item-amount";
+    amount.textContent = "$0.00";
+    amountCell.appendChild(amountLab);
+    amountCell.appendChild(amount);
+
+    var remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "icon-btn item-remove";
+    remove.innerHTML = "&times;";
+    remove.setAttribute("aria-label", "Remove item");
+
+    row.appendChild(makeCell("desc", "Description", desc));
+    row.appendChild(makeCell("qty", "Qty", qty));
+    row.appendChild(makeCell("rate", "Rate", rate));
+    row.appendChild(amountCell);
+    row.appendChild(remove);
+    return row;
+  }
+
+  function renderItems(items) {
+    itemsEl.textContent = "";
+    var list = Array.isArray(items) && items.length ? items : [{ description: "", qty: 1, rate: 0 }];
+    list.forEach(function (item) { itemsEl.appendChild(makeItemRow(item)); });
+    renumberItems();
+  }
+
+  function renumberItems() {
+    var rows = itemsEl.querySelectorAll("[data-item]");
+    rows.forEach(function (row, i) {
+      var n = i + 1;
+      var pairs = [["desc", "description"], ["qty", "quantity"], ["rate", "rate"]];
+      pairs.forEach(function (pair) {
+        var input = row.querySelector(".item-" + pair[0]);
+        var label = input.parentNode.querySelector("label");
+        var id = "item-" + i + "-" + pair[0];
+        input.id = id;
+        if (label) label.htmlFor = id;
+      });
+      var remove = row.querySelector(".item-remove");
+      if (remove) remove.setAttribute("aria-label", "Remove item " + n);
+    });
+  }
+
+  function collectState() {
+    var state = { items: [] };
+    Object.keys(fields).forEach(function (id) {
+      var el = $(id);
+      if (el) state[fields[id]] = el.value;
+    });
+    itemsEl.querySelectorAll("[data-item]").forEach(function (row) {
+      state.items.push({
+        description: row.querySelector(".item-desc").value,
+        qty: row.querySelector(".item-qty").value,
+        rate: row.querySelector(".item-rate").value
+      });
+    });
+    return state;
+  }
+
+  function applyState(state) {
+    Object.keys(fields).forEach(function (id) {
+      var el = $(id);
+      if (el && state[fields[id]] != null) el.value = String(state[fields[id]]);
+    });
+    if ($("discount-type").value !== "percent" && $("discount-type").value !== "fixed") $("discount-type").value = "percent";
+    renderItems(state.items);
+  }
+
+  function saveState() {
+    try {
+      if (window.localStorage) window.localStorage.setItem(STORAGE_KEY, JSON.stringify(collectState()));
+    } catch (e) { /* storage blocked or unavailable: the tool still works */ }
+  }
+
+  function loadState() {
+    try {
+      if (!window.localStorage) return null;
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      var parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object") return null;
+      return parsed;
+    } catch (e) { return null; }
+  }
+
+  function setContact(el, parts) {
+    el.textContent = "";
+    parts.filter(function (p) { return p && p.trim(); }).forEach(function (p) {
+      var div = document.createElement("div");
+      div.textContent = p.trim();
+      el.appendChild(div);
+    });
+  }
+
+  function calculate() {
+    var subtotal = 0;
+    var rows = [];
+    itemsEl.querySelectorAll("[data-item]").forEach(function (row) {
+      var desc = row.querySelector(".item-desc").value.trim();
+      var qty = Math.max(0, num(row.querySelector(".item-qty").value));
+      var rate = Math.max(0, num(row.querySelector(".item-rate").value));
+      var amount = qty * rate;
+      subtotal += amount;
+      row.querySelector(".item-amount").textContent = fmt(amount);
+      rows.push({ description: desc, qty: qty, rate: rate, amount: amount });
+    });
+
+    var discountType = $("discount-type").value === "fixed" ? "fixed" : "percent";
+    var discountInput = Math.max(0, num($("discount-value").value));
+    var discount = discountType === "percent" ? subtotal * Math.min(100, discountInput) / 100 : Math.min(subtotal, discountInput);
+    discount = Math.max(0, Math.min(subtotal, discount));
+    var taxable = subtotal - discount;
+    var taxRate = Math.max(0, num($("tax-rate").value));
+    var tax = taxable * taxRate / 100;
+    var total = taxable + tax;
+
+    $("pv-biz-name").textContent = $("biz-name").value.trim() || "Your Business";
+    setContact($("pv-biz-contact"), [$("biz-email").value, $("biz-phone").value, $("biz-address").value]);
+    $("pv-number").textContent = $("invoice-number").value.trim() || "—";
+    $("pv-client-name").textContent = $("client-name").value.trim() || "Client name";
+    setContact($("pv-client-contact"), [$("client-email").value, $("client-address").value]);
+    $("pv-date").textContent = formatDate($("invoice-date").value);
+    $("pv-due").textContent = formatDate($("due-date").value);
+
+    var tbody = $("pv-items");
+    tbody.textContent = "";
+    var shown = rows.filter(function (r) { return r.description !== "" || r.amount > 0.005; });
+    if (!shown.length) {
+      var emptyTr = document.createElement("tr");
+      var emptyTd = document.createElement("td");
+      emptyTd.colSpan = 4;
+      emptyTd.textContent = "No line items yet.";
+      emptyTr.appendChild(emptyTd);
+      tbody.appendChild(emptyTr);
+    } else {
+      shown.forEach(function (r) {
+        var tr = document.createElement("tr");
+        var tdDesc = document.createElement("td");
+        tdDesc.textContent = r.description || "Item";
+        var tdQty = document.createElement("td");
+        tdQty.className = "num"; tdQty.textContent = formatQty(r.qty);
+        var tdRate = document.createElement("td");
+        tdRate.className = "num"; tdRate.textContent = fmt(r.rate);
+        var tdAmt = document.createElement("td");
+        tdAmt.className = "num"; tdAmt.textContent = fmt(r.amount);
+        tr.appendChild(tdDesc); tr.appendChild(tdQty); tr.appendChild(tdRate); tr.appendChild(tdAmt);
+        tbody.appendChild(tr);
+      });
+    }
+
+    $("pv-subtotal").textContent = fmt(subtotal);
+    if (discount > 0.005) {
+      $("pv-discount-row").hidden = false;
+      $("pv-discount-label").textContent = discountType === "percent" ? "Discount (" + formatRate(Math.min(100, discountInput)) + "%)" : "Discount";
+      $("pv-discount").textContent = "−" + fmt(discount);
+    } else {
+      $("pv-discount-row").hidden = true;
+      $("pv-discount-label").textContent = "Discount";
+      $("pv-discount").textContent = fmt(0);
+    }
+    $("pv-tax-label").textContent = "Tax (" + formatRate(taxRate) + "%)";
+    $("pv-tax").textContent = fmt(tax);
+    $("pv-total").textContent = fmt(total);
+
+    var notes = $("notes").value.trim();
+    $("pv-notes").textContent = notes;
+    $("pv-notes").style.display = notes ? "block" : "none";
+  }
+
+  function refresh() {
+    calculate();
+    saveState();
+  }
+
+  itemsEl.addEventListener("input", refresh);
+  Object.keys(fields).forEach(function (id) {
+    var el = $(id);
+    if (el) {
+      el.addEventListener("input", refresh);
+      el.addEventListener("change", refresh);
+    }
+  });
+
+  $("add-item").addEventListener("click", function () {
+    var row = makeItemRow({ description: "", qty: 1, rate: 0 });
+    itemsEl.appendChild(row);
+    renumberItems();
+    refresh();
+    var inputs = row.querySelectorAll("input");
+    if (inputs.length) inputs[0].focus();
+  });
+
+  itemsEl.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".item-remove") : null;
+    if (!btn) return;
+    var rows = itemsEl.querySelectorAll("[data-item]");
+    if (rows.length > 1) {
+      btn.closest("[data-item]").remove();
+    } else {
+      var row = rows[0];
+      row.querySelector(".item-desc").value = "";
+      row.querySelector(".item-qty").value = "1";
+      row.querySelector(".item-rate").value = "0";
+    }
+    renumberItems();
+    refresh();
+  });
+
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  $("reset-btn").addEventListener("click", function () {
+    try { if (window.localStorage) window.localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    applyState(defaultState());
+    refresh();
+  });
+
+  var initial = defaultState();
+  var saved = loadState();
+  if (saved) {
+    Object.keys(fields).forEach(function (id) {
+      if (saved[fields[id]] != null) initial[fields[id]] = saved[fields[id]];
+    });
+    if (Array.isArray(saved.items) && saved.items.length) initial.items = saved.items;
+  }
+  applyState(initial);
+  calculate();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+{
+  "page": "store/site/reviews/obsidian-vs-notion.html",
+  "primary_keyword": "obsidian vs notion",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All prices, plan limits, storage figures, feature lists and export/offline details were checked against Obsidian's and Notion's official pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices, plans and limits change; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on Obsidian's or Notion's official pricing, product, help and developer pages are included; each claim records the source URL, the value used on the page, exact quoted wording or values from the source and the checked date. Obsidian Sync, Publish and Commercial prices are the annual-billing figures displayed on obsidian.md/pricing, obsidian.md/sync and obsidian.md/publish. Notion prices are the per-seat monthly figures displayed on notion.com/pricing on 2026-12-31 with the page's yearly billing view selected; the page advertises 'Save up to 20% with yearly' and has a monthly/yearly toggle, so check the live page for the current monthly-billing figure. Where a feature is available only on a particular plan, the plan is named in the claim and on the page. Pros, cons and the verdict are editorial assessments based on the cited facts, not hands-on lab scores, user surveys, star ratings or testimonials.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once it is active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:obsidian:pricing}}",
+      "program": "Obsidian",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:obsidian:sync}}",
+      "program": "Obsidian",
+      "destination": "sync",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:obsidian:publish}}",
+      "program": "Obsidian",
+      "destination": "publish",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:notion:pricing}}",
+      "program": "Notion",
+      "destination": "pricing",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:notion:signup}}",
+      "program": "Notion",
+      "destination": "signup",
+      "status": "placeholder - affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ob-free",
+      "provider": "Obsidian",
+      "claim": "Obsidian free tier and sign-up requirement",
+      "value": "Obsidian is free without limits and requires no sign-up; Sync and Publish are optional add-on services",
+      "quote": "Free without limits. No sign-up required. No strings attached. Optional add-on services make it easy to sync and publish your notes.",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-paid-options",
+      "provider": "Obsidian",
+      "claim": "Obsidian paid options listed on its pricing page",
+      "value": "The pricing page lists Sync, Publish, Catalyst and Commercial as the paid options",
+      "quote": "Optional add-on services make it easy to sync and publish your notes. | Optional licenses help support the independent development of Obsidian.",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-commercial",
+      "provider": "Obsidian",
+      "claim": "Whether a commercial license is required",
+      "value": "A commercial license is encouraged for work use but not required",
+      "quote": "No. You are not _required_ to pay for a commercial license, however if you are using Obsidian for work in an organization we encourage you to purchase a commercial license to keep Obsidian independent and 100% user-supported.",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-commercial-price",
+      "provider": "Obsidian",
+      "claim": "Commercial license price",
+      "value": "$50 USD per user, per year",
+      "quote": "Commercial $50USD Per user, per year",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-catalyst",
+      "provider": "Obsidian",
+      "claim": "Catalyst license price and type",
+      "value": "$25 USD one-time payment",
+      "quote": "Catalyst $25USD One-time payment",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-sync-price",
+      "provider": "Obsidian",
+      "claim": "Obsidian Sync prices",
+      "value": "Sync Standard $4 USD per user per month billed annually; Sync Plus $8 USD per user per month billed annually",
+      "quote": "Sync Standard $4 USD Per user, per month, billed annually | Sync Plus Popular $8 USD Per user, per month, billed annually",
+      "source_url": "https://obsidian.md/sync",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-sync-standard",
+      "provider": "Obsidian",
+      "claim": "Sync Standard plan limits",
+      "value": "1 synced vault, 1 GB total storage, 5 MB maximum file size, 1 month version history",
+      "quote": "1 synced vault | 1 GB total storage | 5 MB maximum file size | 1 month version history",
+      "source_url": "https://obsidian.md/sync",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-sync-plus",
+      "provider": "Obsidian",
+      "claim": "Sync Plus plan limits",
+      "value": "10 synced vaults, 10 GB total storage, 200 MB maximum file size, 12 month version history, upgradable to 100 GB storage",
+      "quote": "10 synced vaults | 10 GB total storage | 200 MB maximum file size | 12 month version history | Upgradable to 100 GB storage",
+      "source_url": "https://obsidian.md/sync",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-sync-encryption",
+      "provider": "Obsidian",
+      "claim": "Obsidian Sync encryption",
+      "value": "End-to-end encryption using AES-256",
+      "quote": "End-to-end encryption. Your data is automatically secured using AES‑256, the strongest encryption standard.",
+      "source_url": "https://obsidian.md/sync",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-sync-offline",
+      "provider": "Obsidian",
+      "claim": "Obsidian Sync offline behavior",
+      "value": "Obsidian is designed to work without an internet connection; Sync merges changes when back online",
+      "quote": "Work offline, sync later. Obsidian is designed to work even without an internet connection. When you’re flying or in a remote location, you still have access to your files. When you’re back online Sync merges changes for you.",
+      "source_url": "https://obsidian.md/sync",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-publish-price",
+      "provider": "Obsidian",
+      "claim": "Obsidian Publish price and hosting allowance",
+      "value": "$8 USD per site per month billed annually; hosting for your site up to 4 GB",
+      "quote": "Hosting for your site up to 4GB | $8 USD Per site, per month, billed annually",
+      "source_url": "https://obsidian.md/publish",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-publish-features",
+      "provider": "Obsidian",
+      "claim": "Obsidian Publish feature list",
+      "value": "Hover previews, graph view, stacked pages, backlinks, customizable theme and custom domain, password protection, SEO optimization",
+      "quote": "Graph view. Visually explore the connections between the pages on your site. | Backlinks. Automatically list links to pages that reference the current page you are on. | Custom domain. Point your domain name to Obsidian Publish for a more branded experience. | Password protection. Restrict access to your site with the ability to manage multiple passwords. | First-class SEO. Your Publish site is automatically optimized for search engines and social sharing cards.",
+      "source_url": "https://obsidian.md/publish",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-refund",
+      "provider": "Obsidian",
+      "claim": "Obsidian refund policy",
+      "value": "Full refunds within 7 days for Sync and Publish; Catalyst, Commercial licenses and Obsidian Credit are non-refundable",
+      "quote": "We offer full refunds within 7 days of purchase with no questions asked for Obsidian Sync and Publish. However, please note that Catalyst licenses, Commercial licenses, and Obsidian Credit are non-refundable.",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-discount",
+      "provider": "Obsidian",
+      "claim": "Obsidian education and nonprofit discount",
+      "value": "40% discount on Obsidian Sync and Publish for students, faculty and nonprofit employees; no other discounts or promotions",
+      "quote": "Yes, we do! Students, faculty members, and nonprofit employees are eligible for a 40% discount on Obsidian Sync and Publish. We do not offer any other discounts or promotions.",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-local",
+      "provider": "Obsidian",
+      "claim": "Where Obsidian stores notes and offline access",
+      "value": "Notes are stored privately on the user's device and accessible offline",
+      "quote": "Obsidian stores notes privately on your device, so you can access them quickly, even offline. No one else can read them, not even us.",
+      "source_url": "https://obsidian.md/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-markdown",
+      "provider": "Obsidian",
+      "claim": "Obsidian note file format",
+      "value": "Notes are stored locally as plain text Markdown files",
+      "quote": "Obsidian stores your notes locally as plain text Markdown files.",
+      "source_url": "https://obsidian.md/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-open-formats",
+      "provider": "Obsidian",
+      "claim": "Obsidian data portability claim",
+      "value": "Obsidian uses open file formats so users are not locked in and own their data long term",
+      "quote": "Obsidian uses open file formats, so you’re never locked in. You own your data for the long term.",
+      "source_url": "https://obsidian.md/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-plugins",
+      "provider": "Obsidian",
+      "claim": "Obsidian plugin and theme ecosystem",
+      "value": "Thousands of plugins and themes and an open API",
+      "quote": "With thousands of plugins and themes, you can shape Obsidian to fit your way of thinking. | Plugins: Build your ideal thinking space. With thousands of plugins and our open API, it’s easy to tailor Obsidian to fit your personal workflow.",
+      "source_url": "https://obsidian.md/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-graph",
+      "provider": "Obsidian",
+      "claim": "Obsidian links and graph features",
+      "value": "Links connect notes and Graph visualizes relationships between notes",
+      "quote": "Links: Create connections between your notes. Link anything and everything — ideas, people, places, books, and beyond. | Graph: Visualize the relationships between your notes. Find hidden patterns in your thinking through a visually engaging and interactive graph.",
+      "source_url": "https://obsidian.md/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-canvas",
+      "provider": "Obsidian",
+      "claim": "Obsidian Canvas feature",
+      "value": "Canvas is an infinite space to research, brainstorm, diagram and lay out ideas",
+      "quote": "Canvas: An infinite space to research, brainstorm, diagram, and lay out your ideas. Canvas is a limitless playground for your mind.",
+      "source_url": "https://obsidian.md/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "ob-no-telemetry",
+      "provider": "Obsidian",
+      "claim": "Obsidian telemetry and data-sale policy",
+      "value": "Obsidian apps do not collect telemetry data and Obsidian never sells user data",
+      "quote": "Additionally, our apps do not collect telemetry data, and we never sell user data.",
+      "source_url": "https://obsidian.md/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-billing-toggle",
+      "provider": "Notion",
+      "claim": "Notion pricing page billing toggle",
+      "value": "Notion's pricing page offers monthly and yearly billing and advertises saving up to 20% with yearly billing",
+      "quote": "Pay monthly | Pay yearly | Save up to 20% with yearly",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-free-price",
+      "provider": "Notion",
+      "claim": "Notion Free plan price and intended audience",
+      "value": "Free: $0 per seat per month for individuals to organize personal projects and life",
+      "quote": "Free $0per seat / month For individuals to organize personal projects and life.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-plus-price",
+      "provider": "Notion",
+      "claim": "Notion Plus plan price as displayed on the pricing page",
+      "value": "Plus: $10 per seat per month (displayed with yearly billing selected)",
+      "quote": "Plus $10per seat / month For small teams and professionals to work together.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-business-price",
+      "provider": "Notion",
+      "claim": "Notion Business plan price as displayed on the pricing page",
+      "value": "Business: $20 per seat per month (displayed with yearly billing selected)",
+      "quote": "Business $20per seat / month For growing businesses to streamline teamwork.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-enterprise",
+      "provider": "Notion",
+      "claim": "Notion Enterprise pricing",
+      "value": "Enterprise: custom pricing",
+      "quote": "Enterprise Custom pricing For organizations to operate with scalability, control, and security.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-free-limits",
+      "provider": "Notion",
+      "claim": "Notion Free plan storage, upload, history and guest limits",
+      "value": "Free plan: limited block storage, file uploads up to 5 MB, 512 MB file storage, 7 days page history, 10 external guests",
+      "quote": "Block storage: Limited | File uploads: Up to 5 MB | File storage: 512 MB | Page history: 7 days | External guest limit: 10",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-free-block-limit",
+      "provider": "Notion",
+      "claim": "What happens when a Notion Free workspace reaches its block limit",
+      "value": "Free workspaces can add a limited number of blocks before upgrading; existing blocks remain readable and editable but new blocks cannot be added",
+      "quote": "If you’re using a Free Plan workspace, you’ll be able to add a limited number of blocks before you have to upgrade. When you reach the limit, you can still read, edit, and organize existing content blocks as usual, but you won’t be able to add new content blocks.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-block-def",
+      "provider": "Notion",
+      "claim": "Definition of a Notion block",
+      "value": "A block is any single piece of content added to a page, such as a paragraph, to-do item, image, code block or embedded file",
+      "quote": "A block is any single piece of content you add to your page, like a paragraph of text, a to-do item, an image, a code block, an embedded file, etc.",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-plus-limits",
+      "provider": "Notion",
+      "claim": "Notion Plus plan storage, upload and history limits",
+      "value": "Plus: file uploads up to 5 GB, 256 GB file storage plus 5 GB per added seat, 30 days page history",
+      "quote": "File uploads: Up to 5 GB | File storage: 256 GB + 5 GB / added seat | Page history: 30 days",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-plan-storage",
+      "provider": "Notion",
+      "claim": "Notion plan storage summary from help center",
+      "value": "Free includes 512 MB total file storage; Plus includes 256 GB storage plus 5 GB per member; Business includes monthly Standard and Select credits per member",
+      "quote": "Free Plan: This plan is meant for individuals who want to organize their personal projects and tasks. It includes 512 MB of total file storage per workspace. | Plus Plan: ... The Plus Plan comes with 256 GB of storage, plus 5 GB for each member you add. | Business Plan: This plan allows businesses to work together using Notion AI, with monthly Standard and Select credits per member, and advanced integrations.",
+      "source_url": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-business-limits",
+      "provider": "Notion",
+      "claim": "Notion Business plan features, AI credits and limits",
+      "value": "Business: Notion Agent, Custom Agents, Notion Notetaker, Enterprise Search (beta), SAML SSO, granular database permissions, 1,500 Standard credits/month, 500 Select credits/month, 512 GB storage plus 10 GB per added seat, 90 days page history",
+      "quote": "Everything in Plus, and: Notion Agent | Custom Agents | Notion Notetaker | Enterprise Search Beta | SAML SSO | Granular database permissions | Verify any page | Private teamspaces | Domain verification | Workers Beta | 1,500 Standard credits / month | 500 Select credits / month | File storage: 512 GB + 10 GB / added seat | Page history: 90 days",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-ai-trial",
+      "provider": "Notion",
+      "claim": "Notion AI availability on Free and Plus plans",
+      "value": "Notion AI on Free and Plus is a limited trial; Business and Enterprise include monthly Standard and Select credits per member",
+      "quote": "Trial of Notion AI | Notion AI usage on the Free and Plus Plans is limited and intended for trying Notion AI. To keep using Notion AI features, you’ll need to upgrade to a plan above that includes access.",
+      "source_url": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-education",
+      "provider": "Notion",
+      "claim": "Notion Education Plan for individual students and teachers",
+      "value": "Free Education Plan for individual students and teachers: one member per workspace, up to 100 guests, 10 GB file storage, 30-day edit history; each school email can claim once and status is verified yearly",
+      "quote": "The Education Plan for individual students and teachers: a free plan for a one-member workspace. | One member per workspace | Up to 100 guests per workspace | 10 GB of file storage per workspace | Edit history for any page going back 30 days | Each school email can claim the Education Plan once, for one workspace.",
+      "source_url": "https://www.notion.com/help/notion-for-education",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-databases",
+      "provider": "Notion",
+      "claim": "Notion databases concept and views",
+      "value": "A Notion database is a collection of pages shown as rows; properties label pages; contents can be viewed as table, list, board, calendar, gallery, timeline or chart",
+      "quote": "Databases are collections of pages. In the screenshot below, every row of the table is a page within the database. | Databases have properties. To help you organize all of the pages within a database, properties can be added to contextualize, label, and augment each individual item. | The contents of a database can be visualized as a table, list, board, calendar, gallery, timeline, or chart.",
+      "source_url": "https://www.notion.com/help/what-is-a-database",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-db-plus",
+      "provider": "Notion",
+      "claim": "Databases listed as included in Notion Plus",
+      "value": "Plus includes databases including subtasks, dependencies, custom properties and more",
+      "quote": "Databases including subtasks, dependencies, custom properties and more",
+      "source_url": "https://www.notion.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-links-backlinks",
+      "provider": "Notion",
+      "claim": "Notion links and backlinks behavior",
+      "value": "Backlinks show all pages linking to the current page and are created automatically when a page is @-mentioned",
+      "quote": "Backlinks show you all the pages that link to the page you’re currently on. You can use these to navigate your workspace. | Backlinks are created automatically every time you @-mention a page.",
+      "source_url": "https://www.notion.com/help/create-links-and-backlinks",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-offline",
+      "provider": "Notion",
+      "claim": "Notion offline page downloads",
+      "value": "Any user can download individual pages for offline use; Plus, Business and Enterprise users also get automatic offline downloads of recently visited and favorited pages",
+      "quote": "Currently, pages can be downloaded individually for offline use and, if you’re on a paid plan, your recently visited and favorited pages will automatically download for offline use as well. | If you're on the Plus, Business, or Enterprise Plan, Notion automatically makes your recently visited and favorited pages available offline as well.",
+      "source_url": "https://www.notion.com/help/use-pages-offline",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-offline-subpages",
+      "provider": "Notion",
+      "claim": "Notion offline limitations for subpages and databases",
+      "value": "Subpages of downloaded pages do not download automatically; offline pages are device-level; downloading a database downloads the first 50 rows",
+      "quote": "Subpages of any downloaded pages won’t automatically download for offline use. Make sure to download any important subpages individually! | Pages you download individually for offline use will only be available at the device level. | When you download a database, the first 50 rows download",
+      "source_url": "https://www.notion.com/help/use-pages-offline",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-export",
+      "provider": "Notion",
+      "claim": "Notion Markdown and CSV export behavior",
+      "value": "Non-database pages export as Markdown; full page databases export as CSV with Markdown subpages; callout blocks export as HTML",
+      "quote": "Any non-database Notion page can be exported as a Markdown file. Full page databases will be exported as a CSV file, with Markdown files for each subpage. Callout blocks will be exported as HTML, as there is no Markdown equivalent.",
+      "source_url": "https://www.notion.com/help/export-your-content",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-export-workspace",
+      "provider": "Notion",
+      "claim": "Notion full workspace export formats",
+      "value": "A workspace can be exported as HTML, Markdown, or CSV for databases, along with uploaded files",
+      "quote": "Your Notion data will always be backed up in the cloud, but you can also export it for safekeeping. You can export all your pages as HTML, Markdown, or CSV (for databases), along with any files you've uploaded, too.",
+      "source_url": "https://www.notion.com/help/export-your-content",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-export-pdf",
+      "provider": "Notion",
+      "claim": "Notion PDF export",
+      "value": "Any Notion page or database can be saved to the computer as a PDF file",
+      "quote": "You can save any Notion page or database to your computer as a PDF file. This is one way to back up your information if you want to keep it in some form on your hard drive.",
+      "source_url": "https://www.notion.com/help/export-your-content",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-api",
+      "provider": "Notion",
+      "claim": "Notion API access and capabilities",
+      "value": "Notion offers personal access tokens, internal connections, OAuth integrations and public integrations; capabilities include reading pages, updating databases and adding comments",
+      "quote": "Use a personal access token for scripts, tools, and Workers that run with your Notion permissions. | Use an internal connection for tools your team shares, with access granted to the connection independently of any one person. | Capabilities determine which operations a connection or token can perform, such as reading pages, updating databases, or adding comments.",
+      "source_url": "https://developers.notion.com/docs/getting-started",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "no-api-webhooks",
+      "provider": "Notion",
+      "claim": "Notion API webhooks support",
+      "value": "Internal connections, OAuth integrations and public integrations can subscribe to webhooks for changes such as page updates and new comments",
+      "quote": "Internal connections, OAuth integrations, and public integrations can subscribe to webhooks to respond to changes such as page updates and new comments.",
+      "source_url": "https://developers.notion.com/docs/getting-started",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

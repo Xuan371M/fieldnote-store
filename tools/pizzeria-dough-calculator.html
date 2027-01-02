@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizzeria Dough Calculator — Flour, Water, Salt &amp; Yeast by Ball | Fieldnote</title>
+<meta name="description" content="Free pizzeria dough calculator: enter dough ball count, ball weight and hydration percentage to get the exact flour, water, salt and yeast for your batch, in grams and baker's percentages. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/pizzeria-dough-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Pizzeria Dough Calculator — Flour, Water, Salt &amp; Yeast by Ball | Fieldnote">
+<meta property="og:description" content="Free pizzeria dough calculator: enter dough ball count, ball weight and hydration percentage to get the exact flour, water, salt and yeast for your batch, in grams and baker's percentages. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/pizzeria-dough-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pizzeria Dough Calculator — Flour, Water, Salt &amp; Yeast by Ball | Fieldnote">
+<meta name="twitter:description" content="Free pizzeria dough calculator: enter dough ball count, ball weight and hydration percentage to get the exact flour, water, salt and yeast for your batch, in grams and baker's percentages. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.example-box{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-top:10px;font-size:14px;line-height:1.55;color:var(--ink)}
+.example-box .ex-title{font-weight:700;font-size:13.5px;margin-bottom:3px}
+.example-box .ex-math{font-variant-numeric:tabular-nums;color:var(--muted)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 18px}
+}
+@media print{
+  .site-header,.crumbs,.btn-row,.skip-link,.site-footer,.cta-grid{display:none!important}
+  body{background:#fff}
+  .panel,.card{border-color:#bbb;break-inside:avoid}
+  .stat.primary{background:#fff;color:#111;border-color:#111}
+  .stat.primary .k,.stat.primary .s{color:#333}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Pizzeria Dough Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Pizza dough batch calculator · No sign-up</div>
+      <h1>Pizzeria Dough Calculator</h1>
+      <p class="lede">Enter how many dough balls you need, how heavy each ball should be and your hydration percentage. The calculator returns the flour, water, salt and yeast for the whole batch in grams, plus the baker's percentage behind every number.</p>
+      <p class="hero-note">Built on standard baker's percentages. It is a kitchen planning estimate, not food-safety or professional advice — flour absorption, yeast strength and your oven will vary, so treat the first batch as a starting point.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your batch</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="balls">Dough balls</label>
+              <input id="balls" type="number" inputmode="numeric" step="1" min="1" max="500" value="4" placeholder="4">
+            </div>
+            <div class="field">
+              <label for="ball-weight">Ball weight (g)</label>
+              <input id="ball-weight" type="number" inputmode="decimal" step="5" min="1" max="2000" value="250" placeholder="250">
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field">
+              <label for="hydration">Hydration (% of flour)</label>
+              <input id="hydration" type="number" inputmode="decimal" step="0.5" min="40" max="100" value="65" placeholder="65">
+            </div>
+            <div class="field">
+              <label for="salt">Salt (% of flour)</label>
+              <input id="salt" type="number" inputmode="decimal" step="0.1" min="0" max="5" value="2.5" placeholder="2.5">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="yeast">Instant dry yeast (% of flour)</label>
+            <input id="yeast" type="number" inputmode="decimal" step="0.05" min="0" max="5" value="0.5" placeholder="0.5">
+            <span class="hint">0.3–0.5% is a common starting range for a same-day dough; use 0 for a yeast-free or preferment-only formula. Fresh yeast is roughly three times the weight of instant dry yeast.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate dough</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+          <p class="hint" style="margin-top:12px">Example defaults: 4 balls × 250 g at 65% hydration, 2.5% salt and 0.5% instant dry yeast.</p>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your dough formula</h2>
+          <p class="panel-sub" id="results-sub">For 4 balls of 250 g at 65% hydration.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Total dough</div>
+              <div class="v" id="out-total">1,000.0 g</div>
+              <div class="s" id="out-total-sub">4 balls × 250 g</div>
+            </div>
+            <div class="stat">
+              <div class="k">Flour (100%)</div>
+              <div class="v" id="out-flour">595.2 g</div>
+              <div class="s" id="out-flour-sub">Base for every other ingredient</div>
+            </div>
+            <div class="stat">
+              <div class="k">Water (65%)</div>
+              <div class="v" id="out-water">386.9 g</div>
+              <div class="s" id="out-water-sub">Hydration × flour</div>
+            </div>
+            <div class="stat">
+              <div class="k">Salt (2.5%)</div>
+              <div class="v" id="out-salt">14.9 g</div>
+              <div class="s" id="out-salt-sub">Salt % × flour</div>
+            </div>
+            <div class="stat">
+              <div class="k">Instant dry yeast (0.5%)</div>
+              <div class="v" id="out-yeast">3.0 g</div>
+              <div class="s" id="out-yeast-sub">Yeast % × flour</div>
+            </div>
+            <div class="stat">
+              <div class="k">Per ball</div>
+              <div class="v" id="out-per-ball">250 g</div>
+              <div class="s" id="out-per-ball-sub">Divide the batch into 4 pieces</div>
+            </div>
+          </div>
+
+          <div class="note" id="sum-note" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Pizza dough formula by ingredient and baker's percentage</caption>
+              <thead>
+                <tr><th scope="col">Ingredient</th><th scope="col" class="num">Baker's %</th><th scope="col" class="num">Weight (g)</th><th scope="col" class="num">Share of dough</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Flour</td><td class="num" id="bd-flour-pct">100.0%</td><td class="num" id="bd-flour">595.2</td><td class="num" id="bd-flour-share">59.5%</td></tr>
+                <tr><td>Water</td><td class="num" id="bd-water-pct">65.0%</td><td class="num" id="bd-water">386.9</td><td class="num" id="bd-water-share">38.7%</td></tr>
+                <tr><td>Salt</td><td class="num" id="bd-salt-pct">2.5%</td><td class="num" id="bd-salt">14.9</td><td class="num" id="bd-salt-share">1.5%</td></tr>
+                <tr><td>Instant dry yeast</td><td class="num" id="bd-yeast-pct">0.5%</td><td class="num" id="bd-yeast">3.0</td><td class="num" id="bd-yeast-share">0.3%</td></tr>
+                <tr class="total"><td>Total dough</td><td class="num" id="bd-total-pct">168.0%</td><td class="num" id="bd-total">1,000.0</td><td class="num" id="bd-total-share">100.0%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint" style="margin-top:10px">Weights are rounded to 0.1 g, so the rounded ingredients can differ from the total by a tenth of a gram. Weigh in grams on a digital scale for the best consistency.</p>
+
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy formula</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print formula</button>
+          </div>
+          <div class="note" id="copy-status" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the dough math works</h2><span>Baker's percentages, explained</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>1. Total dough weight</h3>
+          <p>Total dough is simply the number of balls multiplied by the weight of one ball: <strong>balls × ball weight</strong>. Example: 4 balls × 250 g = 1,000 g of dough.</p>
+        </div>
+        <div class="card">
+          <h3>2. Total percentage</h3>
+          <p>In baker's math, flour is always 100% and every other ingredient is a percentage of the flour. Add them up: <strong>total % = 100 + hydration % + salt % + yeast %</strong>. Example: 100 + 65 + 2.5 + 0.5 = 168%.</p>
+        </div>
+        <div class="card">
+          <h3>3. Flour first</h3>
+          <p>Divide the total dough by the total percentage to get the flour: <strong>flour = total dough ÷ (total % ÷ 100)</strong>. Example: 1,000 ÷ 1.68 = 595.2 g of flour.</p>
+        </div>
+        <div class="card">
+          <h3>4. Everything else from the flour</h3>
+          <p><strong>Water = flour × hydration %</strong>; <strong>salt = flour × salt %</strong>; <strong>yeast = flour × yeast %</strong>. Example: 595.2 × 65% = 386.9 g water, 595.2 × 2.5% = 14.9 g salt, 595.2 × 0.5% = 3.0 g yeast.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="examples-heading">
+      <div class="sec-head"><h2 id="examples-heading">Two worked examples</h2><span>Check the arithmetic yourself</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example A — 4 balls × 250 g, 65% hydration</h3>
+          <div class="example-box">
+            <div class="ex-title">Inputs: 4 balls · 250 g each · 65% hydration · 2.5% salt · 0.5% yeast</div>
+            <div class="ex-math">Total dough: 4 × 250 = 1,000 g<br>Total %: 100 + 65 + 2.5 + 0.5 = 168%<br>Flour: 1,000 ÷ 1.68 = 595.2 g<br>Water: 595.2 × 65% = 386.9 g<br>Salt: 595.2 × 2.5% = 14.9 g<br>Yeast: 595.2 × 0.5% = 3.0 g</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Example B — 6 balls × 280 g, 60% hydration</h3>
+          <div class="example-box">
+            <div class="ex-title">Inputs: 6 balls · 280 g each · 60% hydration · 2% salt · 0.4% yeast</div>
+            <div class="ex-math">Total dough: 6 × 280 = 1,680 g<br>Total %: 100 + 60 + 2 + 0.4 = 162.4%<br>Flour: 1,680 ÷ 1.624 = 1,034.5 g<br>Water: 1,034.5 × 60% = 620.7 g<br>Salt: 1,034.5 × 2% = 20.7 g<br>Yeast: 1,034.5 × 0.4% = 4.1 g</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="guide-heading">
+      <div class="sec-head"><h2 id="guide-heading">Ball weight and hydration starting points</h2><span>Rules of thumb, not rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Typical ball weights</h3>
+          <ul>
+            <li><strong>10–11 inch pizza:</strong> about 180–220 g per ball</li>
+            <li><strong>12–13 inch pizza:</strong> about 250–300 g per ball</li>
+            <li><strong>14–16 inch pizza:</strong> about 350–450 g per ball</li>
+            <li><strong>Pan or Detroit-style:</strong> scale by pan area rather than diameter — a 10 × 14 inch pan often takes 500–650 g of dough</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Typical hydration ranges</h3>
+          <ul>
+            <li><strong>55–60%:</strong> stiff, easy-to-handle dough; common for pan pizza and beginners</li>
+            <li><strong>62–68%:</strong> a workable all-purpose range for hand-stretched round pizzas</li>
+            <li><strong>70–80%:</strong> slack, open-crumb dough that needs stronger flour and more handling skill</li>
+            <li>Flour protein and absorption matter as much as the percentage — adjust water gradually and keep notes on what worked.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note warn" style="margin-top:16px"><strong>Kitchen caveat:</strong> this calculator is a planning tool for ingredient quantities. It does not cover fermentation time, room or fridge temperature, dough strength, baking temperature or food safety. Follow your local food-safety guidance for cooling, holding and storing dough, and test a small batch before scaling up a menu.</div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Running the numbers for a pizzeria?</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>Free Fieldnote cheat sheet</h3>
+          <p>Keep a simple overview of the basics in a printable two-page cheat sheet, and browse the <a href="../blog/index.html">Fieldnote guides</a> for more small-business worksheets and checklists.</p>
+          <div class="buy-row">
+            <a class="btn small" href="../free/index.html">Get the free download</a>
+            <a class="btn ghost small" href="../blog/index.html">Browse guides</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Turn a busy kitchen's sales, ingredient costs and bills into tidy books. Nine linked sheets cover income, expenses, mileage, inventory, invoices and a monthly summary — built for owners who are not accountants.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · Excel workbook</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized business. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+
+  function parseNumber(value, label, required) {
+    var raw = value === null || value === undefined ? "" : String(value).trim();
+    if (raw === "") {
+      if (required) {
+        errors.push(label + " is required.");
+        return null;
+      }
+      return 0;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(label + " must be a number.");
+      return null;
+    }
+    return n;
+  }
+
+  var balls = parseNumber(src.balls, "Dough balls", true);
+  var ballWeight = parseNumber(src.ballWeight, "Ball weight", true);
+  var hydration = parseNumber(src.hydration, "Hydration", true);
+  var salt = parseNumber(src.salt, "Salt percentage", true);
+  var yeast = parseNumber(src.yeast, "Yeast percentage", true);
+
+  if (balls !== null) {
+    if (!Number.isInteger(balls)) errors.push("Dough balls must be a whole number.");
+    else if (balls < 1) errors.push("Dough balls must be at least 1.");
+    else if (balls > 500) errors.push("Dough balls must be 500 or fewer.");
+  }
+  if (ballWeight !== null) {
+    if (ballWeight <= 0) errors.push("Ball weight must be greater than 0 g.");
+    else if (ballWeight > 2000) errors.push("Ball weight must be 2,000 g or less.");
+  }
+  if (hydration !== null) {
+    if (hydration < 40 || hydration > 100) errors.push("Hydration must be between 40% and 100%.");
+  }
+  if (salt !== null) {
+    if (salt < 0 || salt > 5) errors.push("Salt percentage must be between 0% and 5%.");
+  }
+  if (yeast !== null) {
+    if (yeast < 0 || yeast > 5) errors.push("Yeast percentage must be between 0% and 5%.");
+  }
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      balls: 0,
+      ballWeight: 0,
+      hydration: 0,
+      saltPercent: 0,
+      yeastPercent: 0,
+      totalPercent: 0,
+      totalDough: 0,
+      flour: 0,
+      water: 0,
+      salt: 0,
+      yeast: 0
+    };
+  }
+
+  var round1 = function (n) { return Math.round(n * 10) / 10; };
+  var totalDough = balls * ballWeight;
+  var totalPercent = 100 + hydration + salt + yeast;
+  var flourExact = totalDough / (totalPercent / 100);
+  var waterExact = flourExact * (hydration / 100);
+  var saltExact = flourExact * (salt / 100);
+  var yeastExact = flourExact * (yeast / 100);
+
+  return {
+    ok: true,
+    errors: [],
+    balls: balls,
+    ballWeight: round1(ballWeight),
+    hydration: round1(hydration),
+    saltPercent: round1(salt),
+    yeastPercent: round1(yeast),
+    totalPercent: round1(totalPercent),
+    totalDough: round1(totalDough),
+    flour: round1(flourExact),
+    water: round1(waterExact),
+    salt: round1(saltExact),
+    yeast: round1(yeastExact)
+  };
+}
+
+if (typeof window !== "undefined") {
+  window.calcTool = calcTool;
+}
+</script>
+<script>
+(function () {
+  "use strict";
+  var ballsEl = document.getElementById("balls");
+  if (!ballsEl) return;
+
+  var ballWeightEl = document.getElementById("ball-weight");
+  var hydrationEl = document.getElementById("hydration");
+  var saltEl = document.getElementById("salt");
+  var yeastEl = document.getElementById("yeast");
+  var msgEl = document.getElementById("result-message");
+  var sumNote = document.getElementById("sum-note");
+  var copyStatus = document.getElementById("copy-status");
+  var lastResult = null;
+
+  function $set(id, text) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = text;
+  }
+  function fmt1(n) {
+    return (Math.round(n * 10) / 10).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  }
+  function fmtPct(n) {
+    return (Math.round(n * 10) / 10).toFixed(1) + "%";
+  }
+
+  function showMessages(messages) {
+    msgEl.textContent = "";
+    messages.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = messages.length === 0;
+  }
+
+  function calculate() {
+    var inputs = {
+      balls: ballsEl.value,
+      ballWeight: ballWeightEl.value,
+      hydration: hydrationEl.value,
+      salt: saltEl.value,
+      yeast: yeastEl.value
+    };
+    var r = calcTool(inputs);
+    lastResult = r;
+    copyStatus.hidden = true;
+    copyStatus.textContent = "";
+
+    if (!r.ok) {
+      showMessages(r.errors);
+      ["out-total", "out-flour", "out-water", "out-salt", "out-yeast", "out-per-ball",
+       "bd-flour", "bd-water", "bd-salt", "bd-yeast", "bd-total",
+       "bd-flour-pct", "bd-water-pct", "bd-salt-pct", "bd-yeast-pct", "bd-total-pct",
+       "bd-flour-share", "bd-water-share", "bd-salt-share", "bd-yeast-share", "bd-total-share"].forEach(function (id) {
+        $set(id, "—");
+      });
+      $set("results-sub", "Fix the inputs to see your formula.");
+      sumNote.hidden = true;
+      return;
+    }
+
+    showMessages([]);
+    $set("out-total", fmt1(r.totalDough) + " g");
+    $set("out-total-sub", r.balls + (r.balls === 1 ? " ball" : " balls") + " × " + fmt1(r.ballWeight) + " g");
+    $set("out-flour", fmt1(r.flour) + " g");
+    $set("out-flour-sub", "100% — base for every other ingredient");
+    $set("out-water", fmt1(r.water) + " g");
+    $set("out-water-sub", fmtPct(r.hydration) + " of flour");
+    $set("out-salt", fmt1(r.salt) + " g");
+    $set("out-salt-sub", fmtPct(r.saltPercent) + " of flour");
+    $set("out-yeast", fmt1(r.yeast) + " g");
+    $set("out-yeast-sub", fmtPct(r.yeastPercent) + " of flour");
+    $set("out-per-ball", fmt1(r.ballWeight) + " g");
+    $set("out-per-ball-sub", "Divide the batch into " + r.balls + (r.balls === 1 ? " piece" : " pieces"));
+
+    $set("bd-flour-pct", fmtPct(100));
+    $set("bd-flour", fmt1(r.flour));
+    $set("bd-flour-share", fmtPct((r.flour / r.totalDough) * 100));
+    $set("bd-water-pct", fmtPct(r.hydration));
+    $set("bd-water", fmt1(r.water));
+    $set("bd-water-share", fmtPct((r.water / r.totalDough) * 100));
+    $set("bd-salt-pct", fmtPct(r.saltPercent));
+    $set("bd-salt", fmt1(r.salt));
+    $set("bd-salt-share", fmtPct((r.salt / r.totalDough) * 100));
+    $set("bd-yeast-pct", fmtPct(r.yeastPercent));
+    $set("bd-yeast", fmt1(r.yeast));
+    $set("bd-yeast-share", fmtPct((r.yeast / r.totalDough) * 100));
+    $set("bd-total-pct", fmtPct(r.totalPercent));
+    $set("bd-total", fmt1(r.totalDough));
+    $set("bd-total-share", "100.0%");
+
+    var sum = Math.round((r.flour + r.water + r.salt + r.yeast) * 10) / 10;
+    var diff = Math.round((sum - r.totalDough) * 10) / 10;
+    if (diff === 0) {
+      sumNote.textContent = "The rounded ingredients add up exactly to the " + fmt1(r.totalDough) + " g batch.";
+    } else {
+      sumNote.textContent = "The rounded ingredients add up to " + fmt1(sum) + " g, which is " + (diff > 0 ? "+" : "") + fmt1(diff) + " g from the " + fmt1(r.totalDough) + " g batch — normal rounding at 0.1 g.";
+    }
+    sumNote.hidden = false;
+    $set("results-sub", "For " + r.balls + (r.balls === 1 ? " ball" : " balls") + " of " + fmt1(r.ballWeight) + " g at " + fmtPct(r.hydration) + " hydration, " + fmtPct(r.saltPercent) + " salt and " + fmtPct(r.yeastPercent) + " yeast.");
+  }
+
+  function resultText() {
+    var r = lastResult;
+    if (!r || !r.ok) return "";
+    return [
+      "Pizza dough formula (Fieldnote)",
+      "Batch: " + r.balls + (r.balls === 1 ? " ball" : " balls") + " x " + fmt1(r.ballWeight) + " g = " + fmt1(r.totalDough) + " g total dough",
+      "Hydration: " + fmtPct(r.hydration) + " | Salt: " + fmtPct(r.saltPercent) + " | Instant dry yeast: " + fmtPct(r.yeastPercent),
+      "Flour: " + fmt1(r.flour) + " g",
+      "Water: " + fmt1(r.water) + " g",
+      "Salt: " + fmt1(r.salt) + " g",
+      "Instant dry yeast: " + fmt1(r.yeast) + " g",
+      "Total baker's percentage: " + fmtPct(r.totalPercent),
+      "Planning estimate only — adjust for your flour, kitchen and oven."
+    ].join("\n");
+  }
+
+  function showCopyStatus(text) {
+    copyStatus.textContent = text;
+    copyStatus.hidden = !text;
+  }
+
+  function fallbackCopy(text) {
+    try {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(area);
+      showCopyStatus(ok ? "Formula copied to the clipboard." : "Copy is not available in this browser — select the formula text and copy it manually.");
+    } catch (err) {
+      showCopyStatus("Copy is not available in this browser — select the formula text and copy it manually.");
+    }
+  }
+
+  function copyResult() {
+    var text = resultText();
+    if (!text) {
+      showCopyStatus("Fix the inputs first, then copy the formula.");
+      return;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showCopyStatus("Formula copied to the clipboard.");
+      }).catch(function () {
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+
+  ballsEl.addEventListener("input", calculate);
+  ballWeightEl.addEventListener("input", calculate);
+  hydrationEl.addEventListener("input", calculate);
+  saltEl.addEventListener("input", calculate);
+  yeastEl.addEventListener("input", calculate);
+  document.getElementById("calc-btn").addEventListener("click", calculate);
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    ballsEl.value = "4";
+    ballWeightEl.value = "250";
+    hydrationEl.value = "65";
+    saltEl.value = "2.5";
+    yeastEl.value = "0.5";
+    calculate();
+  });
+  document.getElementById("copy-btn").addEventListener("click", copyResult);
+  document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

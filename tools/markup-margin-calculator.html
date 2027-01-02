@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markup vs. Margin Calculator — Free Pricing Tool | Fieldnote</title>
+<meta name="description" content="Free markup vs. margin calculator: enter any two of cost, selling price, markup % or margin % to solve the other two plus profit per unit. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/markup-margin-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Markup vs. Margin Calculator — Free Pricing Tool | Fieldnote">
+<meta property="og:description" content="Free markup vs. margin calculator: enter any two of cost, selling price, markup % or margin % to solve the other two plus profit per unit. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/markup-margin-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Markup vs. Margin Calculator — Free Pricing Tool | Fieldnote">
+<meta name="twitter:description" content="Free markup vs. margin calculator: enter any two of cost, selling price, markup % or margin % to solve the other two plus profit per unit. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.field.is-solved .field-label::after{content:" (solved)";color:var(--teal);font-weight:600;font-size:12.5px}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.field.is-solved input{background:#F4FAF9;border-color:#9CCFC9}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Markup vs. Margin Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Pricing calculator · No sign-up</div>
+      <h1>Markup vs. Margin Calculator</h1>
+      <p class="lede">Enter any two of cost, selling price, markup % or margin % and the calculator solves the other two plus your profit per unit — so you never mix up a markup with a margin on a quote again.</p>
+      <p class="hero-note">Markup is calculated on cost; margin is calculated on selling price. Type in any field and the other two values update automatically. Everything runs in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your pricing</h2>
+          <p class="panel-sub">Enter any two values. The two fields marked “solved” fill in automatically.</p>
+
+          <div class="input-row">
+            <div class="field" id="field-cost">
+              <label class="field-label" for="cost">Cost per unit ($)</label>
+              <input id="cost" type="number" inputmode="decimal" step="0.01" min="0.01" value="20" placeholder="20.00">
+              <span class="hint">What one unit costs you to buy or make.</span>
+            </div>
+            <div class="field" id="field-price">
+              <label class="field-label" for="price">Selling price per unit ($)</label>
+              <input id="price" type="number" inputmode="decimal" step="0.01" min="0.01" value="30" placeholder="30.00">
+              <span class="hint">What the customer pays for one unit.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-markup">
+              <label class="field-label" for="markup">Markup (%)</label>
+              <input id="markup" type="number" inputmode="decimal" step="0.01" value="50" placeholder="50">
+              <span class="hint">Profit as a percentage of <strong>cost</strong>.</span>
+            </div>
+            <div class="field" id="field-margin">
+              <label class="field-label" for="margin">Margin (%)</label>
+              <input id="margin" type="number" inputmode="decimal" step="0.01" value="33.33" placeholder="33.33">
+              <span class="hint">Profit as a percentage of <strong>selling price</strong>.</span>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="retail">Retail markup: $25 cost, 60% markup</button>
+              <button type="button" class="preset-btn" data-preset="target">Target margin: $80 price, 45% margin</button>
+              <button type="button" class="preset-btn" data-preset="loss">Below cost: $18 cost, $15 price</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>The price breakdown</h2>
+          <p class="panel-sub" id="results-sub">A $20.00 cost with a 50.00% markup.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Profit per unit</div>
+              <div class="v" id="out-profit">—</div>
+              <div class="s" id="out-profit-sub">Selling price minus cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Selling price</div>
+              <div class="v" id="out-price">—</div>
+              <div class="s" id="out-price-sub">Cost plus profit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Markup</div>
+              <div class="v" id="out-markup">—</div>
+              <div class="s" id="out-markup-sub">Profit ÷ cost</div>
+            </div>
+            <div class="stat">
+              <div class="k">Margin</div>
+              <div class="v" id="out-margin">—</div>
+              <div class="s" id="out-margin-sub">Profit ÷ selling price</div>
+            </div>
+            <div class="stat">
+              <div class="k">Cost</div>
+              <div class="v" id="out-cost">—</div>
+              <div class="s" id="out-cost-sub">Your cost per unit</div>
+            </div>
+            <div class="stat">
+              <div class="k">Price per $1 of cost</div>
+              <div class="v" id="out-multiplier">—</div>
+              <div class="s" id="out-multiplier-sub">Selling price ÷ cost</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Markup, margin and profit breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Amount</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Cost per unit</td><td class="num" id="bd-cost">—</td></tr>
+                <tr><td>Selling price per unit</td><td class="num" id="bd-price">—</td></tr>
+                <tr class="total"><td>Profit per unit (price − cost)</td><td class="num" id="bd-profit">—</td></tr>
+                <tr><td>Markup % (profit ÷ cost × 100)</td><td class="num" id="bd-markup">—</td></tr>
+                <tr><td>Margin % (profit ÷ price × 100)</td><td class="num" id="bd-margin">—</td></tr>
+                <tr><td>Price per $1.00 of cost</td><td class="num" id="bd-multiplier">—</td></tr>
+                <tr><td>Profit per $1.00 of sales</td><td class="num" id="bd-profit-per-dollar">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are per-unit estimates based on the numbers you enter. Taxes, shipping, payment fees, overhead and discounts are not included — add them to your cost or subtract them from the price before relying on the result.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the markup vs. margin calculator works</h2><span>Two percentages, two different bases</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Markup is based on cost</h3>
+          <p>Markup measures profit against what you paid. <code>Markup % = (price − cost) ÷ cost × 100</code>. If an item costs $20 and you add $10 of profit, the markup is 50% because $10 ÷ $20 = 0.50. To get the price from cost and markup: <code>price = cost × (1 + markup ÷ 100)</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Margin is based on selling price</h3>
+          <p>Margin measures profit against what the customer pays. <code>Margin % = (price − cost) ÷ price × 100</code>. With a $30 selling price and $10 of profit, the margin is 33.33% because $10 ÷ $30 = 0.3333. To get the price from cost and a target margin: <code>price = cost ÷ (1 − margin ÷ 100)</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Converting between the two</h3>
+          <ul>
+            <li><code>margin = markup ÷ (1 + markup ÷ 100)</code></li>
+            <li><code>markup = margin ÷ (1 − margin ÷ 100)</code></li>
+            <li>A 50% markup is always a 33.33% margin; a 50% margin needs a 100% markup.</li>
+            <li>Margin can never reach 100% on a positive cost, and markup must be above −100% for a positive price.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>All amounts are per unit and use the same currency.</li>
+            <li>Percentages are entered as whole numbers (enter 33.33 for 33.33%, not 0.3333).</li>
+            <li>Cost and selling price must both be greater than zero.</li>
+            <li>Selling below cost produces a negative markup and a negative margin; the calculator shows both as negative and warns you.</li>
+            <li>Markup % and margin % alone describe the same ratio and cannot set a dollar price — enter cost or selling price as one of your two values.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three pricing cases you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: cost + markup ($25 cost, 60% markup)</h3>
+          <ul>
+            <li>Profit: 60% × $25.00 = <strong>$15.00</strong></li>
+            <li>Selling price: $25.00 + $15.00 = <strong>$40.00</strong></li>
+            <li>Margin: $15.00 ÷ $40.00 = <strong>37.50%</strong></li>
+            <li>Check: markup 60% and margin 37.50% describe the same $15 profit — but the margin looks smaller because it is measured against the $40 price instead of the $25 cost.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: price + margin ($80 price, 45% margin)</h3>
+          <ul>
+            <li>Cost: $80.00 × (1 − 0.45) = <strong>$44.00</strong></li>
+            <li>Profit: $80.00 − $44.00 = <strong>$36.00</strong></li>
+            <li>Markup: $36.00 ÷ $44.00 = <strong>81.82%</strong></li>
+            <li>Check: 45% of the $80 price is $36 profit; the same $36 is 81.82% of the $44 cost.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: selling below cost ($18 cost, $15 price)</h3>
+          <ul>
+            <li>Profit: $15.00 − $18.00 = <strong>−$3.00</strong> per unit</li>
+            <li>Markup: −$3.00 ÷ $18.00 = <strong>−16.67%</strong></li>
+            <li>Margin: −$3.00 ÷ $15.00 = <strong>−20.00%</strong></li>
+            <li>Check: the calculator accepts below-cost prices and flags the loss instead of hiding it behind a positive percentage.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Try the numbers above</h3>
+          <p>Use the quick-example buttons in the calculator to load all three cases, then change any value to see the other three update. The two fields marked “solved” are the ones the calculator worked out from the pair you entered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your product pricing organized</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>Track sales, cost of goods, fees and profit in one Excel workbook: a transactions ledger feeds a 12-month profit &amp; loss, cash flow, sales tax log and dashboard. A practical next step once you have your markup and margin sorted.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for budgeting, invoicing and home record workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var FIELDS = ["cost", "price", "markup", "margin"];
+  var LABELS = { cost: "Cost", price: "Selling price", markup: "Markup %", margin: "Margin %" };
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    return sign + "$" + Math.abs(v).toFixed(2);
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  var raw = {};
+  FIELDS.forEach(function (field) { raw[field] = rawOf(field); });
+
+  var basis = null;
+  var explicitBasis = false;
+  if (Array.isArray(src.basis) && src.basis.length === 2 && src.basis[0] !== src.basis[1] && FIELDS.indexOf(src.basis[0]) !== -1 && FIELDS.indexOf(src.basis[1]) !== -1) {
+    basis = [src.basis[0], src.basis[1]];
+    explicitBasis = true;
+  }
+
+  var nums = {};
+  var activeFields;
+  if (explicitBasis) {
+    basis.forEach(function (field) {
+      if (raw[field] === "") errors.push(LABELS[field] + " is required for this calculation.");
+    });
+    activeFields = basis.filter(function (field) { return raw[field] !== ""; });
+  } else {
+    var provided = FIELDS.filter(function (field) { return raw[field] !== ""; });
+    if (provided.length < 2) {
+      errors.push("Enter any two of cost, selling price, markup % or margin %.");
+    } else if (provided.length > 2) {
+      errors.push("Enter exactly two values (or clear a field) so the other two can be solved.");
+    } else {
+      basis = provided;
+    }
+    activeFields = provided;
+  }
+
+  activeFields.forEach(function (field) {
+    var n = Number(raw[field]);
+    if (!isFinite(n)) {
+      errors.push(LABELS[field] + " must be a number.");
+      nums[field] = null;
+      return;
+    }
+    nums[field] = n;
+  });
+
+  if (typeof nums.cost === "number") {
+    if (nums.cost < 0) errors.push("Cost cannot be negative.");
+    else if (nums.cost > 1000000000) errors.push("Cost must be $1,000,000,000 or less.");
+  }
+  if (typeof nums.price === "number") {
+    if (nums.price < 0) errors.push("Selling price cannot be negative.");
+    else if (nums.price > 1000000000) errors.push("Selling price must be $1,000,000,000 or less.");
+  }
+  if (typeof nums.markup === "number") {
+    if (nums.markup <= -100) errors.push("Markup must be greater than -100%.");
+    else if (nums.markup > 1000000) errors.push("Markup must be 1,000,000% or less.");
+  }
+  if (typeof nums.margin === "number") {
+    if (nums.margin >= 100) errors.push("Margin must be less than 100%.");
+    else if (nums.margin < -1000000) errors.push("Margin must be at least -1,000,000%.");
+  }
+
+  if (basis && ((basis[0] === "markup" && basis[1] === "margin") || (basis[0] === "margin" && basis[1] === "markup"))) {
+    errors.push("Markup % and margin % are the same ratio in two forms, so they cannot be solved into a price. Enter cost or selling price instead of one of them.");
+    basis = null;
+  }
+
+  if (basis && errors.length === 0) {
+    if (basis.indexOf("cost") !== -1 && nums.cost === 0) errors.push("Cost must be greater than 0.");
+    if (basis.indexOf("price") !== -1 && nums.price === 0) errors.push("Selling price must be greater than 0.");
+  }
+
+  if (errors.length > 0 || !basis) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var C = nums.cost, P = nums.price, m = nums.markup, g = nums.margin;
+  var cost, price, markup, margin, profit;
+  var pair = basis.slice().sort().join("+");
+
+  if (pair === "cost+price") {
+    cost = C;
+    price = P;
+    profit = price - cost;
+    markup = (profit / cost) * 100;
+    margin = (profit / price) * 100;
+  } else if (pair === "cost+markup") {
+    cost = C;
+    markup = m;
+    price = cost * (1 + markup / 100);
+    profit = price - cost;
+    margin = (profit / price) * 100;
+  } else if (pair === "cost+margin") {
+    cost = C;
+    margin = g;
+    price = cost / (1 - margin / 100);
+    profit = price - cost;
+    markup = (profit / cost) * 100;
+  } else if (pair === "markup+price") {
+    price = P;
+    markup = m;
+    cost = price / (1 + markup / 100);
+    profit = price - cost;
+    margin = (profit / price) * 100;
+  } else if (pair === "margin+price") {
+    price = P;
+    margin = g;
+    cost = price * (1 - margin / 100);
+    profit = price - cost;
+    markup = (profit / cost) * 100;
+  } else {
+    return { ok: false, errors: ["Enter any two of cost, selling price, markup % or margin %."], warnings: warnings, values: null };
+  }
+
+  var checkList = [cost, price, markup, margin, profit];
+  for (var i = 0; i < checkList.length; i++) {
+    if (!isFinite(checkList[i])) {
+      return { ok: false, errors: ["These values do not produce a finite result. Check the inputs and try again."], warnings: warnings, values: null };
+    }
+  }
+  if (!(cost > 0) || !(price > 0)) {
+    return { ok: false, errors: ["Cost and selling price must both be greater than 0."], warnings: warnings, values: null };
+  }
+
+  if (profit < 0) {
+    warnings.push("Selling below cost: you lose " + fmtMoney(Math.abs(profit)) + " per unit at this price.");
+  } else if (Math.abs(profit) < 1e-9) {
+    warnings.push("Break-even: the selling price equals the cost, so profit per unit is $0 and both markup and margin are 0%.");
+  }
+
+  var profitVerb = profit < 0 ? "cuts " + fmtMoney(Math.abs(profit)) : "adds " + fmtMoney(profit);
+  var explanation = "Markup is " + fmtPct(markup) + " of the " + fmtMoney(cost) + " cost, which " + profitVerb + " to reach a " + fmtMoney(price) + " selling price. Margin is " + fmtPct(margin) + " of that " + fmtMoney(price) + " selling price — the same " + fmtMoney(profit) + " profit measured against price instead of cost.";
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      cost: cost,
+      price: price,
+      profit: profit,
+      profitPerUnit: profit,
+      markup: markup,
+      margin: margin,
+      multiplier: price / cost,
+      profitPerDollarOfSales: profit / price,
+      basis: basis.slice(),
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["cost", "price", "markup", "margin"];
+  var FIELD_WRAP = { cost: "field-cost", price: "field-price", markup: "field-markup", margin: "field-margin" };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var basis = ["cost", "markup"];
+
+  var PRESETS = {
+    retail: { basis: ["cost", "markup"], cost: "25", markup: "60" },
+    target: { basis: ["price", "margin"], price: "80", margin: "45" },
+    loss: { basis: ["cost", "price"], cost: "18", price: "15" }
+  };
+  var DEFAULT_PRESET = { basis: ["cost", "markup"], cost: "20", markup: "50" };
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function trimNum(x) {
+    var rounded = Math.round(x * 10000) / 10000;
+    if (Object.is(rounded, -0)) rounded = 0;
+    return String(rounded);
+  }
+  function setField(field, value) { $(field).value = value; }
+
+  function markSolved() {
+    FIELDS.forEach(function (field) {
+      var wrap = $(FIELD_WRAP[field]);
+      if (basis.indexOf(field) === -1) wrap.classList.add("is-solved");
+      else wrap.classList.remove("is-solved");
+    });
+  }
+
+  function applyPreset(preset) {
+    basis = preset.basis.slice();
+    FIELDS.forEach(function (field) {
+      setField(field, typeof preset[field] === "string" ? preset[field] : "");
+    });
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = p && p.basis.slice().sort().join("+") === basis.slice().sort().join("+") &&
+        FIELDS.every(function (field) { return (p[field] || "") === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    markSolved();
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = ["out-profit", "out-profit-sub", "out-price", "out-price-sub", "out-markup", "out-markup-sub", "out-margin", "out-margin-sub", "out-cost", "out-cost-sub", "out-multiplier", "out-multiplier-sub", "bd-cost", "bd-price", "bd-profit", "bd-markup", "bd-margin", "bd-multiplier", "bd-profit-per-dollar"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-profit-sub").textContent = "Selling price minus cost";
+    $("out-price-sub").textContent = "Cost plus profit";
+    $("out-markup-sub").textContent = "Profit ÷ cost";
+    $("out-margin-sub").textContent = "Profit ÷ selling price";
+    $("out-cost-sub").textContent = "Your cost per unit";
+    $("out-multiplier-sub").textContent = "Selling price ÷ cost";
+    guidanceEl.textContent = "Fix the inputs above to see how markup and margin relate.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = { basis: basis.slice() };
+    FIELDS.forEach(function (field) { inputs[field] = $(field).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for two fields to see the breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    var solvedFields = FIELDS.filter(function (field) { return basis.indexOf(field) === -1; });
+    solvedFields.forEach(function (field) { setField(field, trimNum(v[field])); });
+    markSolved();
+
+    var basisLabels = basis.map(function (f) { return { cost: "cost", price: "selling price", markup: "markup", margin: "margin" }[f]; }).join(" and ");
+    $("results-sub").textContent = "Solved from " + basisLabels + ": " + fmtUsd(v.cost) + " cost, " + fmtUsd(v.price) + " selling price, " + fmtUsd(v.profit) + " profit per unit.";
+
+    $("out-profit").textContent = fmtUsd(v.profit);
+    $("out-profit-sub").textContent = v.profit < 0 ? "Loss per unit at this price" : "Selling price minus cost";
+    $("out-price").textContent = fmtUsd(v.price);
+    $("out-price-sub").textContent = fmtUsd(v.cost) + " cost + " + fmtUsd(v.profit) + " profit";
+    $("out-markup").textContent = fmtPct(v.markup);
+    $("out-markup-sub").textContent = fmtUsd(v.profit) + " ÷ " + fmtUsd(v.cost) + " cost";
+    $("out-margin").textContent = fmtPct(v.margin);
+    $("out-margin-sub").textContent = fmtUsd(v.profit) + " ÷ " + fmtUsd(v.price) + " price";
+    $("out-cost").textContent = fmtUsd(v.cost);
+    $("out-cost-sub").textContent = "Your cost per unit";
+    $("out-multiplier").textContent = fmtUsd(v.multiplier);
+    $("out-multiplier-sub").textContent = "Selling price ÷ cost";
+
+    $("bd-cost").textContent = fmtUsd(v.cost);
+    $("bd-price").textContent = fmtUsd(v.price);
+    $("bd-profit").textContent = fmtUsd(v.profit);
+    $("bd-markup").textContent = fmtPct(v.markup);
+    $("bd-margin").textContent = fmtPct(v.margin);
+    $("bd-multiplier").textContent = fmtUsd(v.multiplier);
+    $("bd-profit-per-dollar").textContent = fmtUsd(v.profitPerDollarOfSales);
+
+    guidanceEl.textContent = v.explanation + " Rule of thumb: markup is profit ÷ cost, margin is profit ÷ selling price — so margin is always the smaller percentage when you sell above cost.";
+
+    lastSummary = [
+      "Markup vs. margin estimate",
+      "Cost per unit: " + fmtUsd(v.cost),
+      "Selling price per unit: " + fmtUsd(v.price),
+      "Profit per unit: " + fmtUsd(v.profit),
+      "Markup: " + fmtPct(v.markup) + " (profit ÷ cost)",
+      "Margin: " + fmtPct(v.margin) + " (profit ÷ price)",
+      "Price per $1.00 of cost: " + fmtUsd(v.multiplier),
+      "Profit per $1.00 of sales: " + fmtUsd(v.profitPerDollarOfSales),
+      "Estimate only — taxes, fees, shipping and overhead are not included."
+    ].join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(field).addEventListener("input", function () {
+      if (basis.indexOf(field) === -1) {
+        basis = [field, basis[0]];
+      }
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var name = btn.getAttribute("data-preset");
+      if (!PRESETS[name]) return;
+      applyPreset(PRESETS[name]);
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

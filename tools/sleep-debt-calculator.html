@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleep Debt Calculator — 7-Day Sleep Debt &amp; Recovery Plan | Fieldnote</title>
+<meta name="description" content="Free sleep debt calculator: compare your last 7 nights of sleep to your target, see your average sleep and accumulated sleep debt, and get a gentle 3–7 day recovery plan. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/sleep-debt-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Sleep Debt Calculator — 7-Day Sleep Debt &amp; Recovery Plan | Fieldnote">
+<meta property="og:description" content="Compare last week's sleep to your target and get a gentle 3–7 day recovery plan. Free and offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/sleep-debt-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sleep Debt Calculator — 7-Day Sleep Debt &amp; Recovery Plan | Fieldnote">
+<meta name="twitter:description" content="Estimate your 7-day sleep debt and a gentle recovery plan. Free and offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5B6472 50%),linear-gradient(135deg,#5B6472 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:34px}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+input:disabled{background:#F1EDE5;color:var(--muted);cursor:not-allowed}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.nights-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.nights-grid .field{margin-bottom:0}
+.night-label{font-size:13px;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.night-label small{font-weight:600;color:var(--muted);font-size:11.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+.plan-list{list-style:none;display:grid;gap:8px;margin-top:12px}
+.plan-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-size:14px;min-width:0}
+.plan-list .day{font-weight:700}
+.plan-list .aim{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--teal-dark);font-weight:700}
+.plan-list .detail{color:var(--muted);font-size:12.5px;display:block;font-weight:400}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.example-box{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-top:10px;font-size:14px;line-height:1.55;color:var(--ink)}
+.example-box .ex-title{font-weight:700;font-size:13.5px;margin-bottom:3px}
+.example-box .ex-math{font-variant-numeric:tabular-nums;color:var(--muted)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .nights-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+  .stat .v{font-size:24px}
+  .btn{padding:11px 18px}
+  .plan-list li{flex-direction:column;align-items:flex-start;gap:2px}
+}
+@media print{
+  .site-header,.crumbs,.btn-row,.skip-link,.site-footer,.cta-grid{display:none!important}
+  body{background:#fff}
+  .panel,.card{border-color:#bbb;break-inside:avoid}
+  .stat.primary{background:#fff;color:#111;border-color:#111}
+  .stat.primary .k,.stat.primary .s{color:#333}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Sleep Debt Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · 7-night sleep estimator · No sign-up</div>
+      <h1>Sleep Debt Calculator</h1>
+      <p class="lede">Compare your last seven nights of sleep with your nightly target to see your average sleep, your accumulated sleep debt and a gentle recovery plan spread over three to seven nights.</p>
+      <p class="hero-note">A simple planning estimate, not a medical diagnosis. Sleep needs vary from person to person — see the caveat below.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your last 7 nights</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="field">
+            <label for="target">Nightly sleep target (hours)</label>
+            <input id="target" type="number" inputmode="decimal" step="0.25" min="4" max="12" value="8" placeholder="8">
+            <span class="hint">The amount of sleep you are aiming for each night. Most adults aim for 7–9 hours; enter between 4 and 12 hours.</span>
+          </div>
+
+          <div class="field">
+            <span class="field-label">Hours slept on each of the last 7 nights</span>
+            <span class="hint">Night 1 is the oldest night in the week; Night 7 is last night. Enter a number from 0 to 16 for each night.</span>
+          </div>
+          <div class="nights-grid">
+            <div class="field">
+              <label class="night-label" for="night1">Night 1 <small>oldest</small></label>
+              <input id="night1" type="number" inputmode="decimal" step="0.1" min="0" max="16" value="7.5" placeholder="7.5">
+            </div>
+            <div class="field">
+              <label class="night-label" for="night2">Night 2 <small>day 2</small></label>
+              <input id="night2" type="number" inputmode="decimal" step="0.1" min="0" max="16" value="7" placeholder="7">
+            </div>
+            <div class="field">
+              <label class="night-label" for="night3">Night 3 <small>day 3</small></label>
+              <input id="night3" type="number" inputmode="decimal" step="0.1" min="0" max="16" value="6.5" placeholder="6.5">
+            </div>
+            <div class="field">
+              <label class="night-label" for="night4">Night 4 <small>day 4</small></label>
+              <input id="night4" type="number" inputmode="decimal" step="0.1" min="0" max="16" value="7" placeholder="7">
+            </div>
+            <div class="field">
+              <label class="night-label" for="night5">Night 5 <small>day 5</small></label>
+              <input id="night5" type="number" inputmode="decimal" step="0.1" min="0" max="16" value="7" placeholder="7">
+            </div>
+            <div class="field">
+              <label class="night-label" for="night6">Night 6 <small>day 6</small></label>
+              <input id="night6" type="number" inputmode="decimal" step="0.1" min="0" max="16" value="6" placeholder="6">
+            </div>
+            <div class="field">
+              <label class="night-label" for="night7">Night 7 <small>last night</small></label>
+              <input id="night7" type="number" inputmode="decimal" step="0.1" min="0" max="16" value="7" placeholder="7">
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Estimate my sleep debt</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your sleep balance</h2>
+          <p class="panel-sub" id="results-sub">For a target of 8 hours a night over the last 7 nights.</p>
+          <div class="note warn" id="result-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Accumulated sleep debt</div>
+              <div class="v" id="out-debt">8.0 h</div>
+              <div class="s" id="out-debt-sub">7 × 8 h target − 48.0 h slept</div>
+            </div>
+            <div class="stat">
+              <div class="k">Average sleep per night</div>
+              <div class="v" id="out-avg">6.9 h</div>
+              <div class="s" id="out-avg-sub">48.0 h ÷ 7 nights · target 8.0 h</div>
+            </div>
+            <div class="stat">
+              <div class="k">Total shortfall (short nights only)</div>
+              <div class="v" id="out-shortfall">8.0 h</div>
+              <div class="s" id="out-shortfall-sub">Nights below target add up to this much missed sleep</div>
+            </div>
+            <div class="stat">
+              <div class="k">Extra sleep logged (above target)</div>
+              <div class="v" id="out-extra">0.0 h</div>
+              <div class="s" id="out-extra-sub">Nights above target offset the debt</div>
+            </div>
+          </div>
+
+          <div class="note" id="plan-summary" hidden></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Sleep debt breakdown by night</caption>
+              <thead>
+                <tr><th scope="col">Night</th><th scope="col" class="num">Slept</th><th scope="col" class="num">Target</th><th scope="col" class="num">Difference</th></tr>
+              </thead>
+              <tbody id="night-rows">
+                <tr><td>Night 1</td><td class="num">7.5 h</td><td class="num">8.0 h</td><td class="num">−0.5 h</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="margin-top:18px;font-size:18px">Gentle recovery plan</h3>
+          <p class="hint" id="plan-sub">Spread the debt over 3–7 nights, adding at most 1.5 hours a night above your target.</p>
+          <ul class="plan-list" id="plan-list"></ul>
+
+          <div class="btn-row">
+            <button type="button" class="btn small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+          </div>
+          <div class="note" id="copy-status" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="caveat-heading">
+      <div class="panel">
+        <h2 id="caveat-heading">A plain-language caveat about sleep</h2>
+        <p style="margin-top:8px;font-size:15px;color:var(--muted)">This calculator is a rough planning estimate for generally healthy adults. It is <strong>not medical advice</strong>, and it cannot tell you whether your sleep is healthy. Sleep needs differ with age, health, pregnancy, shift work, medication and activity, and sleep debt is not a precise number you can simply subtract and repay like a bank balance.</p>
+        <div class="note warn"><strong>Talk to a healthcare professional if:</strong> you regularly snore loudly, gasp or stop breathing during sleep; you feel extremely sleepy during the day even after 7–9 hours in bed; you have trouble falling or staying asleep for weeks; you have restless legs or unusual movements at night; or you have been told you have a sleep disorder such as insomnia, sleep apnea or narcolepsy. A sleep disorder needs proper assessment and treatment — a calculator and a few early nights are not a substitute. Do not drive or operate machinery when you feel drowsy.</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the sleep debt math works</h2><span>Simple, transparent rules</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>1. Nightly shortfall and extra sleep</h3>
+          <p>For each night, subtract your hours slept from your target. A night below target is a <strong>shortfall</strong>; a night above target is <strong>extra sleep</strong>. The nightly differences are summed across all seven nights.</p>
+        </div>
+        <div class="card">
+          <h3>2. Accumulated sleep debt</h3>
+          <p><strong>Sleep debt = 7 × target hours − total hours slept</strong>, never below zero. Extra sleep on one night offsets a short night, so the debt reflects your net shortfall across the week. Total shortfall (short nights only) and extra sleep are shown separately so you can see both sides.</p>
+        </div>
+        <div class="card">
+          <h3>3. Average sleep</h3>
+          <p><strong>Average sleep = total hours slept ÷ 7</strong>, shown to one decimal place. Compare it with your target to see how far your typical night sits from your goal.</p>
+        </div>
+        <div class="card">
+          <h3>4. Gentle recovery plan</h3>
+          <ul>
+            <li>Recovery nights = the smallest number from 3 to 7 such that the debt divided by that number is at most 1.5 hours (rounded up).</li>
+            <li>Extra sleep per night = debt ÷ recovery nights, capped at <strong>1.5 hours</strong> above target.</li>
+            <li>The plan aims for target + extra hours each night. If the debt is above 10.5 hours (7 nights × 1.5 h), the plan recovers 10.5 hours and flags the remainder — keep a consistent schedule and consider talking to a clinician about ongoing short sleep.</li>
+            <li>If the debt is zero, no recovery plan is needed: keep your current schedule.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="examples-heading">
+      <div class="sec-head"><h2 id="examples-heading">Two worked examples</h2><span>Check the arithmetic yourself</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example A — target 8 h, a short week</h3>
+          <div class="example-box">
+            <div class="ex-title">Nights: 7.5, 7, 6.5, 7, 7, 6, 7 hours · target 8 h</div>
+            <div class="ex-math">Total slept: 7.5 + 7 + 6.5 + 7 + 7 + 6 + 7 = 48.0 h<br>Average: 48.0 ÷ 7 = <strong>6.86 h</strong> (6.9 h)<br>Debt: 7 × 8 − 48.0 = <strong>8.0 h</strong><br>Recovery nights: 8.0 ÷ 1.5 = 5.33 → 6 nights<br>Extra per night: 8.0 ÷ 6 = <strong>1.33 h</strong> → aim for 9.3 h a night for 6 nights</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Example B — target 7.5 h, mostly on track</h3>
+          <div class="example-box">
+            <div class="ex-title">Nights: 7, 7, 6.5, 7.5, 7, 6.5, 8 hours · target 7.5 h</div>
+            <div class="ex-math">Total slept: 7 + 7 + 6.5 + 7.5 + 7 + 6.5 + 8 = 49.5 h<br>Average: 49.5 ÷ 7 = <strong>7.07 h</strong> (7.1 h)<br>Debt: 7 × 7.5 − 49.5 = <strong>3.0 h</strong> (shortfalls 3.5 h − extra 0.5 h)<br>Recovery nights: 3.0 ÷ 1.5 = 2 → minimum 3 nights<br>Extra per night: 3.0 ÷ 3 = <strong>1.0 h</strong> → aim for 8.5 h a night for 3 nights</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn your sleep plan into a weekly routine</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>Free Fieldnote cheat sheet</h3>
+          <p>Grab the free Fieldnote download to print a simple planning sheet, then write down your target bedtime and wake time for the week so the recovery plan is easy to follow.</p>
+          <div class="buy-row">
+            <a class="btn small" href="../free/index.html">Get the free download</a>
+            <a class="btn ghost small" href="../blog/index.html">Browse the guides</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote storefront</div>
+          <h3>Plan the rest of your week</h3>
+          <p>Pair a steadier sleep schedule with a simple weekly planner from the Fieldnote shelf. Every product is an instant download, one-time purchase, yours to keep.</p>
+          <div class="buy-row">
+            <a class="btn small" href="../index.html#products">Browse all products</a>
+            <a class="btn ghost small" href="../products/bundle.html">See the Everything Bundle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var NIGHTS = 7;
+  var MIN_TARGET = 4;
+  var MAX_TARGET = 12;
+  var MAX_NIGHT = 16;
+  var MAX_EXTRA_PER_NIGHT = 1.5;
+  var MIN_RECOVERY_DAYS = 3;
+  var MAX_RECOVERY_DAYS = 7;
+
+  function round1(n) { return Math.round((n + 1e-9) * 10) / 10; }
+  function round2(n) { return Math.round((n + 1e-9) * 100) / 100; }
+
+  function emptyResult(errors) {
+    return {
+      ok: false, errors: errors,
+      target: 0, nights: [], totalSleep: 0, averageSleep: 0,
+      totalShortfall: 0, totalExtra: 0, debt: 0, netBalance: 0,
+      recoveryDays: 0, nightlyExtra: 0, recoveredHours: 0, remainingDebt: 0,
+      plan: []
+    };
+  }
+
+  function calcTool(inputs) {
+    var src = inputs || {};
+    var errors = [];
+
+    var targetText = (src.target === null || src.target === undefined) ? "" : String(src.target).trim();
+    var targetNum = targetText === "" ? NaN : Number(targetText);
+    var targetValid = true;
+    if (targetText === "") {
+      errors.push("Enter a nightly sleep target in hours.");
+      targetValid = false;
+    } else if (!isFinite(targetNum)) {
+      errors.push("Target sleep must be a number, for example 8 or 7.5.");
+      targetValid = false;
+    } else if (targetNum < MIN_TARGET) {
+      errors.push("Target sleep must be at least 4 hours a night.");
+      targetValid = false;
+    } else if (targetNum > MAX_TARGET) {
+      errors.push("Target sleep looks too high — enter at most 12 hours a night.");
+      targetValid = false;
+    }
+
+    var rawNights = Array.isArray(src.nights) ? src.nights : [];
+    var nights = [];
+    var nightsValid = true;
+    if (rawNights.length !== NIGHTS) {
+      errors.push("Enter hours slept for all 7 nights.");
+      nightsValid = false;
+    }
+    var limit = Math.min(rawNights.length, NIGHTS);
+    for (var i = 0; i < limit; i++) {
+      var raw = rawNights[i];
+      var text = (raw === null || raw === undefined) ? "" : String(raw).trim();
+      var num = text === "" ? NaN : Number(text);
+      if (text === "") {
+        errors.push("Enter hours slept for night " + (i + 1) + ".");
+        nightsValid = false;
+      } else if (!isFinite(num)) {
+        errors.push("Night " + (i + 1) + " must be a number, for example 7.5.");
+        nightsValid = false;
+      } else if (num < 0) {
+        errors.push("Night " + (i + 1) + " cannot be negative.");
+        nightsValid = false;
+      } else if (num > MAX_NIGHT) {
+        errors.push("Night " + (i + 1) + " looks too high — enter at most 16 hours.");
+        nightsValid = false;
+      } else {
+        nights.push(num);
+      }
+    }
+
+    if (!targetValid || !nightsValid || nights.length !== NIGHTS) {
+      return emptyResult(errors);
+    }
+
+    var totalSleepRaw = 0;
+    var shortfallRaw = 0;
+    var extraRaw = 0;
+    for (var j = 0; j < NIGHTS; j++) {
+      totalSleepRaw += nights[j];
+      var diff = targetNum - nights[j];
+      if (diff > 0) shortfallRaw += diff;
+      else extraRaw += -diff;
+    }
+
+    var debtRaw = Math.max(0, targetNum * NIGHTS - totalSleepRaw);
+    var debt = round2(debtRaw);
+    var recoveryDays = 0;
+    var nightlyExtraRaw = 0;
+    var recoveredRaw = 0;
+    var remainingRaw = 0;
+    var plan = [];
+
+    if (debt > 0) {
+      recoveryDays = Math.min(
+        MAX_RECOVERY_DAYS,
+        Math.max(MIN_RECOVERY_DAYS, Math.ceil((debt - 1e-9) / MAX_EXTRA_PER_NIGHT))
+      );
+      nightlyExtraRaw = Math.min(MAX_EXTRA_PER_NIGHT, debt / recoveryDays);
+      recoveredRaw = Math.min(debt, nightlyExtraRaw * recoveryDays);
+      remainingRaw = Math.max(0, debt - recoveredRaw);
+      for (var d = 1; d <= recoveryDays; d++) {
+        plan.push({
+          day: d,
+          extraHours: round2(nightlyExtraRaw),
+          aimHours: round1(targetNum + nightlyExtraRaw)
+        });
+      }
+    }
+
+    return {
+      ok: true,
+      errors: [],
+      target: targetNum,
+      nights: nights.slice(),
+      totalSleep: round2(totalSleepRaw),
+      averageSleep: round2(totalSleepRaw / NIGHTS),
+      totalShortfall: round2(shortfallRaw),
+      totalExtra: round2(extraRaw),
+      debt: debt,
+      netBalance: round2(totalSleepRaw - targetNum * NIGHTS),
+      recoveryDays: recoveryDays,
+      nightlyExtra: round2(nightlyExtraRaw),
+      recoveredHours: round2(recoveredRaw),
+      remainingDebt: round2(remainingRaw),
+      plan: plan
+    };
+  }
+
+  if (typeof window !== "undefined") {
+    window.calcTool = calcTool;
+  }
+
+  if (typeof document === "undefined") return;
+  var targetEl = document.getElementById("target");
+  if (!targetEl) return;
+
+  var nightEls = [];
+  for (var n = 1; n <= NIGHTS; n++) nightEls.push(document.getElementById("night" + n));
+  var msgEl = document.getElementById("result-message");
+  var planSummary = document.getElementById("plan-summary");
+  var planList = document.getElementById("plan-list");
+  var planSub = document.getElementById("plan-sub");
+  var copyStatus = document.getElementById("copy-status");
+  var lastResult = null;
+
+  function fmt1(n) { return (Math.round((n + 1e-9) * 10) / 10).toFixed(1); }
+  function signed1(n) {
+    var r = Math.round((n + 1e-9) * 10) / 10;
+    if (r === 0) return "0.0 h";
+    return (r > 0 ? "+" : "−") + Math.abs(r).toFixed(1) + " h";
+  }
+  function $set(id, text) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = text;
+  }
+
+  function showMessages(messages) {
+    msgEl.textContent = "";
+    messages.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = messages.length === 0;
+  }
+
+  function clearOutputs() {
+    $set("out-debt", "—");
+    $set("out-debt-sub", "Fix the highlighted inputs to see an estimate");
+    $set("out-avg", "—");
+    $set("out-avg-sub", "—");
+    $set("out-shortfall", "—");
+    $set("out-shortfall-sub", "—");
+    $set("out-extra", "—");
+    $set("out-extra-sub", "—");
+    $set("results-sub", "Enter a target and seven nights of sleep hours.");
+    planSummary.hidden = true;
+    planSummary.textContent = "";
+    planSub.textContent = "Spread the debt over 3–7 nights, adding at most 1.5 hours a night above your target.";
+    planList.textContent = "";
+    var tbody = document.getElementById("night-rows");
+    if (tbody) tbody.textContent = "";
+  }
+
+  function calculate() {
+    var inputs = { target: targetEl.value, nights: [] };
+    for (var i = 0; i < NIGHTS; i++) {
+      inputs.nights.push(nightEls[i] ? nightEls[i].value : "");
+    }
+    var result = calcTool(inputs);
+    lastResult = result;
+    copyStatus.hidden = true;
+    copyStatus.textContent = "";
+
+    if (!result.ok) {
+      showMessages(result.errors);
+      clearOutputs();
+      return;
+    }
+
+    showMessages([]);
+    $set("out-debt", fmt1(result.debt) + " h");
+    $set("out-debt-sub", "7 × " + fmt1(result.target) + " h target − " + fmt1(result.totalSleep) + " h slept");
+    $set("out-avg", fmt1(result.averageSleep) + " h");
+    $set("out-avg-sub", fmt1(result.totalSleep) + " h ÷ 7 nights · target " + fmt1(result.target) + " h");
+    $set("out-shortfall", fmt1(result.totalShortfall) + " h");
+    $set("out-shortfall-sub", "Short nights below target add up to this much missed sleep");
+    $set("out-extra", fmt1(result.totalExtra) + " h");
+    $set("out-extra-sub", "Extra sleep above target offsets the debt");
+    $set("results-sub", "For a target of " + fmt1(result.target) + " hours a night over the last 7 nights.");
+
+    var tbody = document.getElementById("night-rows");
+    tbody.textContent = "";
+    for (var d = 0; d < NIGHTS; d++) {
+      var tr = document.createElement("tr");
+      var diff = result.target - result.nights[d];
+      var cells = [
+        "Night " + (d + 1),
+        fmt1(result.nights[d]) + " h",
+        fmt1(result.target) + " h",
+        signed1(-diff)
+      ];
+      cells.forEach(function (text, idx) {
+        var td = document.createElement("td");
+        td.textContent = text;
+        if (idx > 0) td.className = "num";
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    }
+
+    planList.textContent = "";
+    if (result.debt <= 0) {
+      planSummary.textContent = "No sleep debt to recover — your week is at or above your target. Keep your current sleep schedule.";
+      planSummary.hidden = false;
+      planSub.textContent = "No recovery nights needed.";
+    } else {
+      var summary = "Recovery plan: " + result.recoveryDays + " night" + (result.recoveryDays === 1 ? "" : "s") +
+        " at about " + fmt1(result.target + result.nightlyExtra) + " h each (" + fmt1(result.target) + " h target + " +
+        fmt1(result.nightlyExtra) + " h extra). This recovers " + fmt1(result.recoveredHours) + " h of " +
+        fmt1(result.debt) + " h.";
+      if (result.remainingDebt > 0) {
+        summary += " About " + fmt1(result.remainingDebt) + " h remains after 7 nights — keep a consistent schedule and consider talking to a healthcare professional about ongoing short sleep.";
+      }
+      planSummary.textContent = summary;
+      planSummary.hidden = false;
+      planSub.textContent = "Aim for these hours on the next " + result.recoveryDays + " nights, then return to your target.";
+      result.plan.forEach(function (step) {
+        var li = document.createElement("li");
+        var left = document.createElement("span");
+        left.className = "day";
+        left.textContent = "Recovery night " + step.day;
+        var detail = document.createElement("span");
+        detail.className = "detail";
+        detail.textContent = fmt1(result.target) + " h target + " + fmt1(step.extraHours) + " h extra";
+        left.appendChild(detail);
+        var right = document.createElement("span");
+        right.className = "aim";
+        right.textContent = fmt1(step.aimHours) + " h";
+        li.appendChild(left);
+        li.appendChild(right);
+        planList.appendChild(li);
+      });
+    }
+  }
+
+  function resultText() {
+    if (!lastResult || !lastResult.ok) return "";
+    var r = lastResult;
+    var lines = [
+      "Sleep debt estimate (Fieldnote)",
+      "Target: " + fmt1(r.target) + " h/night",
+      "Nights: " + r.nights.map(fmt1).join(", ") + " h",
+      "Total slept: " + fmt1(r.totalSleep) + " h (average " + fmt1(r.averageSleep) + " h/night)",
+      "Accumulated sleep debt: " + fmt1(r.debt) + " h",
+      "Total shortfall (short nights): " + fmt1(r.totalShortfall) + " h",
+      "Extra sleep above target: " + fmt1(r.totalExtra) + " h"
+    ];
+    if (r.debt > 0) {
+      lines.push("Recovery plan: " + r.recoveryDays + " nights at about " + fmt1(r.target + r.nightlyExtra) + " h (" + fmt1(r.nightlyExtra) + " h extra/night); recovers " + fmt1(r.recoveredHours) + " h" + (r.remainingDebt > 0 ? ", " + fmt1(r.remainingDebt) + " h remains" : ""));
+    } else {
+      lines.push("Recovery plan: none needed — no sleep debt.");
+    }
+    lines.push("Estimate only — not medical advice. Talk to a healthcare professional about sleep problems.");
+    return lines.join("\n");
+  }
+
+  function showCopyStatus(text) {
+    copyStatus.textContent = text;
+    copyStatus.hidden = !text;
+  }
+
+  function fallbackCopy(text) {
+    try {
+      var area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.left = "-9999px";
+      document.body.appendChild(area);
+      area.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(area);
+      showCopyStatus(ok ? "Result copied to the clipboard." : "Copy is not available in this browser — select the result text and copy it manually.");
+    } catch (err) {
+      showCopyStatus("Copy is not available in this browser — select the result text and copy it manually.");
+    }
+  }
+
+  function copyResult() {
+    var text = resultText();
+    if (!text) {
+      showCopyStatus("Fix the inputs first, then copy the result.");
+      return;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showCopyStatus("Result copied to the clipboard.");
+      }).catch(function () {
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+
+  targetEl.addEventListener("input", calculate);
+  nightEls.forEach(function (el) {
+    if (el) el.addEventListener("input", calculate);
+  });
+  document.getElementById("calc-btn").addEventListener("click", calculate);
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    targetEl.value = "8";
+    var defaults = ["7.5", "7", "6.5", "7", "7", "6", "7"];
+    nightEls.forEach(function (el, idx) {
+      if (el) el.value = defaults[idx];
+    });
+    calculate();
+  });
+  document.getElementById("copy-btn").addEventListener("click", copyResult);
+  document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

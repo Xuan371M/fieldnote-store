@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess Opening &amp; Tournament Study Journal — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A club player&#39;s chess study journal: build an opening repertoire by colour, plan each study week, analyse every game with Elo expected score and rating change, log tournaments and puzzle sessions, and track rating progress — all in one formula-driven workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/chess-opening-tournament-study-journal.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Chess Opening &amp; Tournament Study Journal — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A club player&#39;s chess study journal: build an opening repertoire by colour, plan each study week, analyse every game with Elo expected score and rating change, log tournaments and puzzle sessions, and track rating progress — all in one formula-driven workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/chess-opening-tournament-study-journal.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/chess-opening-tournament-study-journal.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chess Opening &amp; Tournament Study Journal — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A club player&#39;s chess study journal: build an opening repertoire by colour, plan each study week, analyse every game with Elo expected score and rating change, log tournaments and puzzle sessions, and track rating progress — all in one formula-driven workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Chess Opening & Tournament Study Journal","description":"A club player's chess study journal: build an opening repertoire by colour, plan each study week, analyse every game with Elo expected score and rating change, log tournaments and puzzle sessions, and track rating progress — all in one formula-driven workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/chess-opening-tournament-study-journal.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/chess-opening-tournament-study-journal.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/chess-opening-tournament-study-journal.html","price":"9.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Microsoft Excel, Apple Numbers and LibreOffice Calc, and imports into Google Sheets. It uses plain formulas only — no macros, add-ins, external links or accounts."}},{"@type":"Question","name":"How is the rating change calculated?","acceptedAnswer":{"@type":"Answer","text":"Expected score is 1 ÷ (1 + 10^((opponent rating − your rating) ÷ 400)); rating change is K × (result score − expected score), rounded to 1 decimal, where a win scores 1, a draw 0.5 and a loss 0. The K-factor is in cell C4 on Game Analysis Log and defaults to 20 — check your federation's or platform's rules and change it if needed."}},{"@type":"Question","name":"How does Games Played know which games belong to an opening?","acceptedAnswer":{"@type":"Answer","text":"It counts rows on Game Analysis Log whose Opening text matches the Opening Name exactly (ignoring upper/lower case). Type the opening the same way on both sheets — for example \"Italian Game\" — and the count updates as you log games."}},{"@type":"Question","name":"What do the review intervals mean?","acceptedAnswer":{"@type":"Answer","text":"The confidence score sets how soon an opening comes up for review: 1 → 1 day, 2 → 3 days, 3 → 7 days, 4 → 14 days and 5 → 30 days after the Last Reviewed date. It is a simple spaced-review guideline, not a guarantee of retention."}},{"@type":"Question","name":"How are puzzle points scored?","acceptedAnswer":{"@type":"Answer","text":"A puzzle marked Solved = Yes scores 2 points when First Try = Yes, 1 point when it took a retry, and 0 when it is not solved. The summary also shows accuracy (solved ÷ logged), first-try rate of solved puzzles and average time."}},{"@type":"Question","name":"Can I track more than one rating source?","acceptedAnswer":{"@type":"Answer","text":"Yes. Rating Progress has a Source dropdown (FIDE, National Federation, Club Rating, Online Rapid, Online Blitz, Online Classical or Other) and a Time Control dropdown. Change vs Previous and Days Since Previous compare each row with the previous numeric entry in the table, so keep one source per sheet if you want clean comparisons, or use the milestone note to label each entry."}},{"@type":"Question","name":"Is this chess, financial or legal advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a study and record-keeping workbook and general information, not chess coaching, tournament, financial, legal or tax advice. The example players, opponents, events, ratings and results are fictional; verify opening lines and analysis with a coach, reliable books or an engine you trust."}},{"@type":"Question","name":"How do I start my own journal?","acceptedAnswer":{"@type":"Answer","text":"Open the workbook, replace the three fictional example rows on each working sheet with your own openings, weeks, games, tournaments, puzzles and ratings, and delete any example rows you do not need. Formulas in the blank rows below are ready as soon as you enter a value in the first column."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Chess Opening &amp; Tournament Study Journal</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Chess Opening &amp; Tournament Study Journal</h1>
+        <p class="lede">A club player&#39;s chess study journal: build an opening repertoire by colour, plan each study week, analyse every game with Elo expected score and rating change, log tournaments and puzzle sessions, and track rating progress — all in one formula-driven workbook.</p>
+        <ul class="checks">
+          <li>7 focused sheets: Instructions, Opening Repertoire, Study Plan, Game Analysis Log, Tournament Log, Puzzle Tracker and Rating Progress</li>
+          <li>Opening repertoire for White and Black with status, confidence, next review date, games played and progress to target</li>
+          <li>Elo expected score and rating change formulas on Game Analysis Log with an editable K-factor cell (default 20)</li>
+          <li>Study Plan with completion %, status and totals for target minutes, actual minutes, weeks complete and weeks behind</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$9<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="chess-opening-tournament-study-journal" disabled data-checkout-url="https://buy.stripe.com/eVq5kEcnD1EV6lmgMw3ZK23">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/chess-opening-tournament-study-journal.png" alt="Chess Opening &amp; Tournament Study Journal cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Club and tournament players building an opening repertoire for White and Black, adult improvers who want a repeatable study routine between club nights, coaches who keep a written record of a student&#39;s games and themes, and anyone preparing for a league or championship who wants one place for openings, games, tournaments, puzzles and ratings.</li>
+          <li>Works alongside a physical scoresheet, an online board or a PGN file — keep the PGN name in the Key Lesson or Next Step column.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>7 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>how to use the workbook, a sheet-by-sheet guide, a colour key, formula notes, six fictional worked examples with expected outputs to self-check the maths, assumptions and limits, and a plain-language &quot;not professional advice&quot; note</p>
+        </div>
+        <div class="card">
+          <h3>Opening Repertoire</h3>
+          <p>up to 50 lines with opening name, colour, ECO code, main line, main idea, status, confidence (1–5), last reviewed date, target games, notes, and live formulas for next review date, games played (counted from your Game Analysis Log) and progress to target</p>
+        </div>
+        <div class="card">
+          <h3>Study Plan</h3>
+          <p>up to 50 study weeks with week number, week start, focus area, specific goal, target minutes, planned sessions, actual minutes, completion % and status, plus totals for the whole plan</p>
+        </div>
+        <div class="card">
+          <h3>Game Analysis Log</h3>
+          <p>up to 50 games with date, opponent, event, colour, result, opening, ECO, time control, moves, both ratings, blunder/mistake/inaccuracy counts, key lesson and next step; result score, Elo expected score and rating change calculate automatically from your K-factor</p>
+        </div>
+        <div class="card">
+          <h3>Tournament Log</h3>
+          <p>up to 30 events with dates, format, rounds, wins, draws, losses, starting rating, rating change, placement and lessons; score, score %, a round check and ending rating are formulas, with event totals below</p>
+        </div>
+        <div class="card">
+          <h3>Puzzle Tracker</h3>
+          <p>up to 50 puzzle entries with source, theme, difficulty, puzzle rating, time, attempts, solved and first-try flags, points and notes; the summary shows puzzles logged, solved, accuracy, first-try rate, total points and average time</p>
+        </div>
+        <div class="card">
+          <h3>Rating Progress</h3>
+          <p>up to 50 rating entries with source, time control, rating, games since last entry and milestone notes; running peak, change vs the previous entry, days since the previous entry, gap to goal and progress to goal calculate automatically</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>Chess improvement goes in circles when your study notes are scattered across a browser bookmark, a phone memo, a scoresheet in your bag and a puzzle app that resets its stats. This workbook puts the whole study loop in one place: the openings you actually play, the week you planned, the games you analysed, the tournaments you entered, the puzzles you missed and the rating you are chasing.</p>
+<p>Enter your lines, goals, games and results in the yellow cells; the light teal cells calculate the rest with plain Excel formulas — no macros, no add-ins, no accounts and no internet connection needed. Three fictional example rows are already filled in on every working sheet so you can see each formula working before you replace them with your own records.</p>
+<h3>How the formulas work</h3>
+<ul><li><strong>Next Review</strong> = Last Reviewed + a review interval set by your confidence score: 1 → 1 day, 2 → 3 days, 3 → 7 days, 4 → 14 days, 5 → 30 days.</li><li><strong>Games Played</strong> = COUNTIF of the Opening column in Game Analysis Log matching the opening name, and <strong>Progress to Target</strong> = Games Played ÷ Target Games, capped at 100%.</li><li><strong>Study Plan Completion %</strong> = Actual Minutes ÷ Target Minutes; <strong>Status</strong> reads Complete at 100% or more, On track at 75% or more, Behind below 75%, and Not started when actual minutes are 0 or blank.</li><li><strong>Result Score</strong> = 1 for a win, 0.5 for a draw, 0 for a loss. <strong>Expected Score</strong> = 1 ÷ (1 + 10^((Opponent Rating − My Rating) ÷ 400)). <strong>Rating Change</strong> = K × (Result Score − Expected Score), rounded to 1 decimal. The K-factor is an editable cell on Game Analysis Log (default 20).</li><li><strong>Tournament Score</strong> = Wins + 0.5 × Draws; <strong>Score %</strong> = Score ÷ Rounds; <strong>Round Check</strong> compares Wins + Draws + Losses with Rounds and flags any mismatch; <strong>Ending Rating</strong> = Starting Rating + Rating Change.</li><li><strong>Puzzle Points</strong> = 2 for a solved first try, 1 for a solve after a retry, 0 otherwise. <strong>Accuracy</strong> = Solved ÷ Puzzles logged; <strong>First-try rate</strong> = first-try solves ÷ solved puzzles.</li><li><strong>Rating Progress</strong> running peak = MAX of ratings up to that row; change vs previous = current rating − previous numeric rating; days since previous = current date − previous numeric date; gap to goal = goal rating − rating; progress to goal = (latest rating − starting rating) ÷ (goal rating − starting rating).</li></ul>
+<h3>Six fictional worked examples to self-check</h3>
+<ol><li><strong>Opening Repertoire</strong> — Italian Game, confidence 4, last reviewed 2026-12-20 → next review 2027-01-03; two Italian Game rows in Game Analysis Log give Games Played 2 of 8 = 25.0%.</li><li><strong>Study Plan</strong> — Week 1: 240 target minutes, 240 actual → 100.0%, Complete. Week 2: 180 target, 135 actual → 75.0%, On track. Week 3: 150 target, 60 actual → 40.0%, Behind. Totals: 570 target minutes, 435 actual, 76.3% overall.</li><li><strong>Game Analysis Log (K = 20)</strong> — 1480 vs 1520, Win → expected 0.442688, rating change +11.1. 1482 vs 1505, Draw → expected 0.466949, change +0.7. 1480 vs 1560, Loss → expected 0.386863, change −7.7.</li><li><strong>Tournament Log</strong> — 5 rounds, 3 wins, 1 draw, 1 loss → score 3.5, 70.0%, Round Check OK, ending rating 1470 + 24 = 1494.</li><li><strong>Puzzle Tracker</strong> — 3 puzzles logged, 2 solved → 66.7% accuracy; 1 first-try solve → 50.0% of solved; 3 points; average time 60.7 seconds.</li><li><strong>Rating Progress</strong> — 3 entries from a 1480 starting rating to 1512: highest 1512, net change +32, gap to the 1600 goal 88, progress to goal 26.7%.</li></ol>
+<h3>Good for</h3>
+<p>Club and tournament players building an opening repertoire for White and Black, adult improvers who want a repeatable study routine between club nights, coaches who keep a written record of a student&#39;s games and themes, and anyone preparing for a league or championship who wants one place for openings, games, tournaments, puzzles and ratings. Works alongside a physical scoresheet, an online board or a PGN file — keep the PGN name in the Key Lesson or Next Step column.</p>
+<p><strong>Note:</strong> this workbook is a study and record-keeping tool and general information, not chess coaching, tournament, financial, legal or tax advice. Elo figures, review dates and progress percentages are estimates calculated from the numbers you enter; check your federation&#39;s or platform&#39;s rating rules and edit the K-factor cell to match. Verify opening lines and analysis with a coach, reliable books or an engine you trust. All example players, opponents, events, ratings and results are fictional and for illustration only.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Microsoft Excel, Apple Numbers and LibreOffice Calc, and imports into Google Sheets. It uses plain formulas only — no macros, add-ins, external links or accounts.</p>
+        </div>
+        <div class="qa">
+          <h3>How is the rating change calculated?</h3>
+          <p>Expected score is 1 ÷ (1 + 10^((opponent rating − your rating) ÷ 400)); rating change is K × (result score − expected score), rounded to 1 decimal, where a win scores 1, a draw 0.5 and a loss 0. The K-factor is in cell C4 on Game Analysis Log and defaults to 20 — check your federation&#39;s or platform&#39;s rules and change it if needed.</p>
+        </div>
+        <div class="qa">
+          <h3>How does Games Played know which games belong to an opening?</h3>
+          <p>It counts rows on Game Analysis Log whose Opening text matches the Opening Name exactly (ignoring upper/lower case). Type the opening the same way on both sheets — for example &quot;Italian Game&quot; — and the count updates as you log games.</p>
+        </div>
+        <div class="qa">
+          <h3>What do the review intervals mean?</h3>
+          <p>The confidence score sets how soon an opening comes up for review: 1 → 1 day, 2 → 3 days, 3 → 7 days, 4 → 14 days and 5 → 30 days after the Last Reviewed date. It is a simple spaced-review guideline, not a guarantee of retention.</p>
+        </div>
+        <div class="qa">
+          <h3>How are puzzle points scored?</h3>
+          <p>A puzzle marked Solved = Yes scores 2 points when First Try = Yes, 1 point when it took a retry, and 0 when it is not solved. The summary also shows accuracy (solved ÷ logged), first-try rate of solved puzzles and average time.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I track more than one rating source?</h3>
+          <p>Yes. Rating Progress has a Source dropdown (FIDE, National Federation, Club Rating, Online Rapid, Online Blitz, Online Classical or Other) and a Time Control dropdown. Change vs Previous and Days Since Previous compare each row with the previous numeric entry in the table, so keep one source per sheet if you want clean comparisons, or use the milestone note to label each entry.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this chess, financial or legal advice?</h3>
+          <p>No. It is a study and record-keeping workbook and general information, not chess coaching, tournament, financial, legal or tax advice. The example players, opponents, events, ratings and results are fictional; verify opening lines and analysis with a coach, reliable books or an engine you trust.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I start my own journal?</h3>
+          <p>Open the workbook, replace the three fictional example rows on each working sheet with your own openings, weeks, games, tournaments, puzzles and ratings, and delete any example rows you do not need. Formulas in the blank rows below are ready as soon as you enter a value in the first column.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/resume-cover-letter-pack.html">
+          <img src="../covers/resume-cover-letter-pack.png" alt="Resume, CV &amp; Cover Letter Template Pack cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Resume, CV &amp; Cover Letter Template Pack</h3>
+            <p>Four editable Word resume, CV and cover letter templates — clean, ATS-friendly layouts with a practical guide to customizing them, plus a PDF preview of every page.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/job-application-tracker.html">
+          <img src="../covers/job-application-tracker.png" alt="Job Application Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Job Application Tracker</h3>
+            <p>Track every application, contact, interview and follow-up in one formula-driven workbook — with a live pipeline, source conversion rates and a dashboard that shows what needs attention next.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/3d-printing-farm-job-filament-tracker.html">
+          <img src="../covers/3d-printing-farm-job-filament-tracker.png" alt="3D Printing Farm Job &amp; Filament Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>3D Printing Farm Job &amp; Filament Tracker</h3>
+            <p>Track printers, print jobs, filament spools, true cost per print, maintenance and sales in one formula-driven workbook built for small 3D printing farms.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

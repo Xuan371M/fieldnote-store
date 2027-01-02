@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine Shop Rate Calculator — Hourly Shop Rate from Costs &amp; Utilization | Fieldnote</title>
+<meta name="description" content="Free machine shop hourly rate calculator: enter machine cost, floor space, overhead, billable utilization, labor and profit target to get a recommended shop rate, break-even rate and cost breakdown. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/machine-shop-rate-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Machine Shop Rate Calculator — Hourly Shop Rate from Costs &amp; Utilization | Fieldnote">
+<meta property="og:description" content="Free machine shop hourly rate calculator: enter machine cost, floor space, overhead, billable utilization, labor and profit target to get a recommended shop rate, break-even rate and cost breakdown. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/machine-shop-rate-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Machine Shop Rate Calculator — Hourly Shop Rate from Costs &amp; Utilization | Fieldnote">
+<meta name="twitter:description" content="Free machine shop hourly rate calculator: enter machine cost, floor space, overhead, billable utilization, labor and profit target to get a recommended shop rate, break-even rate and cost breakdown. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;--good-bg:#E6F6EE;--good:#0B6B43;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:880px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"]{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.section-label{font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin:6px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+.section-label:first-of-type{border-top:none;padding-top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.subtotal td{font-weight:700;background:#F8F5F0}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Machine Shop Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Machine shop pricing calculator · No sign-up</div>
+      <h1>Machine Shop Rate Calculator</h1>
+      <p class="lede">Work out what your machine shop should charge per hour from machine cost, floor space, overhead, billable utilization, labor and a target profit margin. The calculator separates overhead recovery, burdened labor and profit so you can see why your rate is what it is.</p>
+      <p class="hero-note">Enter your shop's annual costs and how many hours you can actually bill, and the calculator builds a recommended hourly rate from the bottom up. Everything runs in your browser and works offline — nothing is sent anywhere.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your shop numbers</h2>
+          <p class="panel-sub">Enter the machine, space, utilization and labor figures below. Results update as you type.</p>
+
+          <div class="section-label">Machine and overhead costs</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="machine-cost">Machine purchase price ($)</label>
+              <input id="machine-cost" type="number" inputmode="decimal" step="500" min="1" value="85000" placeholder="85000">
+              <span class="hint">What the machine cost to buy, install and tool up.</span>
+            </div>
+            <div class="field">
+              <label for="machine-life">Machine life (years)</label>
+              <input id="machine-life" type="number" inputmode="decimal" step="1" min="1" max="50" value="7" placeholder="7">
+              <span class="hint">How many years you plan to depreciate the machine over (1–50).</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="annual-maintenance">Annual maintenance &amp; repairs ($)</label>
+              <input id="annual-maintenance" type="number" inputmode="decimal" step="100" min="0" value="4200" placeholder="4200">
+              <span class="hint">Service contracts, replacement tooling, belts, calibration and repair reserves per year.</span>
+            </div>
+            <div class="field">
+              <label for="annual-overhead">Other annual overhead ($)</label>
+              <input id="annual-overhead" type="number" inputmode="decimal" step="100" min="0" value="9600" placeholder="9600">
+              <span class="hint">Utilities, insurance, software, consumables, office and admin costs tied to the shop per year.</span>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="floor-space">Floor space (sq ft)</label>
+              <input id="floor-space" type="number" inputmode="decimal" step="10" min="0" value="400" placeholder="400">
+              <span class="hint">Square footage the machine and its work area occupy.</span>
+            </div>
+            <div class="field">
+              <label for="space-cost">Annual space cost ($/sq ft/year)</label>
+              <input id="space-cost" type="number" inputmode="decimal" step="1" min="0" value="24" placeholder="24">
+              <span class="hint">Rent, tax, heat and lighting per square foot per year. Enter 24 for $24/sq ft/year.</span>
+            </div>
+          </div>
+
+          <div class="section-label">Billable utilization</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="hours-per-week">Scheduled shop hours per week</label>
+              <input id="hours-per-week" type="number" inputmode="decimal" step="1" min="1" max="168" value="40" placeholder="40">
+              <span class="hint">Hours the machine is staffed and available each week.</span>
+            </div>
+            <div class="field">
+              <label for="weeks-per-year">Working weeks per year</label>
+              <input id="weeks-per-year" type="number" inputmode="decimal" step="1" min="1" max="52" value="48" placeholder="48">
+              <span class="hint">Weeks the shop operates per year (52 minus holidays and shutdowns).</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="utilization">Billable utilization (%)</label>
+            <input id="utilization" type="number" inputmode="decimal" step="1" min="1" max="100" value="65" placeholder="65">
+            <span class="hint">Share of scheduled hours that are actually billed to customers. Setup, maintenance and idle time are not billable. Enter 65 for 65%.</span>
+          </div>
+
+          <div class="section-label">Labor and profit target</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="labor-rate">Shop labor rate ($/hour)</label>
+              <input id="labor-rate" type="number" inputmode="decimal" step="0.5" min="0.01" value="28" placeholder="28">
+              <span class="hint">Base hourly wage or owner draw paid for each billable hour.</span>
+            </div>
+            <div class="field">
+              <label for="labor-burden">Labor burden (%)</label>
+              <input id="labor-burden" type="number" inputmode="decimal" step="1" min="0" max="200" value="22" placeholder="22">
+              <span class="hint">Payroll taxes, benefits, workers' comp and paid time off added on top of the base rate.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="profit-margin">Target profit margin (%)</label>
+            <input id="profit-margin" type="number" inputmode="decimal" step="1" min="0" max="99" value="15" placeholder="15">
+            <span class="hint">Share of the hourly price you want left as profit after overhead and labor. Must be less than 100%.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="cnc">3-axis CNC mill: $85,000 machine, 65% utilization, $28/hr labor, 15% margin</button>
+              <button type="button" class="preset-btn" data-preset="lathe">Manual lathe: $18,000 machine, 55% utilization, $24/hr labor, 12% margin</button>
+              <button type="button" class="preset-btn" data-preset="laser">Fiber laser cutter: $42,000 machine, 75% utilization, $30/hr labor, 20% margin</button>
+              <button type="button" class="preset-btn" data-preset="lowutil">Low utilization: $120,000 machine at 35% billable</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your shop rate breakdown</h2>
+          <p class="panel-sub" id="results-sub">Machine $85,000.00 over 7 years · 400 sq ft at $24.00/sq ft · 65.00% billable utilization.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary" id="shop-rate-card">
+              <div class="k">Recommended shop rate</div>
+              <div class="v" id="out-shop-rate">—</div>
+              <div class="s" id="out-shop-rate-sub">Break-even rate ÷ (1 − profit margin)</div>
+            </div>
+            <div class="stat">
+              <div class="k">Break-even rate</div>
+              <div class="v" id="out-break-even">—</div>
+              <div class="s" id="out-break-even-sub">Overhead recovery + burdened labor</div>
+            </div>
+            <div class="stat">
+              <div class="k">Overhead recovery per hour</div>
+              <div class="v" id="out-overhead-recovery">—</div>
+              <div class="s" id="out-overhead-recovery-sub">Machine, space and overhead ÷ billable hours</div>
+            </div>
+            <div class="stat">
+              <div class="k">Burdened labor per hour</div>
+              <div class="v" id="out-burdened-labor">—</div>
+              <div class="s" id="out-burdened-labor-sub">Base labor rate plus labor burden</div>
+            </div>
+            <div class="stat">
+              <div class="k">Profit per billable hour</div>
+              <div class="v" id="out-profit-per-hour">—</div>
+              <div class="s" id="out-profit-per-hour-sub">Recommended rate − break-even rate</div>
+            </div>
+            <div class="stat">
+              <div class="k">Billable hours per year</div>
+              <div class="v" id="out-billable-hours">—</div>
+              <div class="s" id="out-billable-hours-sub">Scheduled hours × billable utilization</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note">Enter your shop numbers to see a plain-language explanation of the rate.</div>
+
+          <h3 style="font-size:18px;margin-top:20px">Cost and rate breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Machine shop annual costs, billable hours and hourly rate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Machine depreciation per year (price ÷ life)</td><td class="num" id="bd-depreciation">—</td></tr>
+                <tr><td>Annual maintenance &amp; repairs</td><td class="num" id="bd-maintenance">—</td></tr>
+                <tr><td>Annual floor-space cost (sq ft × $/sq ft)</td><td class="num" id="bd-space">—</td></tr>
+                <tr><td>Other annual overhead</td><td class="num" id="bd-overhead">—</td></tr>
+                <tr class="subtotal"><td>Total annual machine and overhead cost</td><td class="num" id="bd-total-overhead">—</td></tr>
+                <tr><td>Scheduled hours per year (hours/week × weeks)</td><td class="num" id="bd-available-hours">—</td></tr>
+                <tr><td>Billable hours per year (scheduled × utilization)</td><td class="num" id="bd-billable-hours">—</td></tr>
+                <tr><td>Machine cost per billable hour (depreciation + maintenance)</td><td class="num" id="bd-machine-per-hour">—</td></tr>
+                <tr><td>Floor-space cost per billable hour</td><td class="num" id="bd-space-per-hour">—</td></tr>
+                <tr><td>Other overhead per billable hour</td><td class="num" id="bd-overhead-per-hour">—</td></tr>
+                <tr class="subtotal"><td>Overhead recovery per billable hour</td><td class="num" id="bd-overhead-recovery">—</td></tr>
+                <tr><td>Burdened labor per hour (base rate + burden)</td><td class="num" id="bd-burdened-labor">—</td></tr>
+                <tr class="subtotal"><td>Break-even shop rate per hour</td><td class="num" id="bd-break-even">—</td></tr>
+                <tr><td>Profit per billable hour at target margin</td><td class="num" id="bd-profit-per-hour">—</td></tr>
+                <tr class="total"><td>Recommended shop rate per hour</td><td class="num" id="bd-recommended-rate">—</td></tr>
+                <tr><td>Billable hours per month (average)</td><td class="num" id="bd-monthly-hours">—</td></tr>
+                <tr><td>Monthly revenue at the recommended rate</td><td class="num" id="bd-monthly-revenue">—</td></tr>
+                <tr><td>Annual revenue at the recommended rate</td><td class="num" id="bd-annual-revenue">—</td></tr>
+                <tr><td>Annual profit at the recommended rate</td><td class="num" id="bd-annual-profit">—</td></tr>
+                <tr><td>Effective rate per scheduled hour (revenue ÷ scheduled hours)</td><td class="num" id="bd-scheduled-rate">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">This is an estimating tool based on the numbers you enter. It does not include income tax, financing costs, rent escalation, machine downtime beyond the utilization figure you enter, or material and consumable costs billed separately. It is not accounting, tax or legal advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the machine shop rate calculator works</h2><span>Three building blocks and a margin rule</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Machine and overhead costs</h3>
+          <p>The annual machine cost is <code>machine purchase price ÷ machine life + annual maintenance</code>. Floor-space cost is <code>square feet × annual cost per square foot</code>. Add other annual overhead to get <code>total annual machine and overhead cost</code>. Dividing that total by billable hours gives the <code>overhead recovery per hour</code> — the amount every billed hour must contribute to cover the machine, the space and the shop's fixed costs.</p>
+        </div>
+        <div class="card">
+          <h3>Billable utilization</h3>
+          <p><code>Scheduled hours = hours per week × working weeks per year</code>, and <code>billable hours = scheduled hours × utilization %</code>. Setup, tool changes, maintenance, quoting and quiet weeks all come out of the scheduled hours before you get to billable time. Lower utilization spreads the same annual costs over fewer billable hours, so the required rate rises. That is why the calculator shows billable hours per year next to the rate.</p>
+        </div>
+        <div class="card">
+          <h3>Labor and profit target</h3>
+          <p>Burdened labor is <code>shop labor rate × (1 + labor burden %)</code>, covering payroll taxes, benefits and paid time off. The <code>break-even rate = burdened labor + overhead recovery</code>. To leave a target profit margin, divide by one minus the margin: <code>recommended rate = break-even rate ÷ (1 − profit margin %)</code>. Profit per billable hour is the difference between the recommended rate and the break-even rate.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>All amounts use the same currency and cover one full year; the machine is depreciated on a straight line over its useful life.</li>
+            <li>Utilization means the share of staffed machine hours that are invoiced to customers — not the share of a 24-hour day.</li>
+            <li>Labor burden covers payroll taxes, insurance, benefits and paid time off; it does not include the shop owner's profit.</li>
+            <li>Material, tooling billed per job, sales tax, income tax, financing interest and rent increases are outside this model.</li>
+            <li>Profit margin is a margin on the hourly price, not a markup on cost. A 15% margin is a 17.6% markup on the break-even rate.</li>
+            <li>Use the rate as a quoting floor, then adjust for job complexity, rush work and market rates in your area.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three cases you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: 3-axis CNC mill</h3>
+          <p>$85,000 machine over 7 years, $4,200/year maintenance, 400 sq ft at $24/sq ft/year, $9,600 other annual overhead, 40 hours/week × 48 weeks, 65% billable utilization, $28/hr labor, 22% burden, 15% profit margin.</p>
+          <ul>
+            <li>Annual machine and overhead cost: $12,142.86 depreciation + $4,200 + $9,600 space + $9,600 other = <strong>$35,542.86</strong></li>
+            <li>Scheduled hours: 40 × 48 = 1,920; billable hours: 1,920 × 65% = <strong>1,248</strong></li>
+            <li>Overhead recovery: $35,542.86 ÷ 1,248 = <strong>$28.48/hr</strong></li>
+            <li>Burdened labor: $28 × 1.22 = <strong>$34.16/hr</strong>; break-even rate: $34.16 + $28.48 = <strong>$62.64/hr</strong></li>
+            <li>Recommended rate: $62.64 ÷ (1 − 0.15) = <strong>$73.69/hr</strong>; profit per hour: <strong>$11.05</strong></li>
+          </ul>
+          <p>Check: annual revenue at 1,248 billable hours is $91,970.04 and annual profit is $13,795.51.</p>
+        </div>
+        <div class="card">
+          <h3>Example 2: manual lathe</h3>
+          <p>$18,000 machine over 12 years, $1,800/year maintenance, 180 sq ft at $18/sq ft/year, $4,800 other annual overhead, 40 hours/week × 46 weeks, 55% billable utilization, $24/hr labor, 18% burden, 12% profit margin.</p>
+          <ul>
+            <li>Annual machine and overhead cost: $1,500 depreciation + $1,800 + $3,240 space + $4,800 other = <strong>$11,340.00</strong></li>
+            <li>Scheduled hours: 40 × 46 = 1,840; billable hours: 1,840 × 55% = <strong>1,012</strong></li>
+            <li>Overhead recovery: $11,340 ÷ 1,012 = <strong>$11.21/hr</strong></li>
+            <li>Burdened labor: $24 × 1.18 = <strong>$28.32/hr</strong>; break-even rate: $28.32 + $11.21 = <strong>$39.53/hr</strong></li>
+            <li>Recommended rate: $39.53 ÷ (1 − 0.12) = <strong>$44.92/hr</strong>; profit per hour: <strong>$5.39</strong></li>
+          </ul>
+          <p>Check: a low-cost machine with modest overhead still needs a rate that covers burdened labor first — overhead is only about a quarter of the break-even rate here.</p>
+        </div>
+        <div class="card">
+          <h3>Example 3: fiber laser cutter</h3>
+          <p>$42,000 machine over 8 years, $3,000/year maintenance, 250 sq ft at $22/sq ft/year, $7,200 other annual overhead, 40 hours/week × 50 weeks, 75% billable utilization, $30/hr labor, 25% burden, 20% profit margin.</p>
+          <ul>
+            <li>Annual machine and overhead cost: $5,250 depreciation + $3,000 + $5,500 space + $7,200 other = <strong>$20,950.00</strong></li>
+            <li>Scheduled hours: 40 × 50 = 2,000; billable hours: 2,000 × 75% = <strong>1,500</strong></li>
+            <li>Overhead recovery: $20,950 ÷ 1,500 = <strong>$13.97/hr</strong></li>
+            <li>Burdened labor: $30 × 1.25 = <strong>$37.50/hr</strong>; break-even rate: $37.50 + $13.97 = <strong>$51.47/hr</strong></li>
+            <li>Recommended rate: $51.47 ÷ (1 − 0.20) = <strong>$64.33/hr</strong>; profit per hour: <strong>$12.87</strong></li>
+          </ul>
+          <p>Check: higher utilization cuts overhead recovery per hour, while a 20% margin adds $12.87 of profit to each billable hour.</p>
+        </div>
+        <div class="card">
+          <h3>Try the numbers above</h3>
+          <p>Use the quick-example buttons to load the CNC mill, manual lathe, laser cutter and low-utilization cases, then change any value to watch the recommended rate, break-even rate and cost breakdown update live. Copy the result into a quote note or print the page for a pricing review.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn your shop rate into clean books</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $15</div>
+          <h3>Small Business Bookkeeping Starter Workbook</h3>
+          <p>A cash-basis Excel workbook for small shops and studios: one transactions ledger turns into a 12-month profit &amp; loss, cash flow statement, sales tax log, balance sheet snapshot and dashboard — so you can see whether the rate you charge actually turns into profit.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time · one .xlsx workbook</small></div>
+            <a class="btn small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>More free Fieldnote tools</h3>
+          <p>Browse the free calculator collection and printable checklists, or see the full <a href="../index.html">Fieldnote storefront</a> for bookkeeping, invoicing and pricing workbooks.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+  var FIELDS = [
+    "machineCost", "machineLifeYears", "annualMaintenance", "floorSpaceSqFt", "spaceCostPerSqFt", "annualOverhead",
+    "hoursPerWeek", "weeksPerYear", "utilizationPct",
+    "laborRate", "laborBurdenPct", "profitMarginPct"
+  ];
+  var LABELS = {
+    machineCost: "Machine purchase price",
+    machineLifeYears: "Machine life",
+    annualMaintenance: "Annual maintenance and repairs",
+    floorSpaceSqFt: "Floor space",
+    spaceCostPerSqFt: "Annual space cost per square foot",
+    annualOverhead: "Other annual overhead",
+    hoursPerWeek: "Scheduled shop hours per week",
+    weeksPerYear: "Working weeks per year",
+    utilizationPct: "Billable utilization",
+    laborRate: "Shop labor rate",
+    laborBurdenPct: "Labor burden",
+    profitMarginPct: "Target profit margin"
+  };
+  var PLURAL = { annualMaintenance: true, hoursPerWeek: true };
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var abs = Math.abs(v);
+    var fixed = abs.toFixed(2);
+    var parts = fixed.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  var raw = {};
+  FIELDS.forEach(function (field) { raw[field] = rawOf(field); });
+
+  var nums = {};
+  FIELDS.forEach(function (field) {
+    if (raw[field] === "") {
+      errors.push(LABELS[field] + (PLURAL[field] ? " are required." : " is required."));
+      nums[field] = null;
+      return;
+    }
+    var n = Number(raw[field]);
+    if (!isFinite(n)) {
+      errors.push(LABELS[field] + " must be a number.");
+      nums[field] = null;
+      return;
+    }
+    nums[field] = n;
+  });
+
+  var MAX_MONEY = 1000000000000;
+  if (typeof nums.machineCost === "number") {
+    if (nums.machineCost < 0) errors.push("Machine purchase price cannot be negative.");
+    else if (nums.machineCost === 0) errors.push("Machine purchase price must be greater than 0.");
+    else if (nums.machineCost > MAX_MONEY) errors.push("Machine purchase price must be $1,000,000,000,000 or less.");
+  }
+  if (typeof nums.machineLifeYears === "number") {
+    if (nums.machineLifeYears < 1 || nums.machineLifeYears > 50) errors.push("Machine life must be between 1 and 50 years.");
+  }
+  if (typeof nums.annualMaintenance === "number") {
+    if (nums.annualMaintenance < 0) errors.push("Annual maintenance and repairs cannot be negative.");
+    else if (nums.annualMaintenance > MAX_MONEY) errors.push("Annual maintenance and repairs must be $1,000,000,000,000 or less.");
+  }
+  if (typeof nums.floorSpaceSqFt === "number") {
+    if (nums.floorSpaceSqFt < 0) errors.push("Floor space cannot be negative.");
+    else if (nums.floorSpaceSqFt > 1000000) errors.push("Floor space must be 1,000,000 sq ft or less.");
+  }
+  if (typeof nums.spaceCostPerSqFt === "number") {
+    if (nums.spaceCostPerSqFt < 0) errors.push("Annual space cost per square foot cannot be negative.");
+    else if (nums.spaceCostPerSqFt > 10000) errors.push("Annual space cost per square foot must be $10,000 or less.");
+  }
+  if (typeof nums.annualOverhead === "number") {
+    if (nums.annualOverhead < 0) errors.push("Other annual overhead cannot be negative.");
+    else if (nums.annualOverhead > MAX_MONEY) errors.push("Other annual overhead must be $1,000,000,000,000 or less.");
+  }
+  if (typeof nums.hoursPerWeek === "number") {
+    if (nums.hoursPerWeek < 1 || nums.hoursPerWeek > 168) errors.push("Scheduled shop hours per week must be between 1 and 168 hours.");
+  }
+  if (typeof nums.weeksPerYear === "number") {
+    if (nums.weeksPerYear < 1 || nums.weeksPerYear > 52) errors.push("Working weeks per year must be between 1 and 52 weeks.");
+  }
+  if (typeof nums.utilizationPct === "number") {
+    if (nums.utilizationPct < 0) errors.push("Billable utilization cannot be negative.");
+    else if (nums.utilizationPct === 0) errors.push("Billable utilization must be greater than 0%.");
+    else if (nums.utilizationPct > 100) errors.push("Billable utilization cannot be greater than 100%.");
+  }
+  if (typeof nums.laborRate === "number") {
+    if (nums.laborRate < 0) errors.push("Shop labor rate cannot be negative.");
+    else if (nums.laborRate === 0) errors.push("Shop labor rate must be greater than 0.");
+    else if (nums.laborRate > 100000) errors.push("Shop labor rate must be $100,000 per hour or less.");
+  }
+  if (typeof nums.laborBurdenPct === "number") {
+    if (nums.laborBurdenPct < 0) errors.push("Labor burden cannot be negative.");
+    else if (nums.laborBurdenPct > 200) errors.push("Labor burden cannot be greater than 200%.");
+  }
+  if (typeof nums.profitMarginPct === "number") {
+    if (nums.profitMarginPct < 0) errors.push("Target profit margin cannot be negative.");
+    else if (nums.profitMarginPct >= 100) errors.push("Target profit margin must be less than 100%.");
+  }
+
+  if (errors.length > 0) {
+    return { ok: false, errors: errors, warnings: warnings, values: null };
+  }
+
+  var machineCost = nums.machineCost;
+  var machineLifeYears = nums.machineLifeYears;
+  var annualMaintenance = nums.annualMaintenance;
+  var floorSpaceSqFt = nums.floorSpaceSqFt;
+  var spaceCostPerSqFt = nums.spaceCostPerSqFt;
+  var annualOverhead = nums.annualOverhead;
+  var hoursPerWeek = nums.hoursPerWeek;
+  var weeksPerYear = nums.weeksPerYear;
+  var utilizationPct = nums.utilizationPct;
+  var laborRate = nums.laborRate;
+  var laborBurdenPct = nums.laborBurdenPct;
+  var profitMarginPct = nums.profitMarginPct;
+
+  var machineDepreciationPerYear = machineCost / machineLifeYears;
+  var spaceCostPerYear = floorSpaceSqFt * spaceCostPerSqFt;
+  var annualMachineOverhead = machineDepreciationPerYear + annualMaintenance + spaceCostPerYear + annualOverhead;
+  var availableHoursPerYear = hoursPerWeek * weeksPerYear;
+  var billableHoursPerYear = availableHoursPerYear * (utilizationPct / 100);
+  var machineCostPerHour = (machineDepreciationPerYear + annualMaintenance) / billableHoursPerYear;
+  var spaceCostPerHour = spaceCostPerYear / billableHoursPerYear;
+  var otherOverheadPerHour = annualOverhead / billableHoursPerYear;
+  var overheadRecoveryPerHour = annualMachineOverhead / billableHoursPerYear;
+  var burdenedLaborPerHour = laborRate * (1 + laborBurdenPct / 100);
+  var breakEvenRate = burdenedLaborPerHour + overheadRecoveryPerHour;
+  var recommendedRate = breakEvenRate / (1 - profitMarginPct / 100);
+  var profitPerHour = recommendedRate - breakEvenRate;
+  var monthlyBillableHours = billableHoursPerYear / 12;
+  var monthlyRevenue = recommendedRate * monthlyBillableHours;
+  var annualRevenue = recommendedRate * billableHoursPerYear;
+  var annualProfit = profitPerHour * billableHoursPerYear;
+  var effectiveRatePerScheduledHour = annualRevenue / availableHoursPerYear;
+
+  var checkList = [
+    machineDepreciationPerYear, spaceCostPerYear, annualMachineOverhead, availableHoursPerYear, billableHoursPerYear,
+    machineCostPerHour, spaceCostPerHour, otherOverheadPerHour, overheadRecoveryPerHour, burdenedLaborPerHour,
+    breakEvenRate, recommendedRate, profitPerHour, monthlyBillableHours, monthlyRevenue, annualRevenue,
+    annualProfit, effectiveRatePerScheduledHour
+  ];
+  for (var i = 0; i < checkList.length; i++) {
+    if (!isFinite(checkList[i])) {
+      return { ok: false, errors: ["These values do not produce a finite result. Check the inputs and try again."], warnings: warnings, values: null };
+    }
+  }
+
+  if (utilizationPct < 50) {
+    warnings.push("Billable utilization is " + fmtPct(utilizationPct) + " — below 50%. Low utilization spreads machine and overhead costs across fewer billable hours and raises the required rate.");
+  }
+  if (profitMarginPct === 0) {
+    warnings.push("Target profit margin is 0.00%, so the recommended rate equals the break-even rate.");
+  }
+  if (overheadRecoveryPerHour > burdenedLaborPerHour) {
+    warnings.push("Overhead recovery (" + fmtMoney(overheadRecoveryPerHour) + "/hr) is higher than burdened labor (" + fmtMoney(burdenedLaborPerHour) + "/hr). Check machine cost, floor space and utilization — overhead is the largest part of this rate.");
+  }
+  if (recommendedRate > 300) {
+    warnings.push("The recommended rate is " + fmtMoney(recommendedRate) + "/hr. Double-check the machine cost, utilization and overhead inputs before quoting.");
+  }
+
+  var explanation = "Your shop carries " + fmtMoney(annualMachineOverhead) + " of machine and overhead cost per year across " + fmtNum(billableHoursPerYear) + " billable hours (" + fmtNum(availableHoursPerYear) + " scheduled hours at " + fmtPct(utilizationPct) + " utilization), which is " + fmtMoney(overheadRecoveryPerHour) + " per billable hour. Burdened labor adds " + fmtMoney(burdenedLaborPerHour) + " per hour (" + fmtMoney(laborRate) + " base plus " + fmtPct(laborBurdenPct) + " burden), so the break-even rate is " + fmtMoney(breakEvenRate) + ". At a " + fmtPct(profitMarginPct) + " profit margin, the recommended shop rate is " + fmtMoney(recommendedRate) + " per billable hour — " + fmtMoney(profitPerHour) + " of profit per hour, or " + fmtMoney(annualProfit) + " a year at " + fmtNum(billableHoursPerYear) + " billable hours.";
+
+  return {
+    ok: true,
+    errors: [],
+    warnings: warnings,
+    values: {
+      machineCost: machineCost,
+      machineLifeYears: machineLifeYears,
+      annualMaintenance: annualMaintenance,
+      floorSpaceSqFt: floorSpaceSqFt,
+      spaceCostPerSqFt: spaceCostPerSqFt,
+      annualOverhead: annualOverhead,
+      hoursPerWeek: hoursPerWeek,
+      weeksPerYear: weeksPerYear,
+      utilizationPct: utilizationPct,
+      laborRate: laborRate,
+      laborBurdenPct: laborBurdenPct,
+      profitMarginPct: profitMarginPct,
+      machineDepreciationPerYear: machineDepreciationPerYear,
+      spaceCostPerYear: spaceCostPerYear,
+      annualMachineOverhead: annualMachineOverhead,
+      availableHoursPerYear: availableHoursPerYear,
+      billableHoursPerYear: billableHoursPerYear,
+      machineCostPerHour: machineCostPerHour,
+      spaceCostPerHour: spaceCostPerHour,
+      otherOverheadPerHour: otherOverheadPerHour,
+      overheadRecoveryPerHour: overheadRecoveryPerHour,
+      burdenedLaborPerHour: burdenedLaborPerHour,
+      breakEvenRate: breakEvenRate,
+      recommendedRate: recommendedRate,
+      profitPerHour: profitPerHour,
+      monthlyBillableHours: monthlyBillableHours,
+      monthlyRevenue: monthlyRevenue,
+      annualRevenue: annualRevenue,
+      annualProfit: annualProfit,
+      effectiveRatePerScheduledHour: effectiveRatePerScheduledHour,
+      explanation: explanation
+    }
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var FIELDS = [
+    "machineCost", "machineLifeYears", "annualMaintenance", "floorSpaceSqFt", "spaceCostPerSqFt", "annualOverhead",
+    "hoursPerWeek", "weeksPerYear", "utilizationPct",
+    "laborRate", "laborBurdenPct", "profitMarginPct"
+  ];
+  var FIELD_IDS = {
+    machineCost: "machine-cost",
+    machineLifeYears: "machine-life",
+    annualMaintenance: "annual-maintenance",
+    floorSpaceSqFt: "floor-space",
+    spaceCostPerSqFt: "space-cost",
+    annualOverhead: "annual-overhead",
+    hoursPerWeek: "hours-per-week",
+    weeksPerYear: "weeks-per-year",
+    utilizationPct: "utilization",
+    laborRate: "labor-rate",
+    laborBurdenPct: "labor-burden",
+    profitMarginPct: "profit-margin"
+  };
+  var PRESETS = {
+    cnc: {
+      machineCost: "85000", machineLifeYears: "7", annualMaintenance: "4200", floorSpaceSqFt: "400", spaceCostPerSqFt: "24", annualOverhead: "9600",
+      hoursPerWeek: "40", weeksPerYear: "48", utilizationPct: "65",
+      laborRate: "28", laborBurdenPct: "22", profitMarginPct: "15"
+    },
+    lathe: {
+      machineCost: "18000", machineLifeYears: "12", annualMaintenance: "1800", floorSpaceSqFt: "180", spaceCostPerSqFt: "18", annualOverhead: "4800",
+      hoursPerWeek: "40", weeksPerYear: "46", utilizationPct: "55",
+      laborRate: "24", laborBurdenPct: "18", profitMarginPct: "12"
+    },
+    laser: {
+      machineCost: "42000", machineLifeYears: "8", annualMaintenance: "3000", floorSpaceSqFt: "250", spaceCostPerSqFt: "22", annualOverhead: "7200",
+      hoursPerWeek: "40", weeksPerYear: "50", utilizationPct: "75",
+      laborRate: "30", laborBurdenPct: "25", profitMarginPct: "20"
+    },
+    lowutil: {
+      machineCost: "120000", machineLifeYears: "10", annualMaintenance: "6000", floorSpaceSqFt: "600", spaceCostPerSqFt: "26", annualOverhead: "14400",
+      hoursPerWeek: "40", weeksPerYear: "48", utilizationPct: "35",
+      laborRate: "32", laborBurdenPct: "24", profitMarginPct: "15"
+    }
+  };
+  var DEFAULT_PRESET = "cnc";
+
+  function $(id) { return document.getElementById(id); }
+  function fmtUsd(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var fixed = Math.abs(v).toFixed(2);
+    var parts = fixed.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtHours(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + " hr";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var copyStatus = $("copy-status");
+  var guidanceEl = $("guidance-note");
+  var shopRateCard = $("shop-rate-card");
+
+  function applyPreset(name) {
+    var p = PRESETS[name];
+    if (!p) return;
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = p[field]; });
+    presets.forEach(function (btn) { btn.setAttribute("aria-pressed", btn.getAttribute("data-preset") === name ? "true" : "false"); });
+  }
+
+  function showMessages(errors, warnings) {
+    var errEl = $("result-message");
+    var warnEl = $("warning-message");
+    if (errors && errors.length) {
+      errEl.innerHTML = "";
+      errors.forEach(function (msg) {
+        var p = document.createElement("p");
+        p.textContent = msg;
+        errEl.appendChild(p);
+      });
+      errEl.hidden = false;
+    } else {
+      errEl.hidden = true;
+      errEl.innerHTML = "";
+    }
+    if (warnings && warnings.length) {
+      warnEl.innerHTML = "";
+      warnings.forEach(function (msg) {
+        var p = document.createElement("p");
+        p.textContent = msg;
+        warnEl.appendChild(p);
+      });
+      warnEl.hidden = false;
+    } else {
+      warnEl.hidden = true;
+      warnEl.innerHTML = "";
+    }
+  }
+
+  var OUTPUT_IDS = [
+    "out-shop-rate", "out-shop-rate-sub", "out-break-even", "out-break-even-sub",
+    "out-overhead-recovery", "out-overhead-recovery-sub", "out-burdened-labor", "out-burdened-labor-sub",
+    "out-profit-per-hour", "out-profit-per-hour-sub", "out-billable-hours", "out-billable-hours-sub",
+    "bd-depreciation", "bd-maintenance", "bd-space", "bd-overhead", "bd-total-overhead",
+    "bd-available-hours", "bd-billable-hours", "bd-machine-per-hour", "bd-space-per-hour",
+    "bd-overhead-per-hour", "bd-overhead-recovery", "bd-burdened-labor", "bd-break-even",
+    "bd-profit-per-hour", "bd-recommended-rate", "bd-monthly-hours", "bd-monthly-revenue",
+    "bd-annual-revenue", "bd-annual-profit", "bd-scheduled-rate"
+  ];
+  function clearOutputs() {
+    OUTPUT_IDS.forEach(function (id) {
+      var el = $(id);
+      if (el) el.textContent = "—";
+    });
+    guidanceEl.textContent = "Fix the inputs above to see the rate breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var result = window.calcTool(inputs);
+
+    showMessages(result.errors, result.warnings);
+
+    if (!result.ok) {
+      clearOutputs();
+      $("results-sub").textContent = "Enter valid values for all twelve fields to see the rate breakdown.";
+      lastSummary = "";
+      return;
+    }
+
+    var v = result.values;
+    $("results-sub").textContent = "Machine " + fmtUsd(v.machineCost) + " over " + fmtNum(v.machineLifeYears) + " years · " + fmtNum(v.floorSpaceSqFt) + " sq ft at " + fmtUsd(v.spaceCostPerSqFt) + "/sq ft · " + fmtPct(v.utilizationPct) + " billable utilization.";
+
+    $("out-shop-rate").textContent = fmtUsd(v.recommendedRate) + "/hr";
+    shopRateCard.classList.toggle("is-loss", false);
+    $("out-shop-rate-sub").textContent = fmtUsd(v.breakEvenRate) + " break-even ÷ (1 − " + fmtPct(v.profitMarginPct) + ")";
+    $("out-break-even").textContent = fmtUsd(v.breakEvenRate) + "/hr";
+    $("out-break-even-sub").textContent = fmtUsd(v.overheadRecoveryPerHour) + " overhead + " + fmtUsd(v.burdenedLaborPerHour) + " labor";
+    $("out-overhead-recovery").textContent = fmtUsd(v.overheadRecoveryPerHour) + "/hr";
+    $("out-overhead-recovery-sub").textContent = fmtUsd(v.annualMachineOverhead) + " ÷ " + fmtNum(v.billableHoursPerYear) + " billable hr";
+    $("out-burdened-labor").textContent = fmtUsd(v.burdenedLaborPerHour) + "/hr";
+    $("out-burdened-labor-sub").textContent = fmtUsd(v.laborRate) + " base + " + fmtPct(v.laborBurdenPct) + " burden";
+    $("out-profit-per-hour").textContent = fmtUsd(v.profitPerHour) + "/hr";
+    $("out-profit-per-hour-sub").textContent = fmtUsd(v.recommendedRate) + " − " + fmtUsd(v.breakEvenRate);
+    $("out-billable-hours").textContent = fmtNum(v.billableHoursPerYear) + " hr";
+    $("out-billable-hours-sub").textContent = fmtNum(v.availableHoursPerYear) + " scheduled × " + fmtPct(v.utilizationPct);
+
+    $("bd-depreciation").textContent = fmtUsd(v.machineDepreciationPerYear);
+    $("bd-maintenance").textContent = fmtUsd(v.annualMaintenance);
+    $("bd-space").textContent = fmtUsd(v.spaceCostPerYear);
+    $("bd-overhead").textContent = fmtUsd(v.annualOverhead);
+    $("bd-total-overhead").textContent = fmtUsd(v.annualMachineOverhead);
+    $("bd-available-hours").textContent = fmtNum(v.availableHoursPerYear) + " hr";
+    $("bd-billable-hours").textContent = fmtNum(v.billableHoursPerYear) + " hr";
+    $("bd-machine-per-hour").textContent = fmtUsd(v.machineCostPerHour) + "/hr";
+    $("bd-space-per-hour").textContent = fmtUsd(v.spaceCostPerHour) + "/hr";
+    $("bd-overhead-per-hour").textContent = fmtUsd(v.otherOverheadPerHour) + "/hr";
+    $("bd-overhead-recovery").textContent = fmtUsd(v.overheadRecoveryPerHour) + "/hr";
+    $("bd-burdened-labor").textContent = fmtUsd(v.burdenedLaborPerHour) + "/hr";
+    $("bd-break-even").textContent = fmtUsd(v.breakEvenRate) + "/hr";
+    $("bd-profit-per-hour").textContent = fmtUsd(v.profitPerHour) + "/hr";
+    $("bd-recommended-rate").textContent = fmtUsd(v.recommendedRate) + "/hr";
+    $("bd-monthly-hours").textContent = fmtNum(v.monthlyBillableHours) + " hr";
+    $("bd-monthly-revenue").textContent = fmtUsd(v.monthlyRevenue);
+    $("bd-annual-revenue").textContent = fmtUsd(v.annualRevenue);
+    $("bd-annual-profit").textContent = fmtUsd(v.annualProfit);
+    $("bd-scheduled-rate").textContent = fmtUsd(v.effectiveRatePerScheduledHour) + "/hr";
+
+    guidanceEl.textContent = v.explanation;
+
+    lastSummary = [
+      "Machine shop rate estimate",
+      "Machine: " + fmtUsd(v.machineCost) + " over " + fmtNum(v.machineLifeYears) + " years",
+      "Annual maintenance: " + fmtUsd(v.annualMaintenance),
+      "Floor space: " + fmtNum(v.floorSpaceSqFt) + " sq ft at " + fmtUsd(v.spaceCostPerSqFt) + "/sq ft/year",
+      "Other annual overhead: " + fmtUsd(v.annualOverhead),
+      "Total annual machine and overhead cost: " + fmtUsd(v.annualMachineOverhead),
+      "Scheduled hours per year: " + fmtNum(v.availableHoursPerYear),
+      "Billable utilization: " + fmtPct(v.utilizationPct),
+      "Billable hours per year: " + fmtNum(v.billableHoursPerYear),
+      "Overhead recovery per hour: " + fmtUsd(v.overheadRecoveryPerHour),
+      "Burdened labor per hour: " + fmtUsd(v.burdenedLaborPerHour),
+      "Break-even shop rate: " + fmtUsd(v.breakEvenRate) + "/hr",
+      "Target profit margin: " + fmtPct(v.profitMarginPct),
+      "Recommended shop rate: " + fmtUsd(v.recommendedRate) + "/hr",
+      "Profit per billable hour: " + fmtUsd(v.profitPerHour),
+      "Annual revenue at recommended rate: " + fmtUsd(v.annualRevenue),
+      "Estimate only — excludes income tax, financing costs and materials billed separately."
+    ].join("\n");
+  }
+
+  FIELDS.forEach(function (field) {
+    $(FIELD_IDS[field]).addEventListener("input", function () {
+      presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPreset(btn.getAttribute("data-preset"));
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    calculate();
+    copyStatus.textContent = "";
+  });
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("print-btn").addEventListener("click", function () { window.print(); });
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  applyPreset(DEFAULT_PRESET);
+  calculate();
+})();
+</script>
+</body>
+</html>

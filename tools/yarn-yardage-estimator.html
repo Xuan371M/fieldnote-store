@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yarn Stash &amp; Yardage Estimator — Free Knitting Calculator | Fieldnote</title>
+<meta name="description" content="Free yarn yardage estimator: enter project type or dimensions, gauge and skein weight and yardage to get estimated yardage, skeins to buy, leftover yarn and a gauge adjustment note. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/yarn-yardage-estimator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Yarn Stash &amp; Yardage Estimator — Free Knitting Calculator | Fieldnote">
+<meta property="og:description" content="Free yarn yardage estimator: enter project type or dimensions, gauge and skein weight and yardage to get estimated yardage, skeins to buy, leftover yarn and a gauge adjustment note. Works offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/yarn-yardage-estimator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yarn Stash &amp; Yardage Estimator — Free Knitting Calculator | Fieldnote">
+<meta name="twitter:description" content="Free yarn yardage estimator: enter project type or dimensions, gauge and skein weight and yardage to get estimated yardage, skeins to buy, leftover yarn and a gauge adjustment note. Works offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.form-subhead{font-family:Georgia,"Times New Roman",serif;font-size:16px;font-weight:600;margin:18px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+.field-label{font-size:14px;font-weight:700;color:var(--ink)}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{cursor:pointer}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.input-row-3{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:7px 13px;cursor:pointer;line-height:1.3}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-size:13px;background:#F1EDE5;padding:1px 5px;border-radius:5px;color:var(--ink)}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row,.input-row-3{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Yarn Stash &amp; Yardage Estimator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Knitting &amp; crochet calculator · No sign-up</div>
+      <h1>Yarn Stash &amp; Yardage Estimator</h1>
+      <p class="lede">Estimate how much yarn a project needs from its type or dimensions and your gauge, convert skein weight to length, see how many skeins to buy and how much will be left over — before you cast on.</p>
+      <p class="hero-note">Enter a project type or finished dimensions, stitches and rows per 4 inches, and your skein weight and yardage. The tool returns estimated yardage, skeins to buy, a leftover estimate, estimated project weight and a gauge adjustment note. Runs entirely in your browser and works offline.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your project</h2>
+          <p class="panel-sub">Results update as you type.</p>
+
+          <div class="field">
+            <label for="project-type">Project type</label>
+            <select id="project-type">
+              <option value="blanket" selected>Blanket / throw (rectangle)</option>
+              <option value="scarf">Scarf (rectangle)</option>
+              <option value="hat">Beanie / hat (tube)</option>
+              <option value="cowl">Cowl (tube)</option>
+              <option value="swatch">Swatch (rectangle)</option>
+              <option value="custom">Custom — I know the required yardage</option>
+            </select>
+            <span class="hint">Pick a shape to estimate from dimensions, or choose Custom to enter a pattern's required yardage directly.</span>
+          </div>
+
+          <div id="group-rect">
+            <div class="input-row">
+              <div class="field">
+                <label for="length">Length (inches)</label>
+                <input id="length" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="50" placeholder="50">
+              </div>
+              <div class="field">
+                <label for="width">Width (inches)</label>
+                <input id="width" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="60" placeholder="60">
+              </div>
+            </div>
+            <p class="hint" style="margin-top:-8px;margin-bottom:14px">Finished measurements after blocking. For a swatch, enter the width and height of the swatch (for example 4 × 4 in).</p>
+          </div>
+
+          <div id="group-tube" hidden>
+            <div class="input-row">
+              <div class="field">
+                <label for="circumference">Circumference (inches)</label>
+                <input id="circumference" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="20" placeholder="20">
+              </div>
+              <div class="field">
+                <label for="height">Height (inches)</label>
+                <input id="height" type="number" inputmode="decimal" step="0.1" min="0" max="300" value="9" placeholder="9">
+              </div>
+            </div>
+            <p class="hint" style="margin-top:-8px;margin-bottom:14px">Finished circumference around the tube and finished height. For a hat, use the finished head circumference the pattern targets.</p>
+          </div>
+
+          <div id="group-custom" hidden>
+            <div class="field">
+              <label for="custom-yards">Required yardage from pattern (yards)</label>
+              <input id="custom-yards" type="number" inputmode="decimal" step="1" min="0" max="20000" value="400" placeholder="400">
+              <span class="hint">Enter the total yardage your pattern states for your size. Gauge does not change this number; the buffer and skein math still apply.</span>
+            </div>
+          </div>
+
+          <div class="form-subhead">Gauge</div>
+          <div class="field">
+            <span class="field-label" id="gauge-presets-label">Gauge presets (stitches / rows per 4 in)</span>
+            <div class="preset-row" role="group" aria-labelledby="gauge-presets-label">
+              <button type="button" class="preset-btn" data-sts="28" data-rows="36" aria-pressed="false">Fingering 28/36</button>
+              <button type="button" class="preset-btn" data-sts="24" data-rows="30" aria-pressed="false">Sport 24/30</button>
+              <button type="button" class="preset-btn" data-sts="22" data-rows="28" aria-pressed="false">DK 22/28</button>
+              <button type="button" class="preset-btn" data-sts="20" data-rows="26" aria-pressed="true">Worsted 20/26</button>
+              <button type="button" class="preset-btn" data-sts="14" data-rows="18" aria-pressed="false">Bulky 14/18</button>
+              <button type="button" class="preset-btn" data-sts="10" data-rows="12" aria-pressed="false">Super bulky 10/12</button>
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="stitches">Stitches per 4 in</label>
+              <input id="stitches" type="number" inputmode="decimal" step="0.1" min="4" max="60" value="20" placeholder="20">
+            </div>
+            <div class="field">
+              <label for="rows">Rows per 4 in</label>
+              <input id="rows" type="number" inputmode="decimal" step="0.1" min="4" max="80" value="26" placeholder="26">
+            </div>
+          </div>
+          <p class="hint" style="margin-top:-8px;margin-bottom:14px">Measure your own washed and blocked 4 × 4 in swatch. Enter stitches and rows over 4 inches, not per single inch.</p>
+
+          <div class="form-subhead">Yarn skein &amp; buffer</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="skein-weight">Skein weight (g)</label>
+              <input id="skein-weight" type="number" inputmode="decimal" step="1" min="1" max="2000" value="100" placeholder="100">
+            </div>
+            <div class="field">
+              <label for="skein-yardage">Skein yardage (yd)</label>
+              <input id="skein-yardage" type="number" inputmode="decimal" step="1" min="5" max="5000" value="220" placeholder="220">
+            </div>
+          </div>
+          <p class="hint" style="margin-top:-8px;margin-bottom:14px">Copy both numbers from the yarn label. Weight alone does not tell you length — two 100 g skeins can differ by 100 yards or more.</p>
+          <div class="field">
+            <label for="buffer">Pattern buffer (%)</label>
+            <input id="buffer" type="number" inputmode="decimal" step="1" min="0" max="50" value="15" placeholder="15">
+            <span class="hint">Extra yarn for swatching, seams, finishing and pattern margin. 10–20% is a common cushion; enter 0 if your pattern already includes it.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate yardage</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your yardage estimate</h2>
+          <p class="panel-sub" id="results-sub">For a blanket 50 × 60 in at 20 stitches and 26 rows per 4 in, with a 100 g / 220 yd skein and a 15% buffer.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Estimated yardage to buy</div>
+              <div class="v" id="out-yards">—</div>
+              <div class="s" id="out-yards-sub">Includes pattern buffer</div>
+            </div>
+            <div class="stat primary">
+              <div class="k">Skeins to buy</div>
+              <div class="v" id="out-skeins">—</div>
+              <div class="s" id="out-skeins-sub">Whole skeins</div>
+            </div>
+            <div class="stat">
+              <div class="k">Leftover estimate</div>
+              <div class="v" id="out-leftover">—</div>
+              <div class="s" id="out-leftover-sub">After the project</div>
+            </div>
+            <div class="stat">
+              <div class="k">Base yardage (no buffer)</div>
+              <div class="v" id="out-base">—</div>
+              <div class="s" id="out-base-sub">Project body estimate</div>
+            </div>
+            <div class="stat">
+              <div class="k">Estimated project weight</div>
+              <div class="v" id="out-weight">—</div>
+              <div class="s" id="out-weight-sub">At the skein's weight per yard</div>
+            </div>
+            <div class="stat">
+              <div class="k">Estimated stitches</div>
+              <div class="v" id="out-stitches">—</div>
+              <div class="s" id="out-stitches-sub">Stitches × rows</div>
+            </div>
+          </div>
+
+          <div class="note" id="gauge-note"></div>
+
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Yarn yardage estimate breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Project &amp; finished size</td><td class="num" id="bd-project">—</td></tr>
+                <tr><td>Fabric area</td><td class="num" id="bd-area">—</td></tr>
+                <tr><td>Gauge (stitches × rows per 4 in)</td><td class="num" id="bd-gauge">—</td></tr>
+                <tr><td>Stitches per square inch</td><td class="num" id="bd-density">—</td></tr>
+                <tr><td>Estimated stitches (and rows)</td><td class="num" id="bd-stitches">—</td></tr>
+                <tr><td>Yarn per stitch</td><td class="num" id="bd-per-stitch">—</td></tr>
+                <tr><td>Base yardage (no buffer)</td><td class="num" id="bd-base">—</td></tr>
+                <tr><td>Pattern buffer</td><td class="num" id="bd-buffer">—</td></tr>
+                <tr class="sub"><td>Yardage to buy</td><td class="num" id="bd-needed">—</td></tr>
+                <tr><td>Skein size</td><td class="num" id="bd-skein">—</td></tr>
+                <tr><td>Skeins to buy</td><td class="num" id="bd-skeins">—</td></tr>
+                <tr><td>Total yards bought</td><td class="num" id="bd-bought">—</td></tr>
+                <tr><td>Leftover yarn</td><td class="num" id="bd-leftover">—</td></tr>
+                <tr><td>Leftover weight</td><td class="num" id="bd-leftover-weight">—</td></tr>
+                <tr class="total"><td>Estimated project weight</td><td class="num" id="bd-project-weight">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are estimates, not a guarantee. Real yardage varies with stitch pattern, fiber content, tension and how much you rip back. Buy the estimated skeins plus any dye-lot extra your pattern recommends, and keep the labels.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the yarn estimator works</h2><span>Formula, assumptions and worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>Gauge tells you the size of one stitch: <code>stitch width = 4 ÷ stitches per 4 in</code> and <code>row height = 4 ÷ rows per 4 in</code>. Each knit stitch uses roughly twice the stitch width plus twice the row height of yarn, so <code>yarn per stitch = (2 × stitch width + 2 × row height) ÷ 36</code> yards.</p>
+          <p>For dimension-based projects, <code>stitches = area (in²) × (stitches per in × rows per in)</code>, and <code>base yardage = stitches × yarn per stitch</code>. Then the pattern buffer is added, skeins are rounded up to whole skeins, and leftover yarn is what you bought minus what the project needs.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 1: worsted throw</h3>
+          <p><strong>50 × 60 in blanket, 20 sts and 26 rows per 4 in, 100 g / 220 yd skein, 15% buffer.</strong></p>
+          <ul>
+            <li>Stitch width = 4 ÷ 20 = 0.20 in; row height = 4 ÷ 26 ≈ 0.1538 in.</li>
+            <li>Yarn per stitch = (2 × 0.20 + 2 × 0.1538) ÷ 36 ≈ 0.01966 yd.</li>
+            <li>Stitches per in² = 5 × 6.5 = 32.5; area = 50 × 60 = 3,000 in².</li>
+            <li>Stitches = 3,000 × 32.5 = 97,500; base yardage = 97,500 × 0.01966 = 1,916.67 yd.</li>
+            <li>With 15% buffer: 1,916.67 × 1.15 = 2,204.17 yd → 2,204.2 yd.</li>
+            <li>Skeins = ⌈2,204.17 ÷ 220⌉ = 11 skeins (2,420 yd bought).</li>
+            <li>Leftover = 2,420 − 2,204.17 = 215.83 yd (8.9%), about 98.1 g.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 2: worsted beanie</h3>
+          <p><strong>20 in circumference × 9 in tall hat, 18 sts and 24 rows per 4 in, 100 g / 150 yd skein, 15% buffer.</strong></p>
+          <ul>
+            <li>Stitch width = 4 ÷ 18 ≈ 0.2222 in; row height = 4 ÷ 24 ≈ 0.1667 in.</li>
+            <li>Yarn per stitch = (2 × 0.2222 + 2 × 0.1667) ÷ 36 ≈ 0.02160 yd.</li>
+            <li>Stitches per in² = 4.5 × 6 = 27; area = 20 × 9 = 180 in².</li>
+            <li>Stitches = 180 × 27 = 4,860; base yardage = 4,860 × 0.02160 = 105.0 yd.</li>
+            <li>With 15% buffer: 105.0 × 1.15 = 120.75 yd.</li>
+            <li>Skeins = ⌈120.75 ÷ 150⌉ = 1 skein (150 yd bought).</li>
+            <li>Leftover = 150 − 120.75 = 29.25 yd (19.5%), about 19.5 g.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Assumptions to check</h3>
+          <ul>
+            <li>Gauge is measured over 4 inches after washing and blocking; the estimate scales directly with stitch and row density.</li>
+            <li>The loop model (2 × stitch width + 2 × row height) is a planning estimate. Lace, cables, colorwork, ribbing and very loose or dense fabrics can use more or less yarn.</li>
+            <li>Project shapes are treated as simple rectangles or tubes (circumference × height). Shaping, hems, pockets and swatches are covered by the pattern buffer.</li>
+            <li>Skein weight and yardage are used only to convert weight per yard and to count whole skeins; the label is the source of truth.</li>
+            <li>No dye-lot, breakage or ripping-back allowance is included beyond your buffer.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Gauge adjustment note</h3>
+          <p>Yardage scales with the product of stitch and row density. If both stitch and row gauge come out 10% looser (10% fewer stitches and rows per inch), the same finished size needs about 19% less yarn: <code>yards × 0.81</code>. If both come out 10% tighter, it needs about 23% more: <code>yards ÷ 0.81</code>. The tool shows both numbers for your inputs so you can see how sensitive the estimate is before you buy.</p>
+        </div>
+        <div class="card">
+          <h3>Edge cases</h3>
+          <ul>
+            <li><strong>0% buffer:</strong> valid — the yardage to buy equals the base estimate.</li>
+            <li><strong>Custom yardage:</strong> skips the area math and applies the buffer and skein count to the number you enter.</li>
+            <li><strong>Blank, negative, zero or non-numeric inputs:</strong> rejected with a clear message instead of returning NaN or Infinity.</li>
+            <li><strong>Large leftover:</strong> a warning appears when more than 40% of what you buy would be left over, so you can consider a smaller skein.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Keep your stash organized</h2><span>Fieldnote tools</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote product</div>
+          <h3>Home Inventory &amp; Warranty Tracker</h3>
+          <p>Know what you own, what it cost and when each warranty runs out. A formula-driven Excel workbook with room-by-room totals — useful for cataloguing craft supplies, tools and appliances alike.</p>
+          <div class="buy-row">
+            <div class="price">$9<small>one-time</small></div>
+            <a class="btn small" href="../products/home-inventory-tracker.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free Fieldnote resources</div>
+          <h3>More free tools &amp; cheat sheets</h3>
+          <p>Browse the rest of the free Fieldnote calculators and printable cheat sheets, or visit the storefront for planners, trackers and templates.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free resources</a>
+            <a class="btn ghost small" href="../index.html">Storefront</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+(function () {
+  var PROJECTS = {
+    scarf: { label: "Scarf", shape: "rect", defaultLength: 60, defaultWidth: 8 },
+    blanket: { label: "Blanket / throw", shape: "rect", defaultLength: 50, defaultWidth: 60 },
+    swatch: { label: "Swatch", shape: "rect", defaultLength: 4, defaultWidth: 4 },
+    hat: { label: "Beanie / hat", shape: "tube", defaultCircumference: 20, defaultHeight: 9 },
+    cowl: { label: "Cowl", shape: "tube", defaultCircumference: 28, defaultHeight: 10 },
+    custom: { label: "Custom yardage", shape: "custom" }
+  };
+
+  function isBlank(v) {
+    return v === undefined || v === null || (typeof v === "string" && v.trim() === "");
+  }
+  function parseNumber(v) {
+    if (typeof v === "number") return Number.isFinite(v) ? v : NaN;
+    if (typeof v === "string") {
+      var t = v.trim();
+      if (t === "") return NaN;
+      var n = Number(t);
+      return Number.isFinite(n) ? n : NaN;
+    }
+    return NaN;
+  }
+  function round(n, places) {
+    var f = Math.pow(10, places);
+    return Math.round((n + Number.EPSILON) * f) / f;
+  }
+
+  function calcTool(inputs) {
+    inputs = inputs || {};
+    var errors = [];
+    var warnings = [];
+
+    var projectType = inputs.projectType;
+    if (isBlank(projectType)) {
+      errors.push("Project type is required.");
+    } else if (!Object.prototype.hasOwnProperty.call(PROJECTS, projectType)) {
+      errors.push("Choose a valid project type.");
+    }
+    var project = PROJECTS[projectType] || null;
+
+    function readField(key, label, min, max, required) {
+      var raw = inputs[key];
+      if (isBlank(raw)) {
+        if (required) errors.push(label + " is required.");
+        return null;
+      }
+      var n = parseNumber(raw);
+      if (!Number.isFinite(n)) {
+        errors.push(label + " must be a number.");
+        return null;
+      }
+      if (n < 0) {
+        errors.push(label + " cannot be negative.");
+        return null;
+      }
+      if (n < min) {
+        errors.push(label + " must be at least " + min + ".");
+        return null;
+      }
+      if (n > max) {
+        errors.push(label + " must be " + max + " or less.");
+        return null;
+      }
+      return n;
+    }
+
+    var lengthIn = null, widthIn = null, circumferenceIn = null, heightIn = null, customYards = null;
+    if (project && project.shape === "rect") {
+      lengthIn = readField("lengthIn", "Length", 0.1, 300, true);
+      widthIn = readField("widthIn", "Width", 0.1, 300, true);
+    } else if (project && project.shape === "tube") {
+      circumferenceIn = readField("circumferenceIn", "Circumference", 0.1, 300, true);
+      heightIn = readField("heightIn", "Height", 0.1, 300, true);
+    } else if (project && project.shape === "custom") {
+      customYards = readField("customYards", "Required yardage", 0.1, 20000, true);
+    }
+
+    var stitchesPer4In = readField("stitchesPer4In", "Stitch gauge", 4, 60, true);
+    var rowsPer4In = readField("rowsPer4In", "Row gauge", 4, 80, true);
+    var skeinWeightG = readField("skeinWeightG", "Skein weight", 1, 2000, true);
+    var skeinYardage = readField("skeinYardage", "Skein yardage", 5, 5000, true);
+    var bufferPct = readField("bufferPct", "Pattern buffer", 0, 50, true);
+
+    if (errors.length > 0) {
+      return { ok: false, errors: errors, warnings: warnings, values: null, summary: "" };
+    }
+
+    var stitchesPerIn = stitchesPer4In / 4;
+    var rowsPerIn = rowsPer4In / 4;
+    var stitchWidthIn = 4 / stitchesPer4In;
+    var rowHeightIn = 4 / rowsPer4In;
+    var yarnPerStitchIn = 2 * stitchWidthIn + 2 * rowHeightIn;
+    var yarnPerStitchYd = yarnPerStitchIn / 36;
+    var stitchesPerSqIn = stitchesPerIn * rowsPerIn;
+
+    var areaIn2 = null;
+    var stitches = null;
+    var rowsTotal = null;
+    var baseYards = null;
+    var sizeLabel = "";
+    var dimensionsLabel = "";
+
+    if (project.shape === "rect") {
+      areaIn2 = lengthIn * widthIn;
+      stitches = areaIn2 * stitchesPerSqIn;
+      rowsTotal = lengthIn * rowsPerIn;
+      baseYards = stitches * yarnPerStitchYd;
+      sizeLabel = lengthIn + " × " + widthIn + " in";
+      dimensionsLabel = project.label + ", " + sizeLabel;
+    } else if (project.shape === "tube") {
+      areaIn2 = circumferenceIn * heightIn;
+      stitches = areaIn2 * stitchesPerSqIn;
+      rowsTotal = heightIn * rowsPerIn;
+      baseYards = stitches * yarnPerStitchYd;
+      sizeLabel = circumferenceIn + " in circumference × " + heightIn + " in tall";
+      dimensionsLabel = project.label + ", " + sizeLabel;
+    } else {
+      baseYards = customYards;
+      sizeLabel = customYards + " yd from pattern";
+      dimensionsLabel = project.label + ", " + sizeLabel;
+    }
+
+    var bufferYards = baseYards * (bufferPct / 100);
+    var yardsNeeded = baseYards + bufferYards;
+    var skeins = Math.ceil(yardsNeeded / skeinYardage);
+    if (!Number.isFinite(skeins) || skeins < 1) skeins = 1;
+    var yardsBought = skeins * skeinYardage;
+    var leftoverYards = yardsBought - yardsNeeded;
+    if (leftoverYards < 0) leftoverYards = 0;
+    var leftoverPct = yardsBought > 0 ? (leftoverYards / yardsBought) * 100 : 0;
+    var gramsPerYard = skeinWeightG / skeinYardage;
+    var projectWeightG = yardsNeeded * gramsPerYard;
+    var boughtWeightG = yardsBought * gramsPerYard;
+    var leftoverWeightG = leftoverYards * gramsPerYard;
+
+    var swatch4x4Yards = 16 * stitchesPerSqIn * yarnPerStitchYd;
+    var looser10Yards = yardsNeeded * 0.81;
+    var tighter10Yards = yardsNeeded / 0.81;
+
+    var gaugeNote;
+    if (project.shape === "custom") {
+      gaugeNote = "Custom yardage mode: the " + customYards + " yd you entered is used directly, then the " + bufferPct + "% buffer and whole-skein rounding are applied. For reference, at " + stitchesPer4In + " stitches and " + rowsPer4In + " rows per 4 in, a 4 × 4 in swatch would take about " + round(swatch4x4Yards, 1) + " yd.";
+    } else {
+      gaugeNote = "At " + stitchesPer4In + " stitches and " + rowsPer4In + " rows per 4 in (" + round(stitchesPerIn, 2) + " sts/in × " + round(rowsPerIn, 2) + " rows/in), a 4 × 4 in swatch takes about " + round(swatch4x4Yards, 1) + " yd. Gauge adjustment: if your gauge comes out 10% looser (10% fewer stitches and rows per inch), this project needs about " + round(looser10Yards, 1) + " yd; if it comes out 10% tighter, plan for about " + round(tighter10Yards, 1) + " yd.";
+    }
+
+    if (bufferPct === 0) {
+      warnings.push("Pattern buffer is 0%. Add 10–20% for swatching, seams and finishing unless your pattern already includes it.");
+    }
+    if (leftoverPct > 40 && leftoverYards > 0) {
+      warnings.push("You would have a large leftover: " + round(leftoverYards, 1) + " yd (" + round(leftoverPct, 1) + "% of what you buy). Consider a smaller skein or a contrasting second color.");
+    }
+    if (skeins > 20) {
+      warnings.push("This estimate needs " + skeins + " skeins. Double-check your dimensions, gauge and skein yardage before buying.");
+    }
+    if (stitchesPer4In < 8 || stitchesPer4In > 40) {
+      warnings.push("Stitch gauge looks unusual (" + stitchesPer4In + " stitches per 4 in). Check that you entered stitches per 4 inches, not per inch.");
+    }
+    if (rowsPer4In < 8 || rowsPer4In > 60) {
+      warnings.push("Row gauge looks unusual (" + rowsPer4In + " rows per 4 in). Check that you entered rows per 4 inches, not per inch.");
+    }
+    if (leftoverYards === 0) {
+      warnings.push("Exact match: " + skeins + " skein(s) covers the estimate with no leftover.");
+    }
+
+    var values = {
+      projectType: projectType,
+      projectLabel: project.label,
+      shape: project.shape,
+      sizeLabel: sizeLabel,
+      dimensionsLabel: dimensionsLabel,
+      lengthIn: lengthIn,
+      widthIn: widthIn,
+      circumferenceIn: circumferenceIn,
+      heightIn: heightIn,
+      customYards: customYards,
+      areaIn2: areaIn2,
+      stitchesPer4In: stitchesPer4In,
+      rowsPer4In: rowsPer4In,
+      stitchesPerIn: stitchesPerIn,
+      rowsPerIn: rowsPerIn,
+      stitchWidthIn: stitchWidthIn,
+      rowHeightIn: rowHeightIn,
+      yarnPerStitchIn: yarnPerStitchIn,
+      yarnPerStitchYd: yarnPerStitchYd,
+      stitchesPerSqIn: stitchesPerSqIn,
+      stitches: stitches,
+      rowsTotal: rowsTotal,
+      baseYards: baseYards,
+      bufferPct: bufferPct,
+      bufferYards: bufferYards,
+      yardsNeeded: yardsNeeded,
+      skeinWeightG: skeinWeightG,
+      skeinYardage: skeinYardage,
+      skeins: skeins,
+      yardsBought: yardsBought,
+      leftoverYards: leftoverYards,
+      leftoverPct: leftoverPct,
+      gramsPerYard: gramsPerYard,
+      projectWeightG: projectWeightG,
+      boughtWeightG: boughtWeightG,
+      leftoverWeightG: leftoverWeightG,
+      swatch4x4Yards: swatch4x4Yards,
+      looser10Yards: looser10Yards,
+      tighter10Yards: tighter10Yards,
+      gaugeNote: gaugeNote
+    };
+
+    var summary = [
+      "Yarn yardage estimate",
+      "Project: " + dimensionsLabel,
+      "Gauge: " + stitchesPer4In + " stitches × " + rowsPer4In + " rows per 4 in (" + round(stitchesPerSqIn, 2) + " stitches per sq in)",
+      "Base yardage (no buffer): " + round(baseYards, 1) + " yd",
+      "Pattern buffer (" + bufferPct + "%): " + round(bufferYards, 1) + " yd",
+      "Estimated yardage to buy: " + round(yardsNeeded, 1) + " yd",
+      "Skein: " + skeinWeightG + " g / " + skeinYardage + " yd",
+      "Skeins to buy: " + skeins + " (" + round(yardsBought, 1) + " yd bought)",
+      "Leftover estimate: " + round(leftoverYards, 1) + " yd (" + round(leftoverPct, 1) + "%, about " + round(leftoverWeightG, 1) + " g)",
+      "Estimated project weight: " + round(projectWeightG, 1) + " g",
+      "Gauge note: " + gaugeNote,
+      "Estimate only — knit and wash a gauge swatch and buy from one dye lot."
+    ].join("\n");
+
+    return { ok: true, errors: errors, warnings: warnings, values: values, summary: summary };
+  }
+
+  if (typeof window !== "undefined") {
+    window.calcTool = calcTool;
+  }
+})();
+</script>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var projectEl = $("project-type");
+  var lengthEl = $("length"), widthEl = $("width");
+  var circumferenceEl = $("circumference"), heightEl = $("height");
+  var customEl = $("custom-yards");
+  var stitchesEl = $("stitches"), rowsEl = $("rows");
+  var skeinWeightEl = $("skein-weight"), skeinYardageEl = $("skein-yardage"), bufferEl = $("buffer");
+  var groupRect = $("group-rect"), groupTube = $("group-tube"), groupCustom = $("group-custom");
+  var copyStatus = $("copy-status");
+  var lastSummary = "";
+  var lastResult = null;
+
+  var DEFAULTS = {
+    projectType: "blanket",
+    length: "50", width: "60",
+    circumference: "20", height: "9",
+    customYards: "400",
+    stitches: "20", rows: "26",
+    skeinWeight: "100", skeinYardage: "220",
+    buffer: "15"
+  };
+
+  function fmt(n, places) {
+    if (!Number.isFinite(n)) return "—";
+    return n.toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
+  }
+  function fmtInt(n) { return Number.isFinite(n) ? Math.round(n).toLocaleString("en-US") : "—"; }
+
+  function showGroups(type) {
+    var shape = type === "hat" || type === "cowl" ? "tube" : type === "custom" ? "custom" : "rect";
+    groupRect.hidden = shape !== "rect";
+    groupTube.hidden = shape !== "tube";
+    groupCustom.hidden = shape !== "custom";
+  }
+
+  function syncPresets() {
+    var s = parseFloat(stitchesEl.value), r = parseFloat(rowsEl.value);
+    document.querySelectorAll(".preset-btn").forEach(function (btn) {
+      var match = parseFloat(btn.getAttribute("data-sts")) === s && parseFloat(btn.getAttribute("data-rows")) === r;
+      btn.setAttribute("aria-pressed", match ? "true" : "false");
+    });
+  }
+
+  function readInputs() {
+    return {
+      projectType: projectEl.value,
+      lengthIn: lengthEl.value,
+      widthIn: widthEl.value,
+      circumferenceIn: circumferenceEl.value,
+      heightIn: heightEl.value,
+      customYards: customEl.value,
+      stitchesPer4In: stitchesEl.value,
+      rowsPer4In: rowsEl.value,
+      skeinWeightG: skeinWeightEl.value,
+      skeinYardage: skeinYardageEl.value,
+      bufferPct: bufferEl.value
+    };
+  }
+
+  function setErrorState(hasError) {
+    document.querySelectorAll("#results .stat .v").forEach(function (el) {
+      if (hasError) el.textContent = "—";
+    });
+  }
+
+  function calculate() {
+    var result = window.calcTool(readInputs());
+    lastResult = result;
+    var msgEl = $("result-message");
+    var warnEl = $("warning-message");
+    var v = result.values;
+
+    if (!result.ok) {
+      msgEl.hidden = false;
+      msgEl.innerHTML = "<strong>Check your inputs:</strong> " + result.errors.map(function (e) { return "<span>" + e.replace(/[<>&]/g, function (c) { return { "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]; }) + "</span>"; }).join(" ");
+      warnEl.hidden = true;
+      $("results-sub").textContent = "Fix the highlighted inputs to see a yardage estimate.";
+      $("gauge-note").textContent = "Enter valid project, gauge and skein values to see the gauge adjustment note.";
+      setErrorState(true);
+      ["bd-project", "bd-area", "bd-gauge", "bd-density", "bd-stitches", "bd-per-stitch", "bd-base", "bd-buffer", "bd-needed", "bd-skein", "bd-skeins", "bd-bought", "bd-leftover", "bd-leftover-weight", "bd-project-weight", "out-yards-sub", "out-skeins-sub", "out-leftover-sub", "out-base-sub", "out-weight-sub", "out-stitches-sub"].forEach(function (id) { $(id).textContent = "—"; });
+      ["out-leftover", "out-base", "out-weight", "out-stitches"].forEach(function (id) { $(id).textContent = "—"; });
+      lastSummary = "";
+      return;
+    }
+
+    msgEl.hidden = true;
+    if (result.warnings.length) {
+      warnEl.hidden = false;
+      warnEl.innerHTML = "<strong>Worth a look:</strong> " + result.warnings.map(function (w) { return "<span>" + w.replace(/[<>&]/g, function (c) { return { "<": "&lt;", ">": "&gt;", "&": "&amp;" }[c]; }) + "</span>"; }).join(" ");
+    } else {
+      warnEl.hidden = true;
+    }
+
+    $("results-sub").textContent = "For a " + v.dimensionsLabel + " at " + v.stitchesPer4In + " stitches and " + v.rowsPer4In + " rows per 4 in, with a " + v.skeinWeightG + " g / " + v.skeinYardage + " yd skein and a " + v.bufferPct + "% buffer.";
+
+    $("out-yards").textContent = fmt(v.yardsNeeded, 1) + " yd";
+    $("out-yards-sub").textContent = "Base " + fmt(v.baseYards, 1) + " yd + " + fmt(v.bufferYards, 1) + " yd buffer (" + v.bufferPct + "%)";
+    $("out-skeins").textContent = v.skeins + " " + (v.skeins === 1 ? "skein" : "skeins");
+    $("out-skeins-sub").textContent = v.skeins + " × " + fmt(v.skeinYardage, 0) + " yd = " + fmt(v.yardsBought, 1) + " yd bought";
+    $("out-leftover").textContent = fmt(v.leftoverYards, 1) + " yd";
+    $("out-leftover-sub").textContent = fmt(v.leftoverPct, 1) + "% of bought yarn · about " + fmt(v.leftoverWeightG, 1) + " g";
+    $("out-base").textContent = fmt(v.baseYards, 1) + " yd";
+    $("out-base-sub").textContent = v.shape === "custom" ? "From pattern (custom mode)" : "Project body estimate before buffer";
+    $("out-weight").textContent = fmt(v.projectWeightG, 1) + " g";
+    $("out-weight-sub").textContent = "At " + fmt(v.gramsPerYard, 3) + " g per yd";
+    if (v.stitches !== null) {
+      $("out-stitches").textContent = fmtInt(v.stitches);
+      $("out-stitches-sub").textContent = "About " + fmtInt(v.rowsTotal) + " rows at this gauge";
+    } else {
+      $("out-stitches").textContent = "—";
+      $("out-stitches-sub").textContent = "Custom yardage mode";
+    }
+
+    $("gauge-note").textContent = v.gaugeNote;
+
+    $("bd-project").textContent = v.dimensionsLabel;
+    $("bd-area").textContent = v.areaIn2 !== null ? fmt(v.areaIn2, 1) + " sq in" : "Not used (custom yardage)";
+    $("bd-gauge").textContent = v.stitchesPer4In + " sts × " + v.rowsPer4In + " rows";
+    $("bd-density").textContent = fmt(v.stitchesPerSqIn, 2) + " sts/sq in";
+    $("bd-stitches").textContent = v.stitches !== null ? fmtInt(v.stitches) + " sts × rows" : "Not used (custom yardage)";
+    $("bd-per-stitch").textContent = fmt(v.yarnPerStitchIn, 3) + " in (" + fmt(v.yarnPerStitchYd, 5) + " yd)";
+    $("bd-base").textContent = fmt(v.baseYards, 2) + " yd";
+    $("bd-buffer").textContent = fmt(v.bufferPct, 1) + "% = " + fmt(v.bufferYards, 2) + " yd";
+    $("bd-needed").textContent = fmt(v.yardsNeeded, 2) + " yd";
+    $("bd-skein").textContent = fmt(v.skeinWeightG, 0) + " g / " + fmt(v.skeinYardage, 0) + " yd";
+    $("bd-skeins").textContent = String(v.skeins);
+    $("bd-bought").textContent = fmt(v.yardsBought, 1) + " yd (" + fmt(v.boughtWeightG, 1) + " g)";
+    $("bd-leftover").textContent = fmt(v.leftoverYards, 2) + " yd (" + fmt(v.leftoverPct, 1) + "%)";
+    $("bd-leftover-weight").textContent = fmt(v.leftoverWeightG, 1) + " g";
+    $("bd-project-weight").textContent = fmt(v.projectWeightG, 1) + " g";
+
+    lastSummary = result.summary;
+  }
+
+  function setProjectDefaults(type) {
+    if (type === "scarf") { lengthEl.value = "60"; widthEl.value = "8"; }
+    else if (type === "blanket") { lengthEl.value = "50"; widthEl.value = "60"; }
+    else if (type === "swatch") { lengthEl.value = "4"; widthEl.value = "4"; }
+    else if (type === "hat") { circumferenceEl.value = "20"; heightEl.value = "9"; }
+    else if (type === "cowl") { circumferenceEl.value = "28"; heightEl.value = "10"; }
+    else if (type === "custom") { customEl.value = "400"; }
+  }
+
+  projectEl.addEventListener("change", function () {
+    showGroups(projectEl.value);
+    setProjectDefaults(projectEl.value);
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  document.querySelectorAll(".preset-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      stitchesEl.value = btn.getAttribute("data-sts");
+      rowsEl.value = btn.getAttribute("data-rows");
+      syncPresets();
+      calculate();
+    });
+  });
+
+  [lengthEl, widthEl, circumferenceEl, heightEl, customEl, stitchesEl, rowsEl, skeinWeightEl, skeinYardageEl, bufferEl].forEach(function (el) {
+    el.addEventListener("input", function () {
+      if (el === stitchesEl || el === rowsEl) syncPresets();
+      copyStatus.textContent = "";
+      calculate();
+    });
+  });
+
+  $("calc-btn").addEventListener("click", function () {
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("reset-btn").addEventListener("click", function () {
+    projectEl.value = DEFAULTS.projectType;
+    lengthEl.value = DEFAULTS.length;
+    widthEl.value = DEFAULTS.width;
+    circumferenceEl.value = DEFAULTS.circumference;
+    heightEl.value = DEFAULTS.height;
+    customEl.value = DEFAULTS.customYards;
+    stitchesEl.value = DEFAULTS.stitches;
+    rowsEl.value = DEFAULTS.rows;
+    skeinWeightEl.value = DEFAULTS.skeinWeight;
+    skeinYardageEl.value = DEFAULTS.skeinYardage;
+    bufferEl.value = DEFAULTS.buffer;
+    showGroups(DEFAULTS.projectType);
+    syncPresets();
+    copyStatus.textContent = "";
+    calculate();
+  });
+
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  $("copy-btn").addEventListener("click", function () {
+    if (!lastSummary) {
+      copyStatus.textContent = "Fix the inputs first so there is a result to copy.";
+      return;
+    }
+    function done() {
+      copyStatus.textContent = "Result copied to clipboard.";
+      window.setTimeout(function () { if (copyStatus.textContent === "Result copied to clipboard.") copyStatus.textContent = ""; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastSummary).then(done, function () { copyStatus.textContent = "Copy failed — select the result text and copy it manually."; });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = lastSummary;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "absolute";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        done();
+      } catch (err) {
+        copyStatus.textContent = "Copy failed — select the result text and copy it manually.";
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  showGroups(projectEl.value);
+  syncPresets();
+  calculate();
+})();
+</script>
+</body>
+</html>

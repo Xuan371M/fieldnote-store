@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Influencer Media Kit Rate Calculator — Sponsored Post Rate from Reach &amp; Niche CPM | Fieldnote</title>
+<meta name="description" content="Free influencer media kit rate calculator: enter followers, engagement rate, reach rate, niche CPM range and deliverable type to estimate a sponsored post rate and package total. Works offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/influencer-media-kit-rate-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Influencer Media Kit Rate Calculator — Sponsored Post Rate from Reach &amp; Niche CPM | Fieldnote">
+<meta property="og:description" content="Estimate a sponsored post rate from followers, engagement, reach, niche CPM assumptions and deliverable type. Free and offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/influencer-media-kit-rate-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Influencer Media Kit Rate Calculator — Sponsored Post Rate from Reach &amp; Niche CPM | Fieldnote">
+<meta name="twitter:description" content="Estimate a sponsored post rate from followers, engagement, reach, niche CPM assumptions and deliverable type. Free and offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.sub-head{font-family:"Segoe UI",-apple-system,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:20px 0 2px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field-label,label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+select{appearance:auto}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.input-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.preset-row{display:flex;flex-wrap:wrap;gap:8px}
+.preset-btn{font:inherit;font-size:14px;font-weight:700;border-radius:999px;border:1.5px solid #CFC8BA;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;line-height:1.3;text-align:left}
+.preset-btn:hover{border-color:var(--teal)}
+.preset-btn[aria-pressed="true"]{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.result-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;min-width:0}
+.stat .k{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.35}
+.stat .v{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:600;line-height:1.2;margin-top:4px;overflow-wrap:anywhere}
+.stat .s{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.4;overflow-wrap:anywhere}
+.stat.primary{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff;grid-column:1 / -1}
+.stat.primary .k{color:#99F6E4}
+.stat.primary .s{color:#CFE9E4}
+.stat.primary .v{font-size:32px}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px;overflow-wrap:anywhere}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.data tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+table.data tr.sub td{font-weight:600}
+table.data tr.is-current td{background:#F4FAF9;font-weight:700}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F1EDE5;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.copy-status{font-size:13px;color:var(--muted);min-height:1.2em}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  .result-cards{grid-template-columns:minmax(0,1fr)}
+  .input-row{grid-template-columns:minmax(0,1fr)}
+  .stat .v{font-size:24px}
+  .stat.primary .v{font-size:26px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  h1{font-size:29px}
+  .panel{padding:18px 14px}
+  .btn{padding:11px 18px}
+  .preset-btn{width:100%}
+}
+@media print{
+  .site-header,.site-footer,.crumbs,.btn,.btn-row,.preset-row,.tool-hero .hero-note,.copy-status{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .tool-grid,.explain-grid,.cta-grid{display:block}
+  .panel{border:none;padding:0;margin-bottom:16px}
+  .stat{border:1px solid #999;break-inside:avoid}
+  .card{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Influencer Media Kit Rate Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Creator pricing · No sign-up</div>
+      <h1>Influencer Media Kit Rate Calculator</h1>
+      <p class="lede">Turn your followers, engagement rate and reach into a sponsored post rate. Pick a niche to load a CPM range, choose the deliverable you are selling, and see the suggested rate per post and for a multi-post package — with every assumption shown line by line.</p>
+      <p class="hero-note">Everything runs in your browser and works offline. The niche CPM and engagement ranges are editable planning assumptions, not market data or a promise of what a brand will pay — results are estimates, not financial or tax advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your numbers</h2>
+          <p class="panel-sub">Fill in your audience and the deal details. The estimate updates as you type.</p>
+
+          <div class="field" id="field-platform">
+            <label for="platform">Platform</label>
+            <select id="platform">
+              <option value="instagram" selected>Instagram (30% default reach rate)</option>
+              <option value="tiktok">TikTok (35% default reach rate)</option>
+              <option value="youtube">YouTube (20% default reach rate)</option>
+              <option value="linkedin">LinkedIn (25% default reach rate)</option>
+              <option value="x">X / Twitter (15% default reach rate)</option>
+            </select>
+            <span class="hint">Changing the platform loads its typical reach rate below. You can override the reach rate for your own audience.</span>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-followers">
+              <label for="followers">Followers</label>
+              <input id="followers" type="number" inputmode="numeric" step="1" min="0" value="25000" placeholder="25000">
+              <span class="hint">Total followers on the platform you are pricing.</span>
+            </div>
+            <div class="field" id="field-engagement">
+              <label for="engagement-rate">Engagement rate (%)</label>
+              <input id="engagement-rate" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="3.5" placeholder="3.5">
+              <span class="hint">Interactions (likes, comments, saves, shares) ÷ followers × 100. Check your last 10–20 posts.</span>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="field" id="field-reach-rate">
+              <label for="reach-rate">Reach rate (% of followers)</label>
+              <input id="reach-rate" type="number" inputmode="decimal" step="0.1" min="0" max="100" value="30" placeholder="30">
+              <span class="hint">Estimated share of followers who see a post. Platform default loads automatically; replace it with your own average reach ÷ followers.</span>
+            </div>
+            <div class="field" id="field-posts">
+              <label for="package-posts">Posts in the package</label>
+              <input id="package-posts" type="number" inputmode="numeric" step="1" min="1" max="24" value="1" placeholder="1">
+              <span class="hint">How many sponsored deliverables are included. Use 1 for a single post.</span>
+            </div>
+          </div>
+
+          <div class="field" id="field-niche">
+            <label for="niche">Niche</label>
+            <select id="niche">
+              <option value="beauty" selected>Beauty &amp; skincare — $18–$35 CPM, 3.5% benchmark ER</option>
+              <option value="fashion">Fashion &amp; apparel — $15–$30 CPM, 3.0% benchmark ER</option>
+              <option value="fitness">Fitness &amp; wellness — $16–$32 CPM, 3.2% benchmark ER</option>
+              <option value="food">Food &amp; cooking — $14–$28 CPM, 3.0% benchmark ER</option>
+              <option value="travel">Travel — $18–$38 CPM, 2.8% benchmark ER</option>
+              <option value="finance">Finance &amp; business — $28–$55 CPM, 2.0% benchmark ER</option>
+              <option value="gaming">Gaming &amp; tech — $15–$32 CPM, 3.5% benchmark ER</option>
+              <option value="parenting">Parenting &amp; family — $16–$30 CPM, 3.0% benchmark ER</option>
+              <option value="home">Home &amp; DIY — $14–$28 CPM, 2.5% benchmark ER</option>
+              <option value="education">Education &amp; careers — $22–$42 CPM, 2.2% benchmark ER</option>
+            </select>
+            <span class="hint">CPM = cost per 1,000 people reached. These ranges are illustrative planning assumptions — swap in quotes you have actually been offered or benchmarks you trust.</span>
+          </div>
+
+          <div class="field" id="field-deliverable">
+            <label for="deliverable">Deliverable type</label>
+            <select id="deliverable">
+              <option value="feed" selected>Single feed post (1.0×)</option>
+              <option value="story">Story set, 3–5 frames (0.6×)</option>
+              <option value="shortvideo">Short-form video — Reel / TikTok / Short (1.4×)</option>
+              <option value="longvideo">Long-form YouTube video (2.5×)</option>
+              <option value="bundle">Bundle: feed post + story set + short video (2.2×)</option>
+            </select>
+            <span class="hint">Multipliers adjust the per-post rate for the effort and shelf life of each format.</span>
+          </div>
+
+          <div class="field" id="field-uplift">
+            <label for="usage-uplift">Usage rights or exclusivity uplift (%) — optional</label>
+            <input id="usage-uplift" type="number" inputmode="decimal" step="1" min="0" max="100" value="0" placeholder="0">
+            <span class="hint">Extra percentage for brand usage rights, paid whitelisting or category exclusivity. Leave at 0 for a plain post with no extra rights.</span>
+          </div>
+
+          <div class="field" style="margin-top:4px">
+            <span class="field-label" id="presets-label">Quick examples</span>
+            <div class="preset-row" role="group" aria-labelledby="presets-label">
+              <button type="button" class="preset-btn" data-preset="beauty" aria-pressed="true">Beauty creator: 25k followers, 3.5% engagement</button>
+              <button type="button" class="preset-btn" data-preset="finance" aria-pressed="false">Finance creator: 120k followers, 2 YouTube videos, 20% usage uplift</button>
+              <button type="button" class="preset-btn" data-preset="gaming" aria-pressed="false">Gaming creator: 500k followers, 3 TikToks, low engagement</button>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate sponsored rate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your suggested rate</h2>
+          <p class="panel-sub" id="results-sub">A 25,000-follower Instagram audience at 3.5% engagement in Beauty &amp; skincare.</p>
+          <div class="note error" id="result-message" hidden></div>
+          <div class="note warn" id="warning-message" hidden></div>
+
+          <div class="result-cards">
+            <div class="stat primary">
+              <div class="k">Suggested package rate</div>
+              <div class="v" id="out-package-range">—</div>
+              <div class="s" id="out-package-sub">Low–high range for the full package</div>
+            </div>
+            <div class="stat">
+              <div class="k">Rate per post</div>
+              <div class="v" id="out-per-post">—</div>
+              <div class="s" id="out-per-post-sub">Before package count and usage uplift</div>
+            </div>
+            <div class="stat">
+              <div class="k">Estimated reach per post</div>
+              <div class="v" id="out-reach">—</div>
+              <div class="s" id="out-reach-sub">Followers × reach rate</div>
+            </div>
+            <div class="stat">
+              <div class="k">Estimated engagements</div>
+              <div class="v" id="out-engagements">—</div>
+              <div class="s" id="out-engagements-sub">Reach × engagement rate</div>
+            </div>
+            <div class="stat">
+              <div class="k">Niche CPM range</div>
+              <div class="v" id="out-cpm">—</div>
+              <div class="s" id="out-cpm-sub">Planning assumption per 1,000 reach</div>
+            </div>
+            <div class="stat">
+              <div class="k">Engagement multiplier</div>
+              <div class="v" id="out-multiplier">—</div>
+              <div class="s" id="out-multiplier-sub">Your engagement ÷ niche benchmark (0.5×–2.0×)</div>
+            </div>
+          </div>
+
+          <div class="note" id="guidance-note"></div>
+
+          <h3 class="sub-head">What each deliverable could command</h3>
+          <div class="table-scroll">
+            <table class="data" id="deliverable-table">
+              <caption class="visually-hidden">Suggested per-post rate range by deliverable type</caption>
+              <thead>
+                <tr><th scope="col">Deliverable</th><th scope="col" class="num">Multiplier</th><th scope="col" class="num">Rate range per post</th></tr>
+              </thead>
+              <tbody>
+                <tr id="row-feed"><td>Single feed post</td><td class="num">1.0×</td><td class="num" id="del-feed">—</td></tr>
+                <tr id="row-story"><td>Story set (3–5 frames)</td><td class="num">0.6×</td><td class="num" id="del-story">—</td></tr>
+                <tr id="row-shortvideo"><td>Short-form video (Reel / TikTok / Short)</td><td class="num">1.4×</td><td class="num" id="del-shortvideo">—</td></tr>
+                <tr id="row-longvideo"><td>Long-form YouTube video</td><td class="num">2.5×</td><td class="num" id="del-longvideo">—</td></tr>
+                <tr id="row-bundle"><td>Bundle: feed + story set + short video</td><td class="num">2.2×</td><td class="num" id="del-bundle">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint" style="margin-top:8px">Each row uses the same reach, engagement multiplier and niche CPM range — only the deliverable multiplier changes.</p>
+
+          <h3 class="sub-head">Line-by-line breakdown</h3>
+          <div class="table-scroll">
+            <table class="data" id="breakdown-table">
+              <caption class="visually-hidden">Influencer sponsored post rate calculation breakdown</caption>
+              <thead>
+                <tr><th scope="col">Line</th><th scope="col" class="num">Value</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Followers</td><td class="num" id="bd-followers">—</td></tr>
+                <tr><td>Reach rate (% of followers)</td><td class="num" id="bd-reach-rate">—</td></tr>
+                <tr class="sub"><td>Estimated reach per post (followers × reach rate)</td><td class="num" id="bd-reach">—</td></tr>
+                <tr><td>Engagement rate</td><td class="num" id="bd-er">—</td></tr>
+                <tr><td>Estimated engagements per post (reach × engagement rate)</td><td class="num" id="bd-engagements">—</td></tr>
+                <tr><td>Niche CPM range (planning assumption)</td><td class="num" id="bd-cpm">—</td></tr>
+                <tr><td>Niche benchmark engagement rate</td><td class="num" id="bd-benchmark">—</td></tr>
+                <tr><td>Engagement multiplier (your ER ÷ benchmark, capped 0.5×–2.0×)</td><td class="num" id="bd-multiplier">—</td></tr>
+                <tr><td>Effective CPM range (niche CPM × engagement multiplier)</td><td class="num" id="bd-eff-cpm">—</td></tr>
+                <tr><td>Deliverable multiplier</td><td class="num" id="bd-deliverable">—</td></tr>
+                <tr class="total"><td>Suggested rate per post (reach ÷ 1,000 × effective CPM × deliverable)</td><td class="num" id="bd-per-post">—</td></tr>
+                <tr><td>Posts in the package</td><td class="num" id="bd-posts">—</td></tr>
+                <tr><td>Usage rights / exclusivity uplift</td><td class="num" id="bd-uplift">—</td></tr>
+                <tr class="total"><td>Suggested package rate (per post × posts × (1 + uplift))</td><td class="num" id="bd-package">—</td></tr>
+                <tr><td>Package midpoint (average of low and high)</td><td class="num" id="bd-midpoint">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost small" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost small" id="print-btn">Print result</button>
+            <span class="copy-status" id="copy-status" role="status"></span>
+          </div>
+          <p class="hint" style="margin-top:10px">These are planning estimates based on the assumptions you enter. They are not financial, tax or legal advice, and they do not guarantee any brand will agree to a rate — confirm pricing, deliverables, usage rights and taxes before signing a contract.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the rate calculator works</h2><span>Reach, CPM and engagement in four steps</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Step 1: Estimate reach</h3>
+          <p>Not every follower sees every post. <code>Estimated reach = followers × reach rate %</code>. At 25,000 followers and a 30% Instagram reach rate, a sponsored post reaches about 7,500 people. Platform defaults are starting points (Instagram 30%, TikTok 35%, YouTube 20%, LinkedIn 25%, X 15%) — replace the reach rate with your own average reach ÷ followers from your last 10–20 posts.</p>
+        </div>
+        <div class="card">
+          <h3>Step 2: Estimate engagements and compare with your niche</h3>
+          <p><code>Estimated engagements = estimated reach × engagement rate %</code>. At 7,500 reach and 3.5% engagement, that is about 263 engagements. The calculator compares your engagement rate with the niche benchmark: <code>Engagement multiplier = your ER ÷ benchmark ER</code>, capped between 0.5× and 2.0× so one viral post or one quiet month does not swing the estimate wildly.</p>
+        </div>
+        <div class="card">
+          <h3>Step 3: Apply the niche CPM range</h3>
+          <p>CPM means cost per 1,000 people reached. <code>Effective CPM = niche CPM × engagement multiplier</code>, and <code>Rate per post = (reach ÷ 1,000) × effective CPM × deliverable multiplier</code>. A 7,500-reach Beauty post at the $18–$35 CPM range and a 1.0× engagement multiplier gives 7.5 × $18–$35 = $135.00–$262.50. The niche ranges are illustrative planning assumptions, not measured market data.</p>
+        </div>
+        <div class="card">
+          <h3>Step 4: Price the package and extra rights</h3>
+          <p><code>Package rate = rate per post × posts in the package × (1 + usage or exclusivity uplift %)</code>. Two YouTube videos at $3,360–$6,600 each with a 20% usage uplift come to $8,064–$15,840. Usage rights, paid whitelisting and category exclusivity cost the brand more because they limit what you can sell to competitors — price them explicitly instead of bundling them for free.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:18px">
+        <h2>Assumptions to check</h2>
+        <p class="panel-sub">What the math includes, and what it deliberately leaves out.</p>
+        <ul style="margin:6px 0 0 18px;display:grid;gap:6px;color:var(--muted);font-size:14px;line-height:1.55">
+          <li><strong>Niche CPM ranges are planning assumptions, not market statistics.</strong> They are illustrative starting ranges built into the tool so you can see the math. Brand budgets vary widely by campaign, season, exclusivity and region — replace the range with real offers or benchmark data you trust before quoting.</li>
+          <li><strong>Benchmark engagement rates are assumptions too.</strong> They only set the 0.5×–2.0× multiplier; your own engagement rate is the input that moves the estimate.</li>
+          <li><strong>Reach rate is a share of followers, not unique accounts.</strong> It does not model impressions, repeat views, paid boosting or algorithm changes from month to month.</li>
+          <li><strong>Deliverable multipliers are effort and shelf-life adjustments.</strong> A long-form video takes more production time and stays searchable longer than a story frame; the 0.6×–2.5× multipliers are rules of thumb you can override by editing the effective rate you quote.</li>
+          <li><strong>Usage uplift applies to the whole package.</strong> It is a flat percentage for brand usage rights, whitelisting or exclusivity; it is not a legal review of the contract terms.</li>
+          <li><strong>Estimates only — not financial, tax or legal advice.</strong> Fees, disclosure rules, contracts and taxes are your responsibility. Confirm rates, deliverables, usage terms and tax treatment before signing, and disclose sponsored content as required in your jurisdiction.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="example-heading">
+      <div class="sec-head"><h2 id="example-heading">Worked examples</h2><span>Three creators you can check by hand</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>Example 1: beauty creator, single feed post</h3>
+          <ul>
+            <li>Instagram, 25,000 followers, 30% reach rate, 3.5% engagement, Beauty &amp; skincare ($18–$35 CPM, 3.5% benchmark), single feed post (1.0×), 1 post, no uplift.</li>
+            <li>Reach: 25,000 × 30% = <strong>7,500</strong>; engagements: 7,500 × 3.5% = <strong>262.5</strong>.</li>
+            <li>Engagement multiplier: 3.5% ÷ 3.5% = <strong>1.00×</strong>; effective CPM $18–$35.</li>
+            <li>Rate per post: 7.5 × $18–$35 × 1.0 = <strong>$135.00–$262.50</strong> (midpoint $198.75).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 2: finance creator, two YouTube videos with usage rights</h3>
+          <ul>
+            <li>YouTube, 120,000 followers, 20% reach rate, 4.0% engagement, Finance &amp; business ($28–$55 CPM, 2.0% benchmark), long-form YouTube video (2.5×), 2 posts, 20% usage uplift.</li>
+            <li>Reach: 120,000 × 20% = <strong>24,000</strong>; engagements: 24,000 × 4.0% = <strong>960</strong>.</li>
+            <li>Engagement multiplier: 4.0% ÷ 2.0% = <strong>2.00×</strong> (at the cap, no cap warning); effective CPM $56–$110.</li>
+            <li>Per video: 24 × $56–$110 × 2.5 = <strong>$3,360.00–$6,600.00</strong>. Package: × 2 posts × 1.20 = <strong>$8,064.00–$15,840.00</strong> (midpoint $11,952.00).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example 3: gaming creator, three TikToks with low engagement</h3>
+          <ul>
+            <li>TikTok, 500,000 followers, 35% reach rate, 1.0% engagement, Gaming &amp; tech ($15–$32 CPM, 3.5% benchmark), short-form video (1.4×), 3 posts, no uplift.</li>
+            <li>Reach: 500,000 × 35% = <strong>175,000</strong>; engagements: 175,000 × 1.0% = <strong>1,750</strong>.</li>
+            <li>Engagement multiplier: 1.0% ÷ 3.5% = 0.29×, capped at <strong>0.50×</strong>; effective CPM $7.50–$16.00.</li>
+            <li>Per video: 175 × $7.50–$16.00 × 1.4 = <strong>$1,837.50–$3,920.00</strong>. Package: × 3 = <strong>$5,512.50–$11,760.00</strong> (midpoint $8,636.25).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Check your own numbers</h3>
+          <p>Click a quick example above to load its numbers, then change any input to see the cards, deliverable table and breakdown update together. When your rate is set, make your media kit and sponsored posts look consistent with the <a href="../products/social-media-template-pack.html">Social Media Template Pack</a>, or sanity-check the deal with the <a href="consulting-day-rate-calculator.html">consulting day rate calculator</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn your rate into a media kit</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote template pack</div>
+          <h3>Social Media Template Pack</h3>
+          <p>20 editable SVG templates for Instagram, LinkedIn, X, YouTube, Pinterest and link cards — change the words and colors in Figma, Illustrator or Inkscape, keep the clean editorial design. Use them for your media kit, rate card and sponsored post graphics.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · 20 SVG templates</small></div>
+            <a class="btn small" href="../products/social-media-template-pack.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">More free Fieldnote tools</div>
+          <h3>Price the rest of your work</h3>
+          <p>Work backwards from an income goal with the <a href="consulting-day-rate-calculator.html">consulting day rate calculator</a>, estimate ad revenue with the <a href="youtube-rpm-estimator.html">YouTube RPM estimator</a>, or test a product price with the <a href="break-even-calculator.html">break-even calculator</a>. Browse the <a href="../free/index.html">free printables</a> and the full <a href="../index.html">Fieldnote storefront</a>.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Free printables</a>
+            <a class="btn ghost small" href="../index.html#products">All products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script id="calc-core">
+function calcTool(inputs) {
+  "use strict";
+  var src = inputs || {};
+  var errors = [];
+  var warnings = [];
+
+  var PLATFORMS = {
+    instagram: { label: "Instagram", reachRate: 30 },
+    tiktok: { label: "TikTok", reachRate: 35 },
+    youtube: { label: "YouTube", reachRate: 20 },
+    linkedin: { label: "LinkedIn", reachRate: 25 },
+    x: { label: "X (Twitter)", reachRate: 15 }
+  };
+  var NICHES = {
+    beauty: { label: "Beauty & skincare", cpmLow: 18, cpmHigh: 35, benchmarkEr: 3.5 },
+    fashion: { label: "Fashion & apparel", cpmLow: 15, cpmHigh: 30, benchmarkEr: 3.0 },
+    fitness: { label: "Fitness & wellness", cpmLow: 16, cpmHigh: 32, benchmarkEr: 3.2 },
+    food: { label: "Food & cooking", cpmLow: 14, cpmHigh: 28, benchmarkEr: 3.0 },
+    travel: { label: "Travel", cpmLow: 18, cpmHigh: 38, benchmarkEr: 2.8 },
+    finance: { label: "Finance & business", cpmLow: 28, cpmHigh: 55, benchmarkEr: 2.0 },
+    gaming: { label: "Gaming & tech", cpmLow: 15, cpmHigh: 32, benchmarkEr: 3.5 },
+    parenting: { label: "Parenting & family", cpmLow: 16, cpmHigh: 30, benchmarkEr: 3.0 },
+    home: { label: "Home & DIY", cpmLow: 14, cpmHigh: 28, benchmarkEr: 2.5 },
+    education: { label: "Education & careers", cpmLow: 22, cpmHigh: 42, benchmarkEr: 2.2 }
+  };
+  var DELIVERABLES = {
+    feed: { label: "Single feed post", multiplier: 1.0 },
+    story: { label: "Story set (3–5 frames)", multiplier: 0.6 },
+    shortvideo: { label: "Short-form video (Reel / TikTok / Short)", multiplier: 1.4 },
+    longvideo: { label: "Long-form YouTube video", multiplier: 2.5 },
+    bundle: { label: "Bundle: feed post + story set + short video", multiplier: 2.2 }
+  };
+  var DELIVERABLE_ORDER = ["feed", "story", "shortvideo", "longvideo", "bundle"];
+  var MULTIPLIER_FLOOR = 0.5;
+  var MULTIPLIER_CAP = 2.0;
+
+  function fmtMoney(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var sign = v < 0 ? "-" : "";
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return sign + "$" + parts.join(".");
+  }
+  function fmtPct(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    return v.toFixed(2) + "%";
+  }
+  function fmtNum(x) {
+    var v = Math.abs(x) < 0.005 ? 0 : x;
+    var parts = Math.abs(v).toFixed(2).split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    parts[1] = parts[1].replace(/0+$/, "");
+    var out = parts[1] ? parts[0] + "." + parts[1] : parts[0];
+    return (v < 0 ? "-" : "") + out;
+  }
+  function fmtRange(low, high) {
+    return fmtMoney(low) + "–" + fmtMoney(high);
+  }
+  function rawOf(field) {
+    var v = src[field];
+    return v === null || v === undefined ? "" : String(v).trim();
+  }
+  function readNumber(field, opts) {
+    var raw = rawOf(field);
+    if (raw === "") {
+      if (opts.optional) return null;
+      errors.push(opts.requiredMessage);
+      return null;
+    }
+    var n = Number(raw);
+    if (!isFinite(n)) {
+      errors.push(opts.numberMessage);
+      return null;
+    }
+    if (n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    if (opts.integer && Math.floor(n) !== n) {
+      errors.push(opts.integerMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var platformKey = rawOf("platform") || "instagram";
+  var platform = PLATFORMS[platformKey];
+  if (!platform) errors.push("Choose a valid platform (Instagram, TikTok, YouTube, LinkedIn or X).");
+
+  var nicheKey = rawOf("niche") || "beauty";
+  var niche = NICHES[nicheKey];
+  if (!niche) errors.push("Choose a valid niche from the list.");
+
+  var deliverableKey = rawOf("deliverable") || "feed";
+  var deliverable = DELIVERABLES[deliverableKey];
+  if (!deliverable) errors.push("Choose a valid deliverable type from the list.");
+
+  var followers = readNumber("followers", {
+    min: 0, max: 1e9,
+    requiredMessage: "Followers is required.",
+    numberMessage: "Followers must be a number.",
+    minMessage: "Followers cannot be negative.",
+    maxMessage: "Followers looks unrealistically high (over 1 billion)."
+  });
+  var engagementRatePct = readNumber("engagementRatePct", {
+    min: 0, max: 100,
+    requiredMessage: "Engagement rate is required.",
+    numberMessage: "Engagement rate must be a number.",
+    minMessage: "Engagement rate cannot be negative.",
+    maxMessage: "Engagement rate must be 100% or less."
+  });
+  var reachRatePct = readNumber("reachRatePct", {
+    min: 0, max: 100,
+    requiredMessage: "Reach rate is required.",
+    numberMessage: "Reach rate must be a number.",
+    minMessage: "Reach rate cannot be negative.",
+    maxMessage: "Reach rate must be 100% or less."
+  });
+  var packagePosts = readNumber("packagePosts", {
+    min: 1, max: 24, integer: true,
+    requiredMessage: "Posts in the package is required.",
+    numberMessage: "Posts in the package must be a number.",
+    minMessage: "Posts in the package must be at least 1.",
+    maxMessage: "Posts in the package cannot be more than 24.",
+    integerMessage: "Posts in the package must be a whole number."
+  });
+  var usageUpliftPct = readNumber("usageUpliftPct", {
+    min: 0, max: 100,
+    requiredMessage: "Usage uplift is required (enter 0 for none).",
+    numberMessage: "Usage uplift must be a number.",
+    minMessage: "Usage or exclusivity uplift cannot be negative.",
+    maxMessage: "Usage or exclusivity uplift must be 100% or less."
+  });
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      warnings: warnings,
+      values: null,
+      explanation: "Fix the inputs above to estimate a sponsored post rate."
+    };
+  }
+
+  var estimatedReach = followers * (reachRatePct / 100);
+  var estimatedEngagements = estimatedReach * (engagementRatePct / 100);
+  var rawMultiplier = engagementRatePct / niche.benchmarkEr;
+  var multiplierCapped = null;
+  if (rawMultiplier < MULTIPLIER_FLOOR) multiplierCapped = "low";
+  else if (rawMultiplier > MULTIPLIER_CAP) multiplierCapped = "high";
+  var engagementMultiplier = Math.min(MULTIPLIER_CAP, Math.max(MULTIPLIER_FLOOR, rawMultiplier));
+  var effectiveCpmLow = niche.cpmLow * engagementMultiplier;
+  var effectiveCpmHigh = niche.cpmHigh * engagementMultiplier;
+  var reachThousands = estimatedReach / 1000;
+  var perPostLow = reachThousands * effectiveCpmLow * deliverable.multiplier;
+  var perPostHigh = reachThousands * effectiveCpmHigh * deliverable.multiplier;
+  var upliftFactor = 1 + usageUpliftPct / 100;
+  var packageLow = perPostLow * packagePosts * upliftFactor;
+  var packageHigh = perPostHigh * packagePosts * upliftFactor;
+  var midpoint = (packageLow + packageHigh) / 2;
+
+  var deliverableRates = DELIVERABLE_ORDER.map(function (key) {
+    var d = DELIVERABLES[key];
+    return {
+      key: key,
+      label: d.label,
+      multiplier: d.multiplier,
+      low: reachThousands * effectiveCpmLow * d.multiplier,
+      high: reachThousands * effectiveCpmHigh * d.multiplier
+    };
+  });
+
+  if (followers === 0) {
+    warnings.push("Followers is 0, so estimated reach and the suggested rate are $0.00. Enter a follower count to get a useful estimate.");
+  }
+  if (reachRatePct === 0) {
+    warnings.push("Reach rate is 0%, so estimated reach is 0 and the suggested rate is $0.00.");
+  }
+  if (engagementRatePct === 0) {
+    warnings.push("Engagement rate is 0%, so the engagement multiplier uses its 0.5× floor.");
+  }
+  if (multiplierCapped === "low" && engagementRatePct > 0) {
+    warnings.push(
+      "Engagement rate (" + fmtPct(engagementRatePct) + ") is well below the " + niche.label +
+      " benchmark of " + fmtPct(niche.benchmarkEr) + "; the engagement multiplier is capped at 0.5×."
+    );
+  }
+  if (multiplierCapped === "high") {
+    warnings.push(
+      "Engagement rate (" + fmtPct(engagementRatePct) + ") is more than twice the " + niche.label +
+      " benchmark of " + fmtPct(niche.benchmarkEr) + "; the engagement multiplier is capped at 2.0×."
+    );
+  }
+
+  var explanation = "At " + fmtNum(followers) + " followers and a " + fmtPct(reachRatePct) + " reach rate, a sponsored post reaches about " +
+    fmtNum(estimatedReach) + " people. With " + fmtPct(engagementRatePct) + " engagement that is about " + fmtNum(estimatedEngagements) +
+    " engagements, and the " + niche.label + " CPM range of " + fmtMoney(niche.cpmLow) + "–" + fmtMoney(niche.cpmHigh) +
+    " × a " + engagementMultiplier.toFixed(2) + "× engagement multiplier gives an effective CPM of " +
+    fmtMoney(effectiveCpmLow) + "–" + fmtMoney(effectiveCpmHigh) + " per 1,000 reach. For " + fmtNum(packagePosts) + " × " +
+    deliverable.label + " (" + deliverable.multiplier.toFixed(1) + "×)" +
+    (usageUpliftPct > 0 ? " with a " + fmtPct(usageUpliftPct) + " usage uplift" : "") +
+    ", the suggested package rate is " + fmtRange(packageLow, packageHigh) + " (midpoint " + fmtMoney(midpoint) + ").";
+
+  return {
+    ok: true,
+    errors: errors,
+    warnings: warnings,
+    values: {
+      platform: platformKey,
+      platformLabel: platform.label,
+      followers: followers,
+      engagementRatePct: engagementRatePct,
+      reachRatePct: reachRatePct,
+      niche: nicheKey,
+      nicheLabel: niche.label,
+      cpmLow: niche.cpmLow,
+      cpmHigh: niche.cpmHigh,
+      benchmarkEr: niche.benchmarkEr,
+      deliverable: deliverableKey,
+      deliverableLabel: deliverable.label,
+      deliverableMultiplier: deliverable.multiplier,
+      packagePosts: packagePosts,
+      usageUpliftPct: usageUpliftPct,
+      estimatedReach: estimatedReach,
+      estimatedEngagements: estimatedEngagements,
+      rawMultiplier: rawMultiplier,
+      multiplierCapped: multiplierCapped,
+      engagementMultiplier: engagementMultiplier,
+      effectiveCpmLow: effectiveCpmLow,
+      effectiveCpmHigh: effectiveCpmHigh,
+      perPostLow: perPostLow,
+      perPostHigh: perPostHigh,
+      packageLow: packageLow,
+      packageHigh: packageHigh,
+      midpoint: midpoint,
+      deliverableRates: deliverableRates
+    },
+    explanation: explanation
+  };
+}
+if (typeof window !== "undefined") window.calcTool = calcTool;
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var num = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var $ = function (id) { return document.getElementById(id); };
+  var FIELDS = ["platform", "followers", "engagementRatePct", "reachRatePct", "niche", "deliverable", "packagePosts", "usageUpliftPct"];
+  var FIELD_IDS = {
+    platform: "platform",
+    followers: "followers",
+    engagementRatePct: "engagement-rate",
+    reachRatePct: "reach-rate",
+    niche: "niche",
+    deliverable: "deliverable",
+    packagePosts: "package-posts",
+    usageUpliftPct: "usage-uplift"
+  };
+  var PLATFORM_REACH = { instagram: "30", tiktok: "35", youtube: "20", linkedin: "25", x: "15" };
+  var presets = Array.prototype.slice.call(document.querySelectorAll(".preset-btn"));
+  var msgEl = $("result-message"), warnEl = $("warning-message"), guidanceEl = $("guidance-note");
+  var copyStatus = $("copy-status");
+
+  var PRESETS = {
+    beauty: { platform: "instagram", followers: "25000", engagementRatePct: "3.5", reachRatePct: "30", niche: "beauty", deliverable: "feed", packagePosts: "1", usageUpliftPct: "0" },
+    finance: { platform: "youtube", followers: "120000", engagementRatePct: "4", reachRatePct: "20", niche: "finance", deliverable: "longvideo", packagePosts: "2", usageUpliftPct: "20" },
+    gaming: { platform: "tiktok", followers: "500000", engagementRatePct: "1", reachRatePct: "35", niche: "gaming", deliverable: "shortvideo", packagePosts: "3", usageUpliftPct: "0" }
+  };
+  var DEFAULT_PRESET = PRESETS.beauty;
+
+  function fmtUsd(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtPct(x) { return pct.format(Math.abs(x) < 0.005 ? 0 : x) + "%"; }
+  function fmtNum(x) { return num.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function fmtRange(low, high) { return fmtUsd(low) + "–" + fmtUsd(high); }
+
+  function syncPresetButtons(preset) {
+    presets.forEach(function (btn) {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      var active = !!p && FIELDS.every(function (field) { return p[field] === preset[field]; });
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function applyPreset(preset) {
+    FIELDS.forEach(function (field) { $(FIELD_IDS[field]).value = preset[field]; });
+    syncPresetButtons(preset);
+  }
+
+  function clearPresetState() {
+    presets.forEach(function (btn) { btn.setAttribute("aria-pressed", "false"); });
+  }
+
+  function showMessages(errors, warnings) {
+    msgEl.textContent = "";
+    errors.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      msgEl.appendChild(p);
+    });
+    msgEl.hidden = errors.length === 0;
+    warnEl.textContent = "";
+    warnings.forEach(function (text) {
+      var p = document.createElement("p");
+      p.textContent = text;
+      warnEl.appendChild(p);
+    });
+    warnEl.hidden = warnings.length === 0;
+  }
+
+  var outputIds = [
+    "out-package-range", "out-package-sub", "out-per-post", "out-per-post-sub",
+    "out-reach", "out-reach-sub", "out-engagements", "out-engagements-sub",
+    "out-cpm", "out-cpm-sub", "out-multiplier", "out-multiplier-sub",
+    "del-feed", "del-story", "del-shortvideo", "del-longvideo", "del-bundle",
+    "bd-followers", "bd-reach-rate", "bd-reach", "bd-er", "bd-engagements", "bd-cpm", "bd-benchmark",
+    "bd-multiplier", "bd-eff-cpm", "bd-deliverable", "bd-per-post", "bd-posts", "bd-uplift", "bd-package", "bd-midpoint"
+  ];
+  var deliverableRowIds = ["row-feed", "row-story", "row-shortvideo", "row-longvideo", "row-bundle"];
+
+  function clearOutputs() {
+    outputIds.forEach(function (id) { $(id).textContent = "—"; });
+    $("out-package-sub").textContent = "Low–high range for the full package";
+    $("out-per-post-sub").textContent = "Before package count and usage uplift";
+    $("out-reach-sub").textContent = "Followers × reach rate";
+    $("out-engagements-sub").textContent = "Reach × engagement rate";
+    $("out-cpm-sub").textContent = "Planning assumption per 1,000 reach";
+    $("out-multiplier-sub").textContent = "Your engagement ÷ niche benchmark (0.5×–2.0×)";
+    deliverableRowIds.forEach(function (id) { $(id).classList.remove("is-current"); });
+    guidanceEl.textContent = "Fix the inputs above to see the rate breakdown.";
+  }
+
+  var lastSummary = "";
+
+  function calculate() {
+    var inputs = {};
+    FIELDS.forEach(function (field) { inputs[field] = $(FIELD_IDS[field]).value; });
+    var res = window.calcTool(inputs);
+    showMessages(res.errors, res.warnings);
+    if (!res.ok) {
+      clearOutputs();
+      lastSummary = "";
+      $("results-sub").textContent = "Enter valid numbers to estimate a sponsored post rate.";
+      return;
+    }
+    var v = res.values;
+
+    $("out-package-range").textContent = fmtRange(v.packageLow, v.packageHigh);
+    $("out-package-sub").textContent = fmtNum(v.packagePosts) + " × " + v.deliverableLabel + (v.usageUpliftPct > 0 ? " · " + fmtPct(v.usageUpliftPct) + " usage uplift" : " · no usage uplift");
+    $("out-per-post").textContent = fmtRange(v.perPostLow, v.perPostHigh);
+    $("out-per-post-sub").textContent = v.deliverableMultiplier.toFixed(1) + "× deliverable · midpoint " + fmtUsd((v.perPostLow + v.perPostHigh) / 2);
+    $("out-reach").textContent = fmtNum(v.estimatedReach);
+    $("out-reach-sub").textContent = fmtNum(v.followers) + " followers × " + fmtPct(v.reachRatePct) + " on " + v.platformLabel;
+    $("out-engagements").textContent = fmtNum(v.estimatedEngagements);
+    $("out-engagements-sub").textContent = fmtNum(v.estimatedReach) + " reach × " + fmtPct(v.engagementRatePct) + " engagement";
+    $("out-cpm").textContent = fmtRange(v.cpmLow, v.cpmHigh);
+    $("out-cpm-sub").textContent = v.nicheLabel + " · planning range per 1,000 reach";
+    $("out-multiplier").textContent = v.engagementMultiplier.toFixed(2) + "×";
+    $("out-multiplier-sub").textContent = "Your " + fmtPct(v.engagementRatePct) + " ÷ " + fmtPct(v.benchmarkEr) + " benchmark" + (v.multiplierCapped ? " (capped at " + (v.multiplierCapped === "low" ? "0.5×" : "2.0×") + ")" : "");
+
+    $("bd-followers").textContent = fmtNum(v.followers);
+    $("bd-reach-rate").textContent = fmtPct(v.reachRatePct);
+    $("bd-reach").textContent = fmtNum(v.estimatedReach);
+    $("bd-er").textContent = fmtPct(v.engagementRatePct);
+    $("bd-engagements").textContent = fmtNum(v.estimatedEngagements);
+    $("bd-cpm").textContent = fmtRange(v.cpmLow, v.cpmHigh);
+    $("bd-benchmark").textContent = fmtPct(v.benchmarkEr);
+    $("bd-multiplier").textContent = v.engagementMultiplier.toFixed(2) + "×" + (v.multiplierCapped ? " (capped)" : "");
+    $("bd-eff-cpm").textContent = fmtRange(v.effectiveCpmLow, v.effectiveCpmHigh);
+    $("bd-deliverable").textContent = v.deliverableMultiplier.toFixed(1) + "× (" + v.deliverableLabel + ")";
+    $("bd-per-post").textContent = fmtRange(v.perPostLow, v.perPostHigh);
+    $("bd-posts").textContent = fmtNum(v.packagePosts);
+    $("bd-uplift").textContent = fmtPct(v.usageUpliftPct);
+    $("bd-package").textContent = fmtRange(v.packageLow, v.packageHigh);
+    $("bd-midpoint").textContent = fmtUsd(v.midpoint);
+
+    var rateByKey = {};
+    v.deliverableRates.forEach(function (d) { rateByKey[d.key] = d; });
+    deliverableRowIds.forEach(function (rowId) {
+      var key = rowId.slice(4);
+      var d = rateByKey[key];
+      $("del-" + key).textContent = fmtRange(d.low, d.high);
+      $(rowId).classList.toggle("is-current", key === v.deliverable);
+    });
+
+    guidanceEl.textContent = res.explanation;
+    $("results-sub").textContent = "A " + fmtNum(v.followers) + "-follower " + v.platformLabel + " audience at " + fmtPct(v.engagementRatePct) + " engagement in " + v.nicheLabel + ".";
+
+    var lines = [];
+    lines.push("Influencer Media Kit Rate Calculator — result");
+    lines.push("Platform: " + v.platformLabel + " · followers " + fmtNum(v.followers) + " · reach rate " + fmtPct(v.reachRatePct));
+    lines.push("Estimated reach per post: " + fmtNum(v.estimatedReach));
+    lines.push("Engagement rate: " + fmtPct(v.engagementRatePct) + " · estimated engagements: " + fmtNum(v.estimatedEngagements));
+    lines.push("Niche: " + v.nicheLabel + " · CPM range " + fmtRange(v.cpmLow, v.cpmHigh) + " · benchmark ER " + fmtPct(v.benchmarkEr));
+    lines.push("Engagement multiplier: " + v.engagementMultiplier.toFixed(2) + "× · effective CPM " + fmtRange(v.effectiveCpmLow, v.effectiveCpmHigh));
+    lines.push("Deliverable: " + v.deliverableLabel + " (" + v.deliverableMultiplier.toFixed(1) + "×) · rate per post " + fmtRange(v.perPostLow, v.perPostHigh));
+    lines.push("Package: " + fmtNum(v.packagePosts) + " post(s) · usage uplift " + fmtPct(v.usageUpliftPct) + " · suggested package rate " + fmtRange(v.packageLow, v.packageHigh) + " (midpoint " + fmtUsd(v.midpoint) + ")");
+    lines.push(res.explanation);
+    lastSummary = lines.join("\n");
+  }
+
+  function copySummary() {
+    if (!lastSummary) {
+      copyStatus.textContent = "Nothing to copy yet — fix the inputs first.";
+      return;
+    }
+    var done = function () { copyStatus.textContent = "Result copied to clipboard."; };
+    var fail = function () {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = lastSummary;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        copyStatus.textContent = ok ? "Result copied to clipboard." : "Copy not available in this browser — select the breakdown to copy.";
+      } catch (e) {
+        copyStatus.textContent = "Copy not available in this browser — select the breakdown to copy.";
+      }
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastSummary).then(done, fail);
+      } else {
+        fail();
+      }
+    } catch (e) {
+      fail();
+    }
+  }
+
+  FIELDS.forEach(function (field) {
+    var el = $(FIELD_IDS[field]);
+    el.addEventListener("input", function () {
+      clearPresetState();
+      calculate();
+    });
+    el.addEventListener("change", function () {
+      if (field === "platform" && PLATFORM_REACH[el.value]) {
+        $("reach-rate").value = PLATFORM_REACH[el.value];
+      }
+      clearPresetState();
+      calculate();
+    });
+  });
+  presets.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var preset = PRESETS[btn.getAttribute("data-preset")];
+      if (preset) applyPreset(preset);
+      calculate();
+    });
+  });
+  $("calc-btn").addEventListener("click", calculate);
+  $("reset-btn").addEventListener("click", function () {
+    applyPreset(DEFAULT_PRESET);
+    copyStatus.textContent = "";
+    calculate();
+  });
+  $("copy-btn").addEventListener("click", copySummary);
+  $("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,498 @@
+{
+  "page": "store/site/reviews/mailchimp-alternatives.html",
+  "primary_keyword": "mailchimp alternatives",
+  "checked_date": "2026-12-31",
+  "checked_date_note": "All pricing, plan features, limits and trial terms were checked against the providers' official pricing pages listed in each claim on 2026-12-31 (America/Los_Angeles). Prices and plans change frequently; re-verify before publishing or buying.",
+  "methodology": "Only facts appearing on the providers' official pricing pages are included. Each claim records the source URL, checked date, the value used on the page and the quoted wording or feature names from the source. Prices are reported as displayed, including whether billing is monthly or annual and the contact or subscriber basis shown. MailerLite's pricing page defaults to 500 subscribers with yearly billing selected and exposes monthly and yearly USD prices in its plan data; Mailchimp's page uses contact tiers (0-500, 501-1,500, ...) and its structured pricing data lists the US-dollar monthly price per tier; Brevo's page defaults to yearly billing (-10%) and shows both monthly and yearly USD prices; Kit's page defaults to annual billing and 1,000 email subscribers; Flodesk's page defaults to annual billing; Moosend's page defaults to 500 contacts and annual billing. Pros, cons, arithmetic and the verdict are editorial assessments based on these cited facts, not hands-on lab tests, user surveys, star ratings or customer counts.",
+  "affiliate_disclosure": "This page contains placeholder affiliate links ({{AFFILIATE:...}} tokens) until the affiliate accounts are connected. If you sign up through a link once active, Fieldnote may earn a commission at no extra cost to you. No live affiliate IDs or tracking links are included in this file.",
+  "affiliate_tokens": [
+    {
+      "token": "{{AFFILIATE:mailerlite:pricing}}",
+      "program": "MailerLite",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:mailerlite:signup}}",
+      "program": "MailerLite",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:brevo:pricing}}",
+      "program": "Brevo",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:brevo:signup}}",
+      "program": "Brevo",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:kit:pricing}}",
+      "program": "Kit",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:kit:signup}}",
+      "program": "Kit",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:flodesk:pricing}}",
+      "program": "Flodesk",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:flodesk:signup}}",
+      "program": "Flodesk",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:moosend:pricing}}",
+      "program": "Moosend",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:moosend:signup}}",
+      "program": "Moosend",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:mailchimp:pricing}}",
+      "program": "Mailchimp",
+      "destination": "pricing",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    },
+    {
+      "token": "{{AFFILIATE:mailchimp:signup}}",
+      "program": "Mailchimp",
+      "destination": "signup",
+      "status": "placeholder — affiliate account/tracking link not connected"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mailchimp-free-plan",
+      "provider": "Mailchimp",
+      "claim": "Free plan price and contact limit",
+      "value": "Free plan is $0/month with a limit of 250 contacts",
+      "quote": "Free ... Limit of 250 contacts ... $ 0 /month ... Under 250 contacts? It's free.",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-free-sends",
+      "provider": "Mailchimp",
+      "claim": "Free plan monthly email sends",
+      "value": "Max of 500 emails per month or 250 per day on the Free plan",
+      "quote": "Monthly Email Sends 15X contacts 12X contacts 10X contacts Max of 500/mo or 250/day",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-free-features",
+      "provider": "Mailchimp",
+      "claim": "Free plan seats, audiences and automation",
+      "value": "Free plan includes 1 user seat, 1 audience, popup forms, no marketing automation flows, no email scheduling and no option to remove Mailchimp branding",
+      "quote": "Users Unlimited 5 Seats 3 Seats 1 Seat ... Audiences Unlimited 5 Audiences 3 Audiences 1 Audience ... Marketing Automation Flows Up to 200 flows Up to 200 flows Up to 4 flow steps Not included ... Popup Forms Included Included Included Included ... Email Scheduling Included Included Included Not included ... Remove Mailchimp Branding Included Included Included Not included",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-essentials-500",
+      "provider": "Mailchimp",
+      "claim": "Essentials price at 500 contacts",
+      "value": "Essentials is $13.00/month at 500 contacts (US pricing)",
+      "quote": "Essentials ... $13.00/mo for 12 months ... structured pricing data: \"price\": 13, \"priceCurrency\": \"USD\", \"eligibleQuantity\": {\"value\": 500, \"unitText\": \"contacts\"}",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-standard-500",
+      "provider": "Mailchimp",
+      "claim": "Standard price at 500 contacts",
+      "value": "Standard is $20.00/month at 500 contacts (US pricing)",
+      "quote": "Standard ... $20.00/mo for 12 months ... structured pricing data: \"price\": 20, \"priceCurrency\": \"USD\", \"eligibleQuantity\": {\"value\": 500, \"unitText\": \"contacts\"}",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-essentials-1500",
+      "provider": "Mailchimp",
+      "claim": "Essentials price for the 501-1,500 contact tier",
+      "value": "Essentials is $26.50/month for the 1,500-contact tier that covers 501-1,500 contacts (US pricing)",
+      "quote": "Contact tiers listed on the pricing page: 0-500, 501-1,500 ... structured pricing data: \"price\": 26.5, \"priceCurrency\": \"USD\", \"eligibleQuantity\": {\"value\": 1500, \"unitText\": \"contacts\"}",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-standard-1500",
+      "provider": "Mailchimp",
+      "claim": "Standard price for the 501-1,500 contact tier",
+      "value": "Standard is $45.00/month for the 1,500-contact tier that covers 501-1,500 contacts (US pricing)",
+      "quote": "Contact tiers listed on the pricing page: 0-500, 501-1,500 ... structured pricing data: \"price\": 45, \"priceCurrency\": \"USD\", \"eligibleQuantity\": {\"value\": 1500, \"unitText\": \"contacts\"}",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-premium-10000",
+      "provider": "Mailchimp",
+      "claim": "Premium starting price",
+      "value": "Premium starts at $350.00/month at 10,000 contacts (US pricing)",
+      "quote": "Premium ... $350.00/mo for 12 months ... structured pricing data: \"lowPrice\": 350, \"highPrice\": 1600, \"offerCount\": 12, with 10,000 contacts at 350 USD",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-paid-features",
+      "provider": "Mailchimp",
+      "claim": "Paid plan sends, seats, audiences and automation limits",
+      "value": "Essentials includes 10X contacts monthly email sends, 3 seats, 3 audiences and up to 4 flow steps; Standard includes 12X contacts monthly sends, 5 seats, 5 audiences and up to 200 flows; Premium includes 15X contacts sends, unlimited users and up to 200 flows",
+      "quote": "Monthly Email Sends 15X contacts 12X contacts 10X contacts Max of 500/mo or 250/day ... Users Unlimited 5 Seats 3 Seats 1 Seat ... Audiences Unlimited 5 Audiences 3 Audiences 1 Audience ... Marketing Automation Flows Up to 200 flows Up to 200 flows Up to 4 flow steps Not included",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-trial",
+      "provider": "Mailchimp",
+      "claim": "Free trial length",
+      "value": "Standard and Essentials include a 14-day free trial",
+      "quote": "The free trial of Standard or Essentials lasts for 14 days.",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-overages",
+      "provider": "Mailchimp",
+      "claim": "Overages policy",
+      "value": "Overages apply if the contact or email send limit is exceeded",
+      "quote": "Overages apply if contact or email send limit is exceeded.",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailchimp-nonprofit",
+      "provider": "Mailchimp",
+      "claim": "Nonprofit discount",
+      "value": "Mailchimp offers a 15% discount to nonprofits and charities",
+      "quote": "Mailchimp offers a 15% discount to nonprofits and charities.",
+      "source_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-free-plan",
+      "provider": "MailerLite",
+      "claim": "Free plan limits",
+      "value": "Free plan is $0/month with 250 subscribers, 2,500 monthly emails, 2 user seats, 3 automations, 3 signup forms, 2 landing pages, 1 digital product or booking and 5 automation steps per workflow",
+      "quote": "Free ... $0USD/month ... 250 subscribers ... 2,500 monthly emails ... 2 user seats ... Automations Unlimited 50 3 ... Landing pages Unlimited 10 2 ... Signup forms Unlimited 10 3 ... Automation steps per workflow 100 100 5 ... Sell digital products & bookings Unlimited 5 1",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-comfort-500",
+      "provider": "MailerLite",
+      "claim": "Comfort price at 500 subscribers",
+      "value": "Comfort is $12/month billed monthly or $10.80/month billed yearly ($129.60 billed yearly) at 500 subscribers, with 5,000 monthly emails",
+      "quote": "Comfort ... $12 $10.80USD/month $129.60 billed yearly ... 500 subscribers ... 5,000 monthly emails ... 50 automations ... 10 forms ... 10 landing pages ... 5 digital products ... 3 user seats ... plans: [{tooltip:'500', limit:'5,000', step:'1', growing: { USD: ['$', 12, 10.80], EUR: ['€', 11, 9.90] }",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-power-500",
+      "provider": "MailerLite",
+      "claim": "Power price and features at 500 subscribers",
+      "value": "Power is $25/month billed monthly or $22.50/month billed yearly ($270.00 billed yearly) at 500 subscribers, with unlimited monthly emails, unlimited automations, forms, landing pages, digital products and user seats",
+      "quote": "Power ... $25 $22.50USD/month $270.00 billed yearly ... 500 subscribers ... Unlimited monthly emails ... Unlimited automations ... Unlimited forms ... Unlimited landing pages ... Unlimited digital products ... Unlimited user seats ... plans: [{tooltip:'500', limit:'5,000', step:'1', growing: { USD: ['$', 12, 10.80], EUR: ['€', 11, 9.90] }, advanced: { USD: ['$', 25, 22.50], EUR: ['€', 19, 17.10] }}",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-1000-tier",
+      "provider": "MailerLite",
+      "claim": "Comfort and Power prices at 1,000 subscribers",
+      "value": "At 1,000 subscribers, Comfort is $19/month billed monthly ($17.10/month billed yearly) and Power is $39/month billed monthly ($35.10/month billed yearly)",
+      "quote": "{tooltip:'1,000', limit:'10,000', step:'2', growing: { USD: ['$', 19, 17.10], EUR: ['€', 17, 15.30] }, advanced: { USD: ['$', 39, 35.10], EUR: ['€', 35, 31.50] }}",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-comfort-features",
+      "provider": "MailerLite",
+      "claim": "Comfort plan automation and sending limits",
+      "value": "Comfort includes 50 automations, 10 forms, 10 landing pages, 5 digital products, 3 user seats, 100 automation steps per workflow and monthly email sends equal to 10x the subscriber tier",
+      "quote": "Monthly email sends Unlimited 10x your subscriber tier 2,500 ... Automations Unlimited 50 3 ... Landing pages Unlimited 10 2 ... Signup forms Unlimited 10 3 ... Automation steps per workflow 100 100 5 ... Sell digital products & bookings Unlimited 5 1 ... User seats Unlimited 3 2",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-power-features",
+      "provider": "MailerLite",
+      "claim": "Power plan limits",
+      "value": "Power includes unlimited automations, forms, landing pages, digital products and user seats, and unlimited sending up to 200,000 subscribers (fair use policy applies)",
+      "quote": "The Power plan (starting $25/month) is for busy marketers with several revenue streams and sales funnels. You get everything in Comfort, plus unlimited user seats, automations, forms, digital products and bookings, multiple automation triggers, partner discounts, 24/7 live chat support, and unlimited sending up to 200,000 subscribers (fair use policy applies).",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-yearly-discount",
+      "provider": "MailerLite",
+      "claim": "Yearly billing discount",
+      "value": "Billed yearly saves 10%",
+      "quote": "Billed yearly Save 10% Billed monthly",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "mailerlite-trial",
+      "provider": "MailerLite",
+      "claim": "Trial and free plan transition",
+      "value": "New signups get 14 days of free access to paid features, then move to the Free plan automatically",
+      "quote": "Every new signup gets 14 days of free access to paid features, this is your trial, which is separate from the Free plan. When the 14 days are over, you move onto the Free plan automatically, at no cost and with no action needed.",
+      "source_url": "https://www.mailerlite.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-free-plan",
+      "provider": "Brevo",
+      "claim": "Free plan sending limit",
+      "value": "Brevo offers a Free plan, free forever with no credit card needed, and after account approval you can send up to 300 emails per day",
+      "quote": "Free forever, no credit card needed ... When you create an account, you will automatically have a Free plan to upload your contacts. Once we approve your account for sending, you can start sending up to 300 emails per day.",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-starter-price",
+      "provider": "Brevo",
+      "claim": "Starter price and included volume",
+      "value": "Starter is $9/month billed monthly or $8.08/month billed yearly (-10%, $97/year), including 5,000 emails/month and 500 contacts",
+      "quote": "Starter: $9 per month in USD, or $97 per year. ... Starter ... $9 -10% $8.08 per month ... From 5,000 emails per month ... 500 contacts Included ... Total price $8.08/month $9.00 with monthly billing",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-starter-features",
+      "provider": "Brevo",
+      "claim": "Starter features",
+      "value": "Starter includes forms, advanced segmentation, AI content generator and MCP for ChatGPT and Claude",
+      "quote": "Forms Create branded forms to capture leads and grow your list. ... Advanced segmentation ... AI content generator ... MCP for ChatGPT & Claude ... No Brevo logo",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-standard-price",
+      "provider": "Brevo",
+      "claim": "Standard price",
+      "value": "Standard is $18/month billed monthly or $16.17/month billed yearly (-10%, $194/year)",
+      "quote": "Standard: $18 per month in USD, or $194 per year. ... Standard ... $18 -10% $16.17 per month",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-standard-features",
+      "provider": "Brevo",
+      "claim": "Standard automation and landing page features",
+      "value": "Standard adds marketing automation with unlimited automated multi-step workflows, A/B testing, advanced email reporting, click heatmaps, AI send time optimization, web and event tracking and landing pages (1 page included)",
+      "quote": "Everything in Starter, plus: Marketing automation Create an unlimited number of automated, multi-step workflows to engage users at key moments along their journey. A/B testing ... Advanced email reporting ... Click heatmaps, geography & device reports ... AI send time optimization ... Web & event tracking ... Landing pages Create standalone campaign pages without a developer. 1 page included",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-professional-price",
+      "provider": "Brevo",
+      "claim": "Professional price and included volume",
+      "value": "Professional is $499/month billed monthly or $449.08/month billed yearly (-10%, $5,389/year), including 150,000 emails/month and 10 seats",
+      "quote": "Professional: $499 per month in USD, or $5389 per year. ... Professional ... $499 -10% $449.08 per month ... From 150,000 emails per month ... Multi-user access 10 seats included",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-enterprise-price",
+      "provider": "Brevo",
+      "claim": "Enterprise starting price",
+      "value": "Enterprise starts from $2,499/month for companies with 1M+ contacts",
+      "quote": "Enterprise ... Starting from $2,499 per month ... Best for companies with 1M+ contacts needing custom solutions & full data control.",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "brevo-yearly-discount",
+      "provider": "Brevo",
+      "claim": "Yearly billing discount",
+      "value": "Yearly billing is 10% off",
+      "quote": "Yearly (-10%)",
+      "source_url": "https://www.brevo.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-free-plan",
+      "provider": "Kit",
+      "claim": "Free plan limits and features",
+      "value": "Free plan is $0/month, free up to 10,000 subscribers, with unlimited landing pages and forms, unlimited email broadcasts, audience tagging and segmentation, and selling digital products and subscriptions; Free includes 1 user",
+      "quote": "Free ... $0/mo ... Free—up to10,000subscribers ... Unlimited landing pages & forms Unlimited email broadcasts Audience tagging & segmentation Sell digital products & subscriptions ... Users | Free: 1 | Creator: 2 | Pro: Unlimited",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-creator-price",
+      "provider": "Kit",
+      "claim": "Creator price at 1,000 subscribers",
+      "value": "Creator is $33/mo at 1,000 email subscribers, $390 billed annually (save $78 per year)",
+      "quote": "Creator ... $33/mo $390 billed annually—Save $78 per year For1,000email subscribers",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-creator-features",
+      "provider": "Kit",
+      "claim": "Creator plan features",
+      "value": "Creator adds unlimited visual automations, unlimited email sequences, Kit MCP, A/B testing subject lines, polls, removing Kit branding, SMS marketing, apps and integrations, RSS campaigns and 24/7 email and chat support",
+      "quote": "Everything in Free, plus: Unlimited visual automations Unlimited email sequences Kit MCP A/B testing subject lines Survey subscribers with polls Remove Kit branding SMS marketing Apps & integrations RSS campaigns 24/7 email & chat support",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-pro-price",
+      "provider": "Kit",
+      "claim": "Pro price at 1,000 subscribers",
+      "value": "Pro is $66/mo at 1,000 email subscribers, $790 billed annually (save $158 per year)",
+      "quote": "Pro ... $66 /mo $790 billed annually—Save $158 per year For1,000email subscribers",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-pro-features",
+      "provider": "Kit",
+      "claim": "Pro plan features",
+      "value": "Pro adds Subscriber Signals, Growth Concierge team, engagement analytics, unlimited users, insights dashboard, deliverability reporting, subscriber engagement scoring, collaborative editing, Facebook custom audiences, newsletter referral system, editing links in sent broadcasts and 24/7 priority support",
+      "quote": "Everything in Creator plan, plus: Subscriber Signals Growth Concierge team Engagement analytics Unlimited users Insights dashboard Deliverability reporting Subscriber engagement scoring Collaborative editing Facebook custom audiences Newsletter referral system Edit links in sent broadcasts 24/7 priority email & chat support",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-trial",
+      "provider": "Kit",
+      "claim": "Trial terms",
+      "value": "Kit offers a 14-day free trial with no credit card required and free migrations",
+      "quote": "14-day free trial No credit card required Free migrations",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "kit-yearly-discount",
+      "provider": "Kit",
+      "claim": "Annual billing discount",
+      "value": "Annual billing saves 17%",
+      "quote": "Monthly Annual—save 17%",
+      "source_url": "https://kit.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flodesk-free-plan",
+      "provider": "Flodesk",
+      "claim": "Free plan scope",
+      "value": "Free plan is $0/mo with forms and landing pages, designer templates, audience segmentation and link in bio, but does not include email sending",
+      "quote": "Free $0/mo ... Forms & landing pages Designer templates Audience segmentation Link in bio ... This plan does not include email sending.",
+      "source_url": "https://flodesk.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flodesk-email-price",
+      "provider": "Flodesk",
+      "claim": "Email plan price and features",
+      "value": "Email plan is $38/month with annual billing ($456/year) or $46/month billed monthly, with unlimited subscribers, unlimited emails, workflow automations, Flodesk branding removal and 1 seat",
+      "quote": "Email: $38/month with annual billing ($456/year), or $46/month billed monthly ... Unlimited subscribers Unlimited emails Workflow automations Remove Flodesk branding 1 seat (account owner)",
+      "source_url": "https://flodesk.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flodesk-everything-price",
+      "provider": "Flodesk",
+      "claim": "Everything plan price and features",
+      "value": "Everything plan is $79/month with annual billing ($948/year) or $99/month billed monthly, adding unlimited checkouts, sales pages and upsells, subscriptions and payment plans, sales tax processing and 3 seats",
+      "quote": "Everything: $79/month with annual billing ($948/year), or $99/month billed monthly ... Unlimited checkouts Sales pages & upsells Subscriptions & payment plans Sales tax processing Add 2 team seats ... Seats 1 1 3",
+      "source_url": "https://flodesk.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flodesk-flat-rate",
+      "provider": "Flodesk",
+      "claim": "Flat-rate pricing model",
+      "value": "Flodesk charges one flat rate that stays the same as the list grows",
+      "quote": "Flodesk is one flat rate, so your bill stays the same as your list grows.",
+      "source_url": "https://flodesk.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "flodesk-trial",
+      "provider": "Flodesk",
+      "claim": "Trial terms",
+      "value": "Flodesk offers a 14-day free trial with no credit card required",
+      "quote": "14-day free trial. No credit card required.",
+      "source_url": "https://flodesk.com/pricing",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moosend-trial",
+      "provider": "Moosend",
+      "claim": "Free trial terms",
+      "value": "Moosend offers a 30-day free trial with no credit card required, including unlimited email sends for up to 1,000 contacts",
+      "quote": "Try core features with a 30-day free trial, no credit card required. ... Yes, you can start with a 30-day free trial and explore all core features, including the email builder, templates, AI Writer, automations, segmentation, and landing page and form design. You'll also get unlimited email sends (for up to 1,000 contacts) and access to email and live chat support.",
+      "source_url": "https://moosend.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moosend-no-free-plan",
+      "provider": "Moosend",
+      "claim": "No free-forever plan",
+      "value": "After the free trial, Moosend requires a subscription plan or purchased email credits",
+      "quote": "When your free trial ends, you can either upgrade to a subscription plan or purchase email credits.",
+      "source_url": "https://moosend.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moosend-pro-500",
+      "provider": "Moosend",
+      "claim": "Pro price at 500 contacts",
+      "value": "At 500 contacts, Moosend Pro is $9/month on monthly billing or $7/month with annual billing (save 20%)",
+      "quote": "How many contacts do you have? 500 ... Monthly Pay/month Biannual Save 15% Annual Save 20% ... $7 $9 Per month",
+      "source_url": "https://moosend.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moosend-billing-discounts",
+      "provider": "Moosend",
+      "claim": "Billing discounts",
+      "value": "Moosend offers save 15% for paying twice a year and save 20% for paying once a year",
+      "quote": "Save 15% automatically—pay twice a year ... Save 20% automatically—pay once a year",
+      "source_url": "https://moosend.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moosend-free-trial-features",
+      "provider": "Moosend",
+      "claim": "Free Trial column limits",
+      "value": "The Free Trial column of Moosend's comparison table lists 1 published marketing automation workflow, 1 unpublished subscription form and 1 unpublished landing page, and team members 2 on Free Trial, 5 on Pro and 10+ on Enterprise",
+      "quote": "Marketing Automation Workflows | 1 Published | | | ... Subscription Forms | 1 (Unpublished) | | | ... Landing Pages | 1 (Unpublished) | | | ... Team Members | 2 | 5 | Add-on | 10+",
+      "source_url": "https://moosend.com/pricing/",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "id": "moosend-contact-counting",
+      "provider": "Moosend",
+      "claim": "How contacts are counted",
+      "value": "Moosend counts unique email addresses; the same subscriber in multiple lists or segments is billed once",
+      "quote": "Note that Moosend counts unique email addresses. If the same subscriber appears in multiple lists or segments, you're only billed once.",
+      "source_url": "https://moosend.com/pricing/",
+      "checked_date": "2026-12-31"
+    }
+  ]
+}

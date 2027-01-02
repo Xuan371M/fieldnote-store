@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indie Hacker Metrics: What to Track Every Week</title>
+<meta name="description" content="A practical weekly routine for indie hacker metrics: track MRR, expansion and churn, acquisition channels, activation, retention and experiment results.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/indie-hacker-weekly-metrics.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Indie Hacker Metrics: What to Track Every Week">
+<meta property="og:description" content="A practical weekly routine for indie hacker metrics: track MRR, expansion and churn, acquisition channels, activation, retention and experiment results.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/indie-hacker-weekly-metrics.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Indie Hacker Metrics: What to Track Every Week">
+<meta name="twitter:description" content="A practical weekly routine for indie hacker metrics: track MRR, expansion and churn, acquisition channels, activation, retention and experiment results.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/site.css">
+<style>.article-body .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:6px 0 20px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Indie Hacker Metrics: What to Track Every Week","description":"A practical weekly routine for indie hacker metrics: track MRR, expansion and churn, acquisition channels, activation, retention and experiment results.","image":"https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/indie-hacker-weekly-metrics.html"},"about":"Indie hacker metrics"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which indie hacker metrics should I review every week?","acceptedAnswer":{"@type":"Answer","text":"Review five groups every week: MRR and its roll-forward (new, expansion, contraction and churn), acquisition by channel, activation and retention by signup cohort, the status of running experiments, and your cash balance. Keep the list short enough that you can fill it in from real records in about 30 minutes."}},{"@type":"Question","name":"How do I calculate MRR for monthly, quarterly and annual plans?","acceptedAnswer":{"@type":"Answer","text":"Normalize every active subscription to a monthly amount. A monthly plan counts its monthly price, a quarterly plan counts its price divided by three, and an annual plan counts its price divided by twelve. Sum those normalized amounts for active subscriptions, leaving out one-off payments, taxes, free plans and metered usage so the number reflects recurring revenue."}},{"@type":"Question","name":"What is the difference between revenue churn and customer churn?","acceptedAnswer":{"@type":"Answer","text":"Customer churn counts how many paying customers canceled or did not renew during the period, divided by the number of paying customers at the start. Revenue churn (MRR churn) divides the MRR lost from cancellations and downgrades by the MRR at the start of the period. A single large customer canceling can barely move customer churn while hurting revenue churn badly, so track both."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>Indie Hacker Metrics: What to Track Every Week</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">indie hacker metrics</div>
+      <h1>Indie Hacker Metrics: Which Numbers to Track Every Week</h1>
+      <p class="dek">Indie hacker metrics only help if you review the same handful every week and act on what moved. This guide gives you a concrete weekly routine for MRR, expansion and churn, acquisition channels, activation, retention, experiments and a one-page review template.</p>
+      <p class="byline">By Fieldnote · Last updated: December 31, 2026 · 10 min read</p>
+      <div class="article-body">
+<p>Indie hacker metrics are the small set of numbers that tell a solo founder whether a product is actually growing: recurring revenue and what moved it, where new customers came from, whether new users stick, and which experiments worked. The trap for a one-person business is either tracking nothing beyond total revenue or drowning in dashboards that take longer to read than to build. A weekly routine solves both problems: you write down the same numbers on the same day, compare them with last week, and pick one change for next week.</p>
+<p>This guide lays out the numbers worth tracking every week, how to calculate each one consistently, and a review template you can copy into a spreadsheet or notebook. Every number shown below is a clearly labelled illustrative example, not a benchmark. Your own baseline is the only comparison that matters.</p>
+
+<h2>MRR, expansion and churn</h2>
+<p>Monthly recurring revenue (MRR) is the anchor metric for any subscription or repeat-revenue product. The useful weekly habit is not just writing down one total; it is recording what moved MRR up and down so you can see whether growth comes from new customers, existing customers spending more, or simply from losing fewer people than you added.</p>
+<h3>How to calculate MRR consistently</h3>
+<p>Normalize every active subscription to a monthly amount and add them up. A $30 monthly plan counts $30, a $90 quarterly plan counts $30, and a $360 annual plan counts $30. Stripe's help documentation describes MRR as the sum of the monthly-normalized amounts of all active subscriptions, noting that an annual $1,200 subscription counts $100 toward MRR and that MRR is a forward-looking measure distinct from cash collected. Stripe's Billing analytics documentation adds that its MRR calculation excludes taxes, free plans and metered usage, and that a subscription canceled or marked unpaid is treated as churn and stops counting toward MRR (<a href="https://support.stripe.com/questions/calculating-monthly-recurring-revenue-(mrr)-in-billing">Stripe: Calculating Monthly Recurring Revenue in Billing</a>; <a href="https://docs.stripe.com/billing/subscriptions/analytics">Stripe Billing analytics</a>, both checked December 31, 2026).</p>
+<p>Pick those rules once and write them next to your tracker. If you count discounts or exclude them, or whether annual prepayments are normalized monthly, do it the same way every week. An inconsistent MRR series is worse than no series at all because it hides real changes inside definition changes.</p>
+<h3>The MRR roll-forward: new, expansion, contraction and churn</h3>
+<p>Each week, start from last week's MRR and account for every change:</p>
+<ul>
+<li><strong>New MRR</strong> — recurring revenue from customers who started paying this week.</li>
+<li><strong>Expansion MRR</strong> — increases from existing customers moving to a higher plan, adding seats or adding a recurring add-on.</li>
+<li><strong>Reactivation MRR</strong> — revenue from previously churned customers who came back.</li>
+<li><strong>Contraction MRR</strong> — decreases from existing customers downgrading or removing a recurring item.</li>
+<li><strong>Churned MRR</strong> — recurring revenue lost when customers cancel or stop paying.</li>
+</ul>
+<p>The arithmetic is simple: ending MRR = starting MRR + new + expansion + reactivation − contraction − churn. Stripe's Billing analytics documentation describes MRR growth in the same terms — starting MRR plus new, reactivation and expansion MRR, minus contraction and churn MRR, with a currency adjustment where relevant. Tracking the pieces separately shows you the story behind the headline. Two weeks can both end at the same MRR while one is powered by new sales and the other is masking heavy churn with upgrades.</p>
+<h3>Churn: customer churn and revenue churn</h3>
+<p>Customer churn is the count of paying customers who canceled or did not renew during the week divided by the number of paying customers at the start of the week. Revenue churn (MRR churn) is the churned MRR divided by starting MRR. Track both, because they answer different questions: customer churn shows whether the product keeps ordinary buyers, while revenue churn shows how much recurring revenue leaked. A single large plan canceling can leave customer churn looking calm while revenue churn jumps.</p>
+<p>For a weekly review, a simple example helps. Suppose you start the week with $2,400 MRR from 80 paying customers. During the week you add $150 of new MRR, one customer upgrades for $40 of expansion MRR, one downgrades for $20 of contraction MRR, and two customers cancel at $30 each for $60 of churned MRR. Ending MRR is $2,400 + $150 + $40 − $20 − $60 = $2,510. Weekly customer churn is 2 ÷ 80 = 2.5%, and weekly revenue churn is $60 ÷ $2,400 = 2.5%. These are illustrative numbers, not targets.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th scope="col">MRR roll-forward line</th><th scope="col">Illustrative amount</th><th scope="col">What to note in the review</th></tr></thead>
+<tbody>
+<tr><td>Starting MRR</td><td>$2,400</td><td>Same figure as last week's ending MRR</td></tr>
+<tr><td>New MRR</td><td>+$150</td><td>Which plan and which channel</td></tr>
+<tr><td>Expansion MRR</td><td>+$40</td><td>Upgrade reason, if known</td></tr>
+<tr><td>Contraction MRR</td><td>−$20</td><td>Downgrade reason, if known</td></tr>
+<tr><td>Churned MRR</td><td>−$60</td><td>Two cancellations; note the stated reason</td></tr>
+<tr><td><strong>Ending MRR</strong></td><td><strong>$2,510</strong></td><td>Net change +$110 for the week</td></tr>
+</tbody>
+</table>
+</div>
+<p>Read every cancellation note, even in a small business. Patterns in the reasons — a missing feature, a price mismatch, a failed payment — tell you what to fix next, and a failed payment is often recoverable with a simple reminder email.</p>
+
+<h2>Acquisition channel tracking</h2>
+<p>Acquisition numbers answer a practical question: which channels bring people who actually pay, and what does each customer cost you in time or money? Track channels in a simple table with one row per channel per week, even if you only have two or three active channels at first.</p>
+<h3>One row per channel per week</h3>
+<p>For each channel, record visitors or impressions where you can get them honestly, signups, trials started, new paying customers, and any direct spend. Then calculate conversion rates and, where you spend money, cost per acquisition (spend ÷ new paying customers). For time-based channels such as writing articles or posting in communities, write down the hours spent instead of a dollar figure so you can compare effort as well as cash.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th scope="col">Channel</th><th scope="col">Visitors</th><th scope="col">Signups</th><th scope="col">Paid</th><th scope="col">Spend or hours</th><th scope="col">Note</th></tr></thead>
+<tbody>
+<tr><td>Search (illustrative)</td><td>420</td><td>18</td><td>3</td><td>2 writing hours</td><td>Two guide pages published earlier</td></tr>
+<tr><td>Community posts (illustrative)</td><td>160</td><td>9</td><td>1</td><td>1.5 hours</td><td>One useful reply thread</td></tr>
+<tr><td>Email list (illustrative)</td><td>90 opens</td><td>4</td><td>2</td><td>$0</td><td>Free checklist link in welcome email</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Attribution is messy — be consistent anyway</h3>
+<p>Most small products cannot track a perfect path from first click to payment. Be honest about the limits: ask new customers "How did you hear about us?" on the checkout form or welcome email, and use a simple first-touch or last-touch rule in your analytics for everything else. Write down the rule you use. If a customer mentions two channels, pick the one you record by default so the numbers stay comparable week to week.</p>
+<p>Also separate channel metrics from vanity metrics. Page views and follower counts are leading indicators at best; signups and new paying customers are the numbers that connect a channel to revenue. If a channel produces plenty of traffic and no signups, the problem is usually the offer or the landing page rather than the channel itself.</p>
+
+<h2>Activation and retention basics</h2>
+<p>Acquisition fills the top of the bucket; activation and retention decide how much stays in it. For an indie product, you do not need a full analytics warehouse. You need one clear definition of activation, a simple way to count who comes back, and a weekly glance at both.</p>
+<h3>Define one activation event</h3>
+<p>Activation is the first moment a new user gets real value from the product. It should be specific and observable: creating a first project, importing their first file, sending their first invoice, or completing the setup checklist. Pick one event, write it down in plain language, and measure the activation rate as activated signups divided by total signups for the week. If you cannot measure the event automatically yet, a short welcome email question or a manual check of new accounts is enough to start.</p>
+<h3>Cohort retention in a simple grid</h3>
+<p>A cohort is simply the group of customers who started in the same week. Build a small grid with one row per weekly cohort and columns for week 1, week 2, week 3 and so on, filled with the share of that cohort still paying (or still active) in each later week. You do not need a statistics package: a spreadsheet with one row per cohort and counts of who remains is enough. Reading down a column tells you whether newer cohorts retain better than older ones; reading across a row shows how quickly people drop off.</p>
+<p>Watch for early warning signs between the numbers: paying customers who stop logging in, support questions that repeat, failed payments, and accounts that never reach the activation event. A weekly count of at-risk accounts — customers who have not used the product in a set number of days or whose payment failed — gives you a chance to reach out before they cancel. For a one-person business, a short personal email to a quiet customer often teaches you more than another dashboard.</p>
+<p>If your product is a one-time purchase rather than a subscription, retention still applies: refund rate, repeat purchases, and the share of buyers who open or use the file after downloading are the signals to watch. The weekly routine is the same: define one meaningful action, count how many new buyers take it, and look for changes over time.</p>
+
+<h2>Experiment log format</h2>
+<p>Weekly metrics tell you what happened; an experiment log tells you why. Without a written record, it is too easy to change three things at once, see a bump, and credit the wrong change — or to repeat a failed idea six months later.</p>
+<h3>What to record for each experiment</h3>
+<p>Keep one row per experiment with these fields:</p>
+<ul>
+<li><strong>ID and date started</strong> — a short label such as E-07 so you can refer to it later.</li>
+<li><strong>Hypothesis</strong> — one sentence in the form "If we change X, then metric Y will improve by Z, because…".</li>
+<li><strong>Change made</strong> — exactly what changed, and where (landing page headline, pricing page, onboarding email).</li>
+<li><strong>Primary metric</strong> — the single number that decides the outcome, such as signup-to-paid rate or activation rate.</li>
+<li><strong>Guardrail metric</strong> — something that must not get worse, such as refund rate or support requests.</li>
+<li><strong>Start and end dates</strong> — set the review window before you start so you do not stop early when the numbers look good.</li>
+<li><strong>Result and decision</strong> — keep, kill or iterate, with the numbers that justified the call.</li>
+</ul>
+<div class="table-scroll">
+<table>
+<thead><tr><th scope="col">Field</th><th scope="col">Illustrative example</th></tr></thead>
+<tbody>
+<tr><td>ID / date</td><td>E-07 · started Dec 1, reviewed Dec 15</td></tr>
+<tr><td>Hypothesis</td><td>Adding a free checklist above the pricing table will raise signup-to-paid rate because visitors can try the method first</td></tr>
+<tr><td>Change made</td><td>New checklist email capture block on the pricing page</td></tr>
+<tr><td>Primary metric</td><td>Signup-to-paid rate for pricing-page visitors</td></tr>
+<tr><td>Guardrail metric</td><td>Refund rate and support requests</td></tr>
+<tr><td>Result</td><td>Illustrative: 41 signups, 5 paid vs. 38 signups, 4 paid in the two weeks before</td></tr>
+<tr><td>Decision</td><td>Keep — directionally positive, leave in place and recheck next month</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Keep the rules simple</h3>
+<p>Run one or two experiments at a time in a small business, and write down the review date before starting. Small samples are noisy, so avoid declaring a winner from a handful of visitors; if a result is ambiguous, say so and either extend the window or move on. Record failed experiments too — a kill decision with a clear reason is progress, and the log stops you from re-running the same test next quarter.</p>
+
+<h2>Weekly review template</h2>
+<p>The whole routine fits on one page and takes about 30 minutes once your numbers are easy to pull. Pick a fixed day and time — Friday afternoon or Monday morning both work — and keep the same order every week.</p>
+<h3>The 30-minute weekly review</h3>
+<ol>
+<li><strong>Pull the numbers (10 minutes).</strong> Fill in the weekly snapshot below from your payment processor, analytics and inbox.</li>
+<li><strong>Explain the movement (8 minutes).</strong> Write one sentence for each meaningful change: why did MRR move, which channel brought the new customers, did any cohort slip?</li>
+<li><strong>Check experiments (5 minutes).</strong> Update the experiment log, decide keep, kill or iterate for anything due, and pick at most one new test.</li>
+<li><strong>Talk to a customer (5 minutes).</strong> Reply to one customer email or read one cancellation note and write down what you learned.</li>
+<li><strong>Choose one action (2 minutes).</strong> Pick the single highest-leverage change for next week and put it in your calendar. One action beats a list of ten.</li>
+</ol>
+<h3>Weekly snapshot template</h3>
+<div class="table-scroll">
+<table>
+<thead><tr><th scope="col">Section</th><th scope="col">Numbers to fill in</th></tr></thead>
+<tbody>
+<tr><td>Revenue</td><td>Starting MRR, new, expansion, reactivation, contraction, churned, ending MRR; customer churn; revenue churn</td></tr>
+<tr><td>Acquisition</td><td>Per channel: visitors, signups, trials, new paying customers, spend or hours</td></tr>
+<tr><td>Activation</td><td>Signups, activated signups, activation rate</td></tr>
+<tr><td>Retention</td><td>Weekly cohort grid, at-risk paying accounts, failed payments</td></tr>
+<tr><td>Experiments</td><td>Running test IDs, review dates, result and decision</td></tr>
+<tr><td>Cash</td><td>Cash balance, upcoming bills, taxes set aside</td></tr>
+<tr><td>Next action</td><td>One specific change for next week, with a due date</td></tr>
+</tbody>
+</table>
+</div>
+<p>Keep your bookkeeping separate from your metrics dashboard, but make sure the two agree. A formula-driven workbook such as the <a href="../products/small-business-bookkeeping-starter.html">Small Business Bookkeeping Starter</a> keeps transactions, profit and loss and sales tax in one place, while the <a href="../products/freelance-income-tax-tracker.html">Freelance Income &amp; Tax Tracker</a> tracks invoices, expenses and quarterly tax set-asides. For a quick estimate of what to set aside, the free <a href="../tools/freelance-tax-estimator.html">Freelance Tax Estimator</a> is a useful sanity check, and the <a href="../free/monthly-budget-quickstart.html">Monthly Budget Quickstart</a> helps you plan a baseline for business and personal cash. If you are still choosing prices, the guide on <a href="../blog/freelance-rate-pricing-guide.html">freelance rate and pricing</a> pairs well with the weekly MRR review, and the <a href="../blog/break-even-calculator-guide.html">break-even calculator guide</a> shows how to find the sales volume your fixed costs require.</p>
+<p>Finally, protect the routine. A tracker that is filled in every week beats a perfect dashboard that gets abandoned after a month. If a week is busy, write down the five headline numbers — ending MRR, new customers, churned customers, activation rate and the next action — and fill in the rest later.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Which indie hacker metrics should I review every week?</h3>
+<p>Review five groups every week: MRR and its roll-forward (new, expansion, contraction and churn), acquisition by channel, activation and retention by signup cohort, the status of running experiments, and your cash balance. Keep the list short enough that you can fill it in from real records in about 30 minutes.</p>
+<h3>How do I calculate MRR for monthly, quarterly and annual plans?</h3>
+<p>Normalize every active subscription to a monthly amount. A monthly plan counts its monthly price, a quarterly plan counts its price divided by three, and an annual plan counts its price divided by twelve. Sum those normalized amounts for active subscriptions, leaving out one-off payments, taxes, free plans and metered usage so the number reflects recurring revenue. Stripe's documentation uses the same monthly-normalization approach for annual plans.</p>
+<h3>What is the difference between revenue churn and customer churn?</h3>
+<p>Customer churn counts how many paying customers canceled or did not renew during the period, divided by the number of paying customers at the start. Revenue churn (MRR churn) divides the MRR lost from cancellations and downgrades by the MRR at the start of the period. A single large customer canceling can barely move customer churn while hurting revenue churn badly, so track both.</p>
+<p><em>Last updated: December 31, 2026. This article is general business education, not financial, tax or legal advice, and it does not guarantee any revenue or growth outcome. Examples are illustrative and use fictional numbers. Definitions referenced: <a href="https://support.stripe.com/questions/calculating-monthly-recurring-revenue-(mrr)-in-billing">Stripe: Calculating Monthly Recurring Revenue (MRR) in Billing</a> and <a href="https://docs.stripe.com/billing/subscriptions/analytics">Stripe Billing analytics</a>, both checked December 31, 2026.</em></p>
+      </div>
+      <div class="cta-card">
+        <img src="../covers/small-business-bookkeeping-starter.png" alt="Small Business Bookkeeping Starter cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote workbook</div>
+          <h2>Small Business Bookkeeping Starter</h2>
+          <p>A clean cash-basis bookkeeping workbook for small businesses: one transactions ledger turns into a 12-month profit &amp; loss, cash flow, sales tax log, balance sheet snapshot and dashboard. 9 sheets, live formulas, no macros.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <button class="btn small" data-product="small-business-bookkeeping-starter" disabled data-checkout-url="https://buy.stripe.com/eVqaEY3R7abrbFG1RC3ZL32">Buy now</button>
+            <a class="btn ghost small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Free pairs: <a href="../tools/freelance-tax-estimator.html">Freelance Tax Estimator</a> · <a href="../free/monthly-budget-quickstart.html">Monthly Budget Quickstart</a> · <a href="../free/index.html">Free cheat sheet</a> · <a href="../blog/index.html">More Fieldnote guides</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

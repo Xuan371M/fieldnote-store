@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savings Goal Calculator — Monthly Amount Needed (Free) | Fieldnote</title>
+<meta name="description" content="Find the monthly contribution needed to reach a savings goal with interest. Enter a goal, current savings, months and annual rate to see the monthly amount, projected balance, interest earned and three timeline what-ifs. Free and offline.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/tools/savings-goal-calculator.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Savings Goal Calculator — Monthly Amount Needed (Free) | Fieldnote">
+<meta property="og:description" content="Find the monthly contribution needed to reach a savings goal with interest. Enter a goal, current savings, months and annual rate to see the monthly amount, projected balance, interest earned and three timeline what-ifs. Free and offline.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/tools/savings-goal-calculator.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Savings Goal Calculator — Monthly Amount Needed (Free) | Fieldnote">
+<meta name="twitter:description" content="Find the monthly contribution needed to reach a savings goal with interest. Enter a goal, current savings, months and annual rate to see the monthly amount, projected balance, interest earned and three timeline what-ifs. Free and offline.">
+<meta name="twitter:image" content="https://xuan371m.github.io/fieldnote-store/covers/freelance-income-tax-tracker.png">
+<style>
+:root{--bg:#F7F4EF;--ink:#1F2937;--muted:#5B6472;--line:#E4DFD5;--card:#FFFFFF;--teal:#0F766E;--teal-dark:#0F3D3A;--teal-soft:#E8F3F1;--warn:#7A4A06;--warn-bg:#FDF4E5;--err:#9B1C1C;--err-bg:#FDECEC;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",-apple-system,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+a{color:var(--teal-dark)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+h1{font-size:44px;line-height:1.1;letter-spacing:-.8px}
+h2{font-size:30px;letter-spacing:-.4px}
+h3{font-size:21px}
+p{overflow-wrap:break-word}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0;font-weight:700}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:5px;font-size:15px;color:var(--ink);text-decoration:none}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 24px}
+.site-header nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.site-header nav a:hover{color:var(--ink)}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--muted);padding:8px 0 0}
+.crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--ink)}
+.eyebrow{font-size:12.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--teal);margin-bottom:14px}
+.tool-hero{padding:24px 0 18px;max-width:860px}
+.tool-hero .lede{margin-top:14px;font-size:18.5px;color:var(--muted)}
+.tool-hero .hero-note{margin-top:10px;font-size:13.5px;color:var(--muted)}
+section{padding:20px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head span{color:var(--muted);font-size:15px}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;min-width:0}
+.panel h2{font-size:23px;margin-bottom:4px}
+.panel .panel-sub{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+.field{display:grid;gap:5px;margin-bottom:14px;min-width:0}
+.field:last-child{margin-bottom:0}
+label{font-size:14px;font-weight:700;color:var(--ink)}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.45}
+input[type="number"],input[type="text"],select{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #CFC8BA;border-radius:10px;padding:9px 12px;line-height:1.4}
+input:focus,select:focus{border-color:var(--teal);outline:2px solid rgba(15,118,110,.28);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--ink);transition:transform .12s ease,opacity .12s ease;cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn.teal{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.note{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14px;line-height:1.5;margin-top:14px}
+.note.warn{background:var(--warn-bg);border-left-color:#B45309;color:#5C3805}
+.note.error{background:var(--err-bg);border-left-color:var(--err);color:#7F1D1D}
+.note strong{font-weight:700}
+.note p + p{margin-top:6px}
+.note[hidden]{display:none}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin-top:12px}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th,table.data td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data th{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700;background:#F1EDE5}
+table.data td:not(:first-child),table.data th:not(:first-child){text-align:right}
+table.data td.num,table.data th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.summary-table td:last-child{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.summary-table tr.total td{border-top:2px solid var(--line);font-weight:800}
+.divider{height:1px;background:var(--line);margin:16px 0}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-width:0}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:14px;line-height:1.55}
+.card p + p{margin-top:8px}
+.card ul,.card ol{margin:6px 0 0 18px;display:grid;gap:4px}
+.card .formula{display:block;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-family:Consolas,"Courier New",monospace;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cta-card2{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cta-card2 .eyebrow{margin-bottom:0;font-size:11.5px}
+.cta-card2 h3{font-size:23px;line-height:1.2}
+.cta-card2 p{color:var(--muted);font-size:14px;line-height:1.55}
+.cta-card2 .buy-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.price{font-family:Georgia,serif;font-size:26px;font-weight:600}
+.price small{font-family:"Segoe UI",sans-serif;font-size:12px;color:var(--muted);font-weight:600;margin-left:5px}
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.site-footer .brand{color:var(--ink);display:inline-block;margin-bottom:6px}
+.site-footer p{max-width:420px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-content:flex-start}
+.foot-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.foot-nav a:hover{color:var(--ink)}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Savings goal results */
+.result-hero{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
+.result-hero .result-label{display:block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:2px}
+.result-hero .big-val{font-family:Georgia,"Times New Roman",serif;font-size:34px;font-weight:600;line-height:1.15;color:var(--teal-dark);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.result-hero .result-caption{margin-top:6px;font-size:13.5px;color:var(--muted)}
+#copy-status{font-size:13px;color:var(--muted);font-weight:600}
+.badge{display:inline-block;font-family:"Segoe UI",sans-serif;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;font-weight:800;background:var(--teal-dark);color:#fff;border-radius:999px;padding:2px 9px}
+.badge[hidden]{display:none}
+#whatif-table td:first-child{font-weight:700}
+@media (max-width:900px){
+  h1{font-size:34px}
+  h2{font-size:26px}
+  .wrap{padding:0 18px}
+  .tool-grid,.explain-grid,.cta-grid{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px 18px}
+  .site-header nav{justify-content:flex-start}
+}
+@media (max-width:520px){
+  h1{font-size:30px}
+  .wrap{padding:0 14px}
+  .panel{padding:16px 14px}
+  .result-hero .big-val{font-size:28px}
+  .field{margin-bottom:12px}
+  .btn{padding:11px 18px}
+  table.data{font-size:13px}
+  table.data th,table.data td{padding:7px 6px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 12px}
+  .btn-row .btn{width:100%}
+  .tool-hero .lede{font-size:17px}
+}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn-row,#copy-status,.skip-link{display:none!important}
+  .panel,.card,.cta-card2{border-color:#bbb;break-inside:avoid}
+  .wrap{max-width:none;padding:0}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav aria-label="Main">
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><span>Free tools</span><span>/</span><span>Savings Goal Calculator</span>
+    </nav>
+
+    <section class="tool-hero">
+      <div class="eyebrow">Free web tool · Savings goal · No sign-up</div>
+      <h1>Savings Goal Calculator</h1>
+      <p class="lede">Work out the monthly contribution you need to reach a savings goal on time, with interest. Enter a goal, what you have saved today, how many months you have and an annual interest rate to see the monthly amount, the projected balance, the interest earned and how three different timelines change the plan.</p>
+      <p class="hero-note">Runs entirely in your browser and works offline. Estimates only — not financial advice.</p>
+    </section>
+
+    <section aria-labelledby="calc-heading">
+      <div class="tool-grid">
+        <div class="panel">
+          <h2 id="calc-heading">Your savings goal</h2>
+          <p class="panel-sub">Fill in the four inputs. Results update as you type, or press Calculate.</p>
+
+          <div class="field">
+            <label for="goal-amount">Savings goal ($)</label>
+            <input id="goal-amount" type="number" inputmode="decimal" step="0.01" min="0" value="10000" placeholder="10000" aria-describedby="goal-hint">
+            <span class="hint" id="goal-hint">The total amount you want to have saved at the end, such as a down payment, an emergency fund or a trip.</span>
+          </div>
+
+          <div class="field">
+            <label for="current-savings">Current savings ($)</label>
+            <input id="current-savings" type="number" inputmode="decimal" step="0.01" min="0" value="2000" placeholder="0" aria-describedby="current-hint">
+            <span class="hint" id="current-hint">What is already set aside for this goal today. Enter 0 if you are starting from scratch.</span>
+          </div>
+
+          <div class="field">
+            <label for="months">Months to goal</label>
+            <input id="months" type="number" inputmode="numeric" step="1" min="1" max="1200" value="24" placeholder="24" aria-describedby="months-hint">
+            <span class="hint" id="months-hint">How many months you have to reach the goal. Whole numbers from 1 to 1,200 (100 years).</span>
+          </div>
+
+          <div class="field">
+            <label for="annual-rate">Annual interest rate (% APY)</label>
+            <input id="annual-rate" type="number" inputmode="decimal" step="0.01" min="0" max="100" value="4" placeholder="0" aria-describedby="rate-hint">
+            <span class="hint" id="rate-hint">The yearly rate your savings earn, such as a high-yield savings account or money market fund. Enter 0 for no interest.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn teal" id="calc-btn">Calculate</button>
+            <button type="button" class="btn ghost" id="reset-btn">Reset example</button>
+            <button type="button" class="btn ghost" id="copy-btn">Copy result</button>
+            <button type="button" class="btn ghost" id="print-btn">Print result</button>
+          </div>
+          <span id="copy-status" role="status" aria-live="polite"></span>
+
+          <div class="note" style="margin-top:16px">
+            <strong>How interest is applied:</strong> the annual rate is divided by 12 and compounded monthly. Your current savings grow for every month, and each monthly contribution is added at the end of the month and earns interest from the next month on.
+          </div>
+        </div>
+
+        <div class="panel" id="results" aria-live="polite">
+          <h2>Your savings plan</h2>
+          <p class="panel-sub" id="results-sub">Results update as you type.</p>
+          <div class="note error" id="result-message" hidden></div>
+
+          <div id="result-body">
+            <div class="result-hero">
+              <span class="result-label">Required monthly contribution</span>
+              <div class="big-val" id="out-monthly">—</div>
+              <p class="result-caption" id="out-monthly-caption">Set aside this amount each month to reach your goal on time.</p>
+            </div>
+
+            <div class="table-scroll">
+              <table class="data summary-table" id="summary-table">
+                <caption class="visually-hidden">Savings goal breakdown</caption>
+                <tbody>
+                  <tr><td>Savings goal</td><td id="out-goal">—</td></tr>
+                  <tr><td>Starting savings today</td><td id="out-start">—</td></tr>
+                  <tr><td>Time to goal</td><td id="out-months">—</td></tr>
+                  <tr><td>Annual interest rate</td><td id="out-rate">—</td></tr>
+                  <tr><td>Starting savings grown at interest</td><td id="out-fv">—</td></tr>
+                  <tr><td>Total contributions</td><td id="out-contributions">—</td></tr>
+                  <tr><td>Total deposited (today + contributions)</td><td id="out-deposits">—</td></tr>
+                  <tr><td>Interest earned</td><td id="out-interest">—</td></tr>
+                  <tr class="total"><td>Projected balance</td><td id="out-projected">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="note" id="out-summary"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="whatif-heading">
+      <div class="sec-head"><h2 id="whatif-heading">What if you change the timeline?</h2><span>Three timelines for the same goal</span></div>
+      <div class="panel">
+        <p class="panel-sub">Same goal, starting savings and interest rate — only the number of months changes. A shorter timeline needs a larger monthly contribution; a longer one needs less, but you may earn more interest along the way.</p>
+        <div class="table-scroll">
+          <table class="data" id="whatif-table">
+            <caption class="visually-hidden">Required monthly contribution for three timelines</caption>
+            <thead>
+              <tr>
+                <th scope="col">Timeline</th>
+                <th scope="col">Months</th>
+                <th scope="col">Monthly contribution</th>
+                <th scope="col">Total contributions</th>
+                <th scope="col">Interest earned</th>
+                <th scope="col">Projected balance</th>
+              </tr>
+            </thead>
+            <tbody id="whatif-body">
+              <tr><td>Faster — half the time</td><td>12</td><td>$647.87</td><td>$7,774.39</td><td>$225.61</td><td>$10,000.00</td></tr>
+              <tr><td>Your timeline</td><td>24</td><td>$314.07</td><td>$7,537.59</td><td>$462.41</td><td>$10,000.00</td></tr>
+              <tr><td>Slower — one year longer</td><td>36</td><td>$202.86</td><td>$7,302.91</td><td>$697.09</td><td>$10,000.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint" style="margin-top:10px">The faster row uses half of your timeline (rounded up to the next whole month, at least 1). The slower row adds 12 months. When your current savings alone would grow past the goal, every monthly contribution is $0 and the projected balance is simply your savings with interest.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <div class="sec-head"><h2 id="how-heading">How the calculation works</h2><span>Plain-language rules and two worked examples</span></div>
+      <div class="explain-grid">
+        <div class="card">
+          <h3>The formula</h3>
+          <p>Each month your balance earns interest at the annual rate divided by 12, and your contribution is added at the end of the month. The monthly contribution that lands exactly on the goal is:</p>
+          <span class="formula">monthly = (goal − current × (1 + r)^n) × r ÷ ((1 + r)^n − 1)</span>
+          <p>where <strong>r</strong> is the annual interest rate as a decimal divided by 12, and <strong>n</strong> is the number of months. When the annual rate is 0%, interest is zero and the formula simplifies to <strong>(goal − current) ÷ months</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Assumptions and limits</h3>
+          <ul>
+            <li>Interest compounds monthly at the annual rate ÷ 12, and the rate stays fixed for the whole timeline.</li>
+            <li>Contributions are made at the end of each month, in equal amounts, with no missed months or withdrawals.</li>
+            <li>No taxes, account fees, inflation, bonuses or variable rates are modeled.</li>
+            <li>If your current savings would already grow to the goal, the required contribution is shown as $0.</li>
+            <li>Results are planning estimates, not financial advice. Confirm actual rates and terms with your bank or advisor.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Worked example 1 — $10,000 goal in 24 months at 4%</h3>
+          <p>You have $2,000 saved and want $10,000 in 24 months at 4% a year. The monthly rate is 4% ÷ 12 = 0.3333% and (1.003333)^24 = 1.083143.</p>
+          <p>Your $2,000 grows to <strong>$2,166.29</strong> on its own. The gap of $7,833.71 is covered by <strong>$314.07 a month</strong>. Over 24 months you contribute <strong>$7,537.59</strong>; total deposits are $9,537.59 and interest earns <strong>$462.41</strong>, bringing the projected balance to $10,000.00.</p>
+        </div>
+        <div class="card">
+          <h3>Worked example 2 — $6,000 goal in 12 months at 0%</h3>
+          <p>You start from $0, want $6,000 in 12 months and earn no interest. The calculation is simply $6,000 ÷ 12 = <strong>$500 a month</strong>.</p>
+          <p>Total contributions are $6,000, interest earned is $0 and the projected balance is $6,000.00. Raising the timeline to 24 months would halve the monthly amount to $250, which is the trade-off the what-if table shows for your own numbers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-heading">
+      <div class="sec-head"><h2 id="cta-heading">Turn the savings plan into a monthly budget</h2><span>From the Fieldnote shelf</span></div>
+      <div class="cta-grid">
+        <div class="cta-card2">
+          <div class="eyebrow">Fieldnote workbook · $12</div>
+          <h3>Monthly Budget &amp; Debt Payoff Workbook</h3>
+          <p>Plan a monthly budget, track actual spending and follow a 96-month debt rollover schedule with Snowball or Avalanche, a debt-free date and interest saved — all in one Excel workbook. It is the natural next step once you know your monthly savings number.</p>
+          <div class="buy-row">
+            <div class="price">$12<small>one-time · .xlsx</small></div>
+            <a class="btn small" href="../products/monthly-budget-debt-payoff.html">See what's inside</a>
+          </div>
+        </div>
+        <div class="cta-card2">
+          <div class="eyebrow">Free download · No email required</div>
+          <h3>Freelance Tax Set-Aside Cheat Sheet</h3>
+          <p>If freelance or self-employed income is part of your savings plan, keep tax money separate before it reaches your savings account. The free cheat sheet has the set-aside formula, planning rates and quarterly dates.</p>
+          <div class="buy-row">
+            <a class="btn ghost small" href="../free/index.html">Get the free cheat sheet</a>
+            <a class="btn ghost small" href="../products/bundle.html">Everything Bundle</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+/* CALC_TOOL_START */
+function calcTool(inputs) {
+  "use strict";
+  var MAX_MONTHS = 1200;
+  var MAX_AMOUNT = 100000000;
+  var MAX_RATE = 100;
+  var raw = inputs || {};
+  var errors = [];
+
+  function isBlank(v) {
+    return v === null || v === undefined || (typeof v === "string" && v.trim() === "");
+  }
+  function toNumber(v) {
+    if (typeof v === "number") return v;
+    return Number(String(v).trim());
+  }
+
+  function readField(key, label, opts) {
+    var value = raw[key];
+    if (isBlank(value)) {
+      errors.push("Enter " + label + ".");
+      return null;
+    }
+    var n = toNumber(value);
+    if (!isFinite(n)) {
+      errors.push(opts.cap + " must be a number.");
+      return null;
+    }
+    if (n < 0) {
+      errors.push(opts.cap + " cannot be negative.");
+      return null;
+    }
+    if (opts.positive && n === 0) {
+      errors.push(opts.cap + " must be greater than $0.");
+      return null;
+    }
+    if (opts.integer && Math.floor(n) !== n) {
+      errors.push(opts.cap + " must be a whole number.");
+      return null;
+    }
+    if (opts.min !== undefined && n < opts.min) {
+      errors.push(opts.minMessage);
+      return null;
+    }
+    if (opts.max !== undefined && n > opts.max) {
+      errors.push(opts.maxMessage);
+      return null;
+    }
+    return n;
+  }
+
+  var goal = readField("goalAmount", "a savings goal", {
+    cap: "Savings goal", positive: true, max: MAX_AMOUNT,
+    maxMessage: "Savings goal must be $100,000,000 or less."
+  });
+  var currentSavings = readField("currentSavings", "your current savings (enter 0 if starting from scratch)", {
+    cap: "Current savings", max: MAX_AMOUNT,
+    maxMessage: "Current savings must be $100,000,000 or less."
+  });
+  var months = readField("months", "a number of months", {
+    cap: "Months", integer: true, min: 1, max: MAX_MONTHS,
+    minMessage: "Months must be at least 1.",
+    maxMessage: "Months must be 1,200 (100 years) or less."
+  });
+  var annualRate = readField("annualRate", "an annual interest rate (enter 0 for no interest)", {
+    cap: "Annual interest rate", max: MAX_RATE,
+    maxMessage: "Annual interest rate must be 100% or less."
+  });
+
+  if (errors.length > 0) {
+    return {
+      ok: false,
+      errors: errors,
+      goal: null,
+      currentSavings: null,
+      months: null,
+      annualRate: null,
+      monthlyRatePct: null,
+      futureValueOfSavings: null,
+      alreadyReached: false,
+      requiredMonthly: null,
+      projectedBalance: null,
+      totalContributions: null,
+      totalDeposits: null,
+      interestEarned: null,
+      whatIf: null
+    };
+  }
+
+  var r = annualRate / 1200;
+  var growth = Math.pow(1 + r, months);
+  var futureValueOfSavings = currentSavings * growth;
+  var alreadyReached = futureValueOfSavings >= goal;
+
+  function monthlyFor(n) {
+    var g = Math.pow(1 + r, n);
+    var fv = currentSavings * g;
+    if (fv >= goal) return 0;
+    if (r === 0) return (goal - fv) / n;
+    return ((goal - fv) * r) / (g - 1);
+  }
+  function annuityFactor(n) {
+    if (r === 0) return n;
+    return (Math.pow(1 + r, n) - 1) / r;
+  }
+
+  var requiredMonthly = monthlyFor(months);
+  var projectedBalance = futureValueOfSavings + requiredMonthly * annuityFactor(months);
+  if (!alreadyReached && Math.abs(projectedBalance - goal) < 1e-6) projectedBalance = goal;
+  var totalContributions = requiredMonthly * months;
+  var totalDeposits = currentSavings + totalContributions;
+  var interestEarned = projectedBalance - totalDeposits;
+
+  var timelineDefs = [
+    { key: "faster", label: "Faster — half the time", months: Math.max(1, Math.ceil(months / 2)) },
+    { key: "plan", label: "Your timeline", months: months },
+    { key: "slower", label: "Slower — one year longer", months: months + 12 }
+  ];
+  var whatIf = timelineDefs.map(function (t) {
+    var pmt = monthlyFor(t.months);
+    var fv = currentSavings * Math.pow(1 + r, t.months);
+    var projected = fv + pmt * annuityFactor(t.months);
+    if (!alreadyReached && Math.abs(projected - goal) < 1e-6) projected = goal;
+    var contributions = pmt * t.months;
+    return {
+      key: t.key,
+      label: t.label,
+      months: t.months,
+      requiredMonthly: pmt,
+      totalContributions: contributions,
+      interestEarned: projected - currentSavings - contributions,
+      projectedBalance: projected
+    };
+  });
+
+  return {
+    ok: true,
+    errors: [],
+    goal: goal,
+    currentSavings: currentSavings,
+    months: months,
+    annualRate: annualRate,
+    monthlyRatePct: r * 100,
+    futureValueOfSavings: futureValueOfSavings,
+    alreadyReached: alreadyReached,
+    requiredMonthly: requiredMonthly,
+    projectedBalance: projectedBalance,
+    totalContributions: totalContributions,
+    totalDeposits: totalDeposits,
+    interestEarned: interestEarned,
+    whatIf: whatIf
+  };
+}
+window.calcTool = calcTool;
+/* CALC_TOOL_END */
+</script>
+<script>
+(function () {
+  "use strict";
+  var usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var pct = new Intl.NumberFormat("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  function fmt(x) { return usd.format(Math.abs(x) < 0.005 ? 0 : x); }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function formatMonths(m) {
+    if (m === 1) return "1 month";
+    var years = Math.floor(m / 12), rem = m % 12;
+    if (years > 0 && rem > 0) return m + " months (" + years + " yr " + rem + " mo)";
+    if (years > 0) return m + " months (" + years + " yr)";
+    return m + " months";
+  }
+
+  var goalEl = document.getElementById("goal-amount");
+  var currentEl = document.getElementById("current-savings");
+  var monthsEl = document.getElementById("months");
+  var rateEl = document.getElementById("annual-rate");
+  var msgEl = document.getElementById("result-message");
+  var bodyEl = document.getElementById("result-body");
+  var copyStatusEl = document.getElementById("copy-status");
+  var lastResult = null;
+
+  var OUTPUT_IDS = ["out-monthly", "out-monthly-caption", "out-goal", "out-start", "out-months", "out-rate",
+    "out-fv", "out-contributions", "out-deposits", "out-interest", "out-projected"];
+
+  function setText(id, text) { document.getElementById(id).textContent = text; }
+
+  function clearOutputs() {
+    OUTPUT_IDS.forEach(function (id) { setText(id, "—"); });
+    var summary = document.getElementById("out-summary");
+    summary.textContent = "";
+    var tbody = document.getElementById("whatif-body");
+    tbody.innerHTML = "<tr><td colspan=\"6\">Fix the highlighted inputs to see the timeline what-if table.</td></tr>";
+    lastResult = null;
+  }
+
+  function renderWhatIf(rows) {
+    var tbody = document.getElementById("whatif-body");
+    tbody.textContent = "";
+    rows.forEach(function (row) {
+      var tr = document.createElement("tr");
+      [row.label, String(row.months), fmt(row.requiredMonthly), fmt(row.totalContributions), fmt(row.interestEarned), fmt(row.projectedBalance)]
+        .forEach(function (text, i) {
+          var td = document.createElement("td");
+          td.textContent = text;
+          if (i > 0) td.className = "num";
+          tr.appendChild(td);
+        });
+      tbody.appendChild(tr);
+    });
+  }
+
+  function buildSummary(r) {
+    if (r.alreadyReached) {
+      return "Your current savings of " + fmt(r.currentSavings) + " already grow to " + fmt(r.futureValueOfSavings) +
+        " over " + formatMonths(r.months) + " at " + pct.format(r.annualRate) + "% a year, which meets your " + fmt(r.goal) +
+        " goal, so no monthly contribution is needed. With no further deposits, interest adds " + fmt(r.interestEarned) + ".";
+    }
+    var parts = [];
+    parts.push("You need to set aside about " + fmt(r.requiredMonthly) + " a month for " + formatMonths(r.months) + " to reach " + fmt(r.goal) + ".");
+    if (r.annualRate > 0) {
+      parts.push("Your " + fmt(r.currentSavings) + " grows to " + fmt(r.futureValueOfSavings) + " on its own at " + pct.format(r.annualRate) + "% a year (" + pct.format(r.monthlyRatePct) + "% a month).");
+    }
+    parts.push("Over the timeline you contribute " + fmt(r.totalContributions) + ", so total deposits are " + fmt(r.totalDeposits) + " and interest earns the remaining " + fmt(r.interestEarned) + ", bringing the projected balance to " + fmt(r.projectedBalance) + ".");
+    return parts.join(" ");
+  }
+
+  function calculate() {
+    var result = window.calcTool({
+      goalAmount: goalEl.value,
+      currentSavings: currentEl.value,
+      months: monthsEl.value,
+      annualRate: rateEl.value
+    });
+    msgEl.hidden = true;
+    msgEl.textContent = "";
+    bodyEl.hidden = false;
+
+    if (!result.ok) {
+      clearOutputs();
+      msgEl.innerHTML = "<p><strong>Check your inputs:</strong></p><p>" + result.errors.map(esc).join("</p><p>") + "</p>";
+      msgEl.hidden = false;
+      document.getElementById("results-sub").textContent = "Fix the inputs above to see your savings plan.";
+      return;
+    }
+
+    lastResult = result;
+    setText("out-monthly", fmt(result.requiredMonthly));
+    setText("out-monthly-caption", result.alreadyReached
+      ? "Your current savings already reach this goal at the interest rate entered — no monthly contribution is required."
+      : "Set aside this amount each month for " + formatMonths(result.months) + " to reach " + fmt(result.goal) + " on time.");
+    setText("out-goal", fmt(result.goal));
+    setText("out-start", fmt(result.currentSavings));
+    setText("out-months", formatMonths(result.months));
+    setText("out-rate", pct.format(result.annualRate) + "% a year (" + pct.format(result.monthlyRatePct) + "% a month)");
+    setText("out-fv", fmt(result.futureValueOfSavings));
+    setText("out-contributions", fmt(result.totalContributions));
+    setText("out-deposits", fmt(result.totalDeposits));
+    setText("out-interest", fmt(result.interestEarned));
+    setText("out-projected", fmt(result.projectedBalance));
+    document.getElementById("out-summary").textContent = buildSummary(result);
+    renderWhatIf(result.whatIf);
+    document.getElementById("results-sub").textContent = "Goal of " + fmt(result.goal) + " in " + formatMonths(result.months) + " at " + pct.format(result.annualRate) + "% a year.";
+  }
+
+  function resultText() {
+    if (!lastResult) return "";
+    var r = lastResult;
+    var lines = [
+      "Fieldnote — Savings Goal Calculator",
+      "Goal: " + fmt(r.goal),
+      "Current savings: " + fmt(r.currentSavings),
+      "Time to goal: " + formatMonths(r.months),
+      "Annual interest rate: " + pct.format(r.annualRate) + "% (" + pct.format(r.monthlyRatePct) + "% a month)",
+      "Required monthly contribution: " + fmt(r.requiredMonthly),
+      "Starting savings grown at interest: " + fmt(r.futureValueOfSavings),
+      "Total contributions: " + fmt(r.totalContributions),
+      "Total deposited: " + fmt(r.totalDeposits),
+      "Interest earned: " + fmt(r.interestEarned),
+      "Projected balance: " + fmt(r.projectedBalance),
+      "",
+      "What-if timelines:",
+      r.whatIf.map(function (w) {
+        return "- " + w.label + " (" + w.months + " months): " + fmt(w.requiredMonthly) + "/month, contributions " + fmt(w.totalContributions) + ", interest " + fmt(w.interestEarned) + ", projected " + fmt(w.projectedBalance);
+      }).join("\n"),
+      "",
+      "Estimate only — not financial advice."
+    ];
+    return lines.join("\n");
+  }
+
+  function copyResult() {
+    var text = resultText();
+    if (!text) {
+      copyStatusEl.textContent = "Nothing to copy yet — fix the inputs first.";
+      return;
+    }
+    function done(ok) {
+      copyStatusEl.textContent = ok ? "Result copied to the clipboard." : "Copy failed — select the result text and copy it manually.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+    } else {
+      done(fallbackCopy(text));
+    }
+  }
+
+  function fallbackCopy(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function resetExample() {
+    goalEl.value = "10000";
+    currentEl.value = "2000";
+    monthsEl.value = "24";
+    rateEl.value = "4";
+    copyStatusEl.textContent = "";
+    calculate();
+  }
+
+  [goalEl, currentEl, monthsEl, rateEl].forEach(function (el) {
+    el.addEventListener("input", calculate);
+    el.addEventListener("change", calculate);
+  });
+  document.getElementById("calc-btn").addEventListener("click", calculate);
+  document.getElementById("reset-btn").addEventListener("click", resetExample);
+  document.getElementById("copy-btn").addEventListener("click", copyResult);
+  document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+
+  calculate();
+})();
+</script>
+</body>
+</html>

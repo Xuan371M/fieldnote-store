@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wholesale Pricing Calculator: From Cost to Retail</title>
+<meta name="description" content="Wholesale pricing calculator guide: work out cost of goods, wholesale vs retail price, retailer margin expectations, MOQs and worked examples.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/blog/wholesale-pricing-calculator-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Wholesale Pricing Calculator: From Cost to Retail">
+<meta property="og:description" content="Wholesale pricing calculator guide: work out cost of goods, wholesale vs retail price, retailer margin expectations, MOQs and worked examples.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/blog/wholesale-pricing-calculator-guide.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wholesale Pricing Calculator: From Cost to Retail">
+<meta name="twitter:description" content="Wholesale pricing calculator guide: work out cost of goods, wholesale vs retail price, retailer margin expectations, MOQs and worked examples.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Wholesale Pricing Calculator: From Cost to Retail","description":"Wholesale pricing calculator guide: work out cost of goods, wholesale vs retail price, retailer margin expectations, MOQs and worked examples.","image":"https://xuan371m.github.io/fieldnote-store/covers/small-business-bookkeeping-starter.png","datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"Fieldnote"},"publisher":{"@type":"Organization","name":"Fieldnote"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://xuan371m.github.io/fieldnote-store/blog/wholesale-pricing-calculator-guide.html"},"about":"Wholesale pricing for makers and small brands"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate wholesale price from cost?","acceptedAnswer":{"@type":"Answer","text":"Start with your fully loaded unit cost: materials, packaging, direct labor, inbound freight and any allocated overhead. Decide the wholesale margin you need, then divide the unit cost by one minus that margin. For example, a $7.80 unit cost with a 40% target wholesale margin gives $7.80 ÷ 0.60 = $13.00 per unit. Always round to a sensible price point and check that the result still leaves room for the retailer's margin at your intended retail price."}},{"@type":"Question","name":"What retail margin do retailers expect on wholesale products?","acceptedAnswer":{"@type":"Answer","text":"Retailer margin expectations vary by category, channel and the individual buyer, so there is no single universal number; confirm expectations with the retailer before quoting. The arithmetic is simple: retail price = wholesale price ÷ (1 − retailer margin). A 50% retail margin — often called keystone — means the retail price is twice the wholesale price. At a $12 wholesale price, a 40% retailer margin requires a $20 retail price, 50% requires $24, and 60% requires $30. If your retail price is fixed at $24, a 40% retailer margin means a wholesale price of $14.40, 50% means $12.00 and 60% means $9.60."}},{"@type":"Question","name":"How do I set a minimum order quantity (MOQ)?","acceptedAnswer":{"@type":"Answer","text":"Work backwards from how you actually produce and ship. Start with your production run or material minimum, round up to packaging and case multiples, and add any setup or print minimum. Then check the cash you will have to float: MOQ × unit cost is your production cost before the retailer pays, and MOQ × wholesale price is the order value. A $14.50 unit cost with a 12-unit MOQ ties up $174.00 in production cost and produces a $318.00 order at a $26.50 wholesale price; a 24-unit MOQ ties up $348.00 and produces a $636.00 order. Offer tiered pricing above the base MOQ rather than setting the minimum so high that small shops cannot place a first order."}}]}</script>
+<style>
+.article-body .table-wrap { overflow-x: auto; margin: 6px 0 20px; }
+.article-body .table-wrap table { margin: 0; min-width: 540px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../blog/index.html">Guides</a><span>/</span><span>Wholesale Pricing Calculator</span>
+    </nav>
+
+    <article class="prose">
+      <div class="eyebrow">pricing &amp; wholesale</div>
+      <h1>Wholesale Pricing Calculator: From Cost to Retail</h1>
+      <p class="dek">A wholesale pricing calculator turns your unit cost into a wholesale price that leaves room for the retailer's margin and your own. Here is the formula, how retailer margin works, how to set minimum order quantities, and three worked examples from cost to shelf.</p>
+      <p class="byline">By Fieldnote · Last updated: December 31, 2026 · 11 min read</p>
+      <div class="article-body">
+<p>A wholesale pricing calculator answers one question before you quote a retailer: what price per unit covers your cost, funds your business and still lets the shop sell your product at a retail price its customers will pay? The calculation is not complicated, but it is easy to get wrong when cost of goods is underestimated, when margin and markup are mixed up, or when the minimum order quantity is set without checking the cash it ties up. This guide walks through the whole chain from cost of goods to retail price, with the formulas, tables and worked examples you can copy into your own spreadsheet.</p>
+<p>All of the numbers in this guide are arithmetic examples for illustration, not industry averages or guarantees. Retailer expectations differ by category, channel and buyer, so treat the formulas as your calculator and confirm the actual terms with each retailer. If you want to check your cost and break-even assumptions alongside this guide, the <a href="../blog/break-even-calculator-guide.html">break-even calculator guide</a> covers fixed and variable costs, and the <a href="../blog/small-business-bookkeeping-basics.html">small business bookkeeping basics guide</a> shows how to keep the records that feed these numbers.</p>
+
+<h2>Cost of goods</h2>
+<p>Every wholesale price starts with a real unit cost. If your cost number is too low, every margin calculation after it is fiction. Build the unit cost from things you can actually count per item, then add the overhead you have decided to allocate. Write the numbers down for one production batch so you can divide by the batch quantity and check them again when supplier prices change.</p>
+
+<h3>Direct costs per unit</h3>
+<p>Direct costs are the costs that rise when you make one more unit: raw materials, components, packaging, labels, inserts and the labor that goes directly into making or finishing the item. For a candle that means wax, fragrance, wick, jar, lid and label; for a ceramic mug it means clay, glaze, kiln time and the labor to throw, trim and glaze; for a printed stationery set it means paper, printing and envelopes. Packaging is part of cost of goods for wholesale because retailers expect the item to arrive shelf-ready or shippable, not loose in a box.</p>
+<p>If you already use a Fieldnote calculator for a craft input, start there: the <a href="../tools/candle-wax-fragrance-calculator.html">candle wax and fragrance calculator</a> works out wax and scent quantities per batch, the <a href="../tools/soap-lye-calculator.html">soap lye calculator</a> checks a soap recipe's lye and water amounts, and the <a href="../blog/florist-arrangement-costing.html">florist arrangement costing guide</a> shows how flowers, hard goods and labor add up per piece. Those tools give you the material side of the unit cost; the wholesale calculation below adds labor, freight and margin on top.</p>
+
+<h3>Landed cost and allocated overhead</h3>
+<p>Landed cost is what the unit actually costs once it is in your hands: direct materials and labor, plus inbound freight, duties, import fees and the per-unit share of any setup, tooling or print minimum. If a supplier charges a flat shipping fee for a batch of 60, divide it by 60. If a screen printer charges a $45 setup fee per design, divide it across the batch you will realistically sell, not just the first order. For a fuller picture you can also allocate a per-unit share of fixed overhead such as studio rent, software subscriptions or insurance, but keep that allocation separate from direct cost so you can see both numbers.</p>
+<div class="callout">
+<p><strong>Unit cost = direct materials + packaging + direct labor + inbound freight and duties + allocated setup or overhead per unit</strong></p>
+</div>
+<p>Two habits keep unit cost honest. First, recalculate it whenever a supplier price, shipping rate or batch size changes — a cost sheet built last year is a guess this year. Second, include waste and seconds: if one in twenty items fails quality checks, either add the cost of the failed item to the good ones or build a 5% waste allowance into the material line. Both approaches are fine; ignoring waste is not.</p>
+
+<h2>Wholesale vs retail price</h2>
+<p>The wholesale price is what the retailer pays you per unit. The retail price — sometimes called the suggested retail price or MSRP — is what the retailer charges the end customer. They are different numbers with different jobs. Your wholesale price has to cover your unit cost and your profit. The retail price has to cover the retailer's costs, the retailer's margin and what the market is willing to pay.</p>
+
+<h3>Two ways to set the wholesale price</h3>
+<p><strong>Cost-up method.</strong> Start from your unit cost and a target wholesale margin, then calculate the price that produces it. Margin is profit as a percentage of the selling price, so divide cost by one minus the target margin:</p>
+<div class="callout">
+<p><strong>Wholesale price = Unit cost ÷ (1 − Target wholesale margin)</strong></p>
+</div>
+<p>For example, a $7.80 unit cost with a 40% target wholesale margin gives $7.80 ÷ 0.60 = $13.00. A common mistake is to multiply cost by 1.4 instead of dividing by 0.6: that gives $10.92, which is only a 28.6% margin on the selling price, not 40%. Multiplication sets markup on cost; division sets margin on price. They are different tools.</p>
+<p><strong>Market-back method.</strong> Start from the retail price the market will pay, subtract the margin the retailer needs, and see whether what remains covers your cost and target margin:</p>
+<div class="callout">
+<p><strong>Wholesale price = Retail price × (1 − Retailer margin)</strong></p>
+</div>
+<p>If comparable products sell for $24 and the retailer wants a 50% margin, your wholesale price is $24 × 0.50 = $12.00. Now check that $12.00 against your cost: at a $7.80 unit cost the margin is ($12.00 − $7.80) ÷ $12.00 = 35.0%. If 35% is not enough, you have three levers — lower the unit cost, negotiate a smaller retailer margin or a higher retail price, or walk away from that price point.</p>
+
+<h3>Margin vs markup, in one table</h3>
+<p>Margin is always a percentage of the selling price; markup is a percentage of the cost. The same numbers produce very different-looking percentages, which is why wholesale conversations go wrong when one side says "margin" and the other hears "markup".</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Unit cost</th><th>Selling price</th><th>Profit per unit</th><th>Markup on cost</th><th>Margin on price</th></tr>
+</thead>
+<tbody>
+<tr><td>$7.80</td><td>$10.92</td><td>$3.12</td><td>40.0%</td><td>28.6%</td></tr>
+<tr><td>$7.80</td><td>$13.00</td><td>$5.20</td><td>66.7%</td><td>40.0%</td></tr>
+<tr><td>$14.50</td><td>$26.50</td><td>$12.00</td><td>82.8%</td><td>45.3%</td></tr>
+<tr><td>$5.25</td><td>$11.00</td><td>$5.75</td><td>109.5%</td><td>52.3%</td></tr>
+</tbody>
+</table>
+</div>
+<p>When you quote a retailer, state the number as a margin on the wholesale price and show the arithmetic if needed. "Your margin at $24 retail is 50%" is unambiguous; "I marked it up 67%" invites a calculator fight.</p>
+
+<h2>Retailer margin expectations</h2>
+<p>Retailers buy at wholesale and sell at retail, and the gap has to cover their rent, staff, marketing, card fees, returns and profit. A 50% retail margin — often called keystone pricing — is a useful reference point because it makes the arithmetic easy: the retail price is simply twice the wholesale price. Many buyers work with a range around that reference, but the actual number depends on category, channel, volume, exclusivity and how badly the retailer wants your product. There is no universal margin you can assume; confirm the retailer's expectation before you build a quote around it.</p>
+<p>The table below shows the arithmetic for a $12.00 wholesale price at three retailer margins, and then what wholesale price each margin implies if the retail price is fixed at $24.00. Use it to see quickly whether a retail price point can support both sides.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Retailer margin</th><th>Retail price needed at $12.00 wholesale</th><th>Wholesale price needed at $24.00 retail</th><th>Retailer profit at $24.00 retail</th></tr>
+</thead>
+<tbody>
+<tr><td>40%</td><td>$20.00</td><td>$14.40</td><td>$9.60</td></tr>
+<tr><td>50% (keystone)</td><td>$24.00</td><td>$12.00</td><td>$12.00</td></tr>
+<tr><td>60%</td><td>$30.00</td><td>$9.60</td><td>$14.40</td></tr>
+</tbody>
+</table>
+</div>
+<p>Notice what happens at the higher retailer margin: the retailer's share grows and the maker's share shrinks unless the retail price rises or the unit cost falls. That is not a reason to refuse higher margins — a retailer that sells more units at a lower wholesale price can still be your best account — but it is a reason to run the numbers before agreeing. Other terms affect the effective price too: free shipping to the retailer, payment terms such as net 30, returns or damage allowances, promotional discounts and co-op marketing all shift money between the two sides. Decide which of those you will offer, price them into the unit cost or wholesale price, and write them into your wholesale terms so every buyer gets the same deal.</p>
+<p>Some makers also publish a minimum advertised price policy so resellers do not discount the product below a floor that protects everyone's margin. Whether that fits your brand is a business decision; if you use one, state it clearly in your wholesale agreement and confirm the wording and enforceability with a qualified professional in your jurisdiction.</p>
+
+<h2>Minimum order quantities</h2>
+<p>A minimum order quantity, or MOQ, is the smallest number of units a retailer can buy on a wholesale order. It exists for practical reasons: production runs have minimums, packaging and shipping have case sizes, and small orders take almost as much admin as large ones. Set the MOQ from your production reality rather than picking a round number that sounds impressive, then check the cash it requires.</p>
+
+<h3>Start from production and packaging</h3>
+<p>List the constraints that force a minimum: a material or component you can only buy in packs of 24, a print run with a setup cost that only makes sense above 50 pieces, a case that holds 12 units, a batch that fills your kiln or studio for a week. Your base MOQ should be the largest of those practical minimums, rounded up to the nearest case multiple. If your materials come in packs of 24 and your shipping case holds 12, a 12-unit MOQ leaves half a pack of materials on the shelf; 24 units uses the pack cleanly.</p>
+
+<h3>Check the working capital</h3>
+<p>An MOQ is also a cash commitment. Before the retailer pays, you have to buy materials and spend labor on the whole order. Calculate both sides:</p>
+<div class="callout">
+<p><strong>Production cost tied up = MOQ × Unit cost</strong></p>
+<p><strong>Wholesale order value = MOQ × Wholesale price</strong></p>
+<p><strong>Gross profit on the order = Wholesale order value − Production cost tied up</strong></p>
+</div>
+<p>Using the ceramic mug example later in this guide, a $14.50 unit cost and a $26.50 wholesale price give a 12-unit MOQ a production cost of $174.00, an order value of $318.00 and gross profit of $144.00. A 24-unit MOQ doubles those figures to $348.00 tied up, a $636.00 order and $288.00 gross profit. Both can be healthy — the question is whether you can fund the larger number while waiting for payment. If the retailer pays in 30 days and your production takes two weeks, you are floating the production cost for roughly six weeks; add outbound shipping if you are paying for delivery.</p>
+
+<h3>Use tiers instead of one high minimum</h3>
+<p>A single high MOQ can shut out the small independent shop that would reorder all year. Tiered pricing solves that: set a base MOQ you can produce and ship cleanly, then offer a lower price per unit at higher volumes so larger buyers are rewarded without making the first order impossible. For the mugs, a 12-unit base MOQ at $26.50, 24 units at $25.50 and 48 units at $24.50 gives the retailer a reason to order more while keeping every tier above a 40% wholesale margin. Write the tiers down in your line sheet with the order value at each tier so the buyer does not have to do the multiplication.</p>
+<p>For the wider picture on planning cash and costs before you launch, the U.S. Small Business Administration's <a href="https://www.sba.gov/counseling/plan-your-business/" rel="noopener">Plan your business guide</a> covers market research, competitive analysis, startup costs and break-even analysis.</p>
+
+<h2>Worked examples</h2>
+<p>These three examples use the same steps every time: build the unit cost, choose a target wholesale margin, calculate the wholesale price, check the margin after rounding, then work out the retail price at a 50% retailer margin. All figures are illustrative arithmetic.</p>
+
+<h3>Example 1: small-batch candles</h3>
+<p>A candle maker produces a 60-candle batch of 8-ounce soy candles. Per candle, materials are $4.50 (wax, fragrance, wick, jar, lid and label), packaging is $0.90, direct labor is $1.80 (0.1 hours at $18 per hour) and the inbound freight allocation is $0.60. The unit cost is $4.50 + $0.90 + $1.80 + $0.60 = $7.80.</p>
+<p>With a 40% target wholesale margin, the wholesale price is $7.80 ÷ (1 − 0.40) = $13.00. At a 50% retailer margin the retail price is $13.00 ÷ (1 − 0.50) = $26.00. If the market for comparable candles is closer to $24.00, a retailer taking 50% needs a wholesale price of $12.00, which leaves the maker ($12.00 − $7.80) ÷ $12.00 = 35.0%. The maker can accept 35% for a large reorder, raise the retail price to $26.00, cut $0.60 of cost, or decline the account — but now the trade-off is visible instead of hidden in a discount.</p>
+
+<h3>Example 2: ceramic mugs</h3>
+<p>A potter makes stoneware mugs in kiln loads of 12. Per mug, clay and glaze are $4.20, kiln time and firing share are $2.30, direct labor for throwing, trimming and glazing is $6.50, and packaging is $1.50. The unit cost is $14.50.</p>
+<p>At a 45% target wholesale margin, the price is $14.50 ÷ 0.55 = $26.36. Rounding to $26.50 gives a margin of ($26.50 − $14.50) ÷ $26.50 = 45.3%, so the rounding helps rather than hurts. At a 50% retailer margin the retail price is $53.00. The 12-unit MOQ ties up $174.00 in production cost, produces a $318.00 wholesale order and $144.00 of gross profit. If the potter offers free shipping to the retailer at $0.75 per mug, the cost to cover becomes $15.25 and the same 45% margin needs $15.25 ÷ 0.55 = $27.73 per mug — which is why shipping terms belong in the calculation, not in a footnote.</p>
+
+<h3>Example 3: printed stationery sets</h3>
+<p>A stationery studio prints a set of letterpress cards and envelopes. Per set, printing and paper are $3.10, the envelope and packaging are $0.85, the design and assembly labor allocation is $1.00 and inbound freight is $0.30, for a unit cost of $5.25.</p>
+<p>At an $11.00 wholesale price, the wholesale margin is ($11.00 − $5.25) ÷ $11.00 = 52.3%. At a 50% retailer margin the retail price is $22.00. If the retailer wants 40%, the retail price needed is $11.00 ÷ 0.60 = $18.33, so a $18.50 shelf price gives the retailer ($18.50 − $11.00) ÷ $18.50 = 40.5%. If the retailer wants 60%, the shelf price needs to be $27.50. With a 24-set MOQ, the production cost tied up is 24 × $5.25 = $126.00, the order value is 24 × $11.00 = $264.00 and gross profit is $138.00.</p>
+
+<h3>Summary of the three examples</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Metric</th><th>Candles</th><th>Ceramic mugs</th><th>Stationery sets</th></tr>
+</thead>
+<tbody>
+<tr><td>Unit cost</td><td>$7.80</td><td>$14.50</td><td>$5.25</td></tr>
+<tr><td>Target wholesale margin</td><td>40%</td><td>45%</td><td>52.3% (at $11.00)</td></tr>
+<tr><td>Wholesale price</td><td>$13.00</td><td>$26.50</td><td>$11.00</td></tr>
+<tr><td>Wholesale margin at that price</td><td>40.0%</td><td>45.3%</td><td>52.3%</td></tr>
+<tr><td>Retail price at 50% retailer margin</td><td>$26.00</td><td>$53.00</td><td>$22.00</td></tr>
+<tr><td>MOQ</td><td>60 (one batch)</td><td>12</td><td>24</td></tr>
+<tr><td>Production cost tied up at MOQ</td><td>$468.00</td><td>$174.00</td><td>$126.00</td></tr>
+<tr><td>Wholesale order value at MOQ</td><td>$780.00</td><td>$318.00</td><td>$264.00</td></tr>
+<tr><td>Gross profit on the order</td><td>$312.00</td><td>$144.00</td><td>$138.00</td></tr>
+</tbody>
+</table>
+</div>
+<p>Check the candle row: 60 units × $7.80 = $468.00 cost, 60 × $13.00 = $780.00 order value and $312.00 gross profit. That is the same arithmetic as the per-unit numbers, scaled to a realistic first production run. Notice also that gross profit on a wholesale order is not take-home profit: it has to cover your fixed costs such as studio rent, insurance, software, marketing and your own time on admin, sales and shipping. The <a href="../blog/break-even-calculator-guide.html">break-even calculator guide</a> shows how to translate those fixed costs into a monthly sales target.</p>
+
+<h2>Common wholesale pricing mistakes</h2>
+<ul>
+<li><strong>Using retail cost assumptions for wholesale.</strong> Card fees, packaging, labels and outbound shipping are all real costs on a wholesale order. Build them in or state clearly that the retailer pays them.</li>
+<li><strong>Multiplying cost instead of dividing by one minus margin.</strong> A 40% margin is cost ÷ 0.60, not cost × 1.40. The difference is 28.6% versus 40% on the selling price.</li>
+<li><strong>Quoting before checking the retailer's margin.</strong> A wholesale price that works at 40% may leave the retailer nothing at the 50% they need to hit their own targets.</li>
+<li><strong>Setting an MOQ you cannot fund.</strong> Multiply the MOQ by unit cost before you promise a 30-day payment term; if the number is uncomfortable, lower the MOQ or take a deposit.</li>
+<li><strong>Ignoring free shipping and payment terms.</strong> Free shipping at $0.75 per unit is a 5% price cut on a $15 item, and net 30 terms are a short-term loan you are giving the retailer.</li>
+<li><strong>Never revisiting the numbers.</strong> Wax, clay, paper, freight and packaging prices change. Rebuild your cost sheet at least once a season or whenever a supplier invoice moves.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>How do I calculate wholesale price from cost?</h3>
+<p>Start with your fully loaded unit cost: materials, packaging, direct labor, inbound freight and any allocated overhead. Decide the wholesale margin you need, then divide the unit cost by one minus that margin. For example, a $7.80 unit cost with a 40% target wholesale margin gives $7.80 ÷ 0.60 = $13.00 per unit. Always round to a sensible price point and check that the result still leaves room for the retailer's margin at your intended retail price.</p>
+<h3>What retail margin do retailers expect on wholesale products?</h3>
+<p>Retailer margin expectations vary by category, channel and the individual buyer, so there is no single universal number; confirm expectations with the retailer before quoting. The arithmetic is simple: retail price = wholesale price ÷ (1 − retailer margin). A 50% retail margin — often called keystone — means the retail price is twice the wholesale price. At a $12 wholesale price, a 40% retailer margin requires a $20 retail price, 50% requires $24, and 60% requires $30. If your retail price is fixed at $24, a 40% retailer margin means a wholesale price of $14.40, 50% means $12.00 and 60% means $9.60.</p>
+<h3>How do I set a minimum order quantity (MOQ)?</h3>
+<p>Work backwards from how you actually produce and ship. Start with your production run or material minimum, round up to packaging and case multiples, and add any setup or print minimum. Then check the cash you will have to float: MOQ × unit cost is your production cost before the retailer pays, and MOQ × wholesale price is the order value. A $14.50 unit cost with a 12-unit MOQ ties up $174.00 in production cost and produces a $318.00 order at a $26.50 wholesale price; a 24-unit MOQ ties up $348.00 and produces a $636.00 order. Offer tiered pricing above the base MOQ rather than setting the minimum so high that small shops cannot place a first order.</p>
+<p><em>Last updated: December 31, 2026. This article is general information and arithmetic illustration, not financial, tax or legal advice. Costs, retailer margins and market prices vary; use your own numbers and confirm tax, contract and pricing questions with a qualified professional.</em></p>
+      </div>
+      <div class="cta-card">
+        <img src="../covers/small-business-bookkeeping-starter.png" alt="Small Business Bookkeeping Starter Workbook cover" loading="lazy">
+        <div>
+          <div class="eyebrow">Fieldnote tool</div>
+          <h2>Small Business Bookkeeping Starter Workbook</h2>
+          <p>Track revenue and expenses in a cash-basis ledger, see 12-month profit and loss, cash flow, sales tax and a dashboard — so you can check actual wholesale profit against your pricing plan every month.</p>
+          <div class="buy-row">
+            <div class="price">$15<small>one-time</small></div>
+            <button class="btn small" data-product="small-business-bookkeeping-starter" disabled data-checkout-url="https://buy.stripe.com/eVqaEY3R7abrbFG1RC3ZL32">Buy now</button>
+            <a class="btn ghost small" href="../products/small-business-bookkeeping-starter.html">See what's inside</a>
+          </div>
+          <p class="buy-note">Pairs with: <a href="../blog/break-even-calculator-guide.html">Break-even calculator guide</a> · <a href="../blog/small-business-bookkeeping-basics.html">Small business bookkeeping basics</a> · <a href="../free/monthly-budget-quickstart.html">Monthly Budget Quick-Start</a> · <a href="../products/bundle.html">Everything Bundle</a></p>
+          <p class="buy-note">Or browse the full <a href="../index.html">Fieldnote storefront</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

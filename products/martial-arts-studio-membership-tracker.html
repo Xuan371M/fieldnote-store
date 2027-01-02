@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martial Arts Studio Membership Tracker — Excel Workbook | Fieldnote</title>
+<meta name="description" content="Run your martial arts school from one live Excel workbook: member roster with plans and fees, belt progression with class standards, attendance check-ins, monthly membership billing with paid/partial/overdue status, and a revenue dashboard with MRR, collections, belt distribution and class attendance.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/martial-arts-studio-membership-tracker.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Martial Arts Studio Membership Tracker — Excel Workbook | Fieldnote">
+<meta property="og:description" content="Run your martial arts school from one live Excel workbook: member roster with plans and fees, belt progression with class standards, attendance check-ins, monthly membership billing with paid/partial/overdue status, and a revenue dashboard with MRR, collections, belt distribution and class attendance.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/martial-arts-studio-membership-tracker.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/martial-arts-studio-membership-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Martial Arts Studio Membership Tracker — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="Run your martial arts school from one live Excel workbook: member roster with plans and fees, belt progression with class standards, attendance check-ins, monthly membership billing with paid/partial/overdue status, and a revenue dashboard with MRR, collections, belt distribution and class attendance.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Martial Arts Studio Membership Tracker","description":"Run your martial arts school from one live Excel workbook: member roster with plans and fees, belt progression with class standards, attendance check-ins, monthly membership billing with paid/partial/overdue status, and a revenue dashboard with MRR, collections, belt distribution and class attendance.","image":"https://xuan371m.github.io/fieldnote-store/covers/martial-arts-studio-membership-tracker.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/martial-arts-studio-membership-tracker.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/martial-arts-studio-membership-tracker.html","price":"14.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Microsoft Excel?","acceptedAnswer":{"@type":"Answer","text":"No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts."}},{"@type":"Question","name":"How do the sheets connect?","acceptedAnswer":{"@type":"Answer","text":"Member IDs are the link. Every sheet picks a Member ID (M-001, M-002 …) from a drop-down, and names, plans, fees and belts look up from the Member roster and Revenue summary tables. Member roster shows live counts from the attendance, belt and billing sheets."}},{"@type":"Question","name":"How does the current belt update?","acceptedAnswer":{"@type":"Answer","text":"Member roster shows the last belt awarded to that member on Belt progression, by row order. Log each promotion as a new row on Belt progression and the roster updates; a member with no promotion rows shows White. If a member joins above White, log an initial belt row for them."}},{"@type":"Question","name":"How is an invoice marked Overdue?","acceptedAnswer":{"@type":"Answer","text":"An invoice is Overdue when nothing has been paid and its due date (the 10th of the billing month) is before the as-of date on Revenue summary. Partial means some payment was received but less than the amount due. Change the as-of date in Revenue summary cell B6 to refresh statuses."}},{"@type":"Question","name":"Can I change the plans, fees and belt rules?","acceptedAnswer":{"@type":"Answer","text":"Yes. Edit the plan names and monthly fees in the Revenue by plan table and the belt rank, next belt and minimum class count in the Belt rank reference table on Revenue summary. If you add or rename a plan or belt, update the drop-down list on the relevant sheet to match."}},{"@type":"Question","name":"How do I switch to a new month?","acceptedAnswer":{"@type":"Answer","text":"Add the new month's invoices on Membership billing, then change the Current billing month on Revenue summary (cell B7) to the first day of the new month. The dashboard KPIs and this month's attendance counts follow that date; the Revenue by month table shows each month you list."}},{"@type":"Question","name":"What happens to the sample rows?","acceptedAnswer":{"@type":"Answer","text":"Every name, email, phone number, instructor, date and amount in the example rows is fictional and labelled (sample). Check the calculated values against your own math, then delete the sample rows on Member roster, Belt progression, Attendance log and Membership billing and enter your real records."}},{"@type":"Question","name":"Is this accounting or tax advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a membership, attendance and billing tracker. It does not process payments, file taxes or replace accounting software, and privacy and record-retention rules vary by location. Confirm tax and data-protection obligations with qualified professionals."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Martial Arts Studio Membership Tracker</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Martial Arts Studio Membership Tracker</h1>
+        <p class="lede">Run your martial arts school from one live Excel workbook: member roster with plans and fees, belt progression with class standards, attendance check-ins, monthly membership billing with paid/partial/overdue status, and a revenue dashboard with MRR, collections, belt distribution and class attendance.</p>
+        <ul class="checks">
+          <li>6 focused sheets: Instructions, Member roster, Belt progression, Attendance log, Membership billing, Revenue summary</li>
+          <li>Member roster for up to 40 members with auto Member IDs, plan fee lookup, status, contact details and live counters</li>
+          <li>Current belt calculated automatically from the promotion log, defaulting to White for new members</li>
+          <li>Belt progression log with auto rank, next belt, recommended class count and standard-met flag</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$14<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="martial-arts-studio-membership-tracker" disabled data-checkout-url="https://buy.stripe.com/4gM5kEgDTbfvfVWfIs3ZL0e">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/martial-arts-studio-membership-tracker.png" alt="Martial Arts Studio Membership Tracker cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Karate, taekwondo, judo, kickboxing, Brazilian jiu-jitsu and mixed martial arts schools, dojos and clubs that bill monthly memberships and track belt ranks and class attendance — from a one-instructor studio to a small multi-class school.</li>
+          <li>Useful for owners who want one clear view of MRR, unpaid dues and attendance without buying a full studio-management system.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>6 sheets · live formulas, dropdown validation, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>what the workbook does, quick start, sheet-by-sheet guide, how the formulas work, settings and assumptions, sample-data notice and disclaimer</p>
+        </div>
+        <div class="card">
+          <h3>Member roster</h3>
+          <p>up to 40 members with auto Member ID, plan and monthly fee lookup, auto current belt from the promotion log, status dropdown, contact details, and live classes attended, promotions logged and billing balance</p>
+        </div>
+        <div class="card">
+          <h3>Belt progression</h3>
+          <p>up to 80 promotion records with auto Record ID, member lookup, belt awarded, auto rank #, next belt, date awarded, classes logged, auto classes recommended and standard met (Yes/No), instructor and notes</p>
+        </div>
+        <div class="card">
+          <h3>Attendance log</h3>
+          <p>up to 200 check-ins with auto Check-in ID, date, Member ID, member name lookup, class dropdown, instructor, minutes, auto month label and roster belt, plus check-in and minute totals</p>
+        </div>
+        <div class="card">
+          <h3>Membership billing</h3>
+          <p>up to 120 invoices with auto Invoice ID, billing month, Member ID, name and plan lookup, monthly fee, discount, auto amount due, auto due date, amount paid, payment date, method, auto status and balance, plus totals</p>
+        </div>
+        <div class="card">
+          <h3>Revenue summary</h3>
+          <p>settings (as-of date, billing month, monthly class target), 16 key numbers, revenue by plan, revenue by month, belt distribution, attendance by class and the belt rank reference table</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A martial arts studio runs on four things that are easy to lose track of: who is a member and what plan they are on, who tested for which belt and when, who actually came to class, and who has paid this month. Most schools stitch those together from a paper sign-in sheet, a spreadsheet of dues and a belt test notebook — and then spend the first week of every month chasing the gaps.</p>
+<p>This workbook connects all four in one Excel file. <strong>Member roster</strong> holds up to 40 members: name, join date, plan, status, contact details and emergency contact. Member IDs (M-001, M-002 …) are automatic, the monthly fee looks up from your plan table, and each member row shows live counts of classes attended, promotions logged and any unpaid billing balance. <strong>Current belt</strong> updates automatically from the promotion log — the last belt awarded to that member, or White if none has been logged.</p>
+<p><strong>Belt progression</strong> is the promotion log. Record each belt awarded with the date, the classes logged since the previous belt and the instructor. The workbook looks up the rank number, the next belt and the minimum class count to earn that belt from the Belt rank reference table, then flags whether the class standard was met. <strong>Attendance log</strong> takes up to 200 check-ins: date, member, class, instructor and minutes, with the member name, month label and roster belt filled in automatically.</p>
+<p><strong>Membership billing</strong> handles monthly dues. Add one row per member per billing month, pick the member, enter any discount, amount paid, payment date and method. Amount due and the due date (the 10th of the billing month) calculate for you, and each invoice gets a live status: <strong>Paid</strong>, <strong>Partial</strong>, <strong>Overdue</strong> (nothing paid and past due against your as-of date), <strong>Unpaid</strong> or <strong>Waived</strong>, plus the remaining balance.</p>
+<p><strong>Revenue summary</strong> is the dashboard: 16 key numbers including total, active, paused and cancelled members, new members this month, monthly recurring revenue, billed, collected and outstanding this month, collection rate, overdue invoices, outstanding balance, check-ins this month, average check-ins per active member, attendance against your monthly class target and promotions this month. Below that: revenue by plan with share of MRR, revenue by month with collection rate, belt distribution, attendance by class and the 9-rank belt reference table.</p>
+<p>Ten fictional sample members, nine belt promotions, nineteen check-ins and twenty-five invoices across October–December 2026 are built in and labelled &quot;(sample)&quot;, so every formula shows a real result on day one. Replace them with your own members or delete the rows — the blank rows below already hold the formulas and drop-downs.</p>
+<h3>How the formulas work</h3>
+<ul><li>Member IDs are generated as M-001, M-002 … from the row number; other sheets pick a Member ID from a drop-down and look up names, plans, fees and belts with VLOOKUP</li><li>Current belt = the last belt awarded to that member on Belt progression (by row order), or White when no promotion has been logged</li><li>Monthly fee = plan rate from the Revenue by plan table; MRR = sum of fees for members with status Active</li><li>Billing status: Paid when amount paid ≥ amount due; Partial when some payment is recorded but less than due; Overdue when nothing is paid and the due date is before the as-of date; Unpaid when nothing is paid and the due date has not passed; Waived when a discount reduces the amount due to zero</li><li>Revenue by month uses SUMIFS on the Billing month column; attendance metrics use COUNTIF / COUNTIFS on the attendance date, class and roster belt</li><li>Belt standard met compares classes logged with the minimum class count to earn that belt and returns Yes or No</li></ul>
+<h3>Good for</h3>
+<p>Karate, taekwondo, judo, kickboxing, Brazilian jiu-jitsu and mixed martial arts schools, dojos and clubs that bill monthly memberships and track belt ranks and class attendance — from a one-instructor studio to a small multi-class school. Useful for owners who want one clear view of MRR, unpaid dues and attendance without buying a full studio-management system.</p>
+<p><strong>Note:</strong> this workbook is a membership and attendance record-keeping template and general information, not accounting, tax, legal or financial advice. Card processing fees, refunds, taxes, testing fees and other expenses are not tracked here; use your accounting system for full financial records. Member contact details are personal data — collect only what you need, restrict access to authorised staff and follow the privacy and retention rules that apply to your business. All names, emails, phone numbers, instructors, dates and amounts in the example rows are fictional sample data labelled (sample); email addresses use the reserved .test domain.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Microsoft Excel?</h3>
+          <p>No. The workbook opens in Excel, Apple Numbers and LibreOffice, and imports into Google Sheets. There are no macros, add-ins or accounts.</p>
+        </div>
+        <div class="qa">
+          <h3>How do the sheets connect?</h3>
+          <p>Member IDs are the link. Every sheet picks a Member ID (M-001, M-002 …) from a drop-down, and names, plans, fees and belts look up from the Member roster and Revenue summary tables. Member roster shows live counts from the attendance, belt and billing sheets.</p>
+        </div>
+        <div class="qa">
+          <h3>How does the current belt update?</h3>
+          <p>Member roster shows the last belt awarded to that member on Belt progression, by row order. Log each promotion as a new row on Belt progression and the roster updates; a member with no promotion rows shows White. If a member joins above White, log an initial belt row for them.</p>
+        </div>
+        <div class="qa">
+          <h3>How is an invoice marked Overdue?</h3>
+          <p>An invoice is Overdue when nothing has been paid and its due date (the 10th of the billing month) is before the as-of date on Revenue summary. Partial means some payment was received but less than the amount due. Change the as-of date in Revenue summary cell B6 to refresh statuses.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I change the plans, fees and belt rules?</h3>
+          <p>Yes. Edit the plan names and monthly fees in the Revenue by plan table and the belt rank, next belt and minimum class count in the Belt rank reference table on Revenue summary. If you add or rename a plan or belt, update the drop-down list on the relevant sheet to match.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I switch to a new month?</h3>
+          <p>Add the new month&#39;s invoices on Membership billing, then change the Current billing month on Revenue summary (cell B7) to the first day of the new month. The dashboard KPIs and this month&#39;s attendance counts follow that date; the Revenue by month table shows each month you list.</p>
+        </div>
+        <div class="qa">
+          <h3>What happens to the sample rows?</h3>
+          <p>Every name, email, phone number, instructor, date and amount in the example rows is fictional and labelled (sample). Check the calculated values against your own math, then delete the sample rows on Member roster, Belt progression, Attendance log and Membership billing and enter your real records.</p>
+        </div>
+        <div class="qa">
+          <h3>Is this accounting or tax advice?</h3>
+          <p>No. It is a membership, attendance and billing tracker. It does not process payments, file taxes or replace accounting software, and privacy and record-retention rules vary by location. Confirm tax and data-protection obligations with qualified professionals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

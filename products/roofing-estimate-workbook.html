@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roofing Estimate Workbook — Excel Workbook | Fieldnote</title>
+<meta name="description" content="A roofing estimate workbook for roof measurements, material bundles, labor and waste, and a per-job estimate summary — with automatic pitch factors, squares, material quantities, overhead, profit, price per square and deposit in one formula-driven workbook.">
+<link rel="canonical" href="https://xuan371m.github.io/fieldnote-store/products/roofing-estimate-workbook.html">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Fieldnote">
+<meta property="og:title" content="Roofing Estimate Workbook — Excel Workbook | Fieldnote">
+<meta property="og:description" content="A roofing estimate workbook for roof measurements, material bundles, labor and waste, and a per-job estimate summary — with automatic pitch factors, squares, material quantities, overhead, profit, price per square and deposit in one formula-driven workbook.">
+<meta property="og:url" content="https://xuan371m.github.io/fieldnote-store/products/roofing-estimate-workbook.html">
+<meta property="og:image" content="https://xuan371m.github.io/fieldnote-store/covers/roofing-estimate-workbook.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Roofing Estimate Workbook — Excel Workbook | Fieldnote">
+<meta name="twitter:description" content="A roofing estimate workbook for roof measurements, material bundles, labor and waste, and a per-job estimate summary — with automatic pitch factors, squares, material quantities, overhead, profit, price per square and deposit in one formula-driven workbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Roofing Estimate Workbook","description":"A roofing estimate workbook for roof measurements, material bundles, labor and waste, and a per-job estimate summary — with automatic pitch factors, squares, material quantities, overhead, profit, price per square and deposit in one formula-driven workbook.","image":"https://xuan371m.github.io/fieldnote-store/covers/roofing-estimate-workbook.png","brand":{"@type":"Brand","name":"Fieldnote"},"url":"https://xuan371m.github.io/fieldnote-store/products/roofing-estimate-workbook.html","offers":{"@type":"Offer","url":"https://xuan371m.github.io/fieldnote-store/products/roofing-estimate-workbook.html","price":"12.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Excel to use it?","acceptedAnswer":{"@type":"Answer","text":"It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins."}},{"@type":"Question","name":"How does pitch affect the roof area?","acceptedAnswer":{"@type":"Answer","text":"Pitch is the rise per 12 inches of run. The workbook multiplies the flat plan area by the pitch factor SQRT(1 + (pitch ÷ 12)²). A 6/12 pitch gives a factor of about 1.1180, so a 1,248 sq ft plan area is about 1,395.31 sq ft of sloped roof. Enter the pitch on each Roof measurements row; leave it blank only for a flat roof."}},{"@type":"Question","name":"How are squares and waste calculated?","acceptedAnswer":{"@type":"Answer","text":"One square is 100 square feet of sloped roof. Squares with waste = sloped area × (1 + waste factor ÷ 100) ÷ 100. With the default 12% waste factor, a 1,395.31 sq ft slope comes to 15.63 squares. Change the waste factor on Instructions to match your material and job conditions."}},{"@type":"Question","name":"Why do material units round up?","acceptedAnswer":{"@type":"Answer","text":"Shingles come in bundles, underlayment in rolls and ridge cap in bundles, and suppliers do not sell half a bundle. The workbook multiplies job squares by the quantity per square and rounds up with ROUNDUP, so you never under-order. Adjust the quantity per square for the specific product you are installing."}},{"@type":"Question","name":"Can I estimate more than one job in the same workbook?","acceptedAnswer":{"@type":"Answer","text":"Yes. Give each job its own Job ID (JOB-001, JOB-002 …) and use that same ID on Roof measurements, Material bundles, Labor and waste and Estimate summary. Every line with that Job ID rolls up into one estimate on Estimate summary, with capacity for up to 40 jobs."}},{"@type":"Question","name":"What is the difference between direct cost, subtotal and total estimate?","acceptedAnswer":{"@type":"Answer","text":"Direct cost is material + labor + disposal + waste cost. Overhead is added as a percentage of direct cost to get the subtotal. Profit is added as a percentage of the subtotal to get the total estimate. Price per square is the total estimate divided by squares, and the deposit is a percentage of the total estimate."}},{"@type":"Question","name":"Are the example rows real?","acceptedAnswer":{"@type":"Answer","text":"No. The three example jobs, customer names, measurements, material prices, labor rates, disposal costs and estimates are fictional sample data for illustration only. Delete them before adding your own jobs."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="../index.html">FIELDNOTE</a>
+    <nav>
+      <a href="../index.html#products">Products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Bundle</a>
+    </nav>
+  </header>
+  <main>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>/</span><a href="../index.html#products">Products</a><span>/</span><span>Roofing Estimate Workbook</span>
+    </nav>
+
+    <section class="product-hero">
+      <div>
+        <div class="eyebrow">Excel workbook · instant download</div>
+        <h1>Roofing Estimate Workbook</h1>
+        <p class="lede">A roofing estimate workbook for roof measurements, material bundles, labor and waste, and a per-job estimate summary — with automatic pitch factors, squares, material quantities, overhead, profit, price per square and deposit in one formula-driven workbook.</p>
+        <ul class="checks">
+          <li>5 sheets: Instructions, Roof measurements, Material bundles, Labor and waste, Estimate summary</li>
+          <li>Automatic Measurement, Material Line, Labor and Estimate IDs built from ROW()</li>
+          <li>Pitch factor from SQRT(1 + (pitch ÷ 12)²), with plan area, sloped area and squares including waste</li>
+          <li>1 square = 100 sq ft, with waste factor driven by the editable Instructions setting</li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">$12<small>one-time · one .xlsx workbook</small></div>
+          <button class="btn" data-product="roofing-estimate-workbook" disabled data-checkout-url="https://buy.stripe.com/28E9AUgDTabraBC8g03ZL2L">Buy now</button>
+        </div>
+        <p class="buy-note">Instant download after checkout · one-time purchase · no subscription.</p>
+        <p class="bundle-pitch">Looking for the core shelf? The <a href="../products/bundle.html">Everything Bundle</a> collects the original twelve Fieldnote tools for $79.</p>
+      </div>
+      <div class="product-art">
+        <img src="../covers/roofing-estimate-workbook.png" alt="Roofing Estimate Workbook cover" width="1280" height="800">
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>Who it's for</h2>
+        <ul class="dots">
+          <li>Roofing contractors and installers pricing re-roofs and repairs, roofing sales reps and estimators who need a consistent takeoff, general contractors adding roofing scopes, property managers comparing bids, and small roofing crews that want material, labor, waste, overhead and profit in one place instead of five scraps of paper.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>What's included</h2><span>5 sheets · live formulas, no macros</span></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Instructions</h3>
+          <p>a one-page guide, four editable settings (default waste factor %, default overhead %, default profit / markup %, default deposit %), a sheet guide, formula notes, a self-check table with expected values for the sample rows and a plain-language disclaimer</p>
+        </div>
+        <div class="card">
+          <h3>Roof measurements</h3>
+          <p>60 roof-section rows: automatic Measurement ID, Job ID, customer / job name, roof section, length, width, pitch, pitch factor, plan area, sloped area, squares with waste and notes, plus six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Material bundles</h3>
+          <p>60 material-line rows: automatic Line ID, Job ID, customer lookup, material, unit dropdown, unit cost, quantity per square, job squares lookup, units needed (rounded up), material cost and notes, plus six summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Labor and waste</h3>
+          <p>60 job rows: automatic Labor ID, Job ID, customer lookup, job squares, tear-off squares, waste factor %, waste squares, install and tear-off hours per square, install and tear-off labor hours, total labor hours, crew size, crew days, labor rate, labor cost, disposal cost, material cost per square, waste cost, total labor and waste cost and notes, plus eight summary tiles</p>
+        </div>
+        <div class="card">
+          <h3>Estimate summary</h3>
+          <p>40 job rows: automatic Estimate ID, Job ID, customer lookup, sections, plan area, sloped area, squares, material / labor / disposal / waste costs, direct cost, overhead %, overhead $, profit %, subtotal, profit $, total estimate, price per square, deposit %, deposit due, balance due and notes, plus eight summary tiles</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="panel">
+        <h2>How it works</h2>
+        <div class="overview-body">
+<p>A roofing estimate is a chain of small calculations, and one weak link can turn a profitable job into a loss. Length × width is only the plan area; pitch adds slope; waste adds the extra squares you actually buy; shingles come in bundles that round up; labor depends on crew size and hours per square; and the final price has to carry overhead, profit and a deposit. Most contractors rebuild that chain in a fresh spreadsheet for every job — or scribble it on a notepad and hope the numbers hold. This workbook connects all of it in one Excel file so every area, square, bundle, hour and dollar updates as you type.</p>
+<p>Start with <strong>Roof measurements</strong>. Enter one row per roof section — or combine planes into one row — with the Job ID, customer or job name, section name, length and width in feet, and pitch as rise per 12 (type 6 for a 6/12 pitch). The pitch factor calculates from SQRT(1 + (pitch ÷ 12)²), then the plan area, sloped area and squares including your waste factor fill in automatically. One square is 100 square feet of sloped roof, and the waste factor comes from the editable settings on Instructions.</p>
+<p>Build the <strong>Material bundles</strong> takeoff next. Repeat the same Job ID for each material, enter the material name, unit, unit cost and quantity per square — for example 3 shingle bundles per square, 0.1 underlayment rolls per square and 0.25 ridge-cap bundles per square. The workbook looks up the job&#39;s squares from Roof measurements, rounds units up to whole bundles, rolls or boxes, and calculates the material cost for every line. Summary tiles show lines, units, total material cost and the highest and lowest line.</p>
+<p><strong>Labor and waste</strong> turns squares into hours and dollars. Enter the Job ID and the tear-off squares, install and tear-off hours per square, crew size, labor rate and disposal or dumpster cost. The sheet calculates waste squares from your waste factor, waste cost using the job&#39;s material cost per square, install and tear-off labor hours, total hours, crew days at 8 hours per person, labor cost and a combined labor-and-waste total.</p>
+<p><strong>Estimate summary</strong> pulls it all together, one row per Job ID: sections measured, plan area, sloped area, squares with waste, material cost, labor cost, disposal cost and waste cost, then the direct cost. Overhead and profit percentages from Instructions apply on top, giving the subtotal, profit dollars, total estimate, price per square, deposit due and balance due. Change the waste, overhead, profit or deposit setting on Instructions and every job recalculates.</p>
+<h3>How it works</h3>
+<p>Each working sheet starts with fictional example rows shaded in yellow and labelled &quot;Sample data — delete before use&quot; in the Notes column: three example jobs (Maple Ridge Residence, Cedar Lane Garage, Harbor View Bungalow) with three roof sections, nine material lines, three labor rows and three estimate rows, so every lookup, rollup and formula is alive on day one. Delete the sample rows and add your own jobs; the blank rows below them already contain the formulas, number formats and dropdowns.</p>
+<p>Keep Job IDs identical across sheets (for example always JOB-001). Material bundles, Labor and waste and Estimate summary roll up every line for a Job ID with SUMIF, and customer names are looked up by Job ID with INDEX/MATCH wrapped in IFERROR so an unrecognised ID shows &quot;Unknown job&quot; instead of an error. Every calculated cell is a live formula, not a pasted number. No macros, no external links, no add-ins.</p>
+<h3>Good for</h3>
+<p>Roofing contractors and installers pricing re-roofs and repairs, roofing sales reps and estimators who need a consistent takeoff, general contractors adding roofing scopes, property managers comparing bids, and small roofing crews that want material, labor, waste, overhead and profit in one place instead of five scraps of paper.</p>
+<p><strong>A note on the sample data:</strong> the example jobs, customer names, measurements, material prices, labor rates, disposal costs and estimates are fictional sample data for illustration only. Replace them with your own records. This workbook is an estimating and record-keeping aid, not professional construction, engineering, accounting, tax, legal or insurance advice; confirm measurements on site and follow local codes, manufacturer instructions, permits and safety rules. Material coverage and waste factors vary by product — verify quantities against the manufacturer&#39;s packaging before ordering.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="sec-head"><h2>Questions</h2><span>Everything else, answered</span></div>
+      <div class="faq-grid">
+        <div class="qa">
+          <h3>Do I need Excel to use it?</h3>
+          <p>It works in Microsoft Excel, Apple Numbers and LibreOffice, and you can import it into Google Sheets. Formulas and dropdowns are standard spreadsheet features with no macros or add-ins.</p>
+        </div>
+        <div class="qa">
+          <h3>How does pitch affect the roof area?</h3>
+          <p>Pitch is the rise per 12 inches of run. The workbook multiplies the flat plan area by the pitch factor SQRT(1 + (pitch ÷ 12)²). A 6/12 pitch gives a factor of about 1.1180, so a 1,248 sq ft plan area is about 1,395.31 sq ft of sloped roof. Enter the pitch on each Roof measurements row; leave it blank only for a flat roof.</p>
+        </div>
+        <div class="qa">
+          <h3>How are squares and waste calculated?</h3>
+          <p>One square is 100 square feet of sloped roof. Squares with waste = sloped area × (1 + waste factor ÷ 100) ÷ 100. With the default 12% waste factor, a 1,395.31 sq ft slope comes to 15.63 squares. Change the waste factor on Instructions to match your material and job conditions.</p>
+        </div>
+        <div class="qa">
+          <h3>Why do material units round up?</h3>
+          <p>Shingles come in bundles, underlayment in rolls and ridge cap in bundles, and suppliers do not sell half a bundle. The workbook multiplies job squares by the quantity per square and rounds up with ROUNDUP, so you never under-order. Adjust the quantity per square for the specific product you are installing.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I estimate more than one job in the same workbook?</h3>
+          <p>Yes. Give each job its own Job ID (JOB-001, JOB-002 …) and use that same ID on Roof measurements, Material bundles, Labor and waste and Estimate summary. Every line with that Job ID rolls up into one estimate on Estimate summary, with capacity for up to 40 jobs.</p>
+        </div>
+        <div class="qa">
+          <h3>What is the difference between direct cost, subtotal and total estimate?</h3>
+          <p>Direct cost is material + labor + disposal + waste cost. Overhead is added as a percentage of direct cost to get the subtotal. Profit is added as a percentage of the subtotal to get the total estimate. Price per square is the total estimate divided by squares, and the deposit is a percentage of the total estimate.</p>
+        </div>
+        <div class="qa">
+          <h3>Are the example rows real?</h3>
+          <p>No. The three example jobs, customer names, measurements, material prices, labor rates, disposal costs and estimates are fictional sample data for illustration only. Delete them before adding your own jobs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>More from Fieldnote</h2><span>Works well alongside this</span></div>
+      <div class="related-grid">
+        <a class="related-card" href="../products/abstract-watercolor-shapes-prints.html">
+          <img src="../covers/abstract-watercolor-shapes-prints.png" alt="Abstract Watercolor Shapes Prints cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Abstract Watercolor Shapes Prints</h3>
+            <p>Twelve original abstract watercolor shape prints — Terracotta Arch, Sage Balance, Indigo Tide, Blush Bloom, Ochre Sun, Teal Drift, Clay Leaves, Slate Waves, Rose Quartz, Moss Pebbles, Sand Dunes and Mist Rings — for gallery walls and offices. Every design comes in five sizes up to 24×36 inches as 300 dpi PNGs and print-ready PDFs, with a personal-use license.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-client-deadline-tracker.html">
+          <img src="../covers/accounting-firm-client-deadline-tracker.png" alt="Accounting Firm Client Deadline Tracker cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Client Deadline Tracker</h3>
+            <p>Run an accounting practice from one workbook: client roster, deadline calendar with overdue flags, document request status, filing tracker and a billing summary with aging and collection rate.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+        <a class="related-card" href="../products/accounting-firm-rate-workbook.html">
+          <img src="../covers/accounting-firm-rate-workbook.png" alt="Accounting Firm Rate Workbook cover" loading="lazy">
+          <div class="rc-body">
+            <h3>Accounting Firm Rate Workbook</h3>
+            <p>Build defensible hourly rates for an accounting firm from staff salaries, employer burden, overhead, realistic billable hours and a target margin — with per-role rates, realization, profit per billable hour and a firm blended summary.</p>
+            <span class="rc-more">View details →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section>
+      <div class="bundle-band">
+        <div>
+          <div class="eyebrow">Starter set</div>
+          <h2>The original 12-tool Everything Bundle</h2>
+          <p>Want the core Fieldnote shelf in one checkout? The Everything Bundle collects the first twelve tools for $79 — $57 less than buying them separately.</p>
+        </div>
+        <div class="bb-actions">
+          <a class="btn light" href="../products/bundle.html">See the Everything Bundle</a>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.45)" href="../index.html#products">Browse all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="../index.html">FIELDNOTE</a>
+      <p>Small digital tools for a calmer, more organized life. Instant downloads, one-time purchase, yours to keep.</p>
+    </div>
+    <nav class="foot-nav">
+      <a href="../index.html">Storefront</a>
+      <a href="../index.html#products">All products</a>
+      <a href="../blog/index.html">Guides</a>
+      <a href="../tools/index.html">Free tools</a>
+      <a href="../free/index.html">Free cheat sheet</a>
+      <a href="../index.html#bundle">Everything Bundle</a>
+    </nav>
+  </footer>
+</div>
+<script>
+  fetch("../links.json")
+    .then((r) => r.json())
+    .then((data) => {
+      document.querySelectorAll("[data-product]").forEach((btn) => {
+        const item = data.products && data.products[btn.dataset.product];
+        if (item && item.checkoutUrl) {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.product === "bundle" ? "Get the bundle" : "Buy now";
+          btn.addEventListener("click", () => window.open(item.checkoutUrl, "_blank", "noopener"));
+        } else {
+          btn.disabled = true;
+          btn.title = "Checkout link is being connected";
+        }
+      });
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>
